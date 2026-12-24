@@ -98,6 +98,24 @@ const BATCH3_6B4_IDS = new Set([
   'lr-part7-double-expo-schedule'
 ]);
 
+const BATCH4_6B5_IDS = new Set([
+  'mega-part7-office-relocation',
+  'mega-part7-hotel-conference',
+  'mega-part7-warranty-policy',
+  'mega-part7-warehouse-safety',
+  'mega-part7-recruitment-ad',
+  'mega-part7-airline-schedule',
+  'mega-part7-customer-survey',
+  'mega-part7-library-membership',
+  'lr-part7-double-01',
+  'lr-part7-double-02',
+  'lr-part7-double-04',
+  'lr-part7-double-06',
+  'lr-part7-double-07',
+  'lr-part7-double-maintenance-email',
+  'lr-part7-double-training-workshop'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -255,7 +273,7 @@ function checkReadingPilotDataAndFormatting() {
           const decoded = stripTags(html);
           assert(decoded.includes(q.singleAnswerReason), `singleAnswerReason missing in rendered HTML on ${r.id}#${qi}`);
         }
-      } else if (!BATCH1_6B2_IDS.has(r.id) && !BATCH2_6B3_IDS.has(r.id) && !BATCH3_6B4_IDS.has(r.id)) {
+      } else if (!BATCH1_6B2_IDS.has(r.id) && !BATCH2_6B3_IDS.has(r.id) && !BATCH3_6B4_IDS.has(r.id) && !BATCH4_6B5_IDS.has(r.id)) {
         assert.equal(q.singleAnswerReason, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
         assert.equal(q.optionExplanations, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
       }

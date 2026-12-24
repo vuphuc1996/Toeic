@@ -100,6 +100,24 @@ const BATCH3_6B4_IDS = new Set([
   'lr-part7-double-expo-schedule'
 ]);
 
+const BATCH4_6B5_IDS = new Set([
+  'mega-part7-office-relocation',
+  'mega-part7-hotel-conference',
+  'mega-part7-warranty-policy',
+  'mega-part7-warehouse-safety',
+  'mega-part7-recruitment-ad',
+  'mega-part7-airline-schedule',
+  'mega-part7-customer-survey',
+  'mega-part7-library-membership',
+  'lr-part7-double-01',
+  'lr-part7-double-02',
+  'lr-part7-double-04',
+  'lr-part7-double-06',
+  'lr-part7-double-07',
+  'lr-part7-double-maintenance-email',
+  'lr-part7-double-training-workshop'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -233,7 +251,8 @@ function checkBatch1DataAndFormatting() {
     const isBatch1 = BATCH1_6B2_IDS.has(r.id);
     const isBatch2 = BATCH2_6B3_IDS.has(r.id);
     const isBatch3 = BATCH3_6B4_IDS.has(r.id);
-    assert([isPilot, isBatch1, isBatch2, isBatch3].filter(Boolean).length <= 1, `Passage cannot overlap batches: ${r.id}`);
+    const isBatch4 = BATCH4_6B5_IDS.has(r.id);
+    assert([isPilot, isBatch1, isBatch2, isBatch3, isBatch4].filter(Boolean).length <= 1, `Passage cannot overlap batches: ${r.id}`);
 
     const questions = r.questions || [];
     const hasAllEnrichedFields = questions.length > 0 && questions.every(q =>
@@ -251,7 +270,7 @@ function checkBatch1DataAndFormatting() {
       if (r.part === 'Part 7') batch1P7++;
     }
 
-    if (isPilot || isBatch1 || isBatch2 || isBatch3) {
+    if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4) {
       assert(hasAllEnrichedFields, `Expected enriched passage ${r.id} to have complete explanations`);
       enrichedTotal++;
       enrichedIds.add(r.id);
@@ -283,7 +302,7 @@ function checkBatch1DataAndFormatting() {
       assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < 4, `Invalid answerIndex on ${r.id}#${qi}`);
       assert(String(q.explanation || '').trim().length > 0, `Missing legacy explanation on ${r.id}#${qi}`);
 
-      if (isPilot || isBatch1 || isBatch2 || isBatch3) {
+      if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4) {
         if (isPilot) pilotQuestions++;
         if (isBatch1) batch1Questions++;
 
@@ -334,13 +353,13 @@ function checkBatch1DataAndFormatting() {
   assert.equal(batch1P6, 5);
   assert.equal(batch1P7, 10);
   assert.equal(batch1Questions, EXPECTED_BATCH1_QUESTIONS);
-  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES + 30);
+  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES + 45);
   assert.equal(permChecks, EXPECTED_BATCH1_QUESTIONS * 24);
-  assert.equal(remainingApprovedVerified, 34);
-  assert.equal(remainingApproved, 34);
+  assert.equal(remainingApprovedVerified, 19);
+  assert.equal(remainingApproved, 19);
   assert.equal(remainingVerified, 0);
   assert.equal(remainingApprovedPart6, 0);
-  assert.equal(remainingApprovedPart7, 34);
+  assert.equal(remainingApprovedPart7, 19);
   assert.equal(remainingVerifiedPart6, 0);
   assert.equal(remainingVerifiedPart7, 0);
   assert.deepEqual(remainingVerifiedIds, []);

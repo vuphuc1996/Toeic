@@ -10804,7 +10804,14 @@
             "D"
           ],
           "evidenceText": "our downtown office will relocate from 450 Oak Street to Suite 900 at Harbor Tower",
-          "evidence": "our downtown office will relocate from 450 Oak Street to Suite 900 at Harbor Tower"
+          "evidence": "our downtown office will relocate from 450 Oak Street to Suite 900 at Harbor Tower",
+          "singleAnswerReason": "Mục đích chính được nêu ngay ở dòng Subject và câu mở đầu: 'our downtown office will relocate from 450 Oak Street to Suite 900 at Harbor Tower', toàn bộ các chi tiết tiếp theo đều hướng dẫn nhân viên chuẩn bị chuyển văn phòng.",
+          "optionExplanations": [
+            "Sai chi tiết: Vé đỗ xe chỉ được nhắc ở cuối để báo hạn dùng tới 31/10, không nêu phí mới nào.",
+            "Đúng: Thông báo trình bày địa điểm mới, lịch đóng gói, tháo lắp máy tính và nhận thẻ cho đợt chuyển văn phòng.",
+            "Sai chi tiết: Nhân viên IT chỉ được nhắc đến với nhiệm vụ ngắt và nối lại máy tính bàn, không có màn giới thiệu nhân sự mới.",
+            "Sai không có trong bài: Cuối tuần kỹ thuật viên IT chỉ kết nối lại máy tính, không hề có lịch họp cuối tuần cho nhân viên."
+          ]
         },
         {
           "id": "mega-rd-01-q2",
@@ -10824,7 +10831,14 @@
             "D"
           ],
           "evidenceText": "All packing boxes and labels will be delivered to your desks by Wednesday afternoon.",
-          "evidence": "All packing boxes and labels will be delivered to your desks by Wednesday afternoon."
+          "evidence": "All packing boxes and labels will be delivered to your desks by Wednesday afternoon.",
+          "singleAnswerReason": "Thông tin trực tiếp trong câu thứ hai khẳng định thời điểm phát vật tư đóng gói: 'All packing boxes and labels will be delivered to your desks by Wednesday afternoon.'",
+          "optionExplanations": [
+            "Sai đối tượng và thời gian: Sáng thứ Hai 8:00 A.M. là lúc nhận thẻ ra vào Harbor Tower mới, không phải lúc phát thùng.",
+            "Đúng: Thùng carton và nhãn dán được giao đến từng bàn làm việc vào chiều thứ Tư.",
+            "Sai thời gian: Tối thứ Sáu là lịch kỹ thuật viên IT ngắt kết nối máy tính để bàn.",
+            "Sai không có trong bài: Cuối tuần chỉ dành cho việc lắp lại máy tính, không có lịch phát thùng vào sáng thứ Bảy."
+          ]
         },
         {
           "id": "mega-rd-01-q3",
@@ -10844,7 +10858,14 @@
             "D"
           ],
           "evidenceText": "label each box with your full name and new desk number",
-          "evidence": "label each box with your full name and new desk number"
+          "evidence": "label each box with your full name and new desk number",
+          "singleAnswerReason": "Thông báo yêu cầu trực tiếp thao tác ghi nhãn: 'Kindly label each box with your full name and new desk number before 5:00 P.M. on Friday, October 31.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Văn bản không yêu cầu ghi ngân sách phòng ban lên thùng chuyển đồ.",
+            "Sai đối tượng: Cần ghi số bàn làm việc mới tại văn phòng, không phải địa chỉ nhà riêng.",
+            "Đúng: Nhân viên phải ghi đầy đủ họ tên và số bàn mới lên từng thùng trước 5:00 P.M. thứ Sáu.",
+            "Sai chi tiết: Mã thẻ gửi xe ở Oak Street sắp hết hạn ngày 31/10 và không dùng để dán lên thùng."
+          ]
         },
         {
           "id": "mega-rd-01-q4",
@@ -10864,7 +10885,14 @@
             "D"
           ],
           "evidenceText": "IT technicians will disconnect desktop computers on Friday evening and reconnect them over the weekend.",
-          "evidence": "IT technicians will disconnect desktop computers on Friday evening and reconnect them over the weekend."
+          "evidence": "IT technicians will disconnect desktop computers on Friday evening and reconnect them over the weekend.",
+          "singleAnswerReason": "Chủ thể thực hiện được chỉ rõ ở câu giữa bài: 'IT technicians will disconnect desktop computers on Friday evening and reconnect them over the weekend.'",
+          "optionExplanations": [
+            "Sai đối tượng: Facilities Management chỉ là bộ phận đứng tên phát hành thông báo chuyển văn phòng.",
+            "Sai đối tượng: Quầy Lễ tân phụ trách cấp thẻ ra vào Harbor Tower vào sáng thứ Hai, không lắp máy tính.",
+            "Đúng: Kỹ thuật viên CNTT sẽ ngắt máy vào tối thứ Sáu và kết nối lại vào dịp cuối tuần.",
+            "Sai không có trong bài: Thông báo không nhắc tới đơn vị chuyển đồ bên ngoài phụ trách thiết bị CNTT."
+          ]
         },
         {
           "id": "mega-rd-01-q5",
@@ -10884,7 +10912,14 @@
             "D"
           ],
           "evidenceText": "new Harbor Tower access cards can be picked up at Reception starting Monday morning",
-          "evidence": "new Harbor Tower access cards can be picked up at Reception starting Monday morning"
+          "evidence": "new Harbor Tower access cards can be picked up at Reception starting Monday morning",
+          "singleAnswerReason": "Địa điểm nhận thẻ được ghi rõ ở câu cuối thông báo: 'new Harbor Tower access cards can be picked up at Reception starting Monday morning at 8:00 A.M.'",
+          "optionExplanations": [
+            "Sai địa điểm: Oak Street garage là nơi dùng thẻ đỗ xe cũ tới hết ngày 31/10, không phải điểm nhận thẻ tòa nhà mới.",
+            "Đúng: Nhân viên đến quầy Lễ tân từ 8:00 sáng thứ Hai để nhận thẻ ra vào Harbor Tower.",
+            "Sai đối tượng: Bộ phận IT chỉ đảm nhận ngắt và kết nối máy tính bàn, không phát thẻ ra vào.",
+            "Sai chi tiết: Thẻ được nhận trực tiếp tại Lễ tân chứ không gửi qua đường bưu điện."
+          ]
         }
       ],
       "wordCount": 117,
@@ -11282,7 +11317,14 @@
             "D"
           ],
           "evidenceText": "for your Annual Medical Forum on September 18–19",
-          "evidence": "for your Annual Medical Forum on September 18–19"
+          "evidence": "for your Annual Medical Forum on September 18–19",
+          "singleAnswerReason": "Ngay câu đầu và dòng Subject đã xác định trực tiếp sự kiện: 'Subject: Booking Confirmation #GB-772 – ApexMed Annual Forum' và 'Thank you for choosing Grand Bay Hotel for your Annual Medical Forum'.",
+          "optionExplanations": [
+            "Sai không có trong bài: Email xác nhận một diễn đàn y khoa thường niên, không phải hội chợ thương mại.",
+            "Đúng: Khách sạn xác nhận đặt chỗ cho Diễn đàn Y khoa Thường niên của tổ chức ApexMed.",
+            "Sai đối tượng và mục đích: Đây là hội nghị chuyên ngành y tế của tổ chức ApexMed, không phải tiệc cưới nhân viên.",
+            "Sai không có trong bài: Nội dung đặt phòng, máy chiếu và suất ăn trưa phục vụ hội thảo y khoa, không phải hòa nhạc."
+          ]
         },
         {
           "id": "mega-rd-04-q2",
@@ -11302,7 +11344,14 @@
             "D"
           ],
           "evidenceText": "accommodates up to 240 guests",
-          "evidence": "accommodates up to 240 guests"
+          "evidence": "accommodates up to 240 guests",
+          "singleAnswerReason": "Sức chứa tối đa của hội trường được nêu rõ ở câu thứ hai: 'We have reserved the Harbor Ballroom, which accommodates up to 240 guests in theater-style seating.'",
+          "optionExplanations": [
+            "Sai chi tiết: Con số 180 không xuất hiện trong thư xác nhận đặt phòng Harbor Ballroom.",
+            "Sai chi tiết: Mức sức chứa thực tế cao hơn 200 khách với kiểu xếp ghế rạp hát.",
+            "Đúng: Hội trường Harbor Ballroom có sức chứa tối đa 240 khách mời.",
+            "Sai chi tiết: Thư ghi rõ trần sức chứa tối đa là 240 khách, không lên tới 300."
+          ]
         },
         {
           "id": "mega-rd-04-q3",
@@ -11322,7 +11371,14 @@
             "D"
           ],
           "evidenceText": "complimentary high-speed Wi-Fi",
-          "evidence": "complimentary high-speed Wi-Fi"
+          "evidence": "complimentary high-speed Wi-Fi",
+          "singleAnswerReason": "Email liệt kê cụ thể hạng mục được miễn phí qua từ khóa paraphrase 'complimentary': 'we will provide two wireless microphones, a dual-projector screen, and complimentary high-speed Wi-Fi.'",
+          "optionExplanations": [
+            "Sai chi tiết: 6 suất ăn không gluten thuộc phần tính phí tiệc ăn uống, không được gắn nhãn miễn phí.",
+            "Đúng: 'Complimentary high-speed Wi-Fi' đồng nghĩa trực tiếp với Wi-Fi tốc độ cao được cung cấp miễn phí.",
+            "Sai không có trong bài: Thư xác nhận không đề cập tới dịch vụ đỗ xe hộ miễn phí hay có phí.",
+            "Sai không có trong bài: Băng rôn in sẵn không nằm trong danh sách hạng mục được khách sạn cung cấp."
+          ]
         },
         {
           "id": "mega-rd-04-q4",
@@ -11342,7 +11398,14 @@
             "D"
           ],
           "evidenceText": "18 attendees require vegetarian lunch boxes and 6 require gluten-free meals",
-          "evidence": "18 attendees require vegetarian lunch boxes and 6 require gluten-free meals"
+          "evidence": "18 attendees require vegetarian lunch boxes and 6 require gluten-free meals",
+          "singleAnswerReason": "Cần tổng hợp hai nhóm suất ăn đặc biệt được ghi trong thư ('18 attendees require vegetarian lunch boxes and 6 require gluten-free meals'): phép tính 18 + 6 = 24 suất ăn kiêng đặc biệt.",
+          "optionExplanations": [
+            "Sai chi tiết: 6 chỉ là số hộp cơm không chứa gluten, chưa cộng thêm 18 suất ăn chay.",
+            "Sai chi tiết: 18 chỉ là số hộp cơm trưa chay, còn thiếu 6 suất không gluten.",
+            "Đúng: Tổng số suất ăn đặc biệt bằng 18 suất chay + 6 suất không gluten = 24 suất.",
+            "Sai phép tính: Tổng thực tế là 18 + 6 = 24, không phải 30 suất."
+          ]
         },
         {
           "id": "mega-rd-04-q5",
@@ -11362,7 +11425,14 @@
             "D"
           ],
           "evidenceText": "after that date, the catering total cannot be reduced",
-          "evidence": "after that date, the catering total cannot be reduced"
+          "evidence": "after that date, the catering total cannot be reduced",
+          "singleAnswerReason": "Câu cuối email nêu rõ hệ quả tài chính sau mốc thời hạn chốt quân số: 'Final headcount changes must be submitted by September 11 at noon; after that date, the catering total cannot be reduced.'",
+          "optionExplanations": [
+            "Sai suy luận: Quá hạn 11/9 chỉ khóa mức giảm tổng tiền tiệc, đặt phòng Harbor Ballroom không bị hủy.",
+            "Đúng: 'Catering total cannot be reduced' được diễn đạt lại thành chi phí tiệc không thể giảm xuống sau trưa 11/9.",
+            "Sai không có trong bài: Mốc 11/9 liên quan tới chốt số lượng khách đặt tiệc, không liên quan mật khẩu Wi-Fi.",
+            "Sai không có trong bài: Không có điều khoản nào phạt tăng gấp đôi giá thuê micro."
+          ]
         }
       ],
       "wordCount": 101,
@@ -11417,7 +11487,14 @@
             "D"
           ],
           "evidenceText": "warrants this coffee brewer",
-          "evidence": "warrants this coffee brewer"
+          "evidence": "warrants this coffee brewer",
+          "singleAnswerReason": "Câu đầu tiên của chính sách xác định rõ sản phẩm được áp dụng bảo hành: 'Vortex Electronics warrants this coffee brewer against defects in materials and workmanship for two years'.",
+          "optionExplanations": [
+            "Sai không có trong bài: Chính sách bảo hành này không nhắc tới lò vi sóng.",
+            "Đúng: Văn bản quy định bảo hành giới hạn cho máy pha cà phê ('coffee brewer') của Vortex Electronics.",
+            "Sai không có trong bài: Máy hút bụi không phải thiết bị được nhắc tới trong tài liệu.",
+            "Sai không có trong bài: Bộ lọc nước không được liệt kê trong phạm vi bảo hành này."
+          ]
         },
         {
           "id": "mega-rd-05-q2",
@@ -11437,7 +11514,14 @@
             "D"
           ],
           "evidenceText": "for two years from the original date of purchase",
-          "evidence": "for two years from the original date of purchase"
+          "evidence": "for two years from the original date of purchase",
+          "singleAnswerReason": "Tiêu đề 'Two-Year Limited Warranty' và câu đầu 'for two years from the original date of purchase' nêu trực tiếp thời hạn hiệu lực là 2 năm.",
+          "optionExplanations": [
+            "Sai thời gian: Thời hạn bảo hành kéo dài hơn sáu tháng rất nhiều.",
+            "Sai thời gian: Chính sách bảo hành áp dụng 2 năm tính từ ngày mua gốc, không phải 1 năm.",
+            "Đúng: Cả tiêu đề và nội dung đều ghi rõ hiệu lực bảo hành là hai năm.",
+            "Sai thời gian: Văn bản quy định 2 năm, không phải gói bảo hành 5 năm."
+          ]
         },
         {
           "id": "mega-rd-05-q3",
@@ -11457,7 +11541,14 @@
             "D"
           ],
           "evidenceText": "does not cover damage caused by improper use, commercial operation, or unauthorized repairs",
-          "evidence": "does not cover damage caused by improper use, commercial operation, or unauthorized repairs"
+          "evidence": "does not cover damage caused by improper use, commercial operation, or unauthorized repairs",
+          "singleAnswerReason": "Câu thứ ba liệt kê các trường hợp bị loại trừ khỏi phạm vi bảo hành: 'This warranty does not cover damage caused by improper use, commercial operation, or unauthorized repairs.'",
+          "optionExplanations": [
+            "Sai chi tiết: Lỗi dây dẫn từ nhà máy thuộc diện lỗi vật liệu/gia công ('defects in materials and workmanship') nên được bảo hành.",
+            "Đúng: Dùng máy trong quán cà phê là 'commercial operation' (vận hành thương mại), nằm trong danh mục bị loại trừ.",
+            "Sai chi tiết: Cuộn gia nhiệt lỗi do sản xuất thuộc phạm vi được sửa chữa hoặc thay thế miễn phí.",
+            "Sai chi tiết: Chính sách chỉ loại trừ dùng sai cách, dùng thương mại và tự ý sửa chữa, không nêu ví dụ café là được bảo hành."
+          ]
         },
         {
           "id": "mega-rd-05-q4",
@@ -11477,7 +11568,14 @@
             "D"
           ],
           "evidenceText": "register your serial number at www.vortexhome.com/warranty before shipping",
-          "evidence": "register your serial number at www.vortexhome.com/warranty before shipping"
+          "evidence": "register your serial number at www.vortexhome.com/warranty before shipping",
+          "singleAnswerReason": "Câu kế cuối chỉ rõ hai bước bắt buộc trước khi gửi thiết bị về trung tâm bảo hành: 'retain your dated sales receipt and register your serial number at www.vortexhome.com/warranty before shipping the unit'.",
+          "optionExplanations": [
+            "Sai chi tiết: Khi lỗi hợp lệ trong hạn bảo hành, hãng sửa miễn phí ('at no charge'), khách không phải đặt cọc sửa chữa.",
+            "Đúng: Khách hàng cần lên website của hãng để đăng ký số sê-ri trực tuyến trước khi gửi máy đi.",
+            "Sai chi tiết: Quy trình yêu cầu đăng ký qua trang web www.vortexhome.com/warranty, không yêu cầu gọi cửa hàng địa phương.",
+            "Sai không có trong bài: Tài liệu không có hướng dẫn tháo dây nguồn trước khi gửi."
+          ]
         },
         {
           "id": "mega-rd-05-q5",
@@ -11497,7 +11595,14 @@
             "D"
           ],
           "evidenceText": "Vortex covers return shipping.",
-          "evidence": "Vortex covers return shipping."
+          "evidence": "Vortex covers return shipping.",
+          "singleAnswerReason": "Câu cuối phân định rạch ròi trách nhiệm chi trả cước vận chuyển hai chiều: 'Customers are responsible for outbound shipping costs; Vortex covers return shipping.'",
+          "optionExplanations": [
+            "Sai đối tượng: Khách hàng chỉ trả chiều gửi đi ('outbound shipping costs'), không trả cước gửi trả về.",
+            "Sai đối tượng: Cửa hàng bán lẻ không được nhắc đến như bên thanh toán phí vận chuyển hoàn trả.",
+            "Đúng: Hãng sản xuất Vortex Electronics chi trả toàn bộ phí vận chuyển trả máy về cho khách hàng.",
+            "Sai đối tượng: Hãng giao nhận thực hiện việc chở hàng chứ không phải bên chịu chi phí bảo hành."
+          ]
         }
       ],
       "wordCount": 102,
@@ -11552,7 +11657,14 @@
             "D"
           ],
           "evidenceText": "Following last week's quarterly safety audit",
-          "evidence": "Following last week's quarterly safety audit"
+          "evidence": "Following last week's quarterly safety audit",
+          "singleAnswerReason": "Nguyên nhân phát hành bản tin nằm ở mệnh đề mở đầu bài: 'Following last week's quarterly safety audit, all warehouse personnel are reminded of three mandatory rules effective immediately.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Bản tin áp dụng tại Distribution Center B đang hoạt động, không phải lễ khai trương kho mới.",
+            "Đúng: Bản tin nhắc nhở quy tắc bắt buộc được ban hành ngay sau cuộc kiểm tra an toàn hàng quý tuần trước.",
+            "Sai không có trong bài: Tài liệu quy định tốc độ xe nâng đang vận hành chứ không thông báo mua xe mới.",
+            "Sai không có trong bài: Không có nội dung nào đề cập tới thay đổi giờ làm việc theo ca."
+          ]
         },
         {
           "id": "mega-rd-06-q2",
@@ -11572,7 +11684,14 @@
             "D"
           ],
           "evidenceText": "high-visibility vests and steel-toe boots must be worn in all loading bays",
-          "evidence": "high-visibility vests and steel-toe boots must be worn in all loading bays"
+          "evidence": "high-visibility vests and steel-toe boots must be worn in all loading bays",
+          "singleAnswerReason": "Quy tắc bắt buộc thứ nhất nêu cụ thể trang bị bảo hộ tại khu bốc dỡ: 'First, high-visibility vests and steel-toe boots must be worn in all loading bays without exception.'",
+          "optionExplanations": [
+            "Sai chi tiết: Văn bản yêu cầu áo phản quang và giày mũi thép, không quy định mũ bảo hộ và găng tay.",
+            "Đúng: Nhân viên làm việc tại mọi khoang bốc dỡ bắt buộc phải mặc áo phản quang và đi giày mũi thép.",
+            "Sai không có trong bài: Nút bịt tai và áo choàng phòng thí nghiệm không phải đồ bảo hộ trong khu bốc dỡ.",
+            "Sai chi tiết: Áo khoác đồng phục thông thường không thay thế được áo phản quang bảo hộ bắt buộc."
+          ]
         },
         {
           "id": "mega-rd-06-q3",
@@ -11592,7 +11711,14 @@
             "D"
           ],
           "evidenceText": "may not exceed 8 km/h inside storage aisles",
-          "evidence": "may not exceed 8 km/h inside storage aisles"
+          "evidence": "may not exceed 8 km/h inside storage aisles",
+          "singleAnswerReason": "Quy tắc thứ hai quy định rõ trần tốc độ cho xe nâng di chuyển trong lối đi kho: 'Second, forklift operators may not exceed 8 km/h inside storage aisles'.",
+          "optionExplanations": [
+            "Sai chi tiết: Mức 4 mét là chiều cao xếp pallet tối đa, không phải giới hạn tốc độ 4 km/h.",
+            "Đúng: Xe nâng không được vượt quá vận tốc 8 km/h khi chạy trong các lối đi chứa hàng.",
+            "Sai chi tiết: Giới hạn quy định trong bản tin an toàn là 8 km/h, không phải 10 km/h.",
+            "Sai chi tiết: Chạy 15 km/h vượt xa ngưỡng an toàn tối đa 8 km/h mà quy định cho phép."
+          ]
         },
         {
           "id": "mega-rd-06-q4",
@@ -11612,7 +11738,14 @@
             "D"
           ],
           "evidenceText": "so that fire sprinklers remain unobstructed",
-          "evidence": "so that fire sprinklers remain unobstructed"
+          "evidence": "so that fire sprinklers remain unobstructed",
+          "singleAnswerReason": "Quy tắc thứ ba giải thích trực tiếp mục đích của giới hạn chiều cao 4 mét: 'pallets may not be stacked higher than 4 meters so that fire sprinklers remain unobstructed.'",
+          "optionExplanations": [
+            "Sai nguyên nhân: Quy định chiều cao nhằm bảo đảm an toàn phòng cháy trên trần, không phải để bảo vệ gạch lát sàn.",
+            "Đúng: 'Keep fire sprinklers clear' diễn đạt lại cụm 'so that fire sprinklers remain unobstructed' nhằm không che chắn đầu phun chữa cháy.",
+            "Sai không có trong bài: Tài liệu không nhắc tới mục đích tăng tốc kiểm kê hàng hóa.",
+            "Sai không có trong bài: Chiều cao xếp hàng trong kho không liên quan tới kích thước xe tải giao hàng."
+          ]
         },
         {
           "id": "mega-rd-06-q5",
@@ -11632,7 +11765,14 @@
             "D"
           ],
           "evidenceText": "conduct spot checks twice a week",
-          "evidence": "conduct spot checks twice a week"
+          "evidence": "conduct spot checks twice a week",
+          "singleAnswerReason": "Câu cuối thông báo tần suất kiểm tra đột xuất của giám sát viên: 'Supervisors will conduct spot checks twice a week, and repeated violations will result in mandatory retraining.'",
+          "optionExplanations": [
+            "Sai thời gian: Tần suất kiểm tra đột xuất dày hơn mức mỗi tháng một lần.",
+            "Đúng: Giám sát viên sẽ tiến hành kiểm tra đột xuất hai lần mỗi tuần ('twice a week').",
+            "Sai thời gian: Bản tin quy định kiểm tra 2 lần/tuần chứ không phải kiểm tra mỗi sáng hàng ngày.",
+            "Sai chi tiết: 'Quarterly' là chu kỳ của cuộc kiểm toán an toàn trước đó, còn spot checks diễn ra 2 lần mỗi tuần."
+          ]
         }
       ],
       "wordCount": 90,
@@ -11687,7 +11827,14 @@
             "D"
           ],
           "evidenceText": "join our logistics planning team in Portland",
-          "evidence": "join our logistics planning team in Portland"
+          "evidence": "join our logistics planning team in Portland",
+          "singleAnswerReason": "Câu đầu mô tả địa điểm làm việc của đội ngũ hoạch định hậu cần: 'join our logistics planning team in Portland.'",
+          "optionExplanations": [
+            "Sai địa điểm: Thành phố Seattle không xuất hiện trong tin tuyển dụng của GreenLeaf Foods.",
+            "Đúng: Vị trí Junior Supply Chain Analyst làm việc cho nhóm lập kế hoạch hậu cần đặt tại Portland.",
+            "Sai địa điểm: Chicago không phải nơi đặt văn phòng tuyển dụng vị trí này.",
+            "Sai địa điểm: Tin tuyển dụng không hề nhắc tới văn phòng tại Denver."
+          ]
         },
         {
           "id": "mega-rd-07-q2",
@@ -11707,7 +11854,14 @@
             "D"
           ],
           "evidenceText": "Knowledge of SQL is an advantage but not mandatory.",
-          "evidence": "Knowledge of SQL is an advantage but not mandatory."
+          "evidence": "Knowledge of SQL is an advantage but not mandatory.",
+          "singleAnswerReason": "Bài đăng phân biệt rõ yêu cầu bắt buộc và kỹ năng cộng thêm: 'Knowledge of SQL is an advantage but not mandatory.'",
+          "optionExplanations": [
+            "Sai chi tiết: Tin nêu rõ 'proficiency in Microsoft Excel' thuộc danh mục 'Requirements include' (bắt buộc).",
+            "Sai chi tiết: Theo dõi tồn kho hàng ngày ('monitor daily inventory levels') là nhiệm vụ công việc chính.",
+            "Đúng: 'Helpful but NOT required' khớp nghĩa với 'an advantage but not mandatory' dành cho kiến thức về SQL.",
+            "Sai chi tiết: Bằng cử nhân ngành kinh doanh, kinh tế hoặc lĩnh vực liên quan là điều kiện bắt buộc."
+          ]
         },
         {
           "id": "mega-rd-07-q3",
@@ -11727,7 +11881,14 @@
             "D"
           ],
           "evidenceText": "at least one year of internship or full-time experience",
-          "evidence": "at least one year of internship or full-time experience"
+          "evidence": "at least one year of internship or full-time experience",
+          "singleAnswerReason": "Yêu cầu thâm niên được ghi trực tiếp trong danh sách điều kiện: 'and at least one year of internship or full-time experience in operations.'",
+          "optionExplanations": [
+            "Sai thời gian: Mức tối thiểu yêu cầu là 1 năm, gấp đôi thời gian sáu tháng.",
+            "Đúng: Ứng viên cần ít nhất một năm kinh nghiệm thực tập hoặc làm toàn thời gian trong mảng vận hành.",
+            "Sai thời gian: Đây là vị trí Junior nên không đòi hỏi kinh nghiệm 3 đến 5 năm.",
+            "Sai chi tiết: Dù chấp nhận kinh nghiệm thực tập, bài đăng vẫn yêu cầu tối thiểu 1 năm kinh nghiệm chứ không phải 0 kinh nghiệm."
+          ]
         },
         {
           "id": "mega-rd-07-q4",
@@ -11747,7 +11908,14 @@
             "D"
           ],
           "evidenceText": "medical and dental coverage, 15 paid vacation days, and transit subsidies",
-          "evidence": "medical and dental coverage, 15 paid vacation days, and transit subsidies"
+          "evidence": "medical and dental coverage, 15 paid vacation days, and transit subsidies",
+          "singleAnswerReason": "Câu gần cuối liệt kê cụ thể các quyền lợi nhân viên được hưởng: 'We offer medical and dental coverage, 15 paid vacation days, and transit subsidies.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Công ty cung cấp bảo hiểm y tế/nha khoa và nghỉ phép, không nhắc tới bữa trưa miễn phí hàng ngày.",
+            "Đúng: Trợ cấp đi lại ('transit subsidies') nằm trực tiếp trong danh sách phúc lợi của tin tuyển dụng.",
+            "Sai không có trong bài: Bài đăng có trợ cấp phương tiện công cộng chứ không cấp xe công ty.",
+            "Sai không có trong bài: Quyền lợi phòng tập thể dục không được đề cập trong đoạn quảng cáo."
+          ]
         },
         {
           "id": "mega-rd-07-q5",
@@ -11767,7 +11935,14 @@
             "D"
           ],
           "evidenceText": "Apply with your resume and a brief cover letter by June 20.",
-          "evidence": "Apply with your resume and a brief cover letter by June 20."
+          "evidence": "Apply with your resume and a brief cover letter by June 20.",
+          "singleAnswerReason": "Câu cuối hướng dẫn rõ hồ sơ ứng tuyển và hạn chót nộp: 'Apply with your resume and a brief cover letter by June 20.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Quảng cáo việc làm không yêu cầu nộp hai thư giới thiệu.",
+            "Đúng: Ứng viên phải gửi sơ yếu lý lịch ('resume') kèm thư xin việc ngắn gọn ('cover letter') hạn cuối ngày 20/6.",
+            "Sai chi tiết: Thành thạo Excel là tiêu chí năng lực trong yêu cầu, không nhắc phải nộp bài kiểm tra Excel khi ứng tuyển.",
+            "Sai không có trong bài: Công ty yêu cầu có bằng cử nhân nhưng không đòi nộp bảng điểm đại học."
+          ]
         }
       ],
       "wordCount": 105,
@@ -11822,7 +11997,14 @@
             "D"
           ],
           "evidenceText": "reassigned from Gate 14 to Gate 22",
-          "evidence": "reassigned from Gate 14 to Gate 22"
+          "evidence": "reassigned from Gate 14 to Gate 22",
+          "singleAnswerReason": "Câu thứ hai thông báo chi tiết thay đổi duy nhất về cổng lên máy bay: 'Flight SL 204 from Tokyo Haneda (HND) to Singapore Changi (SIN) has been reassigned from Gate 14 to Gate 22 in Terminal 3.'",
+          "optionExplanations": [
+            "Sai chi tiết: Văn bản khẳng định rõ 'Departure remains unchanged at 10:15 A.M.', giờ bay không đổi.",
+            "Đúng: Chuyến bay SL 204 được chuyển cổng khởi hành từ Gate 14 sang Gate 22 tại Nhà ga số 3.",
+            "Sai chi tiết: Điểm đến vẫn là sân bay Changi Singapore (SIN), không có thay đổi.",
+            "Sai chi tiết: Câu cuối nêu rõ hạn mức hành lý ký gửi vẫn giữ nguyên ('remain the same')."
+          ]
         },
         {
           "id": "mega-rd-08-q2",
@@ -11842,7 +12024,14 @@
             "D"
           ],
           "evidenceText": "boarding will begin promptly at 9:35 A.M.",
-          "evidence": "boarding will begin promptly at 9:35 A.M."
+          "evidence": "boarding will begin promptly at 9:35 A.M.",
+          "singleAnswerReason": "Thông báo ghi chính xác thời điểm bắt đầu làm thủ tục lên tàu bay: 'Departure remains unchanged at 10:15 A.M., and boarding will begin promptly at 9:35 A.M.'",
+          "optionExplanations": [
+            "Sai suy luận: 8:15 A.M. là mốc nên có mặt tại sân bay (trước giờ bay 10:15 A.M. hai tiếng), không phải giờ lên máy bay.",
+            "Đúng: Hành khách sẽ bắt đầu lên máy bay đúng lúc 9:35 sáng.",
+            "Sai chi tiết: 10:15 A.M. là giờ cất cánh ('Departure'), muộn hơn giờ lên máy bay 40 phút.",
+            "Sai không có trong bài: Khung giờ 11:00 A.M. hoàn toàn không xuất hiện trong lịch trình."
+          ]
         },
         {
           "id": "mega-rd-08-q3",
@@ -11862,7 +12051,14 @@
             "D"
           ],
           "evidenceText": "Terminal 3 security lines are busier on Thursday mornings",
-          "evidence": "Terminal 3 security lines are busier on Thursday mornings"
+          "evidence": "Terminal 3 security lines are busier on Thursday mornings",
+          "singleAnswerReason": "Lý do khuyến nghị đến sớm 2 giờ được giải thích trực tiếp bằng mệnh đề chỉ nguyên nhân: 'Because Terminal 3 security lines are busier on Thursday mornings, we recommend arriving at the airport at least 2 hours before departure.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Gate 22 là cổng mới được phân bổ chứ không phải đang sửa chữa.",
+            "Đúng: Hàng chờ kiểm tra an ninh tại Nhà ga số 3 vào sáng thứ Năm rất đông đúc nên cần đến sớm ít nhất 2 giờ.",
+            "Sai không có trong bài: Hãng không thông báo quầy làm thủ tục đóng sớm.",
+            "Sai không có trong bài: Thời gian làm tờ khai hải quan không được nhắc đến làm lý do."
+          ]
         },
         {
           "id": "mega-rd-08-q4",
@@ -11882,7 +12078,14 @@
             "D"
           ],
           "evidenceText": "two bags up to 23 kg each",
-          "evidence": "two bags up to 23 kg each"
+          "evidence": "two bags up to 23 kg each",
+          "singleAnswerReason": "Câu cuối cùng ghi rõ tiêu chuẩn hành lý ký gửi của ông Takahashi: 'Your checked baggage allowance (two bags up to 23 kg each) and seat 14A remain the same.'",
+          "optionExplanations": [
+            "Sai chi tiết: Định mức cho phép là hai kiện tối đa 23 kg mỗi kiện, không phải 1 kiện 20 kg.",
+            "Đúng: Ông Takahashi được mang 2 kiện hành lý ký gửi, trọng lượng tối đa mỗi kiện 23 kg.",
+            "Sai chi tiết: Thông số đúng là 2 kiện x 23 kg, không phải 3 kiện x 15 kg.",
+            "Sai chi tiết: Vé đã bao gồm hai kiện hành lý ký gửi, không phải chỉ có hành lý xách tay."
+          ]
         },
         {
           "id": "mega-rd-08-q5",
@@ -11902,7 +12105,14 @@
             "D"
           ],
           "evidenceText": "seat 14A remain the same",
-          "evidence": "seat 14A remain the same"
+          "evidence": "seat 14A remain the same",
+          "singleAnswerReason": "Số ghế được gán cho hành khách nằm ngay ở câu cuối bản tin cập nhật: 'Your checked baggage allowance (two bags up to 23 kg each) and seat 14A remain the same.'",
+          "optionExplanations": [
+            "Đúng: Chỗ ngồi được chỉ định cho ông Kenji Takahashi vẫn giữ nguyên là ghế 14A.",
+            "Sai chi tiết: Số 22 là số cổng mới (Gate 22), không có số ghế 22C trong thông báo.",
+            "Sai chi tiết: Số 3 thuộc về Nhà ga số 3 (Terminal 3), không phải số ghế 3B.",
+            "Sai chi tiết: 10 là giờ bay 10:15 A.M., không phải mã ghế 10A."
+          ]
         }
       ],
       "wordCount": 100,
@@ -12263,7 +12473,14 @@
             "D"
           ],
           "evidenceText": "reached a 98.4 percent on-time delivery rate during the second quarter",
-          "evidence": "reached a 98.4 percent on-time delivery rate during the second quarter"
+          "evidence": "reached a 98.4 percent on-time delivery rate during the second quarter",
+          "singleAnswerReason": "Ngay tiêu đề 'Metro Courier Achieves 98.4% On-Time Delivery Rate' và câu đầu thông cáo đã công bố thành tích quý II: 'reached a 98.4 percent on-time delivery rate during the second quarter'.",
+          "optionExplanations": [
+            "Sai chi tiết: Con số hơn 85,000 là số kiện hàng xử lý mỗi ngày ('over 85,000 packages daily'), không phải khách hàng mới.",
+            "Đúng: Công ty đạt cột mốc tỷ lệ giao hàng đúng hạn 98,4% trong quý hai (tăng từ 94,1% năm trước).",
+            "Sai chi tiết: Bài báo nhắc việc mở 2 trung tâm phân loại ngoại ô ('two suburban sorting hubs'), không phải 4 văn phòng trung tâm.",
+            "Sai không có trong bài: Không có thông tin nào nói công ty giảm giá cước vận chuyển 40%."
+          ]
         },
         {
           "id": "mega-rd-11-q2",
@@ -12283,7 +12500,14 @@
             "D"
           ],
           "evidenceText": "automated route-planning software and the opening of two suburban sorting hubs",
-          "evidence": "automated route-planning software and the opening of two suburban sorting hubs"
+          "evidence": "automated route-planning software and the opening of two suburban sorting hubs",
+          "singleAnswerReason": "Câu thứ hai dẫn lời CEO lý giải nguyên nhân giúp tỷ lệ giao đúng hạn tăng lên: 'Company CEO Elena Vance credited the improvement to automated route-planning software and the opening of two suburban sorting hubs in April.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Thông cáo báo chí không đề cập đến việc tuyển thêm 500 tài xế mới.",
+            "Đúng: Thành tích cải thiện nhờ phần mềm lập tuyến tự động và việc khai trương hai trung tâm phân loại ngoại ô.",
+            "Sai không có trong bài: Không có thông tin tăng phí giao hàng qua đêm.",
+            "Sai không có trong bài: Bài báo không nhắc tới hợp tác với các hãng hàng không."
+          ]
         },
         {
           "id": "mega-rd-11-q3",
@@ -12303,7 +12527,14 @@
             "D"
           ],
           "evidenceText": "opening of two suburban sorting hubs in April",
-          "evidence": "opening of two suburban sorting hubs in April"
+          "evidence": "opening of two suburban sorting hubs in April",
+          "singleAnswerReason": "Mốc thời gian khai trương hai trung tâm phân loại ngoại ô được ghi trực tiếp trong câu thứ hai: 'and the opening of two suburban sorting hubs in April.'",
+          "optionExplanations": [
+            "Sai thời gian: Tháng Giêng không được nhắc trong thông cáo của Metro Courier.",
+            "Đúng: Hai trung tâm phân loại ngoại ô mới đi vào hoạt động trong tháng Tư ('in April').",
+            "Sai thời gian: Bài báo không đề cập mốc tháng Sáu.",
+            "Sai suy luận: Năm ngoái ('a year earlier') là mốc có tỷ lệ 94,1%, còn hai trung tâm mở vào tháng Tư năm nay."
+          ]
         },
         {
           "id": "mega-rd-11-q4",
@@ -12323,7 +12554,14 @@
             "D"
           ],
           "evidenceText": "handles over 85,000 packages daily",
-          "evidence": "handles over 85,000 packages daily"
+          "evidence": "handles over 85,000 packages daily",
+          "singleAnswerReason": "Sản lượng xử lý hàng ngày được nêu rõ ở câu thứ ba: 'Metro Courier now handles over 85,000 packages daily across the Midwest.'",
+          "optionExplanations": [
+            "Đúng: Công ty hiện xử lý hơn 85.000 kiện hàng mỗi ngày trên khắp vùng Trung Tây.",
+            "Sai chi tiết: Số 94,1% là tỷ lệ giao đúng hạn của năm trước, không phải 94.100 kiện hàng.",
+            "Sai chi tiết: Mức 50.000 kiện thấp hơn nhiều so với con số thực tế trên 85.000 kiện/ngày.",
+            "Sai không có trong bài: Không có dữ liệu nào nâng con số lên gần 120.000 kiện."
+          ]
         },
         {
           "id": "mega-rd-11-q5",
@@ -12343,7 +12581,14 @@
             "D"
           ],
           "evidenceText": "introduce real-time SMS delivery alerts",
-          "evidence": "introduce real-time SMS delivery alerts"
+          "evidence": "introduce real-time SMS delivery alerts",
+          "singleAnswerReason": "Câu cuối thông cáo công bố tính năng sắp ra mắt vào tháng tới: 'Next month, the company plans to introduce real-time SMS delivery alerts for residential customers at no extra fee.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Bài viết không đề cập đến giao hàng bằng thiết bị bay không người lái.",
+            "Đúng: Tháng sau Metro Courier sẽ triển khai tính năng tin nhắn SMS báo giao hàng theo thời gian thực miễn phí.",
+            "Sai không có trong bài: Không có kế hoạch lắp tủ nhận hàng cuối tuần được nhắc tới.",
+            "Sai không có trong bài: Tính năng sắp ra mắt là thông báo SMS tự động, không phải chat tổng đài 24 giờ."
+          ]
         }
       ],
       "wordCount": 90,
@@ -12398,7 +12643,14 @@
             "D"
           ],
           "evidenceText": "Free for city residents",
-          "evidence": "Free for city residents"
+          "evidence": "Free for city residents",
+          "singleAnswerReason": "Mục đầu tiên trong danh sách các gói thẻ ghi rõ đối tượng được miễn phí: 'Basic Pass (Free for city residents): Includes access to print journals, public Wi-Fi, and up to 2 hours daily at shared study tables.'",
+          "optionExplanations": [
+            "Sai đối tượng: Thông báo không giới hạn gói miễn phí chỉ dành cho sinh viên đại học.",
+            "Đúng: Gói Basic Pass hoàn toàn miễn phí cho tất cả cư dân của thành phố ('city residents').",
+            "Sai chi tiết: Chủ doanh nghiệp nhỏ không phải đối tượng riêng duy nhất cho gói Basic miễn phí.",
+            "Sai đối tượng: Khách ngoài thành phố không thuộc diện cư dân thành phố được miễn phí gói Basic."
+          ]
         },
         {
           "id": "mega-rd-12-q2",
@@ -12418,7 +12670,14 @@
             "D"
           ],
           "evidenceText": "Pro Pass ($60/year)",
-          "evidence": "Pro Pass ($60/year)"
+          "evidence": "Pro Pass ($60/year)",
+          "singleAnswerReason": "Mức phí thường niên của gói Pro Pass được ghi trực tiếp ngay đầu gạch đầu dòng thứ hai: 'Pro Pass ($60/year): Includes all Basic benefits plus remote access to market research databases...'",
+          "optionExplanations": [
+            "Sai chi tiết: Miễn phí ('Free') áp dụng cho gói Basic Pass, không phải gói Pro Pass.",
+            "Đúng: Chi phí thường niên để đăng ký gói Pro Pass là $60 mỗi năm.",
+            "Sai chi tiết: Số 100 là số trang in đen trắng miễn phí mỗi tháng, không phải giá tiền $100.",
+            "Sai chi tiết: $250/năm là mức giá của gói Corporate Pass cho tối đa 5 nhân viên."
+          ]
         },
         {
           "id": "mega-rd-12-q3",
@@ -12438,7 +12697,14 @@
             "D"
           ],
           "evidenceText": "Corporate Pass... plus four hours per month of private conference room use",
-          "evidence": "Corporate Pass... plus four hours per month of private conference room use"
+          "evidence": "Corporate Pass... plus four hours per month of private conference room use",
+          "singleAnswerReason": "So sánh quyền lợi ba gói: 'public Wi-Fi' có từ Basic; '100 free print pages' và 'market research databases' có ở cả Pro lẫn Corporate; chỉ 'four hours per month of private conference room use' là đặc quyền riêng của Corporate Pass.",
+          "optionExplanations": [
+            "Sai chi tiết: Wi-Fi công cộng có sẵn ngay từ gói Basic và được kế thừa ở cả hai gói cao hơn.",
+            "Sai chi tiết: Quyền lợi in miễn phí 100 trang/tháng đã có ngay ở gói Pro Pass ($60/năm).",
+            "Đúng: 4 giờ sử dụng phòng họp riêng mỗi tháng chỉ được bao gồm trong gói Corporate Pass ($250/năm).",
+            "Sai chi tiết: Truy cập từ xa cơ sở dữ liệu nghiên cứu thị trường đã thuộc quyền lợi của gói Pro Pass."
+          ]
         },
         {
           "id": "mega-rd-12-q4",
@@ -12458,7 +12724,14 @@
             "D"
           ],
           "evidenceText": "for up to 5 employees",
-          "evidence": "for up to 5 employees"
+          "evidence": "for up to 5 employees",
+          "singleAnswerReason": "Gạch đầu dòng thứ ba nêu trực tiếp số người tối đa dùng chung một thẻ doanh nghiệp: 'Corporate Pass ($250/year for up to 5 employees)'.",
+          "optionExplanations": [
+            "Sai chi tiết: Con số 2 trong bài là 2 giờ ngồi bàn học chung mỗi ngày ở gói Basic, không phải số nhân viên.",
+            "Đúng: Một thẻ Corporate Pass cho phép tối đa 5 nhân viên trong công ty cùng sử dụng.",
+            "Sai chi tiết: Giới hạn quy định cho gói Corporate Pass là 5 người, không lên tới 10 nhân viên.",
+            "Sai chi tiết: Gói thẻ giới hạn rõ ràng tối đa 5 nhân viên, không phải không giới hạn số lượng."
+          ]
         },
         {
           "id": "mega-rd-12-q5",
@@ -12478,7 +12751,14 @@
             "D"
           ],
           "evidenceText": "made at least 48 hours in advance",
-          "evidence": "made at least 48 hours in advance"
+          "evidence": "made at least 48 hours in advance",
+          "singleAnswerReason": "Câu cuối của thông báo quy định bắt buộc thời gian đặt trước phòng họp: 'Conference room reservations must be made at least 48 hours in advance.'",
+          "optionExplanations": [
+            "Sai chi tiết: 2 giờ là thời lượng sử dụng bàn học chung mỗi ngày của gói Basic, không phải thời hạn đặt phòng họp.",
+            "Sai thời gian: Quy định yêu cầu đặt trước ít nhất 48 giờ, không phải 24 giờ.",
+            "Đúng: Khách hàng có thẻ Corporate phải đặt giữ phòng họp trước ít nhất 48 giờ.",
+            "Sai thời gian: Thông báo quy định tối thiểu 48 giờ (2 ngày), không bắt buộc đặt trước trọn 1 tuần."
+          ]
         }
       ],
       "wordCount": 105,
@@ -12529,7 +12809,14 @@
             "D"
           ],
           "evidenceText": "moved from 11:30 A.M. to 12:30 P.M., and attendance increased from 40 to 50",
-          "evidence": "moved from 11:30 A.M. to 12:30 P.M., and attendance increased from 40 to 50"
+          "evidence": "moved from 11:30 A.M. to 12:30 P.M., and attendance increased from 40 to 50",
+          "singleAnswerReason": "Trong Document 1, bà Rachel Kim nêu lý do gửi thư điều chỉnh đơn hàng cũ: sự kiện chuyển giờ và số khách tăng từ 40 lên 50 ('adjust our delivery time to 12:00 P.M. and add 10 more chicken wraps').",
+          "optionExplanations": [
+            "Sai chi tiết: Trong Document 1, công ty vẫn tổ chức sự kiện và chỉ dời giờ sang 12:30 P.M., không hề hủy.",
+            "Đúng: Document 1 thể hiện bà Kim yêu cầu tăng suất ăn theo số khách mới (40 lên 50) và đổi giờ giao thành 12:00 P.M.",
+            "Sai không có trong bài: Không có lời phàn nàn nào về chất lượng đồ ăn nguội trong Document 1 hay Document 2.",
+            "Sai không có trong bài: Bà Kim không xin mã giảm giá; việc miễn phí giao ở Document 2 tự áp dụng do đơn vượt $500."
+          ]
         },
         {
           "id": "lr-rd-13-q2",
@@ -12549,7 +12836,14 @@
             "D"
           ],
           "evidenceText": "add 10 more chicken wraps... 40 Chicken Wraps",
-          "evidence": "add 10 more chicken wraps... 40 Chicken Wraps"
+          "evidence": "add 10 more chicken wraps... 40 Chicken Wraps",
+          "singleAnswerReason": "Cần đối chiếu cả hai tài liệu: Document 2 ghi đơn sau điều chỉnh là '40 Chicken Wraps', còn Document 1 yêu cầu 'add 10 more chicken wraps'. Áp dụng phép trừ: 40 - 10 = 30 phần bánh cuộn gà đã đặt ban đầu.",
+          "optionExplanations": [
+            "Sai phép tính: Nếu ban đầu là 20 và cộng thêm 10 theo Document 1 thì tổng mới chỉ là 30, không khớp con số 40 ở Document 2.",
+            "Đúng: Kết hợp Document 2 (40 phần sau sửa) trừ đi 10 phần mới đặt thêm ở Document 1 cho ra 40 - 10 = 30 phần ban đầu.",
+            "Sai suy luận: 40 là số lượng bánh cuộn gà trên hóa đơn đã sửa đổi (Document 2), không phải số lượng trước khi thêm.",
+            "Sai chi tiết: 50 là tổng số người tham dự mới (40 bánh cuộn gà + 10 salad chay), không phải số bánh gà ban đầu."
+          ]
         },
         {
           "id": "lr-rd-13-q3",
@@ -12569,7 +12863,14 @@
             "D"
           ],
           "evidenceText": "Waived for orders over $500",
-          "evidence": "Waived for orders over $500"
+          "evidence": "Waived for orders over $500",
+          "singleAnswerReason": "Document 2 giải thích rõ điều kiện miễn phí vận chuyển ngay tại dòng phí giao hàng: 'Delivery Fee: $0.00 (Waived for orders over $500)', và tổng đơn sau sửa đạt $540.00.",
+          "optionExplanations": [
+            "Sai không có trong bài: Không có thông tin bà Kim là thành viên VIP trên cả Document 1 lẫn Document 2.",
+            "Đúng: Document 2 ghi rõ phí giao hàng được miễn cho đơn trên $500, mà tổng đơn sửa đổi là $440 + $100 = $540.",
+            "Sai chi tiết: Giờ giao hàng là đúng 12:00 P.M. (Document 1 & 2) và đó không phải điều kiện miễn phí giao.",
+            "Sai không có trong bài: Khoảng cách từ nhà hàng đến hội trường không được nhắc làm lý do miễn phí giao."
+          ]
         },
         {
           "id": "lr-rd-13-q4",
@@ -12589,7 +12890,14 @@
             "D"
           ],
           "evidenceText": "10 Vegetarian Salads @ $10.00",
-          "evidence": "10 Vegetarian Salads @ $10.00"
+          "evidence": "10 Vegetarian Salads @ $10.00",
+          "singleAnswerReason": "Document 2 liệt kê trực tiếp đơn giá từng phần salad chay trên hóa đơn #FB-304R: '10 Vegetarian Salads @ $10.00 = $100.00'.",
+          "optionExplanations": [
+            "Đúng: Theo bảng kê hóa đơn ở Document 2, đơn giá mỗi phần salad chay là $10.00 ($100.00 cho 10 phần).",
+            "Sai chi tiết: Theo Document 2, $11.00 là đơn giá của mỗi phần bánh cuộn gà ('Chicken Wraps @ $11.00').",
+            "Sai chi tiết: Con số $12.00 không xuất hiện trong bảng giá của Document 2.",
+            "Sai chi tiết: Hóa đơn Document 2 không có món nào giá $15.00."
+          ]
         },
         {
           "id": "lr-rd-13-q5",
@@ -12609,7 +12917,14 @@
             "D"
           ],
           "evidenceText": "Delivery: May 16, 12:00 P.M.",
-          "evidence": "Delivery: May 16, 12:00 P.M."
+          "evidence": "Delivery: May 16, 12:00 P.M.",
+          "singleAnswerReason": "Thời gian giao đồ ăn được thống nhất giữa yêu cầu trong Document 1 ('adjust our delivery time to 12:00 P.M.') và xác nhận trên hóa đơn Document 2 ('Delivery: May 16, 12:00 P.M.').",
+          "optionExplanations": [
+            "Sai thời gian: Theo Document 1, 11:30 A.M. là giờ tổ chức sự kiện cũ trước khi dời lịch.",
+            "Đúng: Cả email yêu cầu (Document 1) và hóa đơn sửa đổi (Document 2) đều chốt giờ giao hàng là 12:00 P.M.",
+            "Sai chi tiết: Theo Document 1, 12:30 P.M. là giờ bắt đầu cuộc họp mới, muộn hơn giờ giao thức ăn 30 phút.",
+            "Sai không có trong bài: Cả hai tài liệu đều không nhắc đến mốc thời gian 1:00 P.M."
+          ]
         }
       ],
       "wordCount": 109,
@@ -12660,7 +12975,14 @@
             "D"
           ],
           "evidenceText": "Paper feeds crookedly from Tray 2 and error code E-14 appears",
-          "evidence": "Paper feeds crookedly from Tray 2 and error code E-14 appears"
+          "evidence": "Paper feeds crookedly from Tray 2 and error code E-14 appears",
+          "singleAnswerReason": "Document 1 mô tả trực tiếp sự cố ông Kevin Park gửi lên hệ thống: 'Paper feeds crookedly from Tray 2 and error code E-14 appears.'",
+          "optionExplanations": [
+            "Sai chi tiết: Tài liệu Document 1 không báo máy in ra giấy trắng mà báo giấy nạp bị lệch.",
+            "Sai chi tiết: Sự cố theo Document 1 xảy ra ở khay số 2 ('Tray 2') với lỗi kéo giấy lệch, không phải kẹt ở Tray 1.",
+            "Đúng: Document 1 ghi nhận đúng hai hiện tượng là giấy nạp bị lệch từ Tray 2 và màn hình báo mã lỗi E-14.",
+            "Sai không có trong bài: Không tài liệu nào đề cập đến tốc độ in qua Wi-Fi chậm."
+          ]
         },
         {
           "id": "lr-rd-14-q2",
@@ -12680,7 +13002,14 @@
             "D"
           ],
           "evidenceText": "Error E-14 indicates a worn pickup roller in Tray 2",
-          "evidence": "Error E-14 indicates a worn pickup roller in Tray 2"
+          "evidence": "Error E-14 indicates a worn pickup roller in Tray 2",
+          "singleAnswerReason": "Document 2 giải thích nguyên nhân kỹ thuật đằng sau mã lỗi mà khách hàng báo ở Document 1: 'Error E-14 indicates a worn pickup roller in Tray 2.'",
+          "optionExplanations": [
+            "Sai chi tiết: Document 2 không nhắc tới việc hết hộp mực ('toner').",
+            "Đúng: Phản hồi hỗ trợ ở Document 2 cho biết mã lỗi E-14 cảnh báo con lăn kéo giấy ở Khay 2 đã bị mòn.",
+            "Sai không có trong bài: Bộ sấy quá nhiệt không phải nguyên nhân gây lỗi E-14 trong Document 2.",
+            "Sai không có trong bài: Không có đề cập nào về dây nguồn bị lỏng trong Document 2."
+          ]
         },
         {
           "id": "lr-rd-14-q3",
@@ -12700,7 +13029,14 @@
             "D"
           ],
           "evidenceText": "covered at no charge... shipped a free replacement roller kit",
-          "evidence": "covered at no charge... shipped a free replacement roller kit"
+          "evidence": "covered at no charge... shipped a free replacement roller kit",
+          "singleAnswerReason": "Document 2 khẳng định thời hạn bảo hành còn hiệu lực (tính từ ngày mua ở Document 1) nên bộ phận thay thế miễn phí: 'Since your unit is within the two-year warranty, roller replacement is covered at no charge.' và 'free replacement roller kit'.",
+          "optionExplanations": [
+            "Đúng: Document 2 xác nhận miễn phí hoàn toàn ('at no charge' / 'free'), tức là $0 vì máy vẫn trong bảo hành 2 năm.",
+            "Sai chi tiết: Số 14 lấy từ mã lỗi E-14 ở Document 1 & 2, không phải phí $14.",
+            "Sai không có trong bài: Cả hai tài liệu đều không ghi khoản phí $25 nào.",
+            "Sai không có trong bài: Không có mức phí $50 nào cho bộ con lăn thay thế."
+          ]
         },
         {
           "id": "lr-rd-14-q4",
@@ -12720,7 +13056,14 @@
             "D"
           ],
           "evidenceText": "arrive in 2 business days",
-          "evidence": "arrive in 2 business days"
+          "evidence": "arrive in 2 business days",
+          "singleAnswerReason": "Câu cuối của Document 2 nêu rõ thời gian vận chuyển qua dịch vụ Express Post: 'which will arrive in 2 business days with a step-by-step installation guide.'",
+          "optionExplanations": [
+            "Sai thời gian: Document 2 thông báo bộ kit được gửi đi ngay hôm nay nhưng mất 2 ngày làm việc mới tới, không giao trong ngày.",
+            "Đúng: Document 2 ghi chính xác kiện hàng sẽ đến tay khách hàng trong vòng 2 ngày làm việc.",
+            "Sai thời gian: Thời gian giao hàng cam kết ở Document 2 là 2 ngày làm việc, không phải 5 ngày.",
+            "Sai thời gian: Giao chuyển phát nhanh chỉ mất 2 ngày làm việc, nhanh hơn mức 1 tuần."
+          ]
         },
         {
           "id": "lr-rd-14-q5",
@@ -12740,7 +13083,14 @@
             "D"
           ],
           "evidenceText": "with a step-by-step installation guide",
-          "evidence": "with a step-by-step installation guide"
+          "evidence": "with a step-by-step installation guide",
+          "singleAnswerReason": "Cuối Document 2 cho biết rõ vật phẩm đi kèm theo bộ con lăn thay thế: 'which will arrive in 2 business days with a step-by-step installation guide.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Document 2 chỉ gửi bộ con lăn thay thế miễn phí, không kèm hộp mực tặng thêm.",
+            "Đúng: Document 2 nêu rõ gói hàng có kèm tài liệu hướng dẫn lắp đặt chi tiết từng bước.",
+            "Sai không có trong bài: Không có cáp USB nào được gửi kèm theo kiện hàng ở Document 2.",
+            "Sai không có trong bài: Khách tự lắp con lăn mới theo hướng dẫn chứ không thấy nhắc kèm nhãn gửi trả máy."
+          ]
         }
       ],
       "wordCount": 101,
@@ -14147,7 +14497,14 @@
             "D"
           ],
           "evidenceText": "at $1,450/month (a $50 increase)",
-          "evidence": "at $1,450/month (a $50 increase)"
+          "evidence": "at $1,450/month (a $50 increase)",
+          "singleAnswerReason": "Document 1 nêu mức giá gia hạn 12 tháng kèm mức chênh lệch so với hợp đồng cũ: 'renew for another 12 months at $1,450/month (a $50 increase)'. Thực hiện phép tính ngược $1,450 - $50 = $1,400/tháng đang trả.",
+          "optionExplanations": [
+            "Sai phép tính: Lấy $1,450 trừ mức tăng $50 được $1,400, không phải $1,350.",
+            "Đúng: Theo Document 1, giá mới $1,450/tháng đã tăng $50, suy ra tiền thuê hiện tại là $1,450 - $50 = $1,400/tháng.",
+            "Sai chi tiết: $1,450 là mức giá thuê mới khi gia hạn 12 tháng ở Document 1, không phải giá hiện tại.",
+            "Sai chi tiết: Theo Document 1, $1,600/tháng là giá nếu chuyển sang hình thức gia hạn theo từng tháng."
+          ]
         },
         {
           "id": "lr-rd-24-q2",
@@ -14167,7 +14524,14 @@
             "D"
           ],
           "evidenceText": "renew my lease for Unit 408 for another 12 months",
-          "evidence": "renew my lease for Unit 408 for another 12 months"
+          "evidence": "renew my lease for Unit 408 for another 12 months",
+          "singleAnswerReason": "Trong Document 2, người thuê nhà phản hồi trực tiếp lựa chọn của mình dựa trên các phương án từ Document 1: 'I would like to renew my lease for Unit 408 for another 12 months starting October 1.'",
+          "optionExplanations": [
+            "Sai suy luận: Ngày 30/9 ở Document 1 là ngày hết hạn hợp đồng cũ, nhưng ở Document 2 người thuê chọn ở lại gia hạn tiếp.",
+            "Đúng: Trong Document 2, người thuê xác nhận gia hạn hợp đồng thêm 12 tháng bắt đầu từ 1/10.",
+            "Sai chi tiết: Gói thuê từng tháng ($1,600 trong Document 1) không được người thuê lựa chọn trong Document 2.",
+            "Sai không có trong bài: Document 1 chỉ chào phương án 12 tháng hoặc theo từng tháng, không có gói 6 tháng."
+          ]
         },
         {
           "id": "lr-rd-24-q3",
@@ -14187,7 +14551,14 @@
             "D"
           ],
           "evidenceText": "return the enclosed form by August 25",
-          "evidence": "return the enclosed form by August 25"
+          "evidence": "return the enclosed form by August 25",
+          "singleAnswerReason": "Hạn chót nộp lại đơn gia hạn được ban quản lý quy định trong Document 1: 'please sign and return the enclosed form by August 25.'",
+          "optionExplanations": [
+            "Sai suy luận: Ngày 22/8 ở Document 2 là ngày dự kiến của người thuê, sớm hơn 3 ngày so với hạn chót quy định trong Document 1.",
+            "Đúng: Document 1 yêu cầu ký và gửi lại mẫu gia hạn muộn nhất vào ngày 25 tháng 8.",
+            "Sai chi tiết: September 30 là ngày hết hạn hợp đồng thuê hiện tại (Document 1), không phải hạn nộp đơn.",
+            "Sai chi tiết: October 1 là ngày bắt đầu kỳ hợp đồng mới ở Document 2."
+          ]
         },
         {
           "id": "lr-rd-24-q4",
@@ -14207,7 +14578,14 @@
             "D"
           ],
           "evidenceText": "my kitchen faucet has been dripping for a week",
-          "evidence": "my kitchen faucet has been dripping for a week"
+          "evidence": "my kitchen faucet has been dripping for a week",
+          "singleAnswerReason": "Trong Document 2, người thuê báo cáo sự cố kỹ thuật cần đội bảo trì xử lý: 'However, my kitchen faucet has been dripping for a week. Could maintenance repair it...'",
+          "optionExplanations": [
+            "Sai không có trong bài: Người thuê ở Document 2 không hề báo hỏng thiết bị sưởi.",
+            "Đúng: Document 2 nêu rõ vòi nước nhà bếp của căn 408 đã bị rò rỉ nhỏ giọt suốt một tuần qua.",
+            "Sai không có trong bài: Không có phản ánh nào về cửa trước bị kẹt trong Document 2.",
+            "Sai chi tiết: Sự cố trong Document 2 là vòi nước rỉ giọt ('faucet has been dripping'), không phải bồn rửa bị tắc nghẽn."
+          ]
         },
         {
           "id": "lr-rd-24-q5",
@@ -14227,7 +14605,14 @@
             "D"
           ],
           "evidenceText": "drop off the signed renewal form on August 22",
-          "evidence": "drop off the signed renewal form on August 22"
+          "evidence": "drop off the signed renewal form on August 22",
+          "singleAnswerReason": "Trong câu cuối của Document 2, người thuê cho biết lịch nộp đơn thực tế của mình (trước hạn 25/8 ở Document 1): 'before I drop off the signed renewal form on August 22?'",
+          "optionExplanations": [
+            "Đúng: Người thuê dự kiến nộp lại mẫu gia hạn đã ký vào ngày 22 tháng 8 trong Document 2.",
+            "Sai chi tiết: 25/8 là hạn cuối do ban quản lý đặt ở Document 1, còn người thuê định nộp sớm vào 22/8.",
+            "Sai không có trong bài: Mốc September 1 hoàn toàn không xuất hiện ở Document 1 hay Document 2.",
+            "Sai chi tiết: 1/10 là ngày bắt đầu chu kỳ hợp đồng 12 tháng mới (Document 2)."
+          ]
         }
       ],
       "wordCount": 97,
@@ -14908,7 +15293,14 @@
             "D"
           ],
           "evidenceText": "Oct 8–10 (2 nights)",
-          "evidence": "Oct 8–10 (2 nights)"
+          "evidence": "Oct 8–10 (2 nights)",
+          "singleAnswerReason": "Document 1 ghi rõ thời gian lưu trú của đoàn công tác: 'Dates: Oct 8–10 (2 nights)'.",
+          "optionExplanations": [
+            "Sai thời gian: Khoảng Oct 8–10 kéo dài hai đêm theo ghi chú trực tiếp trong Document 1.",
+            "Đúng: Document 1 ghi cụ thể thời gian đặt phòng là từ ngày 8 đến 10 tháng 10, tức 2 đêm.",
+            "Sai phép tính: Từ mùng 8 nhận phòng đến mùng 10 trả phòng là 2 đêm (Oct 8–10 (2 nights)), không phải 3 đêm.",
+            "Sai thời gian: Con số 4 đêm không khớp với lịch trình 8–10/10 trong Document 1."
+          ]
         },
         {
           "id": "lr-rd-29-q2",
@@ -14928,7 +15320,14 @@
             "D"
           ],
           "evidenceText": "reduce our Standard Queen Rooms from 15 to 13",
-          "evidence": "reduce our Standard Queen Rooms from 15 to 13"
+          "evidence": "reduce our Standard Queen Rooms from 15 to 13",
+          "singleAnswerReason": "Cần đối chiếu hai tài liệu: Document 1 ban đầu đặt '15 Standard Queen Rooms', nhưng đến ngày 3/10 Document 2 yêu cầu 'Two of our engineers can no longer travel, so please reduce our Standard Queen Rooms from 15 to 13.'",
+          "optionExplanations": [
+            "Sai phép tính: Số phòng giảm đi 2 (15 - 2 = 13), không giảm xuống còn 12 phòng.",
+            "Đúng: Document 2 điều chỉnh giảm số phòng Standard Queen từ mức 15 ở Document 1 xuống còn đúng 13 phòng.",
+            "Sai chi tiết: 15 là số phòng đặt ban đầu trong Document 1 trước khi có email sửa đổi ngày 3/10 ở Document 2.",
+            "Sai chi tiết: 18 là tổng số phòng ban đầu gồm 15 phòng Standard + 3 Suite ở Document 1, không phải số phòng hiện tại."
+          ]
         },
         {
           "id": "lr-rd-29-q3",
@@ -14948,7 +15347,14 @@
             "D"
           ],
           "evidenceText": "Free cancellation until Oct 1.",
-          "evidence": "Free cancellation until Oct 1."
+          "evidence": "Free cancellation until Oct 1.",
+          "singleAnswerReason": "Thời hạn hủy phòng miễn phí được quy định ngay dòng cuối của xác nhận đặt phòng ở Document 1: 'Free cancellation until Oct 1.'",
+          "optionExplanations": [
+            "Đúng: Document 1 nêu rõ chính sách hủy miễn phí có hiệu lực tới hết ngày 1 tháng 10.",
+            "Sai chi tiết: Oct 3 là ngày gửi email yêu cầu thay đổi số lượng phòng ở Document 2 (đã qua hạn hủy miễn phí 1/10).",
+            "Sai chi tiết: Oct 8 là ngày nhận phòng theo Document 1, không phải hạn hủy miễn phí.",
+            "Sai chi tiết: Oct 10 là ngày trả phòng theo cả Document 1 và Document 2."
+          ]
         },
         {
           "id": "lr-rd-29-q4",
@@ -14968,7 +15374,14 @@
             "D"
           ],
           "evidenceText": "late checkout at 3:00 P.M. on Oct 10",
-          "evidence": "late checkout at 3:00 P.M. on Oct 10"
+          "evidence": "late checkout at 3:00 P.M. on Oct 10",
+          "singleAnswerReason": "Document 2 nêu yêu cầu đặc biệt dành cho phòng Executive Suite của Phó Chủ tịch (đã đặt 3 phòng ở Document 1): 'Also, our VP requested a late checkout at 3:00 P.M. on Oct 10 for one Executive Suite.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Không có yêu cầu kê thêm giường phụ nào trong Document 2.",
+            "Sai không có trong bài: Document 2 không đề cập dịch vụ đón sân bay.",
+            "Đúng: Document 2 đề nghị cho phép trả phòng muộn lúc 3:00 P.M. ngày 10/10 cho một căn Executive Suite.",
+            "Sai không có trong bài: Không tài liệu nào yêu cầu đổi sang phòng hướng biển."
+          ]
         },
         {
           "id": "lr-rd-29-q5",
@@ -14988,7 +15401,14 @@
             "D"
           ],
           "evidenceText": "Includes complimentary Wi-Fi and breakfast.",
-          "evidence": "Includes complimentary Wi-Fi and breakfast."
+          "evidence": "Includes complimentary Wi-Fi and breakfast.",
+          "singleAnswerReason": "Document 1 liệt kê trực tiếp các tiện ích đi kèm miễn phí cho đặt phòng của đoàn: 'Includes complimentary Wi-Fi and breakfast.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Document 1 không nhắc tới bãi đỗ xe hay bữa tối miễn phí.",
+            "Đúng: Cả nhóm đặt phòng đều được miễn phí Wi-Fi và bữa sáng theo Document 1.",
+            "Sai không có trong bài: Tiện ích spa và phòng tập gym không xuất hiện trong Document 1 hay Document 2.",
+            "Sai không có trong bài: Dịch vụ giặt là và xe đưa đón không được nêu trong thư xác nhận."
+          ]
         }
       ],
       "wordCount": 87,
@@ -15836,7 +16256,14 @@
             "D"
           ],
           "evidenceText": "Due to overwhelming registration",
-          "evidence": "Due to overwhelming registration"
+          "evidence": "Due to overwhelming registration",
+          "singleAnswerReason": "Document 2 nêu rõ lý do phải chuyển địa điểm buổi hội thảo lúc 10:15 A.M.: 'Due to overwhelming registration for \"B2B Negotiation Tactics\" at 10:15 A.M., we have relocated that session... to seat everyone comfortably.'",
+          "optionExplanations": [
+            "Sai không có trong bài: Document 2 không nhắc tới sự cố hỏng máy chiếu nào.",
+            "Đúng: Trong Document 2, lượng đăng ký quá đông ('overwhelming registration') buộc ban tổ chức đổi sang phòng lớn hơn để đủ chỗ ngồi.",
+            "Sai không có trong bài: Không có chi tiết nào nói diễn giả đến muộn.",
+            "Sai không có trong bài: Lý do là sức chứa chỗ ngồi do quá tải người đăng ký, không phải nhiệt độ phòng 201."
+          ]
         },
         {
           "id": "lr-rd-35-q2",
@@ -15856,7 +16283,14 @@
             "D"
           ],
           "evidenceText": "relocated that session from Room 201 to the Grand Hall",
-          "evidence": "relocated that session from Room 201 to the Grand Hall"
+          "evidence": "relocated that session from Room 201 to the Grand Hall",
+          "singleAnswerReason": "Kết hợp hai tài liệu: Document 1 xếp phiên 10:15 A.M. là 'B2B Negotiation Tactics', và Document 2 thông báo địa điểm mới của phiên này: 'we have relocated that session from Room 201 to the Grand Hall'.",
+          "optionExplanations": [
+            "Sai chi tiết: Room 201 là phòng cũ trong Document 1 trước khi bị chuyển đi ở Document 2.",
+            "Sai chi tiết: Theo Document 1 và quy tắc giữ nguyên ở Document 2, Room 205 là nơi diễn ra phiên CRM Automation Demo lúc 11:30 A.M.",
+            "Đúng: Document 2 xác nhận phiên 10:15 A.M. được dời từ Room 201 sang hội trường lớn Grand Hall.",
+            "Sai không có trong bài: Tên phòng Room 101 không xuất hiện trong cả hai tài liệu."
+          ]
         },
         {
           "id": "lr-rd-35-q3",
@@ -15876,7 +16310,14 @@
             "D"
           ],
           "evidenceText": "CRM Automation Demo (Room 205)... remain in their originally listed rooms",
-          "evidence": "CRM Automation Demo (Room 205)... remain in their originally listed rooms"
+          "evidence": "CRM Automation Demo (Room 205)... remain in their originally listed rooms",
+          "singleAnswerReason": "Cần đối chiếu cả hai tài liệu: Document 1 liệt kê '11:30 A.M. – CRM Automation Demo (Room 205)', còn Document 2 xác nhận 'All other morning sessions remain in their originally listed rooms.' Do đó phòng vẫn là Room 205.",
+          "optionExplanations": [
+            "Sai chi tiết: Chỉ phiên 10:15 A.M. chuyển sang Grand Hall theo Document 2; các phiên khác giữ nguyên phòng cũ ở Document 1.",
+            "Sai chi tiết: Room 201 là phòng cũ của phiên 10:15 A.M., không phải phòng của phiên CRM lúc 11:30 A.M.",
+            "Đúng: Kết hợp lịch ở Document 1 (Room 205) và xác nhận giữ nguyên phòng ở Document 2 khẳng định phiên này vẫn học tại Room 205.",
+            "Sai không có trong bài: Cả Document 1 lẫn Document 2 đều không xếp phiên thảo luận nào tại Main Lobby."
+          ]
         },
         {
           "id": "lr-rd-35-q4",
@@ -15896,7 +16337,14 @@
             "D"
           ],
           "evidenceText": "9:00 A.M. – Opening Keynote",
-          "evidence": "9:00 A.M. – Opening Keynote"
+          "evidence": "9:00 A.M. – Opening Keynote",
+          "singleAnswerReason": "Lịch trình buổi sáng trong Document 1 ghi trực tiếp giờ khai mạc: '9:00 A.M. – Opening Keynote (Grand Hall)'.",
+          "optionExplanations": [
+            "Sai thời gian: Giờ 8:30 A.M. không có trong lịch trình của Document 1.",
+            "Đúng: Theo Document 1, bài phát biểu khai mạc Opening Keynote bắt đầu lúc 9:00 A.M.",
+            "Sai chi tiết: 10:15 A.M. là giờ của phiên B2B Negotiation Tactics ở Document 1 & 2.",
+            "Sai chi tiết: 11:30 A.M. là giờ của phiên CRM Automation Demo trong Document 1."
+          ]
         },
         {
           "id": "lr-rd-35-q5",
@@ -15916,7 +16364,14 @@
             "D"
           ],
           "evidenceText": "from Room 201 to the Grand Hall",
-          "evidence": "from Room 201 to the Grand Hall"
+          "evidence": "from Room 201 to the Grand Hall",
+          "singleAnswerReason": "Document 1 ghi phòng được phân bổ ban đầu của phiên này là 'Room 201', khớp hoàn toàn với thông tin trong Document 2: 'relocated that session from Room 201 to the Grand Hall'.",
+          "optionExplanations": [
+            "Sai chi tiết: Grand Hall là nơi phiên này chuyển đến theo Document 2 (và là phòng của Opening Keynote lúc 9:00 A.M.), không phải phòng ban đầu của B2B.",
+            "Đúng: Cả Document 1 lẫn Document 2 đều cho thấy phiên B2B Negotiation Tactics ban đầu được xếp tại Room 201.",
+            "Sai chi tiết: Theo Document 1, Room 205 được xếp cho phiên CRM Automation Demo.",
+            "Sai không có trong bài: Room 300 không tồn tại trong thông tin sự kiện."
+          ]
         }
       ],
       "wordCount": 80,
@@ -18304,7 +18759,14 @@
             "Four"
           ],
           "answerIndex": 0,
-          "explanation": "'briefly interrupted twice during this window'."
+          "explanation": "'briefly interrupted twice during this window'.",
+          "singleAnswerReason": "Document 1 thông báo trực tiếp số lần cắt điện ngắn để thử máy phát dự phòng vào Chủ Nhật: 'Power to floors 1–12 will be briefly interrupted twice during this window (around 6:30 a.m. and 8:15 a.m., for 10 minutes each).'",
+          "optionExplanations": [
+            "Đúng: Từ khóa 'twice' cùng hai mốc giờ 6:30 a.m. và 8:15 a.m. trong Document 1 xác nhận có đúng hai lần mất điện ngắn.",
+            "Sai chi tiết: Document 1 ghi rõ thử nghiệm ngắt điện hai lần ('twice'), không phải chỉ một lần.",
+            "Sai chi tiết: Khung giờ thử nghiệm kéo dài 3 tiếng (6:00–9:00 a.m.) nhưng chỉ ngắt điện hai đợt, không phải ba lần.",
+            "Sai chi tiết: Không có dữ liệu nào nêu 4 lần cắt điện trong thông báo tòa nhà."
+          ]
         },
         {
           "prompt": "How long will each power outage last?",
@@ -18315,7 +18777,14 @@
             "1 hour"
           ],
           "answerIndex": 0,
-          "explanation": "'for 10 minutes each.'"
+          "explanation": "'for 10 minutes each.'",
+          "singleAnswerReason": "Cả hai tài liệu đều đề cập đến thời lượng mỗi lần mất điện: Document 1 ghi 'for 10 minutes each' và Document 2 nhắc lại 'cannot lose power even for 10 minutes.'",
+          "optionExplanations": [
+            "Đúng: Cả Document 1 và Document 2 đều xác nhận mỗi đợt mất điện dự kiến kéo dài 10 phút.",
+            "Sai thời gian: Không có đợt cúp điện nào kéo dài tới 30 phút trong Document 1.",
+            "Sai chi tiết: 3 tiếng (6:00 a.m. đến 9:00 a.m.) là toàn bộ khung thời gian kiểm tra của kỹ sư ở Document 1, không phải độ dài một lần mất điện.",
+            "Sai thời gian: Tài liệu không nêu thời lượng 1 tiếng cho mỗi lần gián đoạn."
+          ]
         },
         {
           "prompt": "Why is Leo Vance emailing Building Management?",
@@ -18326,7 +18795,14 @@
             "To cancel Suite 904's lease"
           ],
           "answerIndex": 0,
-          "explanation": "Tủ lạnh mẫu phẩm không thể mất điện nên xin nối đường ắc quy phụ."
+          "explanation": "Tủ lạnh mẫu phẩm không thể mất điện nên xin nối đường ắc quy phụ.",
+          "singleAnswerReason": "Trong Document 2, Leo Vance ở phòng Suite 904 (nằm trên tầng 9 thuộc vùng ảnh hưởng floors 1–12 ở Document 1) viết thư đề nghị: 'Could building engineers connect Suite 904 to the auxiliary battery line before Sunday 6:00 a.m.?' vì tủ lạnh mẫu phẩm không thể mất điện.",
+          "optionExplanations": [
+            "Đúng: Kết hợp Document 1 (tầng 1–12 mất điện từ 6:00 a.m.) và Document 2, ông Vance xin đấu nối nguồn ắc quy phụ cho tủ bảo quản mẫu ở Suite 904.",
+            "Sai chi tiết: Trong Document 2, ông Vance không xin dời lịch thử nghiệm sang thứ Hai mà xin nguồn điện dự phòng riêng.",
+            "Sai chi tiết: Thang máy chạy đèn khẩn cấp được nhắc trong Document 1, ông Vance không hề yêu cầu sửa thang máy.",
+            "Sai không có trong bài: Không có đề cập nào tới việc hủy hợp đồng thuê văn phòng Suite 904."
+          ]
         },
         {
           "prompt": "What are tenants asked to do on Saturday evening?",
@@ -18337,7 +18813,14 @@
             "Empty refrigerators"
           ],
           "answerIndex": 0,
-          "explanation": "'Please shut down desktop PCs and servers Saturday evening.'"
+          "explanation": "'Please shut down desktop PCs and servers Saturday evening.'",
+          "singleAnswerReason": "Document 1 đưa ra chỉ dẫn trực tiếp cho các đơn vị thuê trước buổi kiểm tra điện sáng Chủ Nhật: 'Please shut down desktop PCs and servers Saturday evening.'",
+          "optionExplanations": [
+            "Đúng: Thông báo tòa nhà ở Document 1 yêu cầu người thuê tắt máy tính bàn và máy chủ vào tối thứ Bảy.",
+            "Sai chi tiết: Document 1 chỉ nói thang máy dùng đèn khẩn cấp khi thử nghiệm, không yêu cầu để tất cả đèn bật sáng.",
+            "Sai không có trong bài: Cả Document 1 lẫn Document 2 đều không nhắc tới việc dời xe khỏi gara.",
+            "Sai chi tiết: Phòng khám ở Document 2 cần giữ tủ lạnh hoạt động để bảo quản mẫu, không hề có yêu cầu làm trống tủ lạnh."
+          ]
         },
         {
           "prompt": "By when does Mr. Vance ask for confirmation?",
@@ -18348,7 +18831,14 @@
             "Thursday afternoon"
           ],
           "answerIndex": 0,
-          "explanation": "'Please confirm by Friday noon.'"
+          "explanation": "'Please confirm by Friday noon.'",
+          "singleAnswerReason": "Câu cuối của Document 2 nêu rõ hạn chót mà Leo Vance mong nhận được xác nhận từ ban quản lý: 'Please confirm by Friday noon.'",
+          "optionExplanations": [
+            "Đúng: Ông Vance đề nghị ban quản lý tòa nhà xác nhận trước 12 giờ trưa thứ Sáu trong Document 2.",
+            "Sai chi tiết: Tối thứ Bảy là thời điểm tắt máy tính bàn/máy chủ theo Document 1, không phải hạn xác nhận của phòng khám.",
+            "Sai chi tiết: Sunday 6:00 a.m. là lúc kỹ sư bắt đầu thử máy phát điện ở Document 1 và là hạn chót phải đấu nối xong đường ắc quy.",
+            "Sai không có trong bài: Mốc chiều thứ Năm không xuất hiện trong cả hai tài liệu."
+          ]
         }
       ],
       "wordCount": 125,
@@ -18759,7 +19249,14 @@
             "$240"
           ],
           "answerIndex": 0,
-          "explanation": "4 người thuộc nhóm 3+ -> $240 x 4 = $960."
+          "explanation": "4 người thuộc nhóm 3+ -> $240 x 4 = $960.",
+          "singleAnswerReason": "Cần tổng hợp cả hai tài liệu: Document 2 đăng ký 4 trưởng nhóm của NordicTech ('Ben Ortiz, Mei Chen, Raj Patel, and Laura Novak') nên đủ điều kiện 'Group Rate: $240 per person for 3+ colleagues' ở Document 1. Tổng chi phí: 4 × $240 = $960.",
+          "optionExplanations": [
+            "Đúng: Nhóm 4 người ở Document 2 thuộc diện giảm giá nhóm từ 3 người trở lên của Document 1 ($240/người), nên tổng tiền là 4 × $240 = $960.",
+            "Sai phép tính: $1,120 tính theo đơn giá lẻ 4 × $280 mà chưa áp dụng giá nhóm $240 cho từ 3 đồng nghiệp trở lên ở Document 1.",
+            "Sai phép tính: $720 chỉ bằng 3 × $240, thiếu mất người thứ tư trong danh sách bốn người ở Document 2.",
+            "Sai chi tiết: $240 chỉ là mức học phí ưu đãi tính trên một người theo Document 1, không phải tổng hóa đơn cho cả 4 người."
+          ]
         },
         {
           "prompt": "Where will the workshop take place?",
@@ -18770,7 +19267,14 @@
             "Grand Harbor Hotel"
           ],
           "answerIndex": 0,
-          "explanation": "'Venue: Downtown Learning Center, Room 401'."
+          "explanation": "'Venue: Downtown Learning Center, Room 401'.",
+          "singleAnswerReason": "Địa điểm tổ chức khóa huấn luyện được ghi trực tiếp trên tờ rơi ở Document 1: 'Venue: Downtown Learning Center, Room 401'.",
+          "optionExplanations": [
+            "Đúng: Document 1 nêu chính xác khóa học diễn ra tại Downtown Learning Center, Room 401.",
+            "Sai đối tượng: NordicTech ở Document 2 là công ty cử nhân viên đi học (người gửi email), không phải nơi tổ chức lớp.",
+            "Sai không có trong bài: Cả Document 1 lẫn Document 2 không nhắc tới hình thức học trực tuyến qua Zoom.",
+            "Sai không có trong bài: Tên khách sạn Grand Harbor Hotel không xuất hiện trong tài liệu này."
+          ]
         },
         {
           "prompt": "What is included in the workshop fee?",
@@ -18781,7 +19285,14 @@
             "Laptops"
           ],
           "answerIndex": 0,
-          "explanation": "'includes lunch & workbook'."
+          "explanation": "'includes lunch & workbook'.",
+          "singleAnswerReason": "Document 1 ghi rõ các quyền lợi đã bao gồm trong học phí khóa tập huấn: 'Fee: $280 per person (includes lunch & workbook).'",
+          "optionExplanations": [
+            "Đúng: Tài liệu Document 1 xác nhận học phí đã bao gồm bữa trưa và sách bài tập ('lunch & workbook').",
+            "Sai không có trong bài: Học phí ở Document 1 không bao gồm chi phí phòng ở khách sạn.",
+            "Sai không có trong bài: Không có thông tin về xe đưa đón sân bay trong Document 1 hoặc Document 2.",
+            "Sai không có trong bài: Trung tâm chỉ phát sách bài tập chứ không cấp máy tính xách tay."
+          ]
         },
         {
           "prompt": "What special request does Hannah Kim make?",
@@ -18792,7 +19303,14 @@
             "An evening session"
           ],
           "answerIndex": 0,
-          "explanation": "'Ben Ortiz has a nut allergy for the catered lunches.'"
+          "explanation": "'Ben Ortiz has a nut allergy for the catered lunches.'",
+          "singleAnswerReason": "Cuối Document 2, bà Hannah Kim gửi lưu ý đặc biệt về khẩu phần ăn trưa (được bao gồm ở Document 1) cho một thành viên: 'and note that Ben Ortiz has a nut allergy for the catered lunches.'",
+          "optionExplanations": [
+            "Đúng: Document 2 ghi nhận Ben Ortiz bị dị ứng các loại hạt nên cần chuẩn bị suất ăn trưa không chứa hạt cho anh ấy.",
+            "Sai chi tiết: Document 2 chỉ nêu dị ứng hạt của riêng Ben Ortiz, không yêu cầu thực đơn chay cho cả bốn người.",
+            "Sai chi tiết: Document 2 yêu cầu xuất một hóa đơn gộp duy nhất ('one consolidated invoice'), trái ngược với hóa đơn tách riêng.",
+            "Sai chi tiết: Lịch học diễn ra ban ngày (9:00 a.m.–4:30 p.m. ở Document 1) và không có yêu cầu mở ca tối nào."
+          ]
         },
         {
           "prompt": "How many hours does each workshop day run?",
@@ -18803,7 +19321,14 @@
             "5 hours"
           ],
           "answerIndex": 0,
-          "explanation": "Từ 9:00 a.m. đến 4:30 p.m. là 7,5 giờ."
+          "explanation": "Từ 9:00 a.m. đến 4:30 p.m. là 7,5 giờ.",
+          "singleAnswerReason": "Document 1 ghi khung giờ học mỗi ngày trong đợt tập huấn 2 ngày: '9:00 a.m.–4:30 p.m.'. Quy đổi hệ 24 giờ để tính: 16,5 - 9,0 = 7,5 giờ mỗi ngày.",
+          "optionExplanations": [
+            "Đúng: Từ 9:00 sáng đến 4:30 chiều (16:30) theo Document 1 kéo dài chính xác 16,5 - 9 = 7,5 giờ mỗi ngày.",
+            "Sai phép tính: Khoảng thời gian từ 9:00 a.m. đến 4:30 p.m. dài hơn 6 giờ (6 giờ chỉ đến 3:00 p.m.).",
+            "Sai phép tính: 8,5 giờ sẽ kéo dài tới 5:30 p.m., vượt 1 tiếng so với giờ kết thúc 4:30 p.m. ở Document 1.",
+            "Sai phép tính: 5 giờ từ 9:00 a.m. chỉ đến 2:00 p.m., sai với lịch 4:30 p.m. ghi trong Document 1."
+          ]
         }
       ],
       "wordCount": 107,
