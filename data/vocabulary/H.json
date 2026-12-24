@@ -6,7 +6,8 @@
       "id": "habit-n",
       "word": "habit",
       "phonetic": {
-        "us": "/ˈhæb.ɪt/"
+        "us": "/ˈhæb.ɪt/",
+        "uk": "/ˈhæb.ɪt/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "spending habit (thói quen chi tiêu)",
+        "form a habit (hình thành thói quen)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thói quen” gắn với ngữ cảnh công việc.",
@@ -44,7 +48,8 @@
       "id": "halt-v",
       "word": "halt",
       "phonetic": {
-        "us": "/hɔːlt/"
+        "us": "/hɔːlt/",
+        "uk": "/hɔːlt/"
       },
       "senses": [
         {
@@ -75,7 +80,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "halt production (tạm ngừng sản xuất)",
+        "bring to a halt (khiến phải dừng hẳn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “dừng lại; tạm ngừng” gắn với ngữ cảnh công việc.",
@@ -88,7 +96,8 @@
       "id": "hamper-v",
       "word": "hamper",
       "phonetic": {
-        "us": "/ˈhæm.pɚ/"
+        "us": "/ˈhæm.pɚ/",
+        "uk": "/ˈhæm.pə/"
       },
       "senses": [
         {
@@ -130,13 +139,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng hinder / obstruct. Cụm hay ra thi: \"hamper operations\"."
     },
     {
       "id": "handbook-n",
       "word": "handbook",
       "phonetic": {
-        "us": "/ˈhænd.bʊk/"
+        "us": "/ˈhænd.bʊk/",
+        "uk": "/ˈhænd.bʊk/"
       },
       "senses": [
         {
@@ -161,7 +172,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "employee handbook (sổ tay nhân viên)",
+        "refer to the handbook (tra cứu sổ tay)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ngữ cảnh công việc.",
@@ -176,14 +190,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈhæn.dəl/"
+        "us": "/ˈhæn.dəl/",
+        "uk": "/ˈhæn.dəl/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "xử lý; tay cầm",
-          "definition_en": "to deal with a situation or control something",
+          "meaning_vi": "xử lý, giải quyết, phụ trách",
+          "definition_en": "to manage, deal with, or take responsibility for a task, client, or situation",
           "synonyms": [
             "manage",
             "deal with"
@@ -195,8 +210,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "xử lý; tay cầm",
-          "definition_en": "to deal with a situation or control something",
+          "meaning_vi": "tay cầm, quai cầm",
+          "definition_en": "the part of an object, tool, or door designed to be held by the hand",
           "synonyms": [
             "manage",
             "deal with"
@@ -238,13 +253,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: handling (n)."
     },
     {
       "id": "handling-n",
       "word": "handling",
       "phonetic": {
-        "us": "/ˈhænd.lɪŋ/"
+        "us": "/ˈhænd.lɪŋ/",
+        "uk": "/ˈhænd.lɪŋ/"
       },
       "senses": [
         {
@@ -283,13 +300,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: handle (v). Cụm hay ra thi: \"special handling\"."
     },
     {
       "id": "handrail-n",
       "word": "handrail",
       "phonetic": {
-        "us": "/ˈhænd.reɪl/"
+        "us": "/ˈhænd.reɪl/",
+        "uk": "/ˈhænd.reɪl/"
       },
       "senses": [
         {
@@ -324,13 +343,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"install a handrail\" hoặc \"handrail inspection\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "handy-adj",
       "word": "handy",
       "phonetic": {
-        "us": "/ˈhæn.di/"
+        "us": "/ˈhæn.di/",
+        "uk": "/ˈhæn.di/"
       },
       "senses": [
         {
@@ -355,7 +376,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "handy reference (tài liệu tra cứu tiện lợi)",
+        "come in handy (hữu ích đúng lúc)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “tiện lợi; hữu ích” gắn với ngữ cảnh công việc.",
@@ -391,13 +415,18 @@
       "tips": "Mẹo: Haphazard manner/system.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "haphazard layout (bố trí lộn xộn)",
+        "haphazard approach (cách làm thiếu bài bản)"
+      ]
     },
     {
       "id": "harbor-n",
       "word": "harbor",
       "phonetic": {
-        "us": "/ˈhɑːr.bər/"
+        "us": "/ˈhɑːr.bər/",
+        "uk": "/ˈhɑː.bə/"
       },
       "senses": [
         {
@@ -422,7 +451,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "busy harbor (bến cảng tấp nập)",
+        "harbor master (trưởng cảng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bến cảng” gắn với ngữ cảnh công việc.",
@@ -435,7 +467,8 @@
       "id": "hardware-n",
       "word": "hardware",
       "phonetic": {
-        "us": "/ˈhɑːrd.wer/"
+        "us": "/ˈhɑːrd.wer/",
+        "uk": "/ˈhɑːd.weə/"
       },
       "senses": [
         {
@@ -460,7 +493,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "computer hardware (phần cứng máy tính)",
+        "hardware upgrade (nâng cấp phần cứng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phần cứng; đồ kim khí” gắn với ngữ cảnh công việc.",
@@ -473,7 +509,8 @@
       "id": "harm-n",
       "word": "harm",
       "phonetic": {
-        "us": "/hɑːrm/"
+        "us": "/hɑːrm/",
+        "uk": "/hɑːm/"
       },
       "senses": [
         {
@@ -498,7 +535,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "cause harm (gây tổn hại)",
+        "do no harm (không gây hại)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tổn hại; thiệt hại” gắn với ngữ cảnh công việc.",
@@ -541,13 +581,18 @@
       },
       "tips": "Mẹo: 'harness + solar/wind power / data'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "harness technology (khai thác công nghệ)",
+        "harness solar power (tận dụng năng lượng mặt trời)"
+      ]
     },
     {
       "id": "harsh-adj",
       "word": "harsh",
       "phonetic": {
-        "us": "/hɑːrʃ/"
+        "us": "/hɑːrʃ/",
+        "uk": "/hɑːʃ/"
       },
       "senses": [
         {
@@ -572,7 +617,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "harsh criticism (lời chỉ trích gay gắt)",
+        "harsh winter (mùa đông khắc nghiệt)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khắc nghiệt; gay gắt” gắn với ngữ cảnh công việc.",
@@ -585,7 +633,8 @@
       "id": "haste-n",
       "word": "haste",
       "phonetic": {
-        "us": "/heɪst/"
+        "us": "/heɪst/",
+        "uk": "/heɪst/"
       },
       "senses": [
         {
@@ -610,7 +659,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "act in haste (hành động vội vàng)",
+        "make haste (khẩn trương lên)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự vội vàng; hấp tấp” gắn với ngữ cảnh công việc.",
@@ -646,7 +698,11 @@
       "tips": "Mẹo: Hasten + process/decision.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "hasten delivery (đẩy nhanh giao hàng)",
+        "hasten recovery (thúc đẩy phục hồi)"
+      ]
     },
     {
       "id": "hazard-n",
@@ -654,7 +710,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈhæz.ɚd/"
+        "us": "/ˈhæz.ɚd/",
+        "uk": "/ˈhæz.əd/"
       },
       "senses": [
         {
@@ -678,17 +735,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "safety hazard (nguy cơ mất an toàn)",
+        "fire hazard (nguy cơ cháy nổ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"safety hazard (nguy cơ mất an toàn)\" hoặc \"fire hazard (nguy cơ cháy nổ)\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "hazardous-adj",
       "word": "hazardous",
       "phonetic": {
-        "us": "/ˈhæz.ɚ.dəs/"
+        "us": "/ˈhæz.ɚ.dəs/",
+        "uk": "/ˈhæz.ə.dəs/"
       },
       "senses": [
         {
@@ -724,13 +786,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ous/-ious nhận diện tính từ — rất hữu ích khi chọn từ loại ở TOEIC Part 5. Cụm hay ra thi: \"hazardous materials\"."
     },
     {
       "id": "headcount-n",
       "word": "headcount",
       "phonetic": {
-        "us": "/ˈhed.ˌkaʊnt/"
+        "us": "/ˈhed.ˌkaʊnt/",
+        "uk": "/ˈhed.ˌkaʊnt/"
       },
       "senses": [
         {
@@ -763,13 +827,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"employee headcount\" hoặc \"reduce headcount\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "headhunter-n",
       "word": "headhunter",
       "phonetic": {
-        "us": "/ˈhedˌhʌn.t̬ɚ/"
+        "us": "/ˈhedˌhʌn.t̬ɚ/",
+        "uk": "/ˈhedˌhʌn.tə/"
       },
       "senses": [
         {
@@ -804,13 +870,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"executive headhunter\" hoặc \"hire a headhunter\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "headquarters-n",
       "word": "headquarters",
       "phonetic": {
-        "us": "/ˈhedˌkwɔːr.t̬ɚz/"
+        "us": "/ˈhedˌkwɔːr.t̬ɚz/",
+        "uk": "/ˈhedˌkwɔː.təz/"
       },
       "senses": [
         {
@@ -847,13 +915,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng main office / central office. Cụm hay ra thi: \"company headquarters\"."
     },
     {
       "id": "heal-v",
       "word": "heal",
       "phonetic": {
-        "us": "/hiːl/"
+        "us": "/hiːl/",
+        "uk": "/hiːl/"
       },
       "senses": [
         {
@@ -884,7 +954,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "heal quickly (hồi phục nhanh)",
+        "heal a rift (hàn gắn bất đồng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hồi phục; chữa lành” gắn với ngữ cảnh công việc.",
@@ -897,7 +970,8 @@
       "id": "heating-n",
       "word": "heating",
       "phonetic": {
-        "us": "/ˈhi.tɪŋ/"
+        "us": "/ˈhi.tɪŋ/",
+        "uk": "/ˈhi.tɪŋ/"
       },
       "senses": [
         {
@@ -931,7 +1005,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"heating system\" hoặc \"central heating\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "heatwave-n",
@@ -974,7 +1049,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học kèm từ trái nghĩa (cold snap) giúp loại nhanh phương án sai. Cụm hay ra thi: \"summer heatwave\"."
     },
     {
       "id": "heed-v",
@@ -1010,13 +1086,18 @@
       },
       "tips": "Mẹo: 'heed + warning / advice'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "heed advice (lưu tâm lời khuyên)",
+        "heed a warning (chú ý cảnh báo)"
+      ]
     },
     {
       "id": "heighten-v",
       "word": "heighten",
       "phonetic": {
-        "us": "/ˈhaɪ.tən/"
+        "us": "/ˈhaɪ.tən/",
+        "uk": "/ˈhaɪ.tən/"
       },
       "senses": [
         {
@@ -1047,7 +1128,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "heighten awareness (nâng cao nhận thức)",
+        "heighten scrutiny (tăng cường giám sát)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “tăng cường; làm gia tăng” gắn với ngữ cảnh công việc.",
@@ -1060,7 +1144,8 @@
       "id": "heir-n",
       "word": "heir",
       "phonetic": {
-        "us": "/er/"
+        "us": "/er/",
+        "uk": "/eə/"
       },
       "senses": [
         {
@@ -1085,7 +1170,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "rightful heir (người thừa kế hợp pháp)",
+        "heir to the firm (người kế nghiệp công ty)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “người kế thừa; người thừa kế” gắn với ngữ cảnh công việc.",
@@ -1098,7 +1186,8 @@
       "id": "hesitate-v",
       "word": "hesitate",
       "phonetic": {
-        "us": "/ˈhez.ɪ.teɪt/"
+        "us": "/ˈhez.ɪ.teɪt/",
+        "uk": "/ˈhez.ɪ.teɪt/"
       },
       "senses": [
         {
@@ -1129,7 +1218,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hesitate to commit (ngần ngại cam kết)",
+        "never hesitate to ask (đừng ngại đặt câu hỏi)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “do dự; ngần ngại” gắn với ngữ cảnh công việc.",
@@ -1142,7 +1234,8 @@
       "id": "highlight-v",
       "word": "highlight",
       "phonetic": {
-        "us": "/ˈhaɪ.laɪt/"
+        "us": "/ˈhaɪ.laɪt/",
+        "uk": "/ˈhaɪ.laɪt/"
       },
       "senses": [
         {
@@ -1173,7 +1266,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "highlight achievements (làm nổi bật thành tựu)",
+        "highlight risks (chỉ rõ rủi ro)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “làm nổi bật; nhấn mạnh” gắn với ngữ cảnh công việc.",
@@ -1186,7 +1282,8 @@
       "id": "hinder-v",
       "word": "hinder",
       "phonetic": {
-        "us": "/ˈhɪn.dər/"
+        "us": "/ˈhɪn.dər/",
+        "uk": "/ˈhɪn.də/"
       },
       "senses": [
         {
@@ -1217,7 +1314,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hinder progress (cản trở tiến độ)",
+        "hinder growth (kìm hãm tăng trưởng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cản trở; gây khó khăn” gắn với ngữ cảnh công việc.",
@@ -1230,7 +1330,8 @@
       "id": "hint-n",
       "word": "hint",
       "phonetic": {
-        "us": "/hɪnt/"
+        "us": "/hɪnt/",
+        "uk": "/hɪnt/"
       },
       "senses": [
         {
@@ -1255,7 +1356,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "helpful hint (gợi ý hữu ích)",
+        "subtle hint (ám chỉ khéo léo)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “gợi ý; dấu hiệu nhẹ” gắn với ngữ cảnh công việc.",
@@ -1268,7 +1372,8 @@
       "id": "hire-v",
       "word": "hire",
       "phonetic": {
-        "us": "/haɪr/"
+        "us": "/haɪr/",
+        "uk": "/haɪə/"
       },
       "senses": [
         {
@@ -1320,7 +1425,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: hiring (n). Nhớ theo cặp: đồng nghĩa ≈ employ, recruit; trái nghĩa ≠ dismiss, fire."
     },
     {
       "id": "hiring-n",
@@ -1328,7 +1434,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈhaɪ.rɪŋ/"
+        "us": "/ˈhaɪ.rɪŋ/",
+        "uk": "/ˈhaɪ.rɪŋ/"
       },
       "senses": [
         {
@@ -1367,13 +1474,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: hire (v). Cụm hay ra thi: \"seasonal hiring\"."
     },
     {
       "id": "honest-adj",
       "word": "honest",
       "phonetic": {
-        "us": "/ˈɑː.nɪst/"
+        "us": "/ˈɑː.nɪst/",
+        "uk": "/ˈɒ.nɪst/"
       },
       "senses": [
         {
@@ -1398,7 +1507,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "honest assessment (đánh giá trung thực)",
+        "honest mistake (nhầm lẫn vô tình)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “trung thực; thẳng thắn” gắn với ngữ cảnh công việc.",
@@ -1411,7 +1523,8 @@
       "id": "horizon-n",
       "word": "horizon",
       "phonetic": {
-        "us": "/həˈraɪ.zən/"
+        "us": "/həˈraɪ.zən/",
+        "uk": "/həˈraɪ.zən/"
       },
       "senses": [
         {
@@ -1436,7 +1549,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "on the horizon (sắp diễn ra)",
+        "broaden horizons (mở rộng chân trời hiểu biết)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chân trời; tầm nhìn (kế hoạch)” gắn với ngữ cảnh công việc.",
@@ -1449,7 +1565,8 @@
       "id": "hospitality-n",
       "word": "hospitality",
       "phonetic": {
-        "us": "/ˌhɑː.spɪˈtæl.ə.t̬i/"
+        "us": "/ˌhɑː.spɪˈtæl.ə.t̬i/",
+        "uk": "/ˌhɒ.spɪˈtæl.ə.ti/"
       },
       "senses": [
         {
@@ -1487,7 +1604,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng welcome / guest service."
     },
     {
       "id": "host-v",
@@ -1495,7 +1613,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/hoʊst/"
+        "us": "/hoʊst/",
+        "uk": "/həʊst/"
       },
       "senses": [
         {
@@ -1550,13 +1669,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Học kèm từ trái nghĩa (guest) giúp loại nhanh phương án sai."
     },
     {
       "id": "hotline-n",
       "word": "hotline",
       "phonetic": {
-        "us": "/ˈhɑt.ˌlaɪn/"
+        "us": "/ˈhɑt.ˌlaɪn/",
+        "uk": "/ˈhɒt.ˌlaɪn/"
       },
       "senses": [
         {
@@ -1591,7 +1712,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"customer hotline\" hoặc \"emergency hotline\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "hour-n",
@@ -1634,13 +1756,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng sixty minutes. Cụm hay ra thi: \"office hours\"."
     },
     {
       "id": "hourly-adj",
       "word": "hourly",
       "phonetic": {
-        "us": "/ˈaʊr.li/"
+        "us": "/ˈaʊr.li/",
+        "uk": "/ˈaʊə.li/"
       },
       "senses": [
         {
@@ -1676,7 +1800,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hourly rate\" hoặc \"hourly pay\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "housekeeping-n",
@@ -1684,7 +1809,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈhaʊsˌkiː.pɪŋ/"
+        "us": "/ˈhaʊsˌkiː.pɪŋ/",
+        "uk": "/ˈhaʊsˌkiː.pɪŋ/"
       },
       "senses": [
         {
@@ -1708,17 +1834,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "housekeeping staff (nhân viên buồng phòng)",
+        "daily housekeeping (dọn phòng hằng ngày)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"housekeeping staff (nhân viên buồng phòng)\" hoặc \"daily housekeeping (dọn phòng hằng ngày)\"."
     },
     {
       "id": "huge-adj",
       "word": "huge",
       "phonetic": {
-        "us": "/hjuːdʒ/"
+        "us": "/hjuːdʒ/",
+        "uk": "/hjuːdʒ/"
       },
       "senses": [
         {
@@ -1743,7 +1874,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "huge demand (nhu cầu khổng lồ)",
+        "huge success (thành công vang dội)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ngữ cảnh công việc.",
@@ -1758,7 +1892,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈhjuː.mɪd/"
+        "us": "/ˈhjuː.mɪd/",
+        "uk": "/ˈhjuː.mɪd/"
       },
       "senses": [
         {
@@ -1782,11 +1917,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "humid climate (khí hậu ẩm ướt)",
+        "humid storage (kho bảo quản độ ẩm cao)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"humid climate (khí hậu ẩm ướt)\" hoặc \"humid storage (kho bảo quản độ ẩm cao)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "humidity-n",
@@ -1831,7 +1970,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Nhớ theo cặp: đồng nghĩa ≈ moisture; trái nghĩa ≠ aridity."
     }
   ],
   "total": 44

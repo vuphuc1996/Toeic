@@ -8,14 +8,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈleɪ.bəl/"
+        "us": "/ˈleɪ.bəl/",
+        "uk": "/ˈleɪ.bəl/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "nhãn; dán nhãn",
-          "definition_en": "a piece of information attached to a product",
+          "meaning_vi": "dán nhãn, gắn mác, phân loại",
+          "definition_en": "to attach a tag with information or classify something under a specific term",
           "synonyms": [
             "tag",
             "mark"
@@ -25,8 +26,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "nhãn; dán nhãn",
-          "definition_en": "a piece of information attached to a product",
+          "meaning_vi": "nhãn mác, tem ghi thông tin sản phẩm",
+          "definition_en": "a small piece of paper or material attached to an item giving details about it",
           "synonyms": [
             "tag",
             "mark"
@@ -60,7 +61,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng tag / mark."
     },
     {
       "id": "labor-n",
@@ -68,7 +70,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈleɪ.bɚ/"
+        "us": "/ˈleɪ.bɚ/",
+        "uk": "/ˈleɪ.bə/"
       },
       "senses": [
         {
@@ -103,13 +106,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng workforce / work. Cụm hay ra thi: \"labor costs\"."
     },
     {
       "id": "labor-intensive-adj",
       "word": "labor-intensive",
       "phonetic": {
-        "us": "/ˌleɪ.bɚ.ɪnˈten.sɪv/"
+        "us": "/ˌleɪ.bɚ.ɪnˈten.sɪv/",
+        "uk": "/ˌleɪ.bər ɪnˈten.sɪv/"
       },
       "senses": [
         {
@@ -142,13 +147,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"labor-intensive process\" hoặc \"labor-intensive industry\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "laboratory-n",
       "word": "laboratory",
       "phonetic": {
-        "us": "/ˈlæ.brə.ˌtɔ.ri/"
+        "us": "/ˈlæ.brə.ˌtɔ.ri/",
+        "uk": "/ləˈbɒr.ə.tri/"
       },
       "senses": [
         {
@@ -172,13 +179,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "testing laboratory (phòng thí nghiệm kiểm chuẩn)",
+        "clinical laboratory (phòng xét nghiệm)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"testing laboratory (phòng thí nghiệm kiểm chuẩn)\" hoặc \"clinical laboratory (phòng xét nghiệm)\". Chú ý phát âm nghe Part 1-4: Anh-Mỹ /ˈlæ.brə.ˌtɔ.ri/ vs Anh-Anh /ləˈbɒr.ə.tri/."
     },
     {
       "id": "labyrinth-n",
@@ -207,13 +218,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Dùng ẩn dụ cho quy trình phức tạp.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "labyrinth of rules (mê cung quy định)",
+        "bureaucratic labyrinth (thủ tục rắc rối)"
+      ]
     },
     {
       "id": "lack-n",
       "word": "lack",
       "phonetic": {
-        "us": "/læk/"
+        "us": "/læk/",
+        "uk": "/læk/"
       },
       "senses": [
         {
@@ -238,7 +254,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "lack of clarity (thiếu rõ ràng)",
+        "lack of funding (thiếu nguồn vốn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự thiếu hụt” gắn với ví dụ công sở.",
@@ -251,7 +270,8 @@
       "id": "lag-v",
       "word": "lag",
       "phonetic": {
-        "us": "/læɡ/"
+        "us": "/læɡ/",
+        "uk": "/læɡ/"
       },
       "senses": [
         {
@@ -282,7 +302,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "lag behind peers (tụt hậu so với đối thủ)",
+        "lag slightly (chậm nhịp nhẹ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tụt lại phía sau; chậm trễ” gắn với ví dụ công sở.",
@@ -297,7 +320,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlænd.fɪl/"
+        "us": "/ˈlænd.fɪl/",
+        "uk": "/ˈlænd.fɪl/"
       },
       "senses": [
         {
@@ -321,11 +345,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "divert from landfill (giảm rác chôn lấp)",
+        "landfill site (bãi chôn lấp)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"divert from landfill (giảm rác chôn lấp)\" hoặc \"landfill site (bãi chôn lấp)\". Thường gặp trong bối cảnh môi trường, năng lượng và phát triển bền vững."
     },
     {
       "id": "landlord-n",
@@ -333,7 +361,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlænd.lɔːrd/"
+        "us": "/ˈlænd.lɔːrd/",
+        "uk": "/ˈlænd.lɔːd/"
       },
       "senses": [
         {
@@ -357,17 +386,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "commercial landlord (chủ cho thuê mặt bằng)",
+        "notify the landlord (báo cho chủ nhà)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"commercial landlord (chủ cho thuê mặt bằng)\" hoặc \"notify the landlord (báo cho chủ nhà)\"."
     },
     {
       "id": "landmark-n",
       "word": "landmark",
       "phonetic": {
-        "us": "/ˈlænd.mɑːrk/"
+        "us": "/ˈlænd.mɑːrk/",
+        "uk": "/ˈlænd.mɑːk/"
       },
       "senses": [
         {
@@ -392,7 +426,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "landmark deal (thương vụ mang tính bước ngoặt)",
+        "local landmark (địa danh nổi bật)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cột mốc; địa danh nổi bật” gắn với ví dụ công sở.",
@@ -405,7 +442,8 @@
       "id": "lane-n",
       "word": "lane",
       "phonetic": {
-        "us": "/leɪn/"
+        "us": "/leɪn/",
+        "uk": "/leɪn/"
       },
       "senses": [
         {
@@ -430,7 +468,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "express lane (làn xe/quầy thanh toán nhanh)",
+        "shipping lane (tuyến đường biển)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “làn đường; lối đi” gắn với ví dụ công sở.",
@@ -466,13 +507,18 @@
       "tips": "Mẹo: Languish in + stagnation.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "sales languish (doanh số trì trệ)",
+        "languish in backlog (tồn đọng lâu)"
+      ]
     },
     {
       "id": "lapse-n",
       "word": "lapse",
       "phonetic": {
-        "us": "/læps/"
+        "us": "/læps/",
+        "uk": "/læps/"
       },
       "senses": [
         {
@@ -497,7 +543,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "security lapse (sơ hở an ninh)",
+        "lapse of time (khoảng thời gian trôi qua)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự sơ suất; sự hết hạn” gắn với ví dụ công sở.",
@@ -536,7 +585,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "large scale (quy mô lớn)",
+        "large volume (khối lượng lớn)"
+      ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, A1): Ghi nhớ nghĩa “lớn; quy mô lớn” gắn với ví dụ công sở.",
@@ -570,13 +622,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'latent demand / defect' = nhu cầu/lỗi tiềm ẩn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "latent demand (nhu cầu tiềm ẩn)",
+        "latent defect (lỗi ẩn bên trong)"
+      ]
     },
     {
       "id": "latest-adj",
       "word": "latest",
       "phonetic": {
-        "us": "/ˈleɪ.tɪst/"
+        "us": "/ˈleɪ.tɪst/",
+        "uk": "/ˈleɪ.tɪst/"
       },
       "senses": [
         {
@@ -601,7 +658,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "latest version (phiên bản mới nhất)",
+        "latest figures (số liệu gần nhất)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “mới nhất; gần đây nhất” gắn với ví dụ công sở.",
@@ -637,13 +697,18 @@
       "tips": "Mẹo: Laudable effort/goal.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "laudable goal (mục tiêu đáng khen ngợi)",
+        "laudable effort (nỗ lực đáng biểu dương)"
+      ]
     },
     {
       "id": "launch-nv",
       "word": "launch",
       "phonetic": {
-        "us": "/lɔːntʃ/"
+        "us": "/lɔːntʃ/",
+        "uk": "/lɔːntʃ/"
       },
       "senses": [
         {
@@ -703,13 +768,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng introduce / initiate."
     },
     {
       "id": "lawsuit-n",
       "word": "lawsuit",
       "phonetic": {
-        "us": "/ˈlɔː.suːt/"
+        "us": "/ˈlɔː.suːt/",
+        "uk": "/ˈlɔː.suːt/"
       },
       "senses": [
         {
@@ -733,7 +800,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "file a lawsuit (đệ đơn kiện)",
+        "settle a lawsuit (dàn xếp vụ kiện)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “vụ kiện tụng” gắn với ví dụ công sở.",
@@ -746,7 +816,8 @@
       "id": "lawyer-n",
       "word": "lawyer",
       "phonetic": {
-        "us": "/ˈlɔː.jər/"
+        "us": "/ˈlɔː.jər/",
+        "uk": "/ˈlɔː.jə/"
       },
       "senses": [
         {
@@ -771,7 +842,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "defense lawyer (luật sư bào chữa)",
+        "hire a lawyer (thuê luật sư)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “luật sư” gắn với ví dụ công sở.",
@@ -807,13 +881,18 @@
       "tips": "Mẹo: Lax security/enforcement.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "lax security (an ninh lỏng lẻo)",
+        "lax oversight (giám sát thiếu chặt chẽ)"
+      ]
     },
     {
       "id": "layoff-n",
       "word": "layoff",
       "phonetic": {
-        "us": "/ˈleɪ.ɔːf/"
+        "us": "/ˈleɪ.ɔːf/",
+        "uk": "/ˈleɪ.ɔːf/"
       },
       "senses": [
         {
@@ -838,7 +917,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "mass layoff (sa thải hàng loạt)",
+        "announce layoffs (thông báo cắt giảm nhân sự)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cắt giảm nhân sự” gắn với ví dụ công sở.",
@@ -851,7 +933,8 @@
       "id": "layout-n",
       "word": "layout",
       "phonetic": {
-        "us": "/ˈleɪ.aʊt/"
+        "us": "/ˈleɪ.aʊt/",
+        "uk": "/ˈleɪ.aʊt/"
       },
       "senses": [
         {
@@ -876,7 +959,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "page layout (bố cục trang)",
+        "store layout (cách bày trí cửa hàng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “bố cục; mặt bằng” gắn với ví dụ công sở.",
@@ -891,7 +977,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈleɪˌoʊ.vɚ/"
+        "us": "/ˈleɪˌoʊ.vɚ/",
+        "uk": "/ˈleɪˌəʊ.və/"
       },
       "senses": [
         {
@@ -915,11 +1002,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "brief layover (thời gian quá cảnh ngắn)",
+        "overnight layover (quá cảnh qua đêm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"brief layover (thời gian quá cảnh ngắn)\" hoặc \"overnight layover (quá cảnh qua đêm)\"."
     },
     {
       "id": "lead-v",
@@ -927,14 +1018,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/liːd/"
+        "us": "/liːd/",
+        "uk": "/liːd/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "dẫn dắt; người dẫn đầu",
-          "definition_en": "to guide a group or be in the first position",
+          "meaning_vi": "dẫn dắt, lãnh đạo; dẫn đến",
+          "definition_en": "to guide, manage, or be in charge of a group, or cause a result",
           "synonyms": [
             "guide",
             "manage"
@@ -946,8 +1038,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "dẫn dắt; người dẫn đầu",
-          "definition_en": "to guide a group or be in the first position",
+          "meaning_vi": "vị trí dẫn đầu; khách hàng tiềm năng (lead)",
+          "definition_en": "the first position in a competition or market, or a prospective sales contact",
           "synonyms": [
             "guide",
             "manage"
@@ -983,13 +1075,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ guide, manage; trái nghĩa ≠ follow."
     },
     {
       "id": "lead-time-n",
       "word": "lead time",
       "phonetic": {
-        "us": "/ˈliːd ˌtaɪm/"
+        "us": "/ˈliːd ˌtaɪm/",
+        "uk": "/ˈliːd ˌtaɪm/"
       },
       "senses": [
         {
@@ -1025,13 +1119,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"shorten lead time\" hoặc \"lead time estimate\"."
     },
     {
       "id": "lease-nv",
       "word": "lease",
       "phonetic": {
-        "us": "/liːs/"
+        "us": "/liːs/",
+        "uk": "/liːs/"
       },
       "senses": [
         {
@@ -1095,7 +1191,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: leasehold (n)."
     },
     {
       "id": "lease-agreement-n",
@@ -1103,7 +1200,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈliːs əˌɡriː.mənt/"
+        "us": "/ˈliːs əˌɡriː.mənt/",
+        "uk": "/ˈliːs əˌɡriː.mənt/"
       },
       "senses": [
         {
@@ -1127,17 +1225,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sign a lease agreement (ký hợp đồng thuê)",
+        "renew the lease agreement (gia hạn hợp đồng thuê)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sign a lease agreement (ký hợp đồng thuê)\" hoặc \"renew the lease agreement (gia hạn hợp đồng thuê)\"."
     },
     {
       "id": "leasehold-n",
       "word": "leasehold",
       "phonetic": {
-        "us": "/ˈlisˌhoʊld/"
+        "us": "/ˈlisˌhoʊld/",
+        "uk": "/ˈlisˌhəʊld/"
       },
       "senses": [
         {
@@ -1178,13 +1281,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: lease (n). Cụm hay ra thi: \"leasehold property\"."
     },
     {
       "id": "ledger-n",
       "word": "ledger",
       "phonetic": {
-        "us": "/ˈle.dʒɚ/"
+        "us": "/ˈle.dʒɚ/",
+        "uk": "/ˈle.dʒə/"
       },
       "senses": [
         {
@@ -1217,7 +1322,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"general ledger\" hoặc \"ledger account\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "legal-adj",
@@ -1225,7 +1331,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈliː.ɡəl/"
+        "us": "/ˈliː.ɡəl/",
+        "uk": "/ˈliː.ɡəl/"
       },
       "senses": [
         {
@@ -1262,7 +1369,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ lawful, legitimate; trái nghĩa ≠ illegal. Cụm hay ra thi: \"legal advice\"."
     },
     {
       "id": "legitimate-a",
@@ -1291,7 +1399,11 @@
       "tips": "Mẹo: Legitimate claim/concern.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "legitimate concern (mối lo chính đáng)",
+        "legitimate claim (khiếu nại hợp lệ)"
+      ]
     },
     {
       "id": "lend-v",
@@ -1299,7 +1411,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/lend/"
+        "us": "/lend/",
+        "uk": "/lend/"
       },
       "senses": [
         {
@@ -1342,13 +1455,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: lend to (cho mượn) ≠ borrow from (đi mượn). Động từ bất quy tắc: lend – lent – lent."
     },
     {
       "id": "lender-n",
       "word": "lender",
       "phonetic": {
-        "us": "/ˈlen.dɚ/"
+        "us": "/ˈlen.dɚ/",
+        "uk": "/ˈlen.də/"
       },
       "senses": [
         {
@@ -1383,7 +1498,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"commercial lender\" hoặc \"mortgage lender\"."
     },
     {
       "id": "lenient-adj",
@@ -1412,13 +1528,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trái nghĩa với 'strict / stringent'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "lenient policy (chính sách khoan hồng)",
+        "lenient penalty (hình phạt nhẹ tay)"
+      ]
     },
     {
       "id": "lessee-n",
       "word": "lessee",
       "phonetic": {
-        "us": "/le.ˈsi/"
+        "us": "/le.ˈsi/",
+        "uk": "/le.ˈsi/"
       },
       "senses": [
         {
@@ -1451,13 +1572,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"commercial lessee\" hoặc \"rights of the lessee\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "lessor-n",
       "word": "lessor",
       "phonetic": {
-        "us": "/ˈle.sɚ/"
+        "us": "/ˈle.sɚ/",
+        "uk": "/ˈle.sə/"
       },
       "senses": [
         {
@@ -1490,7 +1613,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"property lessor\" hoặc \"rights of the lessor\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "leverage-v",
@@ -1526,13 +1650,18 @@
       },
       "tips": "Mẹo: Nghĩa TOEIC: tận dụng lợi thế/nguồn lực sẵn có.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "leverage assets (tận dụng tối đa tài sản)",
+        "leverage expertise (phát huy thế mạnh chuyên môn)"
+      ]
     },
     {
       "id": "levy-n",
       "word": "levy",
       "phonetic": {
-        "us": "/ˈlevi/"
+        "us": "/ˈlevi/",
+        "uk": "/ˈlevi/"
       },
       "senses": [
         {
@@ -1567,13 +1696,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"impose a levy\" hoặc \"annual levy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "liability-n",
       "word": "liability",
       "phonetic": {
-        "us": "/ˌlaɪ.ə.ˈbɪ.lɪ.ti/"
+        "us": "/ˌlaɪ.ə.ˈbɪ.lɪ.ti/",
+        "uk": "/ˌlaɪ.ə.ˈbɪ.lɪ.ti/"
       },
       "senses": [
         {
@@ -1597,13 +1728,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "legal liability (trách nhiệm pháp lý)",
+        "financial liability (nghĩa vụ nợ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"legal liability (trách nhiệm pháp lý)\"."
     },
     {
       "id": "liable-a",
@@ -1632,7 +1767,11 @@
       "tips": "Mẹo: Liable FOR + thiệt hại; Liable TO + sự cố.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "liable for damages (chịu trách nhiệm bồi thường)",
+        "liable to delay (dễ bị chậm trễ)"
+      ]
     },
     {
       "id": "liaison-n",
@@ -1661,7 +1800,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'act/serve as a liaison between A and B'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "act as liaison (làm đầu mối liên lạc)",
+        "client liaison (nhân viên cầu nối khách hàng)"
+      ]
     },
     {
       "id": "license-v",
@@ -1669,14 +1812,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlaɪ.səns/"
+        "us": "/ˈlaɪ.səns/",
+        "uk": "/ˈlaɪ.səns/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "giấy phép; cấp phép",
-          "definition_en": "official permission to do or use something",
+          "meaning_vi": "cấp phép, cho phép hoạt động chính thức",
+          "definition_en": "to grant official permission to produce, sell, operate, or use something",
           "synonyms": [
             "permit",
             "authorization"
@@ -1688,8 +1832,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "giấy phép; cấp phép",
-          "definition_en": "official permission to do or use something",
+          "meaning_vi": "giấy phép, bằng cấp hành nghề",
+          "definition_en": "an official document permitting someone to do, own, or use something",
           "synonyms": [
             "permit",
             "authorization"
@@ -1725,13 +1869,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ permit, authorization; trái nghĩa ≠ prohibition."
     },
     {
       "id": "lien-n",
       "word": "lien",
       "phonetic": {
-        "us": "/liːn/"
+        "us": "/liːn/",
+        "uk": "/liːn/"
       },
       "senses": [
         {
@@ -1764,7 +1910,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax lien\" hoặc \"place a lien on\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "limit-v",
@@ -1772,14 +1919,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlɪm.ɪt/"
+        "us": "/ˈlɪm.ɪt/",
+        "uk": "/ˈlɪm.ɪt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "giới hạn; hạn mức",
-          "definition_en": "the greatest amount or point allowed",
+          "meaning_vi": "giới hạn, hạn chế mức độ",
+          "definition_en": "to restrict the size, amount, number, or scope of something",
           "synonyms": [
             "maximum",
             "restriction"
@@ -1791,8 +1939,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "giới hạn; hạn mức",
-          "definition_en": "the greatest amount or point allowed",
+          "meaning_vi": "hạn mức, giới hạn tối đa",
+          "definition_en": "a restriction on the maximum or minimum amount, time, or boundary allowed",
           "synonyms": [
             "maximum",
             "restriction"
@@ -1828,7 +1976,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ maximum, restriction; trái nghĩa ≠ unlimited amount."
     },
     {
       "id": "lineup-n",
@@ -1857,13 +2006,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: 'speaker lineup / product lineup'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "product lineup (dải sản phẩm)",
+        "speaker lineup (danh sách diễn giả)"
+      ]
     },
     {
       "id": "liquidate-v",
       "word": "liquidate",
       "phonetic": {
-        "us": "/ˈlɪ.kwɪ.ˌdeɪt/"
+        "us": "/ˈlɪ.kwɪ.ˌdeɪt/",
+        "uk": "/ˈlɪ.kwɪ.ˌdeɪt/"
       },
       "senses": [
         {
@@ -1902,13 +2056,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"liquidate assets\" hoặc \"liquidate a company\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "liquidated-damages-n",
       "word": "liquidated damages",
       "phonetic": {
-        "us": "/ˈlɪk.wə.deɪ.tɪd ˈdæm.ɪ.dʒɪz/"
+        "us": "/ˈlɪk.wə.deɪ.tɪd ˈdæm.ɪ.dʒɪz/",
+        "uk": "/ˈlɪk.wə.deɪ.tɪd ˈdæm.ɪ.dʒɪz/"
       },
       "senses": [
         {
@@ -1943,13 +2099,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"liquidated damages clause\" hoặc \"pay liquidated damages\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "liquidation-n",
       "word": "liquidation",
       "phonetic": {
-        "us": "/ˌlɪ.kwɪ.ˈdeɪ.ʃən/"
+        "us": "/ˌlɪ.kwɪ.ˈdeɪ.ʃən/",
+        "uk": "/ˌlɪ.kwɪ.ˈdeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1982,13 +2140,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"voluntary liquidation\"."
     },
     {
       "id": "liquidity-n",
       "word": "liquidity",
       "phonetic": {
-        "us": "/lɪˈkwɪd.ə.t̬i/"
+        "us": "/lɪˈkwɪd.ə.t̬i/",
+        "uk": "/lɪˈkwɪd.ə.ti/"
       },
       "senses": [
         {
@@ -2023,7 +2183,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"maintain liquidity\"."
     },
     {
       "id": "literacy-n",
@@ -2031,7 +2192,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlɪt̬.ɚ.ə.si/"
+        "us": "/ˈlɪt̬.ɚ.ə.si/",
+        "uk": "/ˈlɪt.ə.rə.si/"
       },
       "senses": [
         {
@@ -2055,17 +2217,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "digital literacy (kỹ năng số)",
+        "financial literacy (kiến thức tài chính)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"digital literacy (kỹ năng số)\" hoặc \"financial literacy (kiến thức tài chính)\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "litigation-n",
       "word": "litigation",
       "phonetic": {
-        "us": "/ˌlɪ.tə.ˈɡeɪ.ʃən/"
+        "us": "/ˌlɪ.tə.ˈɡeɪ.ʃən/",
+        "uk": "/ˌlɪ.tə.ˈɡeɪ.ʃən/"
       },
       "senses": [
         {
@@ -2099,13 +2266,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"commercial litigation\"."
     },
     {
       "id": "loading-bay-n",
       "word": "loading bay",
       "phonetic": {
-        "us": "/ˈloʊdɪŋ ˌbeɪ/"
+        "us": "/ˈloʊdɪŋ ˌbeɪ/",
+        "uk": "/ˈləʊdɪŋ ˌbeɪ/"
       },
       "senses": [
         {
@@ -2140,13 +2309,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"loading bay door\" hoặc \"loading bay schedule\"."
     },
     {
       "id": "loading-dock-n",
       "word": "loading dock",
       "phonetic": {
-        "us": "/ˈloʊ.dɪŋ ˌdɑk/"
+        "us": "/ˈloʊ.dɪŋ ˌdɑk/",
+        "uk": "/ˈləʊ.dɪŋ ˌdɒk/"
       },
       "senses": [
         {
@@ -2181,7 +2352,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"loading dock schedule\" hoặc \"loading dock area\"."
     },
     {
       "id": "loan-n",
@@ -2189,7 +2361,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/loʊn/"
+        "us": "/loʊn/",
+        "uk": "/ləʊn/"
       },
       "senses": [
         {
@@ -2213,11 +2386,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "business loan (khoản vay kinh doanh)",
+        "repay a loan (hoàn trả khoản vay)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"business loan (khoản vay kinh doanh)\" hoặc \"repay a loan (hoàn trả khoản vay)\"."
     },
     {
       "id": "lobby-n",
@@ -2225,7 +2402,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈlɑː.bi/"
+        "us": "/ˈlɑː.bi/",
+        "uk": "/ˈlɒb.i/"
       },
       "senses": [
         {
@@ -2249,11 +2427,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hotel lobby (sảnh khách sạn)",
+        "lobby group (nhóm vận động hành lang)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hotel lobby (sảnh khách sạn)\" hoặc \"lobby group (nhóm vận động hành lang)\"."
     },
     {
       "id": "locate-v",
@@ -2261,7 +2443,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈloʊ.keɪt/"
+        "us": "/ˈloʊ.keɪt/",
+        "uk": "/ˈləʊ.keɪt/"
       },
       "senses": [
         {
@@ -2304,13 +2487,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ find, identify; trái nghĩa ≠ lose. Cụm hay ra thi: \"locate a package\"."
     },
     {
       "id": "lockout-n",
       "word": "lockout",
       "phonetic": {
-        "us": "/ˈlɑːk.aʊt/"
+        "us": "/ˈlɑːk.aʊt/",
+        "uk": "/ˈlɒk.aʊt/"
       },
       "senses": [
         {
@@ -2345,13 +2530,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"lockout tagout procedure\" hoặc \"lockout device\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "logistical-adj",
       "word": "logistical",
       "phonetic": {
-        "us": "/lə.ˈdʒɪ.stɪ.kəl/"
+        "us": "/lə.ˈdʒɪ.stɪ.kəl/",
+        "uk": "/lə.ˈdʒɪ.stɪ.kəl/"
       },
       "senses": [
         {
@@ -2384,7 +2571,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"logistical arrangements\" hoặc \"logistical support\"."
     },
     {
       "id": "logistics-n",
@@ -2392,7 +2580,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ləˈdʒɪs.tɪks/"
+        "us": "/ləˈdʒɪs.tɪks/",
+        "uk": "/ləˈdʒɪs.tɪks/"
       },
       "senses": [
         {
@@ -2427,13 +2616,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng distribution / supply management. Cụm hay ra thi: \"logistics provider\"."
     },
     {
       "id": "lost-and-found-n",
       "word": "lost and found",
       "phonetic": {
-        "us": "/ˌlɑːst.ənˈfaʊnd/"
+        "us": "/ˌlɑːst.ənˈfaʊnd/",
+        "uk": "/ˌlɒst.ənˈfaʊnd/"
       },
       "senses": [
         {
@@ -2468,13 +2659,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"lost and found counter\" hoặc \"turn in to lost and found\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "loyalty-n",
       "word": "loyalty",
       "phonetic": {
-        "us": "/ˈlɔɪ.əl.ti/"
+        "us": "/ˈlɔɪ.əl.ti/",
+        "uk": "/ˈlɔɪ.əl.ti/"
       },
       "senses": [
         {
@@ -2510,13 +2703,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"customer loyalty\" hoặc \"loyalty program\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "loyalty-program-n",
       "word": "loyalty program",
       "phonetic": {
-        "us": "/ˈlɔɪ.əl.ti ˈproʊ.ɡræm/"
+        "us": "/ˈlɔɪ.əl.ti ˈproʊ.ɡræm/",
+        "uk": "/ˈlɔɪ.əl.ti ˈprəʊ.ɡræm/"
       },
       "senses": [
         {
@@ -2551,7 +2746,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"join a loyalty program\" hoặc \"customer loyalty program\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "lucid-adj",
@@ -2580,13 +2776,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Đồng nghĩa với 'clear / concise'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "lucid explanation (lời giải thích sáng rõ)",
+        "lucid report (báo cáo mạch lạc)"
+      ]
     },
     {
       "id": "lucrative-adj",
       "word": "lucrative",
       "phonetic": {
-        "us": "/ˈluː.krə.t̬ɪv/"
+        "us": "/ˈluː.krə.t̬ɪv/",
+        "uk": "/ˈluː.krə.tɪv/"
       },
       "senses": [
         {
@@ -2622,13 +2823,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"lucrative contract\"."
     },
     {
       "id": "luggage-n",
       "word": "luggage",
       "phonetic": {
-        "us": "/ˈlʌɡ.ɪdʒ/"
+        "us": "/ˈlʌɡ.ɪdʒ/",
+        "uk": "/ˈlʌɡ.ɪdʒ/"
       },
       "senses": [
         {
@@ -2664,7 +2867,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý TOEIC: luggage và baggage đều không đếm được (dùng a piece of baggage/luggage). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng baggage."
     }
   ],
   "total": 66

@@ -6,7 +6,8 @@
       "id": "machinery-n",
       "word": "machinery",
       "phonetic": {
-        "us": "/məˈʃiː.nər.i/"
+        "us": "/məˈʃiː.nər.i/",
+        "uk": "/məˈʃiː.nə.ri/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "heavy machinery (máy móc hạng nặng)",
+        "install machinery (lắp đặt dây chuyền máy)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “máy móc; thiết bị cơ giới” gắn với ví dụ công sở.",
@@ -44,7 +48,8 @@
       "id": "magnitude-n",
       "word": "magnitude",
       "phonetic": {
-        "us": "/ˈmæɡ.nɪ.tuːd/"
+        "us": "/ˈmæɡ.nɪ.tuːd/",
+        "uk": "/ˈmæɡ.nɪ.tjuːd/"
       },
       "senses": [
         {
@@ -69,7 +74,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "order of magnitude (bậc độ lớn)",
+        "sheer magnitude (quy mô khổng lồ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tầm cỡ; mức độ lớn” gắn với ví dụ công sở.",
@@ -108,7 +116,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "express mail (thư chuyển phát nhanh)",
+        "incoming mail (thư đến)"
+      ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thư tín; bưu phẩm” gắn với ví dụ công sở.",
@@ -119,7 +130,8 @@
       "id": "main-adj",
       "word": "main",
       "phonetic": {
-        "us": "/meɪn/"
+        "us": "/meɪn/",
+        "uk": "/meɪn/"
       },
       "senses": [
         {
@@ -144,7 +156,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "main branch (chi nhánh chính)",
+        "main entrance (cổng chính)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chính; chủ yếu” gắn với ví dụ công sở.",
@@ -157,7 +172,8 @@
       "id": "maintain-v",
       "word": "maintain",
       "phonetic": {
-        "us": "/meɪnˈteɪn/"
+        "us": "/meɪnˈteɪn/",
+        "uk": "/meɪnˈteɪn/"
       },
       "senses": [
         {
@@ -214,13 +230,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: maintenance (n), maintainable (adj). Nhớ theo cặp: đồng nghĩa ≈ preserve, keep; trái nghĩa ≠ neglect."
     },
     {
       "id": "maintenance-n",
       "word": "maintenance",
       "phonetic": {
-        "us": "/ˈmeɪn.tən.əns/"
+        "us": "/ˈmeɪn.tən.əns/",
+        "uk": "/ˈmeɪn.tən.əns/"
       },
       "senses": [
         {
@@ -250,19 +268,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "routine maintenance (bảo trì định kỳ)",
+        "maintenance log (nhật ký bảo dưỡng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: maintain (v). Hậu tố -ance thường đi với tính từ gốc đuôi -ant."
     },
     {
       "id": "maintenance-log-n",
       "word": "maintenance log",
       "phonetic": {
-        "us": "/ˈmeɪn.tən.əns lɔːɡ/"
+        "us": "/ˈmeɪn.tən.əns lɔːɡ/",
+        "uk": "/ˈmeɪn.tən.əns lɔːɡ/"
       },
       "senses": [
         {
@@ -297,13 +320,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"update the maintenance log\" hoặc \"maintenance log entry\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "maintenance-schedule-n",
       "word": "maintenance schedule",
       "phonetic": {
-        "us": "/ˈmeɪn.tən.əns ˈskedʒ.uːl/"
+        "us": "/ˈmeɪn.tən.əns ˈskedʒ.uːl/",
+        "uk": "/ˈmeɪn.tə.nəns ˈʃed.juːl/"
       },
       "senses": [
         {
@@ -338,13 +363,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"follow the maintenance schedule\" hoặc \"maintenance schedule update\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "major-adj",
       "word": "major",
       "phonetic": {
-        "us": "/ˈmeɪ.dʒər/"
+        "us": "/ˈmeɪ.dʒər/",
+        "uk": "/ˈmeɪ.dʒə/"
       },
       "senses": [
         {
@@ -369,7 +396,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "major overhaul (đại tu quy mô lớn)",
+        "major milestone (cột mốc trọng đại)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “chính; lớn; trọng yếu” gắn với ví dụ công sở.",
@@ -382,7 +412,8 @@
       "id": "majority-n",
       "word": "majority",
       "phonetic": {
-        "us": "/məˈdʒɔːr.ə.ti/"
+        "us": "/məˈdʒɔːr.ə.ti/",
+        "uk": "/məˈdʒɔːr.ə.ti/"
       },
       "senses": [
         {
@@ -407,7 +438,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "vast majority (đại đa số)",
+        "majority stake (cổ phần chi phối)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đa số; phần lớn” gắn với ví dụ công sở.",
@@ -420,7 +454,8 @@
       "id": "malfunction-nv",
       "word": "malfunction",
       "phonetic": {
-        "us": "/ˌmælˈfʌŋk.ʃən/"
+        "us": "/ˌmælˈfʌŋk.ʃən/",
+        "uk": "/ˌmælˈfʌŋk.ʃən/"
       },
       "senses": [
         {
@@ -475,7 +510,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố \"mal-\" nghĩa là \"lỗi/xấu\" + \"function\" (chức năng) → dễ nhớ là trục trặc/hoạt động sai. Dùng được cả n (\"equipment malfunction\", \"report a malfunction\") lẫn v (\"the system malfunctioned\")."
     },
     {
       "id": "manage-v",
@@ -483,7 +519,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmæn.ɪdʒ/"
+        "us": "/ˈmæn.ɪdʒ/",
+        "uk": "/ˈmæn.ɪdʒ/"
       },
       "senses": [
         {
@@ -532,7 +569,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: manager (n). Nhớ theo cặp: đồng nghĩa ≈ administer, oversee; trái nghĩa ≠ mismanage."
     },
     {
       "id": "manager-n",
@@ -582,27 +620,29 @@
         "project manager"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Họ từ liên quan: manage (v). Nhớ theo cặp: đồng nghĩa ≈ supervisor, leader; trái nghĩa ≠ employee."
     },
     {
       "id": "mandate-n",
       "word": "mandate",
       "phonetic": {
-        "us": "/ˈmæn.ˌdeɪt/"
+        "us": "/ˈmæn.ˌdeɪt/",
+        "uk": "/ˈmæn.ˌdeɪt/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "ủy quyền; chỉ thị; nhiệm vụ được giao",
-          "definition_en": "an official order or authority; to officially require",
+          "meaning_vi": "chỉ thị bắt buộc, nhiệm vụ/quyền hạn được giao",
+          "definition_en": "an official order, requirement, or formal authority to carry out a policy",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "ủy quyền; chỉ thị; nhiệm vụ được giao",
-          "definition_en": "an official order or authority; to officially require",
+          "meaning_vi": "bắt buộc, yêu cầu chính thức theo quy định",
+          "definition_en": "to officially require or instruct someone to do something by rule or law",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -635,13 +675,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"legal mandate\"."
     },
     {
       "id": "mandatory-adj",
       "word": "mandatory",
       "phonetic": {
-        "us": "/ˈmæn.də.ˌtɔ.ri/"
+        "us": "/ˈmæn.də.ˌtɔ.ri/",
+        "uk": "/ˈmæn.də.tri/"
       },
       "senses": [
         {
@@ -665,19 +707,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "mandatory compliance (bắt buộc tuân thủ)",
+        "mandatory briefing (buổi phổ biến bắt buộc)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"mandatory compliance (bắt buộc tuân thủ)\" hoặc \"mandatory briefing (buổi phổ biến bắt buộc)\". Chú ý phát âm nghe Part 1-4: Anh-Mỹ /ˈmæn.də.ˌtɔ.ri/ vs Anh-Anh /ˈmæn.də.tri/."
     },
     {
       "id": "manifest-n",
       "word": "manifest",
       "phonetic": {
-        "us": "/ˈmæn.ə.fest/"
+        "us": "/ˈmæn.ə.fest/",
+        "uk": "/ˈmæn.ə.fest/"
       },
       "senses": [
         {
@@ -713,13 +760,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"shipping manifest\" hoặc \"cargo manifest\"."
     },
     {
       "id": "manpower-n",
       "word": "manpower",
       "phonetic": {
-        "us": "/ˈmæn.ˌpaʊ.ɚ/"
+        "us": "/ˈmæn.ˌpaʊ.ɚ/",
+        "uk": "/ˈmæn.ˌpaʊ.ə/"
       },
       "senses": [
         {
@@ -752,13 +801,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"manpower shortage\" hoặc \"manpower requirements\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "manual-n",
       "word": "manual",
       "phonetic": {
-        "us": "/ˈmæn.ju.əl/"
+        "us": "/ˈmæn.ju.əl/",
+        "uk": "/ˈmæn.ju.əl/"
       },
       "senses": [
         {
@@ -783,7 +834,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "user manual (sổ tay hướng dẫn sử dụng)",
+        "operations manual (cẩm nang vận hành)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sổ tay hướng dẫn” gắn với ví dụ công sở.",
@@ -798,7 +852,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌmæn.jəˈfæk.tʃɚ/"
+        "us": "/ˌmæn.jəˈfæk.tʃɚ/",
+        "uk": "/ˌmæn.jəˈfæk.tʃə/"
       },
       "senses": [
         {
@@ -847,13 +902,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: manufacturer (n). Nhớ theo cặp: đồng nghĩa ≈ produce, make; trái nghĩa ≠ consume."
     },
     {
       "id": "manufacturer-n",
       "word": "manufacturer",
       "phonetic": {
-        "us": "/ˌmæn.jəˈfæk.tʃɚ.ɚ/"
+        "us": "/ˌmæn.jəˈfæk.tʃɚ.ɚ/",
+        "uk": "/ˌmæn.jəˈfæk.tʃə.ə/"
       },
       "senses": [
         {
@@ -892,13 +949,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: manufacture (v). Cụm hay ra thi: \"original manufacturer\"."
     },
     {
       "id": "margin-n",
       "word": "margin",
       "phonetic": {
-        "us": "/ˈmɑːr.dʒɪn/"
+        "us": "/ˈmɑːr.dʒɪn/",
+        "uk": "/ˈmɑː.dʒɪn/"
       },
       "senses": [
         {
@@ -931,7 +990,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"profit margin\" hoặc \"gross margin\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "markdown-n",
@@ -977,7 +1037,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ price cut, discount; trái nghĩa ≠ markup. Cụm hay ra thi: \"seasonal markdown\"."
     },
     {
       "id": "market-n",
@@ -1009,7 +1070,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "target market (thị trường mục tiêu)",
+        "niche market (thị trường ngách)"
+      ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A1): Ghi nhớ nghĩa “thị trường; chợ” gắn với ví dụ công sở.",
@@ -1020,7 +1084,8 @@
       "id": "market-share-n",
       "word": "market share",
       "phonetic": {
-        "us": "/ˈmɑːr.kɪt ˌʃer/"
+        "us": "/ˈmɑːr.kɪt ˌʃer/",
+        "uk": "/ˈmɑː.kɪt ˌʃeə/"
       },
       "senses": [
         {
@@ -1055,13 +1120,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"gain market share\" hoặc \"domestic market share\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "masonry-n",
       "word": "masonry",
       "phonetic": {
-        "us": "/ˈmeɪ.sən.ri/"
+        "us": "/ˈmeɪ.sən.ri/",
+        "uk": "/ˈmeɪ.sən.ri/"
       },
       "senses": [
         {
@@ -1096,13 +1163,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"masonry work\" hoặc \"masonry contractor\"."
     },
     {
       "id": "massive-adj",
       "word": "massive",
       "phonetic": {
-        "us": "/ˈmæs.ɪv/"
+        "us": "/ˈmæs.ɪv/",
+        "uk": "/ˈmæs.ɪv/"
       },
       "senses": [
         {
@@ -1127,7 +1196,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "massive rollout (triển khai ồ ạt)",
+        "massive backlog (tồn đọng khổng lồ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khổng lồ; quy mô rất lớn” gắn với ví dụ công sở.",
@@ -1142,14 +1214,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/məˈtɪr.i.əl/"
+        "us": "/məˈtɪr.i.əl/",
+        "uk": "/məˈtɪr.i.əl/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "vật liệu; tài liệu",
-          "definition_en": "a substance used to make things or information for study",
+          "meaning_vi": "vật liệu; tài liệu học tập/công việc",
+          "definition_en": "a physical substance used to make things, or written resources and information",
           "synonyms": [
             "substance",
             "supply"
@@ -1159,8 +1232,8 @@
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "vật liệu; tài liệu",
-          "definition_en": "a substance used to make things or information for study",
+          "meaning_vi": "đáng kể, trọng yếu (về mặt pháp lý/tài chính)",
+          "definition_en": "significant or relevant enough to affect a legal or financial decision",
           "synonyms": [
             "substance",
             "supply"
@@ -1188,13 +1261,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng substance / supply."
     },
     {
       "id": "maternity-leave-n",
       "word": "maternity leave",
       "phonetic": {
-        "us": "/məˈtɝː.nə.t̬i ˌliːv/"
+        "us": "/məˈtɝː.nə.t̬i ˌliːv/",
+        "uk": "/məˈtɜː.nə.ti ˌliːv/"
       },
       "senses": [
         {
@@ -1228,13 +1303,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"maternity leave benefits\" hoặc \"take maternity leave\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "maturity-n",
       "word": "maturity",
       "phonetic": {
-        "us": "/məˈtʃʊr.ə.t̬i/"
+        "us": "/məˈtʃʊr.ə.t̬i/",
+        "uk": "/məˈtʃʊr.ə.ti/"
       },
       "senses": [
         {
@@ -1270,13 +1347,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"maturity date\"."
     },
     {
       "id": "maximize-v",
       "word": "maximize",
       "phonetic": {
-        "us": "/ˈmæk.sə.maɪz/"
+        "us": "/ˈmæk.sə.maɪz/",
+        "uk": "/ˈmæk.sə.maɪz/"
       },
       "senses": [
         {
@@ -1318,7 +1397,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"maximize efficiency\"."
     },
     {
       "id": "measure-v",
@@ -1326,14 +1406,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmeʒ.ɚ/"
+        "us": "/ˈmeʒ.ɚ/",
+        "uk": "/ˈmeʒ.ə/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "biện pháp; đo lường",
-          "definition_en": "an action taken to achieve a result or to find size",
+          "meaning_vi": "đo lường, đánh giá định lượng",
+          "definition_en": "to find the exact size, amount, quality, or effectiveness of something",
           "synonyms": [
             "action",
             "assess"
@@ -1343,8 +1424,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "biện pháp; đo lường",
-          "definition_en": "an action taken to achieve a result or to find size",
+          "meaning_vi": "biện pháp giải quyết; đơn vị đo lường",
+          "definition_en": "an action taken to achieve a purpose, or a standard unit of quantity",
           "synonyms": [
             "action",
             "assess"
@@ -1378,7 +1459,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng action / assess."
     },
     {
       "id": "mediate-v",
@@ -1407,13 +1489,18 @@
       "tips": "Mẹo: Mediate a dispute.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "mediate a conflict (hòa giải mâu thuẫn)",
+        "mediate talks (đứng giữa điều phối đàm phán)"
+      ]
     },
     {
       "id": "mediation-n",
       "word": "mediation",
       "phonetic": {
-        "us": "/ˌmi.di.ˈeɪ.ʃən/"
+        "us": "/ˌmi.di.ˈeɪ.ʃən/",
+        "uk": "/ˌmi.di.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1448,7 +1535,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"mediation process\"."
     },
     {
       "id": "mediocre-adj",
@@ -1477,7 +1565,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Đánh giá chất lượng không đạt kỳ vọng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "mediocre results (kết quả trung bình kém)",
+        "mediocre service (dịch vụ xoàng xĩnh)"
+      ]
     },
     {
       "id": "mentor-n",
@@ -1485,7 +1577,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmen.tɔːr/"
+        "us": "/ˈmen.tɔːr/",
+        "uk": "/ˈmen.tɔː/"
       },
       "senses": [
         {
@@ -1509,11 +1602,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "assigned mentor (người cố vấn được phân công)",
+        "seek a mentor (tìm người dẫn dắt)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assigned mentor (người cố vấn được phân công)\" hoặc \"seek a mentor (tìm người dẫn dắt)\"."
     },
     {
       "id": "menu-n",
@@ -1521,7 +1618,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmen.juː/"
+        "us": "/ˈmen.juː/",
+        "uk": "/ˈmen.juː/"
       },
       "senses": [
         {
@@ -1545,17 +1643,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "seasonal menu (thực đơn theo mùa)",
+        "dropdown menu (trình đơn thả xuống)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"seasonal menu (thực đơn theo mùa)\" hoặc \"dropdown menu (trình đơn thả xuống)\"."
     },
     {
       "id": "merchandise-nv",
       "word": "merchandise",
       "phonetic": {
-        "us": "/ˈmɝː.tʃən.daɪs/"
+        "us": "/ˈmɝː.tʃən.daɪs/",
+        "uk": "/ˈmɜː.tʃən.daɪs/"
       },
       "senses": [
         {
@@ -1615,13 +1718,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý TOEIC: merchandise (hàng hóa bày bán) là danh từ không đếm được. Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "merchandising-n",
       "word": "merchandising",
       "phonetic": {
-        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/"
+        "us": "/ˈmɝː.tʃən.daɪ.zɪŋ/",
+        "uk": "/ˈmɜː.tʃən.daɪ.zɪŋ/"
       },
       "senses": [
         {
@@ -1657,13 +1762,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"visual merchandising\" hoặc \"merchandising display\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "merge-v",
       "word": "merge",
       "phonetic": {
-        "us": "/mɝdʒ/"
+        "us": "/mɝdʒ/",
+        "uk": "/mɜːdʒ/"
       },
       "senses": [
         {
@@ -1702,7 +1809,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"merge departments\" hoặc \"merge with a competitor\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "merger-n",
@@ -1710,7 +1818,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmɝː.dʒɚ/"
+        "us": "/ˈmɝː.dʒɚ/",
+        "uk": "/ˈmɜː.dʒə/"
       },
       "senses": [
         {
@@ -1747,7 +1856,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ combination, consolidation; trái nghĩa ≠ separation. Cụm hay ra thi: \"company merger\"."
     },
     {
       "id": "message-n",
@@ -1780,9 +1890,13 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "leave a message (để lại lời nhắn)",
+        "key message (thông điệp chủ đạo)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"leave a message (để lại lời nhắn)\" hoặc \"key message (thông điệp chủ đạo)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "method-n",
@@ -1790,7 +1904,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmeθ.əd/"
+        "us": "/ˈmeθ.əd/",
+        "uk": "/ˈmeθ.əd/"
       },
       "senses": [
         {
@@ -1825,7 +1940,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng approach / technique. Cụm hay ra thi: \"payment method\"."
     },
     {
       "id": "meticulous-adj",
@@ -1854,13 +1970,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hay khen nhân viên cẩn thận trong thư giới thiệu (recommendation).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "meticulous planning (lập kế hoạch tỉ mỉ)",
+        "meticulous audit (kiểm toán kỹ lưỡng)"
+      ]
     },
     {
       "id": "milestone-n",
       "word": "milestone",
       "phonetic": {
-        "us": "/ˈmaɪl.ˌstoʊn/"
+        "us": "/ˈmaɪl.ˌstoʊn/",
+        "uk": "/ˈmaɪl.ˌstəʊn/"
       },
       "senses": [
         {
@@ -1893,7 +2014,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"reach a milestone\" hoặc \"project milestone\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "minibar-n",
@@ -1933,13 +2055,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hotel minibar\" hoặc \"stocked minibar\"."
     },
     {
       "id": "minimize-v",
       "word": "minimize",
       "phonetic": {
-        "us": "/ˈmɪn.ə.maɪz/"
+        "us": "/ˈmɪn.ə.maɪz/",
+        "uk": "/ˈmɪn.ə.maɪz/"
       },
       "senses": [
         {
@@ -1981,7 +2105,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"minimize risks\"."
     },
     {
       "id": "minimum-n",
@@ -1989,14 +2114,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmɪn.ə.məm/"
+        "us": "/ˈmɪn.ə.məm/",
+        "uk": "/ˈmɪn.ə.məm/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "mức tối thiểu; tối thiểu",
-          "definition_en": "the smallest amount or number allowed",
+          "meaning_vi": "mức tối thiểu, giới hạn thấp nhất",
+          "definition_en": "the smallest amount, number, or level allowed or required",
           "synonyms": [
             "least",
             "lowest"
@@ -2008,8 +2134,8 @@
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "mức tối thiểu; tối thiểu",
-          "definition_en": "the smallest amount or number allowed",
+          "meaning_vi": "tối thiểu, ít nhất có thể",
+          "definition_en": "being the smallest possible or lowest permitted amount or level",
           "synonyms": [
             "least",
             "lowest"
@@ -2039,13 +2165,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ least, lowest; trái nghĩa ≠ maximum."
     },
     {
       "id": "minimum-order-quantity-n",
       "word": "minimum order quantity",
       "phonetic": {
-        "us": "/ˈmɪn.ə.məm ˈɔːr.dər ˈkwɑːn.tə.ti/"
+        "us": "/ˈmɪn.ə.məm ˈɔːr.dər ˈkwɑːn.tə.ti/",
+        "uk": "/ˈmɪn.ɪ.məm ˈɔː.də ˈkwɒn.tə.ti/"
       },
       "senses": [
         {
@@ -2079,13 +2207,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"minimum order quantity requirement\" hoặc \"meet the minimum order quantity\"."
     },
     {
       "id": "minute-n",
       "word": "minute",
       "phonetic": {
-        "us": "/ˈmɪn.ɪt/"
+        "us": "/ˈmɪn.ɪt/",
+        "uk": "/ˈmɪn.ɪt/"
       },
       "senses": [
         {
@@ -2137,13 +2267,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"meeting minutes\"."
     },
     {
       "id": "misstatement-n",
       "word": "misstatement",
       "phonetic": {
-        "us": "/ˌmɪsˈsteɪt.mənt/"
+        "us": "/ˌmɪsˈsteɪt.mənt/",
+        "uk": "/ˌmɪsˈsteɪt.mənt/"
       },
       "senses": [
         {
@@ -2179,13 +2311,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"material misstatement\"."
     },
     {
       "id": "mitigate-v",
       "word": "mitigate",
       "phonetic": {
-        "us": "/ˈmɪ.tə.ˌɡeɪt/"
+        "us": "/ˈmɪ.tə.ˌɡeɪt/",
+        "uk": "/ˈmɪ.tə.ˌɡeɪt/"
       },
       "senses": [
         {
@@ -2226,13 +2360,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"mitigate risk\" hoặc \"mitigate the impact\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "mobilization-n",
       "word": "mobilization",
       "phonetic": {
-        "us": "/ˌmoʊ.bəl.əˈzeɪ.ʃən/"
+        "us": "/ˌmoʊ.bəl.əˈzeɪ.ʃən/",
+        "uk": "/ˌməʊ.bəl.əˈzeɪ.ʃən/"
       },
       "senses": [
         {
@@ -2271,13 +2407,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: mobilize (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "mobilize-v",
       "word": "mobilize",
       "phonetic": {
-        "us": "/ˈmoʊ.bə.ˌlaɪz/"
+        "us": "/ˈmoʊ.bə.ˌlaɪz/",
+        "uk": "/ˈməʊ.bə.ˌlaɪz/"
       },
       "senses": [
         {
@@ -2322,13 +2460,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: mobilization (n). Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise)."
     },
     {
       "id": "moisture-n",
       "word": "moisture",
       "phonetic": {
-        "us": "/ˈmɔɪs.tʃɚ/"
+        "us": "/ˈmɔɪs.tʃɚ/",
+        "uk": "/ˈmɔɪs.tʃə/"
       },
       "senses": [
         {
@@ -2363,13 +2503,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"moisture level\" hoặc \"measure moisture\"."
     },
     {
       "id": "mold-n",
       "word": "mold",
       "phonetic": {
-        "us": "/moʊld/"
+        "us": "/moʊld/",
+        "uk": "/məʊld/"
       },
       "senses": [
         {
@@ -2404,7 +2546,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"remove mold\" hoặc \"mold inspection\"."
     },
     {
       "id": "monday-n",
@@ -2444,7 +2587,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"next Monday\" hoặc \"Monday morning\"."
     },
     {
       "id": "monitor-v",
@@ -2452,14 +2596,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmɑː.nə.t̬ɚ/"
+        "us": "/ˈmɑː.nə.t̬ɚ/",
+        "uk": "/ˈmɒn.ɪ.tə/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "theo dõi; màn hình",
-          "definition_en": "to watch and check a process over time",
+          "meaning_vi": "theo dõi, giám sát định kỳ",
+          "definition_en": "to watch, check, and track a process, system, or performance over time",
           "synonyms": [
             "track",
             "observe"
@@ -2471,8 +2616,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "theo dõi; màn hình",
-          "definition_en": "to watch and check a process over time",
+          "meaning_vi": "màn hình máy tính; thiết bị giám sát",
+          "definition_en": "a display screen for a computer or a device used to check conditions continuously",
           "synonyms": [
             "track",
             "observe"
@@ -2508,7 +2653,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ track, observe; trái nghĩa ≠ ignore."
     },
     {
       "id": "monopolize-v",
@@ -2537,7 +2683,11 @@
       "tips": "Mẹo: Monopolize the market.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "monopolize the market (độc chiếm thị trường)",
+        "monopolize the meeting (chiếm hết thời gian họp)"
+      ]
     },
     {
       "id": "month-n",
@@ -2586,13 +2736,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Họ từ liên quan: monthly (adj). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng calendar month."
     },
     {
       "id": "monthly-adjadv",
       "word": "monthly",
       "phonetic": {
-        "us": "/ˈmʌnθ.li/"
+        "us": "/ˈmʌnθ.li/",
+        "uk": "/ˈmʌnθ.li/"
       },
       "senses": [
         {
@@ -2653,7 +2805,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: month (n)."
     },
     {
       "id": "morale-n",
@@ -2682,13 +2835,18 @@
       "tips": "Mẹo: Boost/Improve staff morale.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "boost staff morale (nâng cao tinh thần nhân viên)",
+        "low morale (tinh thần làm việc sa sút)"
+      ]
     },
     {
       "id": "moratorium-n",
       "word": "moratorium",
       "phonetic": {
-        "us": "/ˌmɔ.rə.ˈtɔ.ri.əm/"
+        "us": "/ˌmɔ.rə.ˈtɔ.ri.əm/",
+        "uk": "/ˌmɔ.rə.ˈtɔ.ri.əm/"
       },
       "senses": [
         {
@@ -2721,7 +2879,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"payment moratorium\" hoặc \"impose a moratorium\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "mortgage-n",
@@ -2729,7 +2888,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmɔːr.ɡɪdʒ/"
+        "us": "/ˈmɔːr.ɡɪdʒ/",
+        "uk": "/ˈmɔː.ɡɪdʒ/"
       },
       "senses": [
         {
@@ -2753,17 +2913,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "mortgage payment (khoản trả góp thế chấp)",
+        "fixed-rate mortgage (vay mua nhà lãi suất cố định)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"mortgage payment (khoản trả góp thế chấp)\" hoặc \"fixed-rate mortgage (vay mua nhà lãi suất cố định)\"."
     },
     {
       "id": "mortgagor-n",
       "word": "mortgagor",
       "phonetic": {
-        "us": "/ˈmɔːr.ɡɪ.dʒɚ/"
+        "us": "/ˈmɔːr.ɡɪ.dʒɚ/",
+        "uk": "/ˈmɔː.ɡɪ.dʒə/"
       },
       "senses": [
         {
@@ -2799,7 +2964,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"mortgagor's obligations\" hoặc \"mortgagor's property\"."
     },
     {
       "id": "motivate-v",
@@ -2807,7 +2973,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈmoʊ.t̬ə.veɪt/"
+        "us": "/ˈmoʊ.t̬ə.veɪt/",
+        "uk": "/ˈməʊ.tə.veɪt/"
       },
       "senses": [
         {
@@ -2850,7 +3017,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ inspire, encourage; trái nghĩa ≠ discourage. Cụm hay ra thi: \"motivate a team\"."
     },
     {
       "id": "mundane-adj",
@@ -2879,7 +3047,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'mundane tasks / routine'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "mundane tasks (công việc nhàm chán lặp lại)",
+        "mundane routine (thói quen thường nhật)"
+      ]
     },
     {
       "id": "myriad-n",
@@ -2908,7 +3080,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'a myriad of + N số nhiều' = rất nhiều.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "myriad of options (vô số lựa chọn)",
+        "myriad challenges (muôn vàn thách thức)"
+      ]
     }
   ],
   "total": 67

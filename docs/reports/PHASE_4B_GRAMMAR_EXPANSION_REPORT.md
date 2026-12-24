@@ -4,7 +4,7 @@
 - **Repository:** `vuphuc1996/Toeic`
 - **Branch chính thức:** `main` (baseline HEAD: `a0e74f6ec08d8a9089157e9f5d74af0aa8e33f83`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái GitHub:** `COMMIT: NOT_COMMITTED` · `PUSH: NOT_PUSHED` · `DEPLOY: NOT_VERIFIED` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token)
+- **Trạng thái GitHub (đối soát sau khi chủ sở hữu push):** Baseline Phase 4B đã được chủ sở hữu push lên `main` tại `6932c69d8a6855bc0854177b2fe40e475c8d227d` (lưu ý: môi trường container không có `.git`, `gh` CLI hoặc GitHub token nên không thể tự xác minh trực tiếp qua API GitHub).
 
 ## 1. Bảng KPI Thực Tế
 

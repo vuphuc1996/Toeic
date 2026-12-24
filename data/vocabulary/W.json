@@ -8,7 +8,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/weɪdʒ/"
+        "us": "/weɪdʒ/",
+        "uk": "/weɪdʒ/"
       },
       "senses": [
         {
@@ -43,7 +44,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng pay / earnings. Cụm hay ra thi: \"hourly wage\"."
     },
     {
       "id": "waiter-n",
@@ -76,15 +78,20 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "ask the waiter (nhờ nhân viên phục vụ)",
+        "polite waiter (phục vụ lịch sự)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ask the waiter (nhờ nhân viên phục vụ)\" hoặc \"polite waiter (phục vụ lịch sự)\"."
     },
     {
       "id": "waive-v",
       "word": "waive",
       "phonetic": {
-        "us": "/weɪv/"
+        "us": "/weɪv/",
+        "uk": "/weɪv/"
       },
       "senses": [
         {
@@ -115,7 +122,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "waive a fee (miễn phí)",
+        "waive a requirement (bỏ qua một yêu cầu)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “miễn trừ; bỏ qua (quyền/phí)” gắn với ngữ cảnh công việc.",
@@ -128,7 +138,8 @@
       "id": "waiver-n",
       "word": "waiver",
       "phonetic": {
-        "us": "/ˈweɪ.vɚ/"
+        "us": "/ˈweɪ.vɚ/",
+        "uk": "/ˈweɪ.və/"
       },
       "senses": [
         {
@@ -161,13 +172,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"liability waiver\" hoặc \"waiver form\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "warehouse-n",
       "word": "warehouse",
       "phonetic": {
-        "us": "/ˈwer.haʊs/"
+        "us": "/ˈwer.haʊs/",
+        "uk": "/ˈweə.haʊs/"
       },
       "senses": [
         {
@@ -205,13 +218,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng storage facility / depot. Cụm hay ra thi: \"warehouse manager\"."
     },
     {
       "id": "warehouseman-n",
       "word": "warehouseman",
       "phonetic": {
-        "us": "/ˈwer.haʊs.mən/"
+        "us": "/ˈwer.haʊs.mən/",
+        "uk": "/ˈweə.haʊs.mən/"
       },
       "senses": [
         {
@@ -244,13 +259,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assistant warehouseman\" hoặc \"bonded warehouseman\"."
     },
     {
       "id": "warehousing-n",
       "word": "warehousing",
       "phonetic": {
-        "us": "/ˈwer.haʊ.zɪŋ/"
+        "us": "/ˈwer.haʊ.zɪŋ/",
+        "uk": "/ˈweə.haʊ.zɪŋ/"
       },
       "senses": [
         {
@@ -286,13 +303,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"warehousing costs\" hoặc \"warehousing contract\"."
     },
     {
       "id": "warrant-v",
       "word": "warrant",
       "phonetic": {
-        "us": "/ˈwɔːr.ənt/"
+        "us": "/ˈwɔːr.ənt/",
+        "uk": "/ˈwɔːr.ənt/"
       },
       "senses": [
         {
@@ -323,7 +342,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "warrant attention (đáng lưu tâm)",
+        "warrant an audit (cần phải kiểm toán)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “đáng; đòi hỏi; bảo đảm” gắn với ngữ cảnh công việc.",
@@ -336,7 +358,8 @@
       "id": "warranty-n",
       "word": "warranty",
       "phonetic": {
-        "us": "/ˈwɔːr.ən.t̬i/"
+        "us": "/ˈwɔːr.ən.t̬i/",
+        "uk": "/ˈwɔːr.ən.ti/"
       },
       "senses": [
         {
@@ -373,13 +396,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: warranty (phiếu bảo hành sản phẩm) ≠ guarantee (sự bảo đảm chung/bảo lãnh). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng guarantee."
     },
     {
       "id": "warranty-claim-n",
       "word": "warranty claim",
       "phonetic": {
-        "us": "/ˈwɔːr.ən.ti kleɪm/"
+        "us": "/ˈwɔːr.ən.ti kleɪm/",
+        "uk": "/ˈwɔːr.ən.ti kleɪm/"
       },
       "senses": [
         {
@@ -414,7 +439,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"file a warranty claim\" hoặc \"process a warranty claim\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "waste-v",
@@ -422,14 +448,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/weɪst/"
+        "us": "/weɪst/",
+        "uk": "/weɪst/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "lãng phí; chất thải",
-          "definition_en": "unwanted material or to use more than necessary",
+          "meaning_vi": "lãng phí (thời gian/tiền bạc/tài nguyên)",
+          "definition_en": "to use more money, time, or resources than necessary or without benefit",
           "synonyms": [
             "garbage",
             "misuse"
@@ -441,8 +468,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "lãng phí; chất thải",
-          "definition_en": "unwanted material or to use more than necessary",
+          "meaning_vi": "chất thải, phế phẩm; sự lãng phí",
+          "definition_en": "unwanted material discarded after use, or unnecessary loss of resources",
           "synonyms": [
             "garbage",
             "misuse"
@@ -478,13 +505,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ garbage, misuse; trái nghĩa ≠ conserve."
     },
     {
       "id": "waybill-n",
       "word": "waybill",
       "phonetic": {
-        "us": "/ˈweɪ.bɪl/"
+        "us": "/ˈweɪ.bɪl/",
+        "uk": "/ˈweɪ.bɪl/"
       },
       "senses": [
         {
@@ -519,13 +548,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"air waybill\" hoặc \"sea waybill\"."
     },
     {
       "id": "wealth-n",
       "word": "wealth",
       "phonetic": {
-        "us": "/welθ/"
+        "us": "/welθ/",
+        "uk": "/welθ/"
       },
       "senses": [
         {
@@ -550,7 +581,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "wealth of experience (bề dày kinh nghiệm)",
+        "wealth management (quản lý tài sản)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “sự giàu có; khối tài sản” gắn với ngữ cảnh công việc.",
@@ -595,13 +629,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Ghi nhớ qua cụm chuẩn: \"Wednesday morning\"."
     },
     {
       "id": "weekday-n",
       "word": "weekday",
       "phonetic": {
-        "us": "/ˈwiːk.deɪ/"
+        "us": "/ˈwiːk.deɪ/",
+        "uk": "/ˈwiːk.deɪ/"
       },
       "senses": [
         {
@@ -640,7 +676,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ business day; trái nghĩa ≠ weekend. Cụm hay ra thi: \"weekday schedule\"."
     },
     {
       "id": "weekend-n",
@@ -684,7 +721,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ Saturday and Sunday; trái nghĩa ≠ weekday. Cụm hay ra thi: \"over the weekend\"."
     },
     {
       "id": "weekly-adjadv",
@@ -744,13 +782,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ every week; trái nghĩa ≠ daily, monthly."
     },
     {
       "id": "welfare-n",
       "word": "welfare",
       "phonetic": {
-        "us": "/ˈwel.fer/"
+        "us": "/ˈwel.fer/",
+        "uk": "/ˈwel.feə/"
       },
       "senses": [
         {
@@ -775,7 +815,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "employee welfare (phúc lợi nhân viên)",
+        "social welfare (an sinh xã hội)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phúc lợi; an sinh” gắn với ngữ cảnh công việc.",
@@ -790,7 +833,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwel.nəs/"
+        "us": "/ˈwel.nəs/",
+        "uk": "/ˈwel.nəs/"
       },
       "senses": [
         {
@@ -814,31 +858,36 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "wellness program (chương trình chăm sóc sức khỏe)",
+        "corporate wellness (sức khỏe doanh nghiệp)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ness biến tính từ thành danh từ trừu tượng chỉ tính chất. Cụm hay ra thi: \"wellness program (chương trình chăm sóc sức khỏe)\"."
     },
     {
       "id": "wholesale-n",
       "word": "wholesale",
       "phonetic": {
-        "us": "/ˈhoʊl.ˌseɪl/"
+        "us": "/ˈhoʊl.ˌseɪl/",
+        "uk": "/ˈhəʊl.ˌseɪl/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "bán buôn; sỉ",
-          "definition_en": "the activity of selling goods in large quantities to businesses",
+          "meaning_vi": "hoạt động bán buôn, bán sỉ",
+          "definition_en": "the sale of goods in large quantities to retailers rather than end consumers",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "adj",
-          "meaning_vi": "bán buôn; sỉ",
-          "definition_en": "the activity of selling goods in large quantities to businesses",
+          "meaning_vi": "theo giá sỉ, bán buôn số lượng lớn",
+          "definition_en": "relating to buying or selling goods in bulk at discounted trade prices",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -865,13 +914,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"wholesale price\"."
     },
     {
       "id": "wholesaler-n",
       "word": "wholesaler",
       "phonetic": {
-        "us": "/ˈhoʊlˌseɪ.lɚ/"
+        "us": "/ˈhoʊlˌseɪ.lɚ/",
+        "uk": "/ˈhəʊlˌseɪ.lə/"
       },
       "senses": [
         {
@@ -907,13 +958,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"regional wholesaler\" hoặc \"authorized wholesaler\"."
     },
     {
       "id": "widespread-adj",
       "word": "widespread",
       "phonetic": {
-        "us": "/ˈwaɪd.spred/"
+        "us": "/ˈwaɪd.spred/",
+        "uk": "/ˈwaɪd.spred/"
       },
       "senses": [
         {
@@ -938,7 +991,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "widespread adoption (áp dụng rộng rãi)",
+        "widespread outage (mất kết nối diện rộng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “rộng khắp; phổ biến” gắn với ngữ cảnh công việc.",
@@ -953,7 +1009,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwɪl.ɪŋ/"
+        "us": "/ˈwɪl.ɪŋ/",
+        "uk": "/ˈwɪl.ɪŋ/"
       },
       "senses": [
         {
@@ -990,7 +1047,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ ready, eager; trái nghĩa ≠ unwilling. Cụm hay ra thi: \"willing to help\"."
     },
     {
       "id": "windy-adj",
@@ -1023,9 +1081,13 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "windy conditions (thời tiết nhiều gió)",
+        "windy coast (bờ biển lộng gió)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"windy conditions (thời tiết nhiều gió)\" hoặc \"windy coast (bờ biển lộng gió)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "wire-transfer-n",
@@ -1033,7 +1095,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwaɪr ˌtræns.fɝː/"
+        "us": "/ˈwaɪr ˌtræns.fɝː/",
+        "uk": "/ˈwaɪə ˌtræns.fɜː/"
       },
       "senses": [
         {
@@ -1057,17 +1120,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "send a wire transfer (chuyển khoản điện tử)",
+        "international wire transfer (chuyển tiền quốc tế)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"send a wire transfer (chuyển khoản điện tử)\" hoặc \"international wire transfer (chuyển tiền quốc tế)\"."
     },
     {
       "id": "wiring-n",
       "word": "wiring",
       "phonetic": {
-        "us": "/ˈwaɪ.rɪŋ/"
+        "us": "/ˈwaɪ.rɪŋ/",
+        "uk": "/ˈwaɪ.rɪŋ/"
       },
       "senses": [
         {
@@ -1102,13 +1170,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"electrical wiring\" hoặc \"wiring diagram\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "withdraw-v",
       "word": "withdraw",
       "phonetic": {
-        "us": "/wɪðˈdrɔː/"
+        "us": "/wɪðˈdrɔː/",
+        "uk": "/wɪðˈdrɔː/"
       },
       "senses": [
         {
@@ -1161,13 +1231,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: withdrawal (n). Động từ bất quy tắc: withdraw – withdrew – withdrawn."
     },
     {
       "id": "withdrawal-n",
       "word": "withdrawal",
       "phonetic": {
-        "us": "/wɪðˈdrɔː.əl/"
+        "us": "/wɪðˈdrɔː.əl/",
+        "uk": "/wɪðˈdrɔː.əl/"
       },
       "senses": [
         {
@@ -1206,13 +1278,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: withdraw (v). Cụm hay ra thi: \"cash withdrawal\"."
     },
     {
       "id": "withhold-v",
       "word": "withhold",
       "phonetic": {
-        "us": "/wɪθ.ˈhoʊld/"
+        "us": "/wɪθ.ˈhoʊld/",
+        "uk": "/wɪθ.ˈhəʊld/"
       },
       "senses": [
         {
@@ -1251,13 +1325,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: withhold – withheld – withheld. Cụm hay ra thi: \"withhold payment\"."
     },
     {
       "id": "withholding-n",
       "word": "withholding",
       "phonetic": {
-        "us": "/wɪθ.ˈhoʊl.dɪŋ/"
+        "us": "/wɪθ.ˈhoʊl.dɪŋ/",
+        "uk": "/wɪθ.ˈhəʊl.dɪŋ/"
       },
       "senses": [
         {
@@ -1290,13 +1366,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax withholding\" hoặc \"withholding tax\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "withholding-tax-n",
       "word": "withholding tax",
       "phonetic": {
-        "us": "/wɪðˈhoʊl.dɪŋ ˌtæks/"
+        "us": "/wɪðˈhoʊl.dɪŋ ˌtæks/",
+        "uk": "/wɪðˈhəʊl.dɪŋ ˌtæks/"
       },
       "senses": [
         {
@@ -1332,7 +1410,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"withholding tax rate\" hoặc \"withholding tax deduction\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "within-adv",
@@ -1340,14 +1419,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/wɪˈðɪn/"
+        "us": "/wɪˈðɪn/",
+        "uk": "/wɪˈðɪn/"
       },
       "senses": [
         {
           "pos": "adv",
           "cefr_level": "A2",
-          "meaning_vi": "trong vòng; bên trong",
-          "definition_en": "inside a particular area or before a period ends",
+          "meaning_vi": "bên trong (không có tân ngữ theo sau)",
+          "definition_en": "inside a building, area, or enclosed space",
           "synonyms": [
             "inside",
             "less than"
@@ -1359,8 +1439,8 @@
         {
           "pos": "prep",
           "cefr_level": "A2",
-          "meaning_vi": "trong vòng; bên trong",
-          "definition_en": "inside a particular area or before a period ends",
+          "meaning_vi": "trong vòng (thời hạn/phạm vi); bên trong",
+          "definition_en": "before a specified period ends, or inside the limits of an area or policy",
           "synonyms": [
             "inside",
             "less than"
@@ -1390,7 +1470,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adv / prep): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ inside, less than; trái nghĩa ≠ outside."
     },
     {
       "id": "withstand-v",
@@ -1398,7 +1479,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/wɪðˈstænd/"
+        "us": "/wɪðˈstænd/",
+        "uk": "/wɪðˈstænd/"
       },
       "senses": [
         {
@@ -1441,13 +1523,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: withstand – withstood – withstood. Nhớ theo cặp: đồng nghĩa ≈ resist, endure; trái nghĩa ≠ succumb."
     },
     {
       "id": "witness-v",
       "word": "witness",
       "phonetic": {
-        "us": "/ˈwɪt.nəs/"
+        "us": "/ˈwɪt.nəs/",
+        "uk": "/ˈwɪt.nəs/"
       },
       "senses": [
         {
@@ -1478,7 +1562,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "witness a surge (chứng kiến đợt tăng vọt)",
+        "witness a signature (làm chứng chữ ký)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “chứng kiến; làm chứng” gắn với ngữ cảnh công việc.",
@@ -1491,7 +1578,8 @@
       "id": "work-order-n",
       "word": "work order",
       "phonetic": {
-        "us": "/ˈwɝk ˌɔr.dɚ/"
+        "us": "/ˈwɝk ˌɔr.dɚ/",
+        "uk": "/ˈwɜːk ˌɔː.də/"
       },
       "senses": [
         {
@@ -1527,13 +1615,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"issue a work order\" hoặc \"work order number\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "work-permit-n",
       "word": "work permit",
       "phonetic": {
-        "us": "/ˈwɝːk pɚˌmɪt/"
+        "us": "/ˈwɝːk pɚˌmɪt/",
+        "uk": "/ˈwɜːk pəˌmɪt/"
       },
       "senses": [
         {
@@ -1568,13 +1658,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"valid work permit\" hoặc \"apply for a work permit\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "workflow-n",
       "word": "workflow",
       "phonetic": {
-        "us": "/ˈwɝːk.floʊ/"
+        "us": "/ˈwɝːk.floʊ/",
+        "uk": "/ˈwɜːk.fləʊ/"
       },
       "senses": [
         {
@@ -1609,13 +1701,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"approval workflow\" hoặc \"streamline workflow\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "workforce-n",
       "word": "workforce",
       "phonetic": {
-        "us": "/ˈwɝk.ˌfɔrs/"
+        "us": "/ˈwɝk.ˌfɔrs/",
+        "uk": "/ˈwɜːk.ˌfɔːs/"
       },
       "senses": [
         {
@@ -1648,13 +1742,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"skilled workforce\" hoặc \"workforce planning\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "workforce-planning-n",
       "word": "workforce planning",
       "phonetic": {
-        "us": "/ˈwɜːrk.fɔːrs ˈplæn.ɪŋ/"
+        "us": "/ˈwɜːrk.fɔːrs ˈplæn.ɪŋ/",
+        "uk": "/ˈwɜːrk.fɔːs ˈplæn.ɪŋ/"
       },
       "senses": [
         {
@@ -1689,13 +1785,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"strategic workforce planning\" hoặc \"workforce planning model\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "working-capital-n",
       "word": "working capital",
       "phonetic": {
-        "us": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/"
+        "us": "/ˈwɝː.kɪŋ ˌkæp.ɪ.t̬ə l/",
+        "uk": "/ˈwɜː.kɪŋ ˌkæp.ɪ.tə l/"
       },
       "senses": [
         {
@@ -1730,7 +1828,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"working capital requirement\" hoặc \"sufficient working capital\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "workload-n",
@@ -1738,7 +1837,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwɝːk.loʊd/"
+        "us": "/ˈwɝːk.loʊd/",
+        "uk": "/ˈwɜːk.ləʊd/"
       },
       "senses": [
         {
@@ -1762,17 +1862,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "heavy workload (khối lượng công việc nặng)",
+        "manage workload (phân bổ công việc hợp lý)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"heavy workload (khối lượng công việc nặng)\" hoặc \"manage workload (phân bổ công việc hợp lý)\"."
     },
     {
       "id": "workplace-n",
       "word": "workplace",
       "phonetic": {
-        "us": "/ˈwɝk.ˌpleɪs/"
+        "us": "/ˈwɝk.ˌpleɪs/",
+        "uk": "/ˈwɜːk.ˌpleɪs/"
       },
       "senses": [
         {
@@ -1805,13 +1910,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"workplace safety\" hoặc \"workplace policy\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "workplace-safety-n",
       "word": "workplace safety",
       "phonetic": {
-        "us": "/ˈwɜːrk.pleɪs ˈseɪf.ti/"
+        "us": "/ˈwɜːrk.pleɪs ˈseɪf.ti/",
+        "uk": "/ˈwɜːrk.pleɪs ˈseɪf.ti/"
       },
       "senses": [
         {
@@ -1844,7 +1951,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"workplace safety rules\" hoặc \"workplace safety inspection\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "workshop-n",
@@ -1852,7 +1960,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈwɝːk.ʃɑːp/"
+        "us": "/ˈwɝːk.ʃɑːp/",
+        "uk": "/ˈwɜːk.ʃɒp/"
       },
       "senses": [
         {
@@ -1887,13 +1996,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng seminar / training session. Cụm hay ra thi: \"training workshop\"."
     },
     {
       "id": "workspace-n",
       "word": "workspace",
       "phonetic": {
-        "us": "/ˈwɝk.ˌspeɪs/"
+        "us": "/ˈwɝk.ˌspeɪs/",
+        "uk": "/ˈwɜːk.ˌspeɪs/"
       },
       "senses": [
         {
@@ -1928,13 +2039,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"shared workspace\" hoặc \"workspace design\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "workstation-n",
       "word": "workstation",
       "phonetic": {
-        "us": "/ˈwɝːkˌsteɪ.ʃən/"
+        "us": "/ˈwɝːkˌsteɪ.ʃən/",
+        "uk": "/ˈwɜːkˌsteɪ.ʃən/"
       },
       "senses": [
         {
@@ -1970,7 +2083,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"computer workstation\"."
     },
     {
       "id": "worldwide-adj",
@@ -1978,14 +2092,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌwɝːldˈwaɪd/"
+        "us": "/ˌwɝːldˈwaɪd/",
+        "uk": "/ˌwɜːldˈwaɪd/"
       },
       "senses": [
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "trên toàn thế giới",
-          "definition_en": "happening or existing throughout the world",
+          "meaning_vi": "trên toàn thế giới, phạm vi toàn cầu",
+          "definition_en": "existing, operating, or extending across all countries of the world",
           "synonyms": [
             "global",
             "international"
@@ -1997,8 +2112,8 @@
         {
           "pos": "adv",
           "cefr_level": "B1",
-          "meaning_vi": "trên toàn thế giới",
-          "definition_en": "happening or existing throughout the world",
+          "meaning_vi": "trên khắp thế giới (trạng từ bổ nghĩa động từ)",
+          "definition_en": "in or across every part of the world",
           "synonyms": [
             "global",
             "international"
@@ -2028,13 +2143,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ global, international; trái nghĩa ≠ local."
     },
     {
       "id": "write-off-n",
       "word": "write-off",
       "phonetic": {
-        "us": "/ˈraɪtˌɔf/"
+        "us": "/ˈraɪtˌɔf/",
+        "uk": "/ˈraɪt.ɒf/"
       },
       "senses": [
         {
@@ -2070,7 +2187,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bad-debt write-off\" hoặc \"record a write-off\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     }
   ],
   "total": 48

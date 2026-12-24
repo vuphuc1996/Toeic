@@ -6,7 +6,8 @@
       "id": "package-nv",
       "word": "package",
       "phonetic": {
-        "us": "/ˈpæk.ɪdʒ/"
+        "us": "/ˈpæk.ɪdʒ/",
+        "uk": "/ˈpæk.ɪdʒ/"
       },
       "senses": [
         {
@@ -67,13 +68,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: packaging (n)."
     },
     {
       "id": "packaging-n",
       "word": "packaging",
       "phonetic": {
-        "us": "/ˈpæk.ɪ.dʒɪŋ/"
+        "us": "/ˈpæk.ɪ.dʒɪŋ/",
+        "uk": "/ˈpæk.ɪ.dʒɪŋ/"
       },
       "senses": [
         {
@@ -115,13 +118,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: package (v). Cụm hay ra thi: \"protective packaging\"."
     },
     {
       "id": "packaging-line-n",
       "word": "packaging line",
       "phonetic": {
-        "us": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/"
+        "us": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/",
+        "uk": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/"
       },
       "senses": [
         {
@@ -157,13 +162,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"packaging line operator\" hoặc \"packaging line speed\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "packing-list-n",
       "word": "packing list",
       "phonetic": {
-        "us": "/ˈpæk.ɪŋ lɪst/"
+        "us": "/ˈpæk.ɪŋ lɪst/",
+        "uk": "/ˈpæk.ɪŋ lɪst/"
       },
       "senses": [
         {
@@ -197,13 +204,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prepare a packing list\" hoặc \"packing list details\"."
     },
     {
       "id": "pact-n",
       "word": "pact",
       "phonetic": {
-        "us": "/pækt/"
+        "us": "/pækt/",
+        "uk": "/pækt/"
       },
       "senses": [
         {
@@ -228,7 +237,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "trade pact (hiệp ước thương mại)",
+        "sign a pact (ký thỏa ước)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “hiệp ước; thỏa thuận” gắn với ví dụ công sở.",
@@ -241,7 +253,8 @@
       "id": "pallet-n",
       "word": "pallet",
       "phonetic": {
-        "us": "/ˈpæl.ɪt/"
+        "us": "/ˈpæl.ɪt/",
+        "uk": "/ˈpæl.ɪt/"
       },
       "senses": [
         {
@@ -276,7 +289,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"wooden pallet\" hoặc \"load a pallet\"."
     },
     {
       "id": "palliative-adj",
@@ -305,13 +319,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Dùng cho giải pháp xoa dịu tạm thời.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "palliative measure (biện pháp tạm xoa dịu)",
+        "palliative care (chăm sóc giảm nhẹ)"
+      ]
     },
     {
       "id": "pamphlet-n",
       "word": "pamphlet",
       "phonetic": {
-        "us": "/ˈpæm.flət/"
+        "us": "/ˈpæm.flət/",
+        "uk": "/ˈpæm.flət/"
       },
       "senses": [
         {
@@ -336,7 +355,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "informational pamphlet (tờ rơi thông tin)",
+        "distribute pamphlets (phát tờ gấp)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ rơi; tập sách mỏng” gắn với ví dụ công sở.",
@@ -349,7 +371,8 @@
       "id": "panel-n",
       "word": "panel",
       "phonetic": {
-        "us": "/ˈpæn.əl/"
+        "us": "/ˈpæn.əl/",
+        "uk": "/ˈpæn.əl/"
       },
       "senses": [
         {
@@ -374,7 +397,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "review panel (hội đồng thẩm định)",
+        "solar panel (tấm pin năng lượng mặt trời)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “hội đồng; bảng điều khiển” gắn với ví dụ công sở.",
@@ -387,7 +413,8 @@
       "id": "paperwork-n",
       "word": "paperwork",
       "phonetic": {
-        "us": "/ˈpeɪ.pər.wɜːrk/"
+        "us": "/ˈpeɪ.pər.wɜːrk/",
+        "uk": "/ˈpeɪ.pə.wɜːrk/"
       },
       "senses": [
         {
@@ -412,7 +439,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "complete paperwork (hoàn tất thủ tục giấy tờ)",
+        "mountain of paperwork (đống hồ sơ giấy tờ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “giấy tờ hành chính” gắn với ví dụ công sở.",
@@ -425,7 +455,8 @@
       "id": "parallel-adj",
       "word": "parallel",
       "phonetic": {
-        "us": "/ˈper.ə.lel/"
+        "us": "/ˈper.ə.lel/",
+        "uk": "/ˈper.ə.lel/"
       },
       "senses": [
         {
@@ -450,7 +481,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "parallel tracks (quy trình song song)",
+        "draw a parallel (so sánh tương đồng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “song song; tương đồng” gắn với ví dụ công sở.",
@@ -463,7 +497,8 @@
       "id": "paramount-adj",
       "word": "paramount",
       "phonetic": {
-        "us": "/ˈper.ə.maʊnt/"
+        "us": "/ˈper.ə.maʊnt/",
+        "uk": "/ˈper.ə.maʊnt/"
       },
       "senses": [
         {
@@ -499,13 +534,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"of paramount importance\" hoặc \"paramount concern\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "parcel-n",
       "word": "parcel",
       "phonetic": {
-        "us": "/ˈpɑr.səl/"
+        "us": "/ˈpɑr.səl/",
+        "uk": "/ˈpɑː.səl/"
       },
       "senses": [
         {
@@ -538,13 +575,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"track a parcel\" hoặc \"parcel delivery\"."
     },
     {
       "id": "parental-leave-n",
       "word": "parental leave",
       "phonetic": {
-        "us": "/pəˌren.təl ˈliːv/"
+        "us": "/pəˌren.təl ˈliːv/",
+        "uk": "/pəˌren.təl ˈliːv/"
       },
       "senses": [
         {
@@ -578,7 +617,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"paid parental leave\" hoặc \"parental leave policy\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "parity-n",
@@ -607,13 +647,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'pay parity / price parity'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "price parity (ngang bằng giá)",
+        "achieve parity (đạt mức tương đương)"
+      ]
     },
     {
       "id": "partial-adj",
       "word": "partial",
       "phonetic": {
-        "us": "/ˈpɑːr.ʃəl/"
+        "us": "/ˈpɑːr.ʃəl/",
+        "uk": "/ˈpɑː.ʃəl/"
       },
       "senses": [
         {
@@ -638,7 +683,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "partial refund (hoàn tiền một phần)",
+        "partial payment (thanh toán từng phần)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “một phần; không toàn bộ” gắn với ví dụ công sở.",
@@ -651,7 +699,8 @@
       "id": "participant-n",
       "word": "participant",
       "phonetic": {
-        "us": "/pɑr.ˈtɪ.sə.pənt/"
+        "us": "/pɑr.ˈtɪ.sə.pənt/",
+        "uk": "/pɑː.ˈtɪ.sə.pənt/"
       },
       "senses": [
         {
@@ -681,13 +730,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "active participant (người tham gia tích cực)",
+        "registered participants (học viên đã đăng ký)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: participate (v). Cụm hay ra thi: \"active participant (người tham gia tích cực)\"."
     },
     {
       "id": "participate-v",
@@ -695,7 +748,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/pɑːrˈtɪs.ə.peɪt/"
+        "us": "/pɑːrˈtɪs.ə.peɪt/",
+        "uk": "/pɑːˈtɪs.ə.peɪt/"
       },
       "senses": [
         {
@@ -744,7 +798,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: in (tham gia). Họ từ liên quan: participant (n)."
     },
     {
       "id": "partner-v",
@@ -752,14 +807,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpɑːrt.nɚ/"
+        "us": "/ˈpɑːrt.nɚ/",
+        "uk": "/ˈpɑːt.nə/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "đối tác; hợp tác",
-          "definition_en": "a person or organization that works with another",
+          "meaning_vi": "hợp tác, liên doanh với",
+          "definition_en": "to join forces with another person or organization for a shared goal",
           "synonyms": [
             "associate",
             "collaborator"
@@ -771,8 +827,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "đối tác; hợp tác",
-          "definition_en": "a person or organization that works with another",
+          "meaning_vi": "đối tác, cộng sự, thành viên góp vốn",
+          "definition_en": "a person or organization working together with another in business",
           "synonyms": [
             "associate",
             "collaborator"
@@ -808,7 +864,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ associate, collaborator; trái nghĩa ≠ competitor."
     },
     {
       "id": "passenger-n",
@@ -852,13 +909,15 @@
         "passenger information"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ traveler, traveller; trái nghĩa ≠ driver. Cụm hay ra thi: \"passenger terminal\"."
     },
     {
       "id": "passport-n",
       "word": "passport",
       "phonetic": {
-        "us": "/ˈpæ.ˌspɔrt/"
+        "us": "/ˈpæ.ˌspɔrt/",
+        "uk": "/ˈpɑːs.pɔːt/"
       },
       "senses": [
         {
@@ -893,13 +952,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"valid passport\" hoặc \"passport number\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "password-reset-n",
       "word": "password reset",
       "phonetic": {
-        "us": "/ˈpæs.wɜːrd ˈriː.set/"
+        "us": "/ˈpæs.wɜːrd ˈriː.set/",
+        "uk": "/ˈpɑːs.wɜːd ˈriː.set/"
       },
       "senses": [
         {
@@ -934,13 +995,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"request a password reset\" hoặc \"password reset link\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "patent-n",
       "word": "patent",
       "phonetic": {
-        "us": "/ˈpæt.ənt/"
+        "us": "/ˈpæt.ənt/",
+        "uk": "/ˈpeɪ.tənt/"
       },
       "senses": [
         {
@@ -975,13 +1038,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng intellectual property right. Cụm hay ra thi: \"patent application\"."
     },
     {
       "id": "patronage-n",
       "word": "patronage",
       "phonetic": {
-        "us": "/ˈpæt.rə.nɪdʒ/"
+        "us": "/ˈpæt.rə.nɪdʒ/",
+        "uk": "/ˈpæt.rə.nɪdʒ/"
       },
       "senses": [
         {
@@ -1017,7 +1082,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"continued patronage\" hoặc \"customer patronage\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "patronize-v",
@@ -1046,13 +1112,18 @@
       "tips": "Mẹo: Patronize + business/restaurant.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "patronize local shops (ủng hộ cửa hàng địa phương)",
+        "patronizing tone (giọng điệu kẻ cả)"
+      ]
     },
     {
       "id": "pay-raise-n",
       "word": "pay raise",
       "phonetic": {
-        "us": "/ˈpeɪ ˌreɪz/"
+        "us": "/ˈpeɪ ˌreɪz/",
+        "uk": "/ˈpeɪ ˌreɪz/"
       },
       "senses": [
         {
@@ -1087,13 +1158,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual pay raise\" hoặc \"receive a pay raise\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "pay-stub-n",
       "word": "pay stub",
       "phonetic": {
-        "us": "/peɪ stʌb/"
+        "us": "/peɪ stʌb/",
+        "uk": "/peɪ stʌb/"
       },
       "senses": [
         {
@@ -1128,13 +1201,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"electronic pay stub\" hoặc \"pay stub deduction\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "payable-adj",
       "word": "payable",
       "phonetic": {
-        "us": "/ˈpeɪ.ə.bəl/"
+        "us": "/ˈpeɪ.ə.bəl/",
+        "uk": "/ˈpeɪ.ə.bəl/"
       },
       "senses": [
         {
@@ -1167,7 +1242,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accounts payable\" hoặc \"payable on receipt\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "paycheck-n",
@@ -1217,7 +1293,8 @@
       "id": "payee-n",
       "word": "payee",
       "phonetic": {
-        "us": "/ˌpeɪ.ˈi/"
+        "us": "/ˌpeɪ.ˈi/",
+        "uk": "/ˌpeɪ.ˈi/"
       },
       "senses": [
         {
@@ -1250,13 +1327,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"name of payee\" hoặc \"designated payee\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "payer-n",
       "word": "payer",
       "phonetic": {
-        "us": "/ˈpeɪ.ɚ/"
+        "us": "/ˈpeɪ.ɚ/",
+        "uk": "/ˈpeɪ.ə/"
       },
       "senses": [
         {
@@ -1289,7 +1368,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"third-party payer\" hoặc \"payer information\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "payment-n",
@@ -1297,7 +1377,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpeɪ.mənt/"
+        "us": "/ˈpeɪ.mənt/",
+        "uk": "/ˈpeɪ.mənt/"
       },
       "senses": [
         {
@@ -1334,13 +1415,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ fee, installment; trái nghĩa ≠ refund. Cụm hay ra thi: \"make a payment\"."
     },
     {
       "id": "payroll-n",
       "word": "payroll",
       "phonetic": {
-        "us": "/ˈpeɪ.ˌroʊl/"
+        "us": "/ˈpeɪ.ˌroʊl/",
+        "uk": "/ˈpeɪ.ˌrəʊl/"
       },
       "senses": [
         {
@@ -1373,13 +1456,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"payroll department\" hoặc \"payroll system\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "payroll-deduction-n",
       "word": "payroll deduction",
       "phonetic": {
-        "us": "/ˈpeɪ.roʊl dɪˈdʌk.ʃən/"
+        "us": "/ˈpeɪ.roʊl dɪˈdʌk.ʃən/",
+        "uk": "/ˈpeɪ.rəʊl dɪˈdʌk.ʃən/"
       },
       "senses": [
         {
@@ -1412,13 +1497,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax payroll deduction\" hoặc \"mandatory payroll deduction\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "penalty-n",
       "word": "penalty",
       "phonetic": {
-        "us": "/ˈpe.nəl.ti/"
+        "us": "/ˈpe.nəl.ti/",
+        "uk": "/ˈpe.nəl.ti/"
       },
       "senses": [
         {
@@ -1451,13 +1538,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"late penalty\" hoặc \"cancellation penalty\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "pending-adj",
       "word": "pending",
       "phonetic": {
-        "us": "/ˈpen.dɪŋ/"
+        "us": "/ˈpen.dɪŋ/",
+        "uk": "/ˈpen.dɪŋ/"
       },
       "senses": [
         {
@@ -1482,7 +1571,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "pending review (đang chờ xét duyệt)",
+        "pending payment (chờ thanh toán)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đang chờ xử lý” gắn với ví dụ công sở.",
@@ -1495,7 +1587,8 @@
       "id": "penetrate-v",
       "word": "penetrate",
       "phonetic": {
-        "us": "/ˈpen.ə.treɪt/"
+        "us": "/ˈpen.ə.treɪt/",
+        "uk": "/ˈpen.ə.treɪt/"
       },
       "senses": [
         {
@@ -1537,13 +1630,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng enter / access. Cụm hay ra thi: \"penetrate a market\"."
     },
     {
       "id": "pension-n",
       "word": "pension",
       "phonetic": {
-        "us": "/ˈpenʃən/"
+        "us": "/ˈpenʃən/",
+        "uk": "/ˈpenʃən/"
       },
       "senses": [
         {
@@ -1578,13 +1673,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"pension plan\" hoặc \"pension contribution\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "pensioner-n",
       "word": "pensioner",
       "phonetic": {
-        "us": "/ˈpen.ʃən.ɚ/"
+        "us": "/ˈpen.ʃən.ɚ/",
+        "uk": "/ˈpen.ʃən.ə/"
       },
       "senses": [
         {
@@ -1619,27 +1716,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"retired pensioner\" hoặc \"pensioner benefits\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "per-diem-n",
       "word": "per diem",
       "phonetic": {
-        "us": "/ˌpɜːr ˈdiː.əm/"
+        "us": "/ˌpɜːr ˈdiː.əm/",
+        "uk": "/ˌpɜːr ˈdiː.əm/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "phụ cấp theo ngày; tính theo ngày",
-          "definition_en": "a daily allowance for expenses while traveling",
+          "meaning_vi": "phụ cấp công tác phí theo ngày",
+          "definition_en": "a fixed daily allowance paid to cover meals and expenses during business travel",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
         },
         {
           "pos": "adj",
-          "meaning_vi": "phụ cấp theo ngày; tính theo ngày",
-          "definition_en": "a daily allowance for expenses while traveling",
+          "meaning_vi": "tính theo ngày (phụ cấp/thù lao)",
+          "definition_en": "calculated or paid on a daily basis",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -1666,7 +1765,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"daily per diem\"."
     },
     {
       "id": "perdiem-n",
@@ -1695,7 +1795,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Tiếng Latin nghĩa là 'mỗi ngày'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "daily per diem (phụ cấp công tác hằng ngày)",
+        "per diem rate (mức công tác phí theo ngày)"
+      ]
     },
     {
       "id": "perform-v",
@@ -1703,7 +1807,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/pɚˈfɔːrm/"
+        "us": "/pɚˈfɔːrm/",
+        "uk": "/pəˈfɔːm/"
       },
       "senses": [
         {
@@ -1752,13 +1857,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: performance (n). Nhớ theo cặp: đồng nghĩa ≈ carry out, execute; trái nghĩa ≠ neglect."
     },
     {
       "id": "performance-n",
       "word": "performance",
       "phonetic": {
-        "us": "/pɚ.ˈfɔr.məns/"
+        "us": "/pɚ.ˈfɔr.məns/",
+        "uk": "/pə.ˈfɔː.məns/"
       },
       "senses": [
         {
@@ -1788,19 +1895,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "strong performance (hiệu suất ấn tượng)",
+        "performance metric (chỉ số đánh giá)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: perform (v). Hậu tố -ance thường đi với tính từ gốc đuôi -ant."
     },
     {
       "id": "performance-appraisal-n",
       "word": "performance appraisal",
       "phonetic": {
-        "us": "/pərˈfɔːr.məns əˈpreɪ.zəl/"
+        "us": "/pərˈfɔːr.məns əˈpreɪ.zəl/",
+        "uk": "/pərˈfɔː.məns əˈpreɪ.zəl/"
       },
       "senses": [
         {
@@ -1835,7 +1947,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual performance appraisal\" hoặc \"performance appraisal form\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "periodic-adj",
@@ -1864,13 +1977,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Trạng từ 'periodically' = một cách định kỳ (giống regularly).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "periodic audit (kiểm toán định kỳ)",
+        "periodic inspection (kiểm tra theo chu kỳ)"
+      ]
     },
     {
       "id": "periodically-adv",
       "word": "periodically",
       "phonetic": {
-        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/"
+        "us": "/ˌpɪr.iˈɑː.dɪ.kəl.i/",
+        "uk": "/ˌpɪr.iˈɒ.dɪ.kəl.i/"
       },
       "senses": [
         {
@@ -1906,13 +2024,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"inspect periodically\"."
     },
     {
       "id": "perishable-adj",
       "word": "perishable",
       "phonetic": {
-        "us": "/ˈpe.rɪ.ʃə.bəl/"
+        "us": "/ˈpe.rɪ.ʃə.bəl/",
+        "uk": "/ˈpe.rɪ.ʃə.bəl/"
       },
       "senses": [
         {
@@ -1945,7 +2065,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"perishable goods\"."
     },
     {
       "id": "permit-v",
@@ -1960,8 +2081,8 @@
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "giấy phép; cho phép",
-          "definition_en": "an official document or to allow something",
+          "meaning_vi": "cho phép, chấp thuận cho làm gì",
+          "definition_en": "to officially allow something to happen or let someone do something",
           "synonyms": [
             "license",
             "allow"
@@ -1973,8 +2094,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "giấy phép; cho phép",
-          "definition_en": "an official document or to allow something",
+          "meaning_vi": "giấy phép chính thức (đỗ xe/xây dựng/vào cửa)",
+          "definition_en": "an official document granting permission to enter, park, or carry out an activity",
           "synonyms": [
             "license",
             "allow"
@@ -2038,7 +2159,11 @@
       "tips": "Mẹo: Perpetual license/motion.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "perpetual license (giấy phép vĩnh viễn)",
+        "perpetual backlog (tồn đọng triền miên)"
+      ]
     },
     {
       "id": "persevere-v",
@@ -2067,13 +2192,18 @@
       "tips": "Mẹo: Persevere + despite/through.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "persevere through setbacks (kiên trì vượt trở ngại)",
+        "persevere in training (bền bỉ rèn luyện)"
+      ]
     },
     {
       "id": "persist-v",
       "word": "persist",
       "phonetic": {
-        "us": "/pɚˈsɪst/"
+        "us": "/pɚˈsɪst/",
+        "uk": "/pəˈsɪst/"
       },
       "senses": [
         {
@@ -2115,13 +2245,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: in + V-ing (kiên trì/cố chấp). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng continue / persevere."
     },
     {
       "id": "personnel-n",
       "word": "personnel",
       "phonetic": {
-        "us": "/ˌpɝː.səˈnel/"
+        "us": "/ˌpɝː.səˈnel/",
+        "uk": "/ˌpɜː.səˈnel/"
       },
       "senses": [
         {
@@ -2159,13 +2291,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: personnel (đội ngũ nhân sự, danh từ không đếm được) ≠ personal (thuộc cá nhân). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng staff / workforce."
     },
     {
       "id": "personnel-file-n",
       "word": "personnel file",
       "phonetic": {
-        "us": "/ˌpɜːr.səˈnel faɪl/"
+        "us": "/ˌpɜːr.səˈnel faɪl/",
+        "uk": "/ˌpɜː.səˈnel faɪl/"
       },
       "senses": [
         {
@@ -2198,13 +2332,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"maintain a personnel file\" hoặc \"personnel file review\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "personnel-manager-n",
       "word": "personnel manager",
       "phonetic": {
-        "us": "/ˌpɜːr.səˈnel ˈmæn.ɪ.dʒər/"
+        "us": "/ˌpɜːr.səˈnel ˈmæn.ɪ.dʒər/",
+        "uk": "/ˌpɜː.səˈnel ˈmæn.ɪ.dʒə/"
       },
       "senses": [
         {
@@ -2237,7 +2373,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"senior personnel manager\" hoặc \"personnel manager position\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "pertinent-a",
@@ -2266,13 +2403,18 @@
       "tips": "Mẹo: Pertinent + TO + chủ đề.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "pertinent details (chi tiết liên quan trực tiếp)",
+        "pertinent question (câu hỏi sát vấn đề)"
+      ]
     },
     {
       "id": "petty-cash-n",
       "word": "petty cash",
       "phonetic": {
-        "us": "/ˌpet̬.i ˈkæʃ/"
+        "us": "/ˌpet̬.i ˈkæʃ/",
+        "uk": "/ˌpet.i ˈkæʃ/"
       },
       "senses": [
         {
@@ -2307,7 +2449,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"petty cash box\" hoặc \"petty cash voucher\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "pharmacy-n",
@@ -2315,7 +2458,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfɑːr.mə.si/"
+        "us": "/ˈfɑːr.mə.si/",
+        "uk": "/ˈfɑː.mə.si/"
       },
       "senses": [
         {
@@ -2339,11 +2483,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "local pharmacy (hiệu thuốc gần đây)",
+        "pharmacy technician (kỹ thuật viên dược)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"local pharmacy (hiệu thuốc gần đây)\" hoặc \"pharmacy technician (kỹ thuật viên dược)\"."
     },
     {
       "id": "phishing-n",
@@ -2383,7 +2531,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"phishing email\" hoặc \"phishing scam\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "photocopier-n",
@@ -2425,7 +2574,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng copier. Cụm hay ra thi: \"office photocopier\"."
     },
     {
       "id": "pivotal-adj",
@@ -2454,7 +2604,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'play a pivotal role in'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "pivotal role (vai trò bản lề)",
+        "pivotal moment (thời khắc quyết định)"
+      ]
     },
     {
       "id": "placard-n",
@@ -2483,13 +2637,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hay gặp trong quy định bãi đậu xe công ty.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "warning placard (biển cảnh báo)",
+        "display a placard (gắn bảng hiệu nhỏ)"
+      ]
     },
     {
       "id": "placement-n",
       "word": "placement",
       "phonetic": {
-        "us": "/ˈpleɪ.smənt/"
+        "us": "/ˈpleɪ.smənt/",
+        "uk": "/ˈpleɪ.smənt/"
       },
       "senses": [
         {
@@ -2522,7 +2681,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"job placement\"."
     },
     {
       "id": "plausible-adj",
@@ -2551,7 +2711,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'plausible explanation / reason'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "plausible explanation (lời giải thích hợp lý)",
+        "plausible scenario (kịch bản khả dĩ)"
+      ]
     },
     {
       "id": "plumber-n",
@@ -2559,7 +2723,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈplʌm.ɚ/"
+        "us": "/ˈplʌm.ɚ/",
+        "uk": "/ˈplʌm.ə/"
       },
       "senses": [
         {
@@ -2583,11 +2748,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "licensed plumber (thợ ống nước có chứng chỉ)",
+        "call a plumber (gọi thợ sửa ống nước)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"licensed plumber (thợ ống nước có chứng chỉ)\" hoặc \"call a plumber (gọi thợ sửa ống nước)\"."
     },
     {
       "id": "plumbing-n",
@@ -2595,7 +2764,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈplʌm.ɪŋ/"
+        "us": "/ˈplʌm.ɪŋ/",
+        "uk": "/ˈplʌm.ɪŋ/"
       },
       "senses": [
         {
@@ -2619,11 +2789,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "plumbing repair (sửa đường ống nước)",
+        "plumbing fixture (thiết bị vệ sinh)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"plumbing repair (sửa đường ống nước)\" hoặc \"plumbing fixture (thiết bị vệ sinh)\"."
     },
     {
       "id": "plummet-v",
@@ -2652,13 +2826,18 @@
       "tips": "Mẹo: Đối nghĩa surge/soar.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "shares plummet (cổ phiếu lao dốc)",
+        "profits plummet (lợi nhuận tụt mạnh)"
+      ]
     },
     {
       "id": "point-of-sale-n",
       "word": "point of sale",
       "phonetic": {
-        "us": "/ˌpɔɪnt əv ˈseɪl/"
+        "us": "/ˌpɔɪnt əv ˈseɪl/",
+        "uk": "/ˌpɔɪnt əv ˈseɪl/"
       },
       "senses": [
         {
@@ -2693,13 +2872,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"point of sale terminal\" hoặc \"point of sale display\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "policy-n",
       "word": "policy",
       "phonetic": {
-        "us": "/ˈpɑː.lə.si/"
+        "us": "/ˈpɑː.lə.si/",
+        "uk": "/ˈpɒl.ə.si/"
       },
       "senses": [
         {
@@ -2738,13 +2919,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng guideline / rule. Cụm hay ra thi: \"company policy\"."
     },
     {
       "id": "policyholder-n",
       "word": "policyholder",
       "phonetic": {
-        "us": "/ˈpɑː.lə.siˌhoʊl.dɚ/"
+        "us": "/ˈpɑː.lə.siˌhoʊl.dɚ/",
+        "uk": "/ˈpɒ.lə.siˌhəʊl.də/"
       },
       "senses": [
         {
@@ -2779,7 +2962,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"policyholder information\" hoặc \"policyholder benefits\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "pollution-n",
@@ -2787,7 +2971,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/pəˈluː.ʃən/"
+        "us": "/pəˈluː.ʃən/",
+        "uk": "/pəˈluː.ʃən/"
       },
       "senses": [
         {
@@ -2811,17 +2996,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "noise pollution (ô nhiễm tiếng ồn)",
+        "reduce pollution (giảm thiểu ô nhiễm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"noise pollution (ô nhiễm tiếng ồn)\"."
     },
     {
       "id": "porter-n",
       "word": "porter",
       "phonetic": {
-        "us": "/ˈpɔr.tɚ/"
+        "us": "/ˈpɔr.tɚ/",
+        "uk": "/ˈpɔː.tə/"
       },
       "senses": [
         {
@@ -2856,13 +3046,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hotel porter\" hoặc \"luggage porter\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "portfolio-n",
       "word": "portfolio",
       "phonetic": {
-        "us": "/pɔrt.ˈfoʊ.li.ˌoʊ/"
+        "us": "/pɔrt.ˈfoʊ.li.ˌoʊ/",
+        "uk": "/pɔːt.ˈfəʊ.li.ˌəʊ/"
       },
       "senses": [
         {
@@ -2895,7 +3087,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"investment portfolio\" hoặc \"product portfolio\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "position-n",
@@ -2903,7 +3096,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/pəˈzɪʃ.ən/"
+        "us": "/pəˈzɪʃ.ən/",
+        "uk": "/pəˈzɪʃ.ən/"
       },
       "senses": [
         {
@@ -2954,13 +3148,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "postage-n",
       "word": "postage",
       "phonetic": {
-        "us": "/ˈpoʊ.stɪdʒ/"
+        "us": "/ˈpoʊ.stɪdʒ/",
+        "uk": "/ˈpəʊ.stɪdʒ/"
       },
       "senses": [
         {
@@ -2993,13 +3189,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"postage fee\" hoặc \"prepaid postage\"."
     },
     {
       "id": "postpone-v",
       "word": "postpone",
       "phonetic": {
-        "us": "/poʊstˈpoʊn/"
+        "us": "/poʊstˈpoʊn/",
+        "uk": "/pəʊstˈpəʊn/"
       },
       "senses": [
         {
@@ -3051,13 +3249,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: postponement (n). Nhớ theo cặp: đồng nghĩa ≈ delay, put off; trái nghĩa ≠ advance."
     },
     {
       "id": "postponement-n",
       "word": "postponement",
       "phonetic": {
-        "us": "/poʊstˈpoʊn.mənt/"
+        "us": "/poʊstˈpoʊn.mənt/",
+        "uk": "/pəʊstˈpəʊn.mənt/"
       },
       "senses": [
         {
@@ -3096,7 +3296,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: postpone (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "potential-adj",
@@ -3104,14 +3305,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/pəˈten.ʃəl/"
+        "us": "/pəˈten.ʃəl/",
+        "uk": "/pəˈten.ʃəl/"
       },
       "senses": [
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "tiềm năng; khả năng",
-          "definition_en": "possible or capable of developing into something",
+          "meaning_vi": "tiềm năng, có khả năng trở thành",
+          "definition_en": "having the capacity or possibility to develop into something in the future",
           "synonyms": [
             "possible",
             "prospective"
@@ -3123,8 +3325,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "tiềm năng; khả năng",
-          "definition_en": "possible or capable of developing into something",
+          "meaning_vi": "tiềm năng, khả năng phát triển",
+          "definition_en": "qualities or abilities that may develop and lead to future success",
           "synonyms": [
             "possible",
             "prospective"
@@ -3154,13 +3356,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ possible, prospective; trái nghĩa ≠ actual."
     },
     {
       "id": "power-outage-n",
       "word": "power outage",
       "phonetic": {
-        "us": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/"
+        "us": "/ˈpaʊ.ɚ ˌaʊ.t̬ɪdʒ/",
+        "uk": "/ˈpaʊ.ə ˌaʊ.tɪdʒ/"
       },
       "senses": [
         {
@@ -3195,7 +3399,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"unexpected power outage\" hoặc \"power outage warning\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "pragmatic-a",
@@ -3224,13 +3429,18 @@
       "tips": "Mẹo: Pragmatic solution/approach.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "pragmatic solution (giải pháp thực tế)",
+        "pragmatic leader (lãnh đạo thực dụng hợp lý)"
+      ]
     },
     {
       "id": "precaution-n",
       "word": "precaution",
       "phonetic": {
-        "us": "/pri.ˈkɔ.ʃən/"
+        "us": "/pri.ˈkɔ.ʃən/",
+        "uk": "/pri.ˈkɔ.ʃən/"
       },
       "senses": [
         {
@@ -3254,13 +3464,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "safety precaution (biện pháp phòng ngừa an toàn)",
+        "take precautions (chủ động phòng tránh)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"safety precaution (biện pháp phòng ngừa an toàn)\"."
     },
     {
       "id": "precipitate-v",
@@ -3289,7 +3503,11 @@
       "tips": "Mẹo: Precipitate + crisis/change.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "precipitate a crisis (châm ngòi khủng hoảng)",
+        "precipitate a sell-off (gây làn sóng bán tháo)"
+      ]
     },
     {
       "id": "preclude-v",
@@ -3325,7 +3543,11 @@
       },
       "tips": "Mẹo: 'preclude + N/V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "preclude participation (ngăn cản việc tham gia)",
+        "preclude errors (loại trừ khả năng sai sót)"
+      ]
     },
     {
       "id": "predominant-a",
@@ -3354,7 +3576,11 @@
       "tips": "Mẹo: Predominant factor/role.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "predominant factor (yếu tố chiếm ưu thế)",
+        "predominant trend (xu hướng chủ đạo)"
+      ]
     },
     {
       "id": "preemptive-adj",
@@ -3383,7 +3609,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Pre- (trước) -> hành động chặn rủi ro từ sớm.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "preemptive action (hành động phòng ngừa trước)",
+        "preemptive discount (giảm giá chặn trước đối thủ)"
+      ]
     },
     {
       "id": "preliminary-adj",
@@ -3391,7 +3621,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prɪˈlɪm.ə.ner.i/"
+        "us": "/prɪˈlɪm.ə.ner.i/",
+        "uk": "/prɪˈlɪm.ɪ.nə.ri/"
       },
       "senses": [
         {
@@ -3428,13 +3659,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố pre- gợi ý thời điểm 'trước khi' (lập kế hoạch, phòng ngừa trước). Nhớ theo cặp: đồng nghĩa ≈ initial, preparatory; trái nghĩa ≠ final."
     },
     {
       "id": "premise-n",
       "word": "premise",
       "phonetic": {
-        "us": "/ˈprem.ɪs/"
+        "us": "/ˈprem.ɪs/",
+        "uk": "/ˈprem.ɪs/"
       },
       "senses": [
         {
@@ -3469,7 +3702,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng assumption. Cụm hay ra thi: \"on the premise that\"."
     },
     {
       "id": "premises-n",
@@ -3477,7 +3711,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprem.ɪ.sɪz/"
+        "us": "/ˈprem.ɪ.sɪz/",
+        "uk": "/ˈprem.ɪ.sɪz/"
       },
       "senses": [
         {
@@ -3501,17 +3736,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "on the premises (trong khuôn viên công ty)",
+        "office premises (mặt bằng văn phòng)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý ngữ pháp: premises mang nghĩa mặt bằng/khuôn viên công ty luôn có -s và dùng cụm 'on the premises'. Cụm hay ra thi: \"on the premises (trong khuôn viên công ty)\"."
     },
     {
       "id": "premium-n",
       "word": "premium",
       "phonetic": {
-        "us": "/ˈpri.mi.əm/"
+        "us": "/ˈpri.mi.əm/",
+        "uk": "/ˈpri.mi.əm/"
       },
       "senses": [
         {
@@ -3544,7 +3784,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"insurance premium\" hoặc \"pay a premium\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "prepare-v",
@@ -3594,13 +3835,15 @@
         "prepare for an interview"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ arrange, make ready; trái nghĩa ≠ neglect. Cụm hay ra thi: \"prepare a report\"."
     },
     {
       "id": "prepayment-n",
       "word": "prepayment",
       "phonetic": {
-        "us": "/ˌpriːˈpeɪ.mənt/"
+        "us": "/ˌpriːˈpeɪ.mənt/",
+        "uk": "/ˌpriːˈpeɪ.mənt/"
       },
       "senses": [
         {
@@ -3636,13 +3879,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"prepayment penalty\"."
     },
     {
       "id": "prerequisite-n",
       "word": "prerequisite",
       "phonetic": {
-        "us": "/ˌpriːˈrek.wə.zɪt/"
+        "us": "/ˌpriːˈrek.wə.zɪt/",
+        "uk": "/ˌpriːˈrek.wə.zɪt/"
       },
       "senses": [
         {
@@ -3677,7 +3922,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố pre- gợi ý thời điểm 'trước khi' (lập kế hoạch, phòng ngừa trước). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng requirement."
     },
     {
       "id": "prerogative-n",
@@ -3706,13 +3952,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hay đi với sở hữu cách (manager's prerogative).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "management prerogative (đặc quyền ban quản lý)",
+        "exercise a prerogative (thực thi quyền riêng)"
+      ]
     },
     {
       "id": "prescribe-v",
       "word": "prescribe",
       "phonetic": {
-        "us": "/prɪˈskraɪb/"
+        "us": "/prɪˈskraɪb/",
+        "uk": "/prɪˈskraɪb/"
       },
       "senses": [
         {
@@ -3751,7 +4002,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prescribe a procedure\" hoặc \"prescribe standards\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "prescription-n",
@@ -3759,7 +4011,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prɪˈskrɪp.ʃən/"
+        "us": "/prɪˈskrɪp.ʃən/",
+        "uk": "/prɪˈskrɪp.ʃən/"
       },
       "senses": [
         {
@@ -3783,17 +4036,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fill a prescription (bốc thuốc theo đơn)",
+        "prescription drug (thuốc kê đơn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"fill a prescription (bốc thuốc theo đơn)\"."
     },
     {
       "id": "preserve-v",
       "word": "preserve",
       "phonetic": {
-        "us": "/prɪˈzɝːv/"
+        "us": "/prɪˈzɝːv/",
+        "uk": "/prɪˈzɜːv/"
       },
       "senses": [
         {
@@ -3835,13 +4093,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng maintain / protect. Cụm hay ra thi: \"preserve records\"."
     },
     {
       "id": "preside-v",
       "word": "preside",
       "phonetic": {
-        "us": "/prɪˈzaɪd/"
+        "us": "/prɪˈzaɪd/",
+        "uk": "/prɪˈzaɪd/"
       },
       "senses": [
         {
@@ -3883,7 +4143,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"preside over a meeting\" hoặc \"presiding officer\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "press-release-n",
@@ -3926,7 +4187,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng news release. Cụm hay ra thi: \"issue a press release\"."
     },
     {
       "id": "prestige-n",
@@ -3955,13 +4217,18 @@
       "tips": "Mẹo: Brand prestige.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "brand prestige (uy tín thương hiệu)",
+        "gain prestige (tạo dựng danh tiếng)"
+      ]
     },
     {
       "id": "pretax-adj",
       "word": "pretax",
       "phonetic": {
-        "us": "/ˌpriˈtæks/"
+        "us": "/ˌpriˈtæks/",
+        "uk": "/ˌpriˈtæks/"
       },
       "senses": [
         {
@@ -3996,7 +4263,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"pretax income\" hoặc \"pretax earnings\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "prevail-v",
@@ -4025,7 +4293,11 @@
       "tips": "Mẹo: Prevail + OVER.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "prevail over rivals (thắng thế đối thủ)",
+        "calm prevails (sự bình tĩnh chiếm ưu thế)"
+      ]
     },
     {
       "id": "prevent-v",
@@ -4033,7 +4305,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prɪˈvent/"
+        "us": "/prɪˈvent/",
+        "uk": "/prɪˈvent/"
       },
       "senses": [
         {
@@ -4076,13 +4349,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: sb from + V-ing (ngăn chặn). Nhớ theo cặp: đồng nghĩa ≈ avoid, stop; trái nghĩa ≠ cause."
     },
     {
       "id": "preventive-maintenance-n",
       "word": "preventive maintenance",
       "phonetic": {
-        "us": "/prɪˌven.tɪv ˈmeɪn.tə.nəns/"
+        "us": "/prɪˌven.tɪv ˈmeɪn.tə.nəns/",
+        "uk": "/prɪˌven.tɪv ˈmeɪn.tə.nəns/"
       },
       "senses": [
         {
@@ -4118,7 +4393,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"preventive maintenance schedule\" hoặc \"preventive maintenance plan\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "previous-adj",
@@ -4126,7 +4402,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpriː.vi.əs/"
+        "us": "/ˈpriː.vi.əs/",
+        "uk": "/ˈpriː.vi.əs/"
       },
       "senses": [
         {
@@ -4163,13 +4440,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ prior, former; trái nghĩa ≠ subsequent. Cụm hay ra thi: \"previous experience\"."
     },
     {
       "id": "price-quote-n",
       "word": "price quote",
       "phonetic": {
-        "us": "/praɪs kwoʊt/"
+        "us": "/praɪs kwoʊt/",
+        "uk": "/praɪs kwəʊt/"
       },
       "senses": [
         {
@@ -4204,7 +4483,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"request a price quote\" hoặc \"written price quote\"."
     },
     {
       "id": "price-tag-n",
@@ -4212,7 +4492,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpraɪs ˌtæɡ/"
+        "us": "/ˈpraɪs ˌtæɡ/",
+        "uk": "/ˈpraɪs ˌtæɡ/"
       },
       "senses": [
         {
@@ -4236,17 +4517,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hefty price tag (mức giá đắt đỏ)",
+        "check the price tag (xem nhãn giá)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hefty price tag (mức giá đắt đỏ)\" hoặc \"check the price tag (xem nhãn giá)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "prioritize-v",
       "word": "prioritize",
       "phonetic": {
-        "us": "/praɪˈɔːr.ə.taɪz/"
+        "us": "/praɪˈɔːr.ə.taɪz/",
+        "uk": "/praɪˈɔːr.ə.taɪz/"
       },
       "senses": [
         {
@@ -4288,13 +4574,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"prioritize tasks\"."
     },
     {
       "id": "priority-n",
       "word": "priority",
       "phonetic": {
-        "us": "/praɪ.ˈɔ.rə.ti/"
+        "us": "/praɪ.ˈɔ.rə.ti/",
+        "uk": "/praɪ.ˈɔ.rə.ti/"
       },
       "senses": [
         {
@@ -4318,19 +4606,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "top priority (ưu tiên hàng đầu)",
+        "priority shipping (giao hàng ưu tiên)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"top priority (ưu tiên hàng đầu)\"."
     },
     {
       "id": "probation-n",
       "word": "probation",
       "phonetic": {
-        "us": "/proʊ.ˈbeɪ.ʃən/"
+        "us": "/proʊ.ˈbeɪ.ʃən/",
+        "uk": "/prəʊ.ˈbeɪ.ʃən/"
       },
       "senses": [
         {
@@ -4363,13 +4656,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"probation period\"."
     },
     {
       "id": "probationary-adj",
       "word": "probationary",
       "phonetic": {
-        "us": "/proʊ.ˈbeɪ.ʃə.ˌne.ˌri/"
+        "us": "/proʊ.ˈbeɪ.ʃə.ˌne.ˌri/",
+        "uk": "/prəˈbeɪ.ʃə.nə.ri/"
       },
       "senses": [
         {
@@ -4402,13 +4697,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"probationary period\" hoặc \"probationary employee\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "probationary-period-n",
       "word": "probationary period",
       "phonetic": {
-        "us": "/proʊˈbeɪ.ʃə.ner.i ˈpɪr.i.əd/"
+        "us": "/proʊˈbeɪ.ʃə.ner.i ˈpɪr.i.əd/",
+        "uk": "/prəˈbeɪ.ʃə.nə.ri ˈpɪə.ri.əd/"
       },
       "senses": [
         {
@@ -4443,7 +4740,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ninety-day probationary period\" hoặc \"complete the probationary period\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "procedure-n",
@@ -4451,7 +4749,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈsiː.dʒɚ/"
+        "us": "/prəˈsiː.dʒɚ/",
+        "uk": "/prəˈsiː.dʒə/"
       },
       "senses": [
         {
@@ -4486,13 +4785,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng process / method. Cụm hay ra thi: \"safety procedure\"."
     },
     {
       "id": "proceeds-n",
       "word": "proceeds",
       "phonetic": {
-        "us": "/ˈproʊ.siːdz/"
+        "us": "/ˈproʊ.siːdz/",
+        "uk": "/ˈprəʊ.siːdz/"
       },
       "senses": [
         {
@@ -4525,7 +4826,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sale proceeds\" hoặc \"net proceeds\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "process-v",
@@ -4533,14 +4835,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.ses/"
+        "us": "/ˈprɑː.ses/",
+        "uk": "/ˈprəʊ.ses/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "quy trình; xử lý",
-          "definition_en": "a series of steps or to deal with information",
+          "meaning_vi": "xử lý (hồ sơ/đơn hàng/dữ liệu)",
+          "definition_en": "to handle, check, or deal with a request, application, or data through steps",
           "synonyms": [
             "procedure",
             "method"
@@ -4550,8 +4853,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "quy trình; xử lý",
-          "definition_en": "a series of steps or to deal with information",
+          "meaning_vi": "quy trình, chuỗi các bước thực hiện",
+          "definition_en": "a series of connected actions or steps carried out to achieve a result",
           "synonyms": [
             "procedure",
             "method"
@@ -4585,13 +4888,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng procedure / method."
     },
     {
       "id": "procure-v",
       "word": "procure",
       "phonetic": {
-        "us": "/prəˈkjʊr/"
+        "us": "/prəˈkjʊr/",
+        "uk": "/prəˈkjʊə/"
       },
       "senses": [
         {
@@ -4632,7 +4937,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"procure supplies\" hoặc \"procure equipment\"."
     },
     {
       "id": "procurement-n",
@@ -4640,7 +4946,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈkjʊr.mənt/"
+        "us": "/prəˈkjʊr.mənt/",
+        "uk": "/prəˈkjʊə.mənt/"
       },
       "senses": [
         {
@@ -4675,13 +4982,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng purchasing / acquisition."
     },
     {
       "id": "procurement-cycle-n",
       "word": "procurement cycle",
       "phonetic": {
-        "us": "/prəˈkjʊr.mənt ˌsaɪ.kəl/"
+        "us": "/prəˈkjʊr.mənt ˌsaɪ.kəl/",
+        "uk": "/prəˈkjʊə.mənt ˌsaɪ.kəl/"
       },
       "senses": [
         {
@@ -4717,7 +5026,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"procurement cycle time\" hoặc \"procurement cycle process\"."
     },
     {
       "id": "produce-v",
@@ -4732,8 +5042,8 @@
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "sản xuất; nông sản",
-          "definition_en": "to make or create something",
+          "meaning_vi": "sản xuất, tạo ra; xuất trình (giấy tờ)",
+          "definition_en": "to manufacture, create, or bring forward documents for inspection",
           "synonyms": [
             "manufacture",
             "create"
@@ -4745,8 +5055,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "sản xuất; nông sản",
-          "definition_en": "to make or create something",
+          "meaning_vi": "nông sản tươi sống (rau, củ, quả)",
+          "definition_en": "fresh fruits and vegetables grown for sale",
           "synonyms": [
             "manufacture",
             "create"
@@ -4845,13 +5155,15 @@
         "product launch"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Họ từ liên quan: produce (v/n), productivity (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng item / goods."
     },
     {
       "id": "product-recall-n",
       "word": "product recall",
       "phonetic": {
-        "us": "/ˈprɑː.dʌkt rɪˈkɔːl/"
+        "us": "/ˈprɑː.dʌkt rɪˈkɔːl/",
+        "uk": "/ˈprɒd.ʌkt rɪˈkɔːl/"
       },
       "senses": [
         {
@@ -4886,13 +5198,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"voluntary product recall\" hoặc \"product recall notice\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "production-quota-n",
       "word": "production quota",
       "phonetic": {
-        "us": "/prəˈdʌk.ʃən ˌkwoʊ.tə/"
+        "us": "/prəˈdʌk.ʃən ˌkwoʊ.tə/",
+        "uk": "/prəˈdʌk.ʃən ˌkwəʊ.tə/"
       },
       "senses": [
         {
@@ -4928,13 +5242,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"daily production quota\" hoặc \"meet a production quota\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "productivity-n",
       "word": "productivity",
       "phonetic": {
-        "us": "/ˌproʊ.dəkˈtɪv.ə.t̬i/"
+        "us": "/ˌproʊ.dəkˈtɪv.ə.t̬i/",
+        "uk": "/ˌprəʊ.dəkˈtɪv.ə.ti/"
       },
       "senses": [
         {
@@ -4978,7 +5294,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: produce (v/n), product (n). Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity."
     },
     {
       "id": "professional-adj",
@@ -4986,14 +5303,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈfeʃ.ən.əl/"
+        "us": "/prəˈfeʃ.ən.əl/",
+        "uk": "/prəˈfeʃ.ən.əl/"
       },
       "senses": [
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "chuyên nghiệp; người làm nghề",
-          "definition_en": "relating to a job requiring special training",
+          "meaning_vi": "chuyên nghiệp, có trình độ chuyên môn",
+          "definition_en": "relating to a job needing special training, or showing high work standards",
           "synonyms": [
             "skilled",
             "qualified"
@@ -5005,8 +5323,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "chuyên nghiệp; người làm nghề",
-          "definition_en": "relating to a job requiring special training",
+          "meaning_vi": "chuyên gia, người hành nghề chuyên môn",
+          "definition_en": "a person working in a skilled career that requires formal training or qualification",
           "synonyms": [
             "skilled",
             "qualified"
@@ -5036,13 +5354,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ skilled, qualified; trái nghĩa ≠ unprofessional."
     },
     {
       "id": "proficiency-n",
       "word": "proficiency",
       "phonetic": {
-        "us": "/prə.ˈfɪ.ʃən.si/"
+        "us": "/prə.ˈfɪ.ʃən.si/",
+        "uk": "/prə.ˈfɪ.ʃən.si/"
       },
       "senses": [
         {
@@ -5075,13 +5395,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"language proficiency\" hoặc \"technical proficiency\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "proficient-adj",
       "word": "proficient",
       "phonetic": {
-        "us": "/prɑ.ˈfɪ.ʃənt/"
+        "us": "/prɑ.ˈfɪ.ʃənt/",
+        "uk": "/prɒ.ˈfɪ.ʃənt/"
       },
       "senses": [
         {
@@ -5114,7 +5436,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"proficient in\" hoặc \"highly proficient\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "profit-v",
@@ -5122,14 +5445,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.fɪt/"
+        "us": "/ˈprɑː.fɪt/",
+        "uk": "/ˈprɒf.ɪt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "lợi nhuận; thu lợi",
-          "definition_en": "money gained after costs are paid",
+          "meaning_vi": "thu lợi, hưởng lợi từ việc gì",
+          "definition_en": "to gain a financial return or practical advantage from an activity",
           "synonyms": [
             "earnings",
             "gain"
@@ -5141,8 +5465,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "lợi nhuận; thu lợi",
-          "definition_en": "money gained after costs are paid",
+          "meaning_vi": "lợi nhuận, tiền lãi",
+          "definition_en": "the financial gain remaining after all expenses and costs are subtracted",
           "synonyms": [
             "earnings",
             "gain"
@@ -5178,7 +5502,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: profit (tiền lãi ròng sau chi phí) ≠ revenue (tổng tiền thu vào). Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "profitability-n",
@@ -5186,7 +5511,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌprɑː.fɪ.t̬əˈbɪl.ə.t̬i/"
+        "us": "/ˌprɑː.fɪ.t̬əˈbɪl.ə.t̬i/",
+        "uk": "/ˌprɒ.fɪ.təˈbɪl.ə.ti/"
       },
       "senses": [
         {
@@ -5223,13 +5549,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Nhớ theo cặp: đồng nghĩa ≈ earning capacity, return; trái nghĩa ≠ unprofitability."
     },
     {
       "id": "profitable-adj",
       "word": "profitable",
       "phonetic": {
-        "us": "/ˈprɑː.fɪ.t̬ə.bəl/"
+        "us": "/ˈprɑː.fɪ.t̬ə.bəl/",
+        "uk": "/ˈprɒ.fɪ.tə.bəl/"
       },
       "senses": [
         {
@@ -5265,7 +5593,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"a profitable business\"."
     },
     {
       "id": "progress-v",
@@ -5280,8 +5609,8 @@
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "tiến bộ; tiến triển",
-          "definition_en": "movement toward a goal or to develop",
+          "meaning_vi": "tiến triển, phát triển đi lên",
+          "definition_en": "to move forward steadily, improve, or develop over time",
           "synonyms": [
             "development",
             "improvement"
@@ -5293,8 +5622,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "tiến bộ; tiến triển",
-          "definition_en": "movement toward a goal or to develop",
+          "meaning_vi": "sự tiến bộ, tiến độ công việc",
+          "definition_en": "forward movement toward a goal or improvement in skill or completion",
           "synonyms": [
             "development",
             "improvement"
@@ -5335,7 +5664,8 @@
       "id": "prohibit-v",
       "word": "prohibit",
       "phonetic": {
-        "us": "/proʊˈhɪb.ɪt/"
+        "us": "/proʊˈhɪb.ɪt/",
+        "uk": "/prəʊˈhɪb.ɪt/"
       },
       "senses": [
         {
@@ -5377,7 +5707,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: sb from + V-ing (cấm đoán). Cụm hay ra thi: \"prohibit smoking\"."
     },
     {
       "id": "prohibitive-adj",
@@ -5406,7 +5737,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'prohibitive cost/price' = giá cao chót vót.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "prohibitive cost (chi phí quá cao đến mức khó mua)",
+        "prohibitive tariff (thuế quan ngăn trở)"
+      ]
     },
     {
       "id": "project-v",
@@ -5421,8 +5756,8 @@
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "dự án; dự báo",
-          "definition_en": "a planned piece of work with a specific aim",
+          "meaning_vi": "dự báo, ước tính (số liệu tương lai); chiếu (hình ảnh)",
+          "definition_en": "to estimate future figures or display an image onto a screen",
           "synonyms": [
             "plan",
             "undertaking"
@@ -5432,8 +5767,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "dự án; dự báo",
-          "definition_en": "a planned piece of work with a specific aim",
+          "meaning_vi": "dự án, kế hoạch công việc cụ thể",
+          "definition_en": "a planned set of tasks with a defined scope, timeline, and objective",
           "synonyms": [
             "plan",
             "undertaking"
@@ -5478,7 +5813,8 @@
       "id": "projection-n",
       "word": "projection",
       "phonetic": {
-        "us": "/prəˈdʒekʃən/"
+        "us": "/prəˈdʒekʃən/",
+        "uk": "/prəˈdʒekʃən/"
       },
       "senses": [
         {
@@ -5519,7 +5855,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: project (n/v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "proliferate-v",
@@ -5548,13 +5885,18 @@
       "tips": "Mẹo: Proliferate = multiply rapidly.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "apps proliferate (ứng dụng nở rộ)",
+        "vendors proliferate (nhà cung cấp mọc lên nhanh)"
+      ]
     },
     {
       "id": "prolong-v",
       "word": "prolong",
       "phonetic": {
-        "us": "/prə.ˈlɔŋ/"
+        "us": "/prə.ˈlɔŋ/",
+        "uk": "/prə.ˈlɔŋ/"
       },
       "senses": [
         {
@@ -5593,13 +5935,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prolong a process\" hoặc \"prolong the stay\"."
     },
     {
       "id": "prolonged-adj",
       "word": "prolonged",
       "phonetic": {
-        "us": "/prə.ˈlɔŋd/"
+        "us": "/prə.ˈlɔŋd/",
+        "uk": "/prə.ˈlɔŋd/"
       },
       "senses": [
         {
@@ -5632,7 +5976,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prolonged absence\" hoặc \"prolonged delay\"."
     },
     {
       "id": "prominent-adj",
@@ -5661,7 +6006,11 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Đồng nghĩa với 'leading / well-known'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "prominent figure (nhân vật nổi bật)",
+        "prominent display (vị trí trưng bày dễ thấy)"
+      ]
     },
     {
       "id": "promote-v",
@@ -5669,7 +6018,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈmoʊt/"
+        "us": "/prəˈmoʊt/",
+        "uk": "/prəˈməʊt/"
       },
       "senses": [
         {
@@ -5718,7 +6068,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: promotion (n). Nhớ theo cặp: đồng nghĩa ≈ advertise, advance; trái nghĩa ≠ demote."
     },
     {
       "id": "promotion-n",
@@ -5726,7 +6077,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈmoʊ.ʃən/"
+        "us": "/prəˈmoʊ.ʃən/",
+        "uk": "/prəˈməʊ.ʃən/"
       },
       "senses": [
         {
@@ -5756,17 +6108,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "seasonal promotion (khuyến mãi theo mùa)",
+        "earn a promotion (được thăng chức)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: promote (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "promotional-offer-n",
       "word": "promotional offer",
       "phonetic": {
-        "us": "/prəˈmoʊ.ʃən.əl ˈɔː.fər/"
+        "us": "/prəˈmoʊ.ʃən.əl ˈɔː.fər/",
+        "uk": "/prəˈməʊ.ʃə.nəl ˈɒf.ə/"
       },
       "senses": [
         {
@@ -5801,13 +6158,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"seasonal promotional offer\" hoặc \"redeem a promotional offer\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "promptly-adv",
       "word": "promptly",
       "phonetic": {
-        "us": "/ˈprɑːmpt.li/"
+        "us": "/ˈprɑːmpt.li/",
+        "uk": "/ˈprɒmpt.li/"
       },
       "senses": [
         {
@@ -5840,7 +6199,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"respond promptly\"."
     },
     {
       "id": "prone-a",
@@ -5869,7 +6229,11 @@
       "tips": "Mẹo: Prone + TO + N/V-ing.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "prone to error (dễ xảy ra sai sót)",
+        "prone to delay (hay bị trễ)"
+      ]
     },
     {
       "id": "propel-v",
@@ -5898,7 +6262,11 @@
       "tips": "Mẹo: Propel + growth/sales.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "propel growth (thúc đẩy tăng trưởng)",
+        "propel sales (đẩy mạnh doanh số)"
+      ]
     },
     {
       "id": "property-n",
@@ -5906,7 +6274,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈprɑː.pɚ.t̬i/"
+        "us": "/ˈprɑː.pɚ.t̬i/",
+        "uk": "/ˈprɒp.ə.ti/"
       },
       "senses": [
         {
@@ -5930,17 +6299,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "commercial property (bất động sản thương mại)",
+        "intellectual property (tài sản trí tuệ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"commercial property (bất động sản thương mại)\" hoặc \"intellectual property (tài sản trí tuệ)\"."
     },
     {
       "id": "proportion-n",
       "word": "proportion",
       "phonetic": {
-        "us": "/prə.ˈpɔr.ʃən/"
+        "us": "/prə.ˈpɔr.ʃən/",
+        "uk": "/prə.ˈpɔː.ʃən/"
       },
       "senses": [
         {
@@ -5975,7 +6349,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"large proportion\"."
     },
     {
       "id": "proposal-n",
@@ -5983,7 +6358,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈpoʊ.zəl/"
+        "us": "/prəˈpoʊ.zəl/",
+        "uk": "/prəˈpəʊ.zəl/"
       },
       "senses": [
         {
@@ -6020,13 +6396,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ suggestion, plan; trái nghĩa ≠ rejection. Cụm hay ra thi: \"business proposal\"."
     },
     {
       "id": "proprietor-n",
       "word": "proprietor",
       "phonetic": {
-        "us": "/prə.ˈpraɪ.ə.tɚ/"
+        "us": "/prə.ˈpraɪ.ə.tɚ/",
+        "uk": "/prə.ˈpraɪ.ə.tə/"
       },
       "senses": [
         {
@@ -6059,13 +6437,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sole proprietor\" hoặc \"business proprietor\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "prospect-n",
       "word": "prospect",
       "phonetic": {
-        "us": "/ˈprɑː.spekt/"
+        "us": "/ˈprɑː.spekt/",
+        "uk": "/ˈprɒs.pekt/"
       },
       "senses": [
         {
@@ -6101,7 +6481,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng potential customer / possibility. Cụm hay ra thi: \"sales prospect\"."
     },
     {
       "id": "prospective-a",
@@ -6130,7 +6511,11 @@
       "tips": "Mẹo: Prospective client/buyer/employee.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "prospective buyer (khách hàng tiềm năng)",
+        "prospective hire (ứng viên dự kiến tuyển)"
+      ]
     },
     {
       "id": "prosper-v",
@@ -6159,7 +6544,11 @@
       "tips": "Mẹo: Prosper = thrive.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "prosper under leadership (phát đạt dưới sự dẫn dắt)",
+        "businesses prosper (doanh nghiệp làm ăn phát đạt)"
+      ]
     },
     {
       "id": "protective-n",
@@ -6167,7 +6556,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/prəˈtek.tɪv/"
+        "us": "/prəˈtek.tɪv/",
+        "uk": "/prəˈtek.tɪv/"
       },
       "senses": [
         {
@@ -6191,17 +6581,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "protective eyewear (kính bảo hộ)",
+        "protective packaging (bao bì chống sốc)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"protective eyewear (kính bảo hộ)\"."
     },
     {
       "id": "protocol-n",
       "word": "protocol",
       "phonetic": {
-        "us": "/ˈproʊ.t̬ə.kɑːl/"
+        "us": "/ˈproʊ.t̬ə.kɑːl/",
+        "uk": "/ˈprəʊ.tə.kɒl/"
       },
       "senses": [
         {
@@ -6237,13 +6632,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"safety protocol\" hoặc \"security protocol\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "prototype-n",
       "word": "prototype",
       "phonetic": {
-        "us": "/ˈproʊ.t̬əˌtaɪp/"
+        "us": "/ˈproʊ.t̬əˌtaɪp/",
+        "uk": "/ˈprəʊ.təˌtaɪp/"
       },
       "senses": [
         {
@@ -6279,7 +6676,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prototype model\" hoặc \"test a prototype\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "provide-v",
@@ -6329,13 +6727,15 @@
         "provide support"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ supply, offer; trái nghĩa ≠ withhold. Cụm hay ra thi: \"provide information\"."
     },
     {
       "id": "provision-n",
       "word": "provision",
       "phonetic": {
-        "us": "/prə.ˈvɪ.ʒən/"
+        "us": "/prə.ˈvɪ.ʒən/",
+        "uk": "/prə.ˈvɪ.ʒən/"
       },
       "senses": [
         {
@@ -6368,13 +6768,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Cụm hay ra thi: \"contract provision\"."
     },
     {
       "id": "provisional-adj",
       "word": "provisional",
       "phonetic": {
-        "us": "/prə.ˈvɪ.ʒə.nəl/"
+        "us": "/prə.ˈvɪ.ʒə.nəl/",
+        "uk": "/prə.ˈvɪ.ʒə.nəl/"
       },
       "senses": [
         {
@@ -6398,19 +6800,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "provisional license (giấy phép tạm thời)",
+        "provisional schedule (lịch trình dự kiến)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"provisional license (giấy phép tạm thời)\" hoặc \"provisional schedule (lịch trình dự kiến)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "provisionally-adv",
       "word": "provisionally",
       "phonetic": {
-        "us": "/prəˈvɪʒ.ən.əl.i/"
+        "us": "/prəˈvɪʒ.ən.əl.i/",
+        "uk": "/prəˈvɪʒ.ən.əl.i/"
       },
       "senses": [
         {
@@ -6443,7 +6850,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"provisionally approved\"."
     },
     {
       "id": "prudent-a",
@@ -6472,13 +6880,18 @@
       "tips": "Mẹo: Prudent decision/policy.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "prudent investment (khoản đầu tư khôn ngoan)",
+        "prudent move (bước đi thận trọng)"
+      ]
     },
     {
       "id": "punctual-adj",
       "word": "punctual",
       "phonetic": {
-        "us": "/ˈpʌŋk.tʃu.əl/"
+        "us": "/ˈpʌŋk.tʃu.əl/",
+        "uk": "/ˈpʌŋk.tʃu.əl/"
       },
       "senses": [
         {
@@ -6514,13 +6927,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"punctual arrival\" hoặc \"punctual attendance\"."
     },
     {
       "id": "punctuality-n",
       "word": "punctuality",
       "phonetic": {
-        "us": "/ˌpʌŋk.tʃu.ˈæ.lɪ.ti/"
+        "us": "/ˌpʌŋk.tʃu.ˈæ.lɪ.ti/",
+        "uk": "/ˌpʌŋk.tʃu.ˈæ.lɪ.ti/"
       },
       "senses": [
         {
@@ -6556,13 +6971,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"punctuality record\"."
     },
     {
       "id": "purchase-nv",
       "word": "purchase",
       "phonetic": {
-        "us": "/ˈpɝː.tʃəs/"
+        "us": "/ˈpɝː.tʃəs/",
+        "uk": "/ˈpɜː.tʃəs/"
       },
       "senses": [
         {
@@ -6634,13 +7051,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: purchaser (n), purchasing (n)."
     },
     {
       "id": "purchase-order-n",
       "word": "purchase order",
       "phonetic": {
-        "us": "/ˈpɝ.tʃəs ˌɔr.dɚ/"
+        "us": "/ˈpɝ.tʃəs ˌɔr.dɚ/",
+        "uk": "/ˈpɜː.tʃəs ˌɔː.də/"
       },
       "senses": [
         {
@@ -6676,13 +7095,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"purchase order number\" hoặc \"purchase order approval\"."
     },
     {
       "id": "purchase-requisition-n",
       "word": "purchase requisition",
       "phonetic": {
-        "us": "/ˈpɜːr.tʃəs ˌrek.wəˈzɪʃ.ən/"
+        "us": "/ˈpɜːr.tʃəs ˌrek.wəˈzɪʃ.ən/",
+        "uk": "/ˈpɜː.tʃəs ˌrek.wəˈzɪʃ.ən/"
       },
       "senses": [
         {
@@ -6717,7 +7138,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"submit a purchase requisition\" hoặc \"approve a purchase requisition\"."
     },
     {
       "id": "purchasing-n",
@@ -6725,7 +7147,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈpɝ.tʃə.sɪŋ/"
+        "us": "/ˈpɝ.tʃə.sɪŋ/",
+        "uk": "/ˈpɜː.tʃə.sɪŋ/"
       },
       "senses": [
         {
@@ -6764,7 +7187,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: purchase (v). Cụm hay ra thi: \"purchasing department\"."
     },
     {
       "id": "purport-v",
@@ -6793,7 +7217,11 @@
       "tips": "Mẹo: Purport + to be/to V.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "purport to be (tự nhận là)",
+        "purportedly signed (được cho là đã ký)"
+      ]
     },
     {
       "id": "purpose-n",
@@ -6801,7 +7229,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈpɝː.pəs/"
+        "us": "/ˈpɝː.pəs/",
+        "uk": "/ˈpɜː.pəs/"
       },
       "senses": [
         {
@@ -6836,7 +7265,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng aim / objective. Cụm hay ra thi: \"for this purpose\"."
     }
   ],
   "total": 165

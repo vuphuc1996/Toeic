@@ -6,7 +6,8 @@
       "id": "radical-adj",
       "word": "radical",
       "phonetic": {
-        "us": "/ˈræd.ɪ.kəl/"
+        "us": "/ˈræd.ɪ.kəl/",
+        "uk": "/ˈræd.ɪ.kəl/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "radical overhaul (cải tổ triệt để)",
+        "radical change (thay đổi căn bản)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “triệt để; căn bản” gắn với ví dụ công sở.",
@@ -44,7 +48,8 @@
       "id": "rail-n",
       "word": "rail",
       "phonetic": {
-        "us": "/reɪl/"
+        "us": "/reɪl/",
+        "uk": "/reɪl/"
       },
       "senses": [
         {
@@ -69,7 +74,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "freight rail (vận tải đường sắt)",
+        "guard rail (lan can bảo vệ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “đường sắt” gắn với ví dụ công sở.",
@@ -84,7 +92,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈreɪn.fɔːl/"
+        "us": "/ˈreɪn.fɔːl/",
+        "uk": "/ˈreɪn.fɔːl/"
       },
       "senses": [
         {
@@ -108,17 +117,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "heavy rainfall (mưa lớn)",
+        "annual rainfall (lượng mưa hằng năm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"heavy rainfall (mưa lớn)\" hoặc \"annual rainfall (lượng mưa hằng năm)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "raise-v",
       "word": "raise",
       "phonetic": {
-        "us": "/reɪz/"
+        "us": "/reɪz/",
+        "uk": "/reɪz/"
       },
       "senses": [
         {
@@ -149,7 +163,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "raise capital (huy động vốn)",
+        "raise awareness (nâng cao nhận thức)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “nâng lên; tăng; huy động” gắn với ví dụ công sở.",
@@ -162,7 +179,8 @@
       "id": "random-adj",
       "word": "random",
       "phonetic": {
-        "us": "/ˈræn.dəm/"
+        "us": "/ˈræn.dəm/",
+        "uk": "/ˈræn.dəm/"
       },
       "senses": [
         {
@@ -187,7 +205,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "random sample (mẫu ngẫu nhiên)",
+        "random inspection (kiểm tra đột xuất)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngẫu nhiên” gắn với ví dụ công sở.",
@@ -202,14 +223,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/reɪndʒ/"
+        "us": "/reɪndʒ/",
+        "uk": "/reɪndʒ/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "phạm vi; dãy; dao động",
-          "definition_en": "a set of different things or the limits of something",
+          "meaning_vi": "dao động trong khoảng; sắp xếp trải rộng",
+          "definition_en": "to vary between specified upper and lower limits, or cover a broad area",
           "synonyms": [
             "variety",
             "scope"
@@ -219,8 +241,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "phạm vi; dãy; dao động",
-          "definition_en": "a set of different things or the limits of something",
+          "meaning_vi": "phạm vi, khoảng; dòng sản phẩm đa dạng",
+          "definition_en": "a variety of items of the same type, or the span between two limits",
           "synonyms": [
             "variety",
             "scope"
@@ -254,13 +276,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng variety / scope."
     },
     {
       "id": "rank-n",
       "word": "rank",
       "phonetic": {
-        "us": "/ræŋk/"
+        "us": "/ræŋk/",
+        "uk": "/ræŋk/"
       },
       "senses": [
         {
@@ -285,7 +309,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "senior rank (cấp bậc cao)",
+        "rank high (xếp hạng cao)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “thứ hạng; cấp bậc” gắn với ví dụ công sở.",
@@ -298,7 +325,8 @@
       "id": "rapid-adj",
       "word": "rapid",
       "phonetic": {
-        "us": "/ˈræp.ɪd/"
+        "us": "/ˈræp.ɪd/",
+        "uk": "/ˈræp.ɪd/"
       },
       "senses": [
         {
@@ -323,7 +351,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "rapid expansion (mở rộng nhanh chóng)",
+        "rapid response (phản hồi tức thì)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “nhanh chóng; thần tốc” gắn với ví dụ công sở.",
@@ -338,14 +369,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/reɪt/"
+        "us": "/reɪt/",
+        "uk": "/reɪt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "tỷ lệ; mức giá; đánh giá",
-          "definition_en": "a measurement or price for a service",
+          "meaning_vi": "đánh giá, xếp hạng",
+          "definition_en": "to judge or assign a value, score, or rank to a service or performance",
           "synonyms": [
             "ratio",
             "charge"
@@ -355,8 +387,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "tỷ lệ; mức giá; đánh giá",
-          "definition_en": "a measurement or price for a service",
+          "meaning_vi": "tỷ lệ, mức giá, mức phí",
+          "definition_en": "a fixed charge per unit of time/service, or a statistical ratio",
           "synonyms": [
             "ratio",
             "charge"
@@ -390,13 +422,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng ratio / charge."
     },
     {
       "id": "ratify-v",
       "word": "ratify",
       "phonetic": {
-        "us": "/ˈræt̬.ə.faɪ/"
+        "us": "/ˈræt̬.ə.faɪ/",
+        "uk": "/ˈræt.ə.faɪ/"
       },
       "senses": [
         {
@@ -438,13 +472,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ratify an agreement\" hoặc \"ratify a contract\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "ratio-n",
       "word": "ratio",
       "phonetic": {
-        "us": "/ˈreɪ.ʃoʊ/"
+        "us": "/ˈreɪ.ʃoʊ/",
+        "uk": "/ˈreɪ.ʃəʊ/"
       },
       "senses": [
         {
@@ -469,7 +505,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "debt-to-equity ratio (tỷ lệ nợ trên vốn)",
+        "turnover ratio (hệ số vòng quay)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tỷ lệ; tỷ số” gắn với ví dụ công sở.",
@@ -482,7 +521,8 @@
       "id": "rational-adj",
       "word": "rational",
       "phonetic": {
-        "us": "/ˈræʃ.ən.əl/"
+        "us": "/ˈræʃ.ən.əl/",
+        "uk": "/ˈræʃ.ən.əl/"
       },
       "senses": [
         {
@@ -507,7 +547,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "rational choice (lựa chọn hợp lý)",
+        "rational basis (cơ sở logic)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “hợp lý; có lý trí” gắn với ví dụ công sở.",
@@ -520,7 +563,8 @@
       "id": "raw-adj",
       "word": "raw",
       "phonetic": {
-        "us": "/rɔː/"
+        "us": "/rɔː/",
+        "uk": "/rɔː/"
       },
       "senses": [
         {
@@ -545,7 +589,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "raw materials (nguyên liệu thô)",
+        "raw data (dữ liệu thô)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “thô; chưa qua chế biến” gắn với ví dụ công sở.",
@@ -558,7 +605,8 @@
       "id": "reach-v",
       "word": "reach",
       "phonetic": {
-        "us": "/riːtʃ/"
+        "us": "/riːtʃ/",
+        "uk": "/riːtʃ/"
       },
       "senses": [
         {
@@ -589,7 +637,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "reach a consensus (đạt đồng thuận)",
+        "reach a milestone (chạm cột mốc)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “đạt tới; liên hệ được” gắn với ví dụ công sở.",
@@ -602,7 +653,8 @@
       "id": "react-v",
       "word": "react",
       "phonetic": {
-        "us": "/riˈækt/"
+        "us": "/riˈækt/",
+        "uk": "/riˈækt/"
       },
       "senses": [
         {
@@ -633,7 +685,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "react promptly (phản ứng nhanh chóng)",
+        "react to feedback (đáp lại phản hồi)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phản ứng; phản hồi” gắn với ví dụ công sở.",
@@ -646,7 +701,8 @@
       "id": "readership-n",
       "word": "readership",
       "phonetic": {
-        "us": "/ˈriː.dɚ.ʃɪp/"
+        "us": "/ˈriː.dɚ.ʃɪp/",
+        "uk": "/ˈriː.də.ʃɪp/"
       },
       "senses": [
         {
@@ -681,13 +737,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ship tạo danh từ chỉ vị trí, mối quan hệ hoặc kỹ năng. Cụm hay ra thi: \"expand readership\"."
     },
     {
       "id": "readily-adv",
       "word": "readily",
       "phonetic": {
-        "us": "/ˈred.əl.i/"
+        "us": "/ˈred.əl.i/",
+        "uk": "/ˈred.əl.i/"
       },
       "senses": [
         {
@@ -723,7 +781,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"readily available\" hoặc \"readily accessible\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "real-estate-agent-n",
@@ -731,7 +790,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriːl ɪˌsteɪt ˌeɪ.dʒənt/"
+        "us": "/ˈriːl ɪˌsteɪt ˌeɪ.dʒənt/",
+        "uk": "/ˈriːl ɪˌsteɪt ˌeɪ.dʒənt/"
       },
       "senses": [
         {
@@ -755,17 +815,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hire a real estate agent (thuê môi giới nhà đất)",
+        "licensed real estate agent (nhà môi giới có phép)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hire a real estate agent (thuê môi giới nhà đất)\" hoặc \"licensed real estate agent (nhà môi giới có phép)\"."
     },
     {
       "id": "reallocate-v",
       "word": "reallocate",
       "phonetic": {
-        "us": "/ˌriːˈæl.ə.keɪt/"
+        "us": "/ˌriːˈæl.ə.keɪt/",
+        "uk": "/ˌriːˈæl.ə.keɪt/"
       },
       "senses": [
         {
@@ -807,13 +872,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố re- nhấn mạnh hành động lặp lại, cải thiện hoặc khôi phục lại trạng thái cũ. Cụm hay ra thi: \"reallocate resources\"."
     },
     {
       "id": "reasonable-adj",
       "word": "reasonable",
       "phonetic": {
-        "us": "/ˈriː.zən.ə.bəl/"
+        "us": "/ˈriː.zən.ə.bəl/",
+        "uk": "/ˈriː.zən.ə.bəl/"
       },
       "senses": [
         {
@@ -849,13 +916,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"at a reasonable price\"."
     },
     {
       "id": "rebate-n",
       "word": "rebate",
       "phonetic": {
-        "us": "/ˈribeɪt/"
+        "us": "/ˈribeɪt/",
+        "uk": "/ˈribeɪt/"
       },
       "senses": [
         {
@@ -890,13 +959,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"cash rebate\" hoặc \"mail-in rebate\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "rebook-v",
       "word": "rebook",
       "phonetic": {
-        "us": "/ri.ˈbʊk/"
+        "us": "/ri.ˈbʊk/",
+        "uk": "/ri.ˈbʊk/"
       },
       "senses": [
         {
@@ -937,7 +1008,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"rebook a flight\" hoặc \"rebook a ticket\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "rebut-v",
@@ -966,7 +1038,11 @@
       "tips": "Mẹo: Rebut + claim/argument.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "rebut an allegation (bác bỏ cáo buộc)",
+        "rebut claims (phản bác luận điểm)"
+      ]
     },
     {
       "id": "recall-v",
@@ -1055,13 +1131,18 @@
       "tips": "Mẹo: Recede = subside/pull back.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inflation recedes (lạm phát hạ nhiệt)",
+        "concerns recede (mối lo lắng lắng xuống)"
+      ]
     },
     {
       "id": "receipt-n",
       "word": "receipt",
       "phonetic": {
-        "us": "/rɪˈsiːt/"
+        "us": "/rɪˈsiːt/",
+        "uk": "/rɪˈsiːt/"
       },
       "senses": [
         {
@@ -1098,7 +1179,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: receipt (hóa đơn biên nhận — âm p câm!) ≠ recipe (công thức nấu ăn). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng proof of payment / acknowledgment."
     },
     {
       "id": "receivable-adj",
@@ -1133,12 +1215,14 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/rɪ.ˈsi.və.bəl/"
+        "us": "/rɪ.ˈsi.və.bəl/",
+        "uk": "/rɪ.ˈsi.və.bəl/"
       },
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"accounts receivable\"."
     },
     {
       "id": "receive-v",
@@ -1188,7 +1272,8 @@
         "receive payment"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ get, obtain; trái nghĩa ≠ send. Cụm hay ra thi: \"receive a package\"."
     },
     {
       "id": "recent-adj",
@@ -1196,7 +1281,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.sənt/"
+        "us": "/ˈriː.sənt/",
+        "uk": "/ˈriː.sənt/"
       },
       "senses": [
         {
@@ -1233,7 +1319,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ latest, new; trái nghĩa ≠ distant. Cụm hay ra thi: \"recent update\"."
     },
     {
       "id": "recipient-n",
@@ -1241,7 +1328,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈsɪp.i.ənt/"
+        "us": "/rɪˈsɪp.i.ənt/",
+        "uk": "/rɪˈsɪp.i.ənt/"
       },
       "senses": [
         {
@@ -1265,11 +1353,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "intended recipient (người nhận dự kiến)",
+        "award recipient (người nhận giải)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"intended recipient (người nhận dự kiến)\" hoặc \"award recipient (người nhận giải)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "reciprocal-adj",
@@ -1298,13 +1390,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'reciprocal agreement/arrangement'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "reciprocal agreement (thỏa thuận có đi có lại)",
+        "reciprocal benefit (lợi ích hai chiều)"
+      ]
     },
     {
       "id": "reclaim-v",
       "word": "reclaim",
       "phonetic": {
-        "us": "/rɪˈkleɪm/"
+        "us": "/rɪˈkleɪm/",
+        "uk": "/rɪˈkleɪm/"
       },
       "senses": [
         {
@@ -1346,7 +1443,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"reclaim tax\" hoặc \"reclaim storage space\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "recommend-v",
@@ -1354,7 +1452,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌrek.əˈmend/"
+        "us": "/ˌrek.əˈmend/",
+        "uk": "/ˌrek.əˈmend/"
       },
       "senses": [
         {
@@ -1397,7 +1496,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ suggest, advise; trái nghĩa ≠ discourage. Cụm hay ra thi: \"highly recommend\"."
     },
     {
       "id": "reconcile-v",
@@ -1405,7 +1505,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈrek.ən.saɪl/"
+        "us": "/ˈrek.ən.saɪl/",
+        "uk": "/ˈrek.ən.saɪl/"
       },
       "senses": [
         {
@@ -1448,13 +1549,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ match, verify; trái nghĩa ≠ disagree. Cụm hay ra thi: \"reconcile accounts\"."
     },
     {
       "id": "reconciliation-n",
       "word": "reconciliation",
       "phonetic": {
-        "us": "/ˌre.kən.ˌsɪ.li.ˈeɪ.ʃən/"
+        "us": "/ˌre.kən.ˌsɪ.li.ˈeɪ.ʃən/",
+        "uk": "/ˌre.kən.ˌsɪ.li.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1487,7 +1590,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"bank reconciliation\"."
     },
     {
       "id": "record-v",
@@ -1590,13 +1694,18 @@
       },
       "tips": "Mẹo: 'recoup losses / costs / investment'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "recoup losses (thu hồi phần lỗ)",
+        "recoup costs (hoàn vốn chi phí)"
+      ]
     },
     {
       "id": "recourse-n",
       "word": "recourse",
       "phonetic": {
-        "us": "/ˈriː.kɔːrs/"
+        "us": "/ˈriː.kɔːrs/",
+        "uk": "/ˈriː.kɔːs/"
       },
       "senses": [
         {
@@ -1632,7 +1741,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"legal recourse\" hoặc \"without recourse\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "recovery-n",
@@ -1640,7 +1750,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈkʌv.ɚ.i/"
+        "us": "/rɪˈkʌv.ɚ.i/",
+        "uk": "/rɪˈkʌv.ə.ri/"
       },
       "senses": [
         {
@@ -1664,17 +1775,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "economic recovery (phục hồi kinh tế)",
+        "speedy recovery (hồi phục nhanh)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"economic recovery (phục hồi kinh tế)\" hoặc \"speedy recovery (hồi phục nhanh)\"."
     },
     {
       "id": "recruit-v",
       "word": "recruit",
       "phonetic": {
-        "us": "/rɪˈkruːt/"
+        "us": "/rɪˈkruːt/",
+        "uk": "/rɪˈkruːt/"
       },
       "senses": [
         {
@@ -1728,7 +1844,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: recruitment (n), recruiter (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng hire / enlist."
     },
     {
       "id": "recruiter-n",
@@ -1736,7 +1853,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/rɪ.ˈkru.tɚ/"
+        "us": "/rɪ.ˈkru.tɚ/",
+        "uk": "/rɪ.ˈkru.tə/"
       },
       "senses": [
         {
@@ -1775,13 +1893,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: recruit (v). Cụm hay ra thi: \"corporate recruiter\"."
     },
     {
       "id": "recruitment-n",
       "word": "recruitment",
       "phonetic": {
-        "us": "/rɪˈkruːt.mənt/"
+        "us": "/rɪˈkruːt.mənt/",
+        "uk": "/rɪˈkruːt.mənt/"
       },
       "senses": [
         {
@@ -1820,13 +1940,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: recruit (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "rectify-v",
       "word": "rectify",
       "phonetic": {
-        "us": "/ˈrek.tə.faɪ/"
+        "us": "/ˈrek.tə.faɪ/",
+        "uk": "/ˈrek.tə.faɪ/"
       },
       "senses": [
         {
@@ -1868,13 +1990,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"rectify an error\" hoặc \"rectify a billing issue\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "recurring-adj",
       "word": "recurring",
       "phonetic": {
-        "us": "/rɪˈkɝː.ɪŋ/"
+        "us": "/rɪˈkɝː.ɪŋ/",
+        "uk": "/rɪˈkɜː.ɪŋ/"
       },
       "senses": [
         {
@@ -1907,7 +2031,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"recurring payment\" hoặc \"recurring meeting\"."
     },
     {
       "id": "recycle-n",
@@ -1915,7 +2040,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌriːˈsaɪ.kəl/"
+        "us": "/ˌriːˈsaɪ.kəl/",
+        "uk": "/ˌriːˈsaɪ.kəl/"
       },
       "senses": [
         {
@@ -1952,13 +2078,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"recycle paper\" hoặc \"recycle used materials\". Thường gặp trong bối cảnh môi trường, năng lượng và phát triển bền vững."
     },
     {
       "id": "redemption-n",
       "word": "redemption",
       "phonetic": {
-        "us": "/rɪˈdemp.ʃən/"
+        "us": "/rɪˈdemp.ʃən/",
+        "uk": "/rɪˈdemp.ʃən/"
       },
       "senses": [
         {
@@ -1994,7 +2122,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"voucher redemption\"."
     },
     {
       "id": "reduce-v",
@@ -2002,7 +2131,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈduːs/"
+        "us": "/rɪˈduːs/",
+        "uk": "/rɪˈdjuːs/"
       },
       "senses": [
         {
@@ -2045,13 +2175,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ decrease, lower; trái nghĩa ≠ increase. Cụm hay ra thi: \"reduce costs\"."
     },
     {
       "id": "redundancy-n",
       "word": "redundancy",
       "phonetic": {
-        "us": "/rɪ.ˈdʌn.dən.si/"
+        "us": "/rɪ.ˈdʌn.dən.si/",
+        "uk": "/rɪ.ˈdʌn.dən.si/"
       },
       "senses": [
         {
@@ -2084,13 +2216,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"make redundancies\" hoặc \"redundancy payment\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "redundant-adj",
       "word": "redundant",
       "phonetic": {
-        "us": "/rɪ.ˈdʌn.dənt/"
+        "us": "/rɪ.ˈdʌn.dənt/",
+        "uk": "/rɪ.ˈdʌn.dənt/"
       },
       "senses": [
         {
@@ -2123,13 +2257,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"redundant staff\" hoặc \"become redundant\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "referral-n",
       "word": "referral",
       "phonetic": {
-        "us": "/rɪˈfɝː.əl/"
+        "us": "/rɪˈfɝː.əl/",
+        "uk": "/rɪˈfɜː.əl/"
       },
       "senses": [
         {
@@ -2165,7 +2301,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"employee referral\" hoặc \"referral bonus\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "reforestation-n",
@@ -2208,7 +2345,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ afforestation; trái nghĩa ≠ deforestation."
     },
     {
       "id": "refreshment-n",
@@ -2260,14 +2398,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.fʌnd/"
+        "us": "/ˈriː.fʌnd/",
+        "uk": "/ˈriː.fʌnd/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "hoàn tiền; khoản hoàn tiền",
-          "definition_en": "money returned to a customer or to return it",
+          "meaning_vi": "hoàn tiền lại cho khách",
+          "definition_en": "to pay back money to a customer who returned goods or canceled a service",
           "synonyms": [
             "reimbursement",
             "repayment"
@@ -2279,8 +2418,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "hoàn tiền; khoản hoàn tiền",
-          "definition_en": "money returned to a customer or to return it",
+          "meaning_vi": "khoản tiền hoàn lại",
+          "definition_en": "a sum of money returned to a buyer after a cancellation or return",
           "synonyms": [
             "reimbursement",
             "repayment"
@@ -2316,13 +2455,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Nhớ theo cặp: đồng nghĩa ≈ reimbursement, repayment; trái nghĩa ≠ charge."
     },
     {
       "id": "refurbish-v",
       "word": "refurbish",
       "phonetic": {
-        "us": "/ri.ˈfɝ.bɪʃ/"
+        "us": "/ri.ˈfɝ.bɪʃ/",
+        "uk": "/ri.ˈfɜː.bɪʃ/"
       },
       "senses": [
         {
@@ -2364,7 +2505,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"refurbish an office\" hoặc \"fully refurbished\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "refute-v",
@@ -2393,7 +2535,11 @@
       "tips": "Mẹo: Refute + allegation/claim.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "refute a theory (bác bỏ giả thuyết)",
+        "refute allegations (chứng minh cáo buộc sai)"
+      ]
     },
     {
       "id": "register-v",
@@ -2401,14 +2547,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈredʒ.ə.stɚ/"
+        "us": "/ˈredʒ.ə.stɚ/",
+        "uk": "/ˈredʒ.ə.stə/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "đăng ký; sổ đăng ký",
-          "definition_en": "to officially record a name or details",
+          "meaning_vi": "đăng ký, ghi danh chính thức",
+          "definition_en": "to officially record a name, event attendance, or details on a list",
           "synonyms": [
             "enroll",
             "record"
@@ -2420,8 +2567,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "đăng ký; sổ đăng ký",
-          "definition_en": "to officially record a name or details",
+          "meaning_vi": "sổ đăng ký; máy tính tiền (cash register)",
+          "definition_en": "an official record book or list, or a machine used to record sales",
           "synonyms": [
             "enroll",
             "record"
@@ -2463,7 +2610,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: registration (n)."
     },
     {
       "id": "registration-n",
@@ -2471,7 +2619,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌredʒ.əˈstreɪ.ʃən/"
+        "us": "/ˌredʒ.əˈstreɪ.ʃən/",
+        "uk": "/ˌredʒ.əˈstreɪ.ʃən/"
       },
       "senses": [
         {
@@ -2501,11 +2650,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "online registration (đăng ký trực tuyến)",
+        "registration deadline (hạn chót đăng ký)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: register (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "regular-adj",
@@ -2513,7 +2666,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈreɡ.jə.lɚ/"
+        "us": "/ˈreɡ.jə.lɚ/",
+        "uk": "/ˈreɡ.jə.lə/"
       },
       "senses": [
         {
@@ -2550,7 +2704,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ usual, consistent; trái nghĩa ≠ irregular. Cụm hay ra thi: \"regular customer\"."
     },
     {
       "id": "regulation-n",
@@ -2558,7 +2713,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌreɡ.jəˈleɪ.ʃən/"
+        "us": "/ˌreɡ.jəˈleɪ.ʃən/",
+        "uk": "/ˌreɡ.jəˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -2593,13 +2749,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng rule / requirement."
     },
     {
       "id": "reimburse-v",
       "word": "reimburse",
       "phonetic": {
-        "us": "/ˌri.ɪm.ˈbɝs/"
+        "us": "/ˌri.ɪm.ˈbɝs/",
+        "uk": "/ˌri.ɪm.ˈbɜːs/"
       },
       "senses": [
         {
@@ -2644,13 +2802,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: reimbursement (n). Tiền tố re- nhấn mạnh hành động lặp lại, cải thiện hoặc khôi phục lại trạng thái cũ."
     },
     {
       "id": "reimbursement-n",
       "word": "reimbursement",
       "phonetic": {
-        "us": "/ˌri.ɪm.ˈbɝ.smənt/"
+        "us": "/ˌri.ɪm.ˈbɝ.smənt/",
+        "uk": "/ˌri.ɪm.ˈbɜː.smənt/"
       },
       "senses": [
         {
@@ -2689,13 +2849,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: reimburse (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "reimbursement-form-n",
       "word": "reimbursement form",
       "phonetic": {
-        "us": "/ˌriː.ɪmˈbɜːrs.mənt fɔːrm/"
+        "us": "/ˌriː.ɪmˈbɜːrs.mənt fɔːrm/",
+        "uk": "/ˌriː.ɪmˈbɜːrs.mənt fɔːm/"
       },
       "senses": [
         {
@@ -2730,7 +2892,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"complete a reimbursement form\" hoặc \"mileage reimbursement form\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "reinforce-v",
@@ -2759,7 +2922,11 @@
       "tips": "Mẹo: Reinforce + structure/message.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "reinforce a message (củng cố thông điệp)",
+        "reinforce compliance (siết chặt tuân thủ)"
+      ]
     },
     {
       "id": "reiterate-v",
@@ -2788,7 +2955,11 @@
       "tips": "Mẹo: Reiterate = repeat for emphasis.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "reiterate a commitment (nhắc lại cam kết)",
+        "reiterate clearly (nhấn mạnh lại rõ ràng)"
+      ]
     },
     {
       "id": "reject-v",
@@ -2796,7 +2967,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈdʒekt/"
+        "us": "/rɪˈdʒekt/",
+        "uk": "/rɪˈdʒekt/"
       },
       "senses": [
         {
@@ -2839,7 +3011,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ refuse, decline; trái nghĩa ≠ accept. Cụm hay ra thi: \"reject an application\"."
     },
     {
       "id": "release-v",
@@ -2847,14 +3020,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈliːs/"
+        "us": "/rɪˈliːs/",
+        "uk": "/rɪˈliːs/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "phát hành; thả; công bố",
-          "definition_en": "to make something available to the public",
+          "meaning_vi": "phát hành, công bố; giải phóng, trả tự do",
+          "definition_en": "to make a product, report, or statement public, or free someone/something",
           "synonyms": [
             "launch",
             "publish"
@@ -2866,8 +3040,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "phát hành; thả; công bố",
-          "definition_en": "to make something available to the public",
+          "meaning_vi": "thông cáo phát hành; phiên bản mới ra mắt",
+          "definition_en": "the official launch of a product/document, or an act of letting something go",
           "synonyms": [
             "launch",
             "publish"
@@ -2903,13 +3077,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ launch, publish; trái nghĩa ≠ withhold."
     },
     {
       "id": "reliability-n",
       "word": "reliability",
       "phonetic": {
-        "us": "/rɪˌlaɪ.əˈbɪl.ə.ti/"
+        "us": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
+        "uk": "/rɪˌlaɪ.əˈbɪl.ə.ti/"
       },
       "senses": [
         {
@@ -2951,13 +3127,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: reliable (adj). Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity."
     },
     {
       "id": "reliable-adj",
       "word": "reliable",
       "phonetic": {
-        "us": "/rɪˈlaɪ.ə.bəl/"
+        "us": "/rɪˈlaɪ.ə.bəl/",
+        "uk": "/rɪˈlaɪ.ə.bəl/"
       },
       "senses": [
         {
@@ -2987,13 +3165,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "reliable supplier (nhà cung cấp đáng tin cậy)",
+        "reliable data (dữ liệu chuẩn xác)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: reliability (n). Cụm hay ra thi: \"reliable supplier (nhà cung cấp đáng tin cậy)\"."
     },
     {
       "id": "relinquish-v",
@@ -3022,13 +3204,18 @@
       "tips": "Mẹo: Relinquish + control/post.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "relinquish control (từ bỏ quyền kiểm soát)",
+        "relinquish a claim (rút yêu sách)"
+      ]
     },
     {
       "id": "relocate-v",
       "word": "relocate",
       "phonetic": {
-        "us": "/ˌri.ˈloʊ.keɪt/"
+        "us": "/ˌri.ˈloʊ.keɪt/",
+        "uk": "/ˌri.ˈləʊ.keɪt/"
       },
       "senses": [
         {
@@ -3070,13 +3257,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"relocate an office\" hoặc \"relocate employees\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "relocation-n",
       "word": "relocation",
       "phonetic": {
-        "us": "/ˌriː.loʊˈkeɪ.ʃən/"
+        "us": "/ˌriː.loʊˈkeɪ.ʃən/",
+        "uk": "/ˌriː.ləʊˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3112,7 +3301,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng move / transfer."
     },
     {
       "id": "reluctant-a",
@@ -3141,7 +3331,11 @@
       "tips": "Mẹo: Reluctant + TO + V0.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "reluctant to commit (ngần ngại cam kết)",
+        "reluctant buyer (người mua dè dặt)"
+      ]
     },
     {
       "id": "remain-v",
@@ -3149,7 +3343,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈmeɪn/"
+        "us": "/rɪˈmeɪn/",
+        "uk": "/rɪˈmeɪn/"
       },
       "senses": [
         {
@@ -3192,13 +3387,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ stay, continue; trái nghĩa ≠ leave. Cụm hay ra thi: \"remain unchanged\"."
     },
     {
       "id": "remediation-n",
       "word": "remediation",
       "phonetic": {
-        "us": "/rɪˌmiː.diˈeɪ.ʃən/"
+        "us": "/rɪˌmiː.diˈeɪ.ʃən/",
+        "uk": "/rɪˌmiː.diˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3234,7 +3431,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"environmental remediation\"."
     },
     {
       "id": "remedy-n",
@@ -3263,7 +3461,11 @@
       "tips": "Mẹo: Effective remedy.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "legal remedy (biện pháp khắc phục pháp lý)",
+        "effective remedy (giải pháp hữu hiệu)"
+      ]
     },
     {
       "id": "remind-v",
@@ -3271,7 +3473,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈmaɪnd/"
+        "us": "/rɪˈmaɪnd/",
+        "uk": "/rɪˈmaɪnd/"
       },
       "senses": [
         {
@@ -3314,13 +3517,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ prompt, alert; trái nghĩa ≠ forget. Cụm hay ra thi: \"remind someone of\"."
     },
     {
       "id": "remit-v",
       "word": "remit",
       "phonetic": {
-        "us": "/rɪˈmɪt/"
+        "us": "/rɪˈmɪt/",
+        "uk": "/rɪˈmɪt/"
       },
       "senses": [
         {
@@ -3362,13 +3567,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng send / pay. Cụm hay ra thi: \"remit payment\"."
     },
     {
       "id": "remittance-n",
       "word": "remittance",
       "phonetic": {
-        "us": "/rɪˈmɪt̬.əns/"
+        "us": "/rɪˈmɪt̬.əns/",
+        "uk": "/rɪˈmɪt.əns/"
       },
       "senses": [
         {
@@ -3401,13 +3608,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"remittance advice\"."
     },
     {
       "id": "remunerate-v",
       "word": "remunerate",
       "phonetic": {
-        "us": "/rɪm.ˌju.nɚ.ˈeɪt/"
+        "us": "/rɪm.ˌju.nɚ.ˈeɪt/",
+        "uk": "/rɪm.ˌju.nə.ˈeɪt/"
       },
       "senses": [
         {
@@ -3446,13 +3655,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"remunerate employees\" hoặc \"fairly remunerated\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "remuneration-n",
       "word": "remuneration",
       "phonetic": {
-        "us": "/rɪm.ˌju.nɚ.ˈeɪ.ʃən/"
+        "us": "/rɪm.ˌju.nɚ.ˈeɪ.ʃən/",
+        "uk": "/rɪm.ˌju.nə.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3485,7 +3696,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"annual remuneration\"."
     },
     {
       "id": "render-v",
@@ -3514,13 +3726,18 @@
       "tips": "Mẹo: Services rendered / render obsolete.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "render assistance (hỗ trợ)",
+        "render invalid (làm mất hiệu lực)"
+      ]
     },
     {
       "id": "renew-v",
       "word": "renew",
       "phonetic": {
-        "us": "/rɪ.ˈnu/"
+        "us": "/rɪ.ˈnu/",
+        "uk": "/rɪ.ˈnu/"
       },
       "senses": [
         {
@@ -3570,7 +3787,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: renewal (n), renewable (adj). Cụm hay ra thi: \"renew a contract\"."
     },
     {
       "id": "renewable-n",
@@ -3578,7 +3796,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈnuː.ə.bəl/"
+        "us": "/rɪˈnuː.ə.bəl/",
+        "uk": "/rɪˈnjuː.ə.bəl/"
       },
       "senses": [
         {
@@ -3608,17 +3827,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "renewable energy (năng lượng tái tạo)",
+        "renewable contract (hợp đồng có thể gia hạn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: renew (v). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "renewal-n",
       "word": "renewal",
       "phonetic": {
-        "us": "/rɪ.ˈnu.əl/"
+        "us": "/rɪ.ˈnu.əl/",
+        "uk": "/rɪ.ˈnu.əl/"
       },
       "senses": [
         {
@@ -3648,13 +3872,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "lease renewal (gia hạn hợp đồng thuê)",
+        "automatic renewal (tự động gia hạn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: renew (v). Cụm hay ra thi: \"lease renewal (gia hạn hợp đồng thuê)\"."
     },
     {
       "id": "renovate-v",
@@ -3662,7 +3890,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈren.ə.veɪt/"
+        "us": "/ˈren.ə.veɪt/",
+        "uk": "/ˈren.ə.veɪt/"
       },
       "senses": [
         {
@@ -3699,7 +3928,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố re- nhấn mạnh hành động lặp lại, cải thiện hoặc khôi phục lại trạng thái cũ. Cụm hay ra thi: \"renovate an office\"."
     },
     {
       "id": "renovation-n",
@@ -3707,7 +3937,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌren.əˈveɪ.ʃən/"
+        "us": "/ˌren.əˈveɪ.ʃən/",
+        "uk": "/ˌren.əˈveɪ.ʃən/"
       },
       "senses": [
         {
@@ -3731,11 +3962,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "major renovation (cải tạo quy mô lớn)",
+        "undergo renovation (đang sửa sang)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"major renovation (cải tạo quy mô lớn)\"."
     },
     {
       "id": "rent-nv",
@@ -3749,16 +3984,16 @@
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "tiền thuê; thuê",
-          "definition_en": "money paid regularly to use a property",
+          "meaning_vi": "tiền thuê (nhà/văn phòng/thiết bị)",
+          "definition_en": "a regular payment made to use a property, room, or piece of equipment",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A1"
         },
         {
           "pos": "v",
-          "meaning_vi": "tiền thuê; thuê",
-          "definition_en": "money paid regularly to use a property",
+          "meaning_vi": "thuê; cho thuê (mặt bằng/tài sản)",
+          "definition_en": "to pay regularly to use someone else’s property, or let others use yours for a fee",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A1"
@@ -3787,27 +4022,29 @@
         "rent office space"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"pay monthly rent\"."
     },
     {
       "id": "repair-nv",
       "word": "repair",
       "phonetic": {
-        "us": "/rɪ.ˈper/"
+        "us": "/rɪ.ˈper/",
+        "uk": "/rɪ.ˈpeə/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "sự sửa chữa; sửa chữa",
-          "definition_en": "work done to restore something damaged; to fix something that is broken or not working properly",
+          "meaning_vi": "sự sửa chữa; tình trạng được bảo dưỡng",
+          "definition_en": "work carried out to fix something damaged, broken, or not working properly",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
         },
         {
           "pos": "v",
-          "meaning_vi": "sự sửa chữa; sửa chữa",
-          "definition_en": "work done to restore something damaged; to fix something that is broken or not working properly",
+          "meaning_vi": "sửa chữa, khôi phục lại tình trạng tốt",
+          "definition_en": "to fix or restore equipment, a building, or a damaged item to working order",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
@@ -3842,13 +4079,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"repair work\"."
     },
     {
       "id": "repair-estimate-n",
       "word": "repair estimate",
       "phonetic": {
-        "us": "/rɪˈper ˈes.tə.mət/"
+        "us": "/rɪˈper ˈes.tə.mət/",
+        "uk": "/rɪˈpeə ˈes.tə.mət/"
       },
       "senses": [
         {
@@ -3883,13 +4122,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"provide a repair estimate\" hoặc \"approve a repair estimate\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "repayment-n",
       "word": "repayment",
       "phonetic": {
-        "us": "/riˈpeɪmənt/"
+        "us": "/riˈpeɪmənt/",
+        "uk": "/riˈpeɪmənt/"
       },
       "senses": [
         {
@@ -3924,7 +4165,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"monthly repayment\"."
     },
     {
       "id": "repercussion-n",
@@ -3953,7 +4195,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'serious / financial repercussions'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "serious repercussions (hậu quả nghiêm trọng)",
+        "financial repercussions (hệ lụy tài chính)"
+      ]
     },
     {
       "id": "replace-v",
@@ -3961,7 +4207,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈpleɪs/"
+        "us": "/rɪˈpleɪs/",
+        "uk": "/rɪˈpleɪs/"
       },
       "senses": [
         {
@@ -4010,13 +4257,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: replacement (n). Nhớ theo cặp: đồng nghĩa ≈ substitute, exchange; trái nghĩa ≠ retain."
     },
     {
       "id": "replacement-n",
       "word": "replacement",
       "phonetic": {
-        "us": "/rɪ.ˈpleɪ.smənt/"
+        "us": "/rɪ.ˈpleɪ.smənt/",
+        "uk": "/rɪ.ˈpleɪ.smənt/"
       },
       "senses": [
         {
@@ -4055,13 +4304,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: replace (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "replenish-v",
       "word": "replenish",
       "phonetic": {
-        "us": "/rɪˈplen.ɪʃ/"
+        "us": "/rɪˈplen.ɪʃ/",
+        "uk": "/rɪˈplen.ɪʃ/"
       },
       "senses": [
         {
@@ -4102,13 +4353,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"replenish stock\" hoặc \"replenish inventory\"."
     },
     {
       "id": "replenishment-n",
       "word": "replenishment",
       "phonetic": {
-        "us": "/rɪˈplen.ɪʃ.mənt/"
+        "us": "/rɪˈplen.ɪʃ.mənt/",
+        "uk": "/rɪˈplen.ɪʃ.mənt/"
       },
       "senses": [
         {
@@ -4143,7 +4396,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"inventory replenishment\"."
     },
     {
       "id": "replicate-v",
@@ -4172,13 +4426,18 @@
       "tips": "Mẹo: Replicate + success/results.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "replicate success (nhân rộng thành công)",
+        "replicate results (tái lập kết quả)"
+      ]
     },
     {
       "id": "repossession-n",
       "word": "repossession",
       "phonetic": {
-        "us": "/ˌriː.pəˈzeʃ.ən/"
+        "us": "/ˌriː.pəˈzeʃ.ən/",
+        "uk": "/ˌriː.pəˈzeʃ.ən/"
       },
       "senses": [
         {
@@ -4214,7 +4473,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Cụm hay ra thi: \"repossession proceedings\"."
     },
     {
       "id": "reprimand-v",
@@ -4243,7 +4503,11 @@
       "tips": "Mẹo: Reprimand + FOR.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "formally reprimand (khiển trách chính thức)",
+        "reprimand staff (nhắc nhở kỷ luật nhân viên)"
+      ]
     },
     {
       "id": "repudiate-v",
@@ -4272,7 +4536,11 @@
       "tips": "Mẹo: Repudiate + claim/contract.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "repudiate a debt (từ chối trả nợ)",
+        "repudiate rumors (phủ nhận tin đồn)"
+      ]
     },
     {
       "id": "request-v",
@@ -4280,14 +4548,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈkwest/"
+        "us": "/rɪˈkwest/",
+        "uk": "/rɪˈkwest/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "yêu cầu; đề nghị",
-          "definition_en": "an act of asking for something",
+          "meaning_vi": "yêu cầu, đề nghị một cách lịch sự/chính thức",
+          "definition_en": "to politely or formally ask for something or ask someone to take action",
           "synonyms": [
             "ask for",
             "application"
@@ -4297,8 +4566,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "yêu cầu; đề nghị",
-          "definition_en": "an act of asking for something",
+          "meaning_vi": "yêu cầu, đơn đề nghị",
+          "definition_en": "a formal or polite act of asking for information, help, or an item",
           "synonyms": [
             "ask for",
             "application"
@@ -4332,13 +4601,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng ask for / application."
     },
     {
       "id": "request-for-proposal-n",
       "word": "request for proposal",
       "phonetic": {
-        "us": "/rɪˈkwest fɔːr prəˈpoʊ.zəl/"
+        "us": "/rɪˈkwest fɔːr prəˈpoʊ.zəl/",
+        "uk": "/rɪˈkwest fɔː prəˈpəʊ.zəl/"
       },
       "senses": [
         {
@@ -4373,7 +4644,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"issue a request for proposal\" hoặc \"draft a request for proposal\"."
     },
     {
       "id": "require-v",
@@ -4381,7 +4653,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈkwaɪr/"
+        "us": "/rɪˈkwaɪr/",
+        "uk": "/rɪˈkwaɪə/"
       },
       "senses": [
         {
@@ -4430,13 +4703,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: requirement (n). Nhớ theo cặp: đồng nghĩa ≈ need, necessitate; trái nghĩa ≠ waive."
     },
     {
       "id": "requirement-n",
       "word": "requirement",
       "phonetic": {
-        "us": "/rɪ.ˈkwaɪr.mənt/"
+        "us": "/rɪ.ˈkwaɪr.mənt/",
+        "uk": "/rɪ.ˈkwaɪə.mənt/"
       },
       "senses": [
         {
@@ -4466,19 +4741,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "minimum requirement (yêu cầu tối thiểu)",
+        "meet requirements (đáp ứng tiêu chuẩn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: require (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "requisition-n",
       "word": "requisition",
       "phonetic": {
-        "us": "/ˌre.kwə.ˈzɪ.ʃən/"
+        "us": "/ˌre.kwə.ˈzɪ.ʃən/",
+        "uk": "/ˌre.kwə.ˈzɪ.ʃən/"
       },
       "senses": [
         {
@@ -4511,7 +4791,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"purchase requisition\"."
     },
     {
       "id": "reroute-v",
@@ -4561,13 +4842,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng redirect / divert. Cụm hay ra thi: \"reroute traffic\"."
     },
     {
       "id": "reschedule-v",
       "word": "reschedule",
       "phonetic": {
-        "us": "/ri.ˈske.dʒul/"
+        "us": "/ri.ˈske.dʒul/",
+        "uk": "/ri.ˈske.dʒul/"
       },
       "senses": [
         {
@@ -4606,13 +4889,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố re- nhấn mạnh hành động lặp lại, cải thiện hoặc khôi phục lại trạng thái cũ. Cụm hay ra thi: \"reschedule a meeting\"."
     },
     {
       "id": "rescind-v",
       "word": "rescind",
       "phonetic": {
-        "us": "/rɪˈsɪnd/"
+        "us": "/rɪˈsɪnd/",
+        "uk": "/rɪˈsɪnd/"
       },
       "senses": [
         {
@@ -4651,7 +4936,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"rescind an offer\" hoặc \"rescind a contract\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "research-v",
@@ -4666,8 +4952,8 @@
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "nghiên cứu; khảo sát",
-          "definition_en": "the careful study of a subject to discover facts",
+          "meaning_vi": "nghiên cứu, tìm hiểu kỹ lưỡng",
+          "definition_en": "to investigate and study a subject carefully to discover facts or solutions",
           "synonyms": [
             "study",
             "investigation"
@@ -4677,8 +4963,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "nghiên cứu; khảo sát",
-          "definition_en": "the careful study of a subject to discover facts",
+          "meaning_vi": "hoạt động nghiên cứu, bài khảo sát chuyên sâu",
+          "definition_en": "systematic investigation into a topic to establish facts or reach conclusions",
           "synonyms": [
             "study",
             "investigation"
@@ -4717,7 +5003,8 @@
       "id": "reservation-n",
       "word": "reservation",
       "phonetic": {
-        "us": "/ˌrez.ɚˈveɪ.ʃən/"
+        "us": "/ˌrez.ɚˈveɪ.ʃən/",
+        "uk": "/ˌrez.əˈveɪ.ʃən/"
       },
       "senses": [
         {
@@ -4766,7 +5053,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: reserve (v), reserved (adj). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "reserve-v",
@@ -4774,14 +5062,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈzɝːv/"
+        "us": "/rɪˈzɝːv/",
+        "uk": "/rɪˈzɜːv/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "đặt trước; dự trữ",
-          "definition_en": "to arrange to have something kept for future use",
+          "meaning_vi": "đặt trước (phòng/vé/bàn); giữ lại dự phòng",
+          "definition_en": "to arrange for a seat, room, or resource to be kept for future use",
           "synonyms": [
             "book",
             "save"
@@ -4793,8 +5082,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "đặt trước; dự trữ",
-          "definition_en": "to arrange to have something kept for future use",
+          "meaning_vi": "khoản/lượng dự trữ; sự dè dặt",
+          "definition_en": "a supply of funds or goods kept for future needs, or cautious restraint",
           "synonyms": [
             "book",
             "save"
@@ -4836,13 +5125,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: reservation (n)."
     },
     {
       "id": "resign-v",
       "word": "resign",
       "phonetic": {
-        "us": "/rɪˈzaɪn/"
+        "us": "/rɪˈzaɪn/",
+        "uk": "/rɪˈzaɪn/"
       },
       "senses": [
         {
@@ -4881,13 +5172,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"resign from a position\" hoặc \"resign as director\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "resignation-n",
       "word": "resignation",
       "phonetic": {
-        "us": "/ˌrez.ɪɡˈneɪ.ʃən/"
+        "us": "/ˌrez.ɪɡˈneɪ.ʃən/",
+        "uk": "/ˌrez.ɪɡˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -4920,7 +5213,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"letter of resignation\"."
     },
     {
       "id": "resilient-a",
@@ -4949,7 +5243,11 @@
       "tips": "Mẹo: Resilient + economy/system.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "resilient supply chain (chuỗi cung ứng dẻo dai)",
+        "resilient market (thị trường phục hồi tốt)"
+      ]
     },
     {
       "id": "resolute-a",
@@ -4978,13 +5276,18 @@
       "tips": "Mẹo: Resolute + stance/commitment.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "resolute stance (lập trường kiên định)",
+        "resolute leadership (lãnh đạo dứt khoát)"
+      ]
     },
     {
       "id": "resolution-n",
       "word": "resolution",
       "phonetic": {
-        "us": "/ˌre.zə.ˈlu.ʃən/"
+        "us": "/ˌre.zə.ˈlu.ʃən/",
+        "uk": "/ˌre.zə.ˈlu.ʃən/"
       },
       "senses": [
         {
@@ -5026,13 +5329,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: resolve (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "resolve-v",
       "word": "resolve",
       "phonetic": {
-        "us": "/ri.ˈzɑlv/"
+        "us": "/ri.ˈzɑlv/",
+        "uk": "/ri.ˈzɒlv/"
       },
       "senses": [
         {
@@ -5080,7 +5385,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: resolution (n). Cụm hay ra thi: \"resolve an issue\"."
     },
     {
       "id": "resource-n",
@@ -5088,7 +5394,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.sɔːrs/"
+        "us": "/ˈriː.sɔːrs/",
+        "uk": "/rɪˈzɔːs/"
       },
       "senses": [
         {
@@ -5123,7 +5430,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng asset / supply. Cụm hay ra thi: \"human resources\"."
     },
     {
       "id": "respective-a",
@@ -5152,7 +5460,11 @@
       "tips": "Mẹo: Their respective + N(số nhiều).",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "respective roles (vai trò tương ứng của mỗi bên)",
+        "respective teams (các nhóm tương ứng)"
+      ]
     },
     {
       "id": "respond-v",
@@ -5160,7 +5472,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈspɑːnd/"
+        "us": "/rɪˈspɑːnd/",
+        "uk": "/rɪˈspɒnd/"
       },
       "senses": [
         {
@@ -5209,7 +5522,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: to (phản hồi lại). Họ từ liên quan: response (n)."
     },
     {
       "id": "response-n",
@@ -5217,7 +5531,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈspɑːns/"
+        "us": "/rɪˈspɑːns/",
+        "uk": "/rɪˈspɒns/"
       },
       "senses": [
         {
@@ -5247,11 +5562,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "prompt response (phản hồi nhanh chóng)",
+        "survey response (phiếu trả lời khảo sát)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: respond (v). Cụm hay ra thi: \"prompt response (phản hồi nhanh chóng)\"."
     },
     {
       "id": "responsibility-n",
@@ -5259,7 +5578,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/"
+        "us": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/",
+        "uk": "/rɪˌspɒn.səˈbɪl.ə.ti/"
       },
       "senses": [
         {
@@ -5296,13 +5616,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Nhớ theo cặp: đồng nghĩa ≈ duty, obligation; trái nghĩa ≠ irresponsibility."
     },
     {
       "id": "responsive-adj",
       "word": "responsive",
       "phonetic": {
-        "us": "/rɪ.ˈspɑn.sɪv/"
+        "us": "/rɪ.ˈspɑn.sɪv/",
+        "uk": "/rɪ.ˈspɒn.sɪv/"
       },
       "senses": [
         {
@@ -5343,13 +5665,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: responsiveness (n). Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống."
     },
     {
       "id": "responsiveness-n",
       "word": "responsiveness",
       "phonetic": {
-        "us": "/rɪ.ˈspɑn.sɪv.nəs/"
+        "us": "/rɪ.ˈspɑn.sɪv.nəs/",
+        "uk": "/rɪ.ˈspɒn.sɪv.nəs/"
       },
       "senses": [
         {
@@ -5390,7 +5714,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: responsive (adj). Đuôi -ness biến tính từ thành danh từ trừu tượng chỉ tính chất."
     },
     {
       "id": "restaurant-n",
@@ -5398,7 +5723,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈres.tə.rɑːnt/"
+        "us": "/ˈres.tə.rɑːnt/",
+        "uk": "/ˈres.trɒnt/"
       },
       "senses": [
         {
@@ -5422,11 +5748,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "family restaurant (nhà hàng gia đình)",
+        "restaurant reservation (đặt bàn nhà hàng)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"family restaurant (nhà hàng gia đình)\" hoặc \"restaurant reservation (đặt bàn nhà hàng)\"."
     },
     {
       "id": "restock-v",
@@ -5475,13 +5805,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng replenish. Cụm hay ra thi: \"restock shelves\"."
     },
     {
       "id": "restocking-fee-n",
       "word": "restocking fee",
       "phonetic": {
-        "us": "/ˌriːˈstɑː.kɪŋ fiː/"
+        "us": "/ˌriːˈstɑː.kɪŋ fiː/",
+        "uk": "/ˌriːˈstɒk.ɪŋ fiː/"
       },
       "senses": [
         {
@@ -5516,13 +5848,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"waive the restocking fee\" hoặc \"restocking fee policy\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "restructure-v",
       "word": "restructure",
       "phonetic": {
-        "us": "/ˌriːˈstrʌk.tʃɚ/"
+        "us": "/ˌriːˈstrʌk.tʃɚ/",
+        "uk": "/ˌriːˈstrʌk.tʃə/"
       },
       "senses": [
         {
@@ -5564,13 +5898,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố re- nhấn mạnh hành động lặp lại, cải thiện hoặc khôi phục lại trạng thái cũ. Cụm hay ra thi: \"restructure debt\"."
     },
     {
       "id": "restructuring-n",
       "word": "restructuring",
       "phonetic": {
-        "us": "/riˈstrʌktʃɚɪŋ/"
+        "us": "/riˈstrʌktʃɚɪŋ/",
+        "uk": "/riˈstrʌktʃəɪŋ/"
       },
       "senses": [
         {
@@ -5606,7 +5942,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"corporate restructuring\" hoặc \"debt restructuring\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "result-v",
@@ -5621,8 +5958,8 @@
         {
           "pos": "v",
           "cefr_level": "A1",
-          "meaning_vi": "kết quả; dẫn đến",
-          "definition_en": "something that happens because of an action",
+          "meaning_vi": "dẫn đến, xảy ra do (result in / result from)",
+          "definition_en": "to happen as a consequence of a cause, or bring about a particular outcome",
           "synonyms": [
             "outcome",
             "effect"
@@ -5634,8 +5971,8 @@
         {
           "pos": "n",
           "cefr_level": "A1",
-          "meaning_vi": "kết quả; dẫn đến",
-          "definition_en": "something that happens because of an action",
+          "meaning_vi": "kết quả, thành quả, hậu quả",
+          "definition_en": "an outcome, effect, or figure produced by an action, test, or process",
           "synonyms": [
             "outcome",
             "effect"
@@ -5669,7 +6006,8 @@
         "result in"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Giới từ/cấu trúc hay gặp: in (dẫn đến kết quả) / from (bắt nguồn từ). Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "r-sum-n",
@@ -5677,7 +6015,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈrez.ə.meɪ/"
+        "us": "/ˈrez.ə.meɪ/",
+        "uk": "/ˈrez.juː.meɪ/"
       },
       "senses": [
         {
@@ -5701,11 +6040,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "submit a résumé (nộp sơ yếu lý lịch)",
+        "update your résumé (cập nhật CV)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt dấu: résumé (danh từ = sơ yếu lý lịch/CV) ≠ resume (động từ = tiếp tục lại). Cụm hay ra thi: \"submit a résumé (nộp sơ yếu lý lịch)\"."
     },
     {
       "id": "retail-n",
@@ -5713,14 +6056,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.teɪl/"
+        "us": "/ˈriː.teɪl/",
+        "uk": "/ˈriː.teɪl/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "bán lẻ",
-          "definition_en": "the sale of goods directly to customers",
+          "meaning_vi": "hoạt động bán lẻ, ngành bán lẻ",
+          "definition_en": "the sale of goods directly to individual consumers in small quantities",
           "synonyms": [
             "shop trade"
           ],
@@ -5731,8 +6075,8 @@
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "bán lẻ",
-          "definition_en": "the sale of goods directly to customers",
+          "meaning_vi": "thuộc bán lẻ, tính theo giá bán lẻ",
+          "definition_en": "relating to the direct sale of products to end customers rather than businesses",
           "synonyms": [
             "shop trade"
           ],
@@ -5761,7 +6105,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ shop trade; trái nghĩa ≠ wholesale."
     },
     {
       "id": "retailer-n",
@@ -5769,7 +6114,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈriː.teɪ.lɚ/"
+        "us": "/ˈriː.teɪ.lɚ/",
+        "uk": "/ˈriː.teɪ.lə/"
       },
       "senses": [
         {
@@ -5793,17 +6139,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "major retailer (nhà bán lẻ lớn)",
+        "online retailer (nhà bán lẻ trực tuyến)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"major retailer (nhà bán lẻ lớn)\" hoặc \"online retailer (nhà bán lẻ trực tuyến)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "retain-v",
       "word": "retain",
       "phonetic": {
-        "us": "/rɪˈteɪn/"
+        "us": "/rɪˈteɪn/",
+        "uk": "/rɪˈteɪn/"
       },
       "senses": [
         {
@@ -5844,13 +6195,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"retain employees\" hoặc \"retain information\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "retainer-n",
       "word": "retainer",
       "phonetic": {
-        "us": "/rɪˈteɪ.nɚ/"
+        "us": "/rɪˈteɪ.nɚ/",
+        "uk": "/rɪˈteɪ.nə/"
       },
       "senses": [
         {
@@ -5883,7 +6236,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"monthly retainer\" hoặc \"retainer fee\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "retaliate-v",
@@ -5912,7 +6266,11 @@
       "tips": "Mẹo: Retaliate + against/with.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "retaliate with tariffs (đáp trả bằng thuế quan)",
+        "retaliate against staff (trả đũa nhân viên)"
+      ]
     },
     {
       "id": "retention-n",
@@ -5920,7 +6278,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈten.ʃən/"
+        "us": "/rɪˈten.ʃən/",
+        "uk": "/rɪˈten.ʃən/"
       },
       "senses": [
         {
@@ -5957,13 +6316,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ preservation, continuity; trái nghĩa ≠ loss."
     },
     {
       "id": "retire-v",
       "word": "retire",
       "phonetic": {
-        "us": "/rɪˈtaɪɚ/"
+        "us": "/rɪˈtaɪɚ/",
+        "uk": "/rɪˈtaɪə/"
       },
       "senses": [
         {
@@ -6010,13 +6371,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: retirement (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng leave employment."
     },
     {
       "id": "retiree-n",
       "word": "retiree",
       "phonetic": {
-        "us": "/rɪˌtaɪəˈriː/"
+        "us": "/rɪˌtaɪəˈriː/",
+        "uk": "/rɪˌtaɪəˈriː/"
       },
       "senses": [
         {
@@ -6049,13 +6412,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"company retiree\" hoặc \"retired employee\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "retirement-n",
       "word": "retirement",
       "phonetic": {
-        "us": "/rɪˈtaɪr.mənt/"
+        "us": "/rɪˈtaɪr.mənt/",
+        "uk": "/rɪˈtaɪə.mənt/"
       },
       "senses": [
         {
@@ -6094,13 +6459,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: retire (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "retrieve-v",
       "word": "retrieve",
       "phonetic": {
-        "us": "/rɪˈtriːv/"
+        "us": "/rɪˈtriːv/",
+        "uk": "/rɪˈtriːv/"
       },
       "senses": [
         {
@@ -6142,7 +6509,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"retrieve stored data\" hoặc \"retrieve checked luggage\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "retroactive-adj",
@@ -6171,27 +6539,32 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Luôn đi với TO: 'retroactive to + ngày cũ'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "retroactive pay (truy lĩnh lương)",
+        "retroactive change (thay đổi có hiệu lực hồi tố)"
+      ]
     },
     {
       "id": "retrofit-nv",
       "word": "retrofit",
       "phonetic": {
-        "us": "/ˈre.troʊ.ˌfɪt/"
+        "us": "/ˈre.troʊ.ˌfɪt/",
+        "uk": "/ˈre.trəʊ.ˌfɪt/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "việc nâng cấp bổ sung; nâng cấp thiết bị hoặc công trình hiện có",
-          "definition_en": "a modification that adds new features to existing equipment or a building; to make such a change",
+          "meaning_vi": "việc nâng cấp bổ sung thiết bị/công trình",
+          "definition_en": "a modification that adds newer components or technology to an existing system",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
         },
         {
           "pos": "v",
-          "meaning_vi": "việc nâng cấp bổ sung; nâng cấp thiết bị hoặc công trình hiện có",
-          "definition_en": "a modification that adds new features to existing equipment or a building; to make such a change",
+          "meaning_vi": "lắp đặt nâng cấp bổ sung cho hệ thống cũ",
+          "definition_en": "to fit new parts or features into existing machinery or buildings",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -6227,13 +6600,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"energy retrofit\"."
     },
     {
       "id": "retrofitting-n",
       "word": "retrofitting",
       "phonetic": {
-        "us": "/ˈret.roʊˌfɪt.ɪŋ/"
+        "us": "/ˈret.roʊˌfɪt.ɪŋ/",
+        "uk": "/ˈret.rəʊˌfɪt.ɪŋ/"
       },
       "senses": [
         {
@@ -6268,13 +6643,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"building retrofitting\" hoặc \"retrofitting project\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "return-policy-n",
       "word": "return policy",
       "phonetic": {
-        "us": "/rɪˈtɜːrn ˈpɑː.lə.si/"
+        "us": "/rɪˈtɜːrn ˈpɑː.lə.si/",
+        "uk": "/rɪˈtɜːn ˈpɒl.ə.si/"
       },
       "senses": [
         {
@@ -6309,13 +6686,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"thirty-day return policy\" hoặc \"store return policy\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "revaluation-n",
       "word": "revaluation",
       "phonetic": {
-        "us": "/riːˌvæljuːˈeɪ.ʃən/"
+        "us": "/riːˌvæljuːˈeɪ.ʃən/",
+        "uk": "/riːˌvæljuːˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -6351,13 +6730,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"asset revaluation\"."
     },
     {
       "id": "revalue-v",
       "word": "revalue",
       "phonetic": {
-        "us": "/ˌriːˈvæl.ju/"
+        "us": "/ˌriːˈvæl.ju/",
+        "uk": "/ˌriːˈvæl.ju/"
       },
       "senses": [
         {
@@ -6399,7 +6780,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"revalue assets\" hoặc \"revalue a property\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "revamp-v",
@@ -6428,13 +6810,18 @@
       "tips": "Mẹo: Revamp + website/menu.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "revamp the website (làm mới trang web)",
+        "revamp a process (cải tiến toàn diện quy trình)"
+      ]
     },
     {
       "id": "revenue-n",
       "word": "revenue",
       "phonetic": {
-        "us": "/ˈrev.ə.nuː/"
+        "us": "/ˈrev.ə.nuː/",
+        "uk": "/ˈrev.ə.njuː/"
       },
       "senses": [
         {
@@ -6474,13 +6861,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: revenue (tổng doanh thu trước chi phí) ≠ profit (lợi nhuận ròng sau khi trừ chi phí). Nhớ theo cặp: đồng nghĩa ≈ income, proceeds; trái nghĩa ≠ expense, loss."
     },
     {
       "id": "revenue-stream-n",
       "word": "revenue stream",
       "phonetic": {
-        "us": "/ˈrev.ə.nuː striːm/"
+        "us": "/ˈrev.ə.nuː striːm/",
+        "uk": "/ˈrev.ə.njuː striːm/"
       },
       "senses": [
         {
@@ -6513,7 +6902,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"new revenue stream\" hoặc \"diversify revenue streams\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "review-v",
@@ -6521,14 +6911,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈvjuː/"
+        "us": "/rɪˈvjuː/",
+        "uk": "/rɪˈvjuː/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "đánh giá; xem xét lại",
-          "definition_en": "a careful examination or to examine something again",
+          "meaning_vi": "xem xét lại, đánh giá, rà soát",
+          "definition_en": "to examine carefully again in order to assess quality, accuracy, or progress",
           "synonyms": [
             "assessment",
             "examine"
@@ -6538,8 +6929,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "đánh giá; xem xét lại",
-          "definition_en": "a careful examination or to examine something again",
+          "meaning_vi": "bài đánh giá, buổi rà soát định kỳ",
+          "definition_en": "a formal assessment, critique, or periodic check of work or performance",
           "synonyms": [
             "assessment",
             "examine"
@@ -6573,7 +6964,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng assessment / examine."
     },
     {
       "id": "revise-v",
@@ -6581,7 +6973,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪˈvaɪz/"
+        "us": "/rɪˈvaɪz/",
+        "uk": "/rɪˈvaɪz/"
       },
       "senses": [
         {
@@ -6630,13 +7023,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: revision (n). Nhớ theo cặp: đồng nghĩa ≈ amend, modify; trái nghĩa ≠ retain."
     },
     {
       "id": "revision-n",
       "word": "revision",
       "phonetic": {
-        "us": "/ri.ˈvɪ.ʒən/"
+        "us": "/ri.ˈvɪ.ʒən/",
+        "uk": "/ri.ˈvɪ.ʒən/"
       },
       "senses": [
         {
@@ -6675,13 +7070,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: revise (v). Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này."
     },
     {
       "id": "revocation-n",
       "word": "revocation",
       "phonetic": {
-        "us": "/re.vəˈkeɪ.ʃən/"
+        "us": "/re.vəˈkeɪ.ʃən/",
+        "uk": "/re.vəˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -6716,13 +7113,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"license revocation\"."
     },
     {
       "id": "revoke-v",
       "word": "revoke",
       "phonetic": {
-        "us": "/rɪˈvoʊk/"
+        "us": "/rɪˈvoʊk/",
+        "uk": "/rɪˈvəʊk/"
       },
       "senses": [
         {
@@ -6764,13 +7163,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"revoke access\" hoặc \"revoke a license\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "rework-nv",
       "word": "rework",
       "phonetic": {
-        "us": "/ˌriːˈwɝk/"
+        "us": "/ˌriːˈwɝk/",
+        "uk": "/ˌriːˈwɜːk/"
       },
       "senses": [
         {
@@ -6825,7 +7226,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"rework cost\"."
     },
     {
       "id": "rigorous-a",
@@ -6854,7 +7256,11 @@
       "tips": "Mẹo: Rigorous standards/testing.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "rigorous testing (kiểm thử nghiêm ngặt)",
+        "rigorous vetting (thẩm định chặt chẽ)"
+      ]
     },
     {
       "id": "risk-v",
@@ -6862,14 +7268,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/rɪsk/"
+        "us": "/rɪsk/",
+        "uk": "/rɪsk/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "rủi ro; mạo hiểm",
-          "definition_en": "the possibility of loss or danger",
+          "meaning_vi": "mạo hiểm, đánh liều làm mất mát",
+          "definition_en": "to expose something valuable to the chance of loss, failure, or damage",
           "synonyms": [
             "hazard",
             "danger"
@@ -6881,8 +7288,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "rủi ro; mạo hiểm",
-          "definition_en": "the possibility of loss or danger",
+          "meaning_vi": "rủi ro, nguy cơ tổn thất",
+          "definition_en": "the possibility that something undesirable, costly, or dangerous will occur",
           "synonyms": [
             "hazard",
             "danger"
@@ -6918,7 +7325,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ hazard, danger; trái nghĩa ≠ safety."
     },
     {
       "id": "robust-a",
@@ -6947,7 +7355,11 @@
       "tips": "Mẹo: Robust + demand/system.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "robust demand (nhu cầu vững mạnh)",
+        "robust growth (tăng trưởng bền vững)"
+      ]
     },
     {
       "id": "role-n",
@@ -6955,7 +7367,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/roʊl/"
+        "us": "/roʊl/",
+        "uk": "/rəʊl/"
       },
       "senses": [
         {
@@ -6990,13 +7403,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng function / position. Cụm hay ra thi: \"key role\"."
     },
     {
       "id": "roof-inspection-n",
       "word": "roof inspection",
       "phonetic": {
-        "us": "/ruːf ɪnˈspek.ʃən/"
+        "us": "/ruːf ɪnˈspek.ʃən/",
+        "uk": "/ruːf ɪnˈspek.ʃən/"
       },
       "senses": [
         {
@@ -7031,13 +7446,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"schedule a roof inspection\" hoặc \"roof inspection report\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "roof-leak-n",
       "word": "roof leak",
       "phonetic": {
-        "us": "/ruːf liːk/"
+        "us": "/ruːf liːk/",
+        "uk": "/ruːf liːk/"
       },
       "senses": [
         {
@@ -7072,13 +7489,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"repair a roof leak\" hoặc \"report a roof leak\"."
     },
     {
       "id": "roofing-n",
       "word": "roofing",
       "phonetic": {
-        "us": "/ˈru.fɪŋ/"
+        "us": "/ˈru.fɪŋ/",
+        "uk": "/ˈru.fɪŋ/"
       },
       "senses": [
         {
@@ -7113,7 +7532,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"roofing materials\" hoặc \"roofing contractor\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "room-service-n",
@@ -7121,7 +7541,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈruːm ˌsɝː.vɪs/"
+        "us": "/ˈruːm ˌsɝː.vɪs/",
+        "uk": "/ˈruːm ˌsɜː.vɪs/"
       },
       "senses": [
         {
@@ -7145,17 +7566,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "order room service (gọi phục vụ tại phòng)",
+        "24-hour room service (dịch vụ phòng suốt ngày đêm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"order room service (gọi phục vụ tại phòng)\" hoặc \"24-hour room service (dịch vụ phòng suốt ngày đêm)\"."
     },
     {
       "id": "room-upgrade-n",
       "word": "room upgrade",
       "phonetic": {
-        "us": "/ruːm ˈʌp.ɡreɪd/"
+        "us": "/ruːm ˈʌp.ɡreɪd/",
+        "uk": "/ruːm ˈʌp.ɡreɪd/"
       },
       "senses": [
         {
@@ -7190,7 +7616,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"complimentary room upgrade\" hoặc \"request a room upgrade\"."
     },
     {
       "id": "roster-n",
@@ -7219,13 +7646,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: 'duty roster / shift roster'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "duty roster (lịch trực ca)",
+        "team roster (danh sách thành viên nhóm)"
+      ]
     },
     {
       "id": "round-trip-adj",
       "word": "round-trip",
       "phonetic": {
-        "us": "/ˌraʊnd ˈtrɪp/"
+        "us": "/ˌraʊnd ˈtrɪp/",
+        "uk": "/ˌraʊnd ˈtrɪp/"
       },
       "senses": [
         {
@@ -7260,7 +7692,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"round-trip ticket\" hoặc \"round-trip airfare\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "route-n",
@@ -7268,7 +7701,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ruːt/"
+        "us": "/ruːt/",
+        "uk": "/ruːt/"
       },
       "senses": [
         {
@@ -7303,13 +7737,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng path / course. Cụm hay ra thi: \"delivery route\"."
     },
     {
       "id": "routinely-adv",
       "word": "routinely",
       "phonetic": {
-        "us": "/ruːˈtiːn.li/"
+        "us": "/ruːˈtiːn.li/",
+        "uk": "/ruːˈtiːn.li/"
       },
       "senses": [
         {
@@ -7345,7 +7781,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"routinely checked\"."
     },
     {
       "id": "rudimentary-a",
@@ -7374,7 +7811,11 @@
       "tips": "Mẹo: Rudimentary knowledge/tools.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "rudimentary skills (kỹ năng cơ bản sơ cấp)",
+        "rudimentary knowledge (hiểu biết nền tảng)"
+      ]
     },
     {
       "id": "runway-n",
@@ -7417,7 +7858,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng airstrip. Cụm hay ra thi: \"airport runway\"."
     }
   ],
   "total": 170

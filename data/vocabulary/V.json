@@ -6,7 +6,8 @@
       "id": "vacancy-n",
       "word": "vacancy",
       "phonetic": {
-        "us": "/ˈveɪ.kən.si/"
+        "us": "/ˈveɪ.kən.si/",
+        "uk": "/ˈveɪ.kən.si/"
       },
       "senses": [
         {
@@ -49,7 +50,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: vacant (adj). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng opening / job opening."
     },
     {
       "id": "vacant-adj",
@@ -57,7 +59,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈveɪ.kənt/"
+        "us": "/ˈveɪ.kənt/",
+        "uk": "/ˈveɪ.kənt/"
       },
       "senses": [
         {
@@ -96,7 +99,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: vacancy (n). Cụm hay ra thi: \"vacant position\"."
     },
     {
       "id": "vacate-v",
@@ -132,7 +136,11 @@
       },
       "tips": "Mẹo: Vac- (trống) -> làm trống phòng/chỗ ở.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "vacate the office (dời khỏi văn phòng)",
+        "vacate a seat (rời ghế trống)"
+      ]
     },
     {
       "id": "valet-n",
@@ -184,7 +192,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvæl.ɪd/"
+        "us": "/ˈvæl.ɪd/",
+        "uk": "/ˈvæl.ɪd/"
       },
       "senses": [
         {
@@ -221,7 +230,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ legitimate, acceptable; trái nghĩa ≠ invalid. Cụm hay ra thi: \"valid passport\"."
     },
     {
       "id": "validate-v",
@@ -250,13 +260,18 @@
       "tips": "Mẹo: Validate + ticket/parking/data.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "validate data (xác thực dữ liệu)",
+        "validate parking (đóng dấu miễn/giảm phí gửi xe)"
+      ]
     },
     {
       "id": "validity-n",
       "word": "validity",
       "phonetic": {
-        "us": "/vəˈlɪd.ə.t̬i/"
+        "us": "/vəˈlɪd.ə.t̬i/",
+        "uk": "/vəˈlɪd.ə.ti/"
       },
       "senses": [
         {
@@ -280,13 +295,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "check validity (kiểm tra hiệu lực)",
+        "question the validity (nghi ngờ tính xác thực)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"check validity (kiểm tra hiệu lực)\"."
     },
     {
       "id": "valuable-adj",
@@ -294,7 +313,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvæl.jə.bəl/"
+        "us": "/ˈvæl.jə.bəl/",
+        "uk": "/ˈvæl.jə.bəl/"
       },
       "senses": [
         {
@@ -342,13 +362,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: value (n), valuation (n). Nhớ theo cặp: đồng nghĩa ≈ useful, precious; trái nghĩa ≠ worthless."
     },
     {
       "id": "valuation-n",
       "word": "valuation",
       "phonetic": {
-        "us": "/ˌvæljuˈeɪʃən/"
+        "us": "/ˌvæljuˈeɪʃən/",
+        "uk": "/ˌvæljuˈeɪʃən/"
       },
       "senses": [
         {
@@ -394,7 +416,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: value (v), valuable (adj). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "value-v",
@@ -402,7 +425,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvæl.juː/"
+        "us": "/ˈvæl.juː/",
+        "uk": "/ˈvæl.juː/"
       },
       "senses": [
         {
@@ -481,13 +505,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: valuable (adj), valuation (n)."
     },
     {
       "id": "vanish-v",
       "word": "vanish",
       "phonetic": {
-        "us": "/ˈvæn.ɪʃ/"
+        "us": "/ˈvæn.ɪʃ/",
+        "uk": "/ˈvæn.ɪʃ/"
       },
       "senses": [
         {
@@ -518,7 +544,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "vanish overnight (biến mất sau một đêm)",
+        "profits vanish (lợi nhuận tiêu tan)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “biến mất” gắn với ngữ cảnh công việc.",
@@ -531,7 +560,8 @@
       "id": "variable-adj",
       "word": "variable",
       "phonetic": {
-        "us": "/ˈver.i.ə.bəl/"
+        "us": "/ˈver.i.ə.bəl/",
+        "uk": "/ˈver.i.ə.bəl/"
       },
       "senses": [
         {
@@ -556,7 +586,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "variable costs (chi phí biến đổi)",
+        "variable rate (lãi suất thả nổi)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thay đổi; biến động” gắn với ngữ cảnh công việc.",
@@ -571,7 +604,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈver.i.əs/"
+        "us": "/ˈver.i.əs/",
+        "uk": "/ˈver.i.əs/"
       },
       "senses": [
         {
@@ -608,13 +642,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ different, several; trái nghĩa ≠ same. Cụm hay ra thi: \"various reasons\"."
     },
     {
       "id": "vast-adj",
       "word": "vast",
       "phonetic": {
-        "us": "/væst/"
+        "us": "/væst/",
+        "uk": "/vɑːst/"
       },
       "senses": [
         {
@@ -639,7 +675,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "vast majority (đại đa số)",
+        "vast inventory (kho hàng rộng lớn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “rộng lớn; bao la” gắn với ngữ cảnh công việc.",
@@ -697,7 +736,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng meatless."
     },
     {
       "id": "vehement-a",
@@ -726,7 +766,11 @@
       "tips": "Mẹo: Vehemently deny/oppose.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "vehement denial (lời phủ nhận gay gắt)",
+        "vehement opposition (sự phản đối kịch liệt)"
+      ]
     },
     {
       "id": "vehicle-n",
@@ -734,7 +778,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈviː.ə.kəl/"
+        "us": "/ˈviː.ə.kəl/",
+        "uk": "/ˈviː.ə.kəl/"
       },
       "senses": [
         {
@@ -769,13 +814,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng car / conveyance. Cụm hay ra thi: \"commercial vehicle\"."
     },
     {
       "id": "vendor-n",
       "word": "vendor",
       "phonetic": {
-        "us": "/ˈven.dɚ/"
+        "us": "/ˈven.dɚ/",
+        "uk": "/ˈven.də/"
       },
       "senses": [
         {
@@ -815,13 +862,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ supplier, seller; trái nghĩa ≠ buyer. Cụm hay ra thi: \"software vendor\"."
     },
     {
       "id": "vendor-list-n",
       "word": "vendor list",
       "phonetic": {
-        "us": "/ˈven.dər lɪst/"
+        "us": "/ˈven.dər lɪst/",
+        "uk": "/ˈven.də lɪst/"
       },
       "senses": [
         {
@@ -856,13 +905,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"approved vendor list\" hoặc \"update the vendor list\"."
     },
     {
       "id": "ventilation-n",
       "word": "ventilation",
       "phonetic": {
-        "us": "/ˌven.təˈleɪ.ʃən/"
+        "us": "/ˌven.təˈleɪ.ʃən/",
+        "uk": "/ˌven.təˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -897,13 +948,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"ventilation system\"."
     },
     {
       "id": "ventilation-system-n",
       "word": "ventilation system",
       "phonetic": {
-        "us": "/ˌven.təˈleɪ.ʃən ˈsɪs.təm/"
+        "us": "/ˌven.təˈleɪ.ʃən ˈsɪs.təm/",
+        "uk": "/ˌven.təˈleɪ.ʃən ˈsɪs.təm/"
       },
       "senses": [
         {
@@ -938,13 +991,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"install a ventilation system\" hoặc \"central ventilation system\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "venture-n",
       "word": "venture",
       "phonetic": {
-        "us": "/ˈven.tʃər/"
+        "us": "/ˈven.tʃər/",
+        "uk": "/ˈven.tʃə/"
       },
       "senses": [
         {
@@ -969,7 +1024,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "new venture (dự án kinh doanh mới)",
+        "risky venture (thương vụ mạo hiểm)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “dự án mạo hiểm; liên doanh” gắn với ngữ cảnh công việc.",
@@ -984,7 +1042,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈven.juː/"
+        "us": "/ˈven.juː/",
+        "uk": "/ˈven.juː/"
       },
       "senses": [
         {
@@ -1008,17 +1067,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "event venue (địa điểm tổ chức sự kiện)",
+        "book a venue (đặt địa điểm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: venue (địa điểm tổ chức sự kiện) ≠ avenue (đại lộ/hướng đi). Cụm hay ra thi: \"event venue (địa điểm tổ chức sự kiện)\"."
     },
     {
       "id": "verbal-adj",
       "word": "verbal",
       "phonetic": {
-        "us": "/ˈvɜːr.bəl/"
+        "us": "/ˈvɜːr.bəl/",
+        "uk": "/ˈvɜː.bəl/"
       },
       "senses": [
         {
@@ -1043,7 +1107,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "verbal agreement (thỏa thuận miệng)",
+        "verbal warning (cảnh cáo bằng lời)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “bằng lời nói” gắn với ngữ cảnh công việc.",
@@ -1058,7 +1125,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈve.rə.ˌfaɪ.ə.bəl/"
+        "us": "/ˈve.rə.ˌfaɪ.ə.bəl/",
+        "uk": "/ˈve.rə.ˌfaɪ.ə.bəl/"
       },
       "senses": [
         {
@@ -1097,13 +1165,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: verify (v). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "verification-n",
       "word": "verification",
       "phonetic": {
-        "us": "/ˌve.rə.fə.ˈkeɪ.ʃən/"
+        "us": "/ˌve.rə.fə.ˈkeɪ.ʃən/",
+        "uk": "/ˌve.rə.fə.ˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1142,13 +1212,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: verify (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "verify-v",
       "word": "verify",
       "phonetic": {
-        "us": "/ˈver.ə.faɪ/"
+        "us": "/ˈver.ə.faɪ/",
+        "uk": "/ˈver.ə.faɪ/"
       },
       "senses": [
         {
@@ -1205,7 +1277,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: verification (n), verifiable (adj). Nhớ theo cặp: đồng nghĩa ≈ confirm, validate; trái nghĩa ≠ falsify."
     },
     {
       "id": "versatile-a",
@@ -1234,7 +1307,11 @@
       "tips": "Mẹo: Versatile tool/employee.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "versatile tool (công cụ đa năng)",
+        "versatile employee (nhân viên linh hoạt đa nhiệm)"
+      ]
     },
     {
       "id": "version-n",
@@ -1242,7 +1319,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvɝː.ʒən/"
+        "us": "/ˈvɝː.ʒən/",
+        "uk": "/ˈvɜː.ʒən/"
       },
       "senses": [
         {
@@ -1277,13 +1355,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng edition / release. Cụm hay ra thi: \"latest version\"."
     },
     {
       "id": "vest-v",
       "word": "vest",
       "phonetic": {
-        "us": "/vest/"
+        "us": "/vest/",
+        "uk": "/vest/"
       },
       "senses": [
         {
@@ -1322,13 +1402,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"vest in an employee\" hoặc \"vested rights\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "vested-adj",
       "word": "vested",
       "phonetic": {
-        "us": "/ˈve.stɪd/"
+        "us": "/ˈve.stɪd/",
+        "uk": "/ˈve.stɪd/"
       },
       "senses": [
         {
@@ -1361,13 +1443,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"vested interest\" hoặc \"vested benefit\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "viability-n",
       "word": "viability",
       "phonetic": {
-        "us": "/vaɪ.ə.ˈbɪ.lə.ti/"
+        "us": "/vaɪ.ə.ˈbɪ.lə.ti/",
+        "uk": "/vaɪ.ə.ˈbɪ.lə.ti/"
       },
       "senses": [
         {
@@ -1400,7 +1484,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"financial viability\"."
     },
     {
       "id": "viable-adj",
@@ -1408,7 +1493,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvaɪ.ə.bəl/"
+        "us": "/ˈvaɪ.ə.bəl/",
+        "uk": "/ˈvaɪ.ə.bəl/"
       },
       "senses": [
         {
@@ -1445,7 +1531,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: viable (khả thi, có thể tồn tại) ≠ visible (nhìn thấy được). Nhớ theo cặp: đồng nghĩa ≈ feasible, practical; trái nghĩa ≠ unworkable."
     },
     {
       "id": "vigilant-a",
@@ -1474,7 +1561,11 @@
       "tips": "Mẹo: Remain vigilant.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "remain vigilant (giữ cảnh giác cao)",
+        "vigilant monitoring (giám sát sát sao)"
+      ]
     },
     {
       "id": "vindicate-v",
@@ -1503,13 +1594,18 @@
       "tips": "Mẹo: Vindicate + decision/person.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "vindicate a decision (chứng minh quyết định đúng đắn)",
+        "fully vindicated (được minh oan hoàn toàn)"
+      ]
     },
     {
       "id": "visa-n",
       "word": "visa",
       "phonetic": {
-        "us": "/ˈvi.zə/"
+        "us": "/ˈvi.zə/",
+        "uk": "/ˈvi.zə/"
       },
       "senses": [
         {
@@ -1544,7 +1640,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"visa application\" hoặc \"visa requirements\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "visitor-n",
@@ -1586,7 +1683,8 @@
         "visitor badge"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng guest / caller. Cụm hay ra thi: \"office visitor\"."
     },
     {
       "id": "voicemail-n",
@@ -1594,7 +1692,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvɔɪs.meɪl/"
+        "us": "/ˈvɔɪs.meɪl/",
+        "uk": "/ˈvɔɪs.meɪl/"
       },
       "senses": [
         {
@@ -1618,11 +1717,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "leave a voicemail (để lại thư thoại)",
+        "check voicemail (kiểm tra hộp thư thoại)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"leave a voicemail (để lại thư thoại)\" hoặc \"check voicemail (kiểm tra hộp thư thoại)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "volatile-a",
@@ -1651,7 +1754,11 @@
       "tips": "Mẹo: Volatile market/prices.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "volatile prices (giá cả biến động thất thường)",
+        "volatile market (thị trường nhạy cảm)"
+      ]
     },
     {
       "id": "volume-n",
@@ -1659,7 +1766,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈvɑːl.juːm/"
+        "us": "/ˈvɑːl.juːm/",
+        "uk": "/ˈvɒl.juːm/"
       },
       "senses": [
         {
@@ -1694,13 +1802,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng amount / quantity. Cụm hay ra thi: \"sales volume\"."
     },
     {
       "id": "voluntary-adj",
       "word": "voluntary",
       "phonetic": {
-        "us": "/ˈvɑː.lən.ter.i/"
+        "us": "/ˈvɑː.lən.ter.i/",
+        "uk": "/ˈvɒl.ən.tri/"
       },
       "senses": [
         {
@@ -1736,13 +1846,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng optional / willing. Cụm hay ra thi: \"voluntary participation\"."
     },
     {
       "id": "voucher-n",
       "word": "voucher",
       "phonetic": {
-        "us": "/ˈvaʊ.tʃɚ/"
+        "us": "/ˈvaʊ.tʃɚ/",
+        "uk": "/ˈvaʊ.tʃə/"
       },
       "senses": [
         {
@@ -1778,7 +1890,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"meal voucher\" hoặc \"travel voucher\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     }
   ],
   "total": 42

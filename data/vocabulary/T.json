@@ -6,7 +6,8 @@
       "id": "tackle-v",
       "word": "tackle",
       "phonetic": {
-        "us": "/ˈtæk.əl/"
+        "us": "/ˈtæk.əl/",
+        "uk": "/ˈtæk.əl/"
       },
       "senses": [
         {
@@ -37,7 +38,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "tackle a backlog (xử lý lượng tồn đọng)",
+        "tackle problems (giải quyết vấn đề)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “giải quyết; xử lý” gắn với ví dụ công sở.",
@@ -50,7 +54,8 @@
       "id": "tactic-n",
       "word": "tactic",
       "phonetic": {
-        "us": "/ˈtæk.tɪk/"
+        "us": "/ˈtæk.tɪk/",
+        "uk": "/ˈtæk.tɪk/"
       },
       "senses": [
         {
@@ -75,7 +80,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "marketing tactic (chiến thuật tiếp thị)",
+        "negotiating tactic (mẹo đàm phán)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chiến thuật; phương pháp” gắn với ví dụ công sở.",
@@ -88,7 +96,8 @@
       "id": "tailor-v",
       "word": "tailor",
       "phonetic": {
-        "us": "/ˈteɪ.lər/"
+        "us": "/ˈteɪ.lər/",
+        "uk": "/ˈteɪ.lə/"
       },
       "senses": [
         {
@@ -119,7 +128,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "tailor to needs (tùy chỉnh theo nhu cầu)",
+        "tailored solution (giải pháp thiết kế riêng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều chỉnh cho phù hợp riêng” gắn với ví dụ công sở.",
@@ -132,7 +144,8 @@
       "id": "talent-n",
       "word": "talent",
       "phonetic": {
-        "us": "/ˈtæl.ənt/"
+        "us": "/ˈtæl.ənt/",
+        "uk": "/ˈtæl.ənt/"
       },
       "senses": [
         {
@@ -157,7 +170,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "retain top talent (giữ chân nhân tài)",
+        "talent pool (nguồn ứng viên tài năng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “nhân tài; tài năng” gắn với ví dụ công sở.",
@@ -170,7 +186,8 @@
       "id": "tangible-adj",
       "word": "tangible",
       "phonetic": {
-        "us": "/ˈtæn.dʒə.bəl/"
+        "us": "/ˈtæn.dʒə.bəl/",
+        "uk": "/ˈtæn.dʒə.bəl/"
       },
       "senses": [
         {
@@ -195,7 +212,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "tangible results (kết quả rõ rệt)",
+        "tangible assets (tài sản hữu hình)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “hữu hình; rõ ràng” gắn với ví dụ công sở.",
@@ -231,7 +251,11 @@
       "tips": "Mẹo: Tantamount + TO.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "tantamount to refusal (tương đương lời từ chối)",
+        "tantamount to breach (coi như vi phạm)"
+      ]
     },
     {
       "id": "target-v",
@@ -239,14 +263,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtɑːr.ɡɪt/"
+        "us": "/ˈtɑːr.ɡɪt/",
+        "uk": "/ˈtɑː.ɡɪt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "mục tiêu; nhắm tới",
-          "definition_en": "a result or level that someone aims to achieve",
+          "meaning_vi": "nhắm tới, hướng đến (khách hàng/mục tiêu)",
+          "definition_en": "to direct marketing, effort, or resources toward a particular group or goal",
           "synonyms": [
             "goal",
             "objective"
@@ -256,8 +281,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "mục tiêu; nhắm tới",
-          "definition_en": "a result or level that someone aims to achieve",
+          "meaning_vi": "mục tiêu, chỉ tiêu cần đạt",
+          "definition_en": "a specific goal, sales figure, or audience that an organization aims to reach",
           "synonyms": [
             "goal",
             "objective"
@@ -291,13 +316,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng goal / objective."
     },
     {
       "id": "tariff-n",
       "word": "tariff",
       "phonetic": {
-        "us": "/ˈter.ɪf/"
+        "us": "/ˈter.ɪf/",
+        "uk": "/ˈter.ɪf/"
       },
       "senses": [
         {
@@ -332,7 +359,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng customs duty. Cụm hay ra thi: \"import tariff\"."
     },
     {
       "id": "tarmac-n",
@@ -375,7 +403,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng apron. Cụm hay ra thi: \"wait on the tarmac\"."
     },
     {
       "id": "task-n",
@@ -417,13 +446,15 @@
         "assign a task"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng job / duty. Cụm hay ra thi: \"daily task\"."
     },
     {
       "id": "tax-n",
       "word": "tax",
       "phonetic": {
-        "us": "/tæks/"
+        "us": "/tæks/",
+        "uk": "/tæks/"
       },
       "senses": [
         {
@@ -448,7 +479,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sales tax (thuế bán hàng)",
+        "tax exemption (miễn thuế)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “thuế” gắn với ví dụ công sở.",
@@ -461,7 +495,8 @@
       "id": "tax-avoidance-n",
       "word": "tax avoidance",
       "phonetic": {
-        "us": "/ˈtæks əˌvɔɪ.dəns/"
+        "us": "/ˈtæks əˌvɔɪ.dəns/",
+        "uk": "/ˈtæks əˌvɔɪ.dəns/"
       },
       "senses": [
         {
@@ -497,13 +532,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax avoidance scheme\" hoặc \"legal tax avoidance\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-base-n",
       "word": "tax base",
       "phonetic": {
-        "us": "/ˈtæks ˌbeɪs/"
+        "us": "/ˈtæks ˌbeɪs/",
+        "uk": "/ˈtæks ˌbeɪs/"
       },
       "senses": [
         {
@@ -539,13 +576,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"broaden the tax base\" hoặc \"erode the tax base\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-credit-n",
       "word": "tax credit",
       "phonetic": {
-        "us": "/ˈtæks ˌkred.ɪt/"
+        "us": "/ˈtæks ˌkred.ɪt/",
+        "uk": "/ˈtæks ˌkred.ɪt/"
       },
       "senses": [
         {
@@ -581,13 +620,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"claim a tax credit\" hoặc \"eligible tax credit\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-evasion-n",
       "word": "tax evasion",
       "phonetic": {
-        "us": "/ˈtæks ɪˌveɪ.ʒən/"
+        "us": "/ˈtæks ɪˌveɪ.ʒən/",
+        "uk": "/ˈtæks ɪˌveɪ.ʒən/"
       },
       "senses": [
         {
@@ -623,13 +664,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax evasion scheme\" hoặc \"combat tax evasion\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-exemption-n",
       "word": "tax exemption",
       "phonetic": {
-        "us": "/tæks ɪɡˈzemp.ʃən/"
+        "us": "/tæks ɪɡˈzemp.ʃən/",
+        "uk": "/tæks ɪɡˈzemp.ʃən/"
       },
       "senses": [
         {
@@ -664,13 +707,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax exemption certificate\" hoặc \"qualify for tax exemption\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-haven-n",
       "word": "tax haven",
       "phonetic": {
-        "us": "/ˈtæks ˌheɪ.vən/"
+        "us": "/ˈtæks ˌheɪ.vən/",
+        "uk": "/ˈtæks ˌheɪ.vən/"
       },
       "senses": [
         {
@@ -706,13 +751,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"offshore tax haven\" hoặc \"tax haven jurisdiction\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-relief-n",
       "word": "tax relief",
       "phonetic": {
-        "us": "/ˈtæks rɪˌliːf/"
+        "us": "/ˈtæks rɪˌliːf/",
+        "uk": "/ˈtæks rɪˌliːf/"
       },
       "senses": [
         {
@@ -748,13 +795,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"claim tax relief\" hoặc \"tax relief on donations\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-return-n",
       "word": "tax return",
       "phonetic": {
-        "us": "/ˈtæks rɪˌtɝːn/"
+        "us": "/ˈtæks rɪˌtɝːn/",
+        "uk": "/ˈtæks rɪˌtɜːn/"
       },
       "senses": [
         {
@@ -790,13 +839,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"file a tax return\" hoặc \"complete a tax return\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tax-exempt-adj",
       "word": "tax-exempt",
       "phonetic": {
-        "us": "/ˌtæks.ɪɡˈzempt/"
+        "us": "/ˌtæks.ɪɡˈzempt/",
+        "uk": "/ˌtæks ɪɡˈzempt/"
       },
       "senses": [
         {
@@ -832,13 +883,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"tax-exempt income\" hoặc \"tax-exempt bond\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "taxable-adj",
       "word": "taxable",
       "phonetic": {
-        "us": "/ˈtæk.sə.bəl/"
+        "us": "/ˈtæk.sə.bəl/",
+        "uk": "/ˈtæk.sə.bəl/"
       },
       "senses": [
         {
@@ -874,13 +927,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"taxable income\" hoặc \"taxable benefit\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "taxation-n",
       "word": "taxation",
       "phonetic": {
-        "us": "/tækˈseɪ.ʃən/"
+        "us": "/tækˈseɪ.ʃən/",
+        "uk": "/tækˈseɪ.ʃən/"
       },
       "senses": [
         {
@@ -916,13 +971,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"taxation policy\"."
     },
     {
       "id": "taxpayer-n",
       "word": "taxpayer",
       "phonetic": {
-        "us": "/ˈtæksˌpeɪ.ɚ/"
+        "us": "/ˈtæksˌpeɪ.ɚ/",
+        "uk": "/ˈtæksˌpeɪ.ə/"
       },
       "senses": [
         {
@@ -957,7 +1014,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"individual taxpayer\" hoặc \"taxpayer identification number\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "team-n",
@@ -999,7 +1057,8 @@
         "team leader"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng group / staff. Cụm hay ra thi: \"project team\"."
     },
     {
       "id": "technical-adj",
@@ -1007,7 +1066,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtek.nɪ.kəl/"
+        "us": "/ˈtek.nɪ.kəl/",
+        "uk": "/ˈtek.nɪ.kəl/"
       },
       "senses": [
         {
@@ -1044,7 +1104,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ specialized, mechanical; trái nghĩa ≠ nontechnical. Cụm hay ra thi: \"technical support\"."
     },
     {
       "id": "technician-n",
@@ -1052,7 +1113,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/tekˈnɪʃ.ən/"
+        "us": "/tekˈnɪʃ.ən/",
+        "uk": "/tekˈnɪʃ.ən/"
       },
       "senses": [
         {
@@ -1087,13 +1149,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng specialist / engineer. Cụm hay ra thi: \"IT technician\"."
     },
     {
       "id": "technique-n",
       "word": "technique",
       "phonetic": {
-        "us": "/tekˈniːk/"
+        "us": "/tekˈniːk/",
+        "uk": "/tekˈniːk/"
       },
       "senses": [
         {
@@ -1118,7 +1182,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "proven technique (kỹ thuật đã kiểm chứng)",
+        "sales technique (nghệ thuật bán hàng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “kỹ thuật; phương pháp” gắn với ví dụ công sở.",
@@ -1131,7 +1198,8 @@
       "id": "technology-n",
       "word": "technology",
       "phonetic": {
-        "us": "/tekˈnɑː.lə.dʒi/"
+        "us": "/tekˈnɑː.lə.dʒi/",
+        "uk": "/tekˈnɒ.lə.dʒi/"
       },
       "senses": [
         {
@@ -1156,7 +1224,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "emerging technology (công nghệ mới nổi)",
+        "adopt technology (ứng dụng công nghệ)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, A2): Ghi nhớ nghĩa “công nghệ” gắn với ví dụ công sở.",
@@ -1169,7 +1240,8 @@
       "id": "tedious-adj",
       "word": "tedious",
       "phonetic": {
-        "us": "/ˈtiː.di.əs/"
+        "us": "/ˈtiː.di.əs/",
+        "uk": "/ˈtiː.di.əs/"
       },
       "senses": [
         {
@@ -1194,7 +1266,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "tedious paperwork (giấy tờ tẻ nhạt)",
+        "tedious process (quy trình mất thời gian)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàm chán; tẻ nhạt” gắn với ví dụ công sở.",
@@ -1207,7 +1282,8 @@
       "id": "telecommuting-n",
       "word": "telecommuting",
       "phonetic": {
-        "us": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/"
+        "us": "/ˈtel.ə.kə.mjuː.t̬ɪŋ/",
+        "uk": "/ˈtel.ə.kə.mjuː.tɪŋ/"
       },
       "senses": [
         {
@@ -1242,7 +1318,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"telecommuting policy\" hoặc \"enable telecommuting\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "teleconference-n",
@@ -1294,7 +1371,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtem.pɚ.ə.tʃɚ/"
+        "us": "/ˈtem.pɚ.ə.tʃɚ/",
+        "uk": "/ˈtem.prə.tʃə/"
       },
       "senses": [
         {
@@ -1318,11 +1396,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "room temperature (nhiệt độ phòng)",
+        "temperature control (kiểm soát nhiệt độ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"room temperature (nhiệt độ phòng)\" hoặc \"temperature control (kiểm soát nhiệt độ)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "temporarily-adv",
@@ -1330,7 +1412,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌtem.pɚ.ˈe.rə.li/"
+        "us": "/ˌtem.pɚ.ˈe.rə.li/",
+        "uk": "/ˌtem.pə.ˈe.rə.li/"
       },
       "senses": [
         {
@@ -1369,13 +1452,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: temporary (adj). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "temporary-adj",
       "word": "temporary",
       "phonetic": {
-        "us": "/ˈtem.pə.rer.i/"
+        "us": "/ˈtem.pə.rer.i/",
+        "uk": "/ˈtem.pə.rə.ri/"
       },
       "senses": [
         {
@@ -1426,7 +1511,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: temporary (tạm thời trong thời gian ngắn) ≠ contemporary (đương đại/cùng thời). Họ từ liên quan: temporarily (adv), temporary worker (n)."
     },
     {
       "id": "tenant-n",
@@ -1434,7 +1520,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈten.ənt/"
+        "us": "/ˈten.ənt/",
+        "uk": "/ˈten.ənt/"
       },
       "senses": [
         {
@@ -1458,31 +1545,36 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "commercial tenant (bên thuê mặt bằng thương mại)",
+        "current tenant (khách thuê hiện tại)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: tenant (người thuê nhà/mặt bằng) ≠ tenure (nhiệm kỳ, thâm niên công tác). Cụm hay ra thi: \"commercial tenant (bên thuê mặt bằng thương mại)\"."
     },
     {
       "id": "tender-n",
       "word": "tender",
       "phonetic": {
-        "us": "/ˈten.dɚ/"
+        "us": "/ˈten.dɚ/",
+        "uk": "/ˈten.də/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "hồ sơ dự thầu; đấu thầu",
-          "definition_en": "a formal offer to supply goods or complete work at a stated price",
+          "meaning_vi": "hồ sơ dự thầu, bản chào giá chính thức",
+          "definition_en": "a formal written offer to supply goods or carry out work at a stated price",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "hồ sơ dự thầu; đấu thầu",
-          "definition_en": "a formal offer to supply goods or complete work at a stated price",
+          "meaning_vi": "nộp hồ sơ dự thầu; đề xuất thanh toán",
+          "definition_en": "to submit a formal bid for a contract, or offer money in payment",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1515,13 +1607,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: tender (hồ sơ dự thầu/nộp thầu) ≠ vendor (nhà cung cấp/bên bán hàng). Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "tentative-adj",
       "word": "tentative",
       "phonetic": {
-        "us": "/ˈten.t̬ə.t̬ɪv/"
+        "us": "/ˈten.t̬ə.t̬ɪv/",
+        "uk": "/ˈten.tə.tɪv/"
       },
       "senses": [
         {
@@ -1557,7 +1651,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"tentative schedule\"."
     },
     {
       "id": "tenuous-adj",
@@ -1586,13 +1681,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'tenuous link / grasp'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "tenuous link (mối liên hệ mong manh)",
+        "tenuous claim (lập luận yếu)"
+      ]
     },
     {
       "id": "tenure-n",
       "word": "tenure",
       "phonetic": {
-        "us": "/ˈtenjɚ/"
+        "us": "/ˈtenjɚ/",
+        "uk": "/ˈtenjə/"
       },
       "senses": [
         {
@@ -1627,7 +1727,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"during her tenure\" hoặc \"tenure of office\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "term-n",
@@ -1635,7 +1736,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/tɝːm/"
+        "us": "/tɝːm/",
+        "uk": "/tɜːm/"
       },
       "senses": [
         {
@@ -1700,7 +1802,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / n / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng condition."
     },
     {
       "id": "terminal-n",
@@ -1708,14 +1811,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtɝː.mə.nəl/"
+        "us": "/ˈtɝː.mə.nəl/",
+        "uk": "/ˈtɜː.mə.nəl/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "nhà ga; thiết bị đầu cuối",
-          "definition_en": "a building at an airport or a computer connection point",
+          "meaning_vi": "nhà ga sân bay/bến xe; thiết bị đầu cuối máy tính",
+          "definition_en": "a main passenger/freight building at a transport hub, or a computer workstation",
           "synonyms": [
             "station",
             "endpoint"
@@ -1725,8 +1829,8 @@
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "nhà ga; thiết bị đầu cuối",
-          "definition_en": "a building at an airport or a computer connection point",
+          "meaning_vi": "cuối cùng, không thể chữa khỏi; ở đầu cuối",
+          "definition_en": "occurring at the end of a route or process, or incurable (of an illness)",
           "synonyms": [
             "station",
             "endpoint"
@@ -1754,13 +1858,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng station / endpoint."
     },
     {
       "id": "terminate-v",
       "word": "terminate",
       "phonetic": {
-        "us": "/ˈtɝ.mə.ˌneɪt/"
+        "us": "/ˈtɝ.mə.ˌneɪt/",
+        "uk": "/ˈtɜː.mə.ˌneɪt/"
       },
       "senses": [
         {
@@ -1805,13 +1911,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: termination (n). Cụm hay ra thi: \"terminate a contract\"."
     },
     {
       "id": "termination-n",
       "word": "termination",
       "phonetic": {
-        "us": "/tɚ.mə.ˈneɪ.ʃən/"
+        "us": "/tɚ.mə.ˈneɪ.ʃən/",
+        "uk": "/tə.mə.ˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -1850,13 +1958,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: terminate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "thereafter-adv",
       "word": "thereafter",
       "phonetic": {
-        "us": "/ðe.ˈræf.tɚ/"
+        "us": "/ðe.ˈræf.tɚ/",
+        "uk": "/ˌðeərˈɑːf.tə/"
       },
       "senses": [
         {
@@ -1889,7 +1999,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"immediately thereafter\" hoặc \"thereafter payable\"."
     },
     {
       "id": "thermostat-n",
@@ -1932,13 +2043,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng temperature control. Cụm hay ra thi: \"adjust the thermostat\"."
     },
     {
       "id": "thoroughly-adv",
       "word": "thoroughly",
       "phonetic": {
-        "us": "/ˈθɝː.ə.li/"
+        "us": "/ˈθɝː.ə.li/",
+        "uk": "/ˈθɜː.ə.li/"
       },
       "senses": [
         {
@@ -1974,13 +2087,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"thoroughly inspect\"."
     },
     {
       "id": "threshold-n",
       "word": "threshold",
       "phonetic": {
-        "us": "/ˈθre.ˌʃoʊld/"
+        "us": "/ˈθre.ˌʃoʊld/",
+        "uk": "/ˈθre.ˌʃəʊld/"
       },
       "senses": [
         {
@@ -2013,13 +2128,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"minimum threshold\" hoặc \"income threshold\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "throughput-n",
       "word": "throughput",
       "phonetic": {
-        "us": "/ˈθruː.pʊt/"
+        "us": "/ˈθruː.pʊt/",
+        "uk": "/ˈθruː.pʊt/"
       },
       "senses": [
         {
@@ -2055,7 +2172,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"increase throughput\" hoặc \"production throughput\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "thunderstorm-n",
@@ -2063,7 +2181,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈθʌn.dɚ.stɔːrm/"
+        "us": "/ˈθʌn.dɚ.stɔːrm/",
+        "uk": "/ˈθʌn.də.stɔːm/"
       },
       "senses": [
         {
@@ -2087,11 +2206,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "severe thunderstorm (dông bão mạnh)",
+        "delayed by thunderstorms (trễ vì mưa giông)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"severe thunderstorm (dông bão mạnh)\" hoặc \"delayed by thunderstorms (trễ vì mưa giông)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "thursday-n",
@@ -2129,7 +2252,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Ghi nhớ qua cụm chuẩn: \"Thursday afternoon\"."
     },
     {
       "id": "thwart-v",
@@ -2158,13 +2282,18 @@
       "tips": "Mẹo: Thwart + attempt/plan.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "thwart a plan (làm phá sản kế hoạch)",
+        "thwart fraud (ngăn chặn gian lận)"
+      ]
     },
     {
       "id": "ticketing-n",
       "word": "ticketing",
       "phonetic": {
-        "us": "/ˈtɪ.kə.tɪŋ/"
+        "us": "/ˈtɪ.kə.tɪŋ/",
+        "uk": "/ˈtɪ.kə.tɪŋ/"
       },
       "senses": [
         {
@@ -2200,7 +2329,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ticketing system\" hoặc \"ticketing office\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "time-n",
@@ -2245,13 +2375,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng period / moment. Cụm hay ra thi: \"on time\"."
     },
     {
       "id": "time-zone-n",
       "word": "time zone",
       "phonetic": {
-        "us": "/ˈtaɪm ˌzoʊn/"
+        "us": "/ˈtaɪm ˌzoʊn/",
+        "uk": "/ˈtaɪm ˌzəʊn/"
       },
       "senses": [
         {
@@ -2286,13 +2418,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"different time zone\" hoặc \"local time zone\"."
     },
     {
       "id": "timely-adj",
       "word": "timely",
       "phonetic": {
-        "us": "/ˈtaɪm.li/"
+        "us": "/ˈtaɪm.li/",
+        "uk": "/ˈtaɪm.li/"
       },
       "senses": [
         {
@@ -2328,13 +2462,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"timely delivery\" hoặc \"in a timely manner\"."
     },
     {
       "id": "timesheet-n",
       "word": "timesheet",
       "phonetic": {
-        "us": "/ˈtaɪm.ʃiːt/"
+        "us": "/ˈtaɪm.ʃiːt/",
+        "uk": "/ˈtaɪm.ʃiːt/"
       },
       "senses": [
         {
@@ -2369,13 +2505,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"submit a timesheet\" hoặc \"timesheet approval\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "tolerance-n",
       "word": "tolerance",
       "phonetic": {
-        "us": "/ˈtɑ.lɚ.əns/"
+        "us": "/ˈtɑ.lɚ.əns/",
+        "uk": "/ˈtɒl.ə.rəns/"
       },
       "senses": [
         {
@@ -2411,7 +2549,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"within tolerance\"."
     },
     {
       "id": "tolerate-v",
@@ -2440,7 +2579,11 @@
       "tips": "Mẹo: Tolerate + delays/errors.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "tolerate delays (chấp nhận chậm trễ)",
+        "zero-tolerance policy (chính sách không khoan nhượng)"
+      ]
     },
     {
       "id": "toll-n",
@@ -2483,7 +2626,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng road charge. Cụm hay ra thi: \"toll road\"."
     },
     {
       "id": "trade-v",
@@ -2491,14 +2635,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/treɪd/"
+        "us": "/treɪd/",
+        "uk": "/treɪd/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "thương mại; trao đổi",
-          "definition_en": "the activity of buying and selling goods",
+          "meaning_vi": "mua bán, giao dịch, trao đổi thương mại",
+          "definition_en": "to buy, sell, or exchange goods, services, or securities on a market",
           "synonyms": [
             "commerce",
             "exchange"
@@ -2508,8 +2653,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "thương mại; trao đổi",
-          "definition_en": "the activity of buying and selling goods",
+          "meaning_vi": "thương mại, ngành nghề kinh doanh",
+          "definition_en": "the activity of buying and selling goods, or a skilled occupation",
           "synonyms": [
             "commerce",
             "exchange"
@@ -2543,13 +2688,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng commerce / exchange."
     },
     {
       "id": "trade-agreement-n",
       "word": "trade agreement",
       "phonetic": {
-        "us": "/treɪd əˈɡriː.mənt/"
+        "us": "/treɪd əˈɡriː.mənt/",
+        "uk": "/treɪd əˈɡriː.mənt/"
       },
       "senses": [
         {
@@ -2584,7 +2731,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bilateral trade agreement\" hoặc \"negotiate a trade agreement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "trademark-n",
@@ -2627,7 +2775,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng brand mark. Cụm hay ra thi: \"registered trademark\"."
     },
     {
       "id": "training-n",
@@ -2635,7 +2784,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtreɪ.nɪŋ/"
+        "us": "/ˈtreɪ.nɪŋ/",
+        "uk": "/ˈtreɪ.nɪŋ/"
       },
       "senses": [
         {
@@ -2670,13 +2820,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng instruction / coaching. Cụm hay ra thi: \"staff training\"."
     },
     {
       "id": "transact-v",
       "word": "transact",
       "phonetic": {
-        "us": "/træn.ˈzækt/"
+        "us": "/træn.ˈzækt/",
+        "uk": "/træn.ˈzækt/"
       },
       "senses": [
         {
@@ -2721,13 +2873,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: transaction (n). Cụm hay ra thi: \"transact business\"."
     },
     {
       "id": "transaction-n",
       "word": "transaction",
       "phonetic": {
-        "us": "/trænˈzæk.ʃən/"
+        "us": "/trænˈzæk.ʃən/",
+        "uk": "/trænˈzæk.ʃən/"
       },
       "senses": [
         {
@@ -2776,7 +2930,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: transaction (giao dịch tài chính/thương mại) ≠ transition (quá trình chuyển đổi). Họ từ liên quan: transact (v), transactional (adj)."
     },
     {
       "id": "transcend-v",
@@ -2805,7 +2960,11 @@
       "tips": "Mẹo: Transcend + borders/limits.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "transcend borders (vượt qua biên giới)",
+        "transcend expectations (vượt trên mong đợi)"
+      ]
     },
     {
       "id": "transcript-n",
@@ -2834,13 +2993,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Trans- (chuyển) + script (viết) -> viết lại nguyên văn lời nói.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "academic transcript (bảng điểm học tập)",
+        "meeting transcript (bản ghi lời thoại cuộc họp)"
+      ]
     },
     {
       "id": "transfer-nv",
       "word": "transfer",
       "phonetic": {
-        "us": "/ˈtræns.fɝː/"
+        "us": "/ˈtræns.fɝː/",
+        "uk": "/trænsˈfɜː/"
       },
       "senses": [
         {
@@ -2907,7 +3071,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Họ từ liên quan: transferable (adj)."
     },
     {
       "id": "transferable-adj",
@@ -2915,7 +3080,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/træns.ˈfɝ.ə.bəl/"
+        "us": "/træns.ˈfɝ.ə.bəl/",
+        "uk": "/træns.ˈfɜː.ə.bəl/"
       },
       "senses": [
         {
@@ -2954,7 +3120,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: transfer (v). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "transient-a",
@@ -2983,13 +3150,18 @@
       "tips": "Mẹo: Transient = temporary.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "transient spike (đợt tăng đột biến ngắn hạn)",
+        "transient workforce (lao động thời vụ)"
+      ]
     },
     {
       "id": "transit-n",
       "word": "transit",
       "phonetic": {
-        "us": "/ˈtræn.zɪt/"
+        "us": "/ˈtræn.zɪt/",
+        "uk": "/ˈtræn.zɪt/"
       },
       "senses": [
         {
@@ -3022,13 +3194,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"in transit\" hoặc \"public transit\"."
     },
     {
       "id": "transition-n",
       "word": "transition",
       "phonetic": {
-        "us": "/trænˈzɪʃ.ən/"
+        "us": "/trænˈzɪʃ.ən/",
+        "uk": "/trænˈzɪʃ.ən/"
       },
       "senses": [
         {
@@ -3064,13 +3238,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng change / conversion."
     },
     {
       "id": "transparency-n",
       "word": "transparency",
       "phonetic": {
-        "us": "/trænˈsperənsi/"
+        "us": "/trænˈsperənsi/",
+        "uk": "/trænˈsperənsi/"
       },
       "senses": [
         {
@@ -3105,7 +3281,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"financial transparency\" hoặc \"transparency in reporting\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "transparent-a",
@@ -3134,7 +3311,11 @@
       "tips": "Mẹo: Transparent pricing/process.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "transparent pricing (bảng giá minh bạch)",
+        "transparent process (quy trình rõ ràng)"
+      ]
     },
     {
       "id": "transport-v",
@@ -3142,14 +3323,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtræn.spɔːrt/"
+        "us": "/ˈtræn.spɔːrt/",
+        "uk": "/trænˈspɔːt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "vận chuyển; phương tiện",
-          "definition_en": "to take people or goods from one place to another",
+          "meaning_vi": "vận chuyển, chuyên chở (người/hàng hóa)",
+          "definition_en": "to move people or goods from one location to another by vehicle",
           "synonyms": [
             "carry",
             "move"
@@ -3159,8 +3341,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "vận chuyển; phương tiện",
-          "definition_en": "to take people or goods from one place to another",
+          "meaning_vi": "phương tiện giao thông, ngành vận tải",
+          "definition_en": "a system or vehicles used to carry passengers or cargo",
           "synonyms": [
             "carry",
             "move"
@@ -3200,13 +3382,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Họ từ liên quan: transportation (n)."
     },
     {
       "id": "transportation-n",
       "word": "transportation",
       "phonetic": {
-        "us": "/ˌtræn.spɚ.ˈteɪ.ʃən/"
+        "us": "/ˌtræn.spɚ.ˈteɪ.ʃən/",
+        "uk": "/ˌtræn.spə.ˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -3248,13 +3432,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: transport (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "treasury-n",
       "word": "treasury",
       "phonetic": {
-        "us": "/ˈtreʒ.ɚ.i/"
+        "us": "/ˈtreʒ.ɚ.i/",
+        "uk": "/ˈtreʒ.ə.ri/"
       },
       "senses": [
         {
@@ -3289,7 +3475,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng finance office. Cụm hay ra thi: \"treasury department\"."
     },
     {
       "id": "treatment-n",
@@ -3297,7 +3484,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈtriːt.mənt/"
+        "us": "/ˈtriːt.mənt/",
+        "uk": "/ˈtriːt.mənt/"
       },
       "senses": [
         {
@@ -3321,11 +3509,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fair treatment (đối xử công bằng)",
+        "medical treatment (điều trị y tế)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"fair treatment (đối xử công bằng)\"."
     },
     {
       "id": "trend-n",
@@ -3333,7 +3525,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/trend/"
+        "us": "/trend/",
+        "uk": "/trend/"
       },
       "senses": [
         {
@@ -3368,7 +3561,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng pattern / tendency. Cụm hay ra thi: \"market trend\"."
     },
     {
       "id": "trigger-v",
@@ -3397,7 +3591,11 @@
       "tips": "Mẹo: Trigger + alert/audit.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "trigger an alert (kích hoạt cảnh báo)",
+        "trigger a refund (kích hoạt hoàn tiền)"
+      ]
     },
     {
       "id": "trivial-a",
@@ -3426,13 +3624,18 @@
       "tips": "Mẹo: Trivial matter/detail.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "trivial matter (chuyện nhỏ nhặt)",
+        "trivial error (lỗi không đáng kể)"
+      ]
     },
     {
       "id": "troubleshoot-v",
       "word": "troubleshoot",
       "phonetic": {
-        "us": "/ˈtrʌ.bəl.ˌʃut/"
+        "us": "/ˈtrʌ.bəl.ˌʃut/",
+        "uk": "/ˈtrʌ.bəl.ˌʃut/"
       },
       "senses": [
         {
@@ -3480,13 +3683,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: troubleshooting (n). Động từ bất quy tắc: troubleshoot – troubleshot – troubleshot."
     },
     {
       "id": "troubleshooting-n",
       "word": "troubleshooting",
       "phonetic": {
-        "us": "/ˈtrʌ.bəl.ˌʃu.tɪŋ/"
+        "us": "/ˈtrʌ.bəl.ˌʃu.tɪŋ/",
+        "uk": "/ˈtrʌ.bəl.ˌʃu.tɪŋ/"
       },
       "senses": [
         {
@@ -3528,13 +3733,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: troubleshoot (v). Cụm hay ra thi: \"troubleshooting guide\"."
     },
     {
       "id": "trustee-n",
       "word": "trustee",
       "phonetic": {
-        "us": "/ˌtrʌsˈtiː/"
+        "us": "/ˌtrʌsˈtiː/",
+        "uk": "/ˌtrʌsˈtiː/"
       },
       "senses": [
         {
@@ -3569,7 +3776,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"appointed trustee\" hoặc \"trustee's duties\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "tuesday-n",
@@ -3607,7 +3815,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Ghi nhớ qua cụm chuẩn: \"Tuesday afternoon\"."
     },
     {
       "id": "tuition-n",
@@ -3649,13 +3858,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng tuition fee. Cụm hay ra thi: \"tuition reimbursement\"."
     },
     {
       "id": "tuition-reimbursement-n",
       "word": "tuition reimbursement",
       "phonetic": {
-        "us": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/"
+        "us": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/",
+        "uk": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/"
       },
       "senses": [
         {
@@ -3690,7 +3901,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"apply for tuition reimbursement\" hoặc \"tuition reimbursement policy\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "turbulent-a",
@@ -3719,13 +3931,18 @@
       "tips": "Mẹo: Turbulent economy/flight.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "turbulent market (thị trường biến động mạnh)",
+        "turbulent weather (thời tiết nhiễu động)"
+      ]
     },
     {
       "id": "turnaround-n",
       "word": "turnaround",
       "phonetic": {
-        "us": "/ˈtɝːn.ɚ.aʊnd/"
+        "us": "/ˈtɝːn.ɚ.aʊnd/",
+        "uk": "/ˈtɜːn.ə.raʊnd/"
       },
       "senses": [
         {
@@ -3761,13 +3978,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"turnaround time\" hoặc \"speed up turnaround\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "turnover-n",
       "word": "turnover",
       "phonetic": {
-        "us": "/ˈtɝ.ˌnoʊ.vɚ/"
+        "us": "/ˈtɝ.ˌnoʊ.vɚ/",
+        "uk": "/ˈtɜː.ˌnəʊ.və/"
       },
       "senses": [
         {
@@ -3791,13 +4010,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "staff turnover (tỷ lệ nghỉ việc)",
+        "high turnover (doanh thu hoặc luân chuyển nhanh)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đa nghĩa TOEIC: trong HR là tỷ lệ nhân viên nghỉ việc; trong tài chính là doanh số hoặc tốc độ luân chuyển hàng. Cụm hay ra thi: \"staff turnover (tỷ lệ nghỉ việc)\"."
     },
     {
       "id": "tutorial-n",
@@ -3805,7 +4028,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/tuːˈtɔːr.i.əl/"
+        "us": "/tuːˈtɔːr.i.əl/",
+        "uk": "/tjuːˈtɔː.ri.əl/"
       },
       "senses": [
         {
@@ -3829,11 +4053,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "step-by-step tutorial (hướng dẫn từng bước)",
+        "video tutorial (video hướng dẫn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"step-by-step tutorial (hướng dẫn từng bước)\" hoặc \"video tutorial (video hướng dẫn)\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     }
   ],
   "total": 91

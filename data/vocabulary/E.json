@@ -6,7 +6,8 @@
       "id": "eager-adj",
       "word": "eager",
       "phonetic": {
-        "us": "/ˈiː.ɡər/"
+        "us": "/ˈiː.ɡər/",
+        "uk": "/ˈiː.ɡə/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "eager to collaborate (háo hức hợp tác)",
+        "eager applicant (ứng viên nhiệt tình)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “háo hức; sẵn sàng” gắn với ví dụ công sở.",
@@ -74,7 +78,11 @@
       },
       "tips": "Mẹo: Cụm bị động: 'be earmarked for + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "earmark funds (dành riêng ngân quỹ)",
+        "earmarked for upgrades (được phân bổ cho nâng cấp)"
+      ]
     },
     {
       "id": "earn-v",
@@ -124,7 +132,8 @@
         "earn interest"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ make, receive; trái nghĩa ≠ spend. Cụm hay ra thi: \"earn a salary\"."
     },
     {
       "id": "earnest-a",
@@ -153,13 +162,18 @@
       "tips": "Mẹo: In earnest = một cách nghiêm túc.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "earnest effort (nỗ lực chân thành)",
+        "in earnest (một cách nghiêm túc)"
+      ]
     },
     {
       "id": "earnings-n",
       "word": "earnings",
       "phonetic": {
-        "us": "/ˈɝː.nɪŋz/"
+        "us": "/ˈɝː.nɪŋz/",
+        "uk": "/ˈɜː.nɪŋz/"
       },
       "senses": [
         {
@@ -195,7 +209,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual earnings\" hoặc \"report earnings\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "easement-n",
@@ -237,7 +252,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng right of way."
     },
     {
       "id": "ebullient-a",
@@ -266,7 +282,11 @@
       "tips": "Mẹo: Ebullient mood.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ebullient mood (tâm trạng phấn khởi)",
+        "ebullient crowd (đám đông hào hứng)"
+      ]
     },
     {
       "id": "eclectic-a",
@@ -295,7 +315,11 @@
       "tips": "Mẹo: Eclectic mix/style.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "eclectic mix (sự pha trộn đa dạng)",
+        "eclectic design (thiết kế kết hợp nhiều phong cách)"
+      ]
     },
     {
       "id": "eclipse-v",
@@ -324,13 +348,18 @@
       "tips": "Mẹo: Eclipse = surpass.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "eclipse expectations (vượt xa kỳ vọng)",
+        "eclipse competitors (vượt mặt đối thủ)"
+      ]
     },
     {
       "id": "economic-adj",
       "word": "economic",
       "phonetic": {
-        "us": "/ˌiː.kəˈnɑː.mɪk/"
+        "us": "/ˌiː.kəˈnɑː.mɪk/",
+        "uk": "/ˌiː.kəˈnɒ.mɪk/"
       },
       "senses": [
         {
@@ -355,7 +384,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "economic downturn (suy thoái kinh tế)",
+        "economic growth (tăng trưởng kinh tế)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuộc về kinh tế” gắn với ví dụ công sở.",
@@ -368,7 +400,8 @@
       "id": "economical-adj",
       "word": "economical",
       "phonetic": {
-        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/"
+        "us": "/ˌiː.kəˈnɑː.mɪ.kəl/",
+        "uk": "/ˌiː.kəˈnɒ.mɪ.kəl/"
       },
       "senses": [
         {
@@ -404,7 +437,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: economical (kinh tế, ít tốn kém) ≠ economic (liên quan lĩnh vực kinh tế). Cụm hay ra thi: \"an economical solution\"."
     },
     {
       "id": "economy-n",
@@ -412,7 +446,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈkɑː.nə.mi/"
+        "us": "/ɪˈkɑː.nə.mi/",
+        "uk": "/ɪˈkɒ.nə.mi/"
       },
       "senses": [
         {
@@ -446,7 +481,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng financial system. Cụm hay ra thi: \"global economy\"."
     },
     {
       "id": "edifice-n",
@@ -475,13 +511,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Từ trang trọng chỉ tòa nhà lớn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "historic edifice (công trình lịch sử)",
+        "corporate edifice (tòa nhà tập đoàn)"
+      ]
     },
     {
       "id": "edit-v",
       "word": "edit",
       "phonetic": {
-        "us": "/ˈed.ɪt/"
+        "us": "/ˈed.ɪt/",
+        "uk": "/ˈed.ɪt/"
       },
       "senses": [
         {
@@ -512,7 +553,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "edit a draft (biên tập bản nháp)",
+        "edit video footage (dựng đoạn phim)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “chỉnh sửa; biên tập” gắn với ví dụ công sở.",
@@ -525,7 +569,8 @@
       "id": "edition-n",
       "word": "edition",
       "phonetic": {
-        "us": "/ɪˈdɪʃ.ən/"
+        "us": "/ɪˈdɪʃ.ən/",
+        "uk": "/ɪˈdɪʃ.ən/"
       },
       "senses": [
         {
@@ -550,7 +595,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "revised edition (ấn bản chỉnh lý)",
+        "limited edition (phiên bản giới hạn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phiên bản; ấn bản” gắn với ví dụ công sở.",
@@ -563,7 +611,8 @@
       "id": "educate-v",
       "word": "educate",
       "phonetic": {
-        "us": "/ˈedʒ.ə.keɪt/"
+        "us": "/ˈedʒ.ə.keɪt/",
+        "uk": "/ˈedʒ.ə.keɪt/"
       },
       "senses": [
         {
@@ -594,7 +643,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "educate consumers (nâng cao nhận thức khách hàng)",
+        "educate staff (đào tạo nhân viên)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “giáo dục; đào tạo” gắn với ví dụ công sở.",
@@ -609,7 +661,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈfek.tɪv/"
+        "us": "/ɪˈfek.tɪv/",
+        "uk": "/ɪˈfek.tɪv/"
       },
       "senses": [
         {
@@ -646,7 +699,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Nhớ theo cặp: đồng nghĩa ≈ successful, efficient; trái nghĩa ≠ ineffective."
     },
     {
       "id": "efficacious-a",
@@ -675,13 +729,18 @@
       "tips": "Mẹo: Đồng nghĩa effective.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "efficacious treatment (biện pháp hiệu nghiệm)",
+        "efficacious remedy (giải pháp hữu hiệu)"
+      ]
     },
     {
       "id": "efficiency-n",
       "word": "efficiency",
       "phonetic": {
-        "us": "/ɪˈfɪʃənsi/"
+        "us": "/ɪˈfɪʃənsi/",
+        "uk": "/ɪˈfɪʃənsi/"
       },
       "senses": [
         {
@@ -727,7 +786,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: efficient (adj), efficiently (adv). Cụm hay ra thi: \"operational efficiency\"."
     },
     {
       "id": "efficient-adj",
@@ -735,7 +795,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈfɪʃ.ənt/"
+        "us": "/ɪˈfɪʃ.ənt/",
+        "uk": "/ɪˈfɪʃ.ənt/"
       },
       "senses": [
         {
@@ -778,13 +839,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: efficiency (n). Nhớ theo cặp: đồng nghĩa ≈ productive, capable; trái nghĩa ≠ inefficient."
     },
     {
       "id": "efficiently-adv",
       "word": "efficiently",
       "phonetic": {
-        "us": "/ɪ.ˈfɪ.ʃənt.li/"
+        "us": "/ɪ.ˈfɪ.ʃənt.li/",
+        "uk": "/ɪ.ˈfɪ.ʃənt.li/"
       },
       "senses": [
         {
@@ -823,7 +886,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: efficiency (n). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "effort-n",
@@ -831,7 +895,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈef.ɚt/"
+        "us": "/ˈef.ɚt/",
+        "uk": "/ˈef.ət/"
       },
       "senses": [
         {
@@ -868,7 +933,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ attempt, endeavor; trái nghĩa ≠ inaction. Cụm hay ra thi: \"make an effort\"."
     },
     {
       "id": "egregious-a",
@@ -897,13 +963,18 @@
       "tips": "Mẹo: Egregious error/violation.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "egregious error (sai lầm nghiêm trọng)",
+        "egregious breach (vi phạm trầm trọng)"
+      ]
     },
     {
       "id": "elaborate-adj",
       "word": "elaborate",
       "phonetic": {
-        "us": "/ɪˈlæb.ər.ət/"
+        "us": "/ɪˈlæb.ər.ət/",
+        "uk": "/ɪˈlæb.ər.ət/"
       },
       "senses": [
         {
@@ -928,7 +999,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "elaborate plan (kế hoạch tỉ mỉ)",
+        "elaborate display (cách trưng bày công phu)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tỉ mỉ; công phu” gắn với ví dụ công sở.",
@@ -941,7 +1015,8 @@
       "id": "elapse-v",
       "word": "elapse",
       "phonetic": {
-        "us": "/ɪˈlæps/"
+        "us": "/ɪˈlæps/",
+        "uk": "/ɪˈlæps/"
       },
       "senses": [
         {
@@ -972,7 +1047,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "time elapses (thời gian trôi qua)",
+        "days have elapsed (nhiều ngày đã trôi qua)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “trôi qua (thời gian)” gắn với ví dụ công sở.",
@@ -1008,13 +1086,18 @@
       "tips": "Mẹo: Elated = thrilled.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "elated by the news (phấn khích trước tin vui)",
+        "elated team (đội ngũ hân hoan)"
+      ]
     },
     {
       "id": "elect-v",
       "word": "elect",
       "phonetic": {
-        "us": "/ɪˈlekt/"
+        "us": "/ɪˈlekt/",
+        "uk": "/ɪˈlekt/"
       },
       "senses": [
         {
@@ -1045,7 +1128,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "elect a board member (bầu thành viên hội đồng)",
+        "elect to defer (chọn phương án hoãn lại)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bầu chọn; quyết định chọn” gắn với ví dụ công sở.",
@@ -1058,7 +1144,8 @@
       "id": "electrical-adj",
       "word": "electrical",
       "phonetic": {
-        "us": "/ɪ.ˈlek.trɪ.kəl/"
+        "us": "/ɪ.ˈlek.trɪ.kəl/",
+        "uk": "/ɪ.ˈlek.trɪ.kəl/"
       },
       "senses": [
         {
@@ -1093,13 +1180,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"electrical equipment\" hoặc \"electrical wiring\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "electrician-n",
       "word": "electrician",
       "phonetic": {
-        "us": "/ɪ.lek.ˈtrɪ.ʃən/"
+        "us": "/ɪ.lek.ˈtrɪ.ʃən/",
+        "uk": "/ɪ.lek.ˈtrɪ.ʃən/"
       },
       "senses": [
         {
@@ -1134,13 +1223,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"licensed electrician\" hoặc \"call an electrician\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "electronic-adj",
       "word": "electronic",
       "phonetic": {
-        "us": "/ˌɪ.ˌlek.ˈtrɑ.nɪk/"
+        "us": "/ˌɪ.ˌlek.ˈtrɑ.nɪk/",
+        "uk": "/ˌɪ.ˌlek.ˈtrɒ.nɪk/"
       },
       "senses": [
         {
@@ -1173,13 +1264,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"electronic payment\" hoặc \"electronic signature\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "elevate-v",
       "word": "elevate",
       "phonetic": {
-        "us": "/ˈel.ɪ.veɪt/"
+        "us": "/ˈel.ɪ.veɪt/",
+        "uk": "/ˈel.ɪ.veɪt/"
       },
       "senses": [
         {
@@ -1210,7 +1303,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "elevate standards (nâng tầm tiêu chuẩn)",
+        "elevate morale (nâng cao tinh thần)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nâng cao; đề bạt” gắn với ví dụ công sở.",
@@ -1223,7 +1319,8 @@
       "id": "elevator-n",
       "word": "elevator",
       "phonetic": {
-        "us": "/ˈe.lə.ˌveɪ.tɚ/"
+        "us": "/ˈe.lə.ˌveɪ.tɚ/",
+        "uk": "/ˈe.lə.ˌveɪ.tə/"
       },
       "senses": [
         {
@@ -1259,13 +1356,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"elevator maintenance\" hoặc \"freight elevator\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "elicit-v",
       "word": "elicit",
       "phonetic": {
-        "us": "/ɪˈlɪs.ɪt/"
+        "us": "/ɪˈlɪs.ɪt/",
+        "uk": "/ɪˈlɪs.ɪt/"
       },
       "senses": [
         {
@@ -1296,7 +1395,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "elicit feedback (khơi gợi phản hồi)",
+        "elicit a response (thu được câu trả lời)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “khơi gợi; thu thập được” gắn với ví dụ công sở.",
@@ -1309,7 +1411,8 @@
       "id": "eligibility-n",
       "word": "eligibility",
       "phonetic": {
-        "us": "/ˌe.lɪ.dʒə.ˈbɪ.lɪ.ti/"
+        "us": "/ˌe.lɪ.dʒə.ˈbɪ.lɪ.ti/",
+        "uk": "/ˌe.lɪ.dʒə.ˈbɪ.lɪ.ti/"
       },
       "senses": [
         {
@@ -1342,13 +1445,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"eligibility criteria\"."
     },
     {
       "id": "eligible-adj",
       "word": "eligible",
       "phonetic": {
-        "us": "/ˈel.ə.dʒə.bəl/"
+        "us": "/ˈel.ə.dʒə.bəl/",
+        "uk": "/ˈel.ə.dʒə.bəl/"
       },
       "senses": [
         {
@@ -1372,19 +1477,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "eligible for a refund (đủ điều kiện hoàn tiền)",
+        "eligible candidate (ứng viên hợp lệ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: eligible for (đủ điều kiện hưởng) ≠ illegible (chữ viết khó đọc). Giới từ/cấu trúc hay gặp: for + N / to + V (đủ điều kiện)."
     },
     {
       "id": "eliminate-v",
       "word": "eliminate",
       "phonetic": {
-        "us": "/ɪˈlɪm.ə.neɪt/"
+        "us": "/ɪˈlɪm.ə.neɪt/",
+        "uk": "/ɪˈlɪm.ə.neɪt/"
       },
       "senses": [
         {
@@ -1435,7 +1545,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: elimination (n), eliminator (n). Cụm hay ra thi: \"eliminate errors\"."
     },
     {
       "id": "elimination-n",
@@ -1443,7 +1554,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
+        "us": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/",
+        "uk": "/ɪ.ˌlɪ.mə.ˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -1482,7 +1594,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: eliminate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "eloquent-a",
@@ -1511,7 +1624,11 @@
       "tips": "Mẹo: Eloquent speaker.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "eloquent speaker (diễn giả hùng biện)",
+        "eloquent presentation (bài thuyết trình thuyết phục)"
+      ]
     },
     {
       "id": "elucidate-v",
@@ -1540,7 +1657,11 @@
       "tips": "Mẹo: Elucidate = clarify.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "elucidate a policy (làm sáng tỏ chính sách)",
+        "elucidate details (giải thích cặn kẽ chi tiết)"
+      ]
     },
     {
       "id": "elusive-a",
@@ -1569,7 +1690,11 @@
       "tips": "Mẹo: Elusive target/solution.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "elusive target (mục tiêu khó đạt)",
+        "elusive solution (giải pháp khó nắm bắt)"
+      ]
     },
     {
       "id": "emanate-v",
@@ -1598,13 +1723,18 @@
       "tips": "Mẹo: Emanate + FROM.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "emanate from headquarters (xuất phát từ trụ sở chính)",
+        "emanate confidence (tỏa ra sự tự tin)"
+      ]
     },
     {
       "id": "embark-v",
       "word": "embark",
       "phonetic": {
-        "us": "/ɪmˈbɑːrk/"
+        "us": "/ɪmˈbɑːrk/",
+        "uk": "/ɪmˈbɑːk/"
       },
       "senses": [
         {
@@ -1646,13 +1776,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng undertake / begin. Cụm hay ra thi: \"embark on a project\"."
     },
     {
       "id": "embassy-n",
       "word": "embassy",
       "phonetic": {
-        "us": "/ˈem.bə.si/"
+        "us": "/ˈem.bə.si/",
+        "uk": "/ˈem.bə.si/"
       },
       "senses": [
         {
@@ -1677,7 +1809,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "contact the embassy (liên hệ đại sứ quán)",
+        "foreign embassy (đại sứ quán nước ngoài)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “đại sứ quán” gắn với ví dụ công sở.",
@@ -1690,7 +1825,8 @@
       "id": "embed-v",
       "word": "embed",
       "phonetic": {
-        "us": "/ɪmˈbed/"
+        "us": "/ɪmˈbed/",
+        "uk": "/ɪmˈbed/"
       },
       "senses": [
         {
@@ -1721,7 +1857,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "embed a link (chèn đường dẫn)",
+        "embed quality checks (tích hợp khâu kiểm soát chất lượng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nhúng; gắn chặt vào” gắn với ví dụ công sở.",
@@ -1757,13 +1896,18 @@
       "tips": "Mẹo: Embellish + facts/report.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "embellish facts (thêu dệt sự thật)",
+        "embellish a resume (làm đẹp quá mức hồ sơ)"
+      ]
     },
     {
       "id": "embezzlement-n",
       "word": "embezzlement",
       "phonetic": {
-        "us": "/ɪmˈbez.əl.mənt/"
+        "us": "/ɪmˈbez.əl.mənt/",
+        "uk": "/ɪmˈbez.əl.mənt/"
       },
       "senses": [
         {
@@ -1799,13 +1943,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"prevent embezzlement\"."
     },
     {
       "id": "embrace-v",
       "word": "embrace",
       "phonetic": {
-        "us": "/ɪmˈbreɪs/"
+        "us": "/ɪmˈbreɪs/",
+        "uk": "/ɪmˈbreɪs/"
       },
       "senses": [
         {
@@ -1836,7 +1982,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "embrace innovation (đón nhận đổi mới)",
+        "embrace change (chủ động thích nghi thay đổi)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “đón nhận; nắm bắt” gắn với ví dụ công sở.",
@@ -1849,7 +1998,8 @@
       "id": "emerge-v",
       "word": "emerge",
       "phonetic": {
-        "us": "/ɪˈmɝːdʒ/"
+        "us": "/ɪˈmɝːdʒ/",
+        "uk": "/ɪˈmɜːdʒ/"
       },
       "senses": [
         {
@@ -1890,7 +2040,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"emerge as\" hoặc \"newly emerged\"."
     },
     {
       "id": "emergency-nadj",
@@ -1898,21 +2049,22 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈmɝː.dʒən.si/"
+        "us": "/ɪˈmɝː.dʒən.si/",
+        "uk": "/ɪˈmɜː.dʒən.si/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "trường hợp khẩn cấp; khẩn cấp",
-          "definition_en": "an unexpected serious situation needing immediate action",
+          "meaning_vi": "tình huống khẩn cấp",
+          "definition_en": "a serious, unexpected situation requiring immediate action",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
         },
         {
           "pos": "adj",
-          "meaning_vi": "trường hợp khẩn cấp; khẩn cấp",
-          "definition_en": "an unexpected serious situation needing immediate action",
+          "meaning_vi": "khẩn cấp, dùng khi có sự cố",
+          "definition_en": "intended for use or done quickly in an urgent or dangerous situation",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
@@ -1930,17 +2082,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "emergency exit (lối thoát hiểm)",
+        "in an emergency (trong trường hợp khẩn cấp)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"emergency exit (lối thoát hiểm)\"."
     },
     {
       "id": "eminent-adj",
       "word": "eminent",
       "phonetic": {
-        "us": "/ˈem.ɪ.nənt/"
+        "us": "/ˈem.ɪ.nənt/",
+        "uk": "/ˈem.ɪ.nənt/"
       },
       "senses": [
         {
@@ -1965,7 +2122,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "eminent expert (chuyên gia lỗi lạc)",
+        "eminent scholar (học giả danh tiếng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “lỗi lạc; nổi tiếng” gắn với ví dụ công sở.",
@@ -1978,7 +2138,8 @@
       "id": "emission-n",
       "word": "emission",
       "phonetic": {
-        "us": "/ɪ.ˈmɪ.ʃən/"
+        "us": "/ɪ.ˈmɪ.ʃən/",
+        "uk": "/ɪ.ˈmɪ.ʃən/"
       },
       "senses": [
         {
@@ -2002,19 +2163,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "carbon emissions (khí thải carbon)",
+        "emission standards (tiêu chuẩn khí thải)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Cụm hay ra thi: \"carbon emissions (khí thải carbon)\"."
     },
     {
       "id": "emit-v",
       "word": "emit",
       "phonetic": {
-        "us": "/iˈmɪt/"
+        "us": "/iˈmɪt/",
+        "uk": "/iˈmɪt/"
       },
       "senses": [
         {
@@ -2045,7 +2211,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "emit fumes (phát thải khói)",
+        "emit a warning beep (phát tiếng bíp cảnh báo)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát ra; thải ra” gắn với ví dụ công sở.",
@@ -2058,7 +2227,8 @@
       "id": "emphasize-v",
       "word": "emphasize",
       "phonetic": {
-        "us": "/ˈem.fə.saɪz/"
+        "us": "/ˈem.fə.saɪz/",
+        "uk": "/ˈem.fə.saɪz/"
       },
       "senses": [
         {
@@ -2089,7 +2259,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "emphasize safety (nhấn mạnh an toàn)",
+        "emphasize key points (làm nổi bật ý chính)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nhấn mạnh; chú trọng” gắn với ví dụ công sở.",
@@ -2102,7 +2275,8 @@
       "id": "empirical-adj",
       "word": "empirical",
       "phonetic": {
-        "us": "/ɪmˈpɪr.ɪ.kəl/"
+        "us": "/ɪmˈpɪr.ɪ.kəl/",
+        "uk": "/ɪmˈpɪr.ɪ.kəl/"
       },
       "senses": [
         {
@@ -2141,13 +2315,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: empirically (adv). Cụm hay ra thi: \"empirical research\"."
     },
     {
       "id": "employ-v",
       "word": "employ",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ/"
+        "us": "/ɪmˈplɔɪ/",
+        "uk": "/ɪmˈplɔɪ/"
       },
       "senses": [
         {
@@ -2178,7 +2354,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "employ new tactics (áp dụng chiến thuật mới)",
+        "employ technicians (tuyển dụng kỹ thuật viên)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “tuyển dụng; sử dụng” gắn với ví dụ công sở.",
@@ -2245,13 +2424,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Họ từ liên quan: employ (v), employer (n), employment (n). Nhớ theo cặp: đồng nghĩa ≈ worker, staff member; trái nghĩa ≠ employer."
     },
     {
       "id": "employee-turnover-n",
       "word": "employee turnover",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.iː ˈtɜːrnˌoʊ.vər/"
+        "us": "/ɪmˈplɔɪ.iː ˈtɜːrnˌoʊ.vər/",
+        "uk": "/ɪmˈplɔɪ.iː ˈtɜːrnˌəʊ.və/"
       },
       "senses": [
         {
@@ -2285,7 +2466,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"high employee turnover\" hoặc \"reduce employee turnover\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "employer-n",
@@ -2293,7 +2475,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.ɚ/"
+        "us": "/ɪmˈplɔɪ.ɚ/",
+        "uk": "/ɪmˈplɔɪ.ə/"
       },
       "senses": [
         {
@@ -2341,7 +2524,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: employee (n), employment (n). Nhớ theo cặp: đồng nghĩa ≈ company, organization; trái nghĩa ≠ employee."
     },
     {
       "id": "employment-n",
@@ -2349,7 +2533,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.mənt/"
+        "us": "/ɪmˈplɔɪ.mənt/",
+        "uk": "/ɪmˈplɔɪ.mənt/"
       },
       "senses": [
         {
@@ -2397,13 +2582,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: employee (n), employer (n). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "employment-agency-n",
       "word": "employment agency",
       "phonetic": {
-        "us": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
+        "us": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/",
+        "uk": "/ɪmˈplɔɪ.mənt ˌeɪ.dʒ ə n.si/"
       },
       "senses": [
         {
@@ -2438,13 +2625,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"private employment agency\" hoặc \"register with an employment agency\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "empower-v",
       "word": "empower",
       "phonetic": {
-        "us": "/ɪmˈpaʊ.ɚ/"
+        "us": "/ɪmˈpaʊ.ɚ/",
+        "uk": "/ɪmˈpaʊ.ə/"
       },
       "senses": [
         {
@@ -2486,7 +2675,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"empower employees\" hoặc \"empower staff to decide\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "emulate-v",
@@ -2522,13 +2712,18 @@
       },
       "tips": "Mẹo: Nghĩa tích cực: học hỏi mô hình tốt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "emulate best practices (học hỏi quy chuẩn tốt nhất)",
+        "emulate a mentor (noi theo người cố vấn)"
+      ]
     },
     {
       "id": "enable-v",
       "word": "enable",
       "phonetic": {
-        "us": "/ɪˈneɪ.bəl/"
+        "us": "/ɪˈneɪ.bəl/",
+        "uk": "/ɪˈneɪ.bəl/"
       },
       "senses": [
         {
@@ -2559,7 +2754,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "enable remote access (cho phép truy cập từ xa)",
+        "enable faster billing (giúp lập hóa đơn nhanh hơn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cho phép; tạo điều kiện” gắn với ví dụ công sở.",
@@ -2572,7 +2770,8 @@
       "id": "enact-v",
       "word": "enact",
       "phonetic": {
-        "us": "/ɪˈnækt/"
+        "us": "/ɪˈnækt/",
+        "uk": "/ɪˈnækt/"
       },
       "senses": [
         {
@@ -2602,7 +2801,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "enact legislation (ban hành luật)",
+        "enact a policy (thực thi chính sách)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ban hành (luật/quy định)” gắn với ví dụ công sở.",
@@ -2615,7 +2817,8 @@
       "id": "enclose-v",
       "word": "enclose",
       "phonetic": {
-        "us": "/ɪn.ˈkloʊz/"
+        "us": "/ɪn.ˈkloʊz/",
+        "uk": "/ɪn.ˈkləʊz/"
       },
       "senses": [
         {
@@ -2654,7 +2857,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"enclose a copy of the receipt\" hoặc \"enclose the invoice\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "encompass-v",
@@ -2690,27 +2894,32 @@
       },
       "tips": "Mẹo: Đồng nghĩa trang trọng của 'include / cover'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "encompass all departments (bao quát mọi phòng ban)",
+        "encompass a range of (gồm nhiều loại)"
+      ]
     },
     {
       "id": "encounter-nv",
       "word": "encounter",
       "phonetic": {
-        "us": "/ɪnˈkaʊn.tɚ/"
+        "us": "/ɪnˈkaʊn.tɚ/",
+        "uk": "/ɪnˈkaʊn.tə/"
       },
       "senses": [
         {
           "pos": "v",
-          "meaning_vi": "gặp phải; trải qua; cuộc chạm trán",
-          "definition_en": "to experience something, especially something unexpected",
+          "meaning_vi": "gặp phải, trải qua (vấn đề/tình huống)",
+          "definition_en": "to unexpectedly experience or meet someone or a difficulty",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "n",
-          "meaning_vi": "gặp phải; trải qua; cuộc chạm trán",
-          "definition_en": "to experience something, especially something unexpected",
+          "meaning_vi": "cuộc chạm trán, lần gặp gỡ bất ngờ",
+          "definition_en": "a brief or unexpected meeting or experience with someone or something",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -2750,7 +2959,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: encountered (adj)."
     },
     {
       "id": "encourage-v",
@@ -2758,7 +2968,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈkɝː.ɪdʒ/"
+        "us": "/ɪnˈkɝː.ɪdʒ/",
+        "uk": "/ɪnˈkɜː.ɪdʒ/"
       },
       "senses": [
         {
@@ -2801,7 +3012,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ motivate, support; trái nghĩa ≠ discourage. Cụm hay ra thi: \"encourage participation\"."
     },
     {
       "id": "encroach-v",
@@ -2837,7 +3049,11 @@
       },
       "tips": "Mẹo: Luôn đi với ON: 'encroach on'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "encroach on privacy (xâm phạm quyền riêng tư)",
+        "encroach upon deadlines (lấn sang thời hạn)"
+      ]
     },
     {
       "id": "encryption-n",
@@ -2879,7 +3095,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Học kèm từ trái nghĩa (decryption) giúp loại nhanh phương án sai."
     },
     {
       "id": "endeavor-n",
@@ -2908,13 +3125,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hay gặp trong thư chúc mừng/chia tay đồng nghiệp.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "joint endeavor (nỗ lực chung)",
+        "worthwhile endeavor (dự định đáng giá)"
+      ]
     },
     {
       "id": "endorse-v",
       "word": "endorse",
       "phonetic": {
-        "us": "/en.ˈdɔrs/"
+        "us": "/en.ˈdɔrs/",
+        "uk": "/en.ˈdɔːs/"
       },
       "senses": [
         {
@@ -2959,13 +3181,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: endorsement (n). Cụm hay ra thi: \"endorse a proposal\"."
     },
     {
       "id": "endorsement-n",
       "word": "endorsement",
       "phonetic": {
-        "us": "/en.ˈdɔr.smənt/"
+        "us": "/en.ˈdɔr.smənt/",
+        "uk": "/en.ˈdɔː.smənt/"
       },
       "senses": [
         {
@@ -3004,13 +3228,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: endorse (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "endowment-n",
       "word": "endowment",
       "phonetic": {
-        "us": "/ɪnˈdaʊ.mənt/"
+        "us": "/ɪnˈdaʊ.mənt/",
+        "uk": "/ɪnˈdaʊ.mənt/"
       },
       "senses": [
         {
@@ -3046,13 +3272,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"endowment fund\"."
     },
     {
       "id": "enforce-v",
       "word": "enforce",
       "phonetic": {
-        "us": "/en.ˈfɔrs/"
+        "us": "/en.ˈfɔrs/",
+        "uk": "/en.ˈfɔːs/"
       },
       "senses": [
         {
@@ -3099,13 +3327,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: enforcement (n). Cụm hay ra thi: \"enforce a contract\"."
     },
     {
       "id": "enforcement-n",
       "word": "enforcement",
       "phonetic": {
-        "us": "/en.ˈfɔr.smənt/"
+        "us": "/en.ˈfɔr.smənt/",
+        "uk": "/en.ˈfɔː.smənt/"
       },
       "senses": [
         {
@@ -3146,13 +3376,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: enforce (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "engage-v",
       "word": "engage",
       "phonetic": {
-        "us": "/ɪnˈɡeɪdʒ/"
+        "us": "/ɪnˈɡeɪdʒ/",
+        "uk": "/ɪnˈɡeɪdʒ/"
       },
       "senses": [
         {
@@ -3183,7 +3415,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "engage stakeholders (thu hút các bên liên quan)",
+        "engage a consultant (thuê chuyên gia tư vấn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hút; tham gia; thuê” gắn với ví dụ công sở.",
@@ -3219,13 +3454,18 @@
       "tips": "Mẹo: Engender + trust/support.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "engender trust (tạo dựng niềm tin)",
+        "engender debate (gây ra tranh luận)"
+      ]
     },
     {
       "id": "enhance-v",
       "word": "enhance",
       "phonetic": {
-        "us": "/en.ˈhæns/"
+        "us": "/en.ˈhæns/",
+        "uk": "/ɪnˈhɑːns/"
       },
       "senses": [
         {
@@ -3266,7 +3506,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"enhance performance\" hoặc \"enhance security\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "enigma-n",
@@ -3295,7 +3536,11 @@
       "tips": "Mẹo: Remain an enigma.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "remain an enigma (vẫn là ẩn số)",
+        "solve the enigma (giải đáp điều bí ẩn)"
+      ]
     },
     {
       "id": "enlist-v",
@@ -3331,7 +3576,11 @@
       },
       "tips": "Mẹo: 'enlist the help of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "enlist support (huy động sự ủng hộ)",
+        "enlist volunteers (tuyển tình nguyện viên)"
+      ]
     },
     {
       "id": "enqueue-v",
@@ -3367,13 +3616,18 @@
       },
       "tips": "Mẹo: En- + queue (hàng đợi) -> đưa vào hàng chờ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "enqueue a job (xếp lệnh vào hàng đợi)",
+        "enqueue incoming requests (đưa yêu cầu vào hàng chờ)"
+      ]
     },
     {
       "id": "enquiry-n",
       "word": "enquiry",
       "phonetic": {
-        "us": "/ɪn.ˈkwaɪ.ˌri/"
+        "us": "/ɪn.ˈkwaɪ.ˌri/",
+        "uk": "/ɪnˈkwaɪə.ri/"
       },
       "senses": [
         {
@@ -3406,7 +3660,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"customer enquiry\" hoặc \"make an enquiry\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "enroll-n",
@@ -3414,7 +3669,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈroʊl/"
+        "us": "/ɪnˈroʊl/",
+        "uk": "/ɪnˈrəʊl/"
       },
       "senses": [
         {
@@ -3457,13 +3713,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: enrollment (n). Cụm hay ra thi: \"enroll in a training program\"."
     },
     {
       "id": "enrollment-n",
       "word": "enrollment",
       "phonetic": {
-        "us": "/en.ˈroʊl.mənt/"
+        "us": "/en.ˈroʊl.mənt/",
+        "uk": "/en.ˈrəʊl.mənt/"
       },
       "senses": [
         {
@@ -3502,7 +3760,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: enroll (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "ensue-v",
@@ -3538,7 +3797,11 @@
       },
       "tips": "Mẹo: Tính từ 'ensuing' = tiếp theo sau đó.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "delays ensue (sự chậm trễ xảy ra tiếp theo)",
+        "ensuing discussion (cuộc thảo luận diễn ra sau đó)"
+      ]
     },
     {
       "id": "ensure-v",
@@ -3546,7 +3809,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈʃʊr/"
+        "us": "/ɪnˈʃʊr/",
+        "uk": "/ɪnˈʃʊə/"
       },
       "senses": [
         {
@@ -3589,7 +3853,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: ensure (bảo đảm điều gì xảy ra) ≠ assure + tân ngữ người (trấn an ai) ≠ insure (bảo hiểm). Nhớ theo cặp: đồng nghĩa ≈ make sure, guarantee; trái nghĩa ≠ jeopardize."
     },
     {
       "id": "entail-v",
@@ -3618,7 +3883,11 @@
       "tips": "Mẹo: Entail + N/V-ing.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "entail extra costs (kéo theo chi phí phát sinh)",
+        "entail travel (đòi hỏi đi công tác)"
+      ]
     },
     {
       "id": "enterprise-n",
@@ -3646,7 +3915,11 @@
       ],
       "cefr_level": "B2",
       "tips": "Mẹo: Hay gặp trong cụm enterprise solutions (giải pháp doanh nghiệp).",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "small enterprise (doanh nghiệp nhỏ)",
+        "social enterprise (doanh nghiệp xã hội)"
+      ]
     },
     {
       "id": "entice-v",
@@ -3682,13 +3955,18 @@
       },
       "tips": "Mẹo: 'entice customers with + ưu đãi'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "entice buyers (thu hút người mua)",
+        "entice talent (mời chào nhân tài)"
+      ]
     },
     {
       "id": "entitle-v",
       "word": "entitle",
       "phonetic": {
-        "us": "/ɪnˈtaɪ.t̬əl/"
+        "us": "/ɪnˈtaɪ.t̬əl/",
+        "uk": "/ɪnˈtaɪ.təl/"
       },
       "senses": [
         {
@@ -3730,13 +4008,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"entitle members to\" hoặc \"entitle employees to leave\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "entitlement-n",
       "word": "entitlement",
       "phonetic": {
-        "us": "/en.ˈtaɪ.təl.mənt/"
+        "us": "/en.ˈtaɪ.təl.mənt/",
+        "uk": "/en.ˈtaɪ.təl.mənt/"
       },
       "senses": [
         {
@@ -3769,13 +4049,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"annual leave entitlement\"."
     },
     {
       "id": "entity-n",
       "word": "entity",
       "phonetic": {
-        "us": "/ˈen.t̬ə.t̬i/"
+        "us": "/ˈen.t̬ə.t̬i/",
+        "uk": "/ˈen.tə.ti/"
       },
       "senses": [
         {
@@ -3809,7 +4091,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"legal entity\" hoặc \"business entity\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "entrench-v",
@@ -3838,7 +4121,11 @@
       "tips": "Mẹo: Deeply entrenched.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "entrench market share (củng cố vững chắc thị phần)",
+        "entrenched habit (thói quen ăn sâu)"
+      ]
     },
     {
       "id": "enumerate-v",
@@ -3867,7 +4154,11 @@
       "tips": "Mẹo: Enumerate = list one by one.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "enumerate risks (liệt kê các rủi ro)",
+        "enumerate steps (nêu từng bước một)"
+      ]
     },
     {
       "id": "envisage-v",
@@ -3896,7 +4187,11 @@
       "tips": "Mẹo: Đồng nghĩa envision.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "envisage expansion (dự tính mở rộng)",
+        "envisage a delay (hình dung trước sự chậm trễ)"
+      ]
     },
     {
       "id": "ephemeral-a",
@@ -3925,7 +4220,11 @@
       "tips": "Mẹo: Ephemeral = short-lived.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ephemeral trend (xu hướng nhất thời)",
+        "ephemeral gain (lợi ích ngắn ngủi)"
+      ]
     },
     {
       "id": "epitome-n",
@@ -3954,7 +4253,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'the epitome of' = điển hình hoàn hảo của.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "epitome of efficiency (hình mẫu của hiệu quả)",
+        "epitome of hospitality (đỉnh cao hiếu khách)"
+      ]
     },
     {
       "id": "equip-v",
@@ -3982,13 +4285,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Cấu trúc bị động cực quen: be equipped WITH + thiết bị.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "equip the lab (trang bị cho phòng thí nghiệm)",
+        "well-equipped office (văn phòng đầy đủ tiện nghi)"
+      ]
     },
     {
       "id": "equipment-n",
       "word": "equipment",
       "phonetic": {
-        "us": "/ɪˈkwɪp.mənt/"
+        "us": "/ɪˈkwɪp.mənt/",
+        "uk": "/ɪˈkwɪp.mənt/"
       },
       "senses": [
         {
@@ -4026,13 +4334,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý TOEIC: equipment là danh từ không đếm được (không thêm -s, không dùng a/an; dùng a piece of equipment). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "equipment-failure-n",
       "word": "equipment failure",
       "phonetic": {
-        "us": "/ɪˈkwɪp.mənt ˌfeɪl.jɚ/"
+        "us": "/ɪˈkwɪp.mənt ˌfeɪl.jɚ/",
+        "uk": "/ɪˈkwɪp.mənt ˌfeɪl.jə/"
       },
       "senses": [
         {
@@ -4068,13 +4378,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"equipment failure rate\" hoặc \"equipment failure report\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "equitable-adj",
       "word": "equitable",
       "phonetic": {
-        "us": "/ˈek.wə.t̬ə.bəl/"
+        "us": "/ˈek.wə.t̬ə.bəl/",
+        "uk": "/ˈek.wə.tə.bəl/"
       },
       "senses": [
         {
@@ -4110,13 +4422,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"equitable distribution\"."
     },
     {
       "id": "equity-n",
       "word": "equity",
       "phonetic": {
-        "us": "/ˈek.wə.t̬i/"
+        "us": "/ˈek.wə.t̬i/",
+        "uk": "/ˈek.wə.ti/"
       },
       "senses": [
         {
@@ -4152,13 +4466,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"private equity\" hoặc \"shareholder equity\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "equivalent-adj",
       "word": "equivalent",
       "phonetic": {
-        "us": "/ɪ.ˈkwɪ.və.lənt/"
+        "us": "/ɪ.ˈkwɪ.və.lənt/",
+        "uk": "/ɪ.ˈkwɪ.və.lənt/"
       },
       "senses": [
         {
@@ -4191,7 +4507,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"equivalent value\" hoặc \"equivalent qualification\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "equivocal-a",
@@ -4220,7 +4537,11 @@
       "tips": "Mẹo: Equivocal = ambiguous.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "equivocal answer (câu trả lời nước đôi)",
+        "equivocal findings (kết quả chưa rõ ràng)"
+      ]
     },
     {
       "id": "eradicate-v",
@@ -4249,13 +4570,18 @@
       "tips": "Mẹo: Eradicate + errors/waste.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "eradicate defects (xóa sổ lỗi sản phẩm)",
+        "eradicate poverty (xóa đói giảm nghèo)"
+      ]
     },
     {
       "id": "ergonomic-adj",
       "word": "ergonomic",
       "phonetic": {
-        "us": "/ˌɝː.ɡəˈnɑː.mɪk/"
+        "us": "/ˌɝː.ɡəˈnɑː.mɪk/",
+        "uk": "/ˌɜː.ɡəˈnɒ.mɪk/"
       },
       "senses": [
         {
@@ -4290,7 +4616,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ergonomic chair\" hoặc \"ergonomic keyboard\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "erode-v",
@@ -4319,7 +4646,11 @@
       "tips": "Mẹo: Erode + trust/margins.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "erode margins (bào mòn biên lợi nhuận)",
+        "erode consumer trust (làm xói mòn lòng tin)"
+      ]
     },
     {
       "id": "erratic-a",
@@ -4348,7 +4679,11 @@
       "tips": "Mẹo: Erratic supply/behavior.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "erratic supply (nguồn cung thất thường)",
+        "erratic performance (hiệu suất phập phù)"
+      ]
     },
     {
       "id": "erroneous-adj",
@@ -4377,7 +4712,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Error (lỗi) -> erroneous (có lỗi/sai).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "erroneous charge (khoản thu sai)",
+        "erroneous assumption (giả định sai lầm)"
+      ]
     },
     {
       "id": "error-n",
@@ -4385,7 +4724,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈer.ɚ/"
+        "us": "/ˈer.ɚ/",
+        "uk": "/ˈer.ə/"
       },
       "senses": [
         {
@@ -4422,13 +4762,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ mistake, fault; trái nghĩa ≠ accuracy. Cụm hay ra thi: \"system error\"."
     },
     {
       "id": "escalate-v",
       "word": "escalate",
       "phonetic": {
-        "us": "/ˈes.kə.leɪt/"
+        "us": "/ˈes.kə.leɪt/",
+        "uk": "/ˈes.kə.leɪt/"
       },
       "senses": [
         {
@@ -4470,13 +4812,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng intensify / raise. Cụm hay ra thi: \"escalate a complaint\"."
     },
     {
       "id": "escalation-n",
       "word": "escalation",
       "phonetic": {
-        "us": "/ˌe.skə.ˈleɪ.ʃən/"
+        "us": "/ˌe.skə.ˈleɪ.ʃən/",
+        "uk": "/ˌe.skə.ˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -4512,7 +4856,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"escalation process\"."
     },
     {
       "id": "eschew-v",
@@ -4541,13 +4886,18 @@
       "tips": "Mẹo: Eschew = avoid.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "eschew shortcuts (tránh làm tắt)",
+        "eschew jargon (tránh thuật ngữ khó hiểu)"
+      ]
     },
     {
       "id": "escrow-n",
       "word": "escrow",
       "phonetic": {
-        "us": "/ˈes.kroʊ/"
+        "us": "/ˈes.kroʊ/",
+        "uk": "/ˈes.krəʊ/"
       },
       "senses": [
         {
@@ -4582,7 +4932,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"escrow account\" hoặc \"hold funds in escrow\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "espouse-v",
@@ -4618,13 +4969,18 @@
       },
       "tips": "Mẹo: Đồng nghĩa với 'adopt / support'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "espouse sustainability (ủng hộ phát triển bền vững)",
+        "espouse a philosophy (theo đuổi triết lý)"
+      ]
     },
     {
       "id": "establish-v",
       "word": "establish",
       "phonetic": {
-        "us": "/ɪ.ˈstæ.blɪʃ/"
+        "us": "/ɪ.ˈstæ.blɪʃ/",
+        "uk": "/ɪ.ˈstæ.blɪʃ/"
       },
       "senses": [
         {
@@ -4665,13 +5021,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"establish a company\" hoặc \"establish contact\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "estimate-nv",
       "word": "estimate",
       "phonetic": {
-        "us": "/ˈes.tə.mət/"
+        "us": "/ˈes.tə.mət/",
+        "uk": "/ˈes.tə.mət/"
       },
       "senses": [
         {
@@ -4731,7 +5089,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (n / v): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng approximation / assessment."
     },
     {
       "id": "estranged-a",
@@ -4760,7 +5119,11 @@
       "tips": "Mẹo: Estranged partner.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "estranged partner (đối tác đã rạn nứt)",
+        "estranged client (khách hàng xa cách)"
+      ]
     },
     {
       "id": "euphemism-n",
@@ -4789,13 +5152,18 @@
       "tips": "Mẹo: Euphemism for...",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "polite euphemism (cách nói giảm lịch sự)",
+        "use a euphemism (dùng uyển ngữ)"
+      ]
     },
     {
       "id": "evacuate-v",
       "word": "evacuate",
       "phonetic": {
-        "us": "/ɪˈvæk.ju.eɪt/"
+        "us": "/ɪˈvæk.ju.eɪt/",
+        "uk": "/ɪˈvæk.ju.eɪt/"
       },
       "senses": [
         {
@@ -4837,7 +5205,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"evacuate the building\" hoặc \"evacuate passengers safely\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "evacuation-n",
@@ -4878,7 +5247,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"evacuation drill\"."
     },
     {
       "id": "evade-v",
@@ -4914,7 +5284,11 @@
       },
       "tips": "Mẹo: Danh từ 'tax evasion' = trốn thuế.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "evade taxes (trốn thuế)",
+        "evade responsibility (né tránh trách nhiệm)"
+      ]
     },
     {
       "id": "evaluate-v",
@@ -4922,7 +5296,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈvæl.ju.eɪt/"
+        "us": "/ɪˈvæl.ju.eɪt/",
+        "uk": "/ɪˈvæl.ju.eɪt/"
       },
       "senses": [
         {
@@ -4965,7 +5340,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ assess, appraise; trái nghĩa ≠ ignore. Cụm hay ra thi: \"evaluate performance\"."
     },
     {
       "id": "evasive-a",
@@ -4994,7 +5370,11 @@
       "tips": "Mẹo: Evasive reply.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "evasive reply (câu trả lời lảng tránh)",
+        "evasive tactics (chiến thuật né tránh)"
+      ]
     },
     {
       "id": "event-n",
@@ -5036,7 +5416,8 @@
         "corporate event"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng occasion / activity. Cụm hay ra thi: \"annual event\"."
     },
     {
       "id": "event-coordinator-n",
@@ -5044,7 +5425,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈvent koʊˈɔːr.dən.eɪ.t̬ɚ/"
+        "us": "/ɪˈvent koʊˈɔːr.dən.eɪ.t̬ɚ/",
+        "uk": "/ɪˈvent kəʊˈɔː.dən.eɪ.tə/"
       },
       "senses": [
         {
@@ -5075,13 +5457,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"event coordinator\" hoặc \"assistant event coordinator\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "evidence-n",
       "word": "evidence",
       "phonetic": {
-        "us": "/ˈe.və.dəns/"
+        "us": "/ˈe.və.dəns/",
+        "uk": "/ˈe.və.dəns/"
       },
       "senses": [
         {
@@ -5116,7 +5500,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"provide evidence\" hoặc \"strong evidence\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "evoke-v",
@@ -5145,7 +5530,11 @@
       "tips": "Mẹo: Evoke + emotion/memory.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "evoke nostalgia (gợi nỗi hoài niệm)",
+        "evoke strong reaction (gây phản ứng mạnh)"
+      ]
     },
     {
       "id": "exacerbate-v",
@@ -5174,7 +5563,11 @@
       "tips": "Mẹo: Exacerbate + crisis/shortage.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "exacerbate delays (làm trầm trọng thêm trễ hạn)",
+        "exacerbate shortages (khoét sâu thiếu hụt)"
+      ]
     },
     {
       "id": "exalt-v",
@@ -5203,7 +5596,11 @@
       "tips": "Mẹo: Exalt = praise highly.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "exalt excellence (tôn vinh sự xuất sắc)",
+        "exalted status (địa vị cao quý)"
+      ]
     },
     {
       "id": "exasperate-v",
@@ -5232,7 +5629,11 @@
       "tips": "Mẹo: Exasperated = frustrated.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "exasperate callers (khiến người gọi bực bội)",
+        "exasperated staff (nhân viên mệt mỏi, cáu gắt)"
+      ]
     },
     {
       "id": "excavate-v",
@@ -5261,13 +5662,18 @@
       "tips": "Mẹo: Excavate + site/trench.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "excavate the site (đào xới mặt bằng)",
+        "excavate a trench (đào rãnh kỹ thuật)"
+      ]
     },
     {
       "id": "exceed-v",
       "word": "exceed",
       "phonetic": {
-        "us": "/ɪk.ˈsid/"
+        "us": "/ɪk.ˈsid/",
+        "uk": "/ɪk.ˈsid/"
       },
       "senses": [
         {
@@ -5308,7 +5714,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"exceed expectations\" hoặc \"exceed the limit\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "excerpt-n",
@@ -5337,13 +5744,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Ex- (ra) + cerpt -> trích lấy một đoạn từ văn bản dài.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "brief excerpt (đoạn trích ngắn)",
+        "excerpt from the report (phần trích từ báo cáo)"
+      ]
     },
     {
       "id": "excess-baggage-n",
       "word": "excess baggage",
       "phonetic": {
-        "us": "/ɪkˌses ˈbæɡ.ɪdʒ/"
+        "us": "/ɪkˌses ˈbæɡ.ɪdʒ/",
+        "uk": "/ɪkˌses ˈbæɡ.ɪdʒ/"
       },
       "senses": [
         {
@@ -5378,7 +5790,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"excess baggage fee\" hoặc \"excess baggage charges\"."
     },
     {
       "id": "exchange-v",
@@ -5386,14 +5799,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪksˈtʃeɪndʒ/"
+        "us": "/ɪksˈtʃeɪndʒ/",
+        "uk": "/ɪksˈtʃeɪndʒ/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "trao đổi; đổi hàng",
-          "definition_en": "the act of giving something and receiving something else",
+          "meaning_vi": "trao đổi; đổi trả hàng hóa",
+          "definition_en": "to give one thing and receive another of the same kind or value",
           "synonyms": [
             "swap",
             "trade"
@@ -5405,8 +5819,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "trao đổi; đổi hàng",
-          "definition_en": "the act of giving something and receiving something else",
+          "meaning_vi": "sự trao đổi, giao dịch; việc đổi hàng",
+          "definition_en": "the act of swapping goods, currency, or information between parties",
           "synonyms": [
             "swap",
             "trade"
@@ -5442,13 +5856,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ swap, trade; trái nghĩa ≠ retain."
     },
     {
       "id": "exclusively-adv",
       "word": "exclusively",
       "phonetic": {
-        "us": "/ɪksˈkluː.sɪv.li/"
+        "us": "/ɪksˈkluː.sɪv.li/",
+        "uk": "/ɪkˈskluː.sɪv.li/"
       },
       "senses": [
         {
@@ -5484,13 +5900,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"available exclusively to\"."
     },
     {
       "id": "excursion-n",
       "word": "excursion",
       "phonetic": {
-        "us": "/ɪk.ˈskɝ.ʒən/"
+        "us": "/ɪk.ˈskɝ.ʒən/",
+        "uk": "/ɪk.ˈskɜː.ʒən/"
       },
       "senses": [
         {
@@ -5524,27 +5942,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Cụm hay ra thi: \"guided excursion\"."
     },
     {
       "id": "executive-n",
       "word": "executive",
       "phonetic": {
-        "us": "/ɪɡ.ˈzek.jə.tɪv/"
+        "us": "/ɪɡ.ˈzek.jə.tɪv/",
+        "uk": "/ɪɡ.ˈzek.jə.tɪv/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "lãnh đạo; thuộc ban điều hành",
-          "definition_en": "a senior manager; relating to management",
+          "meaning_vi": "lãnh đạo, giám đốc điều hành cấp cao",
+          "definition_en": "a senior manager responsible for major decisions in an organization",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "adj",
-          "meaning_vi": "lãnh đạo; thuộc ban điều hành",
-          "definition_en": "a senior manager; relating to management",
+          "meaning_vi": "thuộc ban điều hành, có quyền ra quyết định",
+          "definition_en": "relating to the management, leadership, or decision-making branch of a company",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -5571,7 +5991,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống."
     },
     {
       "id": "exemplary-a",
@@ -5600,27 +6021,32 @@
       "tips": "Mẹo: Exemplary performance/conduct.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "exemplary service (dịch vụ kiểu mẫu)",
+        "exemplary conduct (hành vi gương mẫu)"
+      ]
     },
     {
       "id": "exempt-adj",
       "word": "exempt",
       "phonetic": {
-        "us": "/ɪɡ.ˈzempt/"
+        "us": "/ɪɡ.ˈzempt/",
+        "uk": "/ɪɡ.ˈzempt/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "được miễn; miễn trừ",
-          "definition_en": "not required to do something or pay a particular charge because of a rule or special condition",
+          "meaning_vi": "được miễn (thuế/phí/nghĩa vụ)",
+          "definition_en": "officially excused from paying a charge or obeying a specific requirement",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "được miễn; miễn trừ",
-          "definition_en": "not required to do something or pay a particular charge because of a rule or special condition",
+          "meaning_vi": "miễn trừ (cho ai khỏi nghĩa vụ)",
+          "definition_en": "to officially free a person or organization from a duty, tax, or rule",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -5653,13 +6079,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: from (được miễn khỏi). Dùng được ở nhiều từ loại (adj / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "exemption-n",
       "word": "exemption",
       "phonetic": {
-        "us": "/ɪɡˈzemp.ʃən/"
+        "us": "/ɪɡˈzemp.ʃən/",
+        "uk": "/ɪɡˈzemp.ʃən/"
       },
       "senses": [
         {
@@ -5692,7 +6120,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"tax exemption\"."
     },
     {
       "id": "exhaustive-a",
@@ -5721,13 +6150,18 @@
       "tips": "Mẹo: Phân biệt exhaustive (toàn diện) vs exhausted (kiệt sức).",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "exhaustive review (rà soát toàn diện)",
+        "exhaustive list (danh sách đầy đủ)"
+      ]
     },
     {
       "id": "exhibit-v",
       "word": "exhibit",
       "phonetic": {
-        "us": "/ɪɡˈzɪb.ɪt/"
+        "us": "/ɪɡˈzɪb.ɪt/",
+        "uk": "/ɪɡˈzɪb.ɪt/"
       },
       "senses": [
         {
@@ -5769,7 +6203,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"exhibit at a trade fair\" hoặc \"exhibit new products\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "exhibition-n",
@@ -5777,7 +6212,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌek.səˈbɪʃ.ən/"
+        "us": "/ˌek.səˈbɪʃ.ən/",
+        "uk": "/ˌek.səˈbɪʃ.ən/"
       },
       "senses": [
         {
@@ -5801,11 +6237,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "trade exhibition (triển lãm thương mại)",
+        "host an exhibition (tổ chức triển lãm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"trade exhibition (triển lãm thương mại)\"."
     },
     {
       "id": "exhibitor-n",
@@ -5813,7 +6253,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪɡˈzɪb.ɪ.t̬ɚ/"
+        "us": "/ɪɡˈzɪb.ɪ.t̬ɚ/",
+        "uk": "/ɪɡˈzɪb.ɪ.tə/"
       },
       "senses": [
         {
@@ -5837,17 +6278,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "registered exhibitor (đơn vị trưng bày đã đăng ký)",
+        "exhibitor booth (gian hàng triển lãm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"registered exhibitor (đơn vị trưng bày đã đăng ký)\" hoặc \"exhibitor booth (gian hàng triển lãm)\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "exit-interview-n",
       "word": "exit interview",
       "phonetic": {
-        "us": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/"
+        "us": "/ˈeɡ.zɪt ˌɪn.t̬ɚ.vjuː/",
+        "uk": "/ˈeɡ.zɪt ˌɪn.tə.vjuː/"
       },
       "senses": [
         {
@@ -5882,7 +6328,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"conduct an exit interview\" hoặc \"exit interview feedback\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "exorbitant-adj",
@@ -5911,7 +6358,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Dùng cho giá cả/phí ('exorbitant prices/fees').",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "exorbitant fees (mức phí cắt cổ)",
+        "exorbitant rent (tiền thuê quá đắt đỏ)"
+      ]
     },
     {
       "id": "expand-v",
@@ -5939,13 +6390,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Danh từ là expansion (sự mở rộng), không nhầm với expense (chi phí)!",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "expand operations (mở rộng hoạt động)",
+        "expand into Asia (mở rộng sang châu Á)"
+      ]
     },
     {
       "id": "expedite-v",
       "word": "expedite",
       "phonetic": {
-        "us": "/ˈekspɪˌdaɪt/"
+        "us": "/ˈekspɪˌdaɪt/",
+        "uk": "/ˈekspɪˌdaɪt/"
       },
       "senses": [
         {
@@ -5986,7 +6442,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"expedite a shipment\" hoặc \"expedite the process\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "expenditure-n",
@@ -5994,7 +6451,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪkˈspen.dɪ.tʃɚ/"
+        "us": "/ɪkˈspen.dɪ.tʃɚ/",
+        "uk": "/ɪkˈspen.dɪ.tʃə/"
       },
       "senses": [
         {
@@ -6031,13 +6489,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ spending, outlay; trái nghĩa ≠ income. Cụm hay ra thi: \"capital expenditure\"."
     },
     {
       "id": "expense-n",
       "word": "expense",
       "phonetic": {
-        "us": "/ɪkˈspens/"
+        "us": "/ɪkˈspens/",
+        "uk": "/ɪkˈspens/"
       },
       "senses": [
         {
@@ -6082,13 +6542,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: expensive (adj). Nhớ theo cặp: đồng nghĩa ≈ cost, expenditure; trái nghĩa ≠ income."
     },
     {
       "id": "expense-account-n",
       "word": "expense account",
       "phonetic": {
-        "us": "/ɪkˈspens əˌkaʊnt/"
+        "us": "/ɪkˈspens əˌkaʊnt/",
+        "uk": "/ɪkˈspens əˌkaʊnt/"
       },
       "senses": [
         {
@@ -6123,13 +6585,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"company expense account\" hoặc \"expense account policy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "expense-voucher-n",
       "word": "expense voucher",
       "phonetic": {
-        "us": "/ɪkˈspens ˈvaʊ.tʃər/"
+        "us": "/ɪkˈspens ˈvaʊ.tʃər/",
+        "uk": "/ɪkˈspens ˈvaʊ.tʃə/"
       },
       "senses": [
         {
@@ -6164,7 +6628,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"submit an expense voucher\" hoặc \"travel expense voucher\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "expensive-adj",
@@ -6172,7 +6637,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ɪk.ˈspen.sɪv/"
+        "us": "/ɪk.ˈspen.sɪv/",
+        "uk": "/ɪk.ˈspen.sɪv/"
       },
       "senses": [
         {
@@ -6211,7 +6677,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: expense (n). Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống."
     },
     {
       "id": "experience-v",
@@ -6219,7 +6686,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪkˈspɪr.i.əns/"
+        "us": "/ɪkˈspɪr.i.əns/",
+        "uk": "/ɪkˈspɪr.i.əns/"
       },
       "senses": [
         {
@@ -6285,7 +6753,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Hậu tố -ence thường đi với tính từ gốc đuôi -ent."
     },
     {
       "id": "expertise-n",
@@ -6293,7 +6762,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌek.spɚˈtiːz/"
+        "us": "/ˌek.spɚˈtiːz/",
+        "uk": "/ˌek.spəˈtiːz/"
       },
       "senses": [
         {
@@ -6317,17 +6787,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "technical expertise (chuyên môn kỹ thuật)",
+        "draw on expertise (tận dụng kinh nghiệm chuyên sâu)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"technical expertise (chuyên môn kỹ thuật)\" hoặc \"draw on expertise (tận dụng kinh nghiệm chuyên sâu)\"."
     },
     {
       "id": "expiration-n",
       "word": "expiration",
       "phonetic": {
-        "us": "/ˌek.spɚ.ˈeɪ.ʃən/"
+        "us": "/ˌek.spɚ.ˈeɪ.ʃən/",
+        "uk": "/ˌek.spə.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -6360,7 +6835,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"expiration date\"."
     },
     {
       "id": "expire-v",
@@ -6388,13 +6864,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Danh từ expiration date (ngày hết hạn) rất hay gặp trên thẻ, phiếu giảm giá.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "contract expires (hợp đồng hết hạn)",
+        "warranty expires (bảo hành hết hiệu lực)"
+      ]
     },
     {
       "id": "export-license-n",
       "word": "export license",
       "phonetic": {
-        "us": "/ˈek.spɔːrt ˈlaɪ.səns/"
+        "us": "/ˈek.spɔːrt ˈlaɪ.səns/",
+        "uk": "/ˈek.spɔːt ˈlaɪ.səns/"
       },
       "senses": [
         {
@@ -6429,13 +6910,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"apply for an export license\" hoặc \"export license requirement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "exporter-n",
       "word": "exporter",
       "phonetic": {
-        "us": "/ɪkˈspɔrtɚ/"
+        "us": "/ɪkˈspɔrtɚ/",
+        "uk": "/ɪkˈspɔːtə/"
       },
       "senses": [
         {
@@ -6470,13 +6953,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"licensed exporter\" hoặc \"major exporter\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "exposure-n",
       "word": "exposure",
       "phonetic": {
-        "us": "/ɪkˈspoʊ.ʒɚ/"
+        "us": "/ɪkˈspoʊ.ʒɚ/",
+        "uk": "/ɪkˈspəʊ.ʒə/"
       },
       "senses": [
         {
@@ -6511,7 +6996,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng susceptibility. Cụm hay ra thi: \"financial exposure\"."
     },
     {
       "id": "extend-v",
@@ -6519,7 +7005,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪkˈstend/"
+        "us": "/ɪkˈstend/",
+        "uk": "/ɪkˈstend/"
       },
       "senses": [
         {
@@ -6568,13 +7055,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: extension (n). Nhớ theo cặp: đồng nghĩa ≈ lengthen, expand; trái nghĩa ≠ shorten."
     },
     {
       "id": "extension-n",
       "word": "extension",
       "phonetic": {
-        "us": "/ɪk.ˈsten.ʃən/"
+        "us": "/ɪk.ˈsten.ʃən/",
+        "uk": "/ɪk.ˈsten.ʃən/"
       },
       "senses": [
         {
@@ -6604,13 +7093,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deadline extension (gia hạn chót)",
+        "phone extension (số máy lẻ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: extend (v). Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này."
     },
     {
       "id": "extol-v",
@@ -6646,7 +7139,11 @@
       },
       "tips": "Mẹo: 'extol the virtues/benefits of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "extol the benefits (ca ngợi lợi ích)",
+        "extol virtues (tán dương ưu điểm)"
+      ]
     },
     {
       "id": "extrapolate-v",
@@ -6675,13 +7172,18 @@
       "tips": "Mẹo: Extrapolate from + data.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "extrapolate trends (suy rộng xu hướng)",
+        "extrapolate from data (ngoại suy từ số liệu)"
+      ]
     },
     {
       "id": "eyewash-n",
       "word": "eyewash",
       "phonetic": {
-        "us": "/ˈaɪ.wɑːʃ/"
+        "us": "/ˈaɪ.wɑːʃ/",
+        "uk": "/ˈaɪ.wɒʃ/"
       },
       "senses": [
         {
@@ -6716,7 +7218,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"emergency eyewash station\" hoặc \"eyewash unit\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     }
   ],
   "total": 168

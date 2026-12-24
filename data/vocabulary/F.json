@@ -6,7 +6,8 @@
       "id": "fabricate-v",
       "word": "fabricate",
       "phonetic": {
-        "us": "/ˈfæb.rɪ.keɪt/"
+        "us": "/ˈfæb.rɪ.keɪt/",
+        "uk": "/ˈfæb.rɪ.keɪt/"
       },
       "senses": [
         {
@@ -48,13 +49,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fabricate steel frames\" hoặc \"custom fabricate\"."
     },
     {
       "id": "facilitate-v",
       "word": "facilitate",
       "phonetic": {
-        "us": "/fə.ˈsɪ.lə.ˌteɪt/"
+        "us": "/fə.ˈsɪ.lə.ˌteɪt/",
+        "uk": "/fə.ˈsɪ.lə.ˌteɪt/"
       },
       "senses": [
         {
@@ -99,13 +102,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: facilitator (n). Cụm hay ra thi: \"facilitate communication\"."
     },
     {
       "id": "facilitator-n",
       "word": "facilitator",
       "phonetic": {
-        "us": "/fə.ˈsɪ.lə.ˌteɪ.tɚ/"
+        "us": "/fə.ˈsɪ.lə.ˌteɪ.tɚ/",
+        "uk": "/fə.ˈsɪ.lə.ˌteɪ.tə/"
       },
       "senses": [
         {
@@ -144,13 +149,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: facilitate (v). Cụm hay ra thi: \"workshop facilitator\"."
     },
     {
       "id": "facility-n",
       "word": "facility",
       "phonetic": {
-        "us": "/fəˈsɪl.ə.t̬i/"
+        "us": "/fəˈsɪl.ə.t̬i/",
+        "uk": "/fəˈsɪl.ə.ti/"
       },
       "senses": [
         {
@@ -188,13 +195,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng amenity / installation."
     },
     {
       "id": "factor-n",
       "word": "factor",
       "phonetic": {
-        "us": "/ˈfæk.tər/"
+        "us": "/ˈfæk.tər/",
+        "uk": "/ˈfæk.tə/"
       },
       "senses": [
         {
@@ -219,7 +228,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deciding factor (yếu tố quyết định)",
+        "risk factor (yếu tố rủi ro)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “yếu tố; nhân tố” gắn với ví dụ công sở.",
@@ -234,7 +246,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfæk.tɚ.i/"
+        "us": "/ˈfæk.tɚ.i/",
+        "uk": "/ˈfæk.tə.ri/"
       },
       "senses": [
         {
@@ -269,13 +282,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng plant / manufacturing site. Cụm hay ra thi: \"factory worker\"."
     },
     {
       "id": "faculty-n",
       "word": "faculty",
       "phonetic": {
-        "us": "/ˈfæk.əl.ti/"
+        "us": "/ˈfæk.əl.ti/",
+        "uk": "/ˈfæk.əl.ti/"
       },
       "senses": [
         {
@@ -299,7 +314,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "faculty member (thành viên ban giảng huấn)",
+        "university faculty (đội ngũ giảng viên)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khoa; đội ngũ giảng viên; năng lực” gắn với ví dụ công sở.",
@@ -314,7 +332,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfeɪl.jɚ/"
+        "us": "/ˈfeɪl.jɚ/",
+        "uk": "/ˈfeɪl.jə/"
       },
       "senses": [
         {
@@ -351,13 +370,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ breakdown, defeat; trái nghĩa ≠ success. Cụm hay ra thi: \"system failure\"."
     },
     {
       "id": "falter-v",
       "word": "falter",
       "phonetic": {
-        "us": "/ˈfɔːl.tər/"
+        "us": "/ˈfɔːl.tər/",
+        "uk": "/ˈfɔːl.tə/"
       },
       "senses": [
         {
@@ -388,7 +409,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "demand falters (nhu cầu chững lại)",
+        "falter mid-project (khựng lại giữa dự án)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chững lại; suy yếu” gắn với ví dụ công sở.",
@@ -401,7 +425,8 @@
       "id": "familiar-adj",
       "word": "familiar",
       "phonetic": {
-        "us": "/fəˈmɪl.i.ər/"
+        "us": "/fəˈmɪl.i.ər/",
+        "uk": "/fəˈmɪl.i.ə/"
       },
       "senses": [
         {
@@ -426,7 +451,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "familiar with software (quen dùng phần mềm)",
+        "familiar face (gương mặt quen thuộc)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “quen thuộc; thông thạo” gắn với ví dụ công sở.",
@@ -439,7 +467,8 @@
       "id": "fare-n",
       "word": "fare",
       "phonetic": {
-        "us": "/fer/"
+        "us": "/fer/",
+        "uk": "/feə/"
       },
       "senses": [
         {
@@ -472,7 +501,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bus fare\" hoặc \"one-way fare\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "fatigue-n",
@@ -480,7 +510,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/fəˈtiːɡ/"
+        "us": "/fəˈtiːɡ/",
+        "uk": "/fəˈtiːɡ/"
       },
       "senses": [
         {
@@ -504,17 +535,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "driver fatigue (sự mệt mỏi của tài xế)",
+        "combat fatigue (chống kiệt sức)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"driver fatigue (sự mệt mỏi của tài xế)\" hoặc \"combat fatigue (chống kiệt sức)\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "faulty-adj",
       "word": "faulty",
       "phonetic": {
-        "us": "/ˈfɔl.ti/"
+        "us": "/ˈfɔl.ti/",
+        "uk": "/ˈfɔl.ti/"
       },
       "senses": [
         {
@@ -550,13 +586,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"faulty equipment\" hoặc \"faulty product\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "favorable-adj",
       "word": "favorable",
       "phonetic": {
-        "us": "/ˈfeɪ.vər.ə.bəl/"
+        "us": "/ˈfeɪ.vər.ə.bəl/",
+        "uk": "/ˈfeɪ.vər.ə.bəl/"
       },
       "senses": [
         {
@@ -581,7 +619,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "favorable terms (điều khoản có lợi)",
+        "favorable review (đánh giá tích cực)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “thuận lợi; có lợi” gắn với ví dụ công sở.",
@@ -594,7 +635,8 @@
       "id": "feasibility-n",
       "word": "feasibility",
       "phonetic": {
-        "us": "/ˌfi.zə.ˈbɪ.lə.ti/"
+        "us": "/ˌfi.zə.ˈbɪ.lə.ti/",
+        "uk": "/ˌfi.zə.ˈbɪ.lə.ti/"
       },
       "senses": [
         {
@@ -627,13 +669,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"feasibility study\"."
     },
     {
       "id": "feasible-adj",
       "word": "feasible",
       "phonetic": {
-        "us": "/ˈfi.zə.bəl/"
+        "us": "/ˈfi.zə.bəl/",
+        "uk": "/ˈfi.zə.bəl/"
       },
       "senses": [
         {
@@ -657,13 +701,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "economically feasible (khả thi về kinh tế)",
+        "feasible option (phương án thực tế)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"economically feasible (khả thi về kinh tế)\" hoặc \"feasible option (phương án thực tế)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "feature-n",
@@ -671,7 +719,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfiː.tʃɚ/"
+        "us": "/ˈfiː.tʃɚ/",
+        "uk": "/ˈfiː.tʃə/"
       },
       "senses": [
         {
@@ -706,13 +755,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng function / characteristic. Cụm hay ra thi: \"key feature\"."
     },
     {
       "id": "federal-adj",
       "word": "federal",
       "phonetic": {
-        "us": "/ˈfed.ər.əl/"
+        "us": "/ˈfed.ər.əl/",
+        "uk": "/ˈfed.ər.əl/"
       },
       "senses": [
         {
@@ -737,7 +788,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "federal regulation (quy định liên bang)",
+        "federal tax (thuế liên bang)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “liên bang” gắn với ví dụ công sở.",
@@ -750,7 +804,8 @@
       "id": "fee-n",
       "word": "fee",
       "phonetic": {
-        "us": "/fiː/"
+        "us": "/fiː/",
+        "uk": "/fiː/"
       },
       "senses": [
         {
@@ -775,7 +830,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "late fee (phí trả trễ)",
+        "registration fee (lệ phí đăng ký)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phí; lệ phí” gắn với ví dụ công sở.",
@@ -790,7 +848,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfiːd.bæk/"
+        "us": "/ˈfiːd.bæk/",
+        "uk": "/ˈfiːd.bæk/"
       },
       "senses": [
         {
@@ -825,7 +884,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý TOEIC: feedback không đếm được (không nói 'a feedback' mà dùng 'some feedback' / 'constructive feedback'). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng response / comments."
     },
     {
       "id": "feign-v",
@@ -861,13 +921,18 @@
       },
       "tips": "Mẹo: Đồng nghĩa với 'pretend'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "feign interest (giả vờ quan tâm)",
+        "feign surprise (tỏ vẻ ngạc nhiên giả tạo)"
+      ]
     },
     {
       "id": "ferry-n",
       "word": "ferry",
       "phonetic": {
-        "us": "/ˈfe.ri/"
+        "us": "/ˈfe.ri/",
+        "uk": "/ˈfe.ri/"
       },
       "senses": [
         {
@@ -902,13 +967,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ferry service\" hoặc \"ferry terminal\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "fetch-v",
       "word": "fetch",
       "phonetic": {
-        "us": "/fetʃ/"
+        "us": "/fetʃ/",
+        "uk": "/fetʃ/"
       },
       "senses": [
         {
@@ -939,7 +1006,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fetch a high price (bán được giá cao)",
+        "fetch supplies (đi lấy vật tư)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “lấy về; bán được giá” gắn với ví dụ công sở.",
@@ -952,7 +1022,8 @@
       "id": "fiasco-n",
       "word": "fiasco",
       "phonetic": {
-        "us": "/fiˈæs.koʊ/"
+        "us": "/fiˈæs.koʊ/",
+        "uk": "/fiˈæs.kəʊ/"
       },
       "senses": [
         {
@@ -977,7 +1048,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "launch fiasco (màn ra mắt thảm bại)",
+        "billing fiasco (sự cố tính tiền hỗn loạn)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thất bại thảm hại” gắn với ví dụ công sở.",
@@ -1013,7 +1087,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Viết tắt quen thuộc là 'Hi-Fi' (High Fidelity).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "high fidelity (độ trung thực cao)",
+        "fidelity to guidelines (sự tuân thủ chặt chẽ hướng dẫn)"
+      ]
     },
     {
       "id": "fiduciary-adj",
@@ -1042,13 +1120,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Từ chuyên ngành tài chính-ngân hàng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "fiduciary duty (nghĩa vụ ủy thác)",
+        "fiduciary advisor (cố vấn tài chính chịu trách nhiệm ủy thác)"
+      ]
     },
     {
       "id": "figure-n",
       "word": "figure",
       "phonetic": {
-        "us": "/ˈfɪɡ.jər/"
+        "us": "/ˈfɪɡ.jər/",
+        "uk": "/ˈfɪɡ.jə/"
       },
       "senses": [
         {
@@ -1073,7 +1156,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sales figures (số liệu doanh số)",
+        "ballpark figure (con số ước chừng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “số liệu; nhân vật” gắn với ví dụ công sở.",
@@ -1086,7 +1172,8 @@
       "id": "file-v",
       "word": "file",
       "phonetic": {
-        "us": "/faɪl/"
+        "us": "/faɪl/",
+        "uk": "/faɪl/"
       },
       "senses": [
         {
@@ -1117,7 +1204,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "file a complaint (gửi khiếu nại)",
+        "file taxes (nộp hồ sơ khai thuế)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “nộp (hồ sơ); lưu trữ” gắn với ví dụ công sở.",
@@ -1130,7 +1220,8 @@
       "id": "filter-v",
       "word": "filter",
       "phonetic": {
-        "us": "/ˈfɪl.tər/"
+        "us": "/ˈfɪl.tər/",
+        "uk": "/ˈfɪl.tə/"
       },
       "senses": [
         {
@@ -1161,7 +1252,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "filter search results (lọc kết quả tìm kiếm)",
+        "air filter (bộ lọc không khí)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “lọc; sàng lọc” gắn với ví dụ công sở.",
@@ -1174,7 +1268,8 @@
       "id": "final-adj",
       "word": "final",
       "phonetic": {
-        "us": "/ˈfaɪ.nəl/"
+        "us": "/ˈfaɪ.nəl/",
+        "uk": "/ˈfaɪ.nəl/"
       },
       "senses": [
         {
@@ -1199,7 +1294,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "final approval (phê duyệt cuối cùng)",
+        "final notice (thông báo cuối cùng)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “cuối cùng; chung cuộc” gắn với ví dụ công sở.",
@@ -1212,7 +1310,8 @@
       "id": "finalize-v",
       "word": "finalize",
       "phonetic": {
-        "us": "/ˈfaɪ.nəl.aɪz/"
+        "us": "/ˈfaɪ.nəl.aɪz/",
+        "uk": "/ˈfaɪ.nəl.aɪz/"
       },
       "senses": [
         {
@@ -1254,7 +1353,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"finalize the schedule\"."
     },
     {
       "id": "finance-v",
@@ -1262,14 +1362,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfaɪ.næns/"
+        "us": "/ˈfaɪ.næns/",
+        "uk": "/ˈfaɪ.næns/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "tài chính; tài trợ",
-          "definition_en": "the management of money or to provide money",
+          "meaning_vi": "tài trợ, cấp vốn cho (dự án/hoạt động)",
+          "definition_en": "to provide the money needed to pay for a project, purchase, or operation",
           "synonyms": [
             "funding",
             "money management"
@@ -1279,8 +1380,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "tài chính; tài trợ",
-          "definition_en": "the management of money or to provide money",
+          "meaning_vi": "tài chính; ngành quản lý tiền tệ",
+          "definition_en": "the management of money, investments, and funds for a business or individual",
           "synonyms": [
             "funding",
             "money management"
@@ -1320,13 +1421,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Họ từ liên quan: financing (n)."
     },
     {
       "id": "financial-adj",
       "word": "financial",
       "phonetic": {
-        "us": "/faɪˈnæn.ʃəl/"
+        "us": "/faɪˈnæn.ʃəl/",
+        "uk": "/faɪˈnæn.ʃəl/"
       },
       "senses": [
         {
@@ -1361,13 +1464,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"financial report\" hoặc \"financial performance\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "financially-adv",
       "word": "financially",
       "phonetic": {
-        "us": "/faɪˈnæn.ʃə.li/"
+        "us": "/faɪˈnæn.ʃə.li/",
+        "uk": "/faɪˈnæn.ʃə.li/"
       },
       "senses": [
         {
@@ -1402,13 +1507,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"financially viable\"."
     },
     {
       "id": "financier-n",
       "word": "financier",
       "phonetic": {
-        "us": "/fɪˈnæn.si.ɚ/"
+        "us": "/fɪˈnæn.si.ɚ/",
+        "uk": "/fɪˈnæn.si.ə/"
       },
       "senses": [
         {
@@ -1443,13 +1550,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"private financier\" hoặc \"project financier\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "financing-n",
       "word": "financing",
       "phonetic": {
-        "us": "/ˈfaɪ.næn.sɪŋ/"
+        "us": "/ˈfaɪ.næn.sɪŋ/",
+        "uk": "/ˈfaɪ.næn.sɪŋ/"
       },
       "senses": [
         {
@@ -1490,13 +1599,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: finance (n/v). Cụm hay ra thi: \"project financing\"."
     },
     {
       "id": "fine-n",
       "word": "fine",
       "phonetic": {
-        "us": "/faɪn/"
+        "us": "/faɪn/",
+        "uk": "/faɪn/"
       },
       "senses": [
         {
@@ -1521,7 +1632,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hefty fine (mức phạt nặng)",
+        "impose a fine (áp dụng tiền phạt)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “tiền phạt” gắn với ví dụ công sở.",
@@ -1534,7 +1648,8 @@
       "id": "fire-drill-n",
       "word": "fire drill",
       "phonetic": {
-        "us": "/ˈfaɪr ˌdrɪl/"
+        "us": "/ˈfaɪr ˌdrɪl/",
+        "uk": "/ˈfaɪə ˌdrɪl/"
       },
       "senses": [
         {
@@ -1569,13 +1684,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"scheduled fire drill\" hoặc \"conduct a fire drill\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "fireproof-adj",
       "word": "fireproof",
       "phonetic": {
-        "us": "/ˈfaɪ.ɚ.ˌpruf/"
+        "us": "/ˈfaɪ.ɚ.ˌpruf/",
+        "uk": "/ˈfaɪ.ə.ˌpruf/"
       },
       "senses": [
         {
@@ -1610,7 +1727,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fireproof material\" hoặc \"fireproof cabinet\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "firewall-n",
@@ -1650,13 +1768,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"network firewall\" hoặc \"corporate firewall\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "firm-n",
       "word": "firm",
       "phonetic": {
-        "us": "/fɜːrm/"
+        "us": "/fɜːrm/",
+        "uk": "/fɜːrm/"
       },
       "senses": [
         {
@@ -1681,7 +1801,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "law firm (công ty luật)",
+        "consulting firm (hãng tư vấn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “công ty; hãng” gắn với ví dụ công sở.",
@@ -1696,7 +1819,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌfɝːst ˈeɪd/"
+        "us": "/ˌfɝːst ˈeɪd/",
+        "uk": "/ˌfɜːst ˈeɪd/"
       },
       "senses": [
         {
@@ -1720,11 +1844,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "administer first aid (sơ cứu ban đầu)",
+        "first-aid training (huấn luyện sơ cứu)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"administer first aid (sơ cứu ban đầu)\" hoặc \"first-aid training (huấn luyện sơ cứu)\"."
     },
     {
       "id": "first-aid-kit-n",
@@ -1732,7 +1860,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌfɝːst ˈeɪd kɪt/"
+        "us": "/ˌfɝːst ˈeɪd kɪt/",
+        "uk": "/ˌfɜːst ˈeɪd kɪt/"
       },
       "senses": [
         {
@@ -1756,17 +1885,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "stocked first-aid kit (túi sơ cứu đầy đủ)",
+        "keep a first-aid kit (trang bị hộp sơ cứu)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"stocked first-aid kit (túi sơ cứu đầy đủ)\" hoặc \"keep a first-aid kit (trang bị hộp sơ cứu)\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "fiscal-adj",
       "word": "fiscal",
       "phonetic": {
-        "us": "/ˈfɪ.skəl/"
+        "us": "/ˈfɪ.skəl/",
+        "uk": "/ˈfɪ.skəl/"
       },
       "senses": [
         {
@@ -1799,13 +1933,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fiscal year\" hoặc \"fiscal policy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "fiscal-year-n",
       "word": "fiscal year",
       "phonetic": {
-        "us": "/ˈfɪs.kəl ˌjɪr/"
+        "us": "/ˈfɪs.kəl ˌjɪr/",
+        "uk": "/ˈfɪs.kəl ˌjɪə/"
       },
       "senses": [
         {
@@ -1838,13 +1974,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"current fiscal year\" hoặc \"end of fiscal year\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "fiscally-adv",
       "word": "fiscally",
       "phonetic": {
-        "us": "/ˈfɪs.kə.li/"
+        "us": "/ˈfɪs.kə.li/",
+        "uk": "/ˈfɪs.kə.li/"
       },
       "senses": [
         {
@@ -1879,13 +2017,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"fiscally responsible\"."
     },
     {
       "id": "fixture-n",
       "word": "fixture",
       "phonetic": {
-        "us": "/ˈfɪks.tʃɚ/"
+        "us": "/ˈfɪks.tʃɚ/",
+        "uk": "/ˈfɪks.tʃə/"
       },
       "senses": [
         {
@@ -1921,7 +2061,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"lighting fixture\" hoặc \"bathroom fixture\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "flawless-adj",
@@ -1950,13 +2091,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Flaw (lỗi) + -less (không) -> không lỗi.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "flawless execution (thực thi hoàn hảo)",
+        "flawless record (thành tích không tì vết)"
+      ]
     },
     {
       "id": "fleet-n",
       "word": "fleet",
       "phonetic": {
-        "us": "/flit/"
+        "us": "/flit/",
+        "uk": "/flit/"
       },
       "senses": [
         {
@@ -1989,13 +2135,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"vehicle fleet\" hoặc \"fleet management\"."
     },
     {
       "id": "flexibility-n",
       "word": "flexibility",
       "phonetic": {
-        "us": "/ˌflek.sə.ˈbɪ.lə.ti/"
+        "us": "/ˌflek.sə.ˈbɪ.lə.ti/",
+        "uk": "/ˌflek.sə.ˈbɪ.lə.ti/"
       },
       "senses": [
         {
@@ -2034,13 +2182,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: flexible (adj). Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity."
     },
     {
       "id": "flexible-adj",
       "word": "flexible",
       "phonetic": {
-        "us": "/ˈflek.sə.bəl/"
+        "us": "/ˈflek.sə.bəl/",
+        "uk": "/ˈflek.sə.bəl/"
       },
       "senses": [
         {
@@ -2092,7 +2242,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: flexibility (n), flexibly (adv). Nhớ theo cặp: đồng nghĩa ≈ adaptable, versatile; trái nghĩa ≠ rigid, inflexible."
     },
     {
       "id": "flexibly-adv",
@@ -2100,7 +2251,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈflek.sə.bli/"
+        "us": "/ˈflek.sə.bli/",
+        "uk": "/ˈflek.sə.bli/"
       },
       "senses": [
         {
@@ -2139,7 +2291,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: flexible (adj). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "flight-attendant-n",
@@ -2147,7 +2300,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈflaɪt əˌten.dənt/"
+        "us": "/ˈflaɪt əˌten.dənt/",
+        "uk": "/ˈflaɪt əˌten.dənt/"
       },
       "senses": [
         {
@@ -2171,11 +2325,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "alert the flight attendant (báo tiếp viên hàng không)",
+        "senior flight attendant (tiếp viên trưởng)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"alert the flight attendant (báo tiếp viên hàng không)\" hoặc \"senior flight attendant (tiếp viên trưởng)\"."
     },
     {
       "id": "floor-plan-n",
@@ -2183,7 +2341,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈflɔːr plæn/"
+        "us": "/ˈflɔːr plæn/",
+        "uk": "/ˈflɔː plæn/"
       },
       "senses": [
         {
@@ -2207,17 +2366,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "office floor plan (sơ đồ mặt bằng văn phòng)",
+        "open floor plan (mặt bằng không gian mở)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"office floor plan (sơ đồ mặt bằng văn phòng)\" hoặc \"open floor plan (mặt bằng không gian mở)\"."
     },
     {
       "id": "flooring-n",
       "word": "flooring",
       "phonetic": {
-        "us": "/ˈflɔ.rɪŋ/"
+        "us": "/ˈflɔ.rɪŋ/",
+        "uk": "/ˈflɔ.rɪŋ/"
       },
       "senses": [
         {
@@ -2252,7 +2416,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"flooring material\" hoặc \"vinyl flooring\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "fluctuate-v",
@@ -2260,7 +2425,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈflʌk.tʃu.eɪt/"
+        "us": "/ˈflʌk.tʃu.eɪt/",
+        "uk": "/ˈflʌk.tʃu.eɪt/"
       },
       "senses": [
         {
@@ -2303,7 +2469,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ vary, shift; trái nghĩa ≠ stabilize. Cụm hay ra thi: \"prices fluctuate\"."
     },
     {
       "id": "flyer-n",
@@ -2347,13 +2514,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng leaflet / handout. Cụm hay ra thi: \"promotional flyer\"."
     },
     {
       "id": "focus-group-n",
       "word": "focus group",
       "phonetic": {
-        "us": "/ˈfoʊ.kəs ˌɡruːp/"
+        "us": "/ˈfoʊ.kəs ˌɡruːp/",
+        "uk": "/ˈfəʊ.kəs ˌɡruːp/"
       },
       "senses": [
         {
@@ -2388,13 +2557,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"conduct a focus group\" hoặc \"focus group study\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "follow-up-n",
       "word": "follow-up",
       "phonetic": {
-        "us": "/ˈfɑː.loʊ.ʌp/"
+        "us": "/ˈfɑː.loʊ.ʌp/",
+        "uk": "/ˈfɒl.əʊ.ʌp/"
       },
       "senses": [
         {
@@ -2430,7 +2601,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"follow-up call\" hoặc \"follow-up letter\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "forecast-v",
@@ -2438,14 +2610,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfɔːr.kæst/"
+        "us": "/ˈfɔːr.kæst/",
+        "uk": "/ˈfɔː.kɑːst/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "dự báo",
-          "definition_en": "a statement about what is likely to happen",
+          "meaning_vi": "dự báo, ước tính trước (doanh số/xu hướng)",
+          "definition_en": "to predict or estimate a future event, trend, or financial figure",
           "synonyms": [
             "projection",
             "prediction"
@@ -2455,8 +2628,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "dự báo",
-          "definition_en": "a statement about what is likely to happen",
+          "meaning_vi": "bản dự báo, con số ước tính",
+          "definition_en": "a statement or estimate about what is likely to happen in the future",
           "synonyms": [
             "projection",
             "prediction"
@@ -2490,13 +2663,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng projection / prediction."
     },
     {
       "id": "foreclose-v",
       "word": "foreclose",
       "phonetic": {
-        "us": "/fɔːrˈkloʊz/"
+        "us": "/fɔːrˈkloʊz/",
+        "uk": "/fɔːrˈkləʊz/"
       },
       "senses": [
         {
@@ -2538,13 +2713,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"foreclose on a property\" hoặc \"foreclose a mortgage\"."
     },
     {
       "id": "foreclosure-n",
       "word": "foreclosure",
       "phonetic": {
-        "us": "/fɔrˈkloʊʒɚ/"
+        "us": "/fɔrˈkloʊʒɚ/",
+        "uk": "/fɔrˈkləʊʒə/"
       },
       "senses": [
         {
@@ -2580,7 +2757,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"foreclosure proceedings\" hoặc \"face foreclosure\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "forerunner-n",
@@ -2609,13 +2787,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Fore- (trước) + runner -> mẫu đi trước.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "forerunner of the model (tiền thân của mẫu máy)",
+        "industry forerunner (đơn vị tiên phong ngành)"
+      ]
     },
     {
       "id": "foresee-v",
       "word": "foresee",
       "phonetic": {
-        "us": "/fɔr.ˈsi/"
+        "us": "/fɔr.ˈsi/",
+        "uk": "/fɔː.ˈsi/"
       },
       "senses": [
         {
@@ -2654,13 +2837,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: foresee – foresaw – foreseen. Cụm hay ra thi: \"foresee a problem\"."
     },
     {
       "id": "foreseeable-adj",
       "word": "foreseeable",
       "phonetic": {
-        "us": "/fɔr.ˈsi.ə.bəl/"
+        "us": "/fɔr.ˈsi.ə.bəl/",
+        "uk": "/fɔː.ˈsi.ə.bəl/"
       },
       "senses": [
         {
@@ -2693,13 +2878,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"foreseeable future\"."
     },
     {
       "id": "forfeit-v",
       "word": "forfeit",
       "phonetic": {
-        "us": "/ˈfɔːr.fɪt/"
+        "us": "/ˈfɔːr.fɪt/",
+        "uk": "/ˈfɔː.fɪt/"
       },
       "senses": [
         {
@@ -2741,13 +2928,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"forfeit a deposit\" hoặc \"forfeit the right\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "forfeiture-n",
       "word": "forfeiture",
       "phonetic": {
-        "us": "/ˈfɔːr.fə.tʃɚ/"
+        "us": "/ˈfɔːr.fə.tʃɚ/",
+        "uk": "/ˈfɔː.fə.tʃə/"
       },
       "senses": [
         {
@@ -2782,7 +2971,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"deposit forfeiture\" hoặc \"forfeiture clause\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "forgo-v",
@@ -2818,13 +3008,18 @@
       },
       "tips": "Mẹo: Khác 'forego' (đi trước); forgo = bỏ qua/không lấy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "forgo a bonus (từ bỏ tiền thưởng)",
+        "forgo comfort (hy sinh sự thoải mái)"
+      ]
     },
     {
       "id": "forklift-n",
       "word": "forklift",
       "phonetic": {
-        "us": "/ˈfɔːrk.lɪft/"
+        "us": "/ˈfɔːrk.lɪft/",
+        "uk": "/ˈfɔːk.lɪft/"
       },
       "senses": [
         {
@@ -2859,13 +3054,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"operate a forklift\" hoặc \"forklift operator\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "formerly-adv",
       "word": "formerly",
       "phonetic": {
-        "us": "/ˈfɔːr.mɚ.li/"
+        "us": "/ˈfɔːr.mɚ.li/",
+        "uk": "/ˈfɔː.mə.li/"
       },
       "senses": [
         {
@@ -2901,7 +3098,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: formerly (trước kia, từng là) ≠ formally (theo nghi thức chính thức). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "formidable-a",
@@ -2930,7 +3128,11 @@
       "tips": "Mẹo: Formidable competitor/challenge.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "formidable competitor (đối thủ đáng gờm)",
+        "formidable challenge (thách thức to lớn)"
+      ]
     },
     {
       "id": "formulate-v",
@@ -2966,7 +3168,11 @@
       },
       "tips": "Mẹo: Hay đi với 'plan', 'policy', 'strategy'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "formulate a plan (xây dựng kế hoạch)",
+        "formulate policy (hoạch định chính sách)"
+      ]
     },
     {
       "id": "fortify-v",
@@ -3002,7 +3208,11 @@
       },
       "tips": "Mẹo: Đuôi -fy là động từ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "fortify defenses (củng cố hàng rào bảo vệ)",
+        "fortify security (tăng cường an ninh)"
+      ]
     },
     {
       "id": "forward-v",
@@ -3010,7 +3220,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfɔːr.wɚd/"
+        "us": "/ˈfɔːr.wɚd/",
+        "uk": "/ˈfɔː.wəd/"
       },
       "senses": [
         {
@@ -3047,7 +3258,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"forward an email\" hoặc \"forward a customer request\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "foster-v",
@@ -3083,13 +3295,18 @@
       },
       "tips": "Mẹo: Nghĩa TOEIC: khuyến khích phát triển (innovation, teamwork).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "foster teamwork (thúc đẩy làm việc nhóm)",
+        "foster innovation (nuôi dưỡng sáng tạo)"
+      ]
     },
     {
       "id": "fragile-adj",
       "word": "fragile",
       "phonetic": {
-        "us": "/ˈfrædʒ.əl/"
+        "us": "/ˈfrædʒ.əl/",
+        "uk": "/ˈfrædʒ.aɪl/"
       },
       "senses": [
         {
@@ -3125,27 +3342,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fragile items\" hoặc \"handle fragile goods\". Chú ý phát âm nghe Part 1-4: Anh-Mỹ /ˈfrædʒ.əl/ vs Anh-Anh /ˈfrædʒ.aɪl/."
     },
     {
       "id": "franchise-n",
       "word": "franchise",
       "phonetic": {
-        "us": "/ˈfræn.ˌtʃaɪz/"
+        "us": "/ˈfræn.ˌtʃaɪz/",
+        "uk": "/ˈfræn.ˌtʃaɪz/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "quyền kinh doanh nhượng quyền; nhượng quyền",
-          "definition_en": "a right to operate using a company’s brand; to grant that right",
+          "meaning_vi": "quyền kinh doanh nhượng quyền; cửa hàng nhượng quyền",
+          "definition_en": "official permission to operate a business using another company’s brand and system",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "quyền kinh doanh nhượng quyền; nhượng quyền",
-          "definition_en": "a right to operate using a company’s brand; to grant that right",
+          "meaning_vi": "nhượng quyền thương hiệu",
+          "definition_en": "to grant a person or company the right to sell goods or operate under a brand",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -3178,13 +3397,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"franchise agreement\"."
     },
     {
       "id": "franchisee-n",
       "word": "franchisee",
       "phonetic": {
-        "us": "/ˌfræn.tʃaɪˈziː/"
+        "us": "/ˌfræn.tʃaɪˈziː/",
+        "uk": "/ˌfræn.tʃaɪˈziː/"
       },
       "senses": [
         {
@@ -3217,13 +3438,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"franchisee agreement\" hoặc \"local franchisee\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "franchisor-n",
       "word": "franchisor",
       "phonetic": {
-        "us": "/ˈfræn.tʃaɪ.zɚ/"
+        "us": "/ˈfræn.tʃaɪ.zɚ/",
+        "uk": "/ˈfræn.tʃaɪ.zə/"
       },
       "senses": [
         {
@@ -3256,7 +3479,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"franchisor support\" hoặc \"franchisor network\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "fraudulent-adj",
@@ -3285,13 +3509,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Danh từ gốc là 'fraud' (sự gian lận).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "fraudulent claim (yêu cầu bồi thường gian lận)",
+        "fraudulent transaction (giao dịch lừa đảo)"
+      ]
     },
     {
       "id": "freight-n",
       "word": "freight",
       "phonetic": {
-        "us": "/freɪt/"
+        "us": "/freɪt/",
+        "uk": "/freɪt/"
       },
       "senses": [
         {
@@ -3329,13 +3558,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng cargo / shipment. Cụm hay ra thi: \"freight costs\"."
     },
     {
       "id": "freight-charge-n",
       "word": "freight charge",
       "phonetic": {
-        "us": "/freɪt tʃɑːrdʒ/"
+        "us": "/freɪt tʃɑːrdʒ/",
+        "uk": "/freɪt tʃɑːdʒ/"
       },
       "senses": [
         {
@@ -3370,7 +3601,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prepaid freight charge\" hoặc \"standard freight charge\"."
     },
     {
       "id": "frequent-adj",
@@ -3378,7 +3610,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfriː.kwənt/"
+        "us": "/ˈfriː.kwənt/",
+        "uk": "/ˈfriː.kwənt/"
       },
       "senses": [
         {
@@ -3415,7 +3648,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ regular, common; trái nghĩa ≠ rare. Cụm hay ra thi: \"frequent visits\"."
     },
     {
       "id": "friday-n",
@@ -3455,7 +3689,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"Friday evening\" hoặc \"by Friday\"."
     },
     {
       "id": "fringe-n",
@@ -3484,7 +3719,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định HR: 'fringe benefits'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "fringe benefits (phúc lợi ngoài lương)",
+        "on the fringe of (ở bên lề của)"
+      ]
     },
     {
       "id": "frivolous-a",
@@ -3513,7 +3752,11 @@
       "tips": "Mẹo: Frivolous spending/claim.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "frivolous lawsuit (vụ kiện vô căn cứ)",
+        "frivolous spending (chi tiêu phù phiếm)"
+      ]
     },
     {
       "id": "front-desk-n",
@@ -3556,7 +3799,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng reception desk. Cụm hay ra thi: \"front desk agent\"."
     },
     {
       "id": "frugal-a",
@@ -3585,7 +3829,11 @@
       "tips": "Mẹo: Frugal = economical.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "frugal lifestyle (lối sống tiết kiệm)",
+        "frugal budget (ngân sách chi tiêu chặt chẽ)"
+      ]
     },
     {
       "id": "fruition-n",
@@ -3614,13 +3862,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'come to fruition'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "come to fruition (trở thành hiện thực)",
+        "bring plans to fruition (hoàn thành kế hoạch)"
+      ]
     },
     {
       "id": "fulfill-v",
       "word": "fulfill",
       "phonetic": {
-        "us": "/fʊl.ˈfɪl/"
+        "us": "/fʊl.ˈfɪl/",
+        "uk": "/fʊl.ˈfɪl/"
       },
       "senses": [
         {
@@ -3665,13 +3918,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: fulfillment (n). Cụm hay ra thi: \"fulfill an obligation\"."
     },
     {
       "id": "fulfillment-n",
       "word": "fulfillment",
       "phonetic": {
-        "us": "/fʊl.ˈfɪl.mənt/"
+        "us": "/fʊl.ˈfɪl.mənt/",
+        "uk": "/fʊl.ˈfɪl.mənt/"
       },
       "senses": [
         {
@@ -3710,13 +3965,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: fulfill (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "fulfillment-center-n",
       "word": "fulfillment center",
       "phonetic": {
-        "us": "/fʊlˈfɪl.mənt ˌsen.t̬ɚ/"
+        "us": "/fʊlˈfɪl.mənt ˌsen.t̬ɚ/",
+        "uk": "/fʊlˈfɪl.mənt ˌsen.tə/"
       },
       "senses": [
         {
@@ -3751,7 +4008,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"automated fulfillment center\" hoặc \"fulfillment center operations\"."
     },
     {
       "id": "function-v",
@@ -3759,7 +4017,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈfʌŋk.ʃən/"
+        "us": "/ˈfʌŋk.ʃən/",
+        "uk": "/ˈfʌŋk.ʃən/"
       },
       "senses": [
         {
@@ -3812,7 +4071,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     }
   ],
   "total": 93

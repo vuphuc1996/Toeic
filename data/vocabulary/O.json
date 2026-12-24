@@ -6,7 +6,8 @@
       "id": "obedient-adj",
       "word": "obedient",
       "phonetic": {
-        "us": "/oʊˈbiː.di.ənt/"
+        "us": "/oʊˈbiː.di.ənt/",
+        "uk": "/əʊˈbiː.di.ənt/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "obedient to guidelines (chấp hành đúng hướng dẫn)",
+        "strictly obedient (tuân lời tuyệt đối)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tuân thủ; vâng lời” gắn với ngữ cảnh công việc.",
@@ -46,14 +50,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əbˈdʒek.tɪv/"
+        "us": "/əbˈdʒek.tɪv/",
+        "uk": "/əbˈdʒek.tɪv/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "mục tiêu; khách quan",
-          "definition_en": "a goal or based on facts rather than feelings",
+          "meaning_vi": "mục tiêu, đích đến cần đạt",
+          "definition_en": "a specific goal or result that an organization or person aims to achieve",
           "synonyms": [
             "goal",
             "aim"
@@ -65,8 +70,8 @@
         {
           "pos": "adj",
           "cefr_level": "B1",
-          "meaning_vi": "mục tiêu; khách quan",
-          "definition_en": "a goal or based on facts rather than feelings",
+          "meaning_vi": "khách quan, dựa trên dữ liệu thực tế",
+          "definition_en": "based on facts and evidence rather than personal feelings or opinions",
           "synonyms": [
             "goal",
             "aim"
@@ -96,7 +101,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Danh từ: \"business objective\" (mục tiêu kinh doanh); tính từ: \"objective assessment\" (đánh giá khách quan), trái nghĩa \"subjective\" (chủ quan). Trong TOEIC hay gặp cụm \"meet/achieve an objective\"."
     },
     {
       "id": "obligation-n",
@@ -104,7 +110,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌɑː.bləˈɡeɪ.ʃən/"
+        "us": "/ˌɑː.bləˈɡeɪ.ʃən/",
+        "uk": "/ˌɒ.bləˈɡeɪ.ʃən/"
       },
       "senses": [
         {
@@ -141,13 +148,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ duty, responsibility; trái nghĩa ≠ exemption."
     },
     {
       "id": "obligatory-adj",
       "word": "obligatory",
       "phonetic": {
-        "us": "/ə.ˈblɪ.ɡə.ˌtɔ.ri/"
+        "us": "/ə.ˈblɪ.ɡə.ˌtɔ.ri/",
+        "uk": "/əˈblɪɡ.ə.tri/"
       },
       "senses": [
         {
@@ -180,13 +189,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"obligatory course\" hoặc \"obligatory requirement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "oblige-v",
       "word": "oblige",
       "phonetic": {
-        "us": "/əˈblaɪdʒ/"
+        "us": "/əˈblaɪdʒ/",
+        "uk": "/əˈblaɪdʒ/"
       },
       "senses": [
         {
@@ -217,7 +228,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "legally obliged (có nghĩa vụ pháp lý)",
+        "happy to oblige (sẵn lòng đáp ứng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt buộc; làm ơn giúp” gắn với ngữ cảnh công việc.",
@@ -230,7 +244,8 @@
       "id": "obscure-adj",
       "word": "obscure",
       "phonetic": {
-        "us": "/əbˈskjʊr/"
+        "us": "/əbˈskjʊr/",
+        "uk": "/əbˈskjʊə/"
       },
       "senses": [
         {
@@ -255,7 +270,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "obscure clause (điều khoản tối nghĩa)",
+        "obscure brand (thương hiệu ít người biết)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mơ hồ; ít được biết đến” gắn với ngữ cảnh công việc.",
@@ -268,7 +286,8 @@
       "id": "observe-v",
       "word": "observe",
       "phonetic": {
-        "us": "/əbˈzɜːrv/"
+        "us": "/əbˈzɜːrv/",
+        "uk": "/əbˈzɜːrv/"
       },
       "senses": [
         {
@@ -299,7 +318,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "observe safety rules (tuân thủ nội quy an toàn)",
+        "observe trends (quan sát xu hướng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “quan sát; tuân thủ” gắn với ngữ cảnh công việc.",
@@ -312,7 +334,8 @@
       "id": "obsolete-adj",
       "word": "obsolete",
       "phonetic": {
-        "us": "/ˌɑːb.səˈliːt/"
+        "us": "/ˌɑːb.səˈliːt/",
+        "uk": "/ˌɒb.səˈliːt/"
       },
       "senses": [
         {
@@ -348,13 +371,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"obsolete equipment\" hoặc \"become obsolete\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "obstacle-n",
       "word": "obstacle",
       "phonetic": {
-        "us": "/ˈɑːb.stə.kəl/"
+        "us": "/ˈɑːb.stə.kəl/",
+        "uk": "/ˈɒb.stə.kəl/"
       },
       "senses": [
         {
@@ -379,7 +404,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "major obstacle (chướng ngại lớn)",
+        "overcome obstacles (vượt qua rào cản)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “trở ngại; chướng ngại” gắn với ngữ cảnh công việc.",
@@ -415,13 +443,18 @@
       "tips": "Mẹo: Obstruct + exits/view/progress.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "obstruct visibility (che khuất tầm nhìn)",
+        "obstruct an investigation (cản trở điều tra)"
+      ]
     },
     {
       "id": "obtain-v",
       "word": "obtain",
       "phonetic": {
-        "us": "/əbˈteɪn/"
+        "us": "/əbˈteɪn/",
+        "uk": "/əbˈteɪn/"
       },
       "senses": [
         {
@@ -465,13 +498,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng acquire / get. Cụm hay ra thi: \"obtain permission\"."
     },
     {
       "id": "obvious-adj",
       "word": "obvious",
       "phonetic": {
-        "us": "/ˈɑːb.vi.əs/"
+        "us": "/ˈɑːb.vi.əs/",
+        "uk": "/ˈɒb.vi.əs/"
       },
       "senses": [
         {
@@ -496,7 +531,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "obvious choice (lựa chọn hiển nhiên)",
+        "obvious flaw (lỗi rõ ràng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “rõ ràng; hiển nhiên” gắn với ngữ cảnh công việc.",
@@ -509,7 +547,8 @@
       "id": "occasion-n",
       "word": "occasion",
       "phonetic": {
-        "us": "/əˈkeɪ.ʒən/"
+        "us": "/əˈkeɪ.ʒən/",
+        "uk": "/əˈkeɪ.ʒən/"
       },
       "senses": [
         {
@@ -534,7 +573,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "special occasion (dịp đặc biệt)",
+        "mark the occasion (đánh dấu sự kiện)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “dịp; sự kiện đặc biệt” gắn với ngữ cảnh công việc.",
@@ -547,7 +589,8 @@
       "id": "occupancy-n",
       "word": "occupancy",
       "phonetic": {
-        "us": "/ˈɑk.jə.pən.si/"
+        "us": "/ˈɑk.jə.pən.si/",
+        "uk": "/ˈɒk.jə.pən.si/"
       },
       "senses": [
         {
@@ -571,19 +614,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "occupancy rate (tỷ lệ lấp đầy phòng)",
+        "maximum occupancy (sức chứa tối đa)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"occupancy rate (tỷ lệ lấp đầy phòng)\" hoặc \"maximum occupancy (sức chứa tối đa)\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "occupancy-permit-n",
       "word": "occupancy permit",
       "phonetic": {
-        "us": "/ˈɑːk.jə.pən.si ˈpɜːr.mɪt/"
+        "us": "/ˈɑːk.jə.pən.si ˈpɜːr.mɪt/",
+        "uk": "/ˈɒk.jə.pən.si ˈpɜː.mɪt/"
       },
       "senses": [
         {
@@ -618,13 +666,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"obtain an occupancy permit\" hoặc \"occupancy permit application\"."
     },
     {
       "id": "occupant-n",
       "word": "occupant",
       "phonetic": {
-        "us": "/ˈɑk.jə.pənt/"
+        "us": "/ˈɑk.jə.pənt/",
+        "uk": "/ˈɒk.jə.pənt/"
       },
       "senses": [
         {
@@ -665,13 +715,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: occupy (v). Cụm hay ra thi: \"building occupant\"."
     },
     {
       "id": "occupational-adj",
       "word": "occupational",
       "phonetic": {
-        "us": "/ɑk.jə.ˈpeɪ.ʃə.nəl/"
+        "us": "/ɑk.jə.ˈpeɪ.ʃə.nəl/",
+        "uk": "/ɒk.jə.ˈpeɪ.ʃə.nəl/"
       },
       "senses": [
         {
@@ -704,13 +756,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"occupational health\" hoặc \"occupational safety\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "occupational-safety-n",
       "word": "occupational safety",
       "phonetic": {
-        "us": "/ˌɑːk.jəˈpeɪ.ʃən.əl ˈseɪf.ti/"
+        "us": "/ˌɑːk.jəˈpeɪ.ʃən.əl ˈseɪf.ti/",
+        "uk": "/ˌɒk.jəˈpeɪ.ʃən.əl ˈseɪf.ti/"
       },
       "senses": [
         {
@@ -743,13 +797,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"occupational safety standards\" hoặc \"occupational safety training\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "occupy-v",
       "word": "occupy",
       "phonetic": {
-        "us": "/ˈɑk.jə.ˌpaɪ/"
+        "us": "/ˈɑk.jə.ˌpaɪ/",
+        "uk": "/ˈɒk.jə.ˌpaɪ/"
       },
       "senses": [
         {
@@ -796,13 +852,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: occupant (n). Cụm hay ra thi: \"occupy an office\"."
     },
     {
       "id": "occur-v",
       "word": "occur",
       "phonetic": {
-        "us": "/əˈkɜːr/"
+        "us": "/əˈkɜːr/",
+        "uk": "/əˈkɜːr/"
       },
       "senses": [
         {
@@ -833,7 +891,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "outage occurred (sự cố đã xảy ra)",
+        "frequently occur (diễn ra thường xuyên)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xảy ra; diễn ra” gắn với ngữ cảnh công việc.",
@@ -846,7 +907,8 @@
       "id": "odd-adj",
       "word": "odd",
       "phonetic": {
-        "us": "/ɑːd/"
+        "us": "/ɑːd/",
+        "uk": "/ɒd/"
       },
       "senses": [
         {
@@ -871,7 +933,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "odd jobs (việc lặt vặt)",
+        "odd hours (giờ giấc bất thường)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “lẻ; kỳ lạ; bất thường” gắn với ngữ cảnh công việc.",
@@ -884,7 +949,8 @@
       "id": "offend-v",
       "word": "offend",
       "phonetic": {
-        "us": "/əˈfend/"
+        "us": "/əˈfend/",
+        "uk": "/əˈfend/"
       },
       "senses": [
         {
@@ -915,7 +981,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "offend customers (làm phật lòng khách hàng)",
+        "deeply offend (gây xúc phạm nặng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xúc phạm; làm phật lòng” gắn với ngữ cảnh công việc.",
@@ -930,7 +999,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɔː.fɚ/"
+        "us": "/ˈɔː.fɚ/",
+        "uk": "/ˈɒf.ə/"
       },
       "senses": [
         {
@@ -1002,13 +1072,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng proposal / suggestion."
     },
     {
       "id": "officeholder-n",
       "word": "officeholder",
       "phonetic": {
-        "us": "/ˈɔ.fəs.ˌhoʊl.dɚ/"
+        "us": "/ˈɔ.fəs.ˌhoʊl.dɚ/",
+        "uk": "/ˈɔ.fəs.ˌhəʊl.də/"
       },
       "senses": [
         {
@@ -1041,13 +1113,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"elected officeholder\" hoặc \"public officeholder\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "offload-v",
       "word": "offload",
       "phonetic": {
-        "us": "/ˈɑːf.loʊd/"
+        "us": "/ˈɑːf.loʊd/",
+        "uk": "/ˈɒf.ləʊd/"
       },
       "senses": [
         {
@@ -1089,13 +1163,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"offload cargo\" hoặc \"offload inventory\"."
     },
     {
       "id": "offset-v",
       "word": "offset",
       "phonetic": {
-        "us": "/ˌɑːfˈset/"
+        "us": "/ˌɑːfˈset/",
+        "uk": "/ˌɒfˈset/"
       },
       "senses": [
         {
@@ -1137,13 +1213,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: offset – offset – offset. Cụm hay ra thi: \"offset costs\"."
     },
     {
       "id": "offsite-adj",
       "word": "offsite",
       "phonetic": {
-        "us": "/ˌɔːfˈsaɪt/"
+        "us": "/ˌɔːfˈsaɪt/",
+        "uk": "/ˌɔːfˈsaɪt/"
       },
       "senses": [
         {
@@ -1178,7 +1256,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng external. Cụm hay ra thi: \"offsite meeting\"."
     },
     {
       "id": "ominous-a",
@@ -1207,13 +1286,18 @@
       "tips": "Mẹo: Ominous sign/forecast.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ominous sign (dấu hiệu đáng ngại)",
+        "ominous forecast (dự báo xấu)"
+      ]
     },
     {
       "id": "omit-v",
       "word": "omit",
       "phonetic": {
-        "us": "/oʊˈmɪt/"
+        "us": "/oʊˈmɪt/",
+        "uk": "/əʊˈmɪt/"
       },
       "senses": [
         {
@@ -1244,7 +1328,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "omit a field (bỏ sót một mục)",
+        "deliberately omit (cố tình lược bỏ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bỏ sót; lược bỏ” gắn với ngữ cảnh công việc.",
@@ -1257,7 +1344,8 @@
       "id": "onboarding-n",
       "word": "onboarding",
       "phonetic": {
-        "us": "/ˈɑːnˌbɔːr.dɪŋ/"
+        "us": "/ˈɑːnˌbɔːr.dɪŋ/",
+        "uk": "/ˈɒnˌbɔː.dɪŋ/"
       },
       "senses": [
         {
@@ -1292,13 +1380,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng orientation. Cụm hay ra thi: \"employee onboarding\"."
     },
     {
       "id": "onboarding-process-n",
       "word": "onboarding process",
       "phonetic": {
-        "us": "/ˈɑːn.bɔːr.dɪŋ ˈprɑː.ses/"
+        "us": "/ˈɑːn.bɔːr.dɪŋ ˈprɑː.ses/",
+        "uk": "/ˈɒn.bɔː.dɪŋ ˈprəʊ.ses/"
       },
       "senses": [
         {
@@ -1333,7 +1423,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"smooth onboarding process\" hoặc \"complete the onboarding process\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "onus-n",
@@ -1362,7 +1453,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'the onus is on someone to V'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "onus is on (trách nhiệm thuộc về)",
+        "shift the onus (chuyển gánh nặng trách nhiệm)"
+      ]
     },
     {
       "id": "opaque-a",
@@ -1391,13 +1486,18 @@
       "tips": "Mẹo: Opaque terms/glass.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "opaque pricing (giá cả thiếu minh bạch)",
+        "opaque terms (điều khoản mập mờ)"
+      ]
     },
     {
       "id": "operate-v",
       "word": "operate",
       "phonetic": {
-        "us": "/ˈɑː.pə.reɪt/"
+        "us": "/ˈɑː.pə.reɪt/",
+        "uk": "/ˈɒp.ə.reɪt/"
       },
       "senses": [
         {
@@ -1457,7 +1557,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: operation (n), operator (n), operational (adj). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng run / manage."
     },
     {
       "id": "operation-n",
@@ -1465,7 +1566,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌɑː.pəˈreɪ.ʃən/"
+        "us": "/ˌɑː.pəˈreɪ.ʃən/",
+        "uk": "/ˌɒp.əˈreɪ.ʃən/"
       },
       "senses": [
         {
@@ -1508,7 +1610,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: operate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "operational-adj",
@@ -1516,7 +1619,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/"
+        "us": "/ˌɑ.pɚ.ˈeɪ.ʃə.nəl/",
+        "uk": "/ˌɒ.pə.ˈeɪ.ʃə.nəl/"
       },
       "senses": [
         {
@@ -1556,7 +1660,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: operate (v). Cụm hay ra thi: \"fully operational\"."
     },
     {
       "id": "operator-n",
@@ -1564,7 +1669,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/"
+        "us": "/ˈɑ.pɚ.ˌeɪ.tɚ/",
+        "uk": "/ˈɒp.ə.reɪ.tə/"
       },
       "senses": [
         {
@@ -1603,13 +1709,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: operate (v). Cụm hay ra thi: \"machine operator\"."
     },
     {
       "id": "opportunity-n",
       "word": "opportunity",
       "phonetic": {
-        "us": "/ˌɑː.pɚˈtuː.nə.t̬i/"
+        "us": "/ˌɑː.pɚˈtuː.nə.t̬i/",
+        "uk": "/ˌɒp.əˈtjuː.nə.ti/"
       },
       "senses": [
         {
@@ -1653,13 +1761,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: opportune (adj). Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity."
     },
     {
       "id": "optimize-v",
       "word": "optimize",
       "phonetic": {
-        "us": "/ˈɑːp.tə.maɪz/"
+        "us": "/ˈɑːp.tə.maɪz/",
+        "uk": "/ˈɒp.tə.maɪz/"
       },
       "senses": [
         {
@@ -1701,7 +1811,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"optimize performance\"."
     },
     {
       "id": "option-n",
@@ -1709,7 +1820,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɑːp.ʃən/"
+        "us": "/ˈɑːp.ʃən/",
+        "uk": "/ˈɒp.ʃən/"
       },
       "senses": [
         {
@@ -1744,7 +1856,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng choice / alternative. Cụm hay ra thi: \"payment option\"."
     },
     {
       "id": "orchestrate-v",
@@ -1773,7 +1886,11 @@
       "tips": "Mẹo: Orchestrate + launch/campaign.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "orchestrate a rollout (điều phối đợt triển khai)",
+        "orchestrate a campaign (chỉ đạo chiến dịch)"
+      ]
     },
     {
       "id": "order-v",
@@ -1854,13 +1971,15 @@
         "order confirmation"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng purchase order."
     },
     {
       "id": "order-fulfillment-n",
       "word": "order fulfillment",
       "phonetic": {
-        "us": "/ˈɔːr.dər fʊlˈfɪl.mənt/"
+        "us": "/ˈɔːr.dər fʊlˈfɪl.mənt/",
+        "uk": "/ˈɔː.də fʊlˈfɪl.mənt/"
       },
       "senses": [
         {
@@ -1895,13 +2014,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"order fulfillment center\" hoặc \"order fulfillment rate\"."
     },
     {
       "id": "order-processing-n",
       "word": "order processing",
       "phonetic": {
-        "us": "/ˈɔːr.dər ˈprɑː.ses.ɪŋ/"
+        "us": "/ˈɔːr.dər ˈprɑː.ses.ɪŋ/",
+        "uk": "/ˈɔː.də ˈprəʊ.ses.ɪŋ/"
       },
       "senses": [
         {
@@ -1936,7 +2057,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"order processing system\" hoặc \"order processing time\"."
     },
     {
       "id": "organize-v",
@@ -1944,7 +2066,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɔːr.ɡə.naɪz/"
+        "us": "/ˈɔːr.ɡə.naɪz/",
+        "uk": "/ˈɔː.ɡə.naɪz/"
       },
       "senses": [
         {
@@ -1987,7 +2110,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Nhớ theo cặp: đồng nghĩa ≈ arrange, coordinate; trái nghĩa ≠ disorganize."
     },
     {
       "id": "organizer-n",
@@ -1995,7 +2119,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɔːr.ɡə.naɪ.zɚ/"
+        "us": "/ˈɔːr.ɡə.naɪ.zɚ/",
+        "uk": "/ˈɔː.ɡə.naɪ.zə/"
       },
       "senses": [
         {
@@ -2019,17 +2144,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "event organizer (ban tổ chức sự kiện)",
+        "desk organizer (khay sắp xếp bàn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"event organizer (ban tổ chức sự kiện)\" hoặc \"desk organizer (khay sắp xếp bàn)\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "outage-n",
       "word": "outage",
       "phonetic": {
-        "us": "/ˈaʊ.t̬ɪdʒ/"
+        "us": "/ˈaʊ.t̬ɪdʒ/",
+        "uk": "/ˈaʊ.tɪdʒ/"
       },
       "senses": [
         {
@@ -2062,7 +2192,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"power outage\" hoặc \"service outage\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "outcome-n",
@@ -2070,7 +2201,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈaʊt.kʌm/"
+        "us": "/ˈaʊt.kʌm/",
+        "uk": "/ˈaʊt.kʌm/"
       },
       "senses": [
         {
@@ -2107,13 +2239,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ result, consequence; trái nghĩa ≠ cause. Cụm hay ra thi: \"expected outcome\"."
     },
     {
       "id": "outgoing-adj",
       "word": "outgoing",
       "phonetic": {
-        "us": "/ˈaʊt.ɡoʊ.ɪŋ/"
+        "us": "/ˈaʊt.ɡoʊ.ɪŋ/",
+        "uk": "/ˈaʊt.ɡəʊ.ɪŋ/"
       },
       "senses": [
         {
@@ -2149,13 +2283,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"outgoing director\" hoặc \"outgoing mail\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "outlay-n",
       "word": "outlay",
       "phonetic": {
-        "us": "/ˈaʊt.leɪ/"
+        "us": "/ˈaʊt.leɪ/",
+        "uk": "/ˈaʊt.leɪ/"
       },
       "senses": [
         {
@@ -2190,7 +2326,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"initial outlay\" hoặc \"capital outlay\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "outlook-n",
@@ -2198,7 +2335,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈaʊt.lʊk/"
+        "us": "/ˈaʊt.lʊk/",
+        "uk": "/ˈaʊt.lʊk/"
       },
       "senses": [
         {
@@ -2222,11 +2360,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "economic outlook (triển vọng kinh tế)",
+        "positive outlook (tầm nhìn lạc quan)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"economic outlook (triển vọng kinh tế)\" hoặc \"positive outlook (tầm nhìn lạc quan)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "outpace-v",
@@ -2255,7 +2397,11 @@
       "tips": "Mẹo: Outpace + competitors/demand.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "outpace inflation (vượt tốc độ lạm phát)",
+        "outpace rivals (vượt trước đối thủ)"
+      ]
     },
     {
       "id": "outpatient-n",
@@ -2297,13 +2443,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học kèm từ trái nghĩa (inpatient) giúp loại nhanh phương án sai. Cụm hay ra thi: \"outpatient clinic\"."
     },
     {
       "id": "outsource-v",
       "word": "outsource",
       "phonetic": {
-        "us": "/ˌaʊt.ˈsɔrs/"
+        "us": "/ˌaʊt.ˈsɔrs/",
+        "uk": "/ˌaʊt.ˈsɔːs/"
       },
       "senses": [
         {
@@ -2348,13 +2496,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: outsourcing (n). Cụm hay ra thi: \"outsource production\"."
     },
     {
       "id": "outsourcing-n",
       "word": "outsourcing",
       "phonetic": {
-        "us": "/ˌaʊt.ˈsɔr.sɪŋ/"
+        "us": "/ˌaʊt.ˈsɔr.sɪŋ/",
+        "uk": "/ˌaʊt.ˈsɔː.sɪŋ/"
       },
       "senses": [
         {
@@ -2393,13 +2543,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: outsource (v). Cụm hay ra thi: \"IT outsourcing\"."
     },
     {
       "id": "outstanding-adj",
       "word": "outstanding",
       "phonetic": {
-        "us": "/ˌaʊt.ˈstæn.dɪŋ/"
+        "us": "/ˌaʊt.ˈstæn.dɪŋ/",
+        "uk": "/ˌaʊt.ˈstæn.dɪŋ/"
       },
       "senses": [
         {
@@ -2423,13 +2575,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "outstanding balance (số dư chưa thanh toán)",
+        "outstanding service (dịch vụ xuất sắc)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"outstanding balance (số dư chưa thanh toán)\" hoặc \"outstanding service (dịch vụ xuất sắc)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "overbook-v",
@@ -2476,13 +2632,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"overbooked flight\"."
     },
     {
       "id": "overbooking-n",
       "word": "overbooking",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.ˌbʊ.kɪŋ/"
+        "us": "/ˈoʊ.vɚ.ˌbʊ.kɪŋ/",
+        "uk": "/ˈəʊ.və.ˌbʊ.kɪŋ/"
       },
       "senses": [
         {
@@ -2518,7 +2676,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"overbooking policy\"."
     },
     {
       "id": "overcast-adj",
@@ -2526,7 +2685,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈkæst/"
+        "us": "/ˌoʊ.vɚˈkæst/",
+        "uk": "/ˌəʊ.vəˈkɑːst/"
       },
       "senses": [
         {
@@ -2550,11 +2710,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "overcast skies (bầu trời âm u)",
+        "overcast afternoon (buổi chiều nhiều mây)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"overcast skies (bầu trời âm u)\"."
     },
     {
       "id": "overdraft-n",
@@ -2562,7 +2726,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.dræft/"
+        "us": "/ˈoʊ.vɚ.dræft/",
+        "uk": "/ˈəʊ.və.drɑːft/"
       },
       "senses": [
         {
@@ -2586,17 +2751,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "overdraft fee (phí thấu chi)",
+        "overdraft protection (bảo vệ thấu chi)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"overdraft fee (phí thấu chi)\"."
     },
     {
       "id": "overdraw-v",
       "word": "overdraw",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈdrɑː/"
+        "us": "/ˌoʊ.vɚˈdrɑː/",
+        "uk": "/ˌəʊ.vəˈdrɔː/"
       },
       "senses": [
         {
@@ -2637,13 +2807,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Động từ bất quy tắc: overdraw – overdrew – overdrawn."
     },
     {
       "id": "overdrawn-adj",
       "word": "overdrawn",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈdrɑːn/"
+        "us": "/ˌoʊ.vɚˈdrɑːn/",
+        "uk": "/ˌəʊ.vəˈdrɔːn/"
       },
       "senses": [
         {
@@ -2678,13 +2850,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"overdrawn account\"."
     },
     {
       "id": "overdue-adj",
       "word": "overdue",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈduː/"
+        "us": "/ˌoʊ.vɚˈduː/",
+        "uk": "/ˌəʊ.vəˈdjuː/"
       },
       "senses": [
         {
@@ -2708,33 +2882,38 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "overdue invoice (hóa đơn quá hạn)",
+        "overdue payment (khoản thanh toán trễ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"overdue invoice (hóa đơn quá hạn)\" hoặc \"overdue payment (khoản thanh toán trễ)\"."
     },
     {
       "id": "overhaul-n",
       "word": "overhaul",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.ˌhɔl/"
+        "us": "/ˈoʊ.vɚ.ˌhɔl/",
+        "uk": "/ˈəʊ.və.ˌhɔl/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "đại tu; cải tổ toàn diện",
-          "definition_en": "a thorough examination and repair or major improvement of a system or organization",
+          "meaning_vi": "cuộc đại tu, sự cải tổ toàn diện",
+          "definition_en": "a thorough inspection, repair, or major restructuring of a system or organization",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "đại tu; cải tổ toàn diện",
-          "definition_en": "a thorough examination and repair or major improvement of a system or organization",
+          "meaning_vi": "đại tu, sửa chữa hoặc cải tổ toàn diện",
+          "definition_en": "to examine carefully and make major repairs or improvements to a system",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -2767,27 +2946,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"a major overhaul\"."
     },
     {
       "id": "overhead-n",
       "word": "overhead",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.hed/"
+        "us": "/ˈoʊ.vɚ.hed/",
+        "uk": "/ˈəʊ.və.hed/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "chi phí chung; chi phí vận hành",
-          "definition_en": "regular business costs not directly linked to a product",
+          "meaning_vi": "chi phí vận hành chung (thuê mặt bằng, điện nước)",
+          "definition_en": "regular ongoing business expenses not directly tied to a specific product",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "adj",
-          "meaning_vi": "chi phí chung; chi phí vận hành",
-          "definition_en": "regular business costs not directly linked to a product",
+          "meaning_vi": "chi phí gián tiếp; ở phía trên đầu",
+          "definition_en": "relating to general operating costs, or positioned above head level",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -2814,13 +2995,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"overhead costs\"."
     },
     {
       "id": "overhead-cost-n",
       "word": "overhead cost",
       "phonetic": {
-        "us": "/ˈoʊ.vər.hed kɔːst/"
+        "us": "/ˈoʊ.vər.hed kɔːst/",
+        "uk": "/ˌəʊ.vəˈhed kɒst/"
       },
       "senses": [
         {
@@ -2853,13 +3036,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fixed overhead costs\" hoặc \"allocate overhead costs\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "overpayment-n",
       "word": "overpayment",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈpeɪ.mənt/"
+        "us": "/ˌoʊ.vɚˈpeɪ.mənt/",
+        "uk": "/ˌəʊ.vəˈpeɪ.mənt/"
       },
       "senses": [
         {
@@ -2895,7 +3080,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"tax overpayment\"."
     },
     {
       "id": "oversee-v",
@@ -2903,7 +3089,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌoʊ.vɚˈsiː/"
+        "us": "/ˌoʊ.vɚˈsiː/",
+        "uk": "/ˌəʊ.vəˈsiː/"
       },
       "senses": [
         {
@@ -2946,7 +3133,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: oversee – oversaw – overseen. Nhớ theo cặp: đồng nghĩa ≈ supervise, manage; trái nghĩa ≠ neglect."
     },
     {
       "id": "oversight-n",
@@ -2975,13 +3163,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 2 nghĩa TOEIC: 'supervision' (giám sát) và 'mistake' (bỏ sót).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "minor oversight (sơ suất nhỏ)",
+        "regulatory oversight (sự giám sát quản lý)"
+      ]
     },
     {
       "id": "overstock-nv",
       "word": "overstock",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.stɑk/"
+        "us": "/ˈoʊ.vɚ.stɑk/",
+        "uk": "/ˈəʊ.və.stɒk/"
       },
       "senses": [
         {
@@ -3036,13 +3229,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'."
     },
     {
       "id": "overtime-n",
       "word": "overtime",
       "phonetic": {
-        "us": "/ˈoʊ.vɚ.ˌtaɪm/"
+        "us": "/ˈoʊ.vɚ.ˌtaɪm/",
+        "uk": "/ˈəʊ.və.ˌtaɪm/"
       },
       "senses": [
         {
@@ -3075,7 +3270,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố over- thường báo hiệu mức độ 'vượt quá/quá mức' hoặc 'phủ lên trên'. Cụm hay ra thi: \"work overtime\"."
     },
     {
       "id": "owner-n",
@@ -3119,7 +3315,8 @@
         "property owner"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ proprietor, holder; trái nghĩa ≠ tenant. Cụm hay ra thi: \"business owner\"."
     }
   ],
   "total": 72

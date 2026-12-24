@@ -8,7 +8,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/jɑːrd/"
+        "us": "/jɑːrd/",
+        "uk": "/jɑːd/"
       },
       "senses": [
         {
@@ -43,7 +44,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng courtyard / lot. Cụm hay ra thi: \"storage yard\"."
     },
     {
       "id": "year-n",
@@ -86,27 +88,29 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng twelve months. Cụm hay ra thi: \"fiscal year\"."
     },
     {
       "id": "year-end-n",
       "word": "year-end",
       "phonetic": {
-        "us": "/ˌjɪr ˈend/"
+        "us": "/ˌjɪr ˈend/",
+        "uk": "/ˌjɪər ˈend/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "cuối năm; thời điểm kết thúc năm tài chính",
-          "definition_en": "the end of a calendar or financial year",
+          "meaning_vi": "cuối năm, thời điểm chốt sổ năm tài chính",
+          "definition_en": "the close of a calendar year or an organization’s accounting year",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "adj",
-          "meaning_vi": "cuối năm; thời điểm kết thúc năm tài chính",
-          "definition_en": "the end of a calendar or financial year",
+          "meaning_vi": "dịp cuối năm, chốt cuối kỳ tài chính",
+          "definition_en": "occurring at or relating to the end of the calendar or financial year",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -133,13 +137,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"year-end report\"."
     },
     {
       "id": "yearly-adjadv",
       "word": "yearly",
       "phonetic": {
-        "us": "/ˈjɪr.li/"
+        "us": "/ˈjɪr.li/",
+        "uk": "/ˈjɪə.li/"
       },
       "senses": [
         {
@@ -194,13 +200,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ annual; trái nghĩa ≠ monthly, weekly."
     },
     {
       "id": "yield-nv",
       "word": "yield",
       "phonetic": {
-        "us": "/jiːld/"
+        "us": "/jiːld/",
+        "uk": "/jiːld/"
       },
       "senses": [
         {
@@ -259,13 +267,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng produce / generate."
     },
     {
       "id": "yielding-adj",
       "word": "yielding",
       "phonetic": {
-        "us": "/ˈjil.dɪŋ/"
+        "us": "/ˈjil.dɪŋ/",
+        "uk": "/ˈjil.dɪŋ/"
       },
       "senses": [
         {
@@ -298,7 +308,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"yielding attitude\" hoặc \"yielding material\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     }
   ],
   "total": 6

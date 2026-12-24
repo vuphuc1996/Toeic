@@ -6,7 +6,8 @@
       "id": "naive-adj",
       "word": "naive",
       "phonetic": {
-        "us": "/naɪˈiːv/"
+        "us": "/naɪˈiːv/",
+        "uk": "/naɪˈiːv/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "naive assumption (giả định ngây thơ)",
+        "naive view (góc nhìn thiếu thực tế)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “ngây thơ; thiếu kinh nghiệm” gắn với ngữ cảnh công việc.",
@@ -44,7 +48,8 @@
       "id": "narrow-v",
       "word": "narrow",
       "phonetic": {
-        "us": "/ˈner.oʊ/"
+        "us": "/ˈner.oʊ/",
+        "uk": "/ˈner.əʊ/"
       },
       "senses": [
         {
@@ -75,7 +80,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "narrow the gap (thu hẹp khoảng cách)",
+        "narrow down choices (rút gọn phương án)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “thu hẹp; rút gọn” gắn với ngữ cảnh công việc.",
@@ -88,7 +96,8 @@
       "id": "native-adj",
       "word": "native",
       "phonetic": {
-        "us": "/ˈneɪ.tɪv/"
+        "us": "/ˈneɪ.tɪv/",
+        "uk": "/ˈneɪ.tɪv/"
       },
       "senses": [
         {
@@ -113,7 +122,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "native speaker (người bản ngữ)",
+        "native market (thị trường nội địa)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bản địa; tự nhiên (phần mềm)” gắn với ngữ cảnh công việc.",
@@ -126,7 +138,8 @@
       "id": "navigate-v",
       "word": "navigate",
       "phonetic": {
-        "us": "/ˈnæv.ɪ.ɡeɪt/"
+        "us": "/ˈnæv.ɪ.ɡeɪt/",
+        "uk": "/ˈnæv.ɪ.ɡeɪt/"
       },
       "senses": [
         {
@@ -157,7 +170,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "navigate regulations (xoay xở qua quy định)",
+        "navigate a menu (điều hướng trình đơn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “điều hướng; vượt qua” gắn với ngữ cảnh công việc.",
@@ -170,7 +186,8 @@
       "id": "neat-adj",
       "word": "neat",
       "phonetic": {
-        "us": "/niːt/"
+        "us": "/niːt/",
+        "uk": "/niːt/"
       },
       "senses": [
         {
@@ -195,7 +212,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "neat presentation (bài trình bày gọn gàng)",
+        "neat workspace (bàn làm việc ngăn nắp)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “gọn gàng; ngăn nắp” gắn với ngữ cảnh công việc.",
@@ -210,7 +230,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌne.sə.ˈse.rə.li/"
+        "us": "/ˌne.sə.ˈse.rə.li/",
+        "uk": "/ˌne.sə.ˈse.rə.li/"
       },
       "senses": [
         {
@@ -249,13 +270,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: necessary (adj). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "necessary-adj",
       "word": "necessary",
       "phonetic": {
-        "us": "/ˈnes.ə.ser.i/"
+        "us": "/ˈnes.ə.ser.i/",
+        "uk": "/ˈnes.ə.sə.ri/"
       },
       "senses": [
         {
@@ -307,13 +330,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: necessity (n), necessarily (adv). Nhớ theo cặp: đồng nghĩa ≈ essential, required; trái nghĩa ≠ unnecessary, optional."
     },
     {
       "id": "necessity-n",
       "word": "necessity",
       "phonetic": {
-        "us": "/nəˈses.ə.ti/"
+        "us": "/nəˈses.ə.ti/",
+        "uk": "/nəˈses.ə.ti/"
       },
       "senses": [
         {
@@ -338,7 +363,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "absolute necessity (nhu cầu cấp thiết)",
+        "out of necessity (vì hoàn cảnh bắt buộc)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “sự cần thiết; nhu yếu phẩm” gắn với ngữ cảnh công việc.",
@@ -381,13 +409,18 @@
       },
       "tips": "Mẹo: Neg- (phủ nhận) -> làm mất hiệu quả.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "negate the gains (làm mất hết thành quả)",
+        "negate a claim (phủ nhận tuyên bố)"
+      ]
     },
     {
       "id": "neglect-v",
       "word": "neglect",
       "phonetic": {
-        "us": "/nɪˈɡlekt/"
+        "us": "/nɪˈɡlekt/",
+        "uk": "/nɪˈɡlekt/"
       },
       "senses": [
         {
@@ -418,7 +451,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "neglect maintenance (bỏ bê bảo trì)",
+        "neglect duties (lơ là trách nhiệm)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “xao nhãng; bỏ bê” gắn với ngữ cảnh công việc.",
@@ -431,7 +467,8 @@
       "id": "negligence-n",
       "word": "negligence",
       "phonetic": {
-        "us": "/ˈneɡ.lə.dʒəns/"
+        "us": "/ˈneɡ.lə.dʒəns/",
+        "uk": "/ˈneɡ.lə.dʒəns/"
       },
       "senses": [
         {
@@ -466,13 +503,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ence thường đi với tính từ gốc đuôi -ent. Cụm hay ra thi: \"professional negligence\"."
     },
     {
       "id": "negligible-adj",
       "word": "negligible",
       "phonetic": {
-        "us": "/ˈneɡ.lə.dʒə.bəl/"
+        "us": "/ˈneɡ.lə.dʒə.bəl/",
+        "uk": "/ˈneɡ.lə.dʒə.bəl/"
       },
       "senses": [
         {
@@ -508,13 +547,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: negligible (không đáng kể, rất ít) ≠ negligent (cẩu thả, vô trách nhiệm). Đuôi -ible tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "negotiate-v",
       "word": "negotiate",
       "phonetic": {
-        "us": "/nɪˈɡoʊ.ʃi.eɪt/"
+        "us": "/nɪˈɡoʊ.ʃi.eɪt/",
+        "uk": "/nɪˈɡəʊ.ʃi.eɪt/"
       },
       "senses": [
         {
@@ -569,7 +610,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: negotiation (n), negotiator (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng bargain / discuss."
     },
     {
       "id": "negotiation-n",
@@ -577,7 +619,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/nɪˌɡoʊ.ʃiˈeɪ.ʃən/"
+        "us": "/nɪˌɡoʊ.ʃiˈeɪ.ʃən/",
+        "uk": "/nɪˌɡəʊ.ʃiˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -623,13 +666,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: negotiate (v), negotiator (n). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "negotiator-n",
       "word": "negotiator",
       "phonetic": {
-        "us": "/nɪˈɡoʊ.ʃi.eɪ.t̬ɚ/"
+        "us": "/nɪˈɡoʊ.ʃi.eɪ.t̬ɚ/",
+        "uk": "/nɪˈɡəʊ.ʃi.eɪ.tə/"
       },
       "senses": [
         {
@@ -673,13 +718,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: negotiate (v), negotiation (n). Cụm hay ra thi: \"chief negotiator\"."
     },
     {
       "id": "net-income-n",
       "word": "net income",
       "phonetic": {
-        "us": "/ˌnet ˈɪn.kʌm/"
+        "us": "/ˌnet ˈɪn.kʌm/",
+        "uk": "/ˌnet ˈɪn.kʌm/"
       },
       "senses": [
         {
@@ -714,13 +761,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"report net income\" hoặc \"net income after tax\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "net-worth-n",
       "word": "net worth",
       "phonetic": {
-        "us": "/ˌnetˈwɝːθ/"
+        "us": "/ˌnetˈwɝːθ/",
+        "uk": "/ˌnetˈwɜːθ/"
       },
       "senses": [
         {
@@ -755,7 +804,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"personal net worth\" hoặc \"high net worth individual\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "network-v",
@@ -763,14 +813,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈnet.wɝːk/"
+        "us": "/ˈnet.wɝːk/",
+        "uk": "/ˈnet.wɜːk/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "mạng lưới; kết nối",
-          "definition_en": "a group of connected people or systems",
+          "meaning_vi": "mở rộng mối quan hệ nghề nghiệp; kết nối mạng",
+          "definition_en": "to build professional contacts or link computers and systems together",
           "synonyms": [
             "system",
             "connection"
@@ -780,8 +831,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "mạng lưới; kết nối",
-          "definition_en": "a group of connected people or systems",
+          "meaning_vi": "mạng lưới (mối quan hệ/chi nhánh/máy tính)",
+          "definition_en": "an interconnected group of people, offices, systems, or devices",
           "synonyms": [
             "system",
             "connection"
@@ -815,13 +866,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng system / connection."
     },
     {
       "id": "neutral-adj",
       "word": "neutral",
       "phonetic": {
-        "us": "/ˈnuː.trəl/"
+        "us": "/ˈnuː.trəl/",
+        "uk": "/ˈnuː.trəl/"
       },
       "senses": [
         {
@@ -846,7 +899,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "neutral stance (lập trường trung lập)",
+        "neutral tone (giọng văn khách quan)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “trung lập; khách quan” gắn với ngữ cảnh công việc.",
@@ -859,7 +915,8 @@
       "id": "nevertheless-adj",
       "word": "nevertheless",
       "phonetic": {
-        "us": "/ˌne.vɚ.ðə.ˈles/"
+        "us": "/ˌne.vɚ.ðə.ˈles/",
+        "uk": "/ˌne.və.ðə.ˈles/"
       },
       "senses": [
         {
@@ -883,19 +940,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "difficult; nevertheless worthwhile (khó nhưng vẫn đáng làm)",
+        "delayed; nevertheless delivered (trễ nhưng vẫn giao)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -less mang nghĩa phủ định 'không có/thiếu', trái ngược với đuôi -ful. Cụm hay ra thi: \"difficult; nevertheless worthwhile (khó nhưng vẫn đáng làm)\"."
     },
     {
       "id": "no-show-n",
       "word": "no-show",
       "phonetic": {
-        "us": "/ˌnoʊˈʃoʊ/"
+        "us": "/ˌnoʊˈʃoʊ/",
+        "uk": "/ˌnəʊˈʃəʊ/"
       },
       "senses": [
         {
@@ -930,13 +992,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"no-show penalty\" hoặc \"no-show rate\"."
     },
     {
       "id": "nominal-adj",
       "word": "nominal",
       "phonetic": {
-        "us": "/ˈnɑː.mɪ.nəl/"
+        "us": "/ˈnɑː.mɪ.nəl/",
+        "uk": "/ˈnɒ.mɪ.nəl/"
       },
       "senses": [
         {
@@ -961,7 +1025,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "nominal fee (mức phí tượng trưng)",
+        "nominal value (mệnh giá danh nghĩa)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “tượng trưng (chi phí nhỏ); danh nghĩa” gắn với ngữ cảnh công việc.",
@@ -974,7 +1041,8 @@
       "id": "non-compliance-n",
       "word": "non-compliance",
       "phonetic": {
-        "us": "/ˌnɑːn.kəmˈplaɪ.əns/"
+        "us": "/ˌnɑːn.kəmˈplaɪ.əns/",
+        "uk": "/ˌnɒn.kəmˈplaɪ.əns/"
       },
       "senses": [
         {
@@ -1010,13 +1078,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"regulatory non-compliance\" hoặc \"non-compliance risk\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "non-compliant-adj",
       "word": "non-compliant",
       "phonetic": {
-        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/"
+        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/",
+        "uk": "/ˌnɒn.kəmˈplaɪ.ənt/"
       },
       "senses": [
         {
@@ -1052,13 +1122,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"non-compliant filing\" hoặc \"non-compliant product\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "non-disclosure-agreement-n",
       "word": "non-disclosure agreement",
       "phonetic": {
-        "us": "/ˌnɑːn.dɪˈskloʊ.ʒɚ əˌɡriː.mənt/"
+        "us": "/ˌnɑːn.dɪˈskloʊ.ʒɚ əˌɡriː.mənt/",
+        "uk": "/ˌnɒn.dɪˈskləʊ.ʒə əˌɡriː.mənt/"
       },
       "senses": [
         {
@@ -1093,13 +1165,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sign a non-disclosure agreement\" hoặc \"breach a non-disclosure agreement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "noncompliance-n",
       "word": "noncompliance",
       "phonetic": {
-        "us": "/ˌnɑn.kəm.ˈplaɪ.əns/"
+        "us": "/ˌnɑn.kəm.ˈplaɪ.əns/",
+        "uk": "/ˌnɒn.kəm.ˈplaɪ.əns/"
       },
       "senses": [
         {
@@ -1132,13 +1206,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"regulatory noncompliance\"."
     },
     {
       "id": "noncompliant-adj",
       "word": "noncompliant",
       "phonetic": {
-        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/"
+        "us": "/ˌnɑːn.kəmˈplaɪ.ənt/",
+        "uk": "/ˌnɒn.kəmˈplaɪ.ənt/"
       },
       "senses": [
         {
@@ -1171,13 +1247,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"noncompliant equipment\" hoặc \"noncompliant supplier\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "norm-n",
       "word": "norm",
       "phonetic": {
-        "us": "/nɔːrm/"
+        "us": "/nɔːrm/",
+        "uk": "/nɔːm/"
       },
       "senses": [
         {
@@ -1202,7 +1280,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "industry norm (thông lệ ngành)",
+        "depart from the norm (khác chuẩn thông thường)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “chuẩn mực; thông lệ” gắn với ngữ cảnh công việc.",
@@ -1215,7 +1296,8 @@
       "id": "notable-adj",
       "word": "notable",
       "phonetic": {
-        "us": "/ˈnoʊ.tə.bəl/"
+        "us": "/ˈnoʊ.tə.bəl/",
+        "uk": "/ˈnəʊ.tə.bəl/"
       },
       "senses": [
         {
@@ -1240,7 +1322,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "notable exception (ngoại lệ đáng chú ý)",
+        "notable growth (tăng trưởng nổi bật)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng chú ý; nổi bật” gắn với ngữ cảnh công việc.",
@@ -1253,7 +1338,8 @@
       "id": "notarize-v",
       "word": "notarize",
       "phonetic": {
-        "us": "/ˈnoʊ.t̬ə.raɪz/"
+        "us": "/ˈnoʊ.t̬ə.raɪz/",
+        "uk": "/ˈnəʊ.tə.raɪz/"
       },
       "senses": [
         {
@@ -1298,13 +1384,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: notarized (adj). Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise)."
     },
     {
       "id": "notarized-adj",
       "word": "notarized",
       "phonetic": {
-        "us": "/ˈnoʊ.tə.raɪzd/"
+        "us": "/ˈnoʊ.tə.raɪzd/",
+        "uk": "/ˈnəʊ.tə.raɪzd/"
       },
       "senses": [
         {
@@ -1343,13 +1431,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: notarize (v). Cụm hay ra thi: \"notarized document\"."
     },
     {
       "id": "notice-nv",
       "word": "notice",
       "phonetic": {
-        "us": "/ˈnoʊ.t̬ɪs/"
+        "us": "/ˈnoʊ.t̬ɪs/",
+        "uk": "/ˈnəʊ.tɪs/"
       },
       "senses": [
         {
@@ -1410,13 +1500,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng announcement / notification."
     },
     {
       "id": "notice-period-n",
       "word": "notice period",
       "phonetic": {
-        "us": "/ˈnoʊ.tɪs ˈpɪr.i.əd/"
+        "us": "/ˈnoʊ.tɪs ˈpɪr.i.əd/",
+        "uk": "/ˈnəʊ.tɪs ˈpɪr.i.əd/"
       },
       "senses": [
         {
@@ -1451,13 +1543,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"serve a notice period\" hoặc \"contractual notice period\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "notice-to-vacate-n",
       "word": "notice to vacate",
       "phonetic": {
-        "us": "/ˈnoʊ.tɪs tuː ˈveɪ.keɪt/"
+        "us": "/ˈnoʊ.tɪs tuː ˈveɪ.keɪt/",
+        "uk": "/ˈnəʊ.tɪs tuː ˈveɪ.keɪt/"
       },
       "senses": [
         {
@@ -1492,7 +1586,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"issue a notice to vacate\" hoặc \"notice to vacate period\"."
     },
     {
       "id": "notify-v",
@@ -1500,7 +1595,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈnoʊ.t̬ə.faɪ/"
+        "us": "/ˈnoʊ.t̬ə.faɪ/",
+        "uk": "/ˈnəʊ.tə.faɪ/"
       },
       "senses": [
         {
@@ -1543,13 +1639,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ inform, announce; trái nghĩa ≠ conceal. Cụm hay ra thi: \"notify customers\"."
     },
     {
       "id": "notion-n",
       "word": "notion",
       "phonetic": {
-        "us": "/ˈnoʊ.ʃən/"
+        "us": "/ˈnoʊ.ʃən/",
+        "uk": "/ˈnəʊ.ʃən/"
       },
       "senses": [
         {
@@ -1574,7 +1672,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "reject the notion (bác bỏ quan niệm)",
+        "vague notion (ý niệm mơ hồ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “khái niệm; quan niệm” gắn với ngữ cảnh công việc.",
@@ -1587,7 +1688,8 @@
       "id": "novel-adj",
       "word": "novel",
       "phonetic": {
-        "us": "/ˈnɑː.vəl/"
+        "us": "/ˈnɑː.vəl/",
+        "uk": "/ˈnɒv.əl/"
       },
       "senses": [
         {
@@ -1612,7 +1714,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "novel approach (cách tiếp cận mới mẻ)",
+        "novel concept (ý tưởng sáng tạo)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “mới lạ; độc đáo” gắn với ngữ cảnh công việc.",
@@ -1625,7 +1730,8 @@
       "id": "nuance-n",
       "word": "nuance",
       "phonetic": {
-        "us": "/ˈnuː.ɑːns/"
+        "us": "/ˈnuː.ɑːns/",
+        "uk": "/ˈnjuː.ɑːns/"
       },
       "senses": [
         {
@@ -1650,7 +1756,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "subtle nuance (sắc thái tinh tế)",
+        "grasp the nuances (hiểu tường tận sắc thái)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sắc thái tinh tế” gắn với ngữ cảnh công việc.",
@@ -1693,7 +1802,11 @@
       },
       "tips": "Mẹo: Đồng nghĩa với 'void / invalidate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "nullify a contract (vô hiệu hóa hợp đồng)",
+        "nullify the effect (triệt tiêu tác dụng)"
+      ]
     },
     {
       "id": "negligent-a",
@@ -1722,7 +1835,11 @@
       "tips": "Mẹo: Negligent in + V-ing.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "negligent handling (xử lý cẩu thả)",
+        "found negligent (bị kết luận tắc trách)"
+      ]
     },
     {
       "id": "niche-n",
@@ -1751,7 +1868,11 @@
       "tips": "Mẹo: Niche market/product.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "carve out a niche (tạo chỗ đứng riêng)",
+        "profitable niche (phân khúc ngách sinh lời)"
+      ]
     }
   ],
   "total": 41

@@ -6,7 +6,8 @@
       "id": "xray-n",
       "word": "X-ray",
       "phonetic": {
-        "us": "/ˈeks.reɪ/"
+        "us": "/ˈeks.reɪ/",
+        "uk": "/ˈeks.reɪ/"
       },
       "senses": [
         {
@@ -42,7 +43,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng radiograph. Cụm hay ra thi: \"X-ray image\"."
     }
   ],
   "total": 1

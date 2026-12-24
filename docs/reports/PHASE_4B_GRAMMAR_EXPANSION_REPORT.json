@@ -8,10 +8,11 @@
   "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateStatus": "UNCHANGED",
   "status": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "DEPLOY": "NOT_VERIFIED",
-    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+    "COMMIT": "OWNER_REPORTED_PUSHED",
+    "PUSH": "OWNER_REPORTED_PUSHED",
+    "DEPLOY": "NOT_VERIFIED_IN_CONTAINER",
+    "OWNER_PUSHED_BASELINE_SHA": "6932c69d8a6855bc0854177b2fe40e475c8d227d",
+    "REASON": "Owner provided Phase 4B baseline SHA 6932c69d8a6855bc0854177b2fe40e475c8d227d for Phase 5; container has no .git directory, gh CLI, or GitHub token to verify remotely."
   },
   "kpis": {
     "LESSONS_COVERED": "154 / 154",

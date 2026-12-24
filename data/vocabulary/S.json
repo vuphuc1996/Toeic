@@ -43,13 +43,15 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng study leave. Cụm hay ra thi: \"take a sabbatical\"."
     },
     {
       "id": "sabotage-v",
       "word": "sabotage",
       "phonetic": {
-        "us": "/ˈsæb.ə.tɑːʒ/"
+        "us": "/ˈsæb.ə.tɑːʒ/",
+        "uk": "/ˈsæb.ə.tɒʒ/"
       },
       "senses": [
         {
@@ -80,7 +82,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sabotage negotiations (phá hoại đàm phán)",
+        "deliberate sabotage (hành vi phá hoại cố ý)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “phá hoại ngầm” gắn với ví dụ công sở.",
@@ -93,7 +98,8 @@
       "id": "safeguard-n",
       "word": "safeguard",
       "phonetic": {
-        "us": "/ˈseɪf.ɡɑːrd/"
+        "us": "/ˈseɪf.ɡɑːrd/",
+        "uk": "/ˈseɪf.ɡɑːd/"
       },
       "senses": [
         {
@@ -129,7 +135,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"privacy safeguard\" hoặc \"built-in safeguard\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "safety-n",
@@ -137,7 +144,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈseɪf.ti/"
+        "us": "/ˈseɪf.ti/",
+        "uk": "/ˈseɪf.ti/"
       },
       "senses": [
         {
@@ -161,17 +169,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "workplace safety (an toàn lao động)",
+        "safety drill (diễn tập an toàn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"workplace safety (an toàn lao động)\" hoặc \"safety drill (diễn tập an toàn)\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "safety-inspection-n",
       "word": "safety inspection",
       "phonetic": {
-        "us": "/ˈseɪf.ti ɪnˈspek.ʃən/"
+        "us": "/ˈseɪf.ti ɪnˈspek.ʃən/",
+        "uk": "/ˈseɪf.ti ɪnˈspek.ʃən/"
       },
       "senses": [
         {
@@ -206,13 +219,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"conduct a safety inspection\" hoặc \"safety inspection checklist\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "safety-protocol-n",
       "word": "safety protocol",
       "phonetic": {
-        "us": "/ˈseɪf.ti ˌproʊ.tə.kɔl/"
+        "us": "/ˈseɪf.ti ˌproʊ.tə.kɔl/",
+        "uk": "/ˈseɪf.ti ˌprəʊ.tə.kɔl/"
       },
       "senses": [
         {
@@ -248,13 +263,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"follow the safety protocol\" hoặc \"safety protocol training\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "safety-stock-n",
       "word": "safety stock",
       "phonetic": {
-        "us": "/ˈseɪf.ti stɑːk/"
+        "us": "/ˈseɪf.ti stɑːk/",
+        "uk": "/ˈseɪf.ti stɒk/"
       },
       "senses": [
         {
@@ -289,7 +306,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"maintain safety stock\" hoặc \"safety stock level\"."
     },
     {
       "id": "salary-n",
@@ -297,7 +315,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsæl.ɚ.i/"
+        "us": "/ˈsæl.ɚ.i/",
+        "uk": "/ˈsæl.ə.ri/"
       },
       "senses": [
         {
@@ -332,13 +351,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng pay / wages. Cụm hay ra thi: \"annual salary\"."
     },
     {
       "id": "sales-forecast-n",
       "word": "sales forecast",
       "phonetic": {
-        "us": "/seɪlz ˈfɔːr.kæst/"
+        "us": "/seɪlz ˈfɔːr.kæst/",
+        "uk": "/seɪlz ˈfɔː.kɑːst/"
       },
       "senses": [
         {
@@ -373,13 +394,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"quarterly sales forecast\" hoặc \"revise the sales forecast\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "sales-tax-n",
       "word": "sales tax",
       "phonetic": {
-        "us": "/ˈseɪlz ˌtæks/"
+        "us": "/ˈseɪlz ˌtæks/",
+        "uk": "/ˈseɪlz ˌtæks/"
       },
       "senses": [
         {
@@ -415,13 +438,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"collect sales tax\" hoặc \"sales tax rate\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "salient-adj",
       "word": "salient",
       "phonetic": {
-        "us": "/ˈseɪ.li.ənt/"
+        "us": "/ˈseɪ.li.ənt/",
+        "uk": "/ˈseɪ.li.ənt/"
       },
       "senses": [
         {
@@ -446,7 +471,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "salient feature (điểm nổi bật)",
+        "salient points (những ý cốt lõi)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “nổi bật; trọng tâm” gắn với ví dụ công sở.",
@@ -459,7 +487,8 @@
       "id": "salvage-v",
       "word": "salvage",
       "phonetic": {
-        "us": "/ˈsæl.vɪdʒ/"
+        "us": "/ˈsæl.vɪdʒ/",
+        "uk": "/ˈsæl.vɪdʒ/"
       },
       "senses": [
         {
@@ -490,7 +519,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "salvage a deal (vãn hồi thương vụ)",
+        "salvage equipment (cứu vớt thiết bị hỏng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “cứu vãn; tận dụng lại” gắn với ví dụ công sở.",
@@ -505,14 +537,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsæm.pəl/"
+        "us": "/ˈsæm.pəl/",
+        "uk": "/ˈsɑːm.pəl/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "mẫu; lấy mẫu",
-          "definition_en": "a small part used to show or test the whole",
+          "meaning_vi": "lấy mẫu thử; dùng thử sản phẩm",
+          "definition_en": "to take a small portion to test quality, or try a small amount of something",
           "synonyms": [
             "specimen",
             "example"
@@ -522,8 +555,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "mẫu; lấy mẫu",
-          "definition_en": "a small part used to show or test the whole",
+          "meaning_vi": "mẫu thử, hàng mẫu đại diện",
+          "definition_en": "a small part or single item shown or tested to represent the whole batch",
           "synonyms": [
             "specimen",
             "example"
@@ -557,13 +590,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng specimen / example."
     },
     {
       "id": "sanction-n",
       "word": "sanction",
       "phonetic": {
-        "us": "/ˈsæŋk.ʃən/"
+        "us": "/ˈsæŋk.ʃən/",
+        "uk": "/ˈsæŋk.ʃən/"
       },
       "senses": [
         {
@@ -588,7 +623,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "trade sanctions (lệnh trừng phạt thương mại)",
+        "impose sanctions (áp đặt chế tài)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “chế tài; sự phê chuẩn” gắn với ví dụ công sở.",
@@ -603,7 +641,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌsæn.əˈteɪ.ʃən/"
+        "us": "/ˌsæn.əˈteɪ.ʃən/",
+        "uk": "/ˌsæn.əˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -627,11 +666,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sanitation standards (tiêu chuẩn vệ sinh)",
+        "sanitation crew (đội vệ sinh)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"sanitation standards (tiêu chuẩn vệ sinh)\"."
     },
     {
       "id": "sanitize-n",
@@ -639,7 +682,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsæn.ə.taɪz/"
+        "us": "/ˈsæn.ə.taɪz/",
+        "uk": "/ˈsæn.ə.taɪz/"
       },
       "senses": [
         {
@@ -676,7 +720,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"sanitize equipment\"."
     },
     {
       "id": "satisfy-v",
@@ -684,7 +729,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsæt̬.ɪs.faɪ/"
+        "us": "/ˈsæt̬.ɪs.faɪ/",
+        "uk": "/ˈsæt.ɪs.faɪ/"
       },
       "senses": [
         {
@@ -727,7 +773,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ please, meet; trái nghĩa ≠ disappoint. Cụm hay ra thi: \"satisfy a requirement\"."
     },
     {
       "id": "saturate-v",
@@ -756,7 +803,11 @@
       "tips": "Mẹo: Saturated market.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "saturate the market (làm bão hòa thị trường)",
+        "saturated sector (ngành đã quá nhiều đối thủ)"
+      ]
     },
     {
       "id": "saturday-n",
@@ -794,7 +845,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Ghi nhớ qua cụm chuẩn: \"Saturday morning\"."
     },
     {
       "id": "savings-account-n",
@@ -802,7 +854,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈseɪ.vɪŋz əˌkaʊnt/"
+        "us": "/ˈseɪ.vɪŋz əˌkaʊnt/",
+        "uk": "/ˈseɪ.vɪŋz əˌkaʊnt/"
       },
       "senses": [
         {
@@ -826,11 +879,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "open a savings account (mở sổ tiết kiệm)",
+        "high-yield savings account (tài khoản tiết kiệm lãi suất cao)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"open a savings account (mở sổ tiết kiệm)\" hoặc \"high-yield savings account (tài khoản tiết kiệm lãi suất cao)\"."
     },
     {
       "id": "scaffold-n",
@@ -838,7 +895,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈskæf.oʊld/"
+        "us": "/ˈskæf.oʊld/",
+        "uk": "/ˈskæf.əʊld/"
       },
       "senses": [
         {
@@ -862,11 +920,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "erect a scaffold (dựng giàn giáo)",
+        "safety scaffold (giàn giáo an toàn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"erect a scaffold (dựng giàn giáo)\" hoặc \"safety scaffold (giàn giáo an toàn)\"."
     },
     {
       "id": "scaffolding-n",
@@ -906,13 +968,15 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"erect scaffolding\" hoặc \"metal scaffolding\"."
     },
     {
       "id": "scale-n",
       "word": "scale",
       "phonetic": {
-        "us": "/skeɪl/"
+        "us": "/skeɪl/",
+        "uk": "/skeɪl/"
       },
       "senses": [
         {
@@ -937,7 +1001,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "economies of scale (lợi thế quy mô)",
+        "on a large scale (trên quy mô lớn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “quy mô; cái cân” gắn với ví dụ công sở.",
@@ -950,7 +1017,8 @@
       "id": "scan-v",
       "word": "scan",
       "phonetic": {
-        "us": "/skæn/"
+        "us": "/skæn/",
+        "uk": "/skæn/"
       },
       "senses": [
         {
@@ -981,7 +1049,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "scan a document (quét tài liệu)",
+        "scan a QR code (quét mã QR)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “quét (mã/tài liệu)” gắn với ví dụ công sở.",
@@ -994,7 +1065,8 @@
       "id": "scarce-adj",
       "word": "scarce",
       "phonetic": {
-        "us": "/skers/"
+        "us": "/skers/",
+        "uk": "/skeəs/"
       },
       "senses": [
         {
@@ -1019,7 +1091,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "scarce resources (nguồn lực khan hiếm)",
+        "scarce supply (nguồn cung hạn chế)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “khan hiếm” gắn với ví dụ công sở.",
@@ -1055,13 +1130,18 @@
       "tips": "Mẹo: Scarcity of + nguyên liệu.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "water scarcity (tình trạng thiếu nước)",
+        "labor scarcity (khan hiếm lao động)"
+      ]
     },
     {
       "id": "schedule-nv",
       "word": "schedule",
       "phonetic": {
-        "us": "/ˈskedʒ.uːl/"
+        "us": "/ˈskedʒ.uːl/",
+        "uk": "/ˈʃed.juːl/"
       },
       "senses": [
         {
@@ -1133,7 +1213,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: scheduled (adj), scheduling (n)."
     },
     {
       "id": "scholarship-n",
@@ -1141,7 +1222,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈskɑː.lɚ.ʃɪp/"
+        "us": "/ˈskɑː.lɚ.ʃɪp/",
+        "uk": "/ˈskɒ.lə.ʃɪp/"
       },
       "senses": [
         {
@@ -1165,17 +1247,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "award a scholarship (trao học bổng)",
+        "merit scholarship (học bổng thành tích)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ship tạo danh từ chỉ vị trí, mối quan hệ hoặc kỹ năng. Cụm hay ra thi: \"award a scholarship (trao học bổng)\"."
     },
     {
       "id": "scrap-nv",
       "word": "scrap",
       "phonetic": {
-        "us": "/skræp/"
+        "us": "/skræp/",
+        "uk": "/skræp/"
       },
       "senses": [
         {
@@ -1230,13 +1317,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"scrap material\"."
     },
     {
       "id": "screen-v",
       "word": "screen",
       "phonetic": {
-        "us": "/skriːn/"
+        "us": "/skriːn/",
+        "uk": "/skriːn/"
       },
       "senses": [
         {
@@ -1267,7 +1356,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "screen applicants (sàng lọc ứng viên)",
+        "screen incoming calls (lọc cuộc gọi đến)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “sàng lọc; kiểm tra an ninh” gắn với ví dụ công sở.",
@@ -1280,7 +1372,8 @@
       "id": "scrutinize-v",
       "word": "scrutinize",
       "phonetic": {
-        "us": "/ˈskruː.t̬ən.aɪz/"
+        "us": "/ˈskruː.t̬ən.aɪz/",
+        "uk": "/ˈskruː.tən.aɪz/"
       },
       "senses": [
         {
@@ -1322,13 +1415,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"scrutinize financial records\"."
     },
     {
       "id": "seal-v",
       "word": "seal",
       "phonetic": {
-        "us": "/siːl/"
+        "us": "/siːl/",
+        "uk": "/siːl/"
       },
       "senses": [
         {
@@ -1359,7 +1454,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "seal an envelope (dán kín phong bì)",
+        "seal a contract (chốt hợp đồng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “niêm phong; dán kín” gắn với ví dụ công sở.",
@@ -1372,7 +1470,8 @@
       "id": "seat-assignment-n",
       "word": "seat assignment",
       "phonetic": {
-        "us": "/siːt əˈsaɪn.mənt/"
+        "us": "/siːt əˈsaɪn.mənt/",
+        "uk": "/siːt əˈsaɪn.mənt/"
       },
       "senses": [
         {
@@ -1407,7 +1506,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"confirm seat assignment\" hoặc \"boarding pass seat assignment\"."
     },
     {
       "id": "section-n",
@@ -1451,13 +1551,15 @@
         "section of a report"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ part, division; trái nghĩa ≠ whole. Cụm hay ra thi: \"sales section\"."
     },
     {
       "id": "secure-adj",
       "word": "secure",
       "phonetic": {
-        "us": "/sɪˈkjʊr/"
+        "us": "/sɪˈkjʊr/",
+        "uk": "/sɪˈkjʊə/"
       },
       "senses": [
         {
@@ -1482,7 +1584,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "secure connection (kết nối bảo mật)",
+        "secure storage (kho lưu trữ an toàn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “an toàn; bảo mật” gắn với ví dụ công sở.",
@@ -1495,7 +1600,8 @@
       "id": "security-n",
       "word": "security",
       "phonetic": {
-        "us": "/sɪk.ˈjʊ.rə.ti/"
+        "us": "/sɪk.ˈjʊ.rə.ti/",
+        "uk": "/sɪk.ˈjʊ.rə.ti/"
       },
       "senses": [
         {
@@ -1531,13 +1637,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"building security\"."
     },
     {
       "id": "security-deposit-n",
       "word": "security deposit",
       "phonetic": {
-        "us": "/sɪˈkjʊr.ə.ti dɪˈpɑː.zɪt/"
+        "us": "/sɪˈkjʊr.ə.ti dɪˈpɑː.zɪt/",
+        "uk": "/sɪˈkjʊə.rə.ti dɪˈpɒz.ɪt/"
       },
       "senses": [
         {
@@ -1572,13 +1680,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"refundable security deposit\" hoặc \"pay a security deposit\"."
     },
     {
       "id": "segment-n",
       "word": "segment",
       "phonetic": {
-        "us": "/ˈseɡ.mənt/"
+        "us": "/ˈseɡ.mənt/",
+        "uk": "/ˈseɡ.mənt/"
       },
       "senses": [
         {
@@ -1603,7 +1713,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "market segment (phân khúc thị trường)",
+        "customer segment (nhóm khách hàng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phân khúc; đoạn” gắn với ví dụ công sở.",
@@ -1639,7 +1752,11 @@
       "tips": "Mẹo: Seize an opportunity.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "seize an opportunity (chớp cơ hội)",
+        "seize assets (tịch thu tài sản)"
+      ]
     },
     {
       "id": "select-v",
@@ -1647,7 +1764,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈlekt/"
+        "us": "/səˈlekt/",
+        "uk": "/səˈlekt/"
       },
       "senses": [
         {
@@ -1690,7 +1808,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ choose, pick; trái nghĩa ≠ reject. Cụm hay ra thi: \"select an option\"."
     },
     {
       "id": "seminar-n",
@@ -1698,7 +1817,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsem.ə.nɑːr/"
+        "us": "/ˈsem.ə.nɑːr/",
+        "uk": "/ˈsem.ə.nɑː/"
       },
       "senses": [
         {
@@ -1722,11 +1842,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "training seminar (hội thảo đào tạo)",
+        "attend a seminar (tham dự chuyên đề)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"training seminar (hội thảo đào tạo)\" hoặc \"attend a seminar (tham dự chuyên đề)\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "senior-adj",
@@ -1734,14 +1858,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsiː.njɚ/"
+        "us": "/ˈsiː.njɚ/",
+        "uk": "/ˈsiː.njə/"
       },
       "senses": [
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "cấp cao; thâm niên",
-          "definition_en": "having a higher position or more experience",
+          "meaning_vi": "cấp cao, có nhiều thâm niên và kinh nghiệm",
+          "definition_en": "holding a higher rank, greater authority, or more years of experience",
           "synonyms": [
             "experienced",
             "high-ranking"
@@ -1753,8 +1878,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "cấp cao; thâm niên",
-          "definition_en": "having a higher position or more experience",
+          "meaning_vi": "người cao niên; nhân sự cấp cao",
+          "definition_en": "an older adult, or a colleague with higher rank or longer service",
           "synonyms": [
             "experienced",
             "high-ranking"
@@ -1784,13 +1909,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ experienced, high-ranking; trái nghĩa ≠ junior."
     },
     {
       "id": "sensitive-adj",
       "word": "sensitive",
       "phonetic": {
-        "us": "/ˈsen.sə.tɪv/"
+        "us": "/ˈsen.sə.tɪv/",
+        "uk": "/ˈsen.sə.tɪv/"
       },
       "senses": [
         {
@@ -1815,7 +1942,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "sensitive data (dữ liệu nhạy cảm)",
+        "price-sensitive (nhạy cảm về giá)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; bảo mật” gắn với ví dụ công sở.",
@@ -1828,7 +1958,8 @@
       "id": "separately-adv",
       "word": "separately",
       "phonetic": {
-        "us": "/ˈsep.ɚ.ət.li/"
+        "us": "/ˈsep.ɚ.ət.li/",
+        "uk": "/ˈsep.ə.rət.li/"
       },
       "senses": [
         {
@@ -1864,7 +1995,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"sold separately\"."
     },
     {
       "id": "service-n",
@@ -1908,13 +2040,15 @@
         "maintenance service"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ assistance, support; trái nghĩa ≠ disservice. Cụm hay ra thi: \"customer service\"."
     },
     {
       "id": "service-charge-n",
       "word": "service charge",
       "phonetic": {
-        "us": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/"
+        "us": "/ˈsɝː.vɪs ˌtʃɑːrdʒ/",
+        "uk": "/ˈsɜː.vɪs ˌtʃɑːdʒ/"
       },
       "senses": [
         {
@@ -1949,13 +2083,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"monthly service charge\" hoặc \"service charge notice\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "service-interval-n",
       "word": "service interval",
       "phonetic": {
-        "us": "/ˈsɝ.vɪs ˌɪn.tɚ.vəl/"
+        "us": "/ˈsɝ.vɪs ˌɪn.tɚ.vəl/",
+        "uk": "/ˈsɜː.vɪs ˌɪn.tə.vəl/"
       },
       "senses": [
         {
@@ -1991,13 +2127,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"recommended service interval\" hoặc \"service interval reminder\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "service-request-n",
       "word": "service request",
       "phonetic": {
-        "us": "/ˈsɜːr.vɪs rɪˈkwest/"
+        "us": "/ˈsɜːr.vɪs rɪˈkwest/",
+        "uk": "/ˈsɜː.vɪs rɪˈkwest/"
       },
       "senses": [
         {
@@ -2032,13 +2170,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"submit a service request\" hoặc \"service request form\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "session-n",
       "word": "session",
       "phonetic": {
-        "us": "/ˈseʃ.ən/"
+        "us": "/ˈseʃ.ən/",
+        "uk": "/ˈseʃ.ən/"
       },
       "senses": [
         {
@@ -2063,7 +2203,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "breakout session (phiên thảo luận nhóm)",
+        "Q&A session (phiên hỏi đáp)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “phiên họp; buổi đào tạo” gắn với ví dụ công sở.",
@@ -2078,7 +2221,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈset̬.əl/"
+        "us": "/ˈset̬.əl/",
+        "uk": "/ˈset.əl/"
       },
       "senses": [
         {
@@ -2127,13 +2271,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: settlement (n). Nhớ theo cặp: đồng nghĩa ≈ resolve, pay; trái nghĩa ≠ dispute."
     },
     {
       "id": "settlement-n",
       "word": "settlement",
       "phonetic": {
-        "us": "/ˈsetəlmənt/"
+        "us": "/ˈsetəlmənt/",
+        "uk": "/ˈsetəlmənt/"
       },
       "senses": [
         {
@@ -2174,7 +2320,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: settle (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "sever-v",
@@ -2210,13 +2357,18 @@
       },
       "tips": "Mẹo: 'sever ties / relations'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "sever ties (cắt đứt quan hệ)",
+        "sever a contract (chấm dứt hợp đồng)"
+      ]
     },
     {
       "id": "severance-n",
       "word": "severance",
       "phonetic": {
-        "us": "/ˈsev.ɚ.əns/"
+        "us": "/ˈsev.ɚ.əns/",
+        "uk": "/ˈsev.ə.rəns/"
       },
       "senses": [
         {
@@ -2249,13 +2401,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"severance pay\"."
     },
     {
       "id": "severance-pay-n",
       "word": "severance pay",
       "phonetic": {
-        "us": "/ˈsev.ər.əns peɪ/"
+        "us": "/ˈsev.ər.əns peɪ/",
+        "uk": "/ˈsev.ər.əns peɪ/"
       },
       "senses": [
         {
@@ -2288,13 +2442,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"receive severance pay\" hoặc \"severance pay package\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "shareholder-n",
       "word": "shareholder",
       "phonetic": {
-        "us": "/ˈʃerˌhoʊldɚ/"
+        "us": "/ˈʃerˌhoʊldɚ/",
+        "uk": "/ˈʃerˌhəʊldə/"
       },
       "senses": [
         {
@@ -2329,7 +2485,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"major shareholder\" hoặc \"shareholder meeting\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "shelter-nv",
@@ -2337,21 +2494,22 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈʃel.tɚ/"
+        "us": "/ˈʃel.tɚ/",
+        "uk": "/ˈʃel.tə/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "nơi trú ẩn; che chở",
-          "definition_en": "a place that protects people from bad weather",
+          "meaning_vi": "nơi trú ẩn, mái che bảo vệ",
+          "definition_en": "a place or structure providing protection from weather, danger, or harm",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
         },
         {
           "pos": "v",
-          "meaning_vi": "nơi trú ẩn; che chở",
-          "definition_en": "a place that protects people from bad weather",
+          "meaning_vi": "che chở, bảo vệ; tránh trú",
+          "definition_en": "to protect someone or something from bad weather or harm, or take refuge",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "A2"
@@ -2382,13 +2540,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"seek shelter from bad weather\"."
     },
     {
       "id": "shipment-n",
       "word": "shipment",
       "phonetic": {
-        "us": "/ˈʃɪp.mənt/"
+        "us": "/ˈʃɪp.mənt/",
+        "uk": "/ˈʃɪp.mənt/"
       },
       "senses": [
         {
@@ -2437,13 +2597,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: ship (v/n), shipping (n). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "shipment-tracking-n",
       "word": "shipment tracking",
       "phonetic": {
-        "us": "/ˈʃɪp.mənt ˌtræk.ɪŋ/"
+        "us": "/ˈʃɪp.mənt ˌtræk.ɪŋ/",
+        "uk": "/ˈʃɪp.mənt ˌtræk.ɪŋ/"
       },
       "senses": [
         {
@@ -2479,13 +2641,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"shipment tracking number\" hoặc \"shipment tracking system\"."
     },
     {
       "id": "shipper-n",
       "word": "shipper",
       "phonetic": {
-        "us": "/ˈʃɪp.ɚ/"
+        "us": "/ˈʃɪp.ɚ/",
+        "uk": "/ˈʃɪp.ə/"
       },
       "senses": [
         {
@@ -2520,7 +2684,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"freight shipper\" hoặc \"commercial shipper\"."
     },
     {
       "id": "shipping-n",
@@ -2528,7 +2693,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈʃɪ.pɪŋ/"
+        "us": "/ˈʃɪ.pɪŋ/",
+        "uk": "/ˈʃɪ.pɪŋ/"
       },
       "senses": [
         {
@@ -2567,13 +2733,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: shipment (n). Cụm hay ra thi: \"free shipping\"."
     },
     {
       "id": "shortage-n",
       "word": "shortage",
       "phonetic": {
-        "us": "/ˈʃɔːr.t̬ɪdʒ/"
+        "us": "/ˈʃɔːr.t̬ɪdʒ/",
+        "uk": "/ˈʃɔː.tɪdʒ/"
       },
       "senses": [
         {
@@ -2606,13 +2774,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: shortage (thiếu nguồn cung/nhân lực) ≠ shortfall (mức hụt so với chỉ tiêu/dự toán). Cụm hay ra thi: \"labor shortage\"."
     },
     {
       "id": "shortfall-n",
       "word": "shortfall",
       "phonetic": {
-        "us": "/ˈʃɔːrt.fɑːl/"
+        "us": "/ˈʃɔːrt.fɑːl/",
+        "uk": "/ˈʃɔːt.fɒl/"
       },
       "senses": [
         {
@@ -2648,7 +2818,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"budget shortfall\" hoặc \"funding shortfall\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "shredder-n",
@@ -2690,7 +2861,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng paper shredder. Cụm hay ra thi: \"paper shredder\"."
     },
     {
       "id": "shrewd-a",
@@ -2719,13 +2891,18 @@
       "tips": "Mẹo: Shrewd investor/move.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "shrewd negotiator (nhà đàm phán sắc sảo)",
+        "shrewd investment (khoản đầu tư khôn ngoan)"
+      ]
     },
     {
       "id": "shuttle-n",
       "word": "shuttle",
       "phonetic": {
-        "us": "/ˈʃʌ.təl/"
+        "us": "/ˈʃʌ.təl/",
+        "uk": "/ˈʃʌ.təl/"
       },
       "senses": [
         {
@@ -2761,13 +2938,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"airport shuttle\" hoặc \"shuttle bus\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "shuttle-bus-n",
       "word": "shuttle bus",
       "phonetic": {
-        "us": "/ˈʃʌt.əl bʌs/"
+        "us": "/ˈʃʌt.əl bʌs/",
+        "uk": "/ˈʃʌt.əl bʌs/"
       },
       "senses": [
         {
@@ -2802,13 +2981,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"airport shuttle bus\" hoặc \"complimentary shuttle bus\"."
     },
     {
       "id": "sick-leave-n",
       "word": "sick leave",
       "phonetic": {
-        "us": "/ˈsɪk ˌliːv/"
+        "us": "/ˈsɪk ˌliːv/",
+        "uk": "/ˈsɪk ˌliːv/"
       },
       "senses": [
         {
@@ -2843,13 +3024,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"take sick leave\" hoặc \"paid sick leave\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "signatory-n",
       "word": "signatory",
       "phonetic": {
-        "us": "/ˈsɪɡ.nə.ˌtɔ.ri/"
+        "us": "/ˈsɪɡ.nə.ˌtɔ.ri/",
+        "uk": "/ˈsɪɡ.nə.tri/"
       },
       "senses": [
         {
@@ -2884,13 +3067,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"authorized signatory\" hoặc \"signatory party\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "signature-n",
       "word": "signature",
       "phonetic": {
-        "us": "/ˈsɪɡ.nə.tʃɚ/"
+        "us": "/ˈsɪɡ.nə.tʃɚ/",
+        "uk": "/ˈsɪɡ.nə.tʃə/"
       },
       "senses": [
         {
@@ -2925,7 +3110,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"electronic signature\" hoặc \"authorized signature\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "significant-adj",
@@ -2933,7 +3119,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/sɪɡˈnɪf.ɪ.kənt/"
+        "us": "/sɪɡˈnɪf.ɪ.kənt/",
+        "uk": "/sɪɡˈnɪf.ɪ.kənt/"
       },
       "senses": [
         {
@@ -2970,7 +3157,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ substantial, important; trái nghĩa ≠ insignificant. Cụm hay ra thi: \"significant increase\"."
     },
     {
       "id": "similar-adj",
@@ -2978,7 +3166,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsɪm.ə.lɚ/"
+        "us": "/ˈsɪm.ə.lɚ/",
+        "uk": "/ˈsɪm.ə.lə/"
       },
       "senses": [
         {
@@ -3015,7 +3204,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ alike, comparable; trái nghĩa ≠ different. Cụm hay ra thi: \"similar products\"."
     },
     {
       "id": "simulate-v",
@@ -3044,7 +3234,11 @@
       "tips": "Mẹo: Simulate + conditions/load.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "simulate traffic (mô phỏng lưu lượng)",
+        "simulate an outage (giả lập sự cố)"
+      ]
     },
     {
       "id": "simultaneous-a",
@@ -3073,13 +3267,18 @@
       "tips": "Mẹo: Simultaneous translation/release.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "simultaneous launch (ra mắt đồng thời)",
+        "simultaneous translation (dịch song song)"
+      ]
     },
     {
       "id": "site-inspection-n",
       "word": "site inspection",
       "phonetic": {
-        "us": "/saɪt ɪnˈspek.ʃən/"
+        "us": "/saɪt ɪnˈspek.ʃən/",
+        "uk": "/saɪt ɪnˈspek.ʃən/"
       },
       "senses": [
         {
@@ -3114,7 +3313,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"conduct a site inspection\" hoặc \"site inspection report\"."
     },
     {
       "id": "situation-n",
@@ -3122,7 +3322,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌsɪtʃ.uˈeɪ.ʃən/"
+        "us": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+        "uk": "/ˌsɪtʃ.uˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3157,7 +3358,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng circumstance / condition."
     },
     {
       "id": "skeptical-a",
@@ -3186,7 +3388,11 @@
       "tips": "Mẹo: Skeptical + ABOUT/OF.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "skeptical about claims (hoài nghi trước tuyên bố)",
+        "skeptical investors (nhà đầu tư thận trọng)"
+      ]
     },
     {
       "id": "skill-n",
@@ -3194,7 +3400,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/skɪl/"
+        "us": "/skɪl/",
+        "uk": "/skɪl/"
       },
       "senses": [
         {
@@ -3231,7 +3438,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ ability, expertise; trái nghĩa ≠ inability. Cụm hay ra thi: \"technical skill\"."
     },
     {
       "id": "slack-n",
@@ -3260,7 +3468,11 @@
       "tips": "Mẹo: Pick up the slack = gánh vác phần việc tồn.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "pick up the slack (gánh thay phần việc thiếu)",
+        "slack season (mùa thấp điểm)"
+      ]
     },
     {
       "id": "slogan-n",
@@ -3304,13 +3516,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng tagline / motto. Cụm hay ra thi: \"catchy slogan\"."
     },
     {
       "id": "smoke-detector-n",
       "word": "smoke detector",
       "phonetic": {
-        "us": "/ˈsmoʊk dɪˌtek.tɚ/"
+        "us": "/ˈsmoʊk dɪˌtek.tɚ/",
+        "uk": "/ˈsməʊk dɪˌtek.tə/"
       },
       "senses": [
         {
@@ -3345,7 +3559,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"test a smoke detector\" hoặc \"smoke detector alarm\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "solar-panel-n",
@@ -3386,13 +3601,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"install solar panels\" hoặc \"rooftop solar panel\". Thường gặp trong bối cảnh môi trường, năng lượng và phát triển bền vững."
     },
     {
       "id": "sole-source-adj",
       "word": "sole-source",
       "phonetic": {
-        "us": "/ˌsoʊl ˈsɔːrs/"
+        "us": "/ˌsoʊl ˈsɔːrs/",
+        "uk": "/ˌsəʊl ˈsɔːs/"
       },
       "senses": [
         {
@@ -3427,13 +3644,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sole-source contract\" hoặc \"sole-source procurement\"."
     },
     {
       "id": "solicit-v",
       "word": "solicit",
       "phonetic": {
-        "us": "/səˈlɪs.ɪt/"
+        "us": "/səˈlɪs.ɪt/",
+        "uk": "/səˈlɪs.ɪt/"
       },
       "senses": [
         {
@@ -3475,13 +3694,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"solicit feedback\" hoặc \"solicit vendor bids\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "solicitation-n",
       "word": "solicitation",
       "phonetic": {
-        "us": "/səˌlɪs.əˈteɪ.ʃən/"
+        "us": "/səˌlɪs.əˈteɪ.ʃən/",
+        "uk": "/səˌlɪs.əˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -3517,7 +3738,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng request / appeal."
     },
     {
       "id": "solution-n",
@@ -3525,7 +3747,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈluː.ʃən/"
+        "us": "/səˈluː.ʃən/",
+        "uk": "/səˈluː.ʃən/"
       },
       "senses": [
         {
@@ -3562,13 +3785,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ answer, remedy; trái nghĩa ≠ problem."
     },
     {
       "id": "solvency-n",
       "word": "solvency",
       "phonetic": {
-        "us": "/ˈsɑlvənsi/"
+        "us": "/ˈsɑlvənsi/",
+        "uk": "/ˈsɒlvənsi/"
       },
       "senses": [
         {
@@ -3614,13 +3839,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: solvent (adj), insolvent (adj). Cụm hay ra thi: \"financial solvency\"."
     },
     {
       "id": "solvent-adj",
       "word": "solvent",
       "phonetic": {
-        "us": "/ˈsɑl.vənt/"
+        "us": "/ˈsɑl.vənt/",
+        "uk": "/ˈsɒl.vənt/"
       },
       "senses": [
         {
@@ -3659,7 +3886,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: solvency (n). Cụm hay ra thi: \"remain solvent\"."
     },
     {
       "id": "source-n",
@@ -3667,7 +3895,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/sɔːrs/"
+        "us": "/sɔːrs/",
+        "uk": "/sɔːs/"
       },
       "senses": [
         {
@@ -3704,13 +3933,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ origin, supplier; trái nghĩa ≠ destination. Cụm hay ra thi: \"reliable source\"."
     },
     {
       "id": "spacious-adj",
       "word": "spacious",
       "phonetic": {
-        "us": "/ˈspeɪ.ʃəs/"
+        "us": "/ˈspeɪ.ʃəs/",
+        "uk": "/ˈspeɪ.ʃəs/"
       },
       "senses": [
         {
@@ -3746,7 +3977,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"spacious office\" hoặc \"spacious conference room\"."
     },
     {
       "id": "sparse-a",
@@ -3775,7 +4007,11 @@
       "tips": "Mẹo: Sparse attendance/data.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "sparse attendance (người dự thưa thớt)",
+        "sparse data (số liệu ít ỏi)"
+      ]
     },
     {
       "id": "spearhead-v",
@@ -3804,7 +4040,11 @@
       "tips": "Mẹo: Spearhead + initiative/project.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "spearhead a campaign (dẫn đầu chiến dịch)",
+        "spearhead reform (tiên phong cải cách)"
+      ]
     },
     {
       "id": "specific-adj",
@@ -3812,7 +4052,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/spəˈsɪf.ɪk/"
+        "us": "/spəˈsɪf.ɪk/",
+        "uk": "/spəˈsɪf.ɪk/"
       },
       "senses": [
         {
@@ -3849,7 +4090,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ particular, precise; trái nghĩa ≠ general. Cụm hay ra thi: \"specific requirement\"."
     },
     {
       "id": "specification-n",
@@ -3857,7 +4099,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌspes.ə.fəˈkeɪ.ʃən/"
+        "us": "/ˌspes.ə.fəˈkeɪ.ʃən/",
+        "uk": "/ˌspes.ə.fəˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3898,13 +4141,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: specify (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "specify-v",
       "word": "specify",
       "phonetic": {
-        "us": "/ˈspe.sə.ˌfaɪ/"
+        "us": "/ˈspe.sə.ˌfaɪ/",
+        "uk": "/ˈspe.sə.ˌfaɪ/"
       },
       "senses": [
         {
@@ -3949,7 +4194,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: specification (n). Cụm hay ra thi: \"specify a date\"."
     },
     {
       "id": "speculate-v",
@@ -3978,13 +4224,18 @@
       "tips": "Mẹo: Speculate + about/that.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "speculate about prices (suy đoán giá cả)",
+        "speculate in real estate (đầu cơ nhà đất)"
+      ]
     },
     {
       "id": "sponsor-n",
       "word": "sponsor",
       "phonetic": {
-        "us": "/ˈspɑːn.sɚ/"
+        "us": "/ˈspɑːn.sɚ/",
+        "uk": "/ˈspɒn.sə/"
       },
       "senses": [
         {
@@ -4020,13 +4271,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng supporter / backer. Cụm hay ra thi: \"event sponsor\"."
     },
     {
       "id": "sponsorship-n",
       "word": "sponsorship",
       "phonetic": {
-        "us": "/ˈspɑːn.sɚ.ʃɪp/"
+        "us": "/ˈspɑːn.sɚ.ʃɪp/",
+        "uk": "/ˈspɒn.sə.ʃɪp/"
       },
       "senses": [
         {
@@ -4062,7 +4315,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ship tạo danh từ chỉ vị trí, mối quan hệ hoặc kỹ năng. Cụm hay ra thi: \"corporate sponsorship\"."
     },
     {
       "id": "spreadsheet-n",
@@ -4105,13 +4359,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng worksheet. Cụm hay ra thi: \"budget spreadsheet\"."
     },
     {
       "id": "sprinkler-n",
       "word": "sprinkler",
       "phonetic": {
-        "us": "/ˈsprɪŋ.kəl.ɚ/"
+        "us": "/ˈsprɪŋ.kəl.ɚ/",
+        "uk": "/ˈsprɪŋ.kəl.ə/"
       },
       "senses": [
         {
@@ -4146,7 +4402,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sprinkler system\" hoặc \"sprinkler inspection\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "square-footage-n",
@@ -4154,7 +4411,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈskwer ˌfʊt̬.ɪdʒ/"
+        "us": "/ˈskwer ˌfʊt̬.ɪdʒ/",
+        "uk": "/ˈskweə ˌfʊt.ɪdʒ/"
       },
       "senses": [
         {
@@ -4178,11 +4436,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "total square footage (tổng diện tích mặt bằng)",
+        "expand square footage (tăng diện tích sử dụng)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"total square footage (tổng diện tích mặt bằng)\" hoặc \"expand square footage (tăng diện tích sử dụng)\"."
     },
     {
       "id": "staff-v",
@@ -4197,8 +4459,8 @@
         {
           "pos": "v",
           "cefr_level": "A1",
-          "meaning_vi": "nhân viên; bố trí nhân sự",
-          "definition_en": "the people who work for an organization",
+          "meaning_vi": "bố trí nhân sự cho (bộ phận/sự kiện)",
+          "definition_en": "to supply an organization, shift, or facility with workers",
           "synonyms": [
             "personnel",
             "employees"
@@ -4210,8 +4472,8 @@
         {
           "pos": "n",
           "cefr_level": "A1",
-          "meaning_vi": "nhân viên; bố trí nhân sự",
-          "definition_en": "the people who work for an organization",
+          "meaning_vi": "đội ngũ nhân viên (danh từ tập hợp)",
+          "definition_en": "all the people employed by a company or working in a specific department",
           "synonyms": [
             "personnel",
             "employees"
@@ -4245,13 +4507,15 @@
         "staff member"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ personnel, employees; trái nghĩa ≠ management."
     },
     {
       "id": "staffing-n",
       "word": "staffing",
       "phonetic": {
-        "us": "/ˈstæf.ɪŋ/"
+        "us": "/ˈstæf.ɪŋ/",
+        "uk": "/ˈstæf.ɪŋ/"
       },
       "senses": [
         {
@@ -4286,7 +4550,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng personnel planning. Cụm hay ra thi: \"staffing levels\"."
     },
     {
       "id": "stagnant-adj",
@@ -4315,13 +4580,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Hay đi với 'sales / growth / market'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "stagnant economy (nền kinh tế đình trệ)",
+        "stagnant sales (doanh số dậm chân tại chỗ)"
+      ]
     },
     {
       "id": "stakeholder-n",
       "word": "stakeholder",
       "phonetic": {
-        "us": "/ˈsteɪk.ˌhoʊl.dɚ/"
+        "us": "/ˈsteɪk.ˌhoʊl.dɚ/",
+        "uk": "/ˈsteɪk.ˌhəʊl.də/"
       },
       "senses": [
         {
@@ -4354,7 +4624,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"key stakeholder\" hoặc \"stakeholder meeting\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "standard-n",
@@ -4362,14 +4633,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈstæn.dɚd/"
+        "us": "/ˈstæn.dɚd/",
+        "uk": "/ˈstæn.dəd/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "tiêu chuẩn; tiêu chuẩn hóa",
-          "definition_en": "a level of quality that is considered acceptable",
+          "meaning_vi": "tiêu chuẩn, mức chuẩn chất lượng",
+          "definition_en": "a recognized level of quality, safety, or performance used for comparison",
           "synonyms": [
             "criterion",
             "benchmark"
@@ -4381,8 +4653,8 @@
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "tiêu chuẩn; tiêu chuẩn hóa",
-          "definition_en": "a level of quality that is considered acceptable",
+          "meaning_vi": "tiêu chuẩn, thông thường (mẫu/gói cơ bản)",
+          "definition_en": "regular, usual, or meeting accepted specifications rather than customized",
           "synonyms": [
             "criterion",
             "benchmark"
@@ -4412,13 +4684,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ criterion, benchmark; trái nghĩa ≠ substandard."
     },
     {
       "id": "standardize-v",
       "word": "standardize",
       "phonetic": {
-        "us": "/ˈstæn.dɚ.daɪz/"
+        "us": "/ˈstæn.dɚ.daɪz/",
+        "uk": "/ˈstæn.də.daɪz/"
       },
       "senses": [
         {
@@ -4460,7 +4734,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"standardize procedures\"."
     },
     {
       "id": "statement-n",
@@ -4468,7 +4743,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsteɪt.mənt/"
+        "us": "/ˈsteɪt.mənt/",
+        "uk": "/ˈsteɪt.mənt/"
       },
       "senses": [
         {
@@ -4503,7 +4779,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng report / declaration."
     },
     {
       "id": "stationery-n",
@@ -4546,7 +4823,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Phân biệt: stationery (văn phòng phẩm — nhớ chữ 'er' như paper) ≠ stationary (bất động). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng office supplies."
     },
     {
       "id": "staunch-a",
@@ -4575,13 +4853,18 @@
       "tips": "Mẹo: Staunch advocate/supporter.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "staunch ally (đồng minh trung thành)",
+        "staunch supporter (người ủng hộ kiên định)"
+      ]
     },
     {
       "id": "stevedore-n",
       "word": "stevedore",
       "phonetic": {
-        "us": "/ˈstiː.və.dɔːr/"
+        "us": "/ˈstiː.və.dɔːr/",
+        "uk": "/ˈstiː.və.dɔː/"
       },
       "senses": [
         {
@@ -4616,13 +4899,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"stevedore company\" hoặc \"hire stevedores\"."
     },
     {
       "id": "steward-n",
       "word": "steward",
       "phonetic": {
-        "us": "/ˈstu.ɚd/"
+        "us": "/ˈstu.ɚd/",
+        "uk": "/ˈstu.əd/"
       },
       "senses": [
         {
@@ -4658,7 +4943,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"flight steward\" hoặc \"cabin steward\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "stifle-v",
@@ -4687,7 +4973,11 @@
       "tips": "Mẹo: Stifle + creativity/growth.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "stifle creativity (kìm hãm sáng tạo)",
+        "stifle dissent (bóp nghẹt ý kiến phản biện)"
+      ]
     },
     {
       "id": "stimulate-v",
@@ -4716,7 +5006,11 @@
       "tips": "Mẹo: Stimulate + demand/economy.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "stimulate demand (kích thích nhu cầu)",
+        "stimulate growth (thúc đẩy tăng trưởng)"
+      ]
     },
     {
       "id": "stipend-n",
@@ -4745,13 +5039,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Khác 'salary', 'stipend' là khoản hỗ trợ cố định.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "monthly stipend (khoản trợ cấp hằng tháng)",
+        "travel stipend (phụ cấp đi lại)"
+      ]
     },
     {
       "id": "stipulate-v",
       "word": "stipulate",
       "phonetic": {
-        "us": "/ˈstɪp.jə.leɪt/"
+        "us": "/ˈstɪp.jə.leɪt/",
+        "uk": "/ˈstɪp.jə.leɪt/"
       },
       "senses": [
         {
@@ -4793,13 +5092,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"stipulate that\" hoặc \"as stipulated in the contract\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "stipulation-n",
       "word": "stipulation",
       "phonetic": {
-        "us": "/ˌstɪp.jəˈleɪ.ʃən/"
+        "us": "/ˌstɪp.jəˈleɪ.ʃən/",
+        "uk": "/ˌstɪp.jəˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -4834,7 +5135,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"contractual stipulation\"."
     },
     {
       "id": "stock-v",
@@ -4842,14 +5144,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/stɑːk/"
+        "us": "/stɑːk/",
+        "uk": "/stɒk/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "hàng tồn kho; cổ phiếu",
-          "definition_en": "goods kept for sale or shares in a company",
+          "meaning_vi": "trữ hàng, nhập hàng bày bán",
+          "definition_en": "to keep a supply of goods available in a store or warehouse for sale",
           "synonyms": [
             "inventory",
             "supply"
@@ -4861,8 +5164,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "hàng tồn kho; cổ phiếu",
-          "definition_en": "goods kept for sale or shares in a company",
+          "meaning_vi": "hàng tồn kho; cổ phiếu công ty",
+          "definition_en": "goods kept on hand for sale, or shares representing ownership in a company",
           "synonyms": [
             "inventory",
             "supply"
@@ -4898,13 +5201,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ inventory, supply; trái nghĩa ≠ shortage."
     },
     {
       "id": "stockholder-n",
       "word": "stockholder",
       "phonetic": {
-        "us": "/ˈstɑːkˌhoʊl.dɚ/"
+        "us": "/ˈstɑːkˌhoʊl.dɚ/",
+        "uk": "/ˈstɒkˌhəʊl.də/"
       },
       "senses": [
         {
@@ -4939,13 +5244,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng shareholder. Cụm hay ra thi: \"stockholder meeting\"."
     },
     {
       "id": "stockout-n",
       "word": "stockout",
       "phonetic": {
-        "us": "/ˈstɑːk.aʊt/"
+        "us": "/ˈstɑːk.aʊt/",
+        "uk": "/ˈstɒk.aʊt/"
       },
       "senses": [
         {
@@ -4980,13 +5287,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"stockout risk\" hoặc \"prevent a stockout\"."
     },
     {
       "id": "stockpile-n",
       "word": "stockpile",
       "phonetic": {
-        "us": "/ˈstɑːk.paɪl/"
+        "us": "/ˈstɑːk.paɪl/",
+        "uk": "/ˈstɒk.paɪl/"
       },
       "senses": [
         {
@@ -5022,7 +5331,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"emergency stockpile\" hoặc \"maintain a stockpile\"."
     },
     {
       "id": "stockroom-n",
@@ -5030,7 +5340,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈstɑːk.ruːm/"
+        "us": "/ˈstɑːk.ruːm/",
+        "uk": "/ˈstɒk.ruːm/"
       },
       "senses": [
         {
@@ -5054,17 +5365,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "back stockroom (kho hàng phía sau)",
+        "organize the stockroom (sắp xếp kho nhỏ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"back stockroom (kho hàng phía sau)\" hoặc \"organize the stockroom (sắp xếp kho nhỏ)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "stocktaking-n",
       "word": "stocktaking",
       "phonetic": {
-        "us": "/ˈstɑːkˌteɪ.kɪŋ/"
+        "us": "/ˈstɑːkˌteɪ.kɪŋ/",
+        "uk": "/ˈstɒkˌteɪ.kɪŋ/"
       },
       "senses": [
         {
@@ -5100,7 +5416,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual stocktaking\" hoặc \"stocktaking procedure\"."
     },
     {
       "id": "strategy-n",
@@ -5108,7 +5425,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈstræt̬.ə.dʒi/"
+        "us": "/ˈstræt̬.ə.dʒi/",
+        "uk": "/ˈstræt.ə.dʒi/"
       },
       "senses": [
         {
@@ -5145,13 +5463,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ plan, approach; trái nghĩa ≠ improvisation. Cụm hay ra thi: \"marketing strategy\"."
     },
     {
       "id": "streamline-v",
       "word": "streamline",
       "phonetic": {
-        "us": "/ˈstriːm.laɪn/"
+        "us": "/ˈstriːm.laɪn/",
+        "uk": "/ˈstriːm.laɪn/"
       },
       "senses": [
         {
@@ -5193,13 +5513,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"streamline operations\" hoặc \"streamline the approval process\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "stringent-adj",
       "word": "stringent",
       "phonetic": {
-        "us": "/ˈstrɪn.dʒənt/"
+        "us": "/ˈstrɪn.dʒənt/",
+        "uk": "/ˈstrɪn.dʒənt/"
       },
       "senses": [
         {
@@ -5235,7 +5557,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"stringent regulations\" hoặc \"stringent quality standards\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "strive-v",
@@ -5264,13 +5587,18 @@
       "tips": "Mẹo: Strive + TO V0 / FOR.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "strive for excellence (phấn đấu đạt xuất sắc)",
+        "strive to improve (nỗ lực cải thiện)"
+      ]
     },
     {
       "id": "structural-damage-n",
       "word": "structural damage",
       "phonetic": {
-        "us": "/ˈstrʌk.tʃər.əl ˈdæm.ɪdʒ/"
+        "us": "/ˈstrʌk.tʃər.əl ˈdæm.ɪdʒ/",
+        "uk": "/ˈstrʌk.tʃər.əl ˈdæm.ɪdʒ/"
       },
       "senses": [
         {
@@ -5305,27 +5633,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assess structural damage\" hoặc \"structural damage report\"."
     },
     {
       "id": "subcontract-v",
       "word": "subcontract",
       "phonetic": {
-        "us": "/səb.ˈkɑn.ˌtrækt/"
+        "us": "/səb.ˈkɑn.ˌtrækt/",
+        "uk": "/səb.ˈkɒn.ˌtrækt/"
       },
       "senses": [
         {
           "pos": "v",
-          "meaning_vi": "giao thầu phụ; hợp đồng thầu phụ",
-          "definition_en": "to pay another company to do part of a contract",
+          "meaning_vi": "giao thầu phụ cho đơn vị khác",
+          "definition_en": "to hire an outside company to perform part of a main contract",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "n",
-          "meaning_vi": "giao thầu phụ; hợp đồng thầu phụ",
-          "definition_en": "to pay another company to do part of a contract",
+          "meaning_vi": "hợp đồng thầu phụ",
+          "definition_en": "a formal agreement under which a second company handles part of a primary project",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -5364,13 +5694,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: subcontracting (n)."
     },
     {
       "id": "subcontracting-n",
       "word": "subcontracting",
       "phonetic": {
-        "us": "/ˌsʌbkənˈtræktɪŋ/"
+        "us": "/ˌsʌbkənˈtræktɪŋ/",
+        "uk": "/ˌsʌbkənˈtræktɪŋ/"
       },
       "senses": [
         {
@@ -5416,13 +5748,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: subcontract (v/n), subcontractor (n). Cụm hay ra thi: \"subcontracting agreement\"."
     },
     {
       "id": "subcontractor-n",
       "word": "subcontractor",
       "phonetic": {
-        "us": "/səb.ˈkɑn.ˌtræk.tɚ/"
+        "us": "/səb.ˈkɑn.ˌtræk.tɚ/",
+        "uk": "/səb.ˈkɒn.ˌtræk.tə/"
       },
       "senses": [
         {
@@ -5461,7 +5795,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: subcontracting (n). Cụm hay ra thi: \"approved subcontractor\"."
     },
     {
       "id": "sublease-n",
@@ -5564,7 +5899,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Động từ bất quy tắc: sublet – sublet – sublet. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng sublease."
     },
     {
       "id": "submission-n",
@@ -5572,7 +5908,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/səb.ˈmɪ.ʃən/"
+        "us": "/səb.ˈmɪ.ʃən/",
+        "uk": "/səb.ˈmɪ.ʃən/"
       },
       "senses": [
         {
@@ -5611,13 +5948,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: submit (v). Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này."
     },
     {
       "id": "submit-v",
       "word": "submit",
       "phonetic": {
-        "us": "/səbˈmɪt/"
+        "us": "/səbˈmɪt/",
+        "uk": "/səbˈmɪt/"
       },
       "senses": [
         {
@@ -5667,7 +6006,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: submission (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng present / file."
     },
     {
       "id": "subordinate-n",
@@ -5696,13 +6036,18 @@
       "tips": "Mẹo: Subordinate = junior staff.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "direct subordinate (cấp dưới trực tiếp)",
+        "coach subordinates (hướng dẫn nhân viên dưới quyền)"
+      ]
     },
     {
       "id": "subscribe-v",
       "word": "subscribe",
       "phonetic": {
-        "us": "/səb.ˈskraɪb/"
+        "us": "/səb.ˈskraɪb/",
+        "uk": "/səb.ˈskraɪb/"
       },
       "senses": [
         {
@@ -5747,13 +6092,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Mẹo dùng: subscribe to (đăng ký dài hạn) thường đi với báo, phần mềm hoặc quan điểm. Giới từ/cấu trúc hay gặp: to (đăng ký dài hạn)."
     },
     {
       "id": "subscription-n",
       "word": "subscription",
       "phonetic": {
-        "us": "/səb.ˈskrɪp.ʃən/"
+        "us": "/səb.ˈskrɪp.ʃən/",
+        "uk": "/səb.ˈskrɪp.ʃən/"
       },
       "senses": [
         {
@@ -5792,13 +6139,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: subscribe (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "subsequent-adj",
       "word": "subsequent",
       "phonetic": {
-        "us": "/ˈsʌb.sɪ.kwənt/"
+        "us": "/ˈsʌb.sɪ.kwənt/",
+        "uk": "/ˈsʌb.sɪ.kwənt/"
       },
       "senses": [
         {
@@ -5834,13 +6183,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng following / later. Cụm hay ra thi: \"subsequent meeting\"."
     },
     {
       "id": "subsidiary-n",
       "word": "subsidiary",
       "phonetic": {
-        "us": "/səb.ˈsɪ.di.ˌe.ri/"
+        "us": "/səb.ˈsɪ.di.ˌe.ri/",
+        "uk": "/səbˈsɪd.i.ə.ri/"
       },
       "senses": [
         {
@@ -5873,13 +6224,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: subsidiary (công ty con trực thuộc) ≠ subsidy (khoản trợ cấp tài chính). Cụm hay ra thi: \"wholly owned subsidiary\"."
     },
     {
       "id": "subsidize-v",
       "word": "subsidize",
       "phonetic": {
-        "us": "/ˈsʌb.sə.daɪz/"
+        "us": "/ˈsʌb.sə.daɪz/",
+        "uk": "/ˈsʌb.sə.daɪz/"
       },
       "senses": [
         {
@@ -5921,13 +6274,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"subsidize commuting costs\"."
     },
     {
       "id": "subsidy-n",
       "word": "subsidy",
       "phonetic": {
-        "us": "/ˈsʌbsədi/"
+        "us": "/ˈsʌbsədi/",
+        "uk": "/ˈsʌbsədi/"
       },
       "senses": [
         {
@@ -5962,7 +6317,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"government subsidy\" hoặc \"energy subsidy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "substantial-adj",
@@ -5970,7 +6326,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səbˈstæn.ʃəl/"
+        "us": "/səbˈstæn.ʃəl/",
+        "uk": "/səbˈstæn.ʃəl/"
       },
       "senses": [
         {
@@ -6007,13 +6364,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ considerable, significant; trái nghĩa ≠ minor. Cụm hay ra thi: \"substantial increase\"."
     },
     {
       "id": "substantially-adv",
       "word": "substantially",
       "phonetic": {
-        "us": "/səbˈstæn.ʃəl.i/"
+        "us": "/səbˈstæn.ʃəl.i/",
+        "uk": "/səbˈstæn.ʃəl.i/"
       },
       "senses": [
         {
@@ -6049,7 +6408,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"substantially higher\"."
     },
     {
       "id": "substantiate-v",
@@ -6078,13 +6438,18 @@
       "tips": "Mẹo: Substantiate + claim/report.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "substantiate claims (chứng minh tuyên bố bằng bằng chứng)",
+        "substantiate expenses (chứng từ hóa chi phí)"
+      ]
     },
     {
       "id": "succession-n",
       "word": "succession",
       "phonetic": {
-        "us": "/səkˈseʃ.ən/"
+        "us": "/səkˈseʃ.ən/",
+        "uk": "/səkˈseʃ.ən/"
       },
       "senses": [
         {
@@ -6119,13 +6484,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng replacement."
     },
     {
       "id": "succession-planning-n",
       "word": "succession planning",
       "phonetic": {
-        "us": "/səkˈseʃ.ən ˈplæn.ɪŋ/"
+        "us": "/səkˈseʃ.ən ˈplæn.ɪŋ/",
+        "uk": "/səkˈseʃ.ən ˈplæn.ɪŋ/"
       },
       "senses": [
         {
@@ -6160,7 +6527,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"succession planning process\" hoặc \"succession planning strategy\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "succinct-a",
@@ -6189,7 +6557,11 @@
       "tips": "Mẹo: Đồng nghĩa concise.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "succinct summary (tóm tắt súc tích)",
+        "succinct reply (câu trả lời ngắn gọn)"
+      ]
     },
     {
       "id": "suffice-v",
@@ -6218,13 +6590,18 @@
       "tips": "Mẹo: Will suffice = will be enough.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "suffice to say (chỉ cần nói rằng)",
+        "a brief note suffices (một ghi chú ngắn là đủ)"
+      ]
     },
     {
       "id": "sufficient-adj",
       "word": "sufficient",
       "phonetic": {
-        "us": "/sə.ˈfɪ.ʃənt/"
+        "us": "/sə.ˈfɪ.ʃənt/",
+        "uk": "/sə.ˈfɪ.ʃənt/"
       },
       "senses": [
         {
@@ -6257,13 +6634,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sufficient funds\" hoặc \"sufficient evidence\"."
     },
     {
       "id": "sufficiently-adv",
       "word": "sufficiently",
       "phonetic": {
-        "us": "/sə.ˈfɪ.ʃənt.li/"
+        "us": "/sə.ˈfɪ.ʃənt.li/",
+        "uk": "/sə.ˈfɪ.ʃənt.li/"
       },
       "senses": [
         {
@@ -6296,7 +6675,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"sufficiently detailed\"."
     },
     {
       "id": "suggest-v",
@@ -6304,7 +6684,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈdʒest/"
+        "us": "/səˈdʒest/",
+        "uk": "/səˈdʒest/"
       },
       "senses": [
         {
@@ -6347,7 +6728,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ recommend, propose; trái nghĩa ≠ oppose. Cụm hay ra thi: \"suggest an improvement\"."
     },
     {
       "id": "suite-n",
@@ -6355,7 +6737,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/swiːt/"
+        "us": "/swiːt/",
+        "uk": "/swiːt/"
       },
       "senses": [
         {
@@ -6379,11 +6762,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "executive suite (phòng cao cấp)",
+        "software suite (bộ phần mềm tích hợp)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"executive suite (phòng cao cấp)\" hoặc \"software suite (bộ phần mềm tích hợp)\"."
     },
     {
       "id": "sunday-n",
@@ -6421,7 +6808,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Ghi nhớ qua cụm chuẩn: \"Sunday afternoon\"."
     },
     {
       "id": "superficial-a",
@@ -6450,7 +6838,11 @@
       "tips": "Mẹo: Superficial damage/review.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "superficial review (đánh giá hời hợt)",
+        "superficial damage (hư hại bề mặt)"
+      ]
     },
     {
       "id": "supersede-v",
@@ -6486,13 +6878,18 @@
       },
       "tips": "Mẹo: Super- (vượt lên) -> bản mới thay thế bản cũ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "supersede earlier terms (thay thế điều khoản cũ)",
+        "supersede a version (lên đời thay thế bản cũ)"
+      ]
     },
     {
       "id": "supervise-v",
       "word": "supervise",
       "phonetic": {
-        "us": "/ˈsu.pɚ.ˌvaɪz/"
+        "us": "/ˈsu.pɚ.ˌvaɪz/",
+        "uk": "/ˈsu.pə.ˌvaɪz/"
       },
       "senses": [
         {
@@ -6542,13 +6939,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: supervision (n), supervisor (n). Cụm hay ra thi: \"supervise a team\"."
     },
     {
       "id": "supervision-n",
       "word": "supervision",
       "phonetic": {
-        "us": "/ˌsu.pɚ.ˈvɪ.ʒən/"
+        "us": "/ˌsu.pɚ.ˈvɪ.ʒən/",
+        "uk": "/ˌsu.pə.ˈvɪ.ʒən/"
       },
       "senses": [
         {
@@ -6592,13 +6991,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: supervise (v), supervisor (n). Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này."
     },
     {
       "id": "supervisor-n",
       "word": "supervisor",
       "phonetic": {
-        "us": "/ˈsu.pɚ.ˌvaɪ.zɚ/"
+        "us": "/ˈsu.pɚ.ˌvaɪ.zɚ/",
+        "uk": "/ˈsu.pə.ˌvaɪ.zə/"
       },
       "senses": [
         {
@@ -6642,13 +7043,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: supervise (v), supervision (n). Cụm hay ra thi: \"direct supervisor\"."
     },
     {
       "id": "supplier-n",
       "word": "supplier",
       "phonetic": {
-        "us": "/səˈplaɪ.ɚ/"
+        "us": "/səˈplaɪ.ɚ/",
+        "uk": "/səˈplaɪ.ə/"
       },
       "senses": [
         {
@@ -6699,7 +7102,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: supply (n/v), supplies (n). Nhớ theo cặp: đồng nghĩa ≈ provider, vendor; trái nghĩa ≠ customer."
     },
     {
       "id": "supply-v",
@@ -6707,7 +7111,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈplaɪ/"
+        "us": "/səˈplaɪ/",
+        "uk": "/səˈplaɪ/"
       },
       "senses": [
         {
@@ -6770,13 +7175,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: supplier (n)."
     },
     {
       "id": "supply-chain-n",
       "word": "supply chain",
       "phonetic": {
-        "us": "/səˈplaɪ ˌtʃeɪn/"
+        "us": "/səˈplaɪ ˌtʃeɪn/",
+        "uk": "/səˈplaɪ ˌtʃeɪn/"
       },
       "senses": [
         {
@@ -6812,7 +7219,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"supply chain disruption\" hoặc \"supply chain management\"."
     },
     {
       "id": "support-v",
@@ -6827,8 +7235,8 @@
         {
           "pos": "v",
           "cefr_level": "A1",
-          "meaning_vi": "hỗ trợ; sự hỗ trợ",
-          "definition_en": "help or to give help",
+          "meaning_vi": "hỗ trợ, ủng hộ, chống đỡ",
+          "definition_en": "to help, assist, endorse, or provide backing for a person, plan, or customer",
           "synonyms": [
             "assist",
             "help"
@@ -6840,8 +7248,8 @@
         {
           "pos": "n",
           "cefr_level": "A1",
-          "meaning_vi": "hỗ trợ; sự hỗ trợ",
-          "definition_en": "help or to give help",
+          "meaning_vi": "sự hỗ trợ, bộ phận chăm sóc kỹ thuật/khách hàng",
+          "definition_en": "help, encouragement, or technical assistance provided to users or teams",
           "synonyms": [
             "assist",
             "help"
@@ -6875,7 +7283,8 @@
         "customer support"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ assist, help; trái nghĩa ≠ oppose."
     },
     {
       "id": "suppress-v",
@@ -6904,13 +7313,18 @@
       "tips": "Mẹo: Suppress + noise/data.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "suppress demand (kìm nén nhu cầu)",
+        "suppress information (bưng bít thông tin)"
+      ]
     },
     {
       "id": "surcharge-n",
       "word": "surcharge",
       "phonetic": {
-        "us": "/ˈsɝː.tʃɑːrdʒ/"
+        "us": "/ˈsɝː.tʃɑːrdʒ/",
+        "uk": "/ˈsɜː.tʃɑːdʒ/"
       },
       "senses": [
         {
@@ -6934,19 +7348,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fuel surcharge (phụ phí nhiên liệu)",
+        "peak-hour surcharge (phụ phí giờ cao điểm)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fuel surcharge (phụ phí nhiên liệu)\" hoặc \"peak-hour surcharge (phụ phí giờ cao điểm)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "surpass-v",
       "word": "surpass",
       "phonetic": {
-        "us": "/sɚˈpæs/"
+        "us": "/sɚˈpæs/",
+        "uk": "/səˈpɑːs/"
       },
       "senses": [
         {
@@ -6988,13 +7407,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"surpass expectations\" hoặc \"surpass sales targets\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "surplus-n",
       "word": "surplus",
       "phonetic": {
-        "us": "/ˈsɝ.pləs/"
+        "us": "/ˈsɝ.pləs/",
+        "uk": "/ˈsɜː.pləs/"
       },
       "senses": [
         {
@@ -7027,7 +7448,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: surplus (lượng thặng dư, dư ra) ≠ deficit / shortage (lượng thiếu hụt). Cụm hay ra thi: \"budget surplus\"."
     },
     {
       "id": "survey-v",
@@ -7042,8 +7464,8 @@
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "khảo sát; cuộc khảo sát",
-          "definition_en": "a set of questions used to collect information",
+          "meaning_vi": "khảo sát, thu thập ý kiến; đo đạc",
+          "definition_en": "to ask people structured questions or inspect an area/site systematically",
           "synonyms": [
             "questionnaire",
             "study"
@@ -7053,8 +7475,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "khảo sát; cuộc khảo sát",
-          "definition_en": "a set of questions used to collect information",
+          "meaning_vi": "cuộc khảo sát, bảng câu hỏi thống kê",
+          "definition_en": "a set of questions used to gather opinions, feedback, or data from a group",
           "synonyms": [
             "questionnaire",
             "study"
@@ -7116,13 +7538,18 @@
       "tips": "Mẹo: Susceptible + TO.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "susceptible to corrosion (dễ bị ăn mòn)",
+        "susceptible to delays (dễ gặp trễ hạn)"
+      ]
     },
     {
       "id": "suspend-v",
       "word": "suspend",
       "phonetic": {
-        "us": "/sə.ˈspend/"
+        "us": "/sə.ˈspend/",
+        "uk": "/sə.ˈspend/"
       },
       "senses": [
         {
@@ -7167,13 +7594,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: suspension (n). Cụm hay ra thi: \"suspend service\"."
     },
     {
       "id": "suspension-n",
       "word": "suspension",
       "phonetic": {
-        "us": "/sə.ˈspen.ʃən/"
+        "us": "/sə.ˈspen.ʃən/",
+        "uk": "/sə.ˈspen.ʃən/"
       },
       "senses": [
         {
@@ -7212,13 +7641,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: suspend (v). Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này."
     },
     {
       "id": "sustain-v",
       "word": "sustain",
       "phonetic": {
-        "us": "/sə.ˈsteɪn/"
+        "us": "/sə.ˈsteɪn/",
+        "uk": "/sə.ˈsteɪn/"
       },
       "senses": [
         {
@@ -7259,13 +7690,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sustain growth\" hoặc \"sustain an effort\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "sustainability-n",
       "word": "sustainability",
       "phonetic": {
-        "us": "/sə.ˌsteɪ.nə.ˈbɪ.lɪ.ti/"
+        "us": "/sə.ˌsteɪ.nə.ˈbɪ.lɪ.ti/",
+        "uk": "/sə.ˌsteɪ.nə.ˈbɪ.lɪ.ti/"
       },
       "senses": [
         {
@@ -7298,7 +7731,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"environmental sustainability\"."
     },
     {
       "id": "sustainable-adj",
@@ -7306,7 +7740,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/səˈsteɪ.nə.bəl/"
+        "us": "/səˈsteɪ.nə.bəl/",
+        "uk": "/səˈsteɪ.nə.bəl/"
       },
       "senses": [
         {
@@ -7343,7 +7778,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Nhớ theo cặp: đồng nghĩa ≈ viable, long-lasting; trái nghĩa ≠ unsustainable."
     },
     {
       "id": "syllabus-n",
@@ -7386,7 +7822,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng course outline / curriculum. Cụm hay ra thi: \"course syllabus\"."
     },
     {
       "id": "symptom-n",
@@ -7394,7 +7831,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈsɪmp.təm/"
+        "us": "/ˈsɪmp.təm/",
+        "uk": "/ˈsɪmp.təm/"
       },
       "senses": [
         {
@@ -7418,11 +7856,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "early symptom (dấu hiệu sớm)",
+        "symptom of decline (triệu chứng suy giảm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"early symptom (dấu hiệu sớm)\" hoặc \"symptom of decline (triệu chứng suy giảm)\"."
     },
     {
       "id": "system-n",
@@ -7464,13 +7906,15 @@
         "payment system"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng network / structure. Cụm hay ra thi: \"computer system\"."
     },
     {
       "id": "system-backup-n",
       "word": "system backup",
       "phonetic": {
-        "us": "/ˈsɪs.təm ˈbæk.ʌp/"
+        "us": "/ˈsɪs.təm ˈbæk.ʌp/",
+        "uk": "/ˈsɪs.təm ˈbæk.ʌp/"
       },
       "senses": [
         {
@@ -7505,7 +7949,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"automated system backup\" hoặc \"verify the system backup\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     }
   ],
   "total": 177

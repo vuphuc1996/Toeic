@@ -6,7 +6,8 @@
       "id": "zeal-n",
       "word": "zeal",
       "phonetic": {
-        "us": "/ziːl/"
+        "us": "/ziːl/",
+        "uk": "/ziːl/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "work with zeal (làm việc đầy nhiệt huyết)",
+        "renewed zeal (nhiệt tình mới)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “sự nhiệt huyết; hăng hái” gắn với ngữ cảnh công việc.",
@@ -67,7 +71,11 @@
       "tips": "Mẹo: Zealous = enthusiastic.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "zealous advocate (người ủng hộ nhiệt thành)",
+        "zealous pursuit (sự theo đuổi hăng hái)"
+      ]
     },
     {
       "id": "zero-nadj",
@@ -125,13 +133,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng nil / nought."
     },
     {
       "id": "zero-based-budgeting-n",
       "word": "zero-based budgeting",
       "phonetic": {
-        "us": "/ˌzɪr.oʊ beɪst ˈbʌdʒ.ɪ.tɪŋ/"
+        "us": "/ˌzɪr.oʊ beɪst ˈbʌdʒ.ɪ.tɪŋ/",
+        "uk": "/ˌzɪr.əʊ beɪst ˈbʌdʒ.ɪ.tɪŋ/"
       },
       "senses": [
         {
@@ -164,13 +174,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"zero-based budgeting process\" hoặc \"zero-based budgeting method\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "zipcode-n",
       "word": "ZIP code",
       "phonetic": {
-        "us": "/ˈzɪp koʊd/"
+        "us": "/ˈzɪp koʊd/",
+        "uk": "/ˈzɪp kəʊd/"
       },
       "senses": [
         {
@@ -207,13 +219,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng postal code. Cụm hay ra thi: \"enter a ZIP code\"."
     },
     {
       "id": "zone-n",
       "word": "zone",
       "phonetic": {
-        "us": "/zoʊn/"
+        "us": "/zoʊn/",
+        "uk": "/zəʊn/"
       },
       "senses": [
         {
@@ -251,7 +265,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng area / region. Cụm hay ra thi: \"restricted zone\"."
     },
     {
       "id": "zoning-n",
@@ -294,7 +309,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng land-use regulation. Cụm hay ra thi: \"zoning laws\"."
     }
   ],
   "total": 7

@@ -1,0 +1,150 @@
+{
+  "phase": "5",
+  "title": "Vocabulary Content Development & Quality Improvement",
+  "date": "2026-12-23",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "baselineHead": "6932c69d8a6855bc0854177b2fe40e475c8d227d",
+  "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateStatus": "UNCHANGED",
+  "status": {
+    "COMMIT": "NOT_COMMITTED",
+    "PUSH": "NOT_PUSHED",
+    "DEPLOY": "NOT_VERIFIED",
+    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+  },
+  "scope": {
+    "activeVocabularyFiles": "data/vocabulary/A.json..Z.json (26 files, 2454 entries, runtime-loaded)",
+    "archivalVocabularyFiles": "data/vocabulary/batch-001..040.json (39 files, untouched editorial logs)",
+    "runtimeJsChanged": false
+  },
+  "kpis": {
+    "TOTAL_ACTIVE_WORDS": 2454,
+    "DUPLICATE_IDS": 0,
+    "MISSING_US_IPA_BEFORE": 0,
+    "MISSING_US_IPA_AFTER": 0,
+    "MISSING_UK_IPA_BEFORE": 1830,
+    "MISSING_UK_IPA_AFTER": 0,
+    "UK_IPA_DISTINCT_FROM_US": 1064,
+    "UK_IPA_MALFORMED_OR_US_SYMBOLS": 0,
+    "UK_IPA_AUDIT_EDGE_CASES_FIXED": 27,
+    "MISSING_TIPS_BEFORE": 1725,
+    "MISSING_TIPS_AFTER": 0,
+    "UNIQUE_TIPS_AFTER": 2454,
+    "DUPLICATE_TIPS_AFTER": 0,
+    "BOILERPLATE_OR_SHORT_TIPS": 0,
+    "MISSING_COLLOCATIONS_BEFORE": 481,
+    "EMPTY_COLLOCATIONS_BEFORE": 500,
+    "TOTAL_MISSING_COLLOCATIONS_BEFORE": 981,
+    "MISSING_OR_EMPTY_COLLOCATIONS_AFTER": 0,
+    "NEW_COLLOCATION_PHRASES_WITH_VI_GLOSS": 1962,
+    "TOTAL_COLLOCATIONS_AFTER": 5611,
+    "MULTI_SENSE_ENTRIES": 158,
+    "DUPLICATE_MULTI_POS_SENSES_BEFORE": 106,
+    "DUPLICATE_MULTI_POS_SENSES_AFTER": 0,
+    "SAME_POS_DUPLICATE_SENSES": 0,
+    "MISSING_REQUIRED_FIELDS": 0,
+    "DATA_MANIFEST_SHA1": "88 / 88 PASS (26 vocabulary shards updated)",
+    "BUILD": "PASS",
+    "LINT": "PASS (25 runtime, 19 qa, 5 core JSON, 0 warnings, 0 errors)",
+    "QA_SCRIPTS_PASSED": "16 / 16 local scripts PASS (run_qa.mjs skipped to avoid regenerating transient qa/REPORT_LATEST.md & qa/screenshots/)",
+    "PROTECTED_DATA_INTEGRITY": "PASS (9 / 9 protected directories match Phase 4B SHA-256)"
+  },
+  "hashes": {
+    "dataTreeSha256": {
+      "fileCount": 89,
+      "before": "50c7f358564f96e7b1ddce236d1100ae988371a86b2e2dc96fb9df4ef244096c",
+      "after": "45297185e4862076228131cfc14acfd2265d08ef8f367334cee8e8403b42a6c1"
+    },
+    "dataVocabularySha256": {
+      "fileCount": 65,
+      "before": "953faa5174a61138c8082caf4372941a464a8ebd9dd18744f33db72fb8fb1820",
+      "after": "e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560"
+    },
+    "protectedDirectoriesUnchanged": {
+      "data/grammar": {
+        "count": 1,
+        "sha256": "ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57"
+      },
+      "data/practice": {
+        "count": 1,
+        "sha256": "0bf56656dfdb3d24b8ff86369758624db0c78fc2c2d8e1d0fab51cb321c38ea9"
+      },
+      "data/readings": {
+        "count": 1,
+        "sha256": "7189ef7fcc6dc7c90341c471c10a68f0e12f1b2f069f7540c77887b1da7ed7c0"
+      },
+      "data/listening": {
+        "count": 1,
+        "sha256": "8f36695afa74b8082d2c2deb0c4dee2f3ec54c347da48daecb1b848757d4089c"
+      },
+      "data/ielts": {
+        "count": 4,
+        "sha256": "f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d"
+      },
+      "data/learning-path": {
+        "count": 11,
+        "sha256": "a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751"
+      },
+      "data/robot": {
+        "count": 1,
+        "sha256": "96ed76c6909d2a4a35721f7bb1d450cf0a50069920ed061eb587d4224b22ba89"
+      },
+      "data/verbs": {
+        "count": 1,
+        "sha256": "577acf27b31f28f4a5c0eea6c06919d9078ccadb1741bd118b584aa87df18090"
+      },
+      "assets/listening": {
+        "count": 13,
+        "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+      }
+    }
+  },
+  "duplicateTipPolish": [
+    {
+      "id": "objective-n",
+      "file": "data/vocabulary/O.json",
+      "change": "Replaced generic multi-POS -ive tip with specific n/adj contrast ('business objective', 'objective assessment', antonym 'subjective', 'meet/achieve an objective')."
+    },
+    {
+      "id": "malfunction-nv",
+      "file": "data/vocabulary/M.json",
+      "change": "Replaced generic multi-POS -tion tip with prefix morphology hint ('mal-' + 'function') and real n/v usage examples ('equipment malfunction', 'report a malfunction', 'the system malfunctioned')."
+    }
+  ],
+  "testsExecuted": {
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (25 runtime, 19 qa, 5 core JSON, 0 warnings, 0 errors)",
+    "test_phase5_vocabulary": "PASS (PHASE5_VOCABULARY_PASS; 2454 words, 1064 ukDiffUs, 2454 uniqueTips, 5611 totalCollocations, 981 viGlossCollocEntries, 158 multiSense, 88/88 manifest SHA-1, 9/9 protected dirs, Playwright UI + IndexedDB SRS persistence + flashcards/mock smoke)",
+    "test_phase4b_grammar_expansion": "PASS",
+    "test_phase4a_grammar_srs": "PASS",
+    "test_grammar_shuffle_explanations": "PASS",
+    "test_data_cache_update": "PASS",
+    "test_storage_integrity": "PASS",
+    "test_p0": "PASS",
+    "test_p1a": "PASS",
+    "test_p1b": "PASS",
+    "test_finalization": "PASS",
+    "test_quality_corrections": "PASS",
+    "test_master_task": "PASS",
+    "test_flashcard_learning_flow": "PASS",
+    "test_srs_classification": "PASS",
+    "test_global_loading_and_interaction_lock": "PASS",
+    "test_hardening_phase": "PASS"
+  },
+  "changedFiles": [
+    "data/vocabulary/A.json..Z.json (26 files)",
+    "data/manifest.json",
+    "package.json",
+    "qa/test_phase5_vocabulary.mjs",
+    "qa/test_srs_classification.mjs",
+    "qa/test_flashcard_learning_flow.mjs",
+    "qa/test_hardening_phase.mjs",
+    ".github/workflows/qa.yml",
+    "docs/reports/PHASE_4B_GRAMMAR_EXPANSION_REPORT.md",
+    "docs/reports/PHASE_4B_GRAMMAR_EXPANSION_REPORT.json",
+    "docs/reports/PHASE_5_VOCABULARY_DEVELOPMENT_REPORT.md",
+    "docs/reports/PHASE_5_VOCABULARY_DEVELOPMENT_REPORT.json"
+  ],
+  "recommendedCommitMessage": "feat(vocabulary): improve UK IPA, learning tips and collocations"
+}

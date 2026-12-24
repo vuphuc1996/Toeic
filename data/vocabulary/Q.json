@@ -6,7 +6,8 @@
       "id": "qualification-n",
       "word": "qualification",
       "phonetic": {
-        "us": "/ˌkwɑ.lə.fə.ˈkeɪ.ʃən/"
+        "us": "/ˌkwɑ.lə.fə.ˈkeɪ.ʃən/",
+        "uk": "/ˌkwɒ.lə.fə.ˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -30,19 +31,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "academic qualification (bằng cấp chuyên môn)",
+        "meet qualifications (đáp ứng tiêu chuẩn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"academic qualification (bằng cấp chuyên môn)\"."
     },
     {
       "id": "qualify-v",
       "word": "qualify",
       "phonetic": {
-        "us": "/ˈkwɑː.lə.faɪ/"
+        "us": "/ˈkwɑː.lə.faɪ/",
+        "uk": "/ˈkwɒl.ɪ.faɪ/"
       },
       "senses": [
         {
@@ -73,7 +79,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "qualify for a discount (đủ điều kiện hưởng giảm giá)",
+        "qualify as a vendor (đạt chuẩn nhà cung cấp)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đủ điều kiện; đạt chuẩn” gắn với ngữ cảnh công việc.",
@@ -86,7 +95,8 @@
       "id": "quality-n",
       "word": "quality",
       "phonetic": {
-        "us": "/ˈkwɑː.lə.t̬i/"
+        "us": "/ˈkwɑː.lə.t̬i/",
+        "uk": "/ˈkwɒl.ə.ti/"
       },
       "senses": [
         {
@@ -124,13 +134,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng standard / grade. Cụm hay ra thi: \"quality control\"."
     },
     {
       "id": "quality-assurance-n",
       "word": "quality assurance",
       "phonetic": {
-        "us": "/ˈkwɑ.lə.ti əˌʃʊr.əns/"
+        "us": "/ˈkwɑ.lə.ti əˌʃʊr.əns/",
+        "uk": "/ˈkwɒl.ə.ti əˈʃʊə.rəns/"
       },
       "senses": [
         {
@@ -165,13 +177,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"quality assurance team\" hoặc \"quality assurance process\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "quality-control-n",
       "word": "quality control",
       "phonetic": {
-        "us": "/ˈkwɑ.lə.ti kənˌtroʊl/"
+        "us": "/ˈkwɑ.lə.ti kənˌtroʊl/",
+        "uk": "/ˈkwɒl.ə.ti kənˈtrəʊl/"
       },
       "senses": [
         {
@@ -206,13 +220,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"quality control inspection\" hoặc \"quality control process\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "quantify-v",
       "word": "quantify",
       "phonetic": {
-        "us": "/ˈkwɑːn.tɪ.faɪ/"
+        "us": "/ˈkwɑːn.tɪ.faɪ/",
+        "uk": "/ˈkwɒn.tɪ.faɪ/"
       },
       "senses": [
         {
@@ -243,7 +259,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "quantify the impact (định lượng tác động)",
+        "quantify savings (tính toán mức tiết kiệm)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “định lượng; đo bằng số liệu” gắn với ngữ cảnh công việc.",
@@ -258,7 +277,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈkwɑːn.t̬ə.t̬i/"
+        "us": "/ˈkwɑːn.t̬ə.t̬i/",
+        "uk": "/ˈkwɒn.tə.ti/"
       },
       "senses": [
         {
@@ -295,7 +315,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Nhớ theo cặp: đồng nghĩa ≈ amount, volume; trái nghĩa ≠ quality."
     },
     {
       "id": "quarter-n",
@@ -303,7 +324,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈkwɔːr.t̬ɚ/"
+        "us": "/ˈkwɔːr.t̬ɚ/",
+        "uk": "/ˈkwɔː.tə/"
       },
       "senses": [
         {
@@ -337,13 +359,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng three-month period. Cụm hay ra thi: \"first quarter\"."
     },
     {
       "id": "quarterly-adjadv",
       "word": "quarterly",
       "phonetic": {
-        "us": "/ˈkwɔːr.t̬ɚ.li/"
+        "us": "/ˈkwɔːr.t̬ɚ.li/",
+        "uk": "/ˈkwɔː.tə.li/"
       },
       "senses": [
         {
@@ -397,13 +421,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ every three months; trái nghĩa ≠ annual."
     },
     {
       "id": "query-n",
       "word": "query",
       "phonetic": {
-        "us": "/ˈkwɪr.i/"
+        "us": "/ˈkwɪr.i/",
+        "uk": "/ˈkwɪə.ri/"
       },
       "senses": [
         {
@@ -441,7 +467,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng question / inquiry. Cụm hay ra thi: \"customer query\"."
     },
     {
       "id": "quorum-n",
@@ -470,13 +497,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Thuật ngữ họp hội đồng quản trị.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "reach a quorum (đạt đủ túc số)",
+        "lack a quorum (chưa đủ người biểu quyết)"
+      ]
     },
     {
       "id": "quota-n",
       "word": "quota",
       "phonetic": {
-        "us": "/ˈkwoʊ.tə/"
+        "us": "/ˈkwoʊ.tə/",
+        "uk": "/ˈkwəʊ.tə/"
       },
       "senses": [
         {
@@ -509,7 +541,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sales quota\" hoặc \"meet a quota\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "quotation-n",
@@ -517,7 +550,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/kwoʊˈteɪ.ʃən/"
+        "us": "/kwoʊˈteɪ.ʃən/",
+        "uk": "/kwəʊˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -558,7 +592,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: quote (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "quote-v",
@@ -566,14 +601,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/kwoʊt/"
+        "us": "/kwoʊt/",
+        "uk": "/kwəʊt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "báo giá; trích dẫn",
-          "definition_en": "a statement of a price or to repeat exact words",
+          "meaning_vi": "báo giá; trích dẫn nguyên văn",
+          "definition_en": "to state an estimated price for goods/services, or repeat exact spoken/written words",
           "synonyms": [
             "quotation",
             "estimate"
@@ -583,8 +619,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "báo giá; trích dẫn",
-          "definition_en": "a statement of a price or to repeat exact words",
+          "meaning_vi": "bảng báo giá; câu trích dẫn",
+          "definition_en": "a formal price estimate from a supplier, or a repeated passage from a source",
           "synonyms": [
             "quotation",
             "estimate"
@@ -624,7 +660,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: quotation (n)."
     },
     {
       "id": "qualitative-a",
@@ -653,7 +690,11 @@
       "tips": "Mẹo: Đối lập quantitative (định lượng).",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "qualitative feedback (phản hồi định tính)",
+        "qualitative study (nghiên cứu định tính)"
+      ]
     },
     {
       "id": "quell-v",
@@ -682,7 +723,11 @@
       "tips": "Mẹo: Quell + fears/rumors.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "quell rumors (dập tắt tin đồn)",
+        "quell unrest (ổn định bất ổn)"
+      ]
     }
   ],
   "total": 16

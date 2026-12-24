@@ -6,7 +6,8 @@
       "id": "background-check-n",
       "word": "background check",
       "phonetic": {
-        "us": "/ˈbæk.ɡraʊnd ˌtʃek/"
+        "us": "/ˈbæk.ɡraʊnd ˌtʃek/",
+        "uk": "/ˈbæk.ɡraʊnd ˌtʃek/"
       },
       "senses": [
         {
@@ -41,13 +42,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"complete a background check\" hoặc \"employment background check\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "backlog-n",
       "word": "backlog",
       "phonetic": {
-        "us": "/ˈbæk.lɑːɡ/"
+        "us": "/ˈbæk.lɑːɡ/",
+        "uk": "/ˈbæk.lɒɡ/"
       },
       "senses": [
         {
@@ -80,13 +83,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"order backlog\" hoặc \"work backlog\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "backorder-n",
       "word": "backorder",
       "phonetic": {
-        "us": "/ˈbæk ˌɔːr.dɚ/"
+        "us": "/ˈbæk ˌɔːr.dɚ/",
+        "uk": "/ˈbækˌɔː.də/"
       },
       "senses": [
         {
@@ -119,27 +124,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"place on backorder\" hoặc \"backorder status\"."
     },
     {
       "id": "backup-n",
       "word": "backup",
       "phonetic": {
-        "us": "/ˈbæ.ˌkʌp/"
+        "us": "/ˈbæ.ˌkʌp/",
+        "uk": "/ˈbæ.ˌkʌp/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "bản sao lưu; dự phòng",
-          "definition_en": "a copy of data kept in case the original is lost, or a person or resource ready to provide support",
+          "meaning_vi": "bản sao lưu dữ liệu; lực lượng hỗ trợ dự phòng",
+          "definition_en": "a copy of files kept in case the original is lost, or a person ready to help",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "adj",
-          "meaning_vi": "bản sao lưu; dự phòng",
-          "definition_en": "a copy of data kept in case the original is lost, or a person or resource ready to provide support",
+          "meaning_vi": "dự phòng, thay thế khi cần thiết",
+          "definition_en": "kept as an extra copy or replacement in case the main one fails",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -157,19 +164,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "daily backup (bản sao lưu hằng ngày)",
+        "backup plan (kế hoạch dự phòng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"daily backup (bản sao lưu hằng ngày)\"."
     },
     {
       "id": "baffle-v",
       "word": "baffle",
       "phonetic": {
-        "us": "/ˈbæf.əl/"
+        "us": "/ˈbæf.əl/",
+        "uk": "/ˈbæf.əl/"
       },
       "senses": [
         {
@@ -200,13 +212,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "baffle investigators (gây khó hiểu cho điều tra viên)",
+        "baffled by the error (bối rối trước lỗi hệ thống)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"baffle investigators (gây khó hiểu cho điều tra viên)\" hoặc \"baffled by the error (bối rối trước lỗi hệ thống)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "baffling-a",
@@ -235,7 +251,11 @@
       "tips": "Mẹo: Baffling issue.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "baffling discrepancy (sự sai lệch khó lý giải)",
+        "baffling question (câu hỏi hóc búa)"
+      ]
     },
     {
       "id": "baggage-n",
@@ -243,7 +263,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbæɡ.ɪdʒ/"
+        "us": "/ˈbæɡ.ɪdʒ/",
+        "uk": "/ˈbæɡ.ɪdʒ/"
       },
       "senses": [
         {
@@ -267,11 +288,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "checked baggage (hành lý ký gửi)",
+        "baggage claim (khu nhận hành lý)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Lưu ý TOEIC: baggage là danh từ không đếm được — đếm bằng pieces of baggage, tránh viết 'baggages'. Cụm hay ra thi: \"checked baggage (hành lý ký gửi)\"."
     },
     {
       "id": "baggage-claim-n",
@@ -312,7 +337,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng luggage reclaim. Cụm hay ra thi: \"baggage claim area\"."
     },
     {
       "id": "balance-v",
@@ -320,14 +346,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbæl.əns/"
+        "us": "/ˈbæl.əns/",
+        "uk": "/ˈbæl.əns/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "số dư; cân bằng",
-          "definition_en": "the amount of money in an account or a stable state",
+          "meaning_vi": "cân bằng, đối chiếu cân đối (tài khoản/ngân sách)",
+          "definition_en": "to keep two things equal or check that debits and credits match",
           "synonyms": [
             "remainder",
             "equilibrium"
@@ -339,8 +366,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "số dư; cân bằng",
-          "definition_en": "the amount of money in an account or a stable state",
+          "meaning_vi": "số dư tài khoản; sự cân bằng",
+          "definition_en": "the amount of money remaining in an account, or a steady even state",
           "synonyms": [
             "remainder",
             "equilibrium"
@@ -376,13 +403,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ remainder, equilibrium; trái nghĩa ≠ imbalance."
     },
     {
       "id": "balance-sheet-n",
       "word": "balance sheet",
       "phonetic": {
-        "us": "/ˈbæl.ə ns ˌʃiːt/"
+        "us": "/ˈbæl.ə ns ˌʃiːt/",
+        "uk": "/ˈbæl.əns ˌʃiːt/"
       },
       "senses": [
         {
@@ -417,7 +446,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"consolidated balance sheet\" hoặc \"prepare a balance sheet\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "ballast-n",
@@ -446,13 +476,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Dùng cả trong hàng hải và tài chính.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "cargo ballast (hàng dằn giữ cân bằng)",
+        "financial ballast (nguồn đệm ổn định tài chính)"
+      ]
     },
     {
       "id": "ballot-n",
       "word": "ballot",
       "phonetic": {
-        "us": "/ˈbæl.ət/"
+        "us": "/ˈbæl.ət/",
+        "uk": "/ˈbæl.ət/"
       },
       "senses": [
         {
@@ -477,13 +512,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "secret ballot (bỏ phiếu kín)",
+        "cast a ballot (bỏ phiếu bầu)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"secret ballot (bỏ phiếu kín)\" hoặc \"cast a ballot (bỏ phiếu bầu)\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "banal-adj",
@@ -512,7 +551,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trái nghĩa với 'original / innovative'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "banal slogan (khẩu hiệu sáo rỗng)",
+        "banal remark (nhận xét nhàm chán)"
+      ]
     },
     {
       "id": "bandwidth-n",
@@ -554,13 +597,15 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng capacity. Cụm hay ra thi: \"high bandwidth\"."
     },
     {
       "id": "banish-v",
       "word": "banish",
       "phonetic": {
-        "us": "/ˈbæn.ɪʃ/"
+        "us": "/ˈbæn.ɪʃ/",
+        "uk": "/ˈbæn.ɪʃ/"
       },
       "senses": [
         {
@@ -591,13 +636,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "banish doubts (xua tan nghi ngờ)",
+        "banish from the premises (cấm vào khuôn viên)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"banish doubts (xua tan nghi ngờ)\" hoặc \"banish from the premises (cấm vào khuôn viên)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "bank-n",
@@ -638,7 +687,8 @@
         "bank transfer"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng financial institution. Cụm hay ra thi: \"open a bank account\"."
     },
     {
       "id": "bank-account-n",
@@ -646,7 +696,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbæŋk əˌkaʊnt/"
+        "us": "/ˈbæŋk əˌkaʊnt/",
+        "uk": "/ˈbæŋk əˌkaʊnt/"
       },
       "senses": [
         {
@@ -670,17 +721,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "open a bank account (mở tài khoản ngân hàng)",
+        "checking bank account (tài khoản thanh toán)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"open a bank account (mở tài khoản ngân hàng)\" hoặc \"checking bank account (tài khoản thanh toán)\"."
     },
     {
       "id": "bank-statement-n",
       "word": "bank statement",
       "phonetic": {
-        "us": "/ˈbæŋk ˌsteɪt.mənt/"
+        "us": "/ˈbæŋk ˌsteɪt.mənt/",
+        "uk": "/ˈbæŋk ˌsteɪt.mənt/"
       },
       "senses": [
         {
@@ -716,13 +772,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"monthly bank statement\" hoặc \"bank statement balance\"."
     },
     {
       "id": "banker-n",
       "word": "banker",
       "phonetic": {
-        "us": "/ˈbæŋ.kər/"
+        "us": "/ˈbæŋ.kər/",
+        "uk": "/ˈbæŋ.kə/"
       },
       "senses": [
         {
@@ -747,19 +805,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "investment banker (chuyên viên ngân hàng đầu tư)",
+        "senior banker (lãnh đạo ngân hàng cấp cao)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"investment banker (chuyên viên ngân hàng đầu tư)\" hoặc \"senior banker (lãnh đạo ngân hàng cấp cao)\"."
     },
     {
       "id": "bankrupt-adj",
       "word": "bankrupt",
       "phonetic": {
-        "us": "/ˈbæŋ.krʌpt/"
+        "us": "/ˈbæŋ.krʌpt/",
+        "uk": "/ˈbæŋ.krʌpt/"
       },
       "senses": [
         {
@@ -795,13 +858,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"go bankrupt\" hoặc \"declared bankrupt\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "bankruptcy-n",
       "word": "bankruptcy",
       "phonetic": {
-        "us": "/ˈbæŋ.krəpt.si/"
+        "us": "/ˈbæŋ.krəpt.si/",
+        "uk": "/ˈbæŋ.krəpt.si/"
       },
       "senses": [
         {
@@ -837,7 +902,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"file for bankruptcy\" hoặc \"declare bankruptcy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "banquet-n",
@@ -881,7 +947,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng feast / gala dinner. Cụm hay ra thi: \"banquet hall\"."
     },
     {
       "id": "barcode-n",
@@ -889,7 +956,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbɑːr.koʊd/"
+        "us": "/ˈbɑːr.koʊd/",
+        "uk": "/ˈbɑː.kəʊd/"
       },
       "senses": [
         {
@@ -913,31 +981,36 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "scan a barcode (quét mã vạch)",
+        "barcode label (nhãn mã vạch)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"scan a barcode (quét mã vạch)\" hoặc \"barcode label (nhãn mã vạch)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "bargain-n",
       "word": "bargain",
       "phonetic": {
-        "us": "/ˈbɑːr.ɡɪn/"
+        "us": "/ˈbɑːr.ɡɪn/",
+        "uk": "/ˈbɑː.ɡɪn/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "món hời; mặc cả",
-          "definition_en": "an agreement reached after discussion, or something bought at a price lower than usual",
+          "meaning_vi": "món hời; thỏa thuận giá tốt",
+          "definition_en": "something bought for less than its usual price, or a mutually agreed deal",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
         },
         {
           "pos": "v",
-          "meaning_vi": "món hời; mặc cả",
-          "definition_en": "an agreement reached after discussion, or something bought at a price lower than usual",
+          "meaning_vi": "mặc cả, thương lượng giá cả hoặc điều khoản",
+          "definition_en": "to negotiate the terms or price of an agreement or purchase",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B1"
@@ -970,7 +1043,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"strike a bargain\"."
     },
     {
       "id": "barren-a",
@@ -999,7 +1073,11 @@
       "tips": "Mẹo: Barren land/space.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "barren land (đất cằn cỗi)",
+        "barren stretch (đoạn/giai đoạn không sinh lời)"
+      ]
     },
     {
       "id": "barring-prep",
@@ -1028,13 +1106,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Giới từ đứng đầu câu nghĩa là 'nếu không có (sự cố)'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "barring unforeseen delays (trừ phi có chậm trễ ngoài ý muốn)",
+        "barring emergencies (trừ trường hợp khẩn cấp)"
+      ]
     },
     {
       "id": "barter-v",
       "word": "barter",
       "phonetic": {
-        "us": "/ˈbɑːr.tər/"
+        "us": "/ˈbɑːr.tər/",
+        "uk": "/ˈbɑː.tə/"
       },
       "senses": [
         {
@@ -1065,19 +1148,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "barter goods (đổi hàng lấy hàng)",
+        "barter arrangement (thỏa thuận trao đổi hàng hóa)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"barter goods (đổi hàng lấy hàng)\" hoặc \"barter arrangement (thỏa thuận trao đổi hàng hóa)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "baseline-n",
       "word": "baseline",
       "phonetic": {
-        "us": "/ˈbeɪs.laɪn/"
+        "us": "/ˈbeɪs.laɪn/",
+        "uk": "/ˈbeɪs.laɪn/"
       },
       "senses": [
         {
@@ -1102,19 +1190,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "baseline figure (chỉ số cơ sở)",
+        "establish a baseline (thiết lập mức chuẩn ban đầu)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"baseline figure (chỉ số cơ sở)\" hoặc \"establish a baseline (thiết lập mức chuẩn ban đầu)\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "beacon-n",
       "word": "beacon",
       "phonetic": {
-        "us": "/ˈbiː.kən/"
+        "us": "/ˈbiː.kən/",
+        "uk": "/ˈbiː.kən/"
       },
       "senses": [
         {
@@ -1139,13 +1232,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "beacon of innovation (ngọn hải đăng đổi mới)",
+        "warning beacon (đèn báo cảnh giới)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"beacon of innovation (ngọn hải đăng đổi mới)\" hoặc \"warning beacon (đèn báo cảnh giới)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "bedrock-n",
@@ -1174,7 +1271,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'bedrock of + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "bedrock principle (nguyên tắc nền tảng)",
+        "bedrock of trust (nền móng lòng tin)"
+      ]
     },
     {
       "id": "behalf-n",
@@ -1203,7 +1304,11 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Cụm cố định: 'on behalf of + người/tổ chức'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "on behalf of (thay mặt cho)",
+        "act on your behalf (đại diện bạn hành động)"
+      ]
     },
     {
       "id": "belabor-v",
@@ -1239,7 +1344,11 @@
       },
       "tips": "Mẹo: 'belabor a point' = nói mãi một ý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "belabor the point (nhắc đi nhắc lại quá mức)",
+        "belabor minor issues (bới móc vấn đề nhỏ)"
+      ]
     },
     {
       "id": "belated-a",
@@ -1268,7 +1377,11 @@
       "tips": "Mẹo: Belated reply/thanks.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "belated apology (lời xin lỗi muộn màng)",
+        "belated payment (khoản thanh toán trễ hạn)"
+      ]
     },
     {
       "id": "bellhop-n",
@@ -1312,27 +1425,29 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng bellboy / porter. Cụm hay ra thi: \"hotel bellhop\"."
     },
     {
       "id": "benchmark-n",
       "word": "benchmark",
       "phonetic": {
-        "us": "/ˈbentʃ.ˌmɑrk/"
+        "us": "/ˈbentʃ.ˌmɑrk/",
+        "uk": "/ˈbentʃ.ˌmɑːk/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "mốc chuẩn; đối chuẩn",
-          "definition_en": "a standard used to compare performance; to compare against a standard",
+          "meaning_vi": "mốc chuẩn, tiêu chí đối chiếu",
+          "definition_en": "a standard or point of reference against which performance or quality is measured",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "mốc chuẩn; đối chuẩn",
-          "definition_en": "a standard used to compare performance; to compare against a standard",
+          "meaning_vi": "đối chuẩn, so sánh với mức tiêu chuẩn",
+          "definition_en": "to evaluate or check something by comparing it against a recognized standard",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1365,13 +1480,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"industry benchmark\"."
     },
     {
       "id": "benchmarking-n",
       "word": "benchmarking",
       "phonetic": {
-        "us": "/ˈbentʃ.mɑːrk.ɪŋ/"
+        "us": "/ˈbentʃ.mɑːrk.ɪŋ/",
+        "uk": "/ˈbentʃ.mɑːk.ɪŋ/"
       },
       "senses": [
         {
@@ -1396,19 +1513,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "industry benchmarking (đối chuẩn toàn ngành)",
+        "internal benchmarking (đối chuẩn nội bộ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"industry benchmarking (đối chuẩn toàn ngành)\" hoặc \"internal benchmarking (đối chuẩn nội bộ)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "beneficial-adj",
       "word": "beneficial",
       "phonetic": {
-        "us": "/ˌbe.nə.ˈfɪ.ʃəl/"
+        "us": "/ˌbe.nə.ˈfɪ.ʃəl/",
+        "uk": "/ˌbe.nə.ˈfɪ.ʃəl/"
       },
       "senses": [
         {
@@ -1443,19 +1565,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "mutually beneficial (hai bên cùng có lợi)",
+        "beneficial effect (tác động tích cực)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: benefit (n/v), beneficiary (n). Cụm hay ra thi: \"mutually beneficial (hai bên cùng có lợi)\"."
     },
     {
       "id": "beneficiary-n",
       "word": "beneficiary",
       "phonetic": {
-        "us": "/ˌbe.nə.ˈfɪ.ʃi.ˌe.ri/"
+        "us": "/ˌbe.nə.ˈfɪ.ʃi.ˌe.ri/",
+        "uk": "/ˌben.ɪˈfɪʃ.ə.ri/"
       },
       "senses": [
         {
@@ -1499,13 +1626,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: benefit (n/v), beneficial (adj). Cụm hay ra thi: \"insurance beneficiary\"."
     },
     {
       "id": "benefit-nv",
       "word": "benefit",
       "phonetic": {
-        "us": "/ˈben.ə.fɪt/"
+        "us": "/ˈben.ə.fɪt/",
+        "uk": "/ˈben.ə.fɪt/"
       },
       "senses": [
         {
@@ -1578,13 +1707,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: beneficial (adj), beneficiary (n)."
     },
     {
       "id": "benevolent-adj",
       "word": "benevolent",
       "phonetic": {
-        "us": "/bəˈnev.ə.lənt/"
+        "us": "/bəˈnev.ə.lənt/",
+        "uk": "/bəˈnev.ə.lənt/"
       },
       "senses": [
         {
@@ -1609,13 +1740,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "benevolent donor (nhà tài trợ hảo tâm)",
+        "benevolent policy (chính sách nhân ái)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"benevolent donor (nhà tài trợ hảo tâm)\" hoặc \"benevolent policy (chính sách nhân ái)\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "benign-a",
@@ -1644,7 +1779,11 @@
       "tips": "Mẹo: Benign error/effect.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "benign market conditions (điều kiện thị trường thuận hòa)",
+        "benign oversight (sự kiểm soát nhẹ nhàng)"
+      ]
     },
     {
       "id": "bequeath-v",
@@ -1680,13 +1819,18 @@
       },
       "tips": "Mẹo: Thuật ngữ pháp lý/thừa kế.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "bequeath assets (để lại tài sản theo di chúc)",
+        "bequeath a legacy (truyền lại di sản)"
+      ]
     },
     {
       "id": "bequest-n",
       "word": "bequest",
       "phonetic": {
-        "us": "/bɪˈkwest/"
+        "us": "/bɪˈkwest/",
+        "uk": "/bɪˈkwest/"
       },
       "senses": [
         {
@@ -1711,19 +1855,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "charitable bequest (khoản hiến tặng theo di chúc)",
+        "generous bequest (di sản hào phóng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"charitable bequest (khoản hiến tặng theo di chúc)\" hoặc \"generous bequest (di sản hào phóng)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "bespoke-adj",
       "word": "bespoke",
       "phonetic": {
-        "us": "/bɪˈspoʊk/"
+        "us": "/bɪˈspoʊk/",
+        "uk": "/bɪˈspəʊk/"
       },
       "senses": [
         {
@@ -1748,13 +1897,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "bespoke software (phần mềm thiết kế riêng)",
+        "bespoke service (dịch vụ may đo theo yêu cầu)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bespoke software (phần mềm thiết kế riêng)\" hoặc \"bespoke service (dịch vụ may đo theo yêu cầu)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "beverage-n",
@@ -1762,7 +1915,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbev.ɚ.ɪdʒ/"
+        "us": "/ˈbev.ɚ.ɪdʒ/",
+        "uk": "/ˈbev.ə.rɪdʒ/"
       },
       "senses": [
         {
@@ -1786,31 +1940,36 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "complimentary beverage (đồ uống miễn phí)",
+        "beverage dispenser (máy pha/rót đồ uống)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"complimentary beverage (đồ uống miễn phí)\" hoặc \"beverage dispenser (máy pha/rót đồ uống)\"."
     },
     {
       "id": "bias-nv",
       "word": "bias",
       "phonetic": {
-        "us": "/ˈbaɪ.əs/"
+        "us": "/ˈbaɪ.əs/",
+        "uk": "/ˈbaɪ.əs/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch",
-          "definition_en": "an unfair preference for or against someone or something",
+          "meaning_vi": "thiên kiến, sự thiên vị",
+          "definition_en": "an unfair preference or prejudice for or against a person, group, or option",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "thiên kiến; sự thiên vị; làm thiên lệch",
-          "definition_en": "an unfair preference for or against someone or something",
+          "meaning_vi": "làm thiên lệch, gây ảnh hưởng không công bằng",
+          "definition_en": "to cause someone or a result to favor one side unfairly",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1855,7 +2014,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: biased (adj), unbiased (adj)."
     },
     {
       "id": "biased-adj",
@@ -1863,7 +2023,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈbaɪ.əst/"
+        "us": "/ˈbaɪ.əst/",
+        "uk": "/ˈbaɪ.əst/"
       },
       "senses": [
         {
@@ -1902,13 +2063,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: bias (n/v). Cụm hay ra thi: \"biased evaluation\"."
     },
     {
       "id": "bid-n",
       "word": "bid",
       "phonetic": {
-        "us": "/bɪd/"
+        "us": "/bɪd/",
+        "uk": "/bɪd/"
       },
       "senses": [
         {
@@ -1941,13 +2104,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"submit a bid\" hoặc \"winning bid\"."
     },
     {
       "id": "bidder-n",
       "word": "bidder",
       "phonetic": {
-        "us": "/ˈbɪd.ɚ/"
+        "us": "/ˈbɪd.ɚ/",
+        "uk": "/ˈbɪd.ə/"
       },
       "senses": [
         {
@@ -1980,13 +2145,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"successful bidder\" hoặc \"potential bidder\"."
     },
     {
       "id": "bidding-n",
       "word": "bidding",
       "phonetic": {
-        "us": "/ˈbɪd.ɪŋ/"
+        "us": "/ˈbɪd.ɪŋ/",
+        "uk": "/ˈbɪd.ɪŋ/"
       },
       "senses": [
         {
@@ -2022,13 +2189,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"competitive bidding\" hoặc \"bidding process\"."
     },
     {
       "id": "biennial-adj",
       "word": "biennial",
       "phonetic": {
-        "us": "/baɪ.ˈe.ni.əl/"
+        "us": "/baɪ.ˈe.ni.əl/",
+        "uk": "/baɪ.ˈe.ni.əl/"
       },
       "senses": [
         {
@@ -2061,13 +2230,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"biennial report\" hoặc \"biennial conference\"."
     },
     {
       "id": "bilateral-adj",
       "word": "bilateral",
       "phonetic": {
-        "us": "/ˌbaɪˈlæt.ər.əl/"
+        "us": "/ˌbaɪˈlæt.ər.əl/",
+        "uk": "/ˌbaɪˈlæt.ər.əl/"
       },
       "senses": [
         {
@@ -2092,13 +2263,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "bilateral agreement (hiệp định song phương)",
+        "bilateral talks (cuộc đàm phán song phương)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bilateral agreement (hiệp định song phương)\" hoặc \"bilateral talks (cuộc đàm phán song phương)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "bill-v",
@@ -2106,7 +2281,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/bɪl/"
+        "us": "/bɪl/",
+        "uk": "/bɪl/"
       },
       "senses": [
         {
@@ -2161,13 +2337,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng statement."
     },
     {
       "id": "bill-of-lading-n",
       "word": "bill of lading",
       "phonetic": {
-        "us": "/ˌbɪl əv ˈleɪ.dɪŋ/"
+        "us": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+        "uk": "/ˌbɪl əv ˈleɪ.dɪŋ/"
       },
       "senses": [
         {
@@ -2202,13 +2380,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"signed bill of lading\" hoặc \"original bill of lading\"."
     },
     {
       "id": "billable-adj",
       "word": "billable",
       "phonetic": {
-        "us": "/ˈbɪ.lə.bəl/"
+        "us": "/ˈbɪ.lə.bəl/",
+        "uk": "/ˈbɪ.lə.bəl/"
       },
       "senses": [
         {
@@ -2241,7 +2421,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"billable hours\" hoặc \"billable expenses\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "billboard-n",
@@ -2283,13 +2464,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng hoarding. Cụm hay ra thi: \"billboard advertisement\"."
     },
     {
       "id": "billing-n",
       "word": "billing",
       "phonetic": {
-        "us": "/ˈbɪ.lɪŋ/"
+        "us": "/ˈbɪ.lɪŋ/",
+        "uk": "/ˈbɪ.lɪŋ/"
       },
       "senses": [
         {
@@ -2313,19 +2496,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "billing cycle (chu kỳ thanh toán)",
+        "billing address (địa chỉ nhận hóa đơn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"billing cycle (chu kỳ thanh toán)\" hoặc \"billing address (địa chỉ nhận hóa đơn)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "binding-adj",
       "word": "binding",
       "phonetic": {
-        "us": "/ˈbaɪn.dɪŋ/"
+        "us": "/ˈbaɪn.dɪŋ/",
+        "uk": "/ˈbaɪn.dɪŋ/"
       },
       "senses": [
         {
@@ -2361,7 +2549,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"legally binding\" hoặc \"a binding agreement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "biodegradable-n",
@@ -2369,7 +2558,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌbaɪ.oʊ.dɪˈɡreɪ.də.bəl/"
+        "us": "/ˌbaɪ.oʊ.dɪˈɡreɪ.də.bəl/",
+        "uk": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/"
       },
       "senses": [
         {
@@ -2393,11 +2583,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "biodegradable packaging (bao bì phân hủy sinh học)",
+        "biodegradable materials (vật liệu thân thiện môi trường)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"biodegradable packaging (bao bì phân hủy sinh học)\"."
     },
     {
       "id": "blatant-adj",
@@ -2426,7 +2620,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'blatant violation / error'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "blatant error (sai sót rõ rành rành)",
+        "blatant violation (vi phạm trắng trợn)"
+      ]
     },
     {
       "id": "bleak-a",
@@ -2455,7 +2653,11 @@
       "tips": "Mẹo: Bleak outlook.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "bleak outlook (triển vọng ảm đạm)",
+        "bleak forecast (dự báo bi quan)"
+      ]
     },
     {
       "id": "blizzard-n",
@@ -2498,7 +2700,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng snowstorm. Cụm hay ra thi: \"severe blizzard\"."
     },
     {
       "id": "blue-collar-adj",
@@ -2506,7 +2709,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌbluːˈkɑː.lɚ/"
+        "us": "/ˌbluːˈkɑː.lɚ/",
+        "uk": "/ˌbluːˈkɒl.ə/"
       },
       "senses": [
         {
@@ -2530,11 +2734,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "blue-collar worker (công nhân lao động trực tiếp)",
+        "blue-collar jobs (ngành nghề sản xuất/kỹ thuật)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"blue-collar worker (công nhân lao động trực tiếp)\" hoặc \"blue-collar jobs (ngành nghề sản xuất/kỹ thuật)\"."
     },
     {
       "id": "blueprint-n",
@@ -2542,7 +2750,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbluː.prɪnt/"
+        "us": "/ˈbluː.prɪnt/",
+        "uk": "/ˈbluː.prɪnt/"
       },
       "senses": [
         {
@@ -2566,11 +2775,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "strategic blueprint (bản thiết kế chiến lược)",
+        "architectural blueprint (bản vẽ kiến trúc)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"strategic blueprint (bản thiết kế chiến lược)\" hoặc \"architectural blueprint (bản vẽ kiến trúc)\"."
     },
     {
       "id": "blunt-a",
@@ -2599,7 +2812,11 @@
       "tips": "Mẹo: Blunt feedback/tool.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "blunt assessment (đánh giá thẳng thắn)",
+        "blunt refusal (lời từ chối thẳng thừng)"
+      ]
     },
     {
       "id": "boarding-n",
@@ -2607,7 +2824,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbɔːr.dɪŋ/"
+        "us": "/ˈbɔːr.dɪŋ/",
+        "uk": "/ˈbɔː.dɪŋ/"
       },
       "senses": [
         {
@@ -2631,11 +2849,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "boarding pass (thẻ lên máy bay)",
+        "priority boarding (ưu tiên lên máy bay)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"boarding pass (thẻ lên máy bay)\" hoặc \"priority boarding (ưu tiên lên máy bay)\"."
     },
     {
       "id": "boarding-pass-n",
@@ -2677,13 +2899,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng boarding card. Cụm hay ra thi: \"mobile boarding pass\"."
     },
     {
       "id": "boardroom-n",
       "word": "boardroom",
       "phonetic": {
-        "us": "/ˈbɔːrd.ruːm/"
+        "us": "/ˈbɔːrd.ruːm/",
+        "uk": "/ˈbɔːd.ruːm/"
       },
       "senses": [
         {
@@ -2718,7 +2942,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"executive boardroom\" hoặc \"main boardroom\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "boast-v",
@@ -2747,7 +2972,11 @@
       "tips": "Mẹo: Hotel/City boasts + tiện ích.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "boast high ratings (tự hào đạt đánh giá cao)",
+        "boast a broad network (sở hữu mạng lưới rộng lớn)"
+      ]
     },
     {
       "id": "bode-v",
@@ -2783,13 +3012,18 @@
       },
       "tips": "Mẹo: 'bode well for' = báo hiệu điều tốt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "bode well for (báo hiệu thuận lợi cho)",
+        "bode ill for (báo hiệu điềm xấu cho)"
+      ]
     },
     {
       "id": "boiler-n",
       "word": "boiler",
       "phonetic": {
-        "us": "/ˈbɔɪ.lɚ/"
+        "us": "/ˈbɔɪ.lɚ/",
+        "uk": "/ˈbɔɪ.lə/"
       },
       "senses": [
         {
@@ -2824,13 +3058,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"boiler inspection\" hoặc \"boiler maintenance\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "boiler-room-n",
       "word": "boiler room",
       "phonetic": {
-        "us": "/ˈbɔɪ.lɚ ˌruːm/"
+        "us": "/ˈbɔɪ.lɚ ˌruːm/",
+        "uk": "/ˈbɔɪ.lə ˌruːm/"
       },
       "senses": [
         {
@@ -2865,7 +3101,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"enter the boiler room\" hoặc \"boiler room access\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "boisterous-a",
@@ -2894,13 +3131,18 @@
       "tips": "Mẹo: Boisterous crowd.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "boisterous crowd (đám đông ồn ào)",
+        "boisterous celebration (bữa tiệc náo nhiệt)"
+      ]
     },
     {
       "id": "bolster-v",
       "word": "bolster",
       "phonetic": {
-        "us": "/ˈboʊl.stər/"
+        "us": "/ˈboʊl.stər/",
+        "uk": "/ˈbəʊl.stə/"
       },
       "senses": [
         {
@@ -2931,19 +3173,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "bolster confidence (củng cố niềm tin)",
+        "bolster sales (thúc đẩy doanh số)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bolster confidence (củng cố niềm tin)\" hoặc \"bolster sales (thúc đẩy doanh số)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "bond-n",
       "word": "bond",
       "phonetic": {
-        "us": "/bɑːnd/"
+        "us": "/bɑːnd/",
+        "uk": "/bɒnd/"
       },
       "senses": [
         {
@@ -2976,13 +3223,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"government bond\" hoặc \"performance bond\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "bondholder-n",
       "word": "bondholder",
       "phonetic": {
-        "us": "/ˈbɑːnd.hoʊl.dɚ/"
+        "us": "/ˈbɑːnd.hoʊl.dɚ/",
+        "uk": "/ˈbɒnd.həʊl.də/"
       },
       "senses": [
         {
@@ -3018,13 +3267,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"senior bondholder\" hoặc \"bondholder rights\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "book-value-n",
       "word": "book value",
       "phonetic": {
-        "us": "/ˈbʊk ˌvæl.juː/"
+        "us": "/ˈbʊk ˌvæl.juː/",
+        "uk": "/ˈbʊk ˌvæl.juː/"
       },
       "senses": [
         {
@@ -3059,13 +3310,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"net book value\" hoặc \"book value per share\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "booking-n",
       "word": "booking",
       "phonetic": {
-        "us": "/ˈbʊ.kɪŋ/"
+        "us": "/ˈbʊ.kɪŋ/",
+        "uk": "/ˈbʊ.kɪŋ/"
       },
       "senses": [
         {
@@ -3098,13 +3351,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hotel booking\" hoặc \"booking confirmation\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "bookkeeper-n",
       "word": "bookkeeper",
       "phonetic": {
-        "us": "/ˈbʊkˌkiː.pɚ/"
+        "us": "/ˈbʊkˌkiː.pɚ/",
+        "uk": "/ˈbʊkˌkiː.pə/"
       },
       "senses": [
         {
@@ -3140,13 +3395,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"experienced bookkeeper\" hoặc \"hire a bookkeeper\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "bookkeeping-n",
       "word": "bookkeeping",
       "phonetic": {
-        "us": "/ˈbʊkˌkiː.pɪŋ/"
+        "us": "/ˈbʊkˌkiː.pɪŋ/",
+        "uk": "/ˈbʊkˌkiː.pɪŋ/"
       },
       "senses": [
         {
@@ -3181,7 +3438,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"double-entry bookkeeping\" hoặc \"bookkeeping system\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "boon-n",
@@ -3210,7 +3468,11 @@
       "tips": "Mẹo: A boon to/for + ngành.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "economic boon (lợi ích kinh tế lớn)",
+        "major boon to exports (cú hích lớn cho xuất khẩu)"
+      ]
     },
     {
       "id": "borrow-v",
@@ -3259,13 +3521,15 @@
         "borrow equipment"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Phân biệt: borrow from (mượn từ ai) ≠ lend to (cho ai mượn). Nhớ theo cặp: đồng nghĩa ≈ loan; trái nghĩa ≠ lend."
     },
     {
       "id": "borrower-n",
       "word": "borrower",
       "phonetic": {
-        "us": "/ˈbɑːr.oʊ.ɚ/"
+        "us": "/ˈbɑːr.oʊ.ɚ/",
+        "uk": "/ˈbɒr.əʊ.ə/"
       },
       "senses": [
         {
@@ -3301,13 +3565,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prospective borrower\" hoặc \"corporate borrower\"."
     },
     {
       "id": "bottleneck-n",
       "word": "bottleneck",
       "phonetic": {
-        "us": "/ˈbɑː.t̬əl.nek/"
+        "us": "/ˈbɑː.t̬əl.nek/",
+        "uk": "/ˈbɒ.təl.nek/"
       },
       "senses": [
         {
@@ -3343,13 +3609,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"production bottleneck\" hoặc \"process bottleneck\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "bounty-n",
       "word": "bounty",
       "phonetic": {
-        "us": "/ˈbaʊn.ti/"
+        "us": "/ˈbaʊn.ti/",
+        "uk": "/ˈbaʊn.ti/"
       },
       "senses": [
         {
@@ -3374,19 +3642,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "annual bounty (sản lượng/phần thưởng dồi dào)",
+        "claim a bounty (nhận tiền thưởng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual bounty (sản lượng/phần thưởng dồi dào)\" hoặc \"claim a bounty (nhận tiền thưởng)\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "boycott-v",
       "word": "boycott",
       "phonetic": {
-        "us": "/ˈbɔɪ.kɑːt/"
+        "us": "/ˈbɔɪ.kɑːt/",
+        "uk": "/ˈbɔɪ.kɒt/"
       },
       "senses": [
         {
@@ -3417,19 +3690,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "boycott a brand (tẩy chay thương hiệu)",
+        "consumer boycott (cuộc tẩy chay của người tiêu dùng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"boycott a brand (tẩy chay thương hiệu)\" hoặc \"consumer boycott (cuộc tẩy chay của người tiêu dùng)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "brainstorm-v",
       "word": "brainstorm",
       "phonetic": {
-        "us": "/ˈbreɪn.stɔːrm/"
+        "us": "/ˈbreɪn.stɔːrm/",
+        "uk": "/ˈbreɪn.stɔːm/"
       },
       "senses": [
         {
@@ -3471,7 +3749,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"brainstorm ideas\" hoặc \"brainstorm solutions\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "branch-n",
@@ -3479,7 +3758,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/bræntʃ/"
+        "us": "/bræntʃ/",
+        "uk": "/brɑːntʃ/"
       },
       "senses": [
         {
@@ -3516,13 +3796,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ office, division; trái nghĩa ≠ headquarters. Cụm hay ra thi: \"branch office\"."
     },
     {
       "id": "brand-n",
       "word": "brand",
       "phonetic": {
-        "us": "/brænd/"
+        "us": "/brænd/",
+        "uk": "/brænd/"
       },
       "senses": [
         {
@@ -3547,19 +3829,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "brand awareness (độ nhận diện thương hiệu)",
+        "brand loyalty (lòng trung thành thương hiệu)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"brand awareness (độ nhận diện thương hiệu)\" hoặc \"brand loyalty (lòng trung thành thương hiệu)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "brand-awareness-n",
       "word": "brand awareness",
       "phonetic": {
-        "us": "/ˌbrænd əˈwer.nəs/"
+        "us": "/ˌbrænd əˈwer.nəs/",
+        "uk": "/ˌbrænd əˈweə.nəs/"
       },
       "senses": [
         {
@@ -3594,27 +3881,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"increase brand awareness\" hoặc \"build brand awareness\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "breach-nv",
       "word": "breach",
       "phonetic": {
-        "us": "/britʃ/"
+        "us": "/britʃ/",
+        "uk": "/britʃ/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "sự vi phạm; vi phạm",
-          "definition_en": "an act of breaking a law, agreement, or duty; to fail to observe one",
+          "meaning_vi": "sự vi phạm (hợp đồng/luật/bảo mật)",
+          "definition_en": "an act of breaking a law, agreement, rule, or security safeguard",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
         },
         {
           "pos": "v",
-          "meaning_vi": "sự vi phạm; vi phạm",
-          "definition_en": "an act of breaking a law, agreement, or duty; to fail to observe one",
+          "meaning_vi": "vi phạm, phá vỡ (cam kết/quy định)",
+          "definition_en": "to break or fail to observe a law, contract, or established rule",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -3649,13 +3938,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"contract breach\"."
     },
     {
       "id": "break-even-adj",
       "word": "break-even",
       "phonetic": {
-        "us": "/ˌbreɪkˈiːvən/"
+        "us": "/ˌbreɪkˈiːvən/",
+        "uk": "/ˌbreɪkˈiː.vən/"
       },
       "senses": [
         {
@@ -3690,13 +3981,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"break-even point\" hoặc \"break-even analysis\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "breakdown-n",
       "word": "breakdown",
       "phonetic": {
-        "us": "/ˈbreɪk.ˌdaʊn/"
+        "us": "/ˈbreɪk.ˌdaʊn/",
+        "uk": "/ˈbreɪk.ˌdaʊn/"
       },
       "senses": [
         {
@@ -3729,13 +4022,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"cost breakdown\" hoặc \"equipment breakdown\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "breakout-session-n",
       "word": "breakout session",
       "phonetic": {
-        "us": "/ˈbreɪk.aʊt ˈseʃ.ən/"
+        "us": "/ˈbreɪk.aʊt ˈseʃ.ən/",
+        "uk": "/ˈbreɪk.aʊt ˈseʃ.ən/"
       },
       "senses": [
         {
@@ -3770,13 +4065,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"afternoon breakout session\" hoặc \"lead a breakout session\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "brevity-n",
       "word": "brevity",
       "phonetic": {
-        "us": "/ˈbrev.ə.ti/"
+        "us": "/ˈbrev.ə.ti/",
+        "uk": "/ˈbrev.ə.ti/"
       },
       "senses": [
         {
@@ -3801,19 +4098,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "value brevity (đề cao sự ngắn gọn)",
+        "for the sake of brevity (để trình bày súc tích)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"value brevity (đề cao sự ngắn gọn)\" hoặc \"for the sake of brevity (để trình bày súc tích)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "bribery-n",
       "word": "bribery",
       "phonetic": {
-        "us": "/ˈbraɪ.bər.i/"
+        "us": "/ˈbraɪ.bər.i/",
+        "uk": "/ˈbraɪ.bə.ri/"
       },
       "senses": [
         {
@@ -3838,13 +4140,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "anti-bribery policy (chính sách chống hối lộ)",
+        "accused of bribery (bị cáo buộc nhận hối lộ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"anti-bribery policy (chính sách chống hối lộ)\" hoặc \"accused of bribery (bị cáo buộc nhận hối lộ)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "brief-adj",
@@ -3872,13 +4178,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Danh từ briefing là cuộc họp giao ban ngắn.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "brief overview (tổng quan ngắn gọn)",
+        "brief delay (chậm trễ ngắn)"
+      ]
     },
     {
       "id": "briefing-n",
       "word": "briefing",
       "phonetic": {
-        "us": "/ˈbri.fɪŋ/"
+        "us": "/ˈbri.fɪŋ/",
+        "uk": "/ˈbri.fɪŋ/"
       },
       "senses": [
         {
@@ -3902,13 +4213,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "morning briefing (cuộc họp ngắn buổi sáng)",
+        "press briefing (buổi họp báo nhanh)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"morning briefing (cuộc họp ngắn buổi sáng)\" hoặc \"press briefing (buổi họp báo nhanh)\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "brisk-a",
@@ -3937,7 +4252,11 @@
       "tips": "Mẹo: Brisk business/pace.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "brisk sales (doanh số bán chạy nhanh)",
+        "brisk pace (nhịp độ khẩn trương)"
+      ]
     },
     {
       "id": "brittle-a",
@@ -3966,7 +4285,11 @@
       "tips": "Mẹo: Brittle material.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "brittle plastic (nhựa giòn dễ gãy)",
+        "brittle agreement (thỏa thuận mong manh)"
+      ]
     },
     {
       "id": "broach-v",
@@ -4002,7 +4325,11 @@
       },
       "tips": "Mẹo: 'broach a subject/topic'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "broach a topic (mở lời nêu chủ đề)",
+        "broach the subject (đề cập khéo léo vấn đề)"
+      ]
     },
     {
       "id": "broaden-v",
@@ -4038,13 +4365,18 @@
       },
       "tips": "Mẹo: Broad (rộng) + -en (làm cho) -> mở rộng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "broaden horizons (mở rộng tầm nhìn)",
+        "broaden the client base (mở rộng tệp khách hàng)"
+      ]
     },
     {
       "id": "brochure-n",
       "word": "brochure",
       "phonetic": {
-        "us": "/broʊˈʃʊr/"
+        "us": "/broʊˈʃʊr/",
+        "uk": "/ˈbrəʊ.ʃə/"
       },
       "senses": [
         {
@@ -4081,13 +4413,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng leaflet / pamphlet. Cụm hay ra thi: \"product brochure\"."
     },
     {
       "id": "broker-n",
       "word": "broker",
       "phonetic": {
-        "us": "/ˈbroʊ.kɚ/"
+        "us": "/ˈbroʊ.kɚ/",
+        "uk": "/ˈbrəʊ.kə/"
       },
       "senses": [
         {
@@ -4120,13 +4454,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"insurance broker\" hoặc \"real estate broker\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "brokerage-n",
       "word": "brokerage",
       "phonetic": {
-        "us": "/ˈbroʊ.kɚ.ɪdʒ/"
+        "us": "/ˈbroʊ.kɚ.ɪdʒ/",
+        "uk": "/ˈbrəʊ.kə.rɪdʒ/"
       },
       "senses": [
         {
@@ -4161,7 +4497,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng intermediation. Cụm hay ra thi: \"brokerage firm\"."
     },
     {
       "id": "browse-v",
@@ -4190,13 +4527,18 @@
       "tips": "Mẹo: Browse + catalog/website.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "browse a catalog (xem lướt danh mục)",
+        "browse online (duyệt tìm trực tuyến)"
+      ]
     },
     {
       "id": "budget-nv",
       "word": "budget",
       "phonetic": {
-        "us": "/ˈbʌdʒ.ɪt/"
+        "us": "/ˈbʌdʒ.ɪt/",
+        "uk": "/ˈbʌdʒ.ɪt/"
       },
       "senses": [
         {
@@ -4261,7 +4603,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: budgetary (adj)."
     },
     {
       "id": "budgetary-adj",
@@ -4269,7 +4612,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈbʌ.dʒɪ.ˌte.ri/"
+        "us": "/ˈbʌ.dʒɪ.ˌte.ri/",
+        "uk": "/ˈbʌdʒ.ɪ.tə.ri/"
       },
       "senses": [
         {
@@ -4308,13 +4652,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: budget (n). Cụm hay ra thi: \"budgetary control\"."
     },
     {
       "id": "buffer-n",
       "word": "buffer",
       "phonetic": {
-        "us": "/ˈbʌf.ər/"
+        "us": "/ˈbʌf.ər/",
+        "uk": "/ˈbʌf.ə/"
       },
       "senses": [
         {
@@ -4339,13 +4685,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "budget buffer (khoản dự phòng ngân sách)",
+        "buffer stock (lượng hàng dự trữ an toàn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"budget buffer (khoản dự phòng ngân sách)\" hoặc \"buffer stock (lượng hàng dự trữ an toàn)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "buffet-n",
@@ -4393,7 +4743,8 @@
       "id": "building-code-n",
       "word": "building code",
       "phonetic": {
-        "us": "/ˈbɪl.dɪŋ koʊd/"
+        "us": "/ˈbɪl.dɪŋ koʊd/",
+        "uk": "/ˈbɪl.dɪŋ kəʊd/"
       },
       "senses": [
         {
@@ -4428,13 +4779,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"comply with the building code\" hoặc \"local building code\"."
     },
     {
       "id": "building-inspection-n",
       "word": "building inspection",
       "phonetic": {
-        "us": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/"
+        "us": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/",
+        "uk": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/"
       },
       "senses": [
         {
@@ -4469,13 +4822,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"pass a building inspection\" hoặc \"schedule a building inspection\"."
     },
     {
       "id": "building-maintenance-n",
       "word": "building maintenance",
       "phonetic": {
-        "us": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/"
+        "us": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/",
+        "uk": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/"
       },
       "senses": [
         {
@@ -4510,13 +4865,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"routine building maintenance\" hoặc \"building maintenance contract\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "building-manager-n",
       "word": "building manager",
       "phonetic": {
-        "us": "/ˈbɪl.dɪŋ ˈmæn.ɪ.dʒər/"
+        "us": "/ˈbɪl.dɪŋ ˈmæn.ɪ.dʒər/",
+        "uk": "/ˈbɪl.dɪŋ ˈmæn.ɪ.dʒə/"
       },
       "senses": [
         {
@@ -4551,13 +4908,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"contact the building manager\" hoặc \"building manager's office\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "building-permit-n",
       "word": "building permit",
       "phonetic": {
-        "us": "/ˈbɪl.dɪŋ ˈpɜːr.mɪt/"
+        "us": "/ˈbɪl.dɪŋ ˈpɜːr.mɪt/",
+        "uk": "/ˈbɪl.dɪŋ ˈpɜː.mɪt/"
       },
       "senses": [
         {
@@ -4592,13 +4951,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"obtain a building permit\" hoặc \"building permit application\"."
     },
     {
       "id": "bulk-n",
       "word": "bulk",
       "phonetic": {
-        "us": "/bʌlk/"
+        "us": "/bʌlk/",
+        "uk": "/bʌlk/"
       },
       "senses": [
         {
@@ -4631,13 +4992,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bulk order\" hoặc \"buy in bulk\"."
     },
     {
       "id": "bulk-discount-n",
       "word": "bulk discount",
       "phonetic": {
-        "us": "/bʌlk ˈdɪs.kaʊnt/"
+        "us": "/bʌlk ˈdɪs.kaʊnt/",
+        "uk": "/bʌlk ˈdɪs.kaʊnt/"
       },
       "senses": [
         {
@@ -4672,13 +5035,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"offer a bulk discount\" hoặc \"corporate bulk discount\"."
     },
     {
       "id": "bullish-adj",
       "word": "bullish",
       "phonetic": {
-        "us": "/ˈbʊl.ɪʃ/"
+        "us": "/ˈbʊl.ɪʃ/",
+        "uk": "/ˈbʊl.ɪʃ/"
       },
       "senses": [
         {
@@ -4703,13 +5068,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "bullish market (thị trường lạc quan tăng giá)",
+        "bullish outlook (dự báo tích cực)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bullish market (thị trường lạc quan tăng giá)\" hoặc \"bullish outlook (dự báo tích cực)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "buoyant-a",
@@ -4738,7 +5107,11 @@
       "tips": "Mẹo: Buoyant market/mood.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "buoyant demand (nhu cầu sôi động)",
+        "buoyant economy (nền kinh tế khởi sắc)"
+      ]
     },
     {
       "id": "bureaucracy-n",
@@ -4767,13 +5140,18 @@
       "tips": "Mẹo: Cut bureaucracy = giảm thủ tục.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "cut red tape and bureaucracy (cắt giảm thủ tục rườm rà)",
+        "corporate bureaucracy (bộ máy hành chính công ty)"
+      ]
     },
     {
       "id": "burgeon-v",
       "word": "burgeon",
       "phonetic": {
-        "us": "/ˈbɜːr.dʒən/"
+        "us": "/ˈbɜːr.dʒən/",
+        "uk": "/ˈbɜː.dʒən/"
       },
       "senses": [
         {
@@ -4804,19 +5182,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "burgeoning demand (nhu cầu tăng nhanh)",
+        "burgeoning sector (lĩnh vực đang bùng nổ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"burgeoning demand (nhu cầu tăng nhanh)\" hoặc \"burgeoning sector (lĩnh vực đang bùng nổ)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "business-plan-n",
       "word": "business plan",
       "phonetic": {
-        "us": "/ˈbɪz.nɪs ˌplæn/"
+        "us": "/ˈbɪz.nɪs ˌplæn/",
+        "uk": "/ˈbɪz.nɪs ˌplæn/"
       },
       "senses": [
         {
@@ -4852,7 +5235,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"prepare a business plan\" hoặc \"detailed business plan\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "bustling-a",
@@ -4881,7 +5265,11 @@
       "tips": "Mẹo: Bustling market/district/hub.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "bustling district (khu vực sầm uất)",
+        "bustling terminal (nhà ga nhộn nhịp)"
+      ]
     },
     {
       "id": "buttress-v",
@@ -4917,7 +5305,11 @@
       },
       "tips": "Mẹo: Đồng nghĩa với 'reinforce / support'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "buttress an argument (củng cố lập luận)",
+        "buttress the proposal (làm vững chắc đề xuất)"
+      ]
     },
     {
       "id": "buyer-n",
@@ -4925,7 +5317,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈbaɪ.ɚ/"
+        "us": "/ˈbaɪ.ɚ/",
+        "uk": "/ˈbaɪ.ə/"
       },
       "senses": [
         {
@@ -4962,13 +5355,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ purchaser, customer; trái nghĩa ≠ seller. Cụm hay ra thi: \"potential buyer\"."
     },
     {
       "id": "buyout-n",
       "word": "buyout",
       "phonetic": {
-        "us": "/ˈbaɪ.aʊt/"
+        "us": "/ˈbaɪ.aʊt/",
+        "uk": "/ˈbaɪ.aʊt/"
       },
       "senses": [
         {
@@ -5003,13 +5398,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"management buyout\" hoặc \"corporate buyout\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "bylaw-n",
       "word": "bylaw",
       "phonetic": {
-        "us": "/ˈbaɪ.lɔː/"
+        "us": "/ˈbaɪ.lɔː/",
+        "uk": "/ˈbaɪ.lɔː/"
       },
       "senses": [
         {
@@ -5034,13 +5431,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "corporate bylaws (điều lệ công ty)",
+        "amend the bylaws (sửa đổi điều lệ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"corporate bylaws (điều lệ công ty)\" hoặc \"amend the bylaws (sửa đổi điều lệ)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "bypass-v",
@@ -5076,7 +5477,11 @@
       },
       "tips": "Mẹo: 'bypass + step / traffic / middleman'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "bypass congestion (đi vòng tránh kẹt xe)",
+        "bypass approval (bỏ qua bước phê duyệt)"
+      ]
     }
   ],
   "total": 128

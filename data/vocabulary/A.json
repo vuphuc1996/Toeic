@@ -36,7 +36,11 @@
       },
       "tips": "Mẹo: Nội động từ chỉ mức độ giảm dần.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abate significantly (giảm bớt đáng kể)",
+        "storms gradually abate (bão dịu dần)"
+      ]
     },
     {
       "id": "abbreviate-v",
@@ -72,13 +76,18 @@
       },
       "tips": "Mẹo: Danh từ 'abbreviation' = chữ viết tắt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abbreviate a title (viết tắt chức danh)",
+        "abbreviated version (bản viết tắt)"
+      ]
     },
     {
       "id": "abide-v",
       "word": "abide",
       "phonetic": {
-        "us": "/əˈbaɪd/"
+        "us": "/əˈbaɪd/",
+        "uk": "/əˈbaɪd/"
       },
       "senses": [
         {
@@ -109,19 +118,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "abide by regulations (tuân thủ quy định)",
+        "abide by the terms (tuân theo điều khoản)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: by (abide by rules). Cụm hay ra thi: \"abide by regulations (tuân thủ quy định)\"."
     },
     {
       "id": "abolish-v",
       "word": "abolish",
       "phonetic": {
-        "us": "/əˈbɑː.lɪʃ/"
+        "us": "/əˈbɑː.lɪʃ/",
+        "uk": "/əˈbɒ.lɪʃ/"
       },
       "senses": [
         {
@@ -152,13 +166,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "abolish a fee (bãi bỏ khoản phí)",
+        "abolish outdated rules (bãi bỏ quy định lỗi thời)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"abolish a fee (bãi bỏ khoản phí)\" hoặc \"abolish outdated rules (bãi bỏ quy định lỗi thời)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "abound-v",
@@ -194,7 +212,11 @@
       },
       "tips": "Mẹo: 'abound in/at' = có nhiều.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abound in opportunities (dồi dào cơ hội)",
+        "abound with resources (phong phú nguồn lực)"
+      ]
     },
     {
       "id": "abridge-v",
@@ -230,13 +252,18 @@
       },
       "tips": "Mẹo: 'abridged edition/version' = bản rút gọn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abridge a report (rút gọn báo cáo)",
+        "abridged edition (ấn bản rút gọn)"
+      ]
     },
     {
       "id": "abrupt-adj",
       "word": "abrupt",
       "phonetic": {
-        "us": "/əˈbrʌpt/"
+        "us": "/əˈbrʌpt/",
+        "uk": "/əˈbrʌpt/"
       },
       "senses": [
         {
@@ -261,13 +288,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "abrupt departure (sự rời đi đột ngột)",
+        "abrupt drop in sales (doanh số sụt giảm bất ngờ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"abrupt departure (sự rời đi đột ngột)\" hoặc \"abrupt drop in sales (doanh số sụt giảm bất ngờ)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "abscond-v",
@@ -303,13 +334,18 @@
       },
       "tips": "Mẹo: Từ pháp lý tài chính.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abscond with funds (bỏ trốn kèm tiền quỹ)",
+        "abscond from duty (tự ý bỏ nhiệm vụ)"
+      ]
     },
     {
       "id": "absence-n",
       "word": "absence",
       "phonetic": {
-        "us": "/ˈæb.səns/"
+        "us": "/ˈæb.səns/",
+        "uk": "/ˈæb.səns/"
       },
       "senses": [
         {
@@ -333,19 +369,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "extended absence (thời gian vắng mặt kéo dài)",
+        "leave of absence (kỳ nghỉ phép có lý do)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"extended absence (thời gian vắng mặt kéo dài)\" hoặc \"leave of absence (kỳ nghỉ phép có lý do)\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "absenteeism-n",
       "word": "absenteeism",
       "phonetic": {
-        "us": "/ˌæb.sən.ˈti.ɪ.zəm/"
+        "us": "/ˌæb.sən.ˈti.ɪ.zəm/",
+        "uk": "/ˌæb.sən.ˈti.ɪ.zəm/"
       },
       "senses": [
         {
@@ -378,13 +419,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"employee absenteeism\" hoặc \"absenteeism rate\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "absorb-v",
       "word": "absorb",
       "phonetic": {
-        "us": "/əbˈsɔːrb/"
+        "us": "/əbˈsɔːrb/",
+        "uk": "/əbˈsɔːb/"
       },
       "senses": [
         {
@@ -423,7 +466,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"absorb costs\" hoặc \"absorb new employees\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "abstain-v",
@@ -459,13 +503,18 @@
       },
       "tips": "Mẹo: Luôn đi với giới từ FROM: 'abstain from + V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "abstain from voting (bỏ phiếu trắng)",
+        "abstain from commenting (từ chối bình luận)"
+      ]
     },
     {
       "id": "abstract-adj",
       "word": "abstract",
       "phonetic": {
-        "us": "/ˈæb.strækt/"
+        "us": "/ˈæb.strækt/",
+        "uk": "/ˈæb.strækt/"
       },
       "senses": [
         {
@@ -504,13 +553,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: abstractly (adv). Cụm hay ra thi: \"abstract concept\"."
     },
     {
       "id": "accelerate-v",
       "word": "accelerate",
       "phonetic": {
-        "us": "/əkˈsel.ɚ.eɪt/"
+        "us": "/əkˈsel.ɚ.eɪt/",
+        "uk": "/əkˈsel.ə.reɪt/"
       },
       "senses": [
         {
@@ -552,13 +603,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accelerate delivery\" hoặc \"accelerate project growth\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "accentuate-v",
       "word": "accentuate",
       "phonetic": {
-        "us": "/əkˈsen.tʃu.eɪt/"
+        "us": "/əkˈsen.tʃu.eɪt/",
+        "uk": "/əkˈsen.tʃu.eɪt/"
       },
       "senses": [
         {
@@ -589,19 +642,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "accentuate strengths (nhấn mạnh thế mạnh)",
+        "accentuate a contrast (làm nổi bật sự tương phản)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accentuate strengths (nhấn mạnh thế mạnh)\" hoặc \"accentuate a contrast (làm nổi bật sự tương phản)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "accept-v",
       "word": "accept",
       "phonetic": {
-        "us": "/əkˈsept/"
+        "us": "/əkˈsept/",
+        "uk": "/əkˈsept/"
       },
       "senses": [
         {
@@ -658,13 +716,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: accept (chấp nhận) ≠ except (ngoại trừ) ≠ expect (mong đợi). Họ từ liên quan: acceptable (adj), acceptance (n)."
     },
     {
       "id": "access-nv",
       "word": "access",
       "phonetic": {
-        "us": "/ˈæk.ses/"
+        "us": "/ˈæk.ses/",
+        "uk": "/ˈæk.ses/"
       },
       "senses": [
         {
@@ -731,13 +791,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: access (quyền truy cập, danh từ không đếm được) ≠ excess (phần dư thừa) ≠ assess (đánh giá). Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "access-badge-n",
       "word": "access badge",
       "phonetic": {
-        "us": "/ˈæk.ses bædʒ/"
+        "us": "/ˈæk.ses bædʒ/",
+        "uk": "/ˈæk.ses bædʒ/"
       },
       "senses": [
         {
@@ -772,13 +834,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"display an access badge\" hoặc \"renew an access badge\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "access-panel-n",
       "word": "access panel",
       "phonetic": {
-        "us": "/ˈæk.ses ˈpæn.əl/"
+        "us": "/ˈæk.ses ˈpæn.əl/",
+        "uk": "/ˈæk.ses ˈpæn.əl/"
       },
       "senses": [
         {
@@ -813,13 +877,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"open the access panel\" hoặc \"access panel cover\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "accessibility-n",
       "word": "accessibility",
       "phonetic": {
-        "us": "/ˌæk.se.sə.ˈbɪ.lɪ.ti/"
+        "us": "/ˌæk.se.sə.ˈbɪ.lɪ.ti/",
+        "uk": "/ˌæk.se.sə.ˈbɪ.lɪ.ti/"
       },
       "senses": [
         {
@@ -860,13 +926,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accessible (adj). Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity."
     },
     {
       "id": "accessible-adj",
       "word": "accessible",
       "phonetic": {
-        "us": "/æk.ˈse.sə.bəl/"
+        "us": "/æk.ˈse.sə.bəl/",
+        "uk": "/æk.ˈse.sə.bəl/"
       },
       "senses": [
         {
@@ -912,7 +980,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accessibility (n), access (v). Đuôi -ible tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "accident-n",
@@ -920,7 +989,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈæk.sə.dənt/"
+        "us": "/ˈæk.sə.dənt/",
+        "uk": "/ˈæk.sə.dənt/"
       },
       "senses": [
         {
@@ -944,17 +1014,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "workplace accident (tai nạn lao động)",
+        "prevent an accident (ngăn ngừa tai nạn)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"workplace accident (tai nạn lao động)\" hoặc \"prevent an accident (ngăn ngừa tai nạn)\". Thường gặp trong bối cảnh y tế, sức khỏe và phúc lợi nơi làm việc."
     },
     {
       "id": "acclaim-n",
       "word": "acclaim",
       "phonetic": {
-        "us": "/əˈkleɪm/"
+        "us": "/əˈkleɪm/",
+        "uk": "/əˈkleɪm/"
       },
       "senses": [
         {
@@ -979,19 +1054,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "critical acclaim (sự khen ngợi từ giới chuyên môn)",
+        "international acclaim (danh tiếng quốc tế)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"critical acclaim (sự khen ngợi từ giới chuyên môn)\" hoặc \"international acclaim (danh tiếng quốc tế)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "accommodate-v",
       "word": "accommodate",
       "phonetic": {
-        "us": "/əˈkɑː.mə.deɪt/"
+        "us": "/əˈkɑː.mə.deɪt/",
+        "uk": "/əˈkɒ.mə.deɪt/"
       },
       "senses": [
         {
@@ -1036,13 +1116,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accommodation (n). Cụm hay ra thi: \"accommodate a request\"."
     },
     {
       "id": "accommodating-adj",
       "word": "accommodating",
       "phonetic": {
-        "us": "/əˈkɑː.mə.deɪ.tɪŋ/"
+        "us": "/əˈkɑː.mə.deɪ.tɪŋ/",
+        "uk": "/əˈkɒ.mə.deɪ.tɪŋ/"
       },
       "senses": [
         {
@@ -1067,19 +1149,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "accommodating staff (nhân viên chu đáo, linh hoạt)",
+        "accommodating schedule (lịch trình dễ điều chỉnh)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accommodating staff (nhân viên chu đáo, linh hoạt)\" hoặc \"accommodating schedule (lịch trình dễ điều chỉnh)\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "accommodation-n",
       "word": "accommodation",
       "phonetic": {
-        "us": "/əˌkɑː.məˈdeɪ.ʃən/"
+        "us": "/əˌkɑː.məˈdeɪ.ʃən/",
+        "uk": "/əˌkɒ.məˈdeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1122,13 +1209,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accommodate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "accomplish-v",
       "word": "accomplish",
       "phonetic": {
-        "us": "/ə.ˈkɑm.plɪʃ/"
+        "us": "/ə.ˈkɑm.plɪʃ/",
+        "uk": "/ə.ˈkɒm.plɪʃ/"
       },
       "senses": [
         {
@@ -1167,7 +1256,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accomplish a goal\" hoặc \"accomplish a task\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "accomplishment-n",
@@ -1195,13 +1285,18 @@
       ],
       "cefr_level": "B2",
       "tips": "Mẹo: Đuôi -ment là danh từ; động từ gốc là accomplish (hoàn thành).",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "notable accomplishment (thành tựu đáng chú ý)",
+        "major accomplishment (thành tích lớn)"
+      ]
     },
     {
       "id": "accord-n",
       "word": "accord",
       "phonetic": {
-        "us": "/əˈkɔːrd/"
+        "us": "/əˈkɔːrd/",
+        "uk": "/əˈkɔːd/"
       },
       "senses": [
         {
@@ -1226,19 +1321,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "trade accord (hiệp định thương mại)",
+        "in accord with policy (phù hợp với chính sách)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"trade accord (hiệp định thương mại)\" hoặc \"in accord with policy (phù hợp với chính sách)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "accordance-n",
       "word": "accordance",
       "phonetic": {
-        "us": "/ə.ˈkɔr.dəns/"
+        "us": "/ə.ˈkɔr.dəns/",
+        "uk": "/ə.ˈkɔː.dəns/"
       },
       "senses": [
         {
@@ -1271,13 +1371,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"in accordance with\"."
     },
     {
       "id": "accordingly-adv",
       "word": "accordingly",
       "phonetic": {
-        "us": "/əˈkɔːr.dɪŋ.li/"
+        "us": "/əˈkɔːr.dɪŋ.li/",
+        "uk": "/əˈkɔː.dɪŋ.li/"
       },
       "senses": [
         {
@@ -1313,7 +1415,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"plan accordingly\"."
     },
     {
       "id": "account-holder-n",
@@ -1321,7 +1424,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈkaʊnt ˌhoʊl.dɚ/"
+        "us": "/əˈkaʊnt ˌhoʊl.dɚ/",
+        "uk": "/əˈkaʊnt ˌhəʊl.də/"
       },
       "senses": [
         {
@@ -1345,17 +1449,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "primary account holder (chủ tài khoản chính)",
+        "verify the account holder (xác minh chủ tài khoản)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"primary account holder (chủ tài khoản chính)\" hoặc \"verify the account holder (xác minh chủ tài khoản)\"."
     },
     {
       "id": "accountability-n",
       "word": "accountability",
       "phonetic": {
-        "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
+        "us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/",
+        "uk": "/əˌkaʊn.təˈbɪl.ə.ti/"
       },
       "senses": [
         {
@@ -1391,13 +1500,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"corporate accountability\"."
     },
     {
       "id": "accountable-adj",
       "word": "accountable",
       "phonetic": {
-        "us": "/əˈkaʊn.t̬ə.bəl/"
+        "us": "/əˈkaʊn.t̬ə.bəl/",
+        "uk": "/əˈkaʊn.tə.bəl/"
       },
       "senses": [
         {
@@ -1430,13 +1541,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"be accountable for\"."
     },
     {
       "id": "accountancy-n",
       "word": "accountancy",
       "phonetic": {
-        "us": "/əˈkaʊn.t̬ən.si/"
+        "us": "/əˈkaʊn.t̬ən.si/",
+        "uk": "/əˈkaʊn.tən.si/"
       },
       "senses": [
         {
@@ -1471,13 +1584,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accountancy firm\" hoặc \"professional accountancy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "accountant-n",
       "word": "accountant",
       "phonetic": {
-        "us": "/əˈkaʊn.t̬ənt/"
+        "us": "/əˈkaʊn.t̬ənt/",
+        "uk": "/əˈkaʊn.tənt/"
       },
       "senses": [
         {
@@ -1516,13 +1631,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accounting (n). Cụm hay ra thi: \"certified accountant\"."
     },
     {
       "id": "accounting-n",
       "word": "accounting",
       "phonetic": {
-        "us": "/əˈkaʊn.t̬ɪŋ/"
+        "us": "/əˈkaʊn.t̬ɪŋ/",
+        "uk": "/əˈkaʊn.tɪŋ/"
       },
       "senses": [
         {
@@ -1561,13 +1678,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accountant (n). Cụm hay ra thi: \"accounting department\"."
     },
     {
       "id": "accounts-payable-n",
       "word": "accounts payable",
       "phonetic": {
-        "us": "/əˈkaʊnts ˈpeɪ.ə.bəl/"
+        "us": "/əˈkaʊnts ˈpeɪ.ə.bəl/",
+        "uk": "/əˈkaʊnts ˈpeɪ.ə.bəl/"
       },
       "senses": [
         {
@@ -1601,13 +1720,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accounts payable balance\" hoặc \"accounts payable ledger\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "accounts-receivable-n",
       "word": "accounts receivable",
       "phonetic": {
-        "us": "/əˈkaʊnts rɪˈsiː.və.bəl/"
+        "us": "/əˈkaʊnts rɪˈsiː.və.bəl/",
+        "uk": "/əˈkaʊnts rɪˈsiː.və.bəl/"
       },
       "senses": [
         {
@@ -1641,7 +1762,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accounts receivable balance\" hoặc \"collect accounts receivable\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "accredit-v",
@@ -1677,13 +1799,18 @@
       },
       "tips": "Mẹo: Danh từ 'accreditation' = sự kiểm định chất lượng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "accredit a program (kiểm định chương trình)",
+        "accredited institution (cơ sở được công nhận)"
+      ]
     },
     {
       "id": "accreditation-n",
       "word": "accreditation",
       "phonetic": {
-        "us": "/əˌkredəˈteɪʃən/"
+        "us": "/əˌkredəˈteɪʃən/",
+        "uk": "/əˌkredəˈteɪʃən/"
       },
       "senses": [
         {
@@ -1718,13 +1845,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"professional accreditation\"."
     },
     {
       "id": "accrual-n",
       "word": "accrual",
       "phonetic": {
-        "us": "/əˈkruː.əl/"
+        "us": "/əˈkruː.əl/",
+        "uk": "/əˈkruː.əl/"
       },
       "senses": [
         {
@@ -1764,13 +1893,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accrue (v). Cụm hay ra thi: \"expense accrual\"."
     },
     {
       "id": "accrue-v",
       "word": "accrue",
       "phonetic": {
-        "us": "/ə.ˈkru/"
+        "us": "/ə.ˈkru/",
+        "uk": "/əˈkruː/"
       },
       "senses": [
         {
@@ -1815,13 +1946,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accrual (n). Cụm hay ra thi: \"accrue interest\"."
     },
     {
       "id": "accrued-interest-n",
       "word": "accrued interest",
       "phonetic": {
-        "us": "/əˈkruːd ˈɪn.trəst/"
+        "us": "/əˈkruːd ˈɪn.trəst/",
+        "uk": "/əˈkruːd ˈɪn.trəst/"
       },
       "senses": [
         {
@@ -1856,13 +1989,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accrued interest calculation\" hoặc \"accrued interest payable\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "accumulate-v",
       "word": "accumulate",
       "phonetic": {
-        "us": "/əˈkjuː.mjə.leɪt/"
+        "us": "/əˈkjuː.mjə.leɪt/",
+        "uk": "/əˈkjuː.mjə.leɪt/"
       },
       "senses": [
         {
@@ -1913,7 +2048,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accumulation (n), cumulative (adj). Cụm hay ra thi: \"accumulate wealth\"."
     },
     {
       "id": "accumulation-n",
@@ -1921,7 +2057,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ək.ˌjum.jə.ˈleɪ.ʃən/"
+        "us": "/ək.ˌjum.jə.ˈleɪ.ʃən/",
+        "uk": "/əˌkjuː.mjʊˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -1960,13 +2097,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: accumulate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "accurate-adj",
       "word": "accurate",
       "phonetic": {
-        "us": "/ˈæk.jɚ.ət/"
+        "us": "/ˈæk.jɚ.ət/",
+        "uk": "/ˈæk.jə.rət/"
       },
       "senses": [
         {
@@ -1990,19 +2129,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "accurate forecast (dự báo chính xác)",
+        "accurate record (hồ sơ chuẩn xác)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"accurate forecast (dự báo chính xác)\" hoặc \"accurate record (hồ sơ chuẩn xác)\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "acknowledge-v",
       "word": "acknowledge",
       "phonetic": {
-        "us": "/əkˈnɑː.lɪdʒ/"
+        "us": "/əkˈnɑː.lɪdʒ/",
+        "uk": "/əkˈnɒ.lɪdʒ/"
       },
       "senses": [
         {
@@ -2048,7 +2192,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: acknowledgment (n). Cụm hay ra thi: \"acknowledge receipt\"."
     },
     {
       "id": "acknowledgment-n",
@@ -2056,7 +2201,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/æk.ˈnɑ.lɪdʒ.mənt/"
+        "us": "/æk.ˈnɑ.lɪdʒ.mənt/",
+        "uk": "/æk.ˈnɒ.lɪdʒ.mənt/"
       },
       "senses": [
         {
@@ -2095,7 +2241,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: acknowledge (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "acme-n",
@@ -2124,7 +2271,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Đồng nghĩa với 'peak / pinnacle'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "acme of success (đỉnh cao thành công)",
+        "reach the acme (đạt tới đỉnh cao)"
+      ]
     },
     {
       "id": "acquaint-v",
@@ -2153,7 +2304,11 @@
       "tips": "Mẹo: Acquaint + oneself + with.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "acquaint oneself with (làm quen với)",
+        "acquaint staff with rules (phổ biến quy định cho nhân viên)"
+      ]
     },
     {
       "id": "acquire-v",
@@ -2181,7 +2336,11 @@
       ],
       "cefr_level": "B2",
       "tips": "Mẹo: Trong tin tức kinh doanh TOEIC, acquire thường là mua lại/thâu tóm công ty.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "acquire a company (mua lại công ty)",
+        "acquire new skills (tiếp thu kỹ năng mới)"
+      ]
     },
     {
       "id": "acquisition-n",
@@ -2189,7 +2348,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌæk.wəˈzɪʃ.ən/"
+        "us": "/ˌæk.wəˈzɪʃ.ən/",
+        "uk": "/ˌæk.wəˈzɪʃ.ən/"
       },
       "senses": [
         {
@@ -2226,13 +2386,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ purchase, takeover; trái nghĩa ≠ sale."
     },
     {
       "id": "activate-v",
       "word": "activate",
       "phonetic": {
-        "us": "/ˈæk.tə.veɪt/"
+        "us": "/ˈæk.tə.veɪt/",
+        "uk": "/ˈæk.tə.veɪt/"
       },
       "senses": [
         {
@@ -2271,13 +2433,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"activate an account\" hoặc \"activate a service\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "actuarial-adj",
       "word": "actuarial",
       "phonetic": {
-        "us": "/ˌæk.tʃuˈer.i.əl/"
+        "us": "/ˌæk.tʃuˈer.i.əl/",
+        "uk": "/ˌæk.tʃuˈer.i.əl/"
       },
       "senses": [
         {
@@ -2312,13 +2476,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"actuarial analysis\" hoặc \"actuarial assumptions\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "actuary-n",
       "word": "actuary",
       "phonetic": {
-        "us": "/ˈæk.tʃu.er.i/"
+        "us": "/ˈæk.tʃu.er.i/",
+        "uk": "/ˈæk.tʃu.ə.ri/"
       },
       "senses": [
         {
@@ -2353,7 +2519,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"qualified actuary\" hoặc \"insurance actuary\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "acumen-n",
@@ -2382,13 +2549,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'business acumen'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "business acumen (sự nhạy bén kinh doanh)",
+        "financial acumen (tư duy tài chính sắc sảo)"
+      ]
     },
     {
       "id": "adapt-v",
       "word": "adapt",
       "phonetic": {
-        "us": "/əˈdæpt/"
+        "us": "/əˈdæpt/",
+        "uk": "/əˈdæpt/"
       },
       "senses": [
         {
@@ -2439,7 +2611,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: adapt (thích nghi/chỉnh sửa) ≠ adopt (áp dụng/nhận nuôi) ≠ adept (thành thạo). Họ từ liên quan: adaptation (n), adaptable (adj)."
     },
     {
       "id": "adaptable-adj",
@@ -2447,7 +2620,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ə.ˈdæp.tə.bəl/"
+        "us": "/ə.ˈdæp.tə.bəl/",
+        "uk": "/ə.ˈdæp.tə.bəl/"
       },
       "senses": [
         {
@@ -2486,7 +2660,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: adapt (v). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "adaptation-n",
@@ -2494,7 +2669,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌæ.dəp.ˈteɪ.ʃən/"
+        "us": "/ˌæ.dəp.ˈteɪ.ʃən/",
+        "uk": "/ˌæ.dəp.ˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -2533,13 +2709,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: adapt (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "addendum-n",
       "word": "addendum",
       "phonetic": {
-        "us": "/əˈden.dəm/"
+        "us": "/əˈden.dəm/",
+        "uk": "/əˈden.dəm/"
       },
       "senses": [
         {
@@ -2575,13 +2753,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"contract addendum\" hoặc \"signed addendum\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "additional-adj",
       "word": "additional",
       "phonetic": {
-        "us": "/əˈdɪʃ.ə.nəl/"
+        "us": "/əˈdɪʃ.ə.nəl/",
+        "uk": "/əˈdɪʃ.ə.nəl/"
       },
       "senses": [
         {
@@ -2614,7 +2794,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"additional information\" hoặc \"additional charge\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "address-v",
@@ -2677,7 +2858,8 @@
         "address a concern"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng location."
     },
     {
       "id": "adduce-v",
@@ -2713,7 +2895,11 @@
       },
       "tips": "Mẹo: 'adduce evidence / proof'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "adduce evidence (đưa ra bằng chứng)",
+        "adduce valid reasons (nêu lý do xác đáng)"
+      ]
     },
     {
       "id": "adept-adj",
@@ -2742,13 +2928,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Luôn đi với AT: 'adept at + V-ing'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "adept at negotiating (thạo đàm phán)",
+        "adept handler (người xử lý khéo léo)"
+      ]
     },
     {
       "id": "adequate-adj",
       "word": "adequate",
       "phonetic": {
-        "us": "/ˈæd.ə.kwət/"
+        "us": "/ˈæd.ə.kwət/",
+        "uk": "/ˈæd.ə.kwət/"
       },
       "senses": [
         {
@@ -2783,13 +2974,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"adequate resources\" hoặc \"adequate time\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "adequately-adv",
       "word": "adequately",
       "phonetic": {
-        "us": "/ˈæd.ə.kwət.li/"
+        "us": "/ˈæd.ə.kwət.li/",
+        "uk": "/ˈæd.ə.kwət.li/"
       },
       "senses": [
         {
@@ -2825,13 +3018,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"adequately prepared\"."
     },
     {
       "id": "adhere-v",
       "word": "adhere",
       "phonetic": {
-        "us": "/ədˈhɪr/"
+        "us": "/ədˈhɪr/",
+        "uk": "/ədˈhɪə/"
       },
       "senses": [
         {
@@ -2873,13 +3068,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"adhere to regulations\" hoặc \"adhere strictly to standards\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "adherence-n",
       "word": "adherence",
       "phonetic": {
-        "us": "/əd.ˈhɪ.rəns/"
+        "us": "/əd.ˈhɪ.rəns/",
+        "uk": "/əd.ˈhɪ.rəns/"
       },
       "senses": [
         {
@@ -2912,13 +3109,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ence thường đi với tính từ gốc đuôi -ent. Cụm hay ra thi: \"adherence to policy\"."
     },
     {
       "id": "adjacent-adj",
       "word": "adjacent",
       "phonetic": {
-        "us": "/əˈdʒeɪ.sənt/"
+        "us": "/əˈdʒeɪ.sənt/",
+        "uk": "/əˈdʒeɪ.sənt/"
       },
       "senses": [
         {
@@ -2942,13 +3141,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "adjacent building (tòa nhà liền kề)",
+        "adjacent to the station (ngay cạnh nhà ga)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: to (liền kề với). Cụm hay ra thi: \"adjacent building (tòa nhà liền kề)\"."
     },
     {
       "id": "adjoin-v",
@@ -2984,13 +3187,18 @@
       },
       "tips": "Mẹo: Tính từ 'adjoining rooms' = các phòng thông/liền nhau.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "adjoin the warehouse (tiếp giáp kho hàng)",
+        "adjoining conference room (phòng họp kề bên)"
+      ]
     },
     {
       "id": "adjourn-v",
       "word": "adjourn",
       "phonetic": {
-        "us": "/ə.ˈdʒɝn/"
+        "us": "/ə.ˈdʒɝn/",
+        "uk": "/ə.ˈdʒɜːn/"
       },
       "senses": [
         {
@@ -3029,7 +3237,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"adjourn a meeting\" hoặc \"adjourn until\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "adjunct-n",
@@ -3058,7 +3267,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'adjunct to + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "adjunct professor (giảng viên thỉnh giảng)",
+        "useful adjunct (phần bổ trợ hữu ích)"
+      ]
     },
     {
       "id": "adjust-v",
@@ -3086,13 +3299,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Danh từ là adjustment (sự điều chỉnh) — hay gặp trong hóa đơn/bảo hành.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "adjust the budget (điều chỉnh ngân sách)",
+        "adjust to a schedule (thích nghi với lịch trình)"
+      ]
     },
     {
       "id": "adjustment-n",
       "word": "adjustment",
       "phonetic": {
-        "us": "/ə.ˈdʒʌst.mənt/"
+        "us": "/ə.ˈdʒʌst.mənt/",
+        "uk": "/ə.ˈdʒʌst.mənt/"
       },
       "senses": [
         {
@@ -3125,13 +3343,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"price adjustment\"."
     },
     {
       "id": "administer-v",
       "word": "administer",
       "phonetic": {
-        "us": "/ədˈmɪn.ɪ.stər/"
+        "us": "/ədˈmɪn.ɪ.stər/",
+        "uk": "/ədˈmɪn.ɪ.stə/"
       },
       "senses": [
         {
@@ -3162,19 +3382,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "administer a survey (thực hiện khảo sát)",
+        "administer funds (quản lý nguồn quỹ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"administer a survey (thực hiện khảo sát)\" hoặc \"administer funds (quản lý nguồn quỹ)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "administration-n",
       "word": "administration",
       "phonetic": {
-        "us": "/ədˌmɪn.əˈstreɪ.ʃən/"
+        "us": "/ədˌmɪn.əˈstreɪ.ʃən/",
+        "uk": "/ədˌmɪn.əˈstreɪ.ʃən/"
       },
       "senses": [
         {
@@ -3218,13 +3443,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: administrative (adj), administrator (n). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "administrative-adj",
       "word": "administrative",
       "phonetic": {
-        "us": "/əd.ˈmɪ.nə.ˌstreɪ.tɪv/"
+        "us": "/əd.ˈmɪ.nə.ˌstreɪ.tɪv/",
+        "uk": "/əd.ˈmɪ.nə.ˌstreɪ.tɪv/"
       },
       "senses": [
         {
@@ -3268,13 +3495,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: administration (n), administrator (n). Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống."
     },
     {
       "id": "administrative-leave-n",
       "word": "administrative leave",
       "phonetic": {
-        "us": "/ədˌmɪn.ə.streɪ.t̬ɪv ˈliːv/"
+        "us": "/ədˌmɪn.ə.streɪ.t̬ɪv ˈliːv/",
+        "uk": "/ədˌmɪn.ə.streɪ.tɪv ˈliːv/"
       },
       "senses": [
         {
@@ -3309,13 +3538,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"paid administrative leave\" hoặc \"place someone on administrative leave\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "administrator-n",
       "word": "administrator",
       "phonetic": {
-        "us": "/əd.ˈmɪ.nə.ˌstreɪ.tɚ/"
+        "us": "/əd.ˈmɪ.nə.ˌstreɪ.tɚ/",
+        "uk": "/əd.ˈmɪ.nə.ˌstreɪ.tə/"
       },
       "senses": [
         {
@@ -3359,13 +3590,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: administration (n), administrative (adj). Cụm hay ra thi: \"system administrator\"."
     },
     {
       "id": "admission-n",
       "word": "admission",
       "phonetic": {
-        "us": "/ədˈmɪʃ.ən/"
+        "us": "/ədˈmɪʃ.ən/",
+        "uk": "/ədˈmɪʃ.ən/"
       },
       "senses": [
         {
@@ -3389,13 +3622,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "admission fee (phí vào cửa)",
+        "free admission (miễn phí tham dự)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -sion tạo danh từ, trọng âm thường nằm ngay trước hậu tố này. Cụm hay ra thi: \"admission fee (phí vào cửa)\"."
     },
     {
       "id": "admonish-v",
@@ -3431,13 +3668,18 @@
       },
       "tips": "Mẹo: Nhẹ hơn 'reprimand'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "admonish an employee (nhắc nhở nhân viên)",
+        "mildly admonish (khiển trách nhẹ nhàng)"
+      ]
     },
     {
       "id": "adopt-v",
       "word": "adopt",
       "phonetic": {
-        "us": "/ə.ˈdɑpt/"
+        "us": "/ə.ˈdɑpt/",
+        "uk": "/ə.ˈdɒpt/"
       },
       "senses": [
         {
@@ -3476,7 +3718,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: adopt (áp dụng chính sách, nhận nuôi) ≠ adapt (thích nghi) ≠ adept (lành nghề). Cụm hay ra thi: \"adopt a policy\"."
     },
     {
       "id": "adorn-v",
@@ -3505,13 +3748,18 @@
       "tips": "Mẹo: Adorn + with.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "adorn the lobby (trang hoàng sảnh lễ tân)",
+        "adorned with banners (được treo biểu ngữ)"
+      ]
     },
     {
       "id": "advantageous-adj",
       "word": "advantageous",
       "phonetic": {
-        "us": "/ˌæd.vænˈteɪ.dʒəs/"
+        "us": "/ˌæd.vænˈteɪ.dʒəs/",
+        "uk": "/ˌæd.vənˈteɪ.dʒəs/"
       },
       "senses": [
         {
@@ -3547,7 +3795,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ous/-ious nhận diện tính từ — rất hữu ích khi chọn từ loại ở TOEIC Part 5. Cụm hay ra thi: \"advantageous terms\"."
     },
     {
       "id": "advent-n",
@@ -3576,13 +3825,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'the advent of + công nghệ/kỷ nguyên'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "advent of automation (sự ra đời của tự động hóa)",
+        "with the advent of (kể từ khi xuất hiện)"
+      ]
     },
     {
       "id": "adverse-adj",
       "word": "adverse",
       "phonetic": {
-        "us": "/ædˈvɜːrs/"
+        "us": "/ædˈvɜːrs/",
+        "uk": "/ædˈvɜːrs/"
       },
       "senses": [
         {
@@ -3607,19 +3861,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "adverse weather (thời tiết bất lợi)",
+        "adverse impact (tác động tiêu cực)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: adverse (bất lợi, tác động xấu lên hoàn cảnh) ≠ averse to (ác cảm, không muốn làm gì). Cụm hay ra thi: \"adverse weather (thời tiết bất lợi)\"."
     },
     {
       "id": "adversely-adv",
       "word": "adversely",
       "phonetic": {
-        "us": "/ædˈvɝːs.li/"
+        "us": "/ædˈvɝːs.li/",
+        "uk": "/ædˈvɜːs.li/"
       },
       "senses": [
         {
@@ -3655,7 +3914,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"adversely affect sales\"."
     },
     {
       "id": "advice-n",
@@ -3663,7 +3923,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ədˈvaɪs/"
+        "us": "/ədˈvaɪs/",
+        "uk": "/ədˈvaɪs/"
       },
       "senses": [
         {
@@ -3698,27 +3959,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: advice (danh từ không đếm được, phát âm /s/) ≠ advise (động từ, phát âm /z/). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng guidance / suggestion."
     },
     {
       "id": "advisory-adj",
       "word": "advisory",
       "phonetic": {
-        "us": "/æd.ˈvaɪ.zɚ.i/"
+        "us": "/æd.ˈvaɪ.zɚ.i/",
+        "uk": "/ədˈvaɪ.zə.ri/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "mang tính tư vấn; thông báo khuyến nghị",
-          "definition_en": "providing advice or information rather than direct instructions",
+          "meaning_vi": "mang tính tư vấn, đưa ra khuyến nghị",
+          "definition_en": "providing advice, guidance, or recommendations rather than direct orders",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "n",
-          "meaning_vi": "mang tính tư vấn; thông báo khuyến nghị",
-          "definition_en": "providing advice or information rather than direct instructions",
+          "meaning_vi": "thông báo khuyến nghị, bản tin cảnh báo",
+          "definition_en": "an official notice or bulletin giving advice, information, or a warning",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -3745,13 +4008,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"advisory board\"."
     },
     {
       "id": "advocate-vn",
       "word": "advocate",
       "phonetic": {
-        "us": "/ˈæd.və.keɪt/"
+        "us": "/ˈæd.və.keɪt/",
+        "uk": "/ˈæd.və.keɪt/"
       },
       "senses": [
         {
@@ -3805,7 +4070,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"advocate change\"."
     },
     {
       "id": "aegis-n",
@@ -3834,13 +4100,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'under the aegis of' = dưới sự bảo trợ của.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "under the aegis of (dưới sự bảo trợ của)",
+        "committee aegis (sự bảo trợ của ủy ban)"
+      ]
     },
     {
       "id": "affidavit-n",
       "word": "affidavit",
       "phonetic": {
-        "us": "/ˌæf.əˈdeɪ.vɪt/"
+        "us": "/ˌæf.əˈdeɪ.vɪt/",
+        "uk": "/ˌæf.əˈdeɪ.vɪt/"
       },
       "senses": [
         {
@@ -3873,27 +4144,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sworn affidavit\" hoặc \"file an affidavit\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "affiliate-n",
       "word": "affiliate",
       "phonetic": {
-        "us": "/əˈfɪl.i.ət/"
+        "us": "/əˈfɪl.i.ət/",
+        "uk": "/əˈfɪl.i.ət/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "đơn vị liên kết; liên kết",
-          "definition_en": "an organization connected to a larger one; to connect formally",
+          "meaning_vi": "đơn vị liên kết, công ty trực thuộc",
+          "definition_en": "an organization or company officially connected to a larger one",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "đơn vị liên kết; liên kết",
-          "definition_en": "an organization connected to a larger one; to connect formally",
+          "meaning_vi": "liên kết, gia nhập (với tổ chức lớn hơn)",
+          "definition_en": "to officially connect or attach oneself or an organization to another",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -3926,7 +4199,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"affiliate company\"."
     },
     {
       "id": "affiliated-a",
@@ -3955,13 +4229,18 @@
       "tips": "Mẹo: Affiliated + WITH + tổ chức.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "affiliated company (công ty liên kết)",
+        "affiliated with a network (trực thuộc một mạng lưới)"
+      ]
     },
     {
       "id": "affirm-v",
       "word": "affirm",
       "phonetic": {
-        "us": "/əˈfɜːrm/"
+        "us": "/əˈfɜːrm/",
+        "uk": "/əˈfɜːrm/"
       },
       "senses": [
         {
@@ -3992,13 +4271,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "affirm a commitment (khẳng định cam kết)",
+        "affirm the decision (xác nhận quyết định)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"affirm a commitment (khẳng định cam kết)\" hoặc \"affirm the decision (xác nhận quyết định)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "affix-v",
@@ -4034,13 +4317,18 @@
       },
       "tips": "Mẹo: 'affix + label/stamp + to'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "affix a label (dán nhãn)",
+        "affix a signature (ký tên xác nhận)"
+      ]
     },
     {
       "id": "affluent-adj",
       "word": "affluent",
       "phonetic": {
-        "us": "/ˈæf.lu.ənt/"
+        "us": "/ˈæf.lu.ənt/",
+        "uk": "/ˈæf.lu.ənt/"
       },
       "senses": [
         {
@@ -4065,19 +4353,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "affluent neighborhood (khu dân cư giàu có)",
+        "affluent clients (khách hàng thu nhập cao)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"affluent neighborhood (khu dân cư giàu có)\" hoặc \"affluent clients (khách hàng thu nhập cao)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "affordable-adj",
       "word": "affordable",
       "phonetic": {
-        "us": "/əˈfɔːr.də.bəl/"
+        "us": "/əˈfɔːr.də.bəl/",
+        "uk": "/əˈfɔː.də.bəl/"
       },
       "senses": [
         {
@@ -4113,7 +4406,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"affordable pricing\"."
     },
     {
       "id": "agenda-n",
@@ -4121,7 +4415,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈdʒen.də/"
+        "us": "/əˈdʒen.də/",
+        "uk": "/əˈdʒen.də/"
       },
       "senses": [
         {
@@ -4156,13 +4451,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng schedule / plan. Cụm hay ra thi: \"meeting agenda\"."
     },
     {
       "id": "agenda-item-n",
       "word": "agenda item",
       "phonetic": {
-        "us": "/əˈdʒen.də ˈaɪ.təm/"
+        "us": "/əˈdʒen.də ˈaɪ.təm/",
+        "uk": "/əˈdʒen.də ˈaɪ.təm/"
       },
       "senses": [
         {
@@ -4197,13 +4494,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"first agenda item\" hoặc \"add an agenda item\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "agent-n",
       "word": "agent",
       "phonetic": {
-        "us": "/ˈeɪ.dʒənt/"
+        "us": "/ˈeɪ.dʒənt/",
+        "uk": "/ˈeɪ.dʒənt/"
       },
       "senses": [
         {
@@ -4239,7 +4538,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"customer service agent\" hoặc \"travel agent\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "aggravate-v",
@@ -4268,27 +4568,32 @@
       "tips": "Mẹo: Aggravate + problem/situation.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "aggravate the shortage (làm trầm trọng tình trạng thiếu hụt)",
+        "aggravate a delay (khiến sự chậm trễ nặng thêm)"
+      ]
     },
     {
       "id": "aggregate-nv",
       "word": "aggregate",
       "phonetic": {
-        "us": "/ˈæɡ.rə.ɡət/"
+        "us": "/ˈæɡ.rə.ɡət/",
+        "uk": "/ˈæɡ.rə.ɡət/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "tổng hợp; tổng số; gộp lại",
-          "definition_en": "a total formed by combining several amounts; to combine amounts",
+          "meaning_vi": "tổng số, lượng tổng hợp",
+          "definition_en": "a total amount formed by combining several separate items or figures",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
         },
         {
           "pos": "v",
-          "meaning_vi": "tổng hợp; tổng số; gộp lại",
-          "definition_en": "a total formed by combining several amounts; to combine amounts",
+          "meaning_vi": "tổng hợp, gộp lại thành tổng thể",
+          "definition_en": "to collect or combine separate amounts or data into a single total",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "C1"
@@ -4322,7 +4627,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"aggregate demand\"."
     },
     {
       "id": "agile-a",
@@ -4351,13 +4657,18 @@
       "tips": "Mẹo: Agile methodology/team.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "agile workflow (quy trình linh hoạt)",
+        "agile response (phản hồi nhanh nhạy)"
+      ]
     },
     {
       "id": "agreement-n",
       "word": "agreement",
       "phonetic": {
-        "us": "/əɡ.ˈri.mənt/"
+        "us": "/əɡ.ˈri.mənt/",
+        "uk": "/əˈɡriː.mənt/"
       },
       "senses": [
         {
@@ -4392,13 +4703,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"service agreement\"."
     },
     {
       "id": "air-duct-n",
       "word": "air duct",
       "phonetic": {
-        "us": "/ˈer ˌdʌkt/"
+        "us": "/ˈer ˌdʌkt/",
+        "uk": "/ˈeə ˌdʌkt/"
       },
       "senses": [
         {
@@ -4433,13 +4746,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"air duct cleaning\" hoặc \"clean an air duct\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "air-freight-n",
       "word": "air freight",
       "phonetic": {
-        "us": "/ˈer ˌfreɪt/"
+        "us": "/ˈer ˌfreɪt/",
+        "uk": "/ˈeə ˌfreɪt/"
       },
       "senses": [
         {
@@ -4474,13 +4789,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"air freight service\" hoặc \"air freight charge\"."
     },
     {
       "id": "air-quality-n",
       "word": "air quality",
       "phonetic": {
-        "us": "/ˈer ˈkwɑː.lə.ti/"
+        "us": "/ˈer ˈkwɑː.lə.ti/",
+        "uk": "/ˈeə ˌkwɒl.ə.ti/"
       },
       "senses": [
         {
@@ -4515,13 +4832,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"indoor air quality\" hoặc \"air quality test\". Thường gặp trong bối cảnh môi trường, năng lượng và phát triển bền vững."
     },
     {
       "id": "airfare-n",
       "word": "airfare",
       "phonetic": {
-        "us": "/ˈer.ˌfer/"
+        "us": "/ˈer.ˌfer/",
+        "uk": "/ˈeə.ˌfeə/"
       },
       "senses": [
         {
@@ -4556,7 +4875,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"airfare costs\" hoặc \"round-trip airfare\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "aisle-n",
@@ -4564,7 +4884,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/aɪl/"
+        "us": "/aɪl/",
+        "uk": "/aɪl/"
       },
       "senses": [
         {
@@ -4588,11 +4909,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "warehouse aisle (lối đi trong kho)",
+        "supermarket aisle (dãy hàng siêu thị)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"warehouse aisle (lối đi trong kho)\" hoặc \"supermarket aisle (dãy hàng siêu thị)\". Thường gặp trong bối cảnh bán lẻ, thanh toán và khuyến mãi."
     },
     {
       "id": "aisle-seat-n",
@@ -4600,7 +4925,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈaɪl siːt/"
+        "us": "/ˈaɪl siːt/",
+        "uk": "/ˈaɪl siːt/"
       },
       "senses": [
         {
@@ -4624,11 +4950,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "reserve an aisle seat (đặt ghế sát lối đi)",
+        "prefer an aisle seat (ưa chọn ghế lối đi)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"reserve an aisle seat (đặt ghế sát lối đi)\" hoặc \"prefer an aisle seat (ưa chọn ghế lối đi)\"."
     },
     {
       "id": "alacrity-n",
@@ -4657,13 +4987,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'with alacrity' = một cách sốt sắng, nhanh chóng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "accept with alacrity (sẵn sàng đón nhận)",
+        "respond with alacrity (phản hồi nhanh nhẹn, nhiệt tình)"
+      ]
     },
     {
       "id": "albeit-conj",
       "word": "albeit",
       "phonetic": {
-        "us": "/ɔl.ˈbi.ɪt/"
+        "us": "/ɔl.ˈbi.ɪt/",
+        "uk": "/ɔl.ˈbi.ɪt/"
       },
       "senses": [
         {
@@ -4698,13 +5033,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"albeit limited\" hoặc \"albeit difficult\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "allegation-n",
       "word": "allegation",
       "phonetic": {
-        "us": "/ˌæl.əˈɡeɪ.ʃən/"
+        "us": "/ˌæl.əˈɡeɪ.ʃən/",
+        "uk": "/ˌæl.əˈɡeɪ.ʃən/"
       },
       "senses": [
         {
@@ -4739,7 +5076,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng accusation."
     },
     {
       "id": "allege-v",
@@ -4768,7 +5106,11 @@
       "tips": "Mẹo: Allegedly = được cho là.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "allege misconduct (cáo buộc sai phạm)",
+        "alleged violation (hành vi bị cáo buộc vi phạm)"
+      ]
     },
     {
       "id": "allergy-n",
@@ -4811,13 +5153,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng sensitivity. Cụm hay ra thi: \"food allergy\"."
     },
     {
       "id": "alleviate-v",
       "word": "alleviate",
       "phonetic": {
-        "us": "/əˈliː.vi.eɪt/"
+        "us": "/əˈliː.vi.eɪt/",
+        "uk": "/əˈliː.vi.eɪt/"
       },
       "senses": [
         {
@@ -4859,7 +5203,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"alleviate the workload\" hoặc \"alleviate traffic congestion\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "allocate-v",
@@ -4867,7 +5212,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈæl.ə.keɪt/"
+        "us": "/ˈæl.ə.keɪt/",
+        "uk": "/ˈæl.ə.keɪt/"
       },
       "senses": [
         {
@@ -4916,13 +5262,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: allocation (n). Nhớ theo cặp: đồng nghĩa ≈ assign, distribute; trái nghĩa ≠ withhold."
     },
     {
       "id": "allocation-n",
       "word": "allocation",
       "phonetic": {
-        "us": "/ˌæ.lə.ˈkeɪ.ʃən/"
+        "us": "/ˌæ.lə.ˈkeɪ.ʃən/",
+        "uk": "/ˌæ.lə.ˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -4961,13 +5309,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: allocate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "allot-v",
       "word": "allot",
       "phonetic": {
-        "us": "/əˈlɑːt/"
+        "us": "/əˈlɑːt/",
+        "uk": "/əˈlɒt/"
       },
       "senses": [
         {
@@ -4998,19 +5348,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "allot resources (phân bổ nguồn lực)",
+        "allotted time (thời gian được cấp)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"allot resources (phân bổ nguồn lực)\" hoặc \"allotted time (thời gian được cấp)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "allotment-n",
       "word": "allotment",
       "phonetic": {
-        "us": "/əˈlɑtmənt/"
+        "us": "/əˈlɑtmənt/",
+        "uk": "/əˈlɒtmənt/"
       },
       "senses": [
         {
@@ -5045,13 +5400,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"annual allotment\"."
     },
     {
       "id": "allowance-n",
       "word": "allowance",
       "phonetic": {
-        "us": "/əˈlaʊ.əns/"
+        "us": "/əˈlaʊ.əns/",
+        "uk": "/əˈlaʊ.əns/"
       },
       "senses": [
         {
@@ -5084,13 +5441,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"travel allowance\"."
     },
     {
       "id": "alter-v",
       "word": "alter",
       "phonetic": {
-        "us": "/ˈɑːl.tɚ/"
+        "us": "/ˈɑːl.tɚ/",
+        "uk": "/ˈɔːl.tə/"
       },
       "senses": [
         {
@@ -5136,13 +5495,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: alteration (n). Cụm hay ra thi: \"alter a document\"."
     },
     {
       "id": "alteration-n",
       "word": "alteration",
       "phonetic": {
-        "us": "/ˌɔl.tɚ.ˈeɪ.ʃən/"
+        "us": "/ˌɔl.tɚ.ˈeɪ.ʃən/",
+        "uk": "/ˌɔl.tə.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -5184,7 +5545,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: alter (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "altruistic-a",
@@ -5213,7 +5575,11 @@
       "tips": "Mẹo: Altruistic initiative.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "altruistic initiative (sáng kiến vì cộng đồng)",
+        "altruistic motive (động cơ vị tha)"
+      ]
     },
     {
       "id": "always-adv",
@@ -5257,7 +5623,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ constantly, continually; trái nghĩa ≠ never. Cụm hay ra thi: \"almost always\"."
     },
     {
       "id": "amalgamate-v",
@@ -5293,7 +5660,11 @@
       },
       "tips": "Mẹo: Đồng nghĩa với 'merge / consolidate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "amalgamate two divisions (sáp nhập hai bộ phận)",
+        "amalgamate resources (hợp nhất nguồn lực)"
+      ]
     },
     {
       "id": "amass-v",
@@ -5329,13 +5700,18 @@
       },
       "tips": "Mẹo: Tương tự 'accumulate'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "amass a fortune (tích lũy gia sản)",
+        "amass data (thu thập lượng lớn dữ liệu)"
+      ]
     },
     {
       "id": "ambiguous-adj",
       "word": "ambiguous",
       "phonetic": {
-        "us": "/æmˈbɪɡ.ju.əs/"
+        "us": "/æmˈbɪɡ.ju.əs/",
+        "uk": "/æmˈbɪɡ.ju.əs/"
       },
       "senses": [
         {
@@ -5380,7 +5756,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: ambiguity (n), unambiguous (adj). Đuôi -ous/-ious nhận diện tính từ — rất hữu ích khi chọn từ loại ở TOEIC Part 5."
     },
     {
       "id": "ambit-n",
@@ -5409,7 +5786,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'within/outside the ambit of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "within the ambit of (trong phạm vi của)",
+        "broaden the ambit (mở rộng phạm vi quản lý)"
+      ]
     },
     {
       "id": "ambulance-n",
@@ -5450,7 +5831,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"call an ambulance\"."
     },
     {
       "id": "ameliorate-v",
@@ -5479,13 +5861,18 @@
       "tips": "Mẹo: Ameliorate + conditions.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ameliorate conditions (cải thiện điều kiện)",
+        "ameliorate tensions (xoa dịu căng thẳng)"
+      ]
     },
     {
       "id": "amend-v",
       "word": "amend",
       "phonetic": {
-        "us": "/ə.ˈmend/"
+        "us": "/ə.ˈmend/",
+        "uk": "/ə.ˈmend/"
       },
       "senses": [
         {
@@ -5530,13 +5917,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: amend (sửa đổi luật/hợp đồng) ≠ emend (hiệu đính lỗi chính tả/văn bản). Họ từ liên quan: amendment (n)."
     },
     {
       "id": "amendment-n",
       "word": "amendment",
       "phonetic": {
-        "us": "/ə.ˈmend.mənt/"
+        "us": "/ə.ˈmend.mənt/",
+        "uk": "/ə.ˈmend.mənt/"
       },
       "senses": [
         {
@@ -5575,7 +5964,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: amend (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "amenity-n",
@@ -5583,7 +5973,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈmen.ə.t̬i/"
+        "us": "/əˈmen.ə.t̬i/",
+        "uk": "/əˈmen.ə.ti/"
       },
       "senses": [
         {
@@ -5607,11 +5998,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hotel amenities (tiện nghi khách sạn)",
+        "modern amenities (cơ sở vật chất hiện đại)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"hotel amenities (tiện nghi khách sạn)\" hoặc \"modern amenities (cơ sở vật chất hiện đại)\"."
     },
     {
       "id": "amiable-a",
@@ -5640,13 +6035,18 @@
       "tips": "Mẹo: Amiable manner.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "amiable colleague (đồng nghiệp thân thiện)",
+        "amiable manner (tác phong dễ mến)"
+      ]
     },
     {
       "id": "amicable-adj",
       "word": "amicable",
       "phonetic": {
-        "us": "/ˈæm.ɪ.kə.bəl/"
+        "us": "/ˈæm.ɪ.kə.bəl/",
+        "uk": "/ˈæm.ɪ.kə.bəl/"
       },
       "senses": [
         {
@@ -5671,19 +6071,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "amicable settlement (thỏa thuận êm đẹp)",
+        "amicable agreement (thỏa thuận thiện chí)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"amicable settlement (thỏa thuận êm đẹp)\" hoặc \"amicable agreement (thỏa thuận thiện chí)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "amortizable-adj",
       "word": "amortizable",
       "phonetic": {
-        "us": "/ˌæm.ɔːrˈtaɪ.zə.bəl/"
+        "us": "/ˌæm.ɔːrˈtaɪ.zə.bəl/",
+        "uk": "/ˌæm.ɔːrˈtaɪ.zə.bəl/"
       },
       "senses": [
         {
@@ -5718,13 +6123,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"amortizable asset\"."
     },
     {
       "id": "amortization-n",
       "word": "amortization",
       "phonetic": {
-        "us": "/ˌæmɚtəˈzeɪʃən/"
+        "us": "/ˌæmɚtəˈzeɪʃən/",
+        "uk": "/ˌæmətəˈzeɪʃən/"
       },
       "senses": [
         {
@@ -5758,13 +6165,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"amortization schedule\"."
     },
     {
       "id": "amortize-v",
       "word": "amortize",
       "phonetic": {
-        "us": "/ˈæm.ɔːr.taɪz/"
+        "us": "/ˈæm.ɔːr.taɪz/",
+        "uk": "/ˈæm.ɔː.taɪz/"
       },
       "senses": [
         {
@@ -5805,7 +6214,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"amortize a loan\"."
     },
     {
       "id": "ample-a",
@@ -5834,13 +6244,18 @@
       "tips": "Mẹo: Ample time/space/parking.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ample parking (bãi đỗ xe rộng rãi)",
+        "ample evidence (bằng chứng dồi dào)"
+      ]
     },
     {
       "id": "amplify-v",
       "word": "amplify",
       "phonetic": {
-        "us": "/ˈæm.plə.faɪ/"
+        "us": "/ˈæm.plə.faɪ/",
+        "uk": "/ˈæm.plə.faɪ/"
       },
       "senses": [
         {
@@ -5871,19 +6286,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "amplify the message (khuếch đại thông điệp)",
+        "amplify sound (khuếch đại âm thanh)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"amplify the message (khuếch đại thông điệp)\" hoặc \"amplify sound (khuếch đại âm thanh)\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "analogy-n",
       "word": "analogy",
       "phonetic": {
-        "us": "/əˈnæl.ə.dʒi/"
+        "us": "/əˈnæl.ə.dʒi/",
+        "uk": "/əˈnæl.ə.dʒi/"
       },
       "senses": [
         {
@@ -5916,13 +6336,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"draw an analogy\" hoặc \"by analogy with\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "analyze-v",
       "word": "analyze",
       "phonetic": {
-        "us": "/ˈæ.nə.ˌlaɪz/"
+        "us": "/ˈæ.nə.ˌlaɪz/",
+        "uk": "/ˈæ.nə.ˌlaɪz/"
       },
       "senses": [
         {
@@ -5963,13 +6385,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"analyze data\" hoặc \"analyze results\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "anchor-v",
       "word": "anchor",
       "phonetic": {
-        "us": "/ˈæŋ.kər/"
+        "us": "/ˈæŋ.kər/",
+        "uk": "/ˈæŋ.kə/"
       },
       "senses": [
         {
@@ -6000,19 +6424,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "anchor a campaign (làm trụ cột cho chiến dịch)",
+        "anchor the event (dẫn dắt sự kiện)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"anchor a campaign (làm trụ cột cho chiến dịch)\" hoặc \"anchor the event (dẫn dắt sự kiện)\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "annex-n",
       "word": "annex",
       "phonetic": {
-        "us": "/ˈæn.eks/"
+        "us": "/ˈæn.eks/",
+        "uk": "/ˈæn.eks/"
       },
       "senses": [
         {
@@ -6037,13 +6466,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "building annex (khu nhà phụ)",
+        "contract annex (phụ lục hợp đồng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"building annex (khu nhà phụ)\" hoặc \"contract annex (phụ lục hợp đồng)\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "announcement-n",
@@ -6051,7 +6484,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈnaʊns.mənt/"
+        "us": "/əˈnaʊns.mənt/",
+        "uk": "/əˈnaʊns.mənt/"
       },
       "senses": [
         {
@@ -6075,11 +6509,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "official announcement (thông báo chính thức)",
+        "make an announcement (đưa ra thông báo)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"official announcement (thông báo chính thức)\"."
     },
     {
       "id": "annual-adj",
@@ -6087,7 +6525,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈæn.ju.əl/"
+        "us": "/ˈæn.ju.əl/",
+        "uk": "/ˈæn.ju.əl/"
       },
       "senses": [
         {
@@ -6128,13 +6567,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: annually (adv). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng yearly / once-a-year."
     },
     {
       "id": "annual-leave-n",
       "word": "annual leave",
       "phonetic": {
-        "us": "/ˌæn.ju.əl ˈliːv/"
+        "us": "/ˌæn.ju.əl ˈliːv/",
+        "uk": "/ˌæn.ju.əl ˈliːv/"
       },
       "senses": [
         {
@@ -6169,13 +6610,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"take annual leave\" hoặc \"annual leave entitlement\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "annually-adv",
       "word": "annually",
       "phonetic": {
-        "us": "/ˈæn.ju.ə.li/"
+        "us": "/ˈæn.ju.ə.li/",
+        "uk": "/ˈæn.ju.ə.li/"
       },
       "senses": [
         {
@@ -6214,13 +6657,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: annual (adj). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "annuity-n",
       "word": "annuity",
       "phonetic": {
-        "us": "/əˈnjuː.ə.t̬i/"
+        "us": "/əˈnjuː.ə.t̬i/",
+        "uk": "/əˈnjuː.ə.ti/"
       },
       "senses": [
         {
@@ -6255,13 +6700,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fixed annuity\" hoặc \"annuity payment\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "annul-v",
       "word": "annul",
       "phonetic": {
-        "us": "/əˈnʌl/"
+        "us": "/əˈnʌl/",
+        "uk": "/əˈnʌl/"
       },
       "senses": [
         {
@@ -6291,13 +6738,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "annul a contract (hủy bỏ hiệu lực hợp đồng)",
+        "annul a decision (bãi bỏ quyết định)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annul a contract (hủy bỏ hiệu lực hợp đồng)\" hoặc \"annul a decision (bãi bỏ quyết định)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "anomalous-a",
@@ -6326,13 +6777,18 @@
       "tips": "Mẹo: Anomalous spike/data.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "anomalous result (kết quả bất thường)",
+        "anomalous pattern (xu hướng khác thường)"
+      ]
     },
     {
       "id": "anomaly-n",
       "word": "anomaly",
       "phonetic": {
-        "us": "/əˈnɑməli/"
+        "us": "/əˈnɑməli/",
+        "uk": "/əˈnɒməli/"
       },
       "senses": [
         {
@@ -6367,13 +6823,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"identify an anomaly\" hoặc \"data anomaly\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "anticipate-v",
       "word": "anticipate",
       "phonetic": {
-        "us": "/æn.ˈtɪ.sə.ˌpeɪt/"
+        "us": "/æn.ˈtɪ.sə.ˌpeɪt/",
+        "uk": "/æn.ˈtɪ.sə.ˌpeɪt/"
       },
       "senses": [
         {
@@ -6413,13 +6871,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"anticipate demand\" hoặc \"anticipate problems\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "apologize-v",
       "word": "apologize",
       "phonetic": {
-        "us": "/ə.ˈpɑ.lə.ˌdʒaɪz/"
+        "us": "/ə.ˈpɑ.lə.ˌdʒaɪz/",
+        "uk": "/ə.ˈpɒ.lə.ˌdʒaɪz/"
       },
       "senses": [
         {
@@ -6464,13 +6924,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: to sb for sth. Họ từ liên quan: apology (n)."
     },
     {
       "id": "apology-n",
       "word": "apology",
       "phonetic": {
-        "us": "/ə.ˈpɑ.lə.ˌdʒi/"
+        "us": "/ə.ˈpɑ.lə.ˌdʒi/",
+        "uk": "/ə.ˈpɒ.lə.ˌdʒi/"
       },
       "senses": [
         {
@@ -6511,13 +6973,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: apologize (v). Cụm hay ra thi: \"formal apology\"."
     },
     {
       "id": "apparatus-n",
       "word": "apparatus",
       "phonetic": {
-        "us": "/ˌæp.əˈræt.əs/"
+        "us": "/ˌæp.əˈræt.əs/",
+        "uk": "/ˌæp.əˈræt.əs/"
       },
       "senses": [
         {
@@ -6542,19 +7006,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "testing apparatus (thiết bị kiểm tra)",
+        "safety apparatus (dụng cụ an toàn)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"testing apparatus (thiết bị kiểm tra)\" hoặc \"safety apparatus (dụng cụ an toàn)\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "apparent-adj",
       "word": "apparent",
       "phonetic": {
-        "us": "/ə.ˈpe.rənt/"
+        "us": "/ə.ˈpe.rənt/",
+        "uk": "/ə.ˈpe.rənt/"
       },
       "senses": [
         {
@@ -6589,13 +7058,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"apparent reason\" hoặc \"become apparent\"."
     },
     {
       "id": "appease-v",
       "word": "appease",
       "phonetic": {
-        "us": "/əˈpiːz/"
+        "us": "/əˈpiːz/",
+        "uk": "/əˈpiːz/"
       },
       "senses": [
         {
@@ -6626,13 +7097,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "appease upset clients (xoa dịu khách hàng bức xúc)",
+        "appease critics (làm dịu dư luận)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"appease upset clients (xoa dịu khách hàng bức xúc)\" hoặc \"appease critics (làm dịu dư luận)\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "appetizer-n",
@@ -6684,7 +7159,8 @@
       "id": "applaud-v",
       "word": "applaud",
       "phonetic": {
-        "us": "/əˈplɔːd/"
+        "us": "/əˈplɔːd/",
+        "uk": "/əˈplɔːd/"
       },
       "senses": [
         {
@@ -6715,13 +7191,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "applaud the effort (tán thưởng nỗ lực)",
+        "applaud a decision (hoan nghênh quyết định)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"applaud the effort (tán thưởng nỗ lực)\" hoặc \"applaud a decision (hoan nghênh quyết định)\". Thường gặp trong bối cảnh cuộc họp, thuyết trình và thương lượng."
     },
     {
       "id": "appliance-n",
@@ -6729,7 +7209,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ə.ˈplaɪ.əns/"
+        "us": "/ə.ˈplaɪ.əns/",
+        "uk": "/ə.ˈplaɪ.əns/"
       },
       "senses": [
         {
@@ -6762,13 +7243,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"electrical appliance\"."
     },
     {
       "id": "applicable-adj",
       "word": "applicable",
       "phonetic": {
-        "us": "/əˈplɪk.ə.bəl/"
+        "us": "/əˈplɪk.ə.bəl/",
+        "uk": "/əˈplɪk.ə.bəl/"
       },
       "senses": [
         {
@@ -6817,7 +7300,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: apply (v), applicant (n), application (n). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "applicant-n",
@@ -6825,7 +7309,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈæp.lə.kənt/"
+        "us": "/ˈæp.lə.kənt/",
+        "uk": "/ˈæp.lə.kənt/"
       },
       "senses": [
         {
@@ -6865,17 +7350,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "qualified applicant (ứng viên đủ tiêu chuẩn)",
+        "job applicant (ứng viên xin việc)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: apply (v), application (n), applicable (adj). Cụm hay ra thi: \"qualified applicant (ứng viên đủ tiêu chuẩn)\"."
     },
     {
       "id": "applicant-pool-n",
       "word": "applicant pool",
       "phonetic": {
-        "us": "/ˈæp.lɪ.kənt puːl/"
+        "us": "/ˈæp.lɪ.kənt puːl/",
+        "uk": "/ˈæp.lɪ.kənt puːl/"
       },
       "senses": [
         {
@@ -6910,13 +7400,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"diverse applicant pool\" hoặc \"expand the applicant pool\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "application-n",
       "word": "application",
       "phonetic": {
-        "us": "/ˌæp.ləˈkeɪ.ʃən/"
+        "us": "/ˌæp.ləˈkeɪ.ʃən/",
+        "uk": "/ˌæp.ləˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -6982,7 +7474,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: apply (v), applicant (n), applicable (adj)."
     },
     {
       "id": "apply-v",
@@ -6990,7 +7483,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈplaɪ/"
+        "us": "/əˈplaɪ/",
+        "uk": "/əˈplaɪ/"
       },
       "senses": [
         {
@@ -7049,13 +7543,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: for (ứng tuyển) / to (nộp cho nơi nào). Họ từ liên quan: applicant (n), application (n), applicable (adj)."
     },
     {
       "id": "appoint-v",
       "word": "appoint",
       "phonetic": {
-        "us": "/əˈpɔɪnt/"
+        "us": "/əˈpɔɪnt/",
+        "uk": "/əˈpɔɪnt/"
       },
       "senses": [
         {
@@ -7100,13 +7596,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: appointment (n). Cụm hay ra thi: \"appoint a director\"."
     },
     {
       "id": "appointment-n",
       "word": "appointment",
       "phonetic": {
-        "us": "/əˈpɔɪnt.mənt/"
+        "us": "/əˈpɔɪnt.mənt/",
+        "uk": "/əˈpɔɪnt.mənt/"
       },
       "senses": [
         {
@@ -7150,7 +7648,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: appoint (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "apportion-v",
@@ -7186,7 +7685,11 @@
       },
       "tips": "Mẹo: Portion (phần) -> chia phần.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "apportion costs (phân chia chi phí)",
+        "apportion blame (quy trách nhiệm theo phần)"
+      ]
     },
     {
       "id": "appraisal-n",
@@ -7194,7 +7697,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈpreɪ.zəl/"
+        "us": "/əˈpreɪ.zəl/",
+        "uk": "/əˈpreɪ.zəl/"
       },
       "senses": [
         {
@@ -7224,17 +7728,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "performance appraisal (đánh giá hiệu suất)",
+        "property appraisal (thẩm định giá bất động sản)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: appraise (v). Cụm hay ra thi: \"performance appraisal (đánh giá hiệu suất)\"."
     },
     {
       "id": "appraise-v",
       "word": "appraise",
       "phonetic": {
-        "us": "/ə.ˈpreɪz/"
+        "us": "/ə.ˈpreɪz/",
+        "uk": "/ə.ˈpreɪz/"
       },
       "senses": [
         {
@@ -7279,7 +7788,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: appraise (thẩm định giá trị/hiệu suất) ≠ apprise (thông báo cho ai biết). Họ từ liên quan: appraisal (n)."
     },
     {
       "id": "appraiser-n",
@@ -7323,7 +7833,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng valuer / assessor. Cụm hay ra thi: \"licensed appraiser\"."
     },
     {
       "id": "appreciable-a",
@@ -7352,7 +7863,11 @@
       "tips": "Mẹo: Appreciable difference.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "appreciable increase (mức tăng đáng kể)",
+        "appreciable difference (sự khác biệt rõ rệt)"
+      ]
     },
     {
       "id": "appreciate-v",
@@ -7380,13 +7895,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Sau appreciate dùng Noun hoặc V-ing (I appreciate your helping us).",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "appreciate your patience (trân trọng sự kiên nhẫn của bạn)",
+        "appreciate in value (tăng giá trị theo thời gian)"
+      ]
     },
     {
       "id": "apprentice-n",
       "word": "apprentice",
       "phonetic": {
-        "us": "/əˈpren.t̬ɪs/"
+        "us": "/əˈpren.t̬ɪs/",
+        "uk": "/əˈpren.tɪs/"
       },
       "senses": [
         {
@@ -7425,13 +7945,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: apprenticeship (n). Cụm hay ra thi: \"apprentice electrician\"."
     },
     {
       "id": "apprenticeship-n",
       "word": "apprenticeship",
       "phonetic": {
-        "us": "/ə.ˈpren.təs.ˌʃɪp/"
+        "us": "/ə.ˈpren.təs.ˌʃɪp/",
+        "uk": "/ə.ˈpren.təs.ˌʃɪp/"
       },
       "senses": [
         {
@@ -7470,7 +7992,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: apprentice (n). Hậu tố -ship tạo danh từ chỉ vị trí, mối quan hệ hoặc kỹ năng."
     },
     {
       "id": "apprise-v",
@@ -7506,7 +8029,11 @@
       },
       "tips": "Mẹo: 'apprise someone of something'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "apprise management of (báo cho ban quản lý biết)",
+        "keep clients apprised (cập nhật thông tin cho khách)"
+      ]
     },
     {
       "id": "appropriate-adj",
@@ -7534,13 +8061,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Trái nghĩa là inappropriate (không phù hợp).",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "appropriate attire (trang phục phù hợp)",
+        "appropriate action (hành động thích đáng)"
+      ]
     },
     {
       "id": "appropriation-n",
       "word": "appropriation",
       "phonetic": {
-        "us": "/əˌproʊ.priˈeɪ.ʃən/"
+        "us": "/əˌproʊ.priˈeɪ.ʃən/",
+        "uk": "/əˌprəʊ.priˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -7576,13 +8108,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"budget appropriation\"."
     },
     {
       "id": "approval-n",
       "word": "approval",
       "phonetic": {
-        "us": "/əˈpruː.vəl/"
+        "us": "/əˈpruː.vəl/",
+        "uk": "/əˈpruː.vəl/"
       },
       "senses": [
         {
@@ -7612,13 +8146,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "pending approval (chờ phê duyệt)",
+        "written approval (sự chấp thuận bằng văn bản)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: approve (v). Cụm hay ra thi: \"pending approval (chờ phê duyệt)\"."
     },
     {
       "id": "approve-v",
@@ -7626,7 +8164,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈpruːv/"
+        "us": "/əˈpruːv/",
+        "uk": "/əˈpruːv/"
       },
       "senses": [
         {
@@ -7675,13 +8214,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: of (tán thành) hoặc approve + tân ngữ (phê duyệt). Họ từ liên quan: approval (n)."
     },
     {
       "id": "approximate-adjv",
       "word": "approximate",
       "phonetic": {
-        "us": "/əˈprɑːk.sə.mət/"
+        "us": "/əˈprɑːk.sə.mət/",
+        "uk": "/əˈprɒk.sə.mət/"
       },
       "senses": [
         {
@@ -7735,13 +8276,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"approximate cost\"."
     },
     {
       "id": "approximately-adv",
       "word": "approximately",
       "phonetic": {
-        "us": "/ə.ˈprɑk.sə.mət.li/"
+        "us": "/ə.ˈprɑk.sə.mət.li/",
+        "uk": "/ə.ˈprɒk.sə.mət.li/"
       },
       "senses": [
         {
@@ -7774,7 +8317,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"approximately 20 percent\"."
     },
     {
       "id": "apt-a",
@@ -7803,13 +8347,18 @@
       "tips": "Mẹo: Apt + to V / apt remark.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "apt description (mô tả xác đáng)",
+        "apt to fluctuate (dễ biến động)"
+      ]
     },
     {
       "id": "arbitrary-adj",
       "word": "arbitrary",
       "phonetic": {
-        "us": "/ˈɑːr.bə.trer.i/"
+        "us": "/ˈɑːr.bə.trer.i/",
+        "uk": "/ˈɑː.bɪ.trə.ri/"
       },
       "senses": [
         {
@@ -7849,13 +8398,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: arbitrarily (adv). Cụm hay ra thi: \"arbitrary decision\"."
     },
     {
       "id": "arbitrate-v",
       "word": "arbitrate",
       "phonetic": {
-        "us": "/ˈɑːr.bɪ.treɪt/"
+        "us": "/ˈɑːr.bɪ.treɪt/",
+        "uk": "/ˈɑː.bɪ.treɪt/"
       },
       "senses": [
         {
@@ -7886,19 +8437,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "arbitrate a dispute (phân xử tranh chấp)",
+        "arbitrate between parties (làm trọng tài giữa các bên)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"arbitrate a dispute (phân xử tranh chấp)\" hoặc \"arbitrate between parties (làm trọng tài giữa các bên)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "arbitration-n",
       "word": "arbitration",
       "phonetic": {
-        "us": "/ˌɑːr.bəˈtreɪ.ʃən/"
+        "us": "/ˌɑːr.bəˈtreɪ.ʃən/",
+        "uk": "/ˌɑː.bəˈtreɪ.ʃən/"
       },
       "senses": [
         {
@@ -7933,13 +8489,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng mediation."
     },
     {
       "id": "arbitrator-n",
       "word": "arbitrator",
       "phonetic": {
-        "us": "/ˈɑːr.bə.treɪ.t̬ɚ/"
+        "us": "/ˈɑːr.bə.treɪ.t̬ɚ/",
+        "uk": "/ˈɑː.bə.treɪ.tə/"
       },
       "senses": [
         {
@@ -7975,7 +8533,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"independent arbitrator\" hoặc \"appoint an arbitrator\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "architect-n",
@@ -7983,7 +8542,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɑːr.kə.tekt/"
+        "us": "/ˈɑːr.kə.tekt/",
+        "uk": "/ˈɑː.kə.tekt/"
       },
       "senses": [
         {
@@ -8007,11 +8567,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "chief architect (kiến trúc sư trưởng)",
+        "system architect (kiến trúc sư hệ thống)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"chief architect (kiến trúc sư trưởng)\" hoặc \"system architect (kiến trúc sư hệ thống)\"."
     },
     {
       "id": "archive-v",
@@ -8040,7 +8604,11 @@
       "tips": "Mẹo: Archive + files/records.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "archive old files (lưu trữ hồ sơ cũ)",
+        "archived records (dữ liệu đã lưu kho)"
+      ]
     },
     {
       "id": "ardent-a",
@@ -8069,13 +8637,18 @@
       "tips": "Mẹo: Ardent supporter.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ardent supporter (người ủng hộ nhiệt thành)",
+        "ardent advocate (người bảo vệ hăng hái)"
+      ]
     },
     {
       "id": "arduous-adj",
       "word": "arduous",
       "phonetic": {
-        "us": "/ˈɑːr.dʒu.əs/"
+        "us": "/ˈɑːr.dʒu.əs/",
+        "uk": "/ˈɑː.dʒu.əs/"
       },
       "senses": [
         {
@@ -8100,13 +8673,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "arduous task (nhiệm vụ gian nan)",
+        "arduous process (quy trình đầy thử thách)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"arduous task (nhiệm vụ gian nan)\" hoặc \"arduous process (quy trình đầy thử thách)\"."
     },
     {
       "id": "arrange-v",
@@ -8114,7 +8691,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈreɪndʒ/"
+        "us": "/əˈreɪndʒ/",
+        "uk": "/əˈreɪndʒ/"
       },
       "senses": [
         {
@@ -8163,13 +8741,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: arrangement (n). Nhớ theo cặp: đồng nghĩa ≈ organize, plan; trái nghĩa ≠ disorganize."
     },
     {
       "id": "arrangement-n",
       "word": "arrangement",
       "phonetic": {
-        "us": "/əˈreɪndʒ.mənt/"
+        "us": "/əˈreɪndʒ.mənt/",
+        "uk": "/əˈreɪndʒ.mənt/"
       },
       "senses": [
         {
@@ -8208,13 +8788,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: arrange (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "arrears-n",
       "word": "arrears",
       "phonetic": {
-        "us": "/ɚ.ˈɪrz/"
+        "us": "/ɚ.ˈɪrz/",
+        "uk": "/ə.ˈɪəz/"
       },
       "senses": [
         {
@@ -8247,13 +8829,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"rent arrears\" hoặc \"payment in arrears\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "arrival-n",
       "word": "arrival",
       "phonetic": {
-        "us": "/ɚ.ˈaɪ.vəl/"
+        "us": "/ɚ.ˈaɪ.vəl/",
+        "uk": "/ə.ˈaɪ.vəl/"
       },
       "senses": [
         {
@@ -8289,7 +8873,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"arrival time\" hoặc \"arrival gate\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     },
     {
       "id": "arrogate-v",
@@ -8325,7 +8910,11 @@
       },
       "tips": "Mẹo: Thuật ngữ quản trị/pháp lý.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "arrogate authority (tự ý chiếm quyền)",
+        "arrogate power (lạm dụng thẩm quyền)"
+      ]
     },
     {
       "id": "articulate-v",
@@ -8354,13 +8943,18 @@
       "tips": "Mẹo: Articulate + strategy/goals.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "articulate a vision (trình bày rõ tầm nhìn)",
+        "articulate concerns (nêu rõ mối lo ngại)"
+      ]
     },
     {
       "id": "asbestos-n",
       "word": "asbestos",
       "phonetic": {
-        "us": "/æsˈbes.təs/"
+        "us": "/æsˈbes.təs/",
+        "uk": "/æsˈbes.təs/"
       },
       "senses": [
         {
@@ -8395,13 +8989,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"asbestos removal\" hoặc \"asbestos inspection\"."
     },
     {
       "id": "ascertain-v",
       "word": "ascertain",
       "phonetic": {
-        "us": "/ˌæs.ɚˈteɪn/"
+        "us": "/ˌæs.ɚˈteɪn/",
+        "uk": "/ˌæs.əˈteɪn/"
       },
       "senses": [
         {
@@ -8443,13 +9039,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"ascertain the cause\" hoặc \"ascertain whether\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "asphyxiation-n",
       "word": "asphyxiation",
       "phonetic": {
-        "us": "/əsˌfɪk.siˈeɪ.ʃən/"
+        "us": "/əsˌfɪk.siˈeɪ.ʃən/",
+        "uk": "/əsˌfɪk.siˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -8484,7 +9082,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"risk of asphyxiation\"."
     },
     {
       "id": "aspiring-a",
@@ -8513,7 +9112,11 @@
       "tips": "Mẹo: Aspiring leader/entrepreneur.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "aspiring manager (quản lý đầy triển vọng)",
+        "aspiring entrepreneur (doanh nhân trẻ đầy hoài bão)"
+      ]
     },
     {
       "id": "assemble-v",
@@ -8521,7 +9124,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ə.ˈsem.bəl/"
+        "us": "/ə.ˈsem.bəl/",
+        "uk": "/ə.ˈsem.bəl/"
       },
       "senses": [
         {
@@ -8560,13 +9164,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assemble equipment\" hoặc \"assemble a team\"."
     },
     {
       "id": "assembly-n",
       "word": "assembly",
       "phonetic": {
-        "us": "/ə.ˈsem.bli/"
+        "us": "/ə.ˈsem.bli/",
+        "uk": "/ə.ˈsem.bli/"
       },
       "senses": [
         {
@@ -8599,13 +9205,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assembly line\" hoặc \"assembly plant\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "assembly-line-n",
       "word": "assembly line",
       "phonetic": {
-        "us": "/əˈsem.bli ˌlaɪn/"
+        "us": "/əˈsem.bli ˌlaɪn/",
+        "uk": "/əˈsem.bli ˌlaɪn/"
       },
       "senses": [
         {
@@ -8641,13 +9249,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"automated assembly line\" hoặc \"assembly line worker\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "assert-v",
       "word": "assert",
       "phonetic": {
-        "us": "/əˈsɜːrt/"
+        "us": "/əˈsɜːrt/",
+        "uk": "/əˈsɜːrt/"
       },
       "senses": [
         {
@@ -8678,13 +9288,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "assert one’s rights (khẳng định quyền lợi)",
+        "assert a claim (nêu yêu sách/tuyên bố)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assert one’s rights (khẳng định quyền lợi)\" hoặc \"assert a claim (nêu yêu sách/tuyên bố)\". Thường gặp trong bối cảnh email, thông báo và giao tiếp công sở."
     },
     {
       "id": "assertive-a",
@@ -8713,13 +9327,18 @@
       "tips": "Mẹo: Assertive communication.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "assertive communication (giao tiếp quyết đoán)",
+        "assertive approach (cách tiếp cận tự tin, dứt khoát)"
+      ]
     },
     {
       "id": "assess-v",
       "word": "assess",
       "phonetic": {
-        "us": "/ə.ˈses/"
+        "us": "/ə.ˈses/",
+        "uk": "/ə.ˈses/"
       },
       "senses": [
         {
@@ -8764,13 +9383,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: assessment (n). Cụm hay ra thi: \"assess employee performance\"."
     },
     {
       "id": "assessment-n",
       "word": "assessment",
       "phonetic": {
-        "us": "/ə.ˈse.smənt/"
+        "us": "/ə.ˈse.smənt/",
+        "uk": "/ə.ˈse.smənt/"
       },
       "senses": [
         {
@@ -8809,13 +9430,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: assess (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "asset-n",
       "word": "asset",
       "phonetic": {
-        "us": "/ˈæs.et/"
+        "us": "/ˈæs.et/",
+        "uk": "/ˈæs.et/"
       },
       "senses": [
         {
@@ -8848,7 +9471,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fixed asset\" hoặc \"company assets\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "assiduous-adj",
@@ -8877,13 +9501,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Đồng nghĩa với 'diligent / meticulous'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "assiduous research (nghiên cứu cần mẫn)",
+        "assiduous attention (sự chú tâm bền bỉ)"
+      ]
     },
     {
       "id": "assign-v",
       "word": "assign",
       "phonetic": {
-        "us": "/əˈsaɪn/"
+        "us": "/əˈsaɪn/",
+        "uk": "/əˈsaɪn/"
       },
       "senses": [
         {
@@ -8934,7 +9563,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: assignment (n), assignee (n). Cụm hay ra thi: \"assign a task\"."
     },
     {
       "id": "assignment-n",
@@ -8942,7 +9572,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ə.ˈsaɪn.mənt/"
+        "us": "/ə.ˈsaɪn.mənt/",
+        "uk": "/ə.ˈsaɪn.mənt/"
       },
       "senses": [
         {
@@ -8981,13 +9612,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: assign (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "assimilate-v",
       "word": "assimilate",
       "phonetic": {
-        "us": "/əˈsɪm.ə.leɪt/"
+        "us": "/əˈsɪm.ə.leɪt/",
+        "uk": "/əˈsɪm.ə.leɪt/"
       },
       "senses": [
         {
@@ -9018,13 +9651,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "assimilate new data (tiếp thu và tổng hợp dữ liệu mới)",
+        "assimilate into a team (hòa nhập vào đội ngũ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"assimilate new data (tiếp thu và tổng hợp dữ liệu mới)\" hoặc \"assimilate into a team (hòa nhập vào đội ngũ)\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "assist-v",
@@ -9052,13 +9689,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Cấu trúc: assist someone with something / in doing something.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "assist a customer (hỗ trợ khách hàng)",
+        "assist with paperwork (giúp làm thủ tục giấy tờ)"
+      ]
     },
     {
       "id": "assistance-n",
       "word": "assistance",
       "phonetic": {
-        "us": "/ə.ˈsɪ.stəns/"
+        "us": "/ə.ˈsɪ.stəns/",
+        "uk": "/ə.ˈsɪ.stəns/"
       },
       "senses": [
         {
@@ -9091,7 +9733,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"technical assistance\"."
     },
     {
       "id": "assistant-n",
@@ -9106,8 +9749,8 @@
         {
           "pos": "n",
           "cefr_level": "A1",
-          "meaning_vi": "trợ lý; phụ tá",
-          "definition_en": "someone who helps another person with work",
+          "meaning_vi": "trợ lý, người phụ tá",
+          "definition_en": "a person who helps a more senior colleague with tasks and daily work",
           "synonyms": [
             "helper",
             "aide"
@@ -9119,8 +9762,8 @@
         {
           "pos": "adj",
           "cefr_level": "A1",
-          "meaning_vi": "trợ lý; phụ tá",
-          "definition_en": "someone who helps another person with work",
+          "meaning_vi": "phụ tá, trợ giúp (đứng trước chức danh)",
+          "definition_en": "having a rank below and helping a senior official, as in assistant manager",
           "synonyms": [
             "helper",
             "aide"
@@ -9148,13 +9791,15 @@
         "sales assistant"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ helper, aide; trái nghĩa ≠ manager."
     },
     {
       "id": "assumption-n",
       "word": "assumption",
       "phonetic": {
-        "us": "/ə.ˈsʌmp.ʃən/"
+        "us": "/ə.ˈsʌmp.ʃən/",
+        "uk": "/ə.ˈsʌmp.ʃən/"
       },
       "senses": [
         {
@@ -9189,7 +9834,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"make an assumption\"."
     },
     {
       "id": "astute-a",
@@ -9218,7 +9864,11 @@
       "tips": "Mẹo: Astute investor/observation.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "astute investor (nhà đầu tư sắc sảo)",
+        "astute observation (nhận xét tinh tường)"
+      ]
     },
     {
       "id": "attach-v",
@@ -9246,7 +9896,11 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Hay gặp ở dạng phân từ: attached file / Please see the attached...",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "attach a resume (đính kèm sơ yếu lý lịch)",
+        "attach the invoice (gửi kèm hóa đơn)"
+      ]
     },
     {
       "id": "attachment-n",
@@ -9254,7 +9908,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈtætʃ.mənt/"
+        "us": "/əˈtætʃ.mənt/",
+        "uk": "/əˈtætʃ.mənt/"
       },
       "senses": [
         {
@@ -9278,17 +9933,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "email attachment (tệp đính kèm email)",
+        "open an attachment (mở tệp đính kèm)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"email attachment (tệp đính kèm email)\"."
     },
     {
       "id": "attain-v",
       "word": "attain",
       "phonetic": {
-        "us": "/ə.ˈteɪn/"
+        "us": "/ə.ˈteɪn/",
+        "uk": "/ə.ˈteɪn/"
       },
       "senses": [
         {
@@ -9329,7 +9989,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"attain a goal\" hoặc \"attain a standard\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "attend-v",
@@ -9357,13 +10018,18 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Attend là ngoại động từ: attend a meeting (KHÔNG dùng 'attend to a meeting').",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "attend a conference (tham dự hội nghị)",
+        "attend a briefing (dự buổi phổ biến ngắn)"
+      ]
     },
     {
       "id": "attendance-n",
       "word": "attendance",
       "phonetic": {
-        "us": "/əˈten.dəns/"
+        "us": "/əˈten.dəns/",
+        "uk": "/əˈten.dəns/"
       },
       "senses": [
         {
@@ -9402,13 +10068,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: attendee (n). Hậu tố -ance thường đi với tính từ gốc đuôi -ant."
     },
     {
       "id": "attendee-n",
       "word": "attendee",
       "phonetic": {
-        "us": "/ə.tenˈdiː/"
+        "us": "/ə.tenˈdiː/",
+        "uk": "/ə.tenˈdiː/"
       },
       "senses": [
         {
@@ -9438,13 +10106,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "registered attendee (người tham dự đã đăng ký)",
+        "conference attendees (khách dự hội nghị)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: attendance (n). Cụm hay ra thi: \"registered attendee (người tham dự đã đăng ký)\"."
     },
     {
       "id": "attenuate-v",
@@ -9480,13 +10152,18 @@
       },
       "tips": "Mẹo: Dùng trong kỹ thuật/âm thanh/rủi ro.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "attenuate risks (giảm thiểu rủi ro)",
+        "attenuate the signal (làm suy yếu tín hiệu)"
+      ]
     },
     {
       "id": "attest-v",
       "word": "attest",
       "phonetic": {
-        "us": "/əˈtest/"
+        "us": "/əˈtest/",
+        "uk": "/əˈtest/"
       },
       "senses": [
         {
@@ -9527,13 +10204,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"attest to the accuracy\" hoặc \"attest a document\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "attire-n",
       "word": "attire",
       "phonetic": {
-        "us": "/əˈtaɪr/"
+        "us": "/əˈtaɪr/",
+        "uk": "/əˈtaɪə/"
       },
       "senses": [
         {
@@ -9569,13 +10248,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng clothing / outfit. Cụm hay ra thi: \"business attire\"."
     },
     {
       "id": "attorney-n",
       "word": "attorney",
       "phonetic": {
-        "us": "/əˈtɜːr.ni/"
+        "us": "/əˈtɜːr.ni/",
+        "uk": "/əˈtɜː.ni/"
       },
       "senses": [
         {
@@ -9600,33 +10281,38 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "corporate attorney (luật sư doanh nghiệp)",
+        "consult an attorney (tham vấn luật sư)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"corporate attorney (luật sư doanh nghiệp)\" hoặc \"consult an attorney (tham vấn luật sư)\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "attribute-nv",
       "word": "attribute",
       "phonetic": {
-        "us": "/əˈtrɪb.juːt/"
+        "us": "/əˈtrɪb.juːt/",
+        "uk": "/əˈtrɪb.juːt/"
       },
       "senses": [
         {
           "pos": "v",
-          "meaning_vi": "quy cho; cho là do; đặc tính",
-          "definition_en": "to regard something as being caused by a particular person or thing",
+          "meaning_vi": "quy cho, cho là do (ai/điều gì)",
+          "definition_en": "to regard something as being caused by or belonging to a particular person or factor",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "n",
-          "meaning_vi": "quy cho; cho là do; đặc tính",
-          "definition_en": "to regard something as being caused by a particular person or thing",
+          "meaning_vi": "đặc tính, thuộc tính, phẩm chất",
+          "definition_en": "a quality, feature, or characteristic regarded as part of someone or something",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -9666,13 +10352,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: A to B (cho là A do B gây ra). Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "attrition-n",
       "word": "attrition",
       "phonetic": {
-        "us": "/əˈtrɪʃ.ən/"
+        "us": "/əˈtrɪʃ.ən/",
+        "uk": "/əˈtrɪʃ.ən/"
       },
       "senses": [
         {
@@ -9707,13 +10395,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"staff attrition\"."
     },
     {
       "id": "attune-v",
       "word": "attune",
       "phonetic": {
-        "us": "/əˈtuːn/"
+        "us": "/əˈtuːn/",
+        "uk": "/əˈtjuːn/"
       },
       "senses": [
         {
@@ -9744,13 +10434,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "attune to market shifts (nhạy bén theo biến động thị trường)",
+        "attuned to client needs (nắm bắt tốt nhu cầu khách)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"attune to market shifts (nhạy bén theo biến động thị trường)\" hoặc \"attuned to client needs (nắm bắt tốt nhu cầu khách)\". Thường gặp trong bối cảnh dịch vụ khách hàng và xử lý khiếu nại."
     },
     {
       "id": "atypical-a",
@@ -9779,7 +10473,11 @@
       "tips": "Mẹo: Atypical pattern.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "atypical demand (nhu cầu bất thường)",
+        "atypical case (trường hợp ngoại lệ)"
+      ]
     },
     {
       "id": "audacious-a",
@@ -9808,13 +10506,18 @@
       "tips": "Mẹo: Audacious plan/goal.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "audacious goal (mục tiêu táo bạo)",
+        "audacious strategy (chiến lược mạnh dạn)"
+      ]
     },
     {
       "id": "audit-n",
       "word": "audit",
       "phonetic": {
-        "us": "/ˈɔ.dɪt/"
+        "us": "/ˈɔ.dɪt/",
+        "uk": "/ˈɔː.dɪt/"
       },
       "senses": [
         {
@@ -9847,13 +10550,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"external audit\" hoặc \"audit report\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "audit-trail-n",
       "word": "audit trail",
       "phonetic": {
-        "us": "/ˈɔː.dɪt treɪl/"
+        "us": "/ˈɔː.dɪt treɪl/",
+        "uk": "/ˈɔː.dɪt treɪl/"
       },
       "senses": [
         {
@@ -9888,13 +10593,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"complete audit trail\" hoặc \"digital audit trail\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "auditor-n",
       "word": "auditor",
       "phonetic": {
-        "us": "/ˈɔ.dɪ.tɚ/"
+        "us": "/ˈɔ.dɪ.tɚ/",
+        "uk": "/ˈɔ.dɪ.tə/"
       },
       "senses": [
         {
@@ -9927,7 +10634,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"internal auditor\" hoặc \"external auditor\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "auditorium-n",
@@ -9956,13 +10664,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Audio (nghe) + -orium (nơi) -> nơi nghe thuyết trình/hòa nhạc.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "main auditorium (hội trường chính)",
+        "packed auditorium (khán phòng chật kín)"
+      ]
     },
     {
       "id": "augment-v",
       "word": "augment",
       "phonetic": {
-        "us": "/ɔːɡˈment/"
+        "us": "/ɔːɡˈment/",
+        "uk": "/ɔːɡˈment/"
       },
       "senses": [
         {
@@ -9993,13 +10706,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "augment revenue (tăng cường doanh thu)",
+        "augment the workforce (bổ sung nhân lực)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"augment revenue (tăng cường doanh thu)\" hoặc \"augment the workforce (bổ sung nhân lực)\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "augur-v",
@@ -10035,7 +10752,11 @@
       },
       "tips": "Mẹo: Cụm cố định: 'augur well/ill for'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "augur well for (báo hiệu tốt lành cho)",
+        "augur a recovery (báo trước sự phục hồi)"
+      ]
     },
     {
       "id": "auspice-n",
@@ -10064,7 +10785,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'under the auspices of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "under the auspices of (dưới sự bảo trợ của)",
+        "favorable auspices (dấu hiệu thuận lợi)"
+      ]
     },
     {
       "id": "auspicious-a",
@@ -10093,7 +10818,11 @@
       "tips": "Mẹo: Auspicious beginning.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "auspicious start (khởi đầu thuận lợi)",
+        "auspicious timing (thời điểm đắc địa)"
+      ]
     },
     {
       "id": "austere-a",
@@ -10122,13 +10851,18 @@
       "tips": "Mẹo: Austere budget/design.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "austere budget (ngân sách thắt chặt)",
+        "austere interior (nội thất tối giản, nghiêm trang)"
+      ]
     },
     {
       "id": "authentic-adj",
       "word": "authentic",
       "phonetic": {
-        "us": "/ɔːˈθen.tɪk/"
+        "us": "/ɔːˈθen.tɪk/",
+        "uk": "/ɔːˈθen.tɪk/"
       },
       "senses": [
         {
@@ -10173,13 +10907,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: authenticate (v), authentication (n). Cụm hay ra thi: \"authentic document\"."
     },
     {
       "id": "authenticate-v",
       "word": "authenticate",
       "phonetic": {
-        "us": "/ɔːˈθen.tɪ.keɪt/"
+        "us": "/ɔːˈθen.tɪ.keɪt/",
+        "uk": "/ɔːˈθen.tɪ.keɪt/"
       },
       "senses": [
         {
@@ -10226,7 +10962,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: authentic (adj). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng verify."
     },
     {
       "id": "authentication-n",
@@ -10234,7 +10971,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ɔ.ˌθen.tə.ˈkeɪ.ʃən/"
+        "us": "/ɔ.ˌθen.tə.ˈkeɪ.ʃən/",
+        "uk": "/ɔ.ˌθen.tə.ˈkeɪ.ʃən/"
       },
       "senses": [
         {
@@ -10273,13 +11011,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: authentic (adj). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "authorization-n",
       "word": "authorization",
       "phonetic": {
-        "us": "/ˌɑː.θɚ.əˈzeɪ.ʃən/"
+        "us": "/ˌɑː.θɚ.əˈzeɪ.ʃən/",
+        "uk": "/ˌɔː.θə.raɪˈzeɪ.ʃən/"
       },
       "senses": [
         {
@@ -10318,13 +11058,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: authorize (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "authorize-v",
       "word": "authorize",
       "phonetic": {
-        "us": "/ˈɔ.θɚ.ˌaɪz/"
+        "us": "/ˈɔ.θɚ.ˌaɪz/",
+        "uk": "/ˈɔː.θə.raɪz/"
       },
       "senses": [
         {
@@ -10369,13 +11111,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: authorization (n). Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise)."
     },
     {
       "id": "automate-v",
       "word": "automate",
       "phonetic": {
-        "us": "/ˈɔː.tə.meɪt/"
+        "us": "/ˈɔː.tə.meɪt/",
+        "uk": "/ˈɔː.tə.meɪt/"
       },
       "senses": [
         {
@@ -10422,13 +11166,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: automated (adj). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng mechanize."
     },
     {
       "id": "automated-adj",
       "word": "automated",
       "phonetic": {
-        "us": "/ˈɔ.tə.ˌmeɪ.tɪd/"
+        "us": "/ˈɔ.tə.ˌmeɪ.tɪd/",
+        "uk": "/ˈɔ.tə.ˌmeɪ.tɪd/"
       },
       "senses": [
         {
@@ -10467,7 +11213,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: automate (v). Cụm hay ra thi: \"automated system\"."
     },
     {
       "id": "avail-v",
@@ -10496,13 +11243,18 @@
       "tips": "Mẹo: Avail oneself of + dịch vụ/cơ hội.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "avail oneself of (tận dụng cơ hội/dịch vụ)",
+        "to no avail (không mang lại kết quả)"
+      ]
     },
     {
       "id": "availability-n",
       "word": "availability",
       "phonetic": {
-        "us": "/əˌveɪ.ləˈbɪl.ə.t̬i/"
+        "us": "/əˌveɪ.ləˈbɪl.ə.t̬i/",
+        "uk": "/əˌveɪ.ləˈbɪl.ə.ti/"
       },
       "senses": [
         {
@@ -10537,7 +11289,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"product availability\"."
     },
     {
       "id": "available-adj",
@@ -10545,7 +11298,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈveɪ.lə.bəl/"
+        "us": "/əˈveɪ.lə.bəl/",
+        "uk": "/əˈveɪ.lə.bəl/"
       },
       "senses": [
         {
@@ -10582,7 +11336,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Nhớ theo cặp: đồng nghĩa ≈ accessible, free; trái nghĩa ≠ unavailable."
     },
     {
       "id": "aver-v",
@@ -10618,7 +11373,11 @@
       },
       "tips": "Mẹo: Từ trang trọng thay cho 'state / assert'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "aver that (khẳng định chắc chắn rằng)",
+        "aver compliance (tuyên bố tuân thủ)"
+      ]
     },
     {
       "id": "averse-a",
@@ -10647,13 +11406,18 @@
       "tips": "Mẹo: Risk-averse / averse TO.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "risk-averse investor (nhà đầu tư ngại rủi ro)",
+        "averse to change (ngại thay đổi)"
+      ]
     },
     {
       "id": "avert-v",
       "word": "avert",
       "phonetic": {
-        "us": "/əˈvɜːrt/"
+        "us": "/əˈvɜːrt/",
+        "uk": "/əˈvɜːrt/"
       },
       "senses": [
         {
@@ -10684,13 +11448,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "avert a crisis (ngăn chặn khủng hoảng)",
+        "avert losses (tránh thua lỗ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"avert a crisis (ngăn chặn khủng hoảng)\" hoặc \"avert losses (tránh thua lỗ)\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "avid-a",
@@ -10719,7 +11487,11 @@
       "tips": "Mẹo: Avid reader/fan.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "avid reader (độc giả cuồng nhiệt)",
+        "avid supporter (người hâm mộ trung thành)"
+      ]
     },
     {
       "id": "avoid-v",
@@ -10727,7 +11499,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈvɔɪd/"
+        "us": "/əˈvɔɪd/",
+        "uk": "/əˈvɔɪd/"
       },
       "senses": [
         {
@@ -10770,7 +11543,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ prevent, evade; trái nghĩa ≠ face. Cụm hay ra thi: \"avoid delays\"."
     },
     {
       "id": "award-v",
@@ -10778,14 +11552,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/əˈwɔːrd/"
+        "us": "/əˈwɔːrd/",
+        "uk": "/əˈwɔːd/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "giải thưởng; trao thưởng",
-          "definition_en": "a prize or to give a prize",
+          "meaning_vi": "trao thưởng, phê duyệt cấp (hợp đồng/giải thưởng)",
+          "definition_en": "to officially give a prize, contract, or payment after a decision or review",
           "synonyms": [
             "prize",
             "honor"
@@ -10797,8 +11572,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "giải thưởng; trao thưởng",
-          "definition_en": "a prize or to give a prize",
+          "meaning_vi": "giải thưởng, khoản tiền được cấp",
+          "definition_en": "a prize, certificate, or official sum of money given for achievement or merit",
           "synonyms": [
             "prize",
             "honor"
@@ -10834,7 +11609,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ prize, honor; trái nghĩa ≠ penalty."
     },
     {
       "id": "axiom-n",
@@ -10863,7 +11639,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Nguyên tắc được công nhận rộng rãi.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "accepted axiom (tiên đề được chấp nhận)",
+        "business axiom (nguyên lý kinh doanh hiển nhiên)"
+      ]
     }
   ],
   "total": 263

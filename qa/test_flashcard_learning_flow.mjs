@@ -6,7 +6,7 @@ import { execSync } from 'node:child_process';
 import { chromium } from 'playwright';
 
 // Pre-Master-Task baseline SHA256s: 640de4fbca22c519274c1e67c2a50f64e4c62d3772c3884ed08b3542742e2690 -> b8cf1ba41fb570b239f165f2904893c43ae20bfc7ec38588c86aac9d4b922c52
-const BASELINE_DATA_SHA256 = '50c7f358564f96e7b1ddce236d1100ae988371a86b2e2dc96fb9df4ef244096c';
+const BASELINE_DATA_SHA256 = '45297185e4862076228131cfc14acfd2265d08ef8f367334cee8e8403b42a6c1';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

@@ -29,13 +29,18 @@
       "tips": "Mẹo: Ubiquitous = everywhere.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ubiquitous app (ứng dụng phổ biến khắp nơi)",
+        "ubiquitous presence (sự hiện diện dày đặc)"
+      ]
     },
     {
       "id": "ultimate-adj",
       "word": "ultimate",
       "phonetic": {
-        "us": "/ˈʌl.tɪ.mət/"
+        "us": "/ˈʌl.tɪ.mət/",
+        "uk": "/ˈʌl.tɪ.mət/"
       },
       "senses": [
         {
@@ -60,7 +65,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "ultimate decision (quyết định sau cùng)",
+        "ultimate goal (mục tiêu tối hậu)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “cuối cùng; tối hậu” gắn với ngữ cảnh công việc.",
@@ -75,7 +83,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ʌnˈeɪ.bəl/"
+        "us": "/ʌnˈeɪ.bəl/",
+        "uk": "/ʌnˈeɪ.bəl/"
       },
       "senses": [
         {
@@ -112,13 +121,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ incapable, unable to; trái nghĩa ≠ able. Cụm hay ra thi: \"unable to attend\"."
     },
     {
       "id": "unanimous-adj",
       "word": "unanimous",
       "phonetic": {
-        "us": "/juˈnæn.ə.məs/"
+        "us": "/juˈnæn.ə.məs/",
+        "uk": "/juˈnæn.ə.məs/"
       },
       "senses": [
         {
@@ -153,13 +164,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ous/-ious nhận diện tính từ — rất hữu ích khi chọn từ loại ở TOEIC Part 5. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng in agreement."
     },
     {
       "id": "unanimously-adv",
       "word": "unanimously",
       "phonetic": {
-        "us": "/juːˈnæn.ə.məs.li/"
+        "us": "/juːˈnæn.ə.məs.li/",
+        "uk": "/juːˈnæn.ə.məs.li/"
       },
       "senses": [
         {
@@ -195,7 +208,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"voted unanimously\"."
     },
     {
       "id": "unbiased-adj",
@@ -203,7 +217,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌʌn.ˈbaɪ.əst/"
+        "us": "/ˌʌn.ˈbaɪ.əst/",
+        "uk": "/ˌʌn.ˈbaɪ.əst/"
       },
       "senses": [
         {
@@ -242,13 +257,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: bias (n/v). Tiền tố un- đảo ngược nghĩa của từ gốc sang hướng phủ định."
     },
     {
       "id": "uncover-v",
       "word": "uncover",
       "phonetic": {
-        "us": "/ʌnˈkʌv.ər/"
+        "us": "/ʌnˈkʌv.ər/",
+        "uk": "/ʌnˈkʌv.ə/"
       },
       "senses": [
         {
@@ -279,7 +296,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "uncover discrepancies (phát hiện sai lệch)",
+        "uncover evidence (tìm ra bằng chứng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phát hiện ra; phanh phui” gắn với ngữ cảnh công việc.",
@@ -292,7 +312,8 @@
       "id": "underfunded-adj",
       "word": "underfunded",
       "phonetic": {
-        "us": "/ˌʌn.dɚˈfʌn.dɪd/"
+        "us": "/ˌʌn.dɚˈfʌn.dɪd/",
+        "uk": "/ˌʌn.dəˈfʌn.dɪd/"
       },
       "senses": [
         {
@@ -328,13 +349,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'. Cụm hay ra thi: \"underfunded pension plan\"."
     },
     {
       "id": "undergo-v",
       "word": "undergo",
       "phonetic": {
-        "us": "/ˌʌn.dɚ.ˈɡoʊ/"
+        "us": "/ˌʌn.dɚ.ˈɡoʊ/",
+        "uk": "/ˌʌn.də.ˈɡəʊ/"
       },
       "senses": [
         {
@@ -373,13 +396,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Động từ bất quy tắc: undergo – underwent – undergone. Cụm hay ra thi: \"undergo training\"."
     },
     {
       "id": "underline-v",
       "word": "underline",
       "phonetic": {
-        "us": "/ˌʌn.dərˈlaɪn/"
+        "us": "/ˌʌn.dərˈlaɪn/",
+        "uk": "/ˌʌn.dərˈlaɪn/"
       },
       "senses": [
         {
@@ -410,7 +435,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "underline key points (gạch chân ý chính)",
+        "underline urgency (nhấn mạnh tính cấp bách)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “gạch chân; nhấn mạnh” gắn với ngữ cảnh công việc.",
@@ -423,7 +451,8 @@
       "id": "undermine-v",
       "word": "undermine",
       "phonetic": {
-        "us": "/ˌʌn.dərˈmaɪn/"
+        "us": "/ˌʌn.dərˈmaɪn/",
+        "uk": "/ˌʌn.dərˈmaɪn/"
       },
       "senses": [
         {
@@ -454,7 +483,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "undermine trust (làm xói mòn lòng tin)",
+        "undermine authority (làm suy yếu uy quyền)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; phá ngầm” gắn với ngữ cảnh công việc.",
@@ -467,7 +499,8 @@
       "id": "underpayment-n",
       "word": "underpayment",
       "phonetic": {
-        "us": "/ˌʌn.dɚˈpeɪ.mənt/"
+        "us": "/ˌʌn.dɚˈpeɪ.mənt/",
+        "uk": "/ˌʌn.dəˈpeɪ.mənt/"
       },
       "senses": [
         {
@@ -503,7 +536,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"underpayment of wages\"."
     },
     {
       "id": "underscore-v",
@@ -532,13 +566,18 @@
       "tips": "Mẹo: Underscore = highlight/emphasize.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "underscore importance (nhấn mạnh tầm quan trọng)",
+        "underscore commitment (khẳng định cam kết)"
+      ]
     },
     {
       "id": "understaffed-adj",
       "word": "understaffed",
       "phonetic": {
-        "us": "/ˈʌn.dɚ.ˌstæft/"
+        "us": "/ˈʌn.dɚ.ˌstæft/",
+        "uk": "/ˈʌn.də.ˌstæft/"
       },
       "senses": [
         {
@@ -571,7 +610,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'. Cụm hay ra thi: \"understaffed department\"."
     },
     {
       "id": "undertake-v",
@@ -579,7 +619,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌʌn.dɚˈteɪk/"
+        "us": "/ˌʌn.dɚˈteɪk/",
+        "uk": "/ˌʌn.dəˈteɪk/"
       },
       "senses": [
         {
@@ -628,13 +669,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: undertaking (n). Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'."
     },
     {
       "id": "undertaking-n",
       "word": "undertaking",
       "phonetic": {
-        "us": "/ˈʌn.dɚ.ˌteɪ.kɪŋ/"
+        "us": "/ˈʌn.dɚ.ˌteɪ.kɪŋ/",
+        "uk": "/ˈʌn.də.ˌteɪ.kɪŋ/"
       },
       "senses": [
         {
@@ -673,13 +716,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: undertake (v). Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'."
     },
     {
       "id": "underwrite-v",
       "word": "underwrite",
       "phonetic": {
-        "us": "/ˈʌn.dɚ.ˌraɪt/"
+        "us": "/ˈʌn.dɚ.ˌraɪt/",
+        "uk": "/ˈʌn.də.ˌraɪt/"
       },
       "senses": [
         {
@@ -729,13 +774,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: underwriting (n), underwriter (n). Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'."
     },
     {
       "id": "underwriter-n",
       "word": "underwriter",
       "phonetic": {
-        "us": "/ˈʌndɚˌraɪtɚ/"
+        "us": "/ˈʌndɚˌraɪtɚ/",
+        "uk": "/ˈʌndəˌraɪtə/"
       },
       "senses": [
         {
@@ -781,13 +828,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: underwrite (v), underwriting (n). Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'."
     },
     {
       "id": "underwriting-n",
       "word": "underwriting",
       "phonetic": {
-        "us": "/ˈʌn.dər.raɪ.tɪŋ/"
+        "us": "/ˈʌn.dər.raɪ.tɪŋ/",
+        "uk": "/ˈʌn.də.raɪ.tɪŋ/"
       },
       "senses": [
         {
@@ -831,13 +880,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: underwrite (v), underwriter (n). Tiền tố under- gợi ý nghĩa 'dưới mức', 'ngầm' hoặc 'bị đánh giá thấp'."
     },
     {
       "id": "unfold-v",
       "word": "unfold",
       "phonetic": {
-        "us": "/ʌnˈfoʊld/"
+        "us": "/ʌnˈfoʊld/",
+        "uk": "/ʌnˈfəʊld/"
       },
       "senses": [
         {
@@ -868,7 +919,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "events unfold (sự việc diễn ra)",
+        "unfold a plan (mở rộng triển khai kế hoạch)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “diễn ra; mở ra” gắn với ngữ cảnh công việc.",
@@ -883,14 +937,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈjuː.nə.fɔːrm/"
+        "us": "/ˈjuː.nə.fɔːrm/",
+        "uk": "/ˈjuː.nə.fɔːm/"
       },
       "senses": [
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "đồng phục; đồng nhất",
-          "definition_en": "special clothing worn by members of a group",
+          "meaning_vi": "đồng phục",
+          "definition_en": "a matching set of clothing worn by employees, students, or service staff",
           "synonyms": [
             "work clothes",
             "standardized"
@@ -900,8 +955,8 @@
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "đồng phục; đồng nhất",
-          "definition_en": "special clothing worn by members of a group",
+          "meaning_vi": "đồng nhất, không thay đổi giữa các phần",
+          "definition_en": "consistent and identical in form, quality, or level throughout",
           "synonyms": [
             "work clothes",
             "standardized"
@@ -929,13 +984,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / adj): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Tiền tố un- đảo ngược nghĩa của từ gốc sang hướng phủ định."
     },
     {
       "id": "uninsured-adj",
       "word": "uninsured",
       "phonetic": {
-        "us": "/ˌʌn.ɪnˈʃʊrd/"
+        "us": "/ˌʌn.ɪnˈʃʊrd/",
+        "uk": "/ˌʌn.ɪnˈʃʊəd/"
       },
       "senses": [
         {
@@ -970,7 +1027,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố un- đảo ngược nghĩa của từ gốc sang hướng phủ định. Cụm hay ra thi: \"uninsured motorist\"."
     },
     {
       "id": "unique-adj",
@@ -978,7 +1036,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/juːˈniːk/"
+        "us": "/juːˈniːk/",
+        "uk": "/juːˈniːk/"
       },
       "senses": [
         {
@@ -1015,13 +1074,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ distinctive, one-of-a-kind; trái nghĩa ≠ common. Cụm hay ra thi: \"unique feature\"."
     },
     {
       "id": "unit-cost-n",
       "word": "unit cost",
       "phonetic": {
-        "us": "/ˈjuː.nɪt kɔːst/"
+        "us": "/ˈjuː.nɪt kɔːst/",
+        "uk": "/ˈjuː.nɪt kɒst/"
       },
       "senses": [
         {
@@ -1056,13 +1117,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"lower the unit cost\" hoặc \"unit cost breakdown\"."
     },
     {
       "id": "unite-v",
       "word": "unite",
       "phonetic": {
-        "us": "/juːˈnaɪt/"
+        "us": "/juːˈnaɪt/",
+        "uk": "/juːˈnaɪt/"
       },
       "senses": [
         {
@@ -1093,7 +1156,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "unite behind a goal (đoàn kết hướng mục tiêu)",
+        "unite teams (gắn kết đội ngũ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “hợp nhất; đoàn kết” gắn với ngữ cảnh công việc.",
@@ -1106,7 +1172,8 @@
       "id": "universal-adj",
       "word": "universal",
       "phonetic": {
-        "us": "/ˌjuː.nəˈvɜːr.səl/"
+        "us": "/ˌjuː.nəˈvɜːr.səl/",
+        "uk": "/ˌjuː.nəˈvɜː.səl/"
       },
       "senses": [
         {
@@ -1131,7 +1198,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "universal standard (tiêu chuẩn phổ quát)",
+        "universal access (quyền tiếp cận cho mọi người)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “phổ quát; chung cho mọi nơi” gắn với ngữ cảnh công việc.",
@@ -1167,7 +1237,11 @@
       "tips": "Mẹo: Unprecedented demand/scale.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "unprecedented demand (nhu cầu chưa từng có)",
+        "unprecedented growth (tăng trưởng kỷ lục)"
+      ]
     },
     {
       "id": "unveil-v",
@@ -1196,13 +1270,18 @@
       "tips": "Mẹo: Unveil + product/plan.",
       "contentSource": "toeic-lr-mega3",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "unveil a product (công bố sản phẩm mới)",
+        "unveil plans (hé lộ kế hoạch)"
+      ]
     },
     {
       "id": "upcoming-adj",
       "word": "upcoming",
       "phonetic": {
-        "us": "/ˈʌpˌkʌm.ɪŋ/"
+        "us": "/ˈʌpˌkʌm.ɪŋ/",
+        "uk": "/ˈʌpˌkʌm.ɪŋ/"
       },
       "senses": [
         {
@@ -1238,13 +1317,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"upcoming event\" hoặc \"upcoming trade show\". Thường gặp trong bối cảnh hội nghị, triển lãm và tổ chức sự kiện."
     },
     {
       "id": "update-nv",
       "word": "update",
       "phonetic": {
-        "us": "/ʌpˈdeɪt/"
+        "us": "/ʌpˈdeɪt/",
+        "uk": "/ʌpˈdeɪt/"
       },
       "senses": [
         {
@@ -1315,7 +1396,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Họ từ liên quan: updated (adj), up-to-date (adj)."
     },
     {
       "id": "upgrade-v",
@@ -1323,14 +1405,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ʌpˈɡreɪd/"
+        "us": "/ʌpˈɡreɪd/",
+        "uk": "/ʌpˈɡreɪd/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "nâng cấp",
-          "definition_en": "to improve equipment or a system",
+          "meaning_vi": "nâng cấp (thiết bị/phần mềm/hạng vé)",
+          "definition_en": "to improve a system, device, or service tier to a higher standard",
           "synonyms": [
             "improve",
             "enhance"
@@ -1342,8 +1425,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "nâng cấp",
-          "definition_en": "to improve equipment or a system",
+          "meaning_vi": "bản nâng cấp, sự nâng hạng",
+          "definition_en": "an improved version of equipment/software, or a move to a higher service class",
           "synonyms": [
             "improve",
             "enhance"
@@ -1379,7 +1462,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Nhớ theo cặp: đồng nghĩa ≈ improve, enhance; trái nghĩa ≠ downgrade."
     },
     {
       "id": "uphold-v",
@@ -1415,7 +1499,11 @@
       },
       "tips": "Mẹo: 'uphold standards / law / decision'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "uphold standards (duy trì tiêu chuẩn)",
+        "uphold a ruling (giữ nguyên phán quyết)"
+      ]
     },
     {
       "id": "upkeep-n",
@@ -1460,7 +1548,8 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ maintenance; trái nghĩa ≠ neglect. Cụm hay ra thi: \"building upkeep\"."
     },
     {
       "id": "urgency-n",
@@ -1468,7 +1557,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈɝ.dʒən.si/"
+        "us": "/ˈɝ.dʒən.si/",
+        "uk": "/ˈɜː.dʒən.si/"
       },
       "senses": [
         {
@@ -1507,13 +1597,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: urgent (adj). Cụm hay ra thi: \"sense of urgency\"."
     },
     {
       "id": "urgent-adj",
       "word": "urgent",
       "phonetic": {
-        "us": "/ˈɝː.dʒənt/"
+        "us": "/ˈɝː.dʒənt/",
+        "uk": "/ˈɜː.dʒənt/"
       },
       "senses": [
         {
@@ -1564,7 +1656,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: urgently (adv), urgency (n). Nhớ theo cặp: đồng nghĩa ≈ pressing, critical; trái nghĩa ≠ nonurgent."
     },
     {
       "id": "urgently-adv",
@@ -1572,7 +1665,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈɝ.dʒənt.li/"
+        "us": "/ˈɝ.dʒənt.li/",
+        "uk": "/ˈɜː.dʒənt.li/"
       },
       "senses": [
         {
@@ -1611,13 +1705,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: urgent (adj). Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề."
     },
     {
       "id": "utility-n",
       "word": "utility",
       "phonetic": {
-        "us": "/juːˈtɪl.ə.t̬i/"
+        "us": "/juːˈtɪl.ə.t̬i/",
+        "uk": "/juːˈtɪl.ə.ti/"
       },
       "senses": [
         {
@@ -1655,13 +1751,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng service / usefulness. Cụm hay ra thi: \"utility bill\"."
     },
     {
       "id": "utilization-n",
       "word": "utilization",
       "phonetic": {
-        "us": "/ˌju.tə.lə.ˈzeɪ.ʃən/"
+        "us": "/ˌju.tə.lə.ˈzeɪ.ʃən/",
+        "uk": "/ˌju.tə.lə.ˈzeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1703,13 +1801,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: utilize (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "utilize-v",
       "word": "utilize",
       "phonetic": {
-        "us": "/ˈju.tə.ˌlaɪz/"
+        "us": "/ˈju.tə.ˌlaɪz/",
+        "uk": "/ˈju.tə.ˌlaɪz/"
       },
       "senses": [
         {
@@ -1754,7 +1854,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: utilization (n). Cụm hay ra thi: \"utilize resources\"."
     }
   ],
   "total": 39

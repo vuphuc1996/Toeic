@@ -6,7 +6,8 @@
       "id": "janitor-n",
       "word": "janitor",
       "phonetic": {
-        "us": "/ˈdʒæ.nə.tɚ/"
+        "us": "/ˈdʒæ.nə.tɚ/",
+        "uk": "/ˈdʒæ.nə.tə/"
       },
       "senses": [
         {
@@ -47,13 +48,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: janitorial (adj). Cụm hay ra thi: \"building janitor\"."
     },
     {
       "id": "janitorial-adj",
       "word": "janitorial",
       "phonetic": {
-        "us": "/ˌdʒæ.nɪ.ˈtɔ.ri.əl/"
+        "us": "/ˌdʒæ.nɪ.ˈtɔ.ri.əl/",
+        "uk": "/ˌdʒæ.nɪ.ˈtɔ.ri.əl/"
       },
       "senses": [
         {
@@ -94,13 +97,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: janitor (n). Cụm hay ra thi: \"janitorial services\"."
     },
     {
       "id": "jargon-n",
       "word": "jargon",
       "phonetic": {
-        "us": "/ˈdʒɑːr.ɡən/"
+        "us": "/ˈdʒɑːr.ɡən/",
+        "uk": "/ˈdʒɑː.ɡən/"
       },
       "senses": [
         {
@@ -125,7 +130,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "industry jargon (thuật ngữ chuyên ngành)",
+        "avoid technical jargon (tránh lạm dụng biệt ngữ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “thuật ngữ chuyên ngành” gắn với ngữ cảnh công việc.",
@@ -138,7 +146,8 @@
       "id": "jeopardize-v",
       "word": "jeopardize",
       "phonetic": {
-        "us": "/ˈdʒep.ɚ.daɪz/"
+        "us": "/ˈdʒep.ɚ.daɪz/",
+        "uk": "/ˈdʒep.ə.daɪz/"
       },
       "senses": [
         {
@@ -180,7 +189,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"jeopardize a deal\"."
     },
     {
       "id": "jet-lag-n",
@@ -221,13 +231,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"recover from jet lag\" hoặc \"severe jet lag\"."
     },
     {
       "id": "job-description-n",
       "word": "job description",
       "phonetic": {
-        "us": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/"
+        "us": "/ˈdʒɑːb dɪˌskrɪp.ʃ ə n/",
+        "uk": "/ˈdʒɒb dɪˌskrɪp.ʃ ə n/"
       },
       "senses": [
         {
@@ -262,13 +274,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"write a job description\" hoặc \"job description template\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "job-fair-n",
       "word": "job fair",
       "phonetic": {
-        "us": "/dʒɑːb fer/"
+        "us": "/dʒɑːb fer/",
+        "uk": "/dʒɒb feə/"
       },
       "senses": [
         {
@@ -303,13 +317,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"annual job fair\" hoặc \"attend a job fair\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "job-rotation-n",
       "word": "job rotation",
       "phonetic": {
-        "us": "/dʒɑːb roʊˈteɪ.ʃən/"
+        "us": "/dʒɑːb roʊˈteɪ.ʃən/",
+        "uk": "/dʒɒb rəʊˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -344,13 +360,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"job rotation program\" hoặc \"implement job rotation\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "job-shadowing-n",
       "word": "job shadowing",
       "phonetic": {
-        "us": "/dʒɑːb ˈʃæd.oʊ.ɪŋ/"
+        "us": "/dʒɑːb ˈʃæd.oʊ.ɪŋ/",
+        "uk": "/dʒɒb ˈʃæd.əʊ.ɪŋ/"
       },
       "senses": [
         {
@@ -385,7 +403,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"job shadowing program\" hoặc \"arrange job shadowing\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "join-v",
@@ -437,13 +456,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ participate, connect; trái nghĩa ≠ leave, separate. Cụm hay ra thi: \"join a meeting\"."
     },
     {
       "id": "joint-adj",
       "word": "joint",
       "phonetic": {
-        "us": "/dʒɔɪnt/"
+        "us": "/dʒɔɪnt/",
+        "uk": "/dʒɔɪnt/"
       },
       "senses": [
         {
@@ -468,7 +489,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "joint venture (liên doanh)",
+        "joint effort (nỗ lực phối hợp)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chung; liên kết” gắn với ngữ cảnh công việc.",
@@ -481,7 +505,8 @@
       "id": "jointly-adv",
       "word": "jointly",
       "phonetic": {
-        "us": "/ˈdʒɔɪnt.li/"
+        "us": "/ˈdʒɔɪnt.li/",
+        "uk": "/ˈdʒɔɪnt.li/"
       },
       "senses": [
         {
@@ -517,13 +542,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"jointly develop\" hoặc \"jointly manage\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "journal-n",
       "word": "journal",
       "phonetic": {
-        "us": "/ˈdʒɝː.nəl/"
+        "us": "/ˈdʒɝː.nəl/",
+        "uk": "/ˈdʒɜː.nəl/"
       },
       "senses": [
         {
@@ -560,7 +587,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng magazine / diary. Cụm hay ra thi: \"academic journal\"."
     },
     {
       "id": "journey-n",
@@ -568,7 +596,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdʒɝː.ni/"
+        "us": "/ˈdʒɝː.ni/",
+        "uk": "/ˈdʒɜː.ni/"
       },
       "senses": [
         {
@@ -603,13 +632,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng trip / travel. Cụm hay ra thi: \"business journey\"."
     },
     {
       "id": "judge-v",
       "word": "judge",
       "phonetic": {
-        "us": "/dʒʌdʒ/"
+        "us": "/dʒʌdʒ/",
+        "uk": "/dʒʌdʒ/"
       },
       "senses": [
         {
@@ -640,7 +671,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "judge fairly (đánh giá công bằng)",
+        "judge by results (đánh giá qua kết quả)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đánh giá; xét xử” gắn với ngữ cảnh công việc.",
@@ -653,7 +687,8 @@
       "id": "judicial-adj",
       "word": "judicial",
       "phonetic": {
-        "us": "/dʒuːˈdɪʃ.əl/"
+        "us": "/dʒuːˈdɪʃ.əl/",
+        "uk": "/dʒuːˈdɪʃ.əl/"
       },
       "senses": [
         {
@@ -677,7 +712,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "judicial review (xem xét tư pháp)",
+        "judicial system (hệ thống tư pháp)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thuộc tư pháp; tòa án” gắn với ngữ cảnh công việc.",
@@ -690,7 +728,8 @@
       "id": "junction-n",
       "word": "junction",
       "phonetic": {
-        "us": "/ˈdʒʌŋk.ʃən/"
+        "us": "/ˈdʒʌŋk.ʃən/",
+        "uk": "/ˈdʒʌŋk.ʃən/"
       },
       "senses": [
         {
@@ -715,7 +754,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "major junction (nút giao thông lớn)",
+        "highway junction (ngã giao cao tốc)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “giao lộ; điểm nối” gắn với ngữ cảnh công việc.",
@@ -751,7 +793,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'at this juncture' = vào lúc này.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "at this juncture (ở thời điểm then chốt này)",
+        "critical juncture (bước ngoặt quan trọng)"
+      ]
     },
     {
       "id": "junior-adj",
@@ -759,14 +805,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdʒuː.njɚ/"
+        "us": "/ˈdʒuː.njɚ/",
+        "uk": "/ˈdʒuː.njə/"
       },
       "senses": [
         {
           "pos": "adj",
           "cefr_level": "A2",
-          "meaning_vi": "cấp dưới; ít thâm niên",
-          "definition_en": "having a lower rank or less experience",
+          "meaning_vi": "cấp dưới, ít thâm niên hơn",
+          "definition_en": "having a lower rank, shorter tenure, or less experience in an organization",
           "synonyms": [
             "entry-level",
             "lower-ranking"
@@ -778,8 +825,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "cấp dưới; ít thâm niên",
-          "definition_en": "having a lower rank or less experience",
+          "meaning_vi": "nhân viên cấp dưới; sinh viên năm ba (Mỹ)",
+          "definition_en": "a person with a lower position or less experience than senior colleagues",
           "synonyms": [
             "entry-level",
             "lower-ranking"
@@ -809,13 +856,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ entry-level, lower-ranking; trái nghĩa ≠ senior."
     },
     {
       "id": "jurisdiction-n",
       "word": "jurisdiction",
       "phonetic": {
-        "us": "/ˌdʒʊr.ɪsˈdɪk.ʃən/"
+        "us": "/ˌdʒʊr.ɪsˈdɪk.ʃən/",
+        "uk": "/ˌdʒʊr.ɪsˈdɪk.ʃən/"
       },
       "senses": [
         {
@@ -848,13 +897,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"legal jurisdiction\"."
     },
     {
       "id": "justify-v",
       "word": "justify",
       "phonetic": {
-        "us": "/ˈdʒʌ.stə.ˌfaɪ/"
+        "us": "/ˈdʒʌ.stə.ˌfaɪ/",
+        "uk": "/ˈdʒʌ.stə.ˌfaɪ/"
       },
       "senses": [
         {
@@ -893,13 +944,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"justify the expense\" hoặc \"justify a business decision\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "juvenile-adj",
       "word": "juvenile",
       "phonetic": {
-        "us": "/ˈdʒuː.və.nəl/"
+        "us": "/ˈdʒuː.və.nəl/",
+        "uk": "/ˈdʒuː.və.nəl/"
       },
       "senses": [
         {
@@ -924,7 +977,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "juvenile market (thị trường trẻ em/thiếu niên)",
+        "juvenile court (tòa án vị thành niên)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “non nớt; thuộc thanh thiếu niên” gắn với ngữ cảnh công việc.",

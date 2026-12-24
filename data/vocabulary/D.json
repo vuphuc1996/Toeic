@@ -8,7 +8,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdeɪ.t̬ə/"
+        "us": "/ˈdeɪ.t̬ə/",
+        "uk": "/ˈdeɪ.tə/"
       },
       "senses": [
         {
@@ -43,7 +44,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng information / figures. Cụm hay ra thi: \"data analysis\"."
     },
     {
       "id": "date-nv",
@@ -122,7 +124,8 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (n / n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng calendar date."
     },
     {
       "id": "daunting-a",
@@ -151,7 +154,11 @@
       "tips": "Mẹo: Daunting task/challenge.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "daunting task (nhiệm vụ đầy áp lực)",
+        "daunting prospect (viễn cảnh đáng ngại)"
+      ]
     },
     {
       "id": "day-n",
@@ -195,13 +202,15 @@
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ 24-hour period; trái nghĩa ≠ night. Cụm hay ra thi: \"business day\"."
     },
     {
       "id": "deadline-n",
       "word": "deadline",
       "phonetic": {
-        "us": "/ˈded.laɪn/"
+        "us": "/ˈded.laɪn/",
+        "uk": "/ˈded.laɪn/"
       },
       "senses": [
         {
@@ -239,13 +248,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng due date / time limit. Cụm hay ra thi: \"meet a deadline\"."
     },
     {
       "id": "deadlock-n",
       "word": "deadlock",
       "phonetic": {
-        "us": "/ˈded.lɑːk/"
+        "us": "/ˈded.lɑːk/",
+        "uk": "/ˈded.lɒk/"
       },
       "senses": [
         {
@@ -281,7 +292,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"break a deadlock\" hoặc \"reach a deadlock\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "dearth-n",
@@ -310,7 +322,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'a dearth of' = sự thiếu hụt (= shortage).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "dearth of talent (khan hiếm nhân tài)",
+        "dearth of evidence (thiếu bằng chứng)"
+      ]
     },
     {
       "id": "debacle-n",
@@ -339,7 +355,11 @@
       "tips": "Mẹo: PR/Financial debacle.",
       "contentSource": "toeic-lr-mega4",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "PR debacle (thất bại truyền thông)",
+        "financial debacle (sụp đổ tài chính)"
+      ]
     },
     {
       "id": "debase-v",
@@ -375,27 +395,32 @@
       },
       "tips": "Mẹo: De- (xuống) + base -> hạ thấp giá trị.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "debase quality (hạ thấp chất lượng)",
+        "debase the brand (làm giảm giá trị thương hiệu)"
+      ]
     },
     {
       "id": "debate-nv",
       "word": "debate",
       "phonetic": {
-        "us": "/dɪˈbeɪt/"
+        "us": "/dɪˈbeɪt/",
+        "uk": "/dɪˈbeɪt/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "cuộc tranh luận; tranh luận",
-          "definition_en": "a formal discussion of different opinions; to discuss opposing views",
+          "meaning_vi": "cuộc tranh luận chính thức",
+          "definition_en": "a formal discussion in which people express opposing viewpoints on an issue",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "cuộc tranh luận; tranh luận",
-          "definition_en": "a formal discussion of different opinions; to discuss opposing views",
+          "meaning_vi": "tranh luận, cân nhắc nhiều ý kiến",
+          "definition_en": "to discuss opposing arguments or consider an issue carefully before deciding",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -440,7 +465,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: debatable (adj), debater (n)."
     },
     {
       "id": "debilitate-v",
@@ -476,13 +502,18 @@
       },
       "tips": "Mẹo: Tính từ 'debilitating' = gây suy kiệt.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "debilitate operations (làm suy yếu vận hành)",
+        "debilitating outage (sự cố tê liệt)"
+      ]
     },
     {
       "id": "debit-n",
       "word": "debit",
       "phonetic": {
-        "us": "/ˈdeb.ɪt/"
+        "us": "/ˈdeb.ɪt/",
+        "uk": "/ˈdeb.ɪt/"
       },
       "senses": [
         {
@@ -517,7 +548,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"debit entry\" hoặc \"debit balance\"."
     },
     {
       "id": "debit-card-n",
@@ -525,7 +557,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdeb.ɪt kɑːrd/"
+        "us": "/ˈdeb.ɪt kɑːrd/",
+        "uk": "/ˈdeb.ɪt kɑːd/"
       },
       "senses": [
         {
@@ -549,17 +582,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "pay by debit card (thanh toán bằng thẻ ghi nợ)",
+        "link a debit card (liên kết thẻ ghi nợ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"pay by debit card (thanh toán bằng thẻ ghi nợ)\" hoặc \"link a debit card (liên kết thẻ ghi nợ)\"."
     },
     {
       "id": "debrief-v",
       "word": "debrief",
       "phonetic": {
-        "us": "/ˌdiːˈbriːf/"
+        "us": "/ˌdiːˈbriːf/",
+        "uk": "/ˌdiːˈbriːf/"
       },
       "senses": [
         {
@@ -601,13 +639,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"debrief the team\" hoặc \"debrief participants\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "debtor-n",
       "word": "debtor",
       "phonetic": {
-        "us": "/ˈdet̬.ɚ/"
+        "us": "/ˈdet̬.ɚ/",
+        "uk": "/ˈdet.ə/"
       },
       "senses": [
         {
@@ -643,13 +683,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"principal debtor\" hoặc \"debtor's account\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "decade-n",
       "word": "decade",
       "phonetic": {
-        "us": "/ˈdek.eɪd/"
+        "us": "/ˈdek.eɪd/",
+        "uk": "/ˈdek.eɪd/"
       },
       "senses": [
         {
@@ -674,7 +716,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "over the past decade (trong thập kỷ qua)",
+        "decades of experience (nhiều thập niên kinh nghiệm)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thập kỷ; mười năm” gắn với ví dụ công sở.",
@@ -710,7 +755,11 @@
       "tips": "Mẹo: Đối nghĩa accelerate.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "growth decelerates (tăng trưởng chậm lại)",
+        "decelerate smoothly (giảm tốc êm ái)"
+      ]
     },
     {
       "id": "deceptive-a",
@@ -739,7 +788,11 @@
       "tips": "Mẹo: Deceptive advertising.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deceptive advertising (quảng cáo gây hiểu lầm)",
+        "deceptive appearance (vẻ ngoài đánh lừa)"
+      ]
     },
     {
       "id": "decide-v",
@@ -789,7 +842,8 @@
         "decide to do something"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ choose, determine; trái nghĩa ≠ hesitate. Cụm hay ra thi: \"decide on\"."
     },
     {
       "id": "decimate-v",
@@ -825,7 +879,11 @@
       },
       "tips": "Mẹo: Nghĩa hiện đại: tàn phá phần lớn.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "decimate profits (tàn phá lợi nhuận)",
+        "decimated sector (ngành chịu thiệt hại nặng)"
+      ]
     },
     {
       "id": "decipher-v",
@@ -854,13 +912,18 @@
       "tips": "Mẹo: Decipher + code/handwriting.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "decipher handwriting (đọc giải mã chữ viết tay)",
+        "decipher a code (giải mã ký hiệu)"
+      ]
     },
     {
       "id": "decisive-adj",
       "word": "decisive",
       "phonetic": {
-        "us": "/dɪˈsaɪ.sɪv/"
+        "us": "/dɪˈsaɪ.sɪv/",
+        "uk": "/dɪˈsaɪ.sɪv/"
       },
       "senses": [
         {
@@ -896,13 +959,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"take decisive action\" hoặc \"a decisive factor\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "declaration-n",
       "word": "declaration",
       "phonetic": {
-        "us": "/ˌdek.ləˈreɪ.ʃən/"
+        "us": "/ˌdek.ləˈreɪ.ʃən/",
+        "uk": "/ˌdek.ləˈreɪ.ʃən/"
       },
       "senses": [
         {
@@ -927,7 +992,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "formal declaration (tuyên bố chính thức)",
+        "tax declaration (tờ khai thuế)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tờ khai; tuyên bố” gắn với ví dụ công sở.",
@@ -940,7 +1008,8 @@
       "id": "decline-vn",
       "word": "decline",
       "phonetic": {
-        "us": "/dɪ.ˈklaɪn/"
+        "us": "/dɪ.ˈklaɪn/",
+        "uk": "/dɪ.ˈklaɪn/"
       },
       "senses": [
         {
@@ -994,7 +1063,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"decline in sales\"."
     },
     {
       "id": "decommission-v",
@@ -1030,13 +1100,18 @@
       },
       "tips": "Mẹo: De- (hủy) + commission (vận hành) -> cho nghỉ hưu máy móc.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "decommission an old server (ngừng vận hành máy chủ cũ)",
+        "decommissioned plant (nhà máy đã đóng cửa)"
+      ]
     },
     {
       "id": "decontamination-n",
       "word": "decontamination",
       "phonetic": {
-        "us": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
+        "us": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/",
+        "uk": "/ˌdiː.kən.tæm.əˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -1071,7 +1146,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"decontamination procedure\"."
     },
     {
       "id": "decorum-n",
@@ -1100,7 +1176,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'professional decorum'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "maintain decorum (giữ phép lịch sự chuẩn mực)",
+        "boardroom decorum (tác phong phòng họp)"
+      ]
     },
     {
       "id": "decree-n",
@@ -1129,7 +1209,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Thuật ngữ văn bản pháp quy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "government decree (nghị định chính phủ)",
+        "issue a decree (ban hành sắc lệnh)"
+      ]
     },
     {
       "id": "dedicate-v",
@@ -1137,7 +1221,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˈde.də.ˌkeɪt/"
+        "us": "/ˈde.də.ˌkeɪt/",
+        "uk": "/ˈde.də.ˌkeɪt/"
       },
       "senses": [
         {
@@ -1176,13 +1261,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: to + N/V-ing (chú ý to là giới từ!). Cụm hay ra thi: \"dedicate time to\"."
     },
     {
       "id": "deduct-v",
       "word": "deduct",
       "phonetic": {
-        "us": "/dɪ.ˈdʌkt/"
+        "us": "/dɪ.ˈdʌkt/",
+        "uk": "/dɪ.ˈdʌkt/"
       },
       "senses": [
         {
@@ -1227,13 +1314,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deductible (n). Cụm hay ra thi: \"deduct taxes from salary\"."
     },
     {
       "id": "deductible-n",
       "word": "deductible",
       "phonetic": {
-        "us": "/dɪˈdʌktəbəl/"
+        "us": "/dɪˈdʌktəbəl/",
+        "uk": "/dɪˈdʌktəbəl/"
       },
       "senses": [
         {
@@ -1279,13 +1368,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deduct (v), deduction (n). Đuôi -ible tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "deduction-n",
       "word": "deduction",
       "phonetic": {
-        "us": "/dɪ.ˈdʌk.ʃən/"
+        "us": "/dɪ.ˈdʌk.ʃən/",
+        "uk": "/dɪ.ˈdʌk.ʃən/"
       },
       "senses": [
         {
@@ -1324,7 +1415,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deductible (n). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "deem-v",
@@ -1353,13 +1445,18 @@
       "tips": "Mẹo: Deem + O + Adj.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deem necessary (xem là cần thiết)",
+        "deemed eligible (được đánh giá đủ điều kiện)"
+      ]
     },
     {
       "id": "default-n",
       "word": "default",
       "phonetic": {
-        "us": "/dɪˈfɑːlt/"
+        "us": "/dɪˈfɑːlt/",
+        "uk": "/dɪˈfɔːlt/"
       },
       "senses": [
         {
@@ -1395,13 +1492,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"go into default\" hoặc \"default on a loan\"."
     },
     {
       "id": "defect-n",
       "word": "defect",
       "phonetic": {
-        "us": "/ˈdiː.fekt/"
+        "us": "/ˈdiː.fekt/",
+        "uk": "/ˈdiː.fekt/"
       },
       "senses": [
         {
@@ -1442,13 +1541,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: defective (adj). Cụm hay ra thi: \"manufacturing defect\"."
     },
     {
       "id": "defective-adj",
       "word": "defective",
       "phonetic": {
-        "us": "/dɪ.ˈfek.tɪv/"
+        "us": "/dɪ.ˈfek.tɪv/",
+        "uk": "/dɪ.ˈfek.tɪv/"
       },
       "senses": [
         {
@@ -1478,19 +1579,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "defective unit (sản phẩm lỗi)",
+        "defective wiring (hệ thống dây điện hỏng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: defective (bị lỗi kỹ thuật/hỏng hóc) ≠ deficient (thiếu hụt về lượng/chất). Họ từ liên quan: defect (n)."
     },
     {
       "id": "defer-v",
       "word": "defer",
       "phonetic": {
-        "us": "/dɪˈfɝː/"
+        "us": "/dɪˈfɝː/",
+        "uk": "/dɪˈfɜː/"
       },
       "senses": [
         {
@@ -1532,7 +1638,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"defer payment\" hoặc \"defer a decision\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "deference-n",
@@ -1561,13 +1668,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'in deference to' = để tôn trọng ai.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "in deference to (nhằm tôn trọng)",
+        "show deference (tỏ sự kính trọng)"
+      ]
     },
     {
       "id": "deferment-n",
       "word": "deferment",
       "phonetic": {
-        "us": "/dɪˈfɝmənt/"
+        "us": "/dɪˈfɝmənt/",
+        "uk": "/dɪˈfɜːmənt/"
       },
       "senses": [
         {
@@ -1602,13 +1714,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"payment deferment\"."
     },
     {
       "id": "deficiency-n",
       "word": "deficiency",
       "phonetic": {
-        "us": "/dɪˈfɪʃ.ən.si/"
+        "us": "/dɪˈfɪʃ.ən.si/",
+        "uk": "/dɪˈfɪʃ.ən.si/"
       },
       "senses": [
         {
@@ -1643,13 +1757,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"identify a deficiency\" hoặc \"safety deficiency\". Thường gặp trong bối cảnh kiểm định, tiêu chuẩn và bảo đảm chất lượng."
     },
     {
       "id": "deficient-adj",
       "word": "deficient",
       "phonetic": {
-        "us": "/dɪˈfɪʃ.ənt/"
+        "us": "/dɪˈfɪʃ.ənt/",
+        "uk": "/dɪˈfɪʃ.ənt/"
       },
       "senses": [
         {
@@ -1674,7 +1790,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deficient supply (nguồn cung thiếu hụt)",
+        "deficient in documentation (thiếu hồ sơ)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “thiếu hụt; không đạt chuẩn” gắn với ví dụ công sở.",
@@ -1687,7 +1806,8 @@
       "id": "deficit-n",
       "word": "deficit",
       "phonetic": {
-        "us": "/ˈde.fə.sət/"
+        "us": "/ˈde.fə.sət/",
+        "uk": "/ˈde.fə.sət/"
       },
       "senses": [
         {
@@ -1720,13 +1840,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"budget deficit\" hoặc \"trade deficit\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "definitive-adj",
       "word": "definitive",
       "phonetic": {
-        "us": "/dɪˈfɪn.ə.tɪv/"
+        "us": "/dɪˈfɪn.ə.tɪv/",
+        "uk": "/dɪˈfɪn.ə.tɪv/"
       },
       "senses": [
         {
@@ -1751,7 +1873,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "definitive answer (câu trả lời dứt khoát)",
+        "definitive guide (cẩm nang chuẩn mực)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “dứt khoát; cuối cùng” gắn với ví dụ công sở.",
@@ -1794,7 +1919,11 @@
       },
       "tips": "Mẹo: Cụm cố định: 'defray the cost/expenses'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "defray travel costs (trang trải chi phí đi lại)",
+        "defray expenses (thanh toán đỡ khoản chi)"
+      ]
     },
     {
       "id": "deft-a",
@@ -1823,7 +1952,11 @@
       "tips": "Mẹo: Deft + handling/touch.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deft handling (cách xử lý khéo léo)",
+        "deft negotiation (đàm phán tinh tế)"
+      ]
     },
     {
       "id": "defunct-adj",
@@ -1852,7 +1985,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Dùng cho website, công ty hoặc phần mềm đã ngừng chạy.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "defunct company (công ty ngừng hoạt động)",
+        "defunct policy (chính sách đã hết hiệu lực)"
+      ]
     },
     {
       "id": "degenerate-v",
@@ -1881,7 +2018,11 @@
       "tips": "Mẹo: Degenerate into.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "degenerate into chaos (trở nên hỗn loạn)",
+        "degenerate over time (xuống cấp dần)"
+      ]
     },
     {
       "id": "delay-v",
@@ -1889,14 +2030,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈleɪ/"
+        "us": "/dɪˈleɪ/",
+        "uk": "/dɪˈleɪ/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "sự chậm trễ; trì hoãn",
-          "definition_en": "a period of waiting or to make something late",
+          "meaning_vi": "trì hoãn, làm chậm trễ",
+          "definition_en": "to make something happen later than planned or put off an action",
           "synonyms": [
             "postponement",
             "hold-up"
@@ -1908,8 +2050,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "sự chậm trễ; trì hoãn",
-          "definition_en": "a period of waiting or to make something late",
+          "meaning_vi": "sự chậm trễ, khoảng thời gian chờ đợi",
+          "definition_en": "a period of time during which something is postponed or happens late",
           "synonyms": [
             "postponement",
             "hold-up"
@@ -1945,27 +2087,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ postponement, hold-up; trái nghĩa ≠ advance."
     },
     {
       "id": "delegate-v",
       "word": "delegate",
       "phonetic": {
-        "us": "/ˈdel.ə.ɡeɪt/"
+        "us": "/ˈdel.ə.ɡeɪt/",
+        "uk": "/ˈdel.ə.ɡeɪt/"
       },
       "senses": [
         {
           "pos": "v",
-          "meaning_vi": "ủy quyền; người được ủy quyền",
-          "definition_en": "to give a task or responsibility to another person, usually with the authority to complete it",
+          "meaning_vi": "ủy quyền, giao việc cho cấp dưới",
+          "definition_en": "to assign a task or authority to another person to carry out on your behalf",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "n",
-          "meaning_vi": "ủy quyền; người được ủy quyền",
-          "definition_en": "to give a task or responsibility to another person, usually with the authority to complete it",
+          "meaning_vi": "đại biểu, người được ủy quyền",
+          "definition_en": "a person chosen or authorized to represent an organization or attend a meeting",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1998,13 +2142,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"delegate a task to a colleague\"."
     },
     {
       "id": "delegation-n",
       "word": "delegation",
       "phonetic": {
-        "us": "/ˌde.lə.ˈɡeɪ.ʃən/"
+        "us": "/ˌde.lə.ˈɡeɪ.ʃən/",
+        "uk": "/ˌde.lə.ˈɡeɪ.ʃən/"
       },
       "senses": [
         {
@@ -2037,13 +2183,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"delegation of authority\"."
     },
     {
       "id": "deliberate-adj",
       "word": "deliberate",
       "phonetic": {
-        "us": "/dɪˈlɪb.ər.ət/"
+        "us": "/dɪˈlɪb.ər.ət/",
+        "uk": "/dɪˈlɪb.ər.ət/"
       },
       "senses": [
         {
@@ -2068,7 +2216,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deliberate choice (lựa chọn có chủ đích)",
+        "deliberate pace (nhịp độ chậm rãi có cân nhắc)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “có chủ ý; thận trọng” gắn với ví dụ công sở.",
@@ -2081,7 +2232,8 @@
       "id": "deliberately-adv",
       "word": "deliberately",
       "phonetic": {
-        "us": "/dɪˈlɪb.ɚ.ət.li/"
+        "us": "/dɪˈlɪb.ɚ.ət.li/",
+        "uk": "/dɪˈlɪb.ə.rət.li/"
       },
       "senses": [
         {
@@ -2114,7 +2266,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"deliberately omit\"."
     },
     {
       "id": "deliberation-n",
@@ -2143,13 +2296,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'after careful deliberation'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "after careful deliberation (sau khi cân nhắc kỹ)",
+        "jury deliberation (phiên nghị án)"
+      ]
     },
     {
       "id": "delicate-adj",
       "word": "delicate",
       "phonetic": {
-        "us": "/ˈdel.ɪ.kət/"
+        "us": "/ˈdel.ɪ.kət/",
+        "uk": "/ˈdel.ɪ.kət/"
       },
       "senses": [
         {
@@ -2174,7 +2332,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "delicate negotiation (đàm phán tế nhị)",
+        "delicate equipment (thiết bị tinh vi dễ hỏng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhạy cảm; dễ vỡ” gắn với ví dụ công sở.",
@@ -2217,7 +2378,11 @@
       },
       "tips": "Mẹo: Line (đường nét) -> vạch ranh giới rõ ràng.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "delineate duties (phân định rõ trách nhiệm)",
+        "delineate boundaries (vạch rõ ranh giới)"
+      ]
     },
     {
       "id": "deliver-v",
@@ -2225,7 +2390,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈlɪv.ɚ/"
+        "us": "/dɪˈlɪv.ɚ/",
+        "uk": "/dɪˈlɪv.ə/"
       },
       "senses": [
         {
@@ -2279,13 +2445,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deliverable (n), delivery (n). Nhớ theo cặp: đồng nghĩa ≈ bring, distribute; trái nghĩa ≠ collect."
     },
     {
       "id": "deliverable-n",
       "word": "deliverable",
       "phonetic": {
-        "us": "/dɪˈlɪv.ɚ.ə.bəl/"
+        "us": "/dɪˈlɪv.ɚ.ə.bəl/",
+        "uk": "/dɪˈlɪv.ə.rə.bəl/"
       },
       "senses": [
         {
@@ -2329,13 +2497,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deliver (v), delivery (n). Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng)."
     },
     {
       "id": "delivery-n",
       "word": "delivery",
       "phonetic": {
-        "us": "/dɪˈlɪv.ɚ.i/"
+        "us": "/dɪˈlɪv.ɚ.i/",
+        "uk": "/dɪˈlɪv.ə.ri/"
       },
       "senses": [
         {
@@ -2384,13 +2554,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: deliver (v), deliverable (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng shipment / dispatch."
     },
     {
       "id": "delivery-note-n",
       "word": "delivery note",
       "phonetic": {
-        "us": "/dɪˈlɪv.ər.i noʊt/"
+        "us": "/dɪˈlɪv.ər.i noʊt/",
+        "uk": "/dɪˈlɪv.ə.ri nəʊt/"
       },
       "senses": [
         {
@@ -2424,7 +2596,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"sign a delivery note\" hoặc \"delivery note number\"."
     },
     {
       "id": "deluge-n",
@@ -2453,7 +2626,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'a deluge of calls/orders/inquiries'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "deluge of orders (làn sóng đơn hàng dồn dập)",
+        "deluge of inquiries (hàng loạt câu hỏi)"
+      ]
     },
     {
       "id": "demarcate-v",
@@ -2489,7 +2666,11 @@
       },
       "tips": "Mẹo: Danh từ 'demarcation' = sự phân giới.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "demarcate zones (phân khu vực rõ ràng)",
+        "demarcate roles (tách bạch vai trò)"
+      ]
     },
     {
       "id": "demeanor-n",
@@ -2518,13 +2699,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'calm/professional demeanor'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "calm demeanor (phong thái điềm tĩnh)",
+        "professional demeanor (tác phong chuẩn mực)"
+      ]
     },
     {
       "id": "demographics-n",
       "word": "demographics",
       "phonetic": {
-        "us": "/ˌdem.əˈɡræf.ɪks/"
+        "us": "/ˌdem.əˈɡræf.ɪks/",
+        "uk": "/ˌdem.əˈɡræf.ɪks/"
       },
       "senses": [
         {
@@ -2559,13 +2745,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"customer demographics\" hoặc \"target demographics\". Thường gặp trong bối cảnh tiếp thị, thương hiệu và chiến dịch bán hàng."
     },
     {
       "id": "demolish-v",
       "word": "demolish",
       "phonetic": {
-        "us": "/dɪˈmɑː.lɪʃ/"
+        "us": "/dɪˈmɑː.lɪʃ/",
+        "uk": "/dɪˈmɒ.lɪʃ/"
       },
       "senses": [
         {
@@ -2596,7 +2784,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "demolish a structure (phá dỡ công trình)",
+        "demolish an argument (bác bỏ hoàn toàn lập luận)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “phá dỡ; bác bỏ hoàn toàn” gắn với ví dụ công sở.",
@@ -2609,7 +2800,8 @@
       "id": "demolition-n",
       "word": "demolition",
       "phonetic": {
-        "us": "/ˌdem.əˈlɪʃ.ən/"
+        "us": "/ˌdem.əˈlɪʃ.ən/",
+        "uk": "/ˌdem.əˈlɪʃ.ən/"
       },
       "senses": [
         {
@@ -2644,13 +2836,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng destruction."
     },
     {
       "id": "demonstrate-v",
       "word": "demonstrate",
       "phonetic": {
-        "us": "/ˈdem.ən.streɪt/"
+        "us": "/ˈdem.ən.streɪt/",
+        "uk": "/ˈdem.ən.streɪt/"
       },
       "senses": [
         {
@@ -2701,7 +2895,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: demonstration (n), demonstrative (adj). Cụm hay ra thi: \"demonstrate a capability\"."
     },
     {
       "id": "demonstration-n",
@@ -2709,7 +2904,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/ˌde.mən.ˈstreɪ.ʃən/"
+        "us": "/ˌde.mən.ˈstreɪ.ʃən/",
+        "uk": "/ˌde.mən.ˈstreɪ.ʃən/"
       },
       "senses": [
         {
@@ -2748,7 +2944,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: demonstrate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "demur-v",
@@ -2784,13 +2981,18 @@
       },
       "tips": "Mẹo: 'demur at + N'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "demur at the price (ngần ngại trước mức giá)",
+        "without demur (không phản đối)"
+      ]
     },
     {
       "id": "demurrage-n",
       "word": "demurrage",
       "phonetic": {
-        "us": "/dɪˈmɝː.ɪdʒ/"
+        "us": "/dɪˈmɝː.ɪdʒ/",
+        "uk": "/dɪˈmɜː.ɪdʒ/"
       },
       "senses": [
         {
@@ -2825,13 +3027,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"demurrage fees\" hoặc \"demurrage charges\"."
     },
     {
       "id": "denote-v",
       "word": "denote",
       "phonetic": {
-        "us": "/dɪˈnoʊt/"
+        "us": "/dɪˈnoʊt/",
+        "uk": "/dɪˈnəʊt/"
       },
       "senses": [
         {
@@ -2881,13 +3085,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: denotation (n), denotative (adj). Cụm hay ra thi: \"denote a category\"."
     },
     {
       "id": "dense-adj",
       "word": "dense",
       "phonetic": {
-        "us": "/dens/"
+        "us": "/dens/",
+        "uk": "/dens/"
       },
       "senses": [
         {
@@ -2912,7 +3118,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "dense traffic (giao thông đông nghẹt)",
+        "dense population (mật độ dân số cao)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dày đặc; đông đúc” gắn với ví dụ công sở.",
@@ -2925,7 +3134,8 @@
       "id": "depart-v",
       "word": "depart",
       "phonetic": {
-        "us": "/dɪˈpɑːrt/"
+        "us": "/dɪˈpɑːrt/",
+        "uk": "/dɪˈpɑːt/"
       },
       "senses": [
         {
@@ -2977,7 +3187,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: departure (n). Nhớ theo cặp: đồng nghĩa ≈ leave, set off; trái nghĩa ≠ arrive."
     },
     {
       "id": "department-n",
@@ -3019,13 +3230,15 @@
         "department manager"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng division / unit."
     },
     {
       "id": "departure-n",
       "word": "departure",
       "phonetic": {
-        "us": "/dɪ.ˈpɑr.tʃɚ/"
+        "us": "/dɪ.ˈpɑr.tʃɚ/",
+        "uk": "/dɪ.ˈpɑː.tʃə/"
       },
       "senses": [
         {
@@ -3055,13 +3268,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "scheduled departure (giờ khởi hành dự kiến)",
+        "departure gate (cổng khởi hành)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: depart (v). Cụm hay ra thi: \"scheduled departure (giờ khởi hành dự kiến)\"."
     },
     {
       "id": "departure-lounge-n",
@@ -3102,13 +3319,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng boarding lounge. Cụm hay ra thi: \"international departure lounge\"."
     },
     {
       "id": "dependable-adj",
       "word": "dependable",
       "phonetic": {
-        "us": "/dɪˈpen.də.bəl/"
+        "us": "/dɪˈpen.də.bəl/",
+        "uk": "/dɪˈpen.də.bəl/"
       },
       "senses": [
         {
@@ -3144,13 +3363,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"a dependable supplier\"."
     },
     {
       "id": "depict-v",
       "word": "depict",
       "phonetic": {
-        "us": "/dɪˈpɪkt/"
+        "us": "/dɪˈpɪkt/",
+        "uk": "/dɪˈpɪkt/"
       },
       "senses": [
         {
@@ -3181,7 +3402,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "depict trends (miêu tả xu hướng)",
+        "graph depicts (biểu đồ minh họa)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “mô tả; khắc họa” gắn với ví dụ công sở.",
@@ -3194,7 +3418,8 @@
       "id": "deplete-v",
       "word": "deplete",
       "phonetic": {
-        "us": "/dɪˈpliːt/"
+        "us": "/dɪˈpliːt/",
+        "uk": "/dɪˈpliːt/"
       },
       "senses": [
         {
@@ -3225,7 +3450,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deplete reserves (làm cạn kiệt dự trữ)",
+        "depleted inventory (tồn kho cạn dần)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm cạn kiệt; rút cạn” gắn với ví dụ công sở.",
@@ -3261,13 +3489,18 @@
       "tips": "Mẹo: Deplore + action/delay.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deplore the incident (lên án sự cố)",
+        "deplore waste (phê phán sự lãng phí)"
+      ]
     },
     {
       "id": "deploy-v",
       "word": "deploy",
       "phonetic": {
-        "us": "/dɪˈplɔɪ/"
+        "us": "/dɪˈplɔɪ/",
+        "uk": "/dɪˈplɔɪ/"
       },
       "senses": [
         {
@@ -3298,7 +3531,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deploy software (triển khai phần mềm)",
+        "deploy technicians (điều động kỹ thuật viên)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “triển khai; bố trí” gắn với ví dụ công sở.",
@@ -3313,14 +3549,15 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈpɑː.zɪt/"
+        "us": "/dɪˈpɑː.zɪt/",
+        "uk": "/dɪˈpɒz.ɪt/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "B1",
-          "meaning_vi": "tiền đặt cọc; gửi tiền",
-          "definition_en": "money paid in advance or put into a bank",
+          "meaning_vi": "gửi tiền (vào ngân hàng); đặt cọc",
+          "definition_en": "to put money into a bank account or pay an initial sum to secure something",
           "synonyms": [
             "down payment",
             "installment"
@@ -3332,8 +3569,8 @@
         {
           "pos": "n",
           "cefr_level": "B1",
-          "meaning_vi": "tiền đặt cọc; gửi tiền",
-          "definition_en": "money paid in advance or put into a bank",
+          "meaning_vi": "tiền đặt cọc; khoản tiền gửi",
+          "definition_en": "a sum paid in advance as security, or money placed in a bank account",
           "synonyms": [
             "down payment",
             "installment"
@@ -3369,13 +3606,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Nhớ theo cặp: đồng nghĩa ≈ down payment, installment; trái nghĩa ≠ withdrawal."
     },
     {
       "id": "depositor-n",
       "word": "depositor",
       "phonetic": {
-        "us": "/dɪˈpɑː.zə.t̬ɚ/"
+        "us": "/dɪˈpɑː.zə.t̬ɚ/",
+        "uk": "/dɪˈpɒ.zə.tə/"
       },
       "senses": [
         {
@@ -3410,13 +3649,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"bank depositor\" hoặc \"depositor protection\"."
     },
     {
       "id": "depository-n",
       "word": "depository",
       "phonetic": {
-        "us": "/dɪˈpɑː.zə.tɔːr.i/"
+        "us": "/dɪˈpɑː.zə.tɔːr.i/",
+        "uk": "/dɪˈpɒz.ɪ.tə.ri/"
       },
       "senses": [
         {
@@ -3451,13 +3692,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"securities depository\" hoặc \"central depository\"."
     },
     {
       "id": "depreciate-v",
       "word": "depreciate",
       "phonetic": {
-        "us": "/dɪˈpriː.ʃi.eɪt/"
+        "us": "/dɪˈpriː.ʃi.eɪt/",
+        "uk": "/dɪˈpriː.ʃi.eɪt/"
       },
       "senses": [
         {
@@ -3499,13 +3742,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: depreciate (giảm giá trị, khấu hao tài sản) ≠ deprecate (phản đối). Cụm hay ra thi: \"depreciate over time\"."
     },
     {
       "id": "depreciation-n",
       "word": "depreciation",
       "phonetic": {
-        "us": "/dɪ.ˌpri.ʃi.ˈeɪ.ʃən/"
+        "us": "/dɪ.ˌpri.ʃi.ˈeɪ.ʃən/",
+        "uk": "/dɪ.ˌpri.ʃi.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -3538,13 +3783,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"asset depreciation\"."
     },
     {
       "id": "deprive-v",
       "word": "deprive",
       "phonetic": {
-        "us": "/dɪˈpraɪv/"
+        "us": "/dɪˈpraɪv/",
+        "uk": "/dɪˈpraɪv/"
       },
       "senses": [
         {
@@ -3575,7 +3822,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deprive of access (tước quyền truy cập)",
+        "sleep-deprived (thiếu ngủ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “tước đoạt; làm mất đi” gắn với ví dụ công sở.",
@@ -3588,7 +3838,8 @@
       "id": "deputy-n",
       "word": "deputy",
       "phonetic": {
-        "us": "/ˈdep.jə.ti/"
+        "us": "/ˈdep.jə.ti/",
+        "uk": "/ˈdep.jə.ti/"
       },
       "senses": [
         {
@@ -3613,7 +3864,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deputy director (phó giám đốc)",
+        "deputy mayor (phó thị trưởng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “phó; người đại diện” gắn với ví dụ công sở.",
@@ -3649,7 +3903,11 @@
       "tips": "Mẹo: Derail + talks/project.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "derail a merger (làm đổ bể thương vụ sáp nhập)",
+        "derail progress (làm chệch tiến độ)"
+      ]
     },
     {
       "id": "deregulate-v",
@@ -3678,7 +3936,11 @@
       "tips": "Mẹo: Deregulate + market/industry.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deregulate the market (giảm kiểm soát thị trường)",
+        "deregulated industry (ngành nới lỏng quản lý)"
+      ]
     },
     {
       "id": "deride-v",
@@ -3707,13 +3969,18 @@
       "tips": "Mẹo: Deride = mock.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "deride a proposal (chế giễu đề xuất)",
+        "widely derided (bị chê cười rộng rãi)"
+      ]
     },
     {
       "id": "derive-v",
       "word": "derive",
       "phonetic": {
-        "us": "/dɚ.ˈaɪv/"
+        "us": "/dɚ.ˈaɪv/",
+        "uk": "/də.ˈaɪv/"
       },
       "senses": [
         {
@@ -3754,7 +4021,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"derive from\" hoặc \"derive information\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "design-v",
@@ -3762,14 +4030,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈzaɪn/"
+        "us": "/dɪˈzaɪn/",
+        "uk": "/dɪˈzaɪn/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "thiết kế; bản thiết kế",
-          "definition_en": "a plan or drawing showing how something will look",
+          "meaning_vi": "thiết kế, lập kế hoạch cấu trúc",
+          "definition_en": "to plan, draw, or create something for a specific purpose or appearance",
           "synonyms": [
             "plan",
             "layout"
@@ -3779,8 +4048,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "thiết kế; bản thiết kế",
-          "definition_en": "a plan or drawing showing how something will look",
+          "meaning_vi": "bản thiết kế, kiểu dáng",
+          "definition_en": "a plan, drawing, or visual arrangement showing how something will look or work",
           "synonyms": [
             "plan",
             "layout"
@@ -3814,13 +4083,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng plan / layout."
     },
     {
       "id": "designate-v",
       "word": "designate",
       "phonetic": {
-        "us": "/ˈdez.ɪɡ.neɪt/"
+        "us": "/ˈdez.ɪɡ.neɪt/",
+        "uk": "/ˈdez.ɪɡ.neɪt/"
       },
       "senses": [
         {
@@ -3865,13 +4136,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: designation (n). Cụm hay ra thi: \"designate an area\"."
     },
     {
       "id": "designation-n",
       "word": "designation",
       "phonetic": {
-        "us": "/ˌdez.ɪɡˈneɪ.ʃən/"
+        "us": "/ˌdez.ɪɡˈneɪ.ʃən/",
+        "uk": "/ˌdez.ɪɡˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -3910,13 +4183,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: designate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "desirable-adj",
       "word": "desirable",
       "phonetic": {
-        "us": "/dɪˈzaɪr.ə.bəl/"
+        "us": "/dɪˈzaɪr.ə.bəl/",
+        "uk": "/dɪˈzaɪr.ə.bəl/"
       },
       "senses": [
         {
@@ -3941,7 +4216,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "desirable location (vị trí đắc địa)",
+        "desirable outcome (kết quả mong muốn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “đáng mong muốn; hấp dẫn” gắn với ví dụ công sở.",
@@ -3977,7 +4255,11 @@
       "tips": "Mẹo: Desolate area.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "desolate warehouse (nhà kho hoang vắng)",
+        "desolate region (vùng hẻo lánh)"
+      ]
     },
     {
       "id": "despondent-a",
@@ -4006,7 +4288,11 @@
       "tips": "Mẹo: Despondent = discouraged.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "despondent mood (tâm trạng chán nản)",
+        "feel despondent (nản chí)"
+      ]
     },
     {
       "id": "destination-n",
@@ -4014,7 +4300,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌdes.təˈneɪ.ʃən/"
+        "us": "/ˌdes.təˈneɪ.ʃən/",
+        "uk": "/ˌdes.təˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -4051,7 +4338,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Nhớ theo cặp: đồng nghĩa ≈ location, endpoint; trái nghĩa ≠ origin."
     },
     {
       "id": "destitute-a",
@@ -4080,13 +4368,18 @@
       "tips": "Mẹo: Destitute of.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "destitute families (gia đình khốn khó)",
+        "destitute of funds (cạn sạch tiền)"
+      ]
     },
     {
       "id": "detect-v",
       "word": "detect",
       "phonetic": {
-        "us": "/dɪ.ˈtekt/"
+        "us": "/dɪ.ˈtekt/",
+        "uk": "/dɪ.ˈtekt/"
       },
       "senses": [
         {
@@ -4126,13 +4419,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"detect a problem\" hoặc \"detect changes\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "deter-v",
       "word": "deter",
       "phonetic": {
-        "us": "/dɪˈtɜːr/"
+        "us": "/dɪˈtɜːr/",
+        "uk": "/dɪˈtɜːr/"
       },
       "senses": [
         {
@@ -4163,7 +4458,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deter theft (răn đe trộm cắp)",
+        "deter applicants (làm nản lòng ứng viên)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “ngăn chặn; răn đe” gắn với ví dụ công sở.",
@@ -4176,7 +4474,8 @@
       "id": "deteriorate-v",
       "word": "deteriorate",
       "phonetic": {
-        "us": "/dɪˈtɪr.i.ə.reɪt/"
+        "us": "/dɪˈtɪr.i.ə.reɪt/",
+        "uk": "/dɪˈtɪr.i.ə.reɪt/"
       },
       "senses": [
         {
@@ -4218,13 +4517,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"deteriorate rapidly\" hoặc \"conditions deteriorate\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "determine-v",
       "word": "determine",
       "phonetic": {
-        "us": "/dɪˈtɜːr.mɪn/"
+        "us": "/dɪˈtɜːr.mɪn/",
+        "uk": "/dɪˈtɜː.mɪn/"
       },
       "senses": [
         {
@@ -4255,7 +4556,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "determine eligibility (xác định điều kiện)",
+        "determine the cause (tìm ra nguyên nhân)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “xác định; quyết định” gắn với ví dụ công sở.",
@@ -4304,7 +4608,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng diversion. Cụm hay ra thi: \"take a detour\"."
     },
     {
       "id": "detract-v",
@@ -4340,13 +4645,18 @@
       },
       "tips": "Mẹo: Luôn đi với FROM: 'detract from'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "detract from quality (làm giảm chất lượng)",
+        "detract from appeal (giảm sức hút)"
+      ]
     },
     {
       "id": "detrimental-adj",
       "word": "detrimental",
       "phonetic": {
-        "us": "/ˌdet.rɪˈmen.təl/"
+        "us": "/ˌdet.rɪˈmen.təl/",
+        "uk": "/ˌdet.rɪˈmen.təl/"
       },
       "senses": [
         {
@@ -4371,7 +4681,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "detrimental effect (tác động có hại)",
+        "detrimental to morale (gây hại tinh thần làm việc)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “có hại; gây bất lợi” gắn với ví dụ công sở.",
@@ -4384,7 +4697,8 @@
       "id": "devaluation-n",
       "word": "devaluation",
       "phonetic": {
-        "us": "/ˌdiː.væl.juˈeɪ.ʃən/"
+        "us": "/ˌdiː.væl.juˈeɪ.ʃən/",
+        "uk": "/ˌdiː.væl.juˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -4419,7 +4733,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"currency devaluation\"."
     },
     {
       "id": "develop-v",
@@ -4427,7 +4742,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪˈvel.əp/"
+        "us": "/dɪˈvel.əp/",
+        "uk": "/dɪˈvel.əp/"
       },
       "senses": [
         {
@@ -4470,13 +4786,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ grow, establish; trái nghĩa ≠ decline. Cụm hay ra thi: \"develop a strategy\"."
     },
     {
       "id": "deviate-v",
       "word": "deviate",
       "phonetic": {
-        "us": "/ˈdiː.vi.eɪt/"
+        "us": "/ˈdiː.vi.eɪt/",
+        "uk": "/ˈdiː.vi.eɪt/"
       },
       "senses": [
         {
@@ -4507,7 +4825,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "deviate from the plan (lệch khỏi kế hoạch)",
+        "deviate from protocol (làm khác quy trình)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chệch hướng; sai lệch” gắn với ví dụ công sở.",
@@ -4520,7 +4841,8 @@
       "id": "devise-v",
       "word": "devise",
       "phonetic": {
-        "us": "/dɪˈvaɪz/"
+        "us": "/dɪˈvaɪz/",
+        "uk": "/dɪˈvaɪz/"
       },
       "senses": [
         {
@@ -4551,7 +4873,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "devise a strategy (vạch ra chiến lược)",
+        "devise a backup (thiết kế phương án dự phòng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “vạch ra; sáng chế” gắn với ví dụ công sở.",
@@ -4587,7 +4912,11 @@
       "tips": "Mẹo: Devoid + OF.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "devoid of merit (không có giá trị)",
+        "devoid of errors (không hề có lỗi)"
+      ]
     },
     {
       "id": "devolve-v",
@@ -4616,13 +4945,18 @@
       "tips": "Mẹo: Devolve + TO/ON.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "devolve authority (phân quyền xuống cấp dưới)",
+        "devolve into chaos (trượt dần vào hỗn loạn)"
+      ]
     },
     {
       "id": "devote-v",
       "word": "devote",
       "phonetic": {
-        "us": "/dɪˈvoʊt/"
+        "us": "/dɪˈvoʊt/",
+        "uk": "/dɪˈvəʊt/"
       },
       "senses": [
         {
@@ -4653,7 +4987,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "devote resources to (dành nguồn lực cho)",
+        "devote time (cống hiến thời gian)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cống hiến; dành thời gian” gắn với ví dụ công sở.",
@@ -4689,13 +5026,18 @@
       "tips": "Mẹo: Dexterous = skillful.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dexterous assembly (lắp ráp khéo tay)",
+        "dexterous handling (xử lý linh hoạt)"
+      ]
     },
     {
       "id": "diagnosis-n",
       "word": "diagnosis",
       "phonetic": {
-        "us": "/ˌdaɪ.əɡˈnoʊ.sɪs/"
+        "us": "/ˌdaɪ.əɡˈnoʊ.sɪs/",
+        "uk": "/ˌdaɪ.əɡˈnəʊ.sɪs/"
       },
       "senses": [
         {
@@ -4730,7 +5072,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng assessment. Cụm hay ra thi: \"medical diagnosis\"."
     },
     {
       "id": "diatribe-n",
@@ -4759,7 +5102,11 @@
       "tips": "Mẹo: Bitter diatribe.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "launch a diatribe (công kích gay gắt)",
+        "angry diatribe (bài chỉ trích nảy lửa)"
+      ]
     },
     {
       "id": "didactic-a",
@@ -4788,7 +5135,11 @@
       "tips": "Mẹo: Didactic tone.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "didactic tone (giọng điệu giáo huấn)",
+        "didactic material (tài liệu mang tính dạy học)"
+      ]
     },
     {
       "id": "difference-n",
@@ -4832,7 +5183,8 @@
         "key difference"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -ence thường đi với tính từ gốc đuôi -ent. Nhớ theo cặp: đồng nghĩa ≈ distinction, variation; trái nghĩa ≠ similarity."
     },
     {
       "id": "diffident-a",
@@ -4861,7 +5213,11 @@
       "tips": "Mẹo: Diffident manner.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "diffident speaker (người phát biểu rụt rè)",
+        "diffident manner (thái độ e dè)"
+      ]
     },
     {
       "id": "diffuse-v",
@@ -4890,7 +5246,11 @@
       "tips": "Mẹo: Diffuse + light/tension.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "diffuse knowledge (phổ biến kiến thức)",
+        "diffuse tension (giải tỏa căng thẳng)"
+      ]
     },
     {
       "id": "dilapidated-a",
@@ -4919,13 +5279,18 @@
       "tips": "Mẹo: Dilapidated building.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dilapidated building (tòa nhà xuống cấp)",
+        "dilapidated roof (mái nhà hư hỏng nặng)"
+      ]
     },
     {
       "id": "diligent-adj",
       "word": "diligent",
       "phonetic": {
-        "us": "/ˈdɪl.ə.dʒənt/"
+        "us": "/ˈdɪl.ə.dʒənt/",
+        "uk": "/ˈdɪl.ə.dʒənt/"
       },
       "senses": [
         {
@@ -4961,13 +5326,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"diligent efforts\" hoặc \"diligent research\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "diligently-adv",
       "word": "diligently",
       "phonetic": {
-        "us": "/ˈdɪl.ə.dʒənt.li/"
+        "us": "/ˈdɪl.ə.dʒənt.li/",
+        "uk": "/ˈdɪl.ə.dʒənt.li/"
       },
       "senses": [
         {
@@ -5003,13 +5370,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"work diligently\"."
     },
     {
       "id": "diminish-v",
       "word": "diminish",
       "phonetic": {
-        "us": "/dɪˈmɪn.ɪʃ/"
+        "us": "/dɪˈmɪn.ɪʃ/",
+        "uk": "/dɪˈmɪn.ɪʃ/"
       },
       "senses": [
         {
@@ -5060,7 +5429,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: diminution (n), diminished (adj). Cụm hay ra thi: \"diminish the impact\"."
     },
     {
       "id": "dining-n",
@@ -5068,7 +5438,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdaɪ.nɪŋ/"
+        "us": "/ˈdaɪ.nɪŋ/",
+        "uk": "/ˈdaɪ.nɪŋ/"
       },
       "senses": [
         {
@@ -5092,11 +5463,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fine dining (ẩm thực cao cấp)",
+        "dining area (khu vực ăn uống)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fine dining (ẩm thực cao cấp)\" hoặc \"dining area (khu vực ăn uống)\"."
     },
     {
       "id": "dire-a",
@@ -5125,13 +5500,18 @@
       "tips": "Mẹo: Dire need/shortage.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dire consequences (hậu quả nghiêm trọng)",
+        "dire shortage (thiếu hụt trầm trọng)"
+      ]
     },
     {
       "id": "direct-debit-n",
       "word": "direct debit",
       "phonetic": {
-        "us": "/ˌdɪ.rekt ˈdeb.ɪt/"
+        "us": "/ˌdɪ.rekt ˈdeb.ɪt/",
+        "uk": "/ˌdɪ.rekt ˈdeb.ɪt/"
       },
       "senses": [
         {
@@ -5166,13 +5546,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"set up a direct debit\" hoặc \"cancel a direct debit\"."
     },
     {
       "id": "direct-deposit-n",
       "word": "direct deposit",
       "phonetic": {
-        "us": "/ˌdɪ.rekt dɪˈpɑː.zɪt/"
+        "us": "/ˌdɪ.rekt dɪˈpɑː.zɪt/",
+        "uk": "/ˌdaɪ.rekt dɪˈpɒz.ɪt/"
       },
       "senses": [
         {
@@ -5207,13 +5589,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"direct deposit authorization\" hoặc \"enroll in direct deposit\"."
     },
     {
       "id": "disburse-v",
       "word": "disburse",
       "phonetic": {
-        "us": "/dɪs.ˈbɝs/"
+        "us": "/dɪs.ˈbɝs/",
+        "uk": "/dɪs.ˈbɜːs/"
       },
       "senses": [
         {
@@ -5258,13 +5642,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: disbursement (n). Tiền tố dis- thường mang nghĩa phủ định, hủy bỏ hoặc tách rời."
     },
     {
       "id": "disbursement-n",
       "word": "disbursement",
       "phonetic": {
-        "us": "/dɪs.ˈbɝ.smənt/"
+        "us": "/dɪs.ˈbɝ.smənt/",
+        "uk": "/dɪs.ˈbɜː.smənt/"
       },
       "senses": [
         {
@@ -5303,7 +5689,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: disburse (v). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "discern-v",
@@ -5332,13 +5719,18 @@
       "tips": "Mẹo: Discern + pattern/difference.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "discern a trend (nhận ra xu hướng)",
+        "discern the difference (phân biệt sự khác nhau)"
+      ]
     },
     {
       "id": "disclose-v",
       "word": "disclose",
       "phonetic": {
-        "us": "/dɪs.ˈkloʊz/"
+        "us": "/dɪs.ˈkloʊz/",
+        "uk": "/dɪs.ˈkləʊz/"
       },
       "senses": [
         {
@@ -5377,7 +5769,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"disclose financial information\" hoặc \"disclose a conflict of interest\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "disconcerting-a",
@@ -5406,7 +5799,11 @@
       "tips": "Mẹo: Disconcerting trend.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "disconcerting trend (xu hướng đáng lo ngại)",
+        "disconcerting news (tin tức gây bất an)"
+      ]
     },
     {
       "id": "discontinue-v",
@@ -5434,13 +5831,18 @@
       ],
       "cefr_level": "B2",
       "tips": "Mẹo: Rất hay xuất hiện trong email xin lỗi khách hàng ở Part 7.",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "discontinue a line (ngừng sản xuất dòng hàng)",
+        "discontinued model (mẫu đã ngừng bán)"
+      ]
     },
     {
       "id": "discount-nv",
       "word": "discount",
       "phonetic": {
-        "us": "/ˈdɪs.kaʊnt/"
+        "us": "/ˈdɪs.kaʊnt/",
+        "uk": "/ˈdɪs.kaʊnt/"
       },
       "senses": [
         {
@@ -5502,13 +5904,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (n / v): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Nhớ theo cặp: đồng nghĩa ≈ reduction, markdown; trái nghĩa ≠ surcharge."
     },
     {
       "id": "discrepancy-n",
       "word": "discrepancy",
       "phonetic": {
-        "us": "/dɪ.ˈskre.pən.si/"
+        "us": "/dɪ.ˈskre.pən.si/",
+        "uk": "/dɪ.ˈskre.pən.si/"
       },
       "senses": [
         {
@@ -5532,19 +5936,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "invoice discrepancy (chênh lệch hóa đơn)",
+        "spot a discrepancy (phát hiện sai khác)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"invoice discrepancy (chênh lệch hóa đơn)\" hoặc \"spot a discrepancy (phát hiện sai khác)\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "discrete-adj",
       "word": "discrete",
       "phonetic": {
-        "us": "/dɪˈskriːt/"
+        "us": "/dɪˈskriːt/",
+        "uk": "/dɪˈskriːt/"
       },
       "senses": [
         {
@@ -5578,13 +5987,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: discrete (riêng biệt từng đơn vị) ≠ discreet (tinh tế, giữ kín). Cụm hay ra thi: \"discrete units\"."
     },
     {
       "id": "discretion-n",
       "word": "discretion",
       "phonetic": {
-        "us": "/dɪ.ˈskre.ʃən/"
+        "us": "/dɪ.ˈskre.ʃən/",
+        "uk": "/dɪ.ˈskre.ʃən/"
       },
       "senses": [
         {
@@ -5617,13 +6028,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"at one’s discretion\"."
     },
     {
       "id": "discretionary-adj",
       "word": "discretionary",
       "phonetic": {
-        "us": "/dɪ.ˈskre.ʃə.ˌne.ri/"
+        "us": "/dɪ.ˈskre.ʃə.ˌne.ri/",
+        "uk": "/dɪˈskreʃ.ə.nə.ri/"
       },
       "senses": [
         {
@@ -5656,13 +6069,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"discretionary spending\" hoặc \"discretionary bonus\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "discriminate-v",
       "word": "discriminate",
       "phonetic": {
-        "us": "/dɪˈskrɪm.ə.neɪt/"
+        "us": "/dɪˈskrɪm.ə.neɪt/",
+        "uk": "/dɪˈskrɪm.ə.neɪt/"
       },
       "senses": [
         {
@@ -5713,7 +6128,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: discrimination (n), discriminatory (adj). Cụm hay ra thi: \"discriminate between\"."
     },
     {
       "id": "discrimination-n",
@@ -5721,7 +6137,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "phonetic": {
-        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
+        "us": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/",
+        "uk": "/dɪ.ˌskrɪ.mə.ˈneɪ.ʃən/"
       },
       "senses": [
         {
@@ -5760,13 +6177,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: discriminate (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "disembark-v",
       "word": "disembark",
       "phonetic": {
-        "us": "/dɪ.sem.ˈbɑrk/"
+        "us": "/dɪ.sem.ˈbɑrk/",
+        "uk": "/dɪ.sem.ˈbɑːk/"
       },
       "senses": [
         {
@@ -5807,7 +6226,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố dis- thường mang nghĩa phủ định, hủy bỏ hoặc tách rời. Cụm hay ra thi: \"disembark safely\"."
     },
     {
       "id": "disgruntled-a",
@@ -5836,7 +6256,11 @@
       "tips": "Mẹo: Disgruntled customer.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "disgruntled customer (khách hàng bất mãn)",
+        "disgruntled staff (nhân viên không hài lòng)"
+      ]
     },
     {
       "id": "dish-n",
@@ -5844,7 +6268,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dɪʃ/"
+        "us": "/dɪʃ/",
+        "uk": "/dɪʃ/"
       },
       "senses": [
         {
@@ -5868,11 +6293,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "signature dish (món đặc trưng)",
+        "main dish (món chính)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"signature dish (món đặc trưng)\" hoặc \"main dish (món chính)\"."
     },
     {
       "id": "dismantle-v",
@@ -5901,13 +6330,18 @@
       "tips": "Mẹo: Dismantle + booth/equipment.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dismantle equipment (tháo dỡ thiết bị)",
+        "dismantle barriers (gỡ bỏ rào cản)"
+      ]
     },
     {
       "id": "dismissal-n",
       "word": "dismissal",
       "phonetic": {
-        "us": "/dɪˈsmɪs.əl/"
+        "us": "/dɪˈsmɪs.əl/",
+        "uk": "/dɪˈsmɪs.əl/"
       },
       "senses": [
         {
@@ -5942,7 +6376,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố dis- thường mang nghĩa phủ định, hủy bỏ hoặc tách rời. Cụm hay ra thi: \"unfair dismissal\"."
     },
     {
       "id": "disparate-a",
@@ -5971,7 +6406,11 @@
       "tips": "Mẹo: Disparate systems/sources.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "disparate systems (các hệ thống khác biệt hoàn toàn)",
+        "disparate views (quan điểm trái ngược)"
+      ]
     },
     {
       "id": "disparity-n",
@@ -6000,13 +6439,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'disparity in / between'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "wage disparity (chênh lệch tiền lương)",
+        "regional disparity (sự bất bình đẳng vùng miền)"
+      ]
     },
     {
       "id": "dispatch-n",
       "word": "dispatch",
       "phonetic": {
-        "us": "/dɪ.ˈspætʃ/"
+        "us": "/dɪ.ˈspætʃ/",
+        "uk": "/dɪ.ˈspætʃ/"
       },
       "senses": [
         {
@@ -6039,13 +6483,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"dispatch center\" hoặc \"dispatch date\"."
     },
     {
       "id": "dispatching-n",
       "word": "dispatching",
       "phonetic": {
-        "us": "/dɪ.ˈspæ.tʃɪŋ/"
+        "us": "/dɪ.ˈspæ.tʃɪŋ/",
+        "uk": "/dɪ.ˈspæ.tʃɪŋ/"
       },
       "senses": [
         {
@@ -6078,7 +6524,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"dispatching system\" hoặc \"dispatching department\"."
     },
     {
       "id": "dispense-v",
@@ -6107,7 +6554,11 @@
       "tips": "Mẹo: Dispense + WITH = lược bỏ.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dispense medication (cấp phát thuốc)",
+        "dispense with formalities (bỏ qua nghi thức)"
+      ]
     },
     {
       "id": "disperse-v",
@@ -6136,13 +6587,18 @@
       "tips": "Mẹo: Disperse + crowd/smoke.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "disperse the crowd (giải tán đám đông)",
+        "widely dispersed (phân tán rộng rãi)"
+      ]
     },
     {
       "id": "disposable-adj",
       "word": "disposable",
       "phonetic": {
-        "us": "/dɪˈspoʊ.zə.bəl/"
+        "us": "/dɪˈspoʊ.zə.bəl/",
+        "uk": "/dɪˈspəʊ.zə.bəl/"
       },
       "senses": [
         {
@@ -6178,27 +6634,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"disposable income\"."
     },
     {
       "id": "dispute-nv",
       "word": "dispute",
       "phonetic": {
-        "us": "/dɪ.ˈspjut/"
+        "us": "/dɪ.ˈspjut/",
+        "uk": "/dɪ.ˈspjut/"
       },
       "senses": [
         {
           "pos": "n",
-          "meaning_vi": "tranh chấp; tranh cãi; phản đối tính đúng đắn",
-          "definition_en": "a serious disagreement; to question or challenge something",
+          "meaning_vi": "cuộc tranh chấp, sự bất đồng nghiêm trọng",
+          "definition_en": "a formal disagreement or argument between two parties over a matter",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "v",
-          "meaning_vi": "tranh chấp; tranh cãi; phản đối tính đúng đắn",
-          "definition_en": "a serious disagreement; to question or challenge something",
+          "meaning_vi": "phản đối, nghi ngờ tính đúng đắn; tranh cãi",
+          "definition_en": "to question whether something is true, fair, or valid, or argue about it",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -6233,13 +6691,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"contract dispute\"."
     },
     {
       "id": "disqualification-n",
       "word": "disqualification",
       "phonetic": {
-        "us": "/dɪsˌkwɑləfəˈkeɪʃən/"
+        "us": "/dɪsˌkwɑləfəˈkeɪʃən/",
+        "uk": "/dɪsˌkwɒləfəˈkeɪʃən/"
       },
       "senses": [
         {
@@ -6274,13 +6734,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"risk disqualification\"."
     },
     {
       "id": "disruption-n",
       "word": "disruption",
       "phonetic": {
-        "us": "/dɪsˈrʌp.ʃən/"
+        "us": "/dɪsˈrʌp.ʃən/",
+        "uk": "/dɪsˈrʌp.ʃən/"
       },
       "senses": [
         {
@@ -6316,13 +6778,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng interruption / disturbance."
     },
     {
       "id": "dissatisfied-adj",
       "word": "dissatisfied",
       "phonetic": {
-        "us": "/dɪ.ˈsæ.təs.ˌfaɪd/"
+        "us": "/dɪ.ˈsæ.təs.ˌfaɪd/",
+        "uk": "/dɪ.ˈsæ.təs.ˌfaɪd/"
       },
       "senses": [
         {
@@ -6357,13 +6821,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố dis- thường mang nghĩa phủ định, hủy bỏ hoặc tách rời. Cụm hay ra thi: \"dissatisfied customer\"."
     },
     {
       "id": "disseminate-v",
       "word": "disseminate",
       "phonetic": {
-        "us": "/dɪˈsem.ə.neɪt/"
+        "us": "/dɪˈsem.ə.neɪt/",
+        "uk": "/dɪˈsem.ə.neɪt/"
       },
       "senses": [
         {
@@ -6405,7 +6871,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Tiền tố dis- thường mang nghĩa phủ định, hủy bỏ hoặc tách rời. Cụm hay ra thi: \"disseminate information\"."
     },
     {
       "id": "dissent-n",
@@ -6434,7 +6901,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trái nghĩa với 'consensus'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "voice dissent (bày tỏ bất đồng)",
+        "internal dissent (mâu thuẫn nội bộ)"
+      ]
     },
     {
       "id": "dissipate-v",
@@ -6463,7 +6934,11 @@
       "tips": "Mẹo: Dissipate = vanish.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dissipate fears (xua tan lo lắng)",
+        "profits dissipate (lợi nhuận hao hụt dần)"
+      ]
     },
     {
       "id": "dissuade-v",
@@ -6492,7 +6967,11 @@
       "tips": "Mẹo: Dissuade + O + FROM + V-ing.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dissuade from leaving (thuyết phục không rời đi)",
+        "dissuade investors (can ngăn nhà đầu tư)"
+      ]
     },
     {
       "id": "distill-v",
@@ -6521,13 +7000,18 @@
       "tips": "Mẹo: Distill + key points.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "distill key points (chắt lọc ý chính)",
+        "distilled water (nước cất)"
+      ]
     },
     {
       "id": "distort-v",
       "word": "distort",
       "phonetic": {
-        "us": "/dɪˈstɔːrt/"
+        "us": "/dɪˈstɔːrt/",
+        "uk": "/dɪˈstɔːt/"
       },
       "senses": [
         {
@@ -6578,13 +7062,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: distortion (n), distorted (adj). Cụm hay ra thi: \"distort the facts\"."
     },
     {
       "id": "distribute-v",
       "word": "distribute",
       "phonetic": {
-        "us": "/dɪ.ˈstrɪb.jut/"
+        "us": "/dɪ.ˈstrɪb.jut/",
+        "uk": "/dɪ.ˈstrɪb.jut/"
       },
       "senses": [
         {
@@ -6634,13 +7120,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: distributor (n), distribution (n). Cụm hay ra thi: \"distribute the documents\"."
     },
     {
       "id": "distribution-n",
       "word": "distribution",
       "phonetic": {
-        "us": "/ˌdɪstrəˈbjuʃən/"
+        "us": "/ˌdɪstrəˈbjuʃən/",
+        "uk": "/ˌdɪstrəˈbjuʃən/"
       },
       "senses": [
         {
@@ -6686,13 +7174,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: distribute (v), distributor (n). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "distribution-network-n",
       "word": "distribution network",
       "phonetic": {
-        "us": "/ˌdɪs.trɪˈbju.ʃən ˈnet.wɝk/"
+        "us": "/ˌdɪs.trɪˈbju.ʃən ˈnet.wɝk/",
+        "uk": "/ˌdɪs.trɪˈbju.ʃən ˈnet.wɜːk/"
       },
       "senses": [
         {
@@ -6728,13 +7218,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"regional distribution network\" hoặc \"distribution network capacity\"."
     },
     {
       "id": "distributor-n",
       "word": "distributor",
       "phonetic": {
-        "us": "/dɪ.ˈstrɪb.jə.tɚ/"
+        "us": "/dɪ.ˈstrɪb.jə.tɚ/",
+        "uk": "/dɪ.ˈstrɪb.jə.tə/"
       },
       "senses": [
         {
@@ -6778,7 +7270,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: distribute (v), distribution (n). Cụm hay ra thi: \"authorized distributor\"."
     },
     {
       "id": "diverge-v",
@@ -6807,13 +7300,18 @@
       "tips": "Mẹo: Diverge + FROM.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "opinions diverge (ý kiến chia rẽ)",
+        "diverge from targets (lệch khỏi mục tiêu)"
+      ]
     },
     {
       "id": "diverse-adj",
       "word": "diverse",
       "phonetic": {
-        "us": "/dɪˈvɝːs/"
+        "us": "/dɪˈvɝːs/",
+        "uk": "/dɪˈvɜːs/"
       },
       "senses": [
         {
@@ -6848,13 +7346,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"diverse range\" hoặc \"culturally diverse\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "diversify-v",
       "word": "diversify",
       "phonetic": {
-        "us": "/daɪˈvɝː.sə.faɪ/"
+        "us": "/daɪˈvɝː.sə.faɪ/",
+        "uk": "/daɪˈvɜː.sə.faɪ/"
       },
       "senses": [
         {
@@ -6896,7 +7396,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ify biến gốc từ thành động từ mang nghĩa 'làm cho trở nên…'. Cụm hay ra thi: \"diversify investments\"."
     },
     {
       "id": "divert-v",
@@ -6932,13 +7433,18 @@
       },
       "tips": "Mẹo: 'divert traffic / flights / calls'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "divert traffic (phân luồng giao thông)",
+        "divert funds (chuyển hướng nguồn vốn)"
+      ]
     },
     {
       "id": "dividend-n",
       "word": "dividend",
       "phonetic": {
-        "us": "/ˈdɪv.ɪ.dend/"
+        "us": "/ˈdɪv.ɪ.dend/",
+        "uk": "/ˈdɪv.ɪ.dend/"
       },
       "senses": [
         {
@@ -6973,7 +7479,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng distribution. Cụm hay ra thi: \"pay a dividend\"."
     },
     {
       "id": "divulge-v",
@@ -7009,7 +7516,11 @@
       },
       "tips": "Mẹo: 'divulge confidential information'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "divulge secrets (tiết lộ bí mật)",
+        "refuse to divulge (từ chối công bố)"
+      ]
     },
     {
       "id": "docile-a",
@@ -7038,7 +7549,11 @@
       "tips": "Mẹo: Docile = obedient.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "docile market response (phản ứng thị trường ôn hòa)",
+        "docile nature (bản tính dễ bảo)"
+      ]
     },
     {
       "id": "doctrine-n",
@@ -7067,7 +7582,11 @@
       "tips": "Mẹo: Company doctrine.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "legal doctrine (học thuyết pháp lý)",
+        "company doctrine (tôn chỉ hoạt động)"
+      ]
     },
     {
       "id": "document-v",
@@ -7075,7 +7594,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈdɑː.kjə.mənt/"
+        "us": "/ˈdɑː.kjə.mənt/",
+        "uk": "/ˈdɒk.jʊ.mənt/"
       },
       "senses": [
         {
@@ -7131,13 +7651,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "documentation-n",
       "word": "documentation",
       "phonetic": {
-        "us": "/ˌdɑː.kjə.menˈteɪ.ʃən/"
+        "us": "/ˌdɑː.kjə.menˈteɪ.ʃən/",
+        "uk": "/ˌdɒ.kjə.menˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -7170,7 +7692,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"supporting documentation\"."
     },
     {
       "id": "dogmatic-a",
@@ -7199,13 +7722,18 @@
       "tips": "Mẹo: Dogmatic = inflexible.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "dogmatic stance (lập trường cứng nhắc)",
+        "dogmatic approach (cách làm giáo điều)"
+      ]
     },
     {
       "id": "domain-n",
       "word": "domain",
       "phonetic": {
-        "us": "/doʊˈmeɪn/"
+        "us": "/doʊˈmeɪn/",
+        "uk": "/dəʊˈmeɪn/"
       },
       "senses": [
         {
@@ -7239,7 +7767,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"domain knowledge\" hoặc \"research domain\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "domestic-adj",
@@ -7267,7 +7796,11 @@
       ],
       "cefr_level": "B1",
       "tips": "Mẹo: Trái nghĩa trực tiếp là international (quốc tế).",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "domestic flight (chuyến bay nội địa)",
+        "domestic market (thị trường trong nước)"
+      ]
     },
     {
       "id": "dormant-adj",
@@ -7296,7 +7829,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'dormant account' = tài khoản không giao dịch.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "dormant account (tài khoản không hoạt động)",
+        "remain dormant (tạm ngủ yên)"
+      ]
     },
     {
       "id": "dosage-n",
@@ -7338,7 +7875,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng dose. Cụm hay ra thi: \"recommended dosage\"."
     },
     {
       "id": "downpour-n",
@@ -7383,13 +7921,15 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ cloudburst, deluge; trái nghĩa ≠ drizzle. Cụm hay ra thi: \"heavy downpour\"."
     },
     {
       "id": "downsize-v",
       "word": "downsize",
       "phonetic": {
-        "us": "/ˈdaʊn.saɪz/"
+        "us": "/ˈdaʊn.saɪz/",
+        "uk": "/ˈdaʊn.saɪz/"
       },
       "senses": [
         {
@@ -7431,13 +7971,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"downsize operations\"."
     },
     {
       "id": "downtime-n",
       "word": "downtime",
       "phonetic": {
-        "us": "/ˈdaʊn.ˌtaɪm/"
+        "us": "/ˈdaʊn.ˌtaɪm/",
+        "uk": "/ˈdaʊn.ˌtaɪm/"
       },
       "senses": [
         {
@@ -7470,7 +8012,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"system downtime\" hoặc \"minimize downtime\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "draft-nv",
@@ -7478,7 +8021,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/dræft/"
+        "us": "/dræft/",
+        "uk": "/drɑːft/"
       },
       "senses": [
         {
@@ -7532,13 +8076,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng preliminary version."
     },
     {
       "id": "drainage-n",
       "word": "drainage",
       "phonetic": {
-        "us": "/ˈdreɪ.nɪdʒ/"
+        "us": "/ˈdreɪ.nɪdʒ/",
+        "uk": "/ˈdreɪ.nɪdʒ/"
       },
       "senses": [
         {
@@ -7573,7 +8119,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"drainage system\" hoặc \"drainage maintenance\"."
     },
     {
       "id": "drastic-a",
@@ -7602,7 +8149,11 @@
       "tips": "Mẹo: Drastic measures/action.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "drastic measures (biện pháp quyết liệt)",
+        "drastic cut (cắt giảm mạnh tay)"
+      ]
     },
     {
       "id": "drizzle-n",
@@ -7645,7 +8196,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ light rain; trái nghĩa ≠ downpour. Cụm hay ra thi: \"light drizzle\"."
     },
     {
       "id": "drought-n",
@@ -7653,7 +8205,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/draʊt/"
+        "us": "/draʊt/",
+        "uk": "/draʊt/"
       },
       "senses": [
         {
@@ -7677,17 +8230,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "severe drought (hạn hán nghiêm trọng)",
+        "drought relief (cứu trợ hạn hán)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"severe drought (hạn hán nghiêm trọng)\" hoặc \"drought relief (cứu trợ hạn hán)\". Thường gặp trong bối cảnh thời tiết và cảnh báo ảnh hưởng lịch trình."
     },
     {
       "id": "drywall-n",
       "word": "drywall",
       "phonetic": {
-        "us": "/ˈdraɪ.wɑːl/"
+        "us": "/ˈdraɪ.wɑːl/",
+        "uk": "/ˈdraɪ.wɔːl/"
       },
       "senses": [
         {
@@ -7722,7 +8280,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"repair drywall\" hoặc \"drywall installation\"."
     },
     {
       "id": "dubious-adj",
@@ -7751,13 +8310,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'be dubious about' = nghi ngờ về.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "dubious claim (tuyên bố đáng ngờ)",
+        "dubious quality (chất lượng khó tin)"
+      ]
     },
     {
       "id": "ductwork-n",
       "word": "ductwork",
       "phonetic": {
-        "us": "/ˈdʌkt.wɜːrk/"
+        "us": "/ˈdʌkt.wɜːrk/",
+        "uk": "/ˈdʌkt.wɜːrk/"
       },
       "senses": [
         {
@@ -7792,7 +8356,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"inspect the ductwork\" hoặc \"damaged ductwork\"."
     },
     {
       "id": "due-adj",
@@ -7800,7 +8365,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/duː/"
+        "us": "/duː/",
+        "uk": "/djuː/"
       },
       "senses": [
         {
@@ -7837,13 +8403,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ payable, expected; trái nghĩa ≠ overdue. Cụm hay ra thi: \"due date\"."
     },
     {
       "id": "due-date-n",
       "word": "due date",
       "phonetic": {
-        "us": "/ˈduː ˌdeɪt/"
+        "us": "/ˈduː ˌdeɪt/",
+        "uk": "/ˈdjuː ˌdeɪt/"
       },
       "senses": [
         {
@@ -7879,13 +8447,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"payment due date\" hoặc \"miss the due date\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "duplicate-adj",
       "word": "duplicate",
       "phonetic": {
-        "us": "/ˈduː.plə.kət/"
+        "us": "/ˈduː.plə.kət/",
+        "uk": "/ˈdjuː.plɪ.kət/"
       },
       "senses": [
         {
@@ -7918,13 +8488,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"duplicate record\" hoặc \"duplicate invoice\". Thường gặp trong bối cảnh hành chính, thư tín và vận hành văn phòng."
     },
     {
       "id": "durable-adj",
       "word": "durable",
       "phonetic": {
-        "us": "/ˈdʊ.rə.bəl/"
+        "us": "/ˈdʊ.rə.bəl/",
+        "uk": "/ˈdʊ.rə.bəl/"
       },
       "senses": [
         {
@@ -7948,19 +8520,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "durable materials (vật liệu bền bỉ)",
+        "durable goods (hàng hóa lâu bền)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"durable materials (vật liệu bền bỉ)\" hoặc \"durable goods (hàng hóa lâu bền)\"."
     },
     {
       "id": "duration-n",
       "word": "duration",
       "phonetic": {
-        "us": "/duːˈreɪ.ʃən/"
+        "us": "/duːˈreɪ.ʃən/",
+        "uk": "/djʊəˈreɪ.ʃən/"
       },
       "senses": [
         {
@@ -7993,7 +8570,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"course duration\"."
     },
     {
       "id": "duress-n",
@@ -8022,7 +8600,11 @@
       "tips": "Mẹo: Under duress.",
       "contentSource": "toeic-lr-mega5",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "under duress (bị ép buộc)",
+        "sign under duress (ký dưới sức ép)"
+      ]
     },
     {
       "id": "duty-n",
@@ -8030,7 +8612,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈduː.t̬i/"
+        "us": "/ˈduː.t̬i/",
+        "uk": "/ˈdjuː.ti/"
       },
       "senses": [
         {
@@ -8067,7 +8650,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ responsibility, task; trái nghĩa ≠ privilege. Cụm hay ra thi: \"job duties\"."
     },
     {
       "id": "dwindle-v",
@@ -8103,7 +8687,11 @@
       },
       "tips": "Mẹo: Nội động từ chỉ sự sụt giảm từ từ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "dwindling supply (nguồn cung cạn dần)",
+        "demand dwindles (nhu cầu giảm sút)"
+      ]
     }
   ],
   "total": 201

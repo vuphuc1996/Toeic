@@ -6,7 +6,8 @@
       "id": "gadget-n",
       "word": "gadget",
       "phonetic": {
-        "us": "/ˈɡædʒ.ɪt/"
+        "us": "/ˈɡædʒ.ɪt/",
+        "uk": "/ˈɡædʒ.ɪt/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "handy gadget (thiết bị tiện ích)",
+        "electronic gadget (đồ công nghệ nhỏ)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thiết bị nhỏ; tiện ích” gắn với ngữ cảnh công việc.",
@@ -44,7 +48,8 @@
       "id": "gain-v",
       "word": "gain",
       "phonetic": {
-        "us": "/ɡeɪn/"
+        "us": "/ɡeɪn/",
+        "uk": "/ɡeɪn/"
       },
       "senses": [
         {
@@ -75,7 +80,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "gain market share (giành thêm thị phần)",
+        "gain experience (tích lũy kinh nghiệm)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “đạt được; thu được; tăng thêm” gắn với ngữ cảnh công việc.",
@@ -88,7 +96,8 @@
       "id": "gala-n",
       "word": "gala",
       "phonetic": {
-        "us": "/ˈɡeɪ.lə/"
+        "us": "/ˈɡeɪ.lə/",
+        "uk": "/ˈɡeɪ.lə/"
       },
       "senses": [
         {
@@ -113,7 +122,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "charity gala (đêm tiệc từ thiện)",
+        "annual gala dinner (tiệc tối thường niên)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tiệc lớn; lễ kỷ niệm” gắn với ngữ cảnh công việc.",
@@ -156,13 +168,18 @@
       },
       "tips": "Mẹo: Đuôi -ize là động từ.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "galvanize staff (thôi thúc đội ngũ hành động)",
+        "galvanize support (kêu gọi ủng hộ mạnh mẽ)"
+      ]
     },
     {
       "id": "gap-n",
       "word": "gap",
       "phonetic": {
-        "us": "/ɡæp/"
+        "us": "/ɡæp/",
+        "uk": "/ɡæp/"
       },
       "senses": [
         {
@@ -187,7 +204,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "skills gap (khoảng cách kỹ năng)",
+        "bridge the gap (thu hẹp khoảng cách)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “khoảng cách; khoảng trống” gắn với ngữ cảnh công việc.",
@@ -230,13 +250,18 @@
       },
       "tips": "Mẹo: Hay đi với 'support / praise / attention / reviews'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "garner praise (nhận được lời khen)",
+        "garner interest (thu hút sự quan tâm)"
+      ]
     },
     {
       "id": "gather-v",
       "word": "gather",
       "phonetic": {
-        "us": "/ˈɡæð.ɚ/"
+        "us": "/ˈɡæð.ɚ/",
+        "uk": "/ˈɡæð.ə/"
       },
       "senses": [
         {
@@ -283,13 +308,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ collect, assemble; trái nghĩa ≠ scatter, disperse. Cụm hay ra thi: \"gather information\"."
     },
     {
       "id": "gauge-v",
       "word": "gauge",
       "phonetic": {
-        "us": "/ɡeɪdʒ/"
+        "us": "/ɡeɪdʒ/",
+        "uk": "/ɡeɪdʒ/"
       },
       "senses": [
         {
@@ -320,7 +347,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "gauge demand (đo lường nhu cầu)",
+        "gauge satisfaction (đánh giá mức hài lòng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “đo lường; đánh giá” gắn với ngữ cảnh công việc.",
@@ -333,7 +363,8 @@
       "id": "gear-n",
       "word": "gear",
       "phonetic": {
-        "us": "/ɡɪr/"
+        "us": "/ɡɪr/",
+        "uk": "/ɡɪə/"
       },
       "senses": [
         {
@@ -358,7 +389,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "protective gear (đồ bảo hộ)",
+        "camping gear (dụng cụ dã ngoại)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “thiết bị; dụng cụ; bánh răng” gắn với ngữ cảnh công việc.",
@@ -371,7 +405,8 @@
       "id": "general-adj",
       "word": "general",
       "phonetic": {
-        "us": "/ˈdʒen.ər.əl/"
+        "us": "/ˈdʒen.ər.əl/",
+        "uk": "/ˈdʒen.ər.əl/"
       },
       "senses": [
         {
@@ -396,7 +431,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "general consensus (đồng thuận chung)",
+        "general manager (tổng giám đốc)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, A2): Ghi nhớ nghĩa “chung; tổng quát” gắn với ngữ cảnh công việc.",
@@ -409,7 +447,8 @@
       "id": "generate-v",
       "word": "generate",
       "phonetic": {
-        "us": "/ˈdʒe.nɚ.ˌeɪt/"
+        "us": "/ˈdʒe.nɚ.ˌeɪt/",
+        "uk": "/ˈdʒe.nə.ˌeɪt/"
       },
       "senses": [
         {
@@ -448,13 +487,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"generate revenue\" hoặc \"generate qualified leads\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "generator-n",
       "word": "generator",
       "phonetic": {
-        "us": "/ˈdʒe.nɚ.ˌeɪ.tɚ/"
+        "us": "/ˈdʒe.nɚ.ˌeɪ.tɚ/",
+        "uk": "/ˈdʒe.nə.ˌeɪ.tə/"
       },
       "senses": [
         {
@@ -489,13 +530,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"backup generator\" hoặc \"generator maintenance\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "generous-adj",
       "word": "generous",
       "phonetic": {
-        "us": "/ˈdʒen.ər.əs/"
+        "us": "/ˈdʒen.ər.əs/",
+        "uk": "/ˈdʒen.ər.əs/"
       },
       "senses": [
         {
@@ -520,7 +563,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "generous discount (mức giảm giá hậu hĩnh)",
+        "generous allowance (trợ cấp hào phóng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “hào phóng; rộng rãi” gắn với ngữ cảnh công việc.",
@@ -533,7 +579,8 @@
       "id": "genuine-adj",
       "word": "genuine",
       "phonetic": {
-        "us": "/ˈdʒen.ju.ɪn/"
+        "us": "/ˈdʒen.ju.ɪn/",
+        "uk": "/ˈdʒen.ju.ɪn/"
       },
       "senses": [
         {
@@ -558,7 +605,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "genuine leather (da thật)",
+        "genuine concern (mối quan tâm chân thành)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “chính hãng; chân thật” gắn với ngữ cảnh công việc.",
@@ -571,7 +621,8 @@
       "id": "gesture-n",
       "word": "gesture",
       "phonetic": {
-        "us": "/ˈdʒes.tʃər/"
+        "us": "/ˈdʒes.tʃər/",
+        "uk": "/ˈdʒes.tʃə/"
       },
       "senses": [
         {
@@ -596,7 +647,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "goodwill gesture (cử chỉ thiện chí)",
+        "make a gesture (thể hiện thái độ)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “cử chỉ; động thái thiện chí” gắn với ngữ cảnh công việc.",
@@ -609,7 +663,8 @@
       "id": "giant-adj",
       "word": "giant",
       "phonetic": {
-        "us": "/ˈdʒaɪ.ənt/"
+        "us": "/ˈdʒaɪ.ənt/",
+        "uk": "/ˈdʒaɪ.ənt/"
       },
       "senses": [
         {
@@ -634,7 +689,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "giant leap (bước tiến khổng lồ)",
+        "tech giant (tập đoàn công nghệ lớn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “khổng lồ; rất lớn” gắn với ngữ cảnh công việc.",
@@ -670,13 +728,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'get the gist of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "get the gist (nắm đại ý)",
+        "gist of the memo (ý chính của thông báo)"
+      ]
     },
     {
       "id": "glance-v",
       "word": "glance",
       "phonetic": {
-        "us": "/ɡlæns/"
+        "us": "/ɡlæns/",
+        "uk": "/ɡlæns/"
       },
       "senses": [
         {
@@ -707,7 +770,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "glance at the clock (liếc nhìn đồng hồ)",
+        "glance through notes (xem lướt ghi chú)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “liếc nhìn; xem qua nhanh” gắn với ngữ cảnh công việc.",
@@ -743,13 +809,18 @@
       "tips": "Mẹo: Glean + insights/data.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "glean insights (thu thập hiểu biết sâu sắc)",
+        "glean information (chắt lọc thông tin)"
+      ]
     },
     {
       "id": "global-adj",
       "word": "global",
       "phonetic": {
-        "us": "/ˈɡloʊ.bəl/"
+        "us": "/ˈɡloʊ.bəl/",
+        "uk": "/ˈɡləʊ.bəl/"
       },
       "senses": [
         {
@@ -774,7 +845,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "global supply chain (chuỗi cung ứng toàn cầu)",
+        "global footprint (sự hiện diện quốc tế)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “toàn cầu” gắn với ngữ cảnh công việc.",
@@ -817,7 +891,11 @@
       },
       "tips": "Mẹo: Cụm động từ: 'gloss over + vấn đề'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "gloss over errors (lấp liếm sai sót)",
+        "gloss over details (lướt qua chi tiết)"
+      ]
     },
     {
       "id": "goal-n",
@@ -859,7 +937,8 @@
         "set a goal"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng aim / target. Cụm hay ra thi: \"achieve a goal\"."
     },
     {
       "id": "goods-n",
@@ -867,7 +946,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɡʊdz/"
+        "us": "/ɡʊdz/",
+        "uk": "/ɡʊdz/"
       },
       "senses": [
         {
@@ -904,13 +984,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ products, merchandise; trái nghĩa ≠ services. Cụm hay ra thi: \"consumer goods\"."
     },
     {
       "id": "goodwill-n",
       "word": "goodwill",
       "phonetic": {
-        "us": "/ɡʊdˈwɪl/"
+        "us": "/ɡʊdˈwɪl/",
+        "uk": "/ɡʊdˈwɪl/"
       },
       "senses": [
         {
@@ -945,13 +1027,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"recognize goodwill\" hoặc \"goodwill impairment\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "govern-v",
       "word": "govern",
       "phonetic": {
-        "us": "/ˈɡʌv.ərn/"
+        "us": "/ˈɡʌv.ərn/",
+        "uk": "/ˈɡʌv.ən/"
       },
       "senses": [
         {
@@ -982,7 +1066,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "govern operations (điều hành hoạt động)",
+        "governing law (luật điều chỉnh)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “quản lý; chi phối; điều chỉnh” gắn với ngữ cảnh công việc.",
@@ -995,7 +1082,8 @@
       "id": "grade-n",
       "word": "grade",
       "phonetic": {
-        "us": "/ɡreɪd/"
+        "us": "/ɡreɪd/",
+        "uk": "/ɡreɪd/"
       },
       "senses": [
         {
@@ -1020,7 +1108,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "top grade (hạng cao nhất)",
+        "food-grade material (vật liệu chuẩn thực phẩm)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “cấp bậc; hạng chất lượng” gắn với ngữ cảnh công việc.",
@@ -1033,7 +1124,8 @@
       "id": "gradual-adj",
       "word": "gradual",
       "phonetic": {
-        "us": "/ˈɡrædʒ.u.əl/"
+        "us": "/ˈɡrædʒ.u.əl/",
+        "uk": "/ˈɡrædʒ.u.əl/"
       },
       "senses": [
         {
@@ -1058,7 +1150,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "gradual transition (chuyển đổi từng bước)",
+        "gradual recovery (phục hồi dần)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “dần dần; từng bước” gắn với ngữ cảnh công việc.",
@@ -1071,7 +1166,8 @@
       "id": "grant-v",
       "word": "grant",
       "phonetic": {
-        "us": "/ɡrænt/"
+        "us": "/ɡrænt/",
+        "uk": "/ɡrɑːnt/"
       },
       "senses": [
         {
@@ -1102,7 +1198,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "grant permission (cấp phép)",
+        "grant a refund (chấp thuận hoàn tiền)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “cấp; trao; đồng ý cho” gắn với ngữ cảnh công việc.",
@@ -1115,7 +1214,8 @@
       "id": "grasp-v",
       "word": "grasp",
       "phonetic": {
-        "us": "/ɡræsp/"
+        "us": "/ɡræsp/",
+        "uk": "/ɡrɑːsp/"
       },
       "senses": [
         {
@@ -1146,7 +1246,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "grasp the concept (nắm vững khái niệm)",
+        "grasp an opportunity (nắm bắt cơ hội)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “nắm bắt; hiểu rõ” gắn với ngữ cảnh công việc.",
@@ -1159,7 +1262,8 @@
       "id": "grateful-adj",
       "word": "grateful",
       "phonetic": {
-        "us": "/ˈɡreɪt.fəl/"
+        "us": "/ˈɡreɪt.fəl/",
+        "uk": "/ˈɡreɪt.fəl/"
       },
       "senses": [
         {
@@ -1184,7 +1288,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "grateful for your help (biết ơn sự hỗ trợ)",
+        "deeply grateful (vô cùng trân trọng)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “biết ơn; trân trọng” gắn với ngữ cảnh công việc.",
@@ -1220,13 +1327,18 @@
       "tips": "Mẹo: Gratuitous = unnecessary.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "gratuitous expense (chi phí không cần thiết)",
+        "gratuitous insult (lời xúc phạm vô cớ)"
+      ]
     },
     {
       "id": "gravity-n",
       "word": "gravity",
       "phonetic": {
-        "us": "/ˈɡræv.ə.ti/"
+        "us": "/ˈɡræv.ə.ti/",
+        "uk": "/ˈɡræv.ə.ti/"
       },
       "senses": [
         {
@@ -1251,7 +1363,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "gravity of the situation (tính nghiêm trọng của tình hình)",
+        "underestimate the gravity (đánh giá thấp mức nghiêm trọng)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, C1): Ghi nhớ nghĩa “tính nghiêm trọng; tầm quan trọng” gắn với ngữ cảnh công việc.",
@@ -1264,7 +1379,8 @@
       "id": "grid-n",
       "word": "grid",
       "phonetic": {
-        "us": "/ɡrɪd/"
+        "us": "/ɡrɪd/",
+        "uk": "/ɡrɪd/"
       },
       "senses": [
         {
@@ -1289,7 +1405,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "power grid (lưới điện)",
+        "off the grid (ngoài hệ thống lưới)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “mạng lưới; lưới điện; bảng lưới” gắn với ngữ cảnh công việc.",
@@ -1302,7 +1421,8 @@
       "id": "grievance-n",
       "word": "grievance",
       "phonetic": {
-        "us": "/ˈɡri.vəns/"
+        "us": "/ˈɡri.vəns/",
+        "uk": "/ˈɡri.vəns/"
       },
       "senses": [
         {
@@ -1335,13 +1455,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Cụm hay ra thi: \"file a grievance\"."
     },
     {
       "id": "grievance-procedure-n",
       "word": "grievance procedure",
       "phonetic": {
-        "us": "/ˈɡriː.vəns prəˈsiː.dʒər/"
+        "us": "/ˈɡriː.vəns prəˈsiː.dʒər/",
+        "uk": "/ˈɡriː.vəns prəˈsiː.dʒə/"
       },
       "senses": [
         {
@@ -1374,13 +1496,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"follow the grievance procedure\" hoặc \"formal grievance procedure\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "gross-adj",
       "word": "gross",
       "phonetic": {
-        "us": "/ɡroʊs/"
+        "us": "/ɡroʊs/",
+        "uk": "/ɡrəʊs/"
       },
       "senses": [
         {
@@ -1405,7 +1529,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "gross revenue (tổng doanh thu gộp)",
+        "gross weight (trọng lượng cả bì)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “tổng (chưa trừ khấu trừ)” gắn với ngữ cảnh công việc.",
@@ -1418,7 +1545,8 @@
       "id": "gross-margin-n",
       "word": "gross margin",
       "phonetic": {
-        "us": "/ɡroʊs ˈmɑːr.dʒɪn/"
+        "us": "/ɡroʊs ˈmɑːr.dʒɪn/",
+        "uk": "/ɡrəʊs ˈmɑː.dʒɪn/"
       },
       "senses": [
         {
@@ -1453,13 +1581,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"gross margin percentage\" hoặc \"improve gross margin\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "ground-n",
       "word": "ground",
       "phonetic": {
-        "us": "/ɡraʊnd/"
+        "us": "/ɡraʊnd/",
+        "uk": "/ɡraʊnd/"
       },
       "senses": [
         {
@@ -1484,7 +1614,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "common ground (tiếng nói chung)",
+        "lose ground (mất lợi thế)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified mega expansion",
       "tips": "Mẹo nhớ nhanh (n, B1): Ghi nhớ nghĩa “mặt đất; cơ sở; lý do” gắn với ngữ cảnh công việc.",
@@ -1497,7 +1630,8 @@
       "id": "groundskeeping-n",
       "word": "groundskeeping",
       "phonetic": {
-        "us": "/ˈɡraʊndzˌkiː.pɪŋ/"
+        "us": "/ˈɡraʊndzˌkiː.pɪŋ/",
+        "uk": "/ˈɡraʊndzˌkiː.pɪŋ/"
       },
       "senses": [
         {
@@ -1532,13 +1666,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"groundskeeping services\" hoặc \"groundskeeping team\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "guarantee-nv",
       "word": "guarantee",
       "phonetic": {
-        "us": "/ˌɡer.ənˈtiː/"
+        "us": "/ˌɡer.ənˈtiː/",
+        "uk": "/ˌɡer.ənˈtiː/"
       },
       "senses": [
         {
@@ -1597,13 +1733,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: guarantee (bảo lãnh/cam đoan kết quả) ≠ warranty (bảo hành sửa chữa sản phẩm). Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa."
     },
     {
       "id": "guarantor-n",
       "word": "guarantor",
       "phonetic": {
-        "us": "/ˌɡer.ə nˈtɔːr/"
+        "us": "/ˌɡer.ə nˈtɔːr/",
+        "uk": "/ˌɡer.ənˈtɔː/"
       },
       "senses": [
         {
@@ -1639,7 +1777,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"act as a guarantor\" hoặc \"guarantor for a loan\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "guest-n",
@@ -1672,15 +1811,20 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "registered guest (khách lưu trú đã đăng ký)",
+        "guest speaker (diễn giả khách mời)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Học theo cụm thay vì nhớ rời: \"registered guest (khách lưu trú đã đăng ký)\" hoặc \"guest speaker (diễn giả khách mời)\"."
     },
     {
       "id": "guidance-n",
       "word": "guidance",
       "phonetic": {
-        "us": "/ˈɡaɪ.dəns/"
+        "us": "/ˈɡaɪ.dəns/",
+        "uk": "/ˈɡaɪ.dəns/"
       },
       "senses": [
         {
@@ -1729,7 +1873,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: guide (v/n), guideline (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng direction / advice."
     },
     {
       "id": "guide-v",
@@ -1744,8 +1889,8 @@
         {
           "pos": "v",
           "cefr_level": "A1",
-          "meaning_vi": "hướng dẫn; hướng dẫn viên",
-          "definition_en": "information that helps someone or a person who leads",
+          "meaning_vi": "hướng dẫn, chỉ dẫn, dẫn dắt",
+          "definition_en": "to lead, advise, or direct someone through a place, process, or decision",
           "synonyms": [
             "manual",
             "direct"
@@ -1757,8 +1902,8 @@
         {
           "pos": "n",
           "cefr_level": "A1",
-          "meaning_vi": "hướng dẫn; hướng dẫn viên",
-          "definition_en": "information that helps someone or a person who leads",
+          "meaning_vi": "tài liệu hướng dẫn; hướng dẫn viên",
+          "definition_en": "a book or resource that explains how to do something, or a person who leads visitors",
           "synonyms": [
             "manual",
             "direct"
@@ -1798,13 +1943,15 @@
         "tour guide"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: guidance (n)."
     },
     {
       "id": "guideline-n",
       "word": "guideline",
       "phonetic": {
-        "us": "/ˈɡaɪd.ˌlaɪn/"
+        "us": "/ˈɡaɪd.ˌlaɪn/",
+        "uk": "/ˈɡaɪd.ˌlaɪn/"
       },
       "senses": [
         {
@@ -1834,19 +1981,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "brand guidelines (quy chuẩn thương hiệu)",
+        "follow guidelines (tuân theo hướng dẫn)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: guidance (n). Cụm hay ra thi: \"brand guidelines (quy chuẩn thương hiệu)\"."
     },
     {
       "id": "gutter-n",
       "word": "gutter",
       "phonetic": {
-        "us": "/ˈɡʌt̬.ɚ/"
+        "us": "/ˈɡʌt̬.ɚ/",
+        "uk": "/ˈɡʌt.ə/"
       },
       "senses": [
         {
@@ -1881,7 +2033,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"clean a gutter\" hoặc \"roof gutter\"."
     }
   ],
   "total": 46

@@ -6,7 +6,8 @@
       "id": "identical-adj",
       "word": "identical",
       "phonetic": {
-        "us": "/aɪˈden.tɪ.kəl/"
+        "us": "/aɪˈden.tɪ.kəl/",
+        "uk": "/aɪˈden.tɪ.kəl/"
       },
       "senses": [
         {
@@ -31,7 +32,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "identical copies (bản sao giống hệt)",
+        "identical specs (thông số trùng khớp)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “giống hệt nhau” gắn với ví dụ công sở.",
@@ -46,7 +50,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/aɪˈden.t̬ə.faɪ/"
+        "us": "/aɪˈden.t̬ə.faɪ/",
+        "uk": "/aɪˈden.tə.faɪ/"
       },
       "senses": [
         {
@@ -89,13 +94,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ify biến gốc từ thành động từ mang nghĩa 'làm cho trở nên…'. Nhớ theo cặp: đồng nghĩa ≈ recognize, determine; trái nghĩa ≠ misidentify."
     },
     {
       "id": "idle-adj",
       "word": "idle",
       "phonetic": {
-        "us": "/ˈaɪ.dəl/"
+        "us": "/ˈaɪ.dəl/",
+        "uk": "/ˈaɪ.dəl/"
       },
       "senses": [
         {
@@ -120,7 +127,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "idle equipment (thiết bị để không)",
+        "stand idle (đứng yên không hoạt động)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “nhàn rỗi; không hoạt động” gắn với ví dụ công sở.",
@@ -133,7 +143,8 @@
       "id": "ignore-v",
       "word": "ignore",
       "phonetic": {
-        "us": "/ɪɡˈnɔːr/"
+        "us": "/ɪɡˈnɔːr/",
+        "uk": "/ɪɡˈnɔː/"
       },
       "senses": [
         {
@@ -164,7 +175,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "ignore a warning (phớt lờ cảnh báo)",
+        "cannot ignore (không thể bỏ qua)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B1): Ghi nhớ nghĩa “phớt lờ; bỏ qua” gắn với ví dụ công sở.",
@@ -177,7 +191,8 @@
       "id": "illegal-adj",
       "word": "illegal",
       "phonetic": {
-        "us": "/ɪˈliː.ɡəl/"
+        "us": "/ɪˈliː.ɡəl/",
+        "uk": "/ɪˈliː.ɡəl/"
       },
       "senses": [
         {
@@ -201,7 +216,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "illegal copy (bản sao trái phép)",
+        "illegal dumping (đổ thải trái quy định)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “bất hợp pháp” gắn với ví dụ công sở.",
@@ -214,7 +232,8 @@
       "id": "illuminate-v",
       "word": "illuminate",
       "phonetic": {
-        "us": "/ɪˈluː.mɪ.neɪt/"
+        "us": "/ɪˈluː.mɪ.neɪt/",
+        "uk": "/ɪˈluː.mɪ.neɪt/"
       },
       "senses": [
         {
@@ -245,7 +264,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "illuminate the hallway (chiếu sáng hành lang)",
+        "illuminate an issue (làm sáng tỏ vấn đề)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “chiếu sáng; làm sáng tỏ” gắn với ví dụ công sở.",
@@ -258,7 +280,8 @@
       "id": "illustrate-v",
       "word": "illustrate",
       "phonetic": {
-        "us": "/ˈɪl.ə.streɪt/"
+        "us": "/ˈɪl.ə.streɪt/",
+        "uk": "/ˈɪl.ə.streɪt/"
       },
       "senses": [
         {
@@ -289,7 +312,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "illustrate a point (minh họa luận điểm)",
+        "chart illustrates (biểu đồ thể hiện)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “minh họa; giải thích rõ” gắn với ví dụ công sở.",
@@ -302,7 +328,8 @@
       "id": "imagine-v",
       "word": "imagine",
       "phonetic": {
-        "us": "/ɪˈmædʒ.ɪn/"
+        "us": "/ɪˈmædʒ.ɪn/",
+        "uk": "/ɪˈmædʒ.ɪn/"
       },
       "senses": [
         {
@@ -333,7 +360,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "hard to imagine (khó hình dung)",
+        "imagine the impact (tưởng tượng tác động)"
+      ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, A2): Ghi nhớ nghĩa “hình dung; tưởng tượng” gắn với ví dụ công sở.",
@@ -346,7 +376,8 @@
       "id": "imitate-v",
       "word": "imitate",
       "phonetic": {
-        "us": "/ˈɪm.ɪ.teɪt/"
+        "us": "/ˈɪm.ɪ.teɪt/",
+        "uk": "/ˈɪm.ɪ.teɪt/"
       },
       "senses": [
         {
@@ -377,7 +408,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "imitate a design (bắt chước thiết kế)",
+        "imitate tone (mô phỏng giọng điệu)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, B2): Ghi nhớ nghĩa “bắt chước; mô phỏng” gắn với ví dụ công sở.",
@@ -390,7 +424,8 @@
       "id": "immediate-adj",
       "word": "immediate",
       "phonetic": {
-        "us": "/ɪˈmiː.di.ət/"
+        "us": "/ɪˈmiː.di.ət/",
+        "uk": "/ɪˈmiː.di.ət/"
       },
       "senses": [
         {
@@ -415,7 +450,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "immediate action (hành động ngay lập tức)",
+        "immediate supervisor (quản lý trực tiếp)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B1): Ghi nhớ nghĩa “ngay lập tức; trực tiếp” gắn với ví dụ công sở.",
@@ -428,7 +466,8 @@
       "id": "immediately-adv",
       "word": "immediately",
       "phonetic": {
-        "us": "/ɪˈmiː.di.ət.li/"
+        "us": "/ɪˈmiː.di.ət.li/",
+        "uk": "/ɪˈmiː.di.ət.li/"
       },
       "senses": [
         {
@@ -464,13 +503,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"respond immediately\"."
     },
     {
       "id": "immense-adj",
       "word": "immense",
       "phonetic": {
-        "us": "/ɪˈmens/"
+        "us": "/ɪˈmens/",
+        "uk": "/ɪˈmens/"
       },
       "senses": [
         {
@@ -495,7 +536,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "immense value (giá trị to lớn)",
+        "immense pressure (áp lực cực lớn)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “to lớn; khổng lồ” gắn với ví dụ công sở.",
@@ -508,7 +552,8 @@
       "id": "immigration-n",
       "word": "immigration",
       "phonetic": {
-        "us": "/ˌɪ.məɡ.ˈreɪ.ʃən/"
+        "us": "/ˌɪ.məɡ.ˈreɪ.ʃən/",
+        "uk": "/ˌɪ.məɡ.ˈreɪ.ʃən/"
       },
       "senses": [
         {
@@ -544,13 +589,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"immigration control\"."
     },
     {
       "id": "imminent-adj",
       "word": "imminent",
       "phonetic": {
-        "us": "/ˈɪm.ɪ.nənt/"
+        "us": "/ˈɪm.ɪ.nənt/",
+        "uk": "/ˈɪm.ɪ.nənt/"
       },
       "senses": [
         {
@@ -575,7 +622,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "imminent launch (đợt ra mắt sắp tới)",
+        "imminent deadline (hạn chót cận kề)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “sắp xảy ra; cận kề” gắn với ví dụ công sở.",
@@ -588,7 +638,8 @@
       "id": "immune-adj",
       "word": "immune",
       "phonetic": {
-        "us": "/ɪˈmjuːn/"
+        "us": "/ɪˈmjuːn/",
+        "uk": "/ɪˈmjuːn/"
       },
       "senses": [
         {
@@ -613,7 +664,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "immune to fluctuations (miễn nhiễm biến động)",
+        "immune from liability (được miễn trách nhiệm)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, B2): Ghi nhớ nghĩa “miễn nhiễm; không bị ảnh hưởng” gắn với ví dụ công sở.",
@@ -670,7 +724,8 @@
       "id": "impact-n",
       "word": "impact",
       "phonetic": {
-        "us": "/ˈɪm.pækt/"
+        "us": "/ˈɪm.pækt/",
+        "uk": "/ˈɪm.pækt/"
       },
       "senses": [
         {
@@ -695,7 +750,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "lasting impact (tác động lâu dài)",
+        "assess the impact (đánh giá ảnh hưởng)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (n, B2): Ghi nhớ nghĩa “tác động; ảnh hưởng” gắn với ví dụ công sở.",
@@ -708,7 +766,8 @@
       "id": "impair-v",
       "word": "impair",
       "phonetic": {
-        "us": "/ɪmˈper/"
+        "us": "/ɪmˈper/",
+        "uk": "/ɪmˈpeə/"
       },
       "senses": [
         {
@@ -739,7 +798,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "impair visibility (giảm tầm nhìn)",
+        "impair performance (làm suy giảm hiệu suất)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (v, C1): Ghi nhớ nghĩa “làm suy yếu; làm hư hại” gắn với ví dụ công sở.",
@@ -752,7 +814,8 @@
       "id": "impairment-n",
       "word": "impairment",
       "phonetic": {
-        "us": "/ɪmˈper.mənt/"
+        "us": "/ɪmˈper.mənt/",
+        "uk": "/ɪmˈpeə.mənt/"
       },
       "senses": [
         {
@@ -787,13 +850,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"asset impairment\"."
     },
     {
       "id": "impartial-adj",
       "word": "impartial",
       "phonetic": {
-        "us": "/ɪmˈpɑːr.ʃəl/"
+        "us": "/ɪmˈpɑːr.ʃəl/",
+        "uk": "/ɪmˈpɑː.ʃəl/"
       },
       "senses": [
         {
@@ -818,7 +883,10 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "impartial panel (hội đồng công tâm)",
+        "impartial review (đánh giá khách quan)"
+      ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified v5 expansion",
       "tips": "Mẹo nhớ nhanh (adj, C1): Ghi nhớ nghĩa “công tâm; không thiên vị” gắn với ví dụ công sở.",
@@ -861,13 +929,18 @@
       },
       "tips": "Mẹo: Danh từ là 'impediment' (vật cản).",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "impede workflow (cản trở luồng công việc)",
+        "impede traffic (làm ách tắc giao thông)"
+      ]
     },
     {
       "id": "imperative-adj",
       "word": "imperative",
       "phonetic": {
-        "us": "/ɪmˈper.ə.t̬ɪv/"
+        "us": "/ɪmˈper.ə.t̬ɪv/",
+        "uk": "/ɪmˈper.ə.tɪv/"
       },
       "senses": [
         {
@@ -903,13 +976,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"it is imperative that\"."
     },
     {
       "id": "implement-v",
       "word": "implement",
       "phonetic": {
-        "us": "/ˈɪm.plə.mənt/"
+        "us": "/ˈɪm.plə.mənt/",
+        "uk": "/ˈɪm.plə.mənt/"
       },
       "senses": [
         {
@@ -954,7 +1029,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: implementation (n). Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả."
     },
     {
       "id": "implementation-n",
@@ -962,7 +1038,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌɪm.plə.menˈteɪ.ʃən/"
+        "us": "/ˌɪm.plə.menˈteɪ.ʃən/",
+        "uk": "/ˌɪm.plə.menˈteɪ.ʃən/"
       },
       "senses": [
         {
@@ -1005,7 +1082,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: implement (v). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "implicate-v",
@@ -1034,7 +1112,11 @@
       "tips": "Mẹo: Implicate + in.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "implicate a vendor (liên lụy nhà cung cấp)",
+        "implicated in fraud (dính líu gian lận)"
+      ]
     },
     {
       "id": "implicit-a",
@@ -1063,13 +1145,18 @@
       "tips": "Mẹo: Đối nghĩa explicit.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "implicit approval (sự đồng ý ngầm)",
+        "implicit trust (lòng tin mặc nhiên)"
+      ]
     },
     {
       "id": "import-license-n",
       "word": "import license",
       "phonetic": {
-        "us": "/ˈɪm.pɔːrt ˈlaɪ.səns/"
+        "us": "/ˈɪm.pɔːrt ˈlaɪ.səns/",
+        "uk": "/ˈɪm.pɔːt ˈlaɪ.səns/"
       },
       "senses": [
         {
@@ -1104,13 +1191,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"apply for an import license\" hoặc \"import license requirement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "import-quota-n",
       "word": "import quota",
       "phonetic": {
-        "us": "/ˈɪm.pɔːrt ˈkwoʊ.tə/"
+        "us": "/ˈɪm.pɔːrt ˈkwoʊ.tə/",
+        "uk": "/ˈɪm.pɔːt ˈkwəʊ.tə/"
       },
       "senses": [
         {
@@ -1145,13 +1234,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"import quota limit\" hoặc \"impose an import quota\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế."
     },
     {
       "id": "importer-n",
       "word": "importer",
       "phonetic": {
-        "us": "/ɪmˈpɔːr.t̬ɚ/"
+        "us": "/ɪmˈpɔːr.t̬ɚ/",
+        "uk": "/ɪmˈpɔː.tə/"
       },
       "senses": [
         {
@@ -1187,13 +1278,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"licensed importer\" hoặc \"major importer\"."
     },
     {
       "id": "impose-v",
       "word": "impose",
       "phonetic": {
-        "us": "/ɪmˈpoʊz/"
+        "us": "/ɪmˈpoʊz/",
+        "uk": "/ɪmˈpəʊz/"
       },
       "senses": [
         {
@@ -1235,7 +1328,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: on/upon (áp đặt lên). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng enforce / levy."
     },
     {
       "id": "impoverish-v",
@@ -1264,7 +1358,11 @@
       "tips": "Mẹo: Impoverish = weaken/deplete.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "impoverish communities (làm nghèo hóa cộng đồng)",
+        "impoverished region (vùng kinh tế khó khăn)"
+      ]
     },
     {
       "id": "impromptu-adj",
@@ -1293,7 +1391,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trái nghĩa với 'scheduled / rehearsed'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "impromptu meeting (cuộc họp đột xuất)",
+        "impromptu speech (bài phát biểu ứng biến)"
+      ]
     },
     {
       "id": "improve-v",
@@ -1343,27 +1445,29 @@
         "improve quality"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ enhance, upgrade; trái nghĩa ≠ worsen. Cụm hay ra thi: \"improve performance\"."
     },
     {
       "id": "in-house-adj",
       "word": "in-house",
       "phonetic": {
-        "us": "/ɪn.ˈhaʊs/"
+        "us": "/ɪn.ˈhaʊs/",
+        "uk": "/ˌɪnˈhaʊs/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "nội bộ; tại công ty",
-          "definition_en": "done within an organization rather than by an outside provider",
+          "meaning_vi": "nội bộ (do nhân sự trong công ty thực hiện)",
+          "definition_en": "carried out or produced by an organization’s own staff rather than outsourced",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "adv",
-          "meaning_vi": "nội bộ; tại công ty",
-          "definition_en": "done within an organization rather than by an outside provider",
+          "meaning_vi": "tại nội bộ công ty",
+          "definition_en": "within an organization using its own staff and facilities rather than an external vendor",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -1390,7 +1494,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / adv): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"in-house training\"."
     },
     {
       "id": "inadvertent-adj",
@@ -1419,7 +1524,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Trạng từ 'inadvertently' = vô tình.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "inadvertent error (sai sót vô tình)",
+        "inadvertent omission (bỏ sót ngoài ý muốn)"
+      ]
     },
     {
       "id": "inaugurate-v",
@@ -1448,7 +1557,11 @@
       "tips": "Mẹo: Inaugurate + facility/service.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inaugurate a branch (khánh thành chi nhánh)",
+        "inaugurate a service (khai trương dịch vụ)"
+      ]
     },
     {
       "id": "inauguration-n",
@@ -1490,13 +1603,15 @@
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch expansion",
       "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng opening ceremony."
     },
     {
       "id": "incentive-n",
       "word": "incentive",
       "phonetic": {
-        "us": "/ɪnˈsen.t̬ɪv/"
+        "us": "/ɪnˈsen.t̬ɪv/",
+        "uk": "/ɪnˈsen.tɪv/"
       },
       "senses": [
         {
@@ -1520,19 +1635,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "financial incentive (ưu đãi tài chính)",
+        "offer an incentive (đưa ra động lực khuyến khích)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"financial incentive (ưu đãi tài chính)\"."
     },
     {
       "id": "incentivize-v",
       "word": "incentivize",
       "phonetic": {
-        "us": "/ɪnˈsen.t̬ə.vaɪz/"
+        "us": "/ɪnˈsen.t̬ə.vaɪz/",
+        "uk": "/ɪnˈsen.tə.vaɪz/"
       },
       "senses": [
         {
@@ -1571,7 +1691,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ize là hậu tố động từ (bản BrE thường viết -ise). Cụm hay ra thi: \"incentivize employees\"."
     },
     {
       "id": "inception-n",
@@ -1600,7 +1721,11 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Cụm cố định: 'since its inception'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "since its inception (kể từ khi thành lập)",
+        "from inception (ngay từ đầu)"
+      ]
     },
     {
       "id": "incessant-a",
@@ -1629,7 +1754,11 @@
       "tips": "Mẹo: Incessant noise/rain.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "incessant calls (cuộc gọi dồn dập không ngớt)",
+        "incessant rain (mưa triền miên)"
+      ]
     },
     {
       "id": "incidental-a",
@@ -1658,7 +1787,11 @@
       "tips": "Mẹo: Incidental expenses.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "incidental expenses (chi phí phát sinh nhỏ)",
+        "incidental benefit (lợi ích phụ đi kèm)"
+      ]
     },
     {
       "id": "include-v",
@@ -1708,7 +1841,8 @@
         "include details"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ contain, comprise; trái nghĩa ≠ exclude. Cụm hay ra thi: \"include tax\"."
     },
     {
       "id": "income-n",
@@ -1716,7 +1850,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.kʌm/"
+        "us": "/ˈɪn.kʌm/",
+        "uk": "/ˈɪn.kʌm/"
       },
       "senses": [
         {
@@ -1753,13 +1888,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ earnings, revenue; trái nghĩa ≠ expense. Cụm hay ra thi: \"annual income\"."
     },
     {
       "id": "income-tax-n",
       "word": "income tax",
       "phonetic": {
-        "us": "/ˈɪn.kʌm ˌtæks/"
+        "us": "/ˈɪn.kʌm ˌtæks/",
+        "uk": "/ˈɪn.kʌm ˌtæks/"
       },
       "senses": [
         {
@@ -1795,13 +1932,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"income tax return\" hoặc \"income tax rate\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "inconvenience-n",
       "word": "inconvenience",
       "phonetic": {
-        "us": "/ˌɪn.kən.ˈvin.jəns/"
+        "us": "/ˌɪn.kən.ˈvin.jəns/",
+        "uk": "/ˌɪn.kən.ˈvin.jəns/"
       },
       "senses": [
         {
@@ -1837,13 +1976,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ence thường đi với tính từ gốc đuôi -ent. Cụm hay ra thi: \"cause inconvenience\"."
     },
     {
       "id": "incorporate-v",
       "word": "incorporate",
       "phonetic": {
-        "us": "/ˌɪn.ˈkɔr.pɚ.ˌeɪt/"
+        "us": "/ˌɪn.ˈkɔr.pɚ.ˌeɪt/",
+        "uk": "/ˌɪn.ˈkɔː.pə.ˌeɪt/"
       },
       "senses": [
         {
@@ -1882,13 +2023,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"incorporate feedback\" hoặc \"incorporate a company\". Thường gặp trong bối cảnh giao dịch kinh doanh và báo cáo điều hành."
     },
     {
       "id": "incorporation-n",
       "word": "incorporation",
       "phonetic": {
-        "us": "/ˌɪn.ˌkɔr.pɚ.ˈeɪ.ʃən/"
+        "us": "/ˌɪn.ˌkɔr.pɚ.ˈeɪ.ʃən/",
+        "uk": "/ˌɪn.ˌkɔː.pə.ˈeɪ.ʃən/"
       },
       "senses": [
         {
@@ -1921,7 +2064,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"certificate of incorporation\"."
     },
     {
       "id": "increase-v",
@@ -1929,14 +2073,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈkriːs/"
+        "us": "/ɪnˈkriːs/",
+        "uk": "/ɪnˈkriːs/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "sự gia tăng; tăng lên",
-          "definition_en": "a rise in number, amount, or level",
+          "meaning_vi": "tăng lên, gia tăng",
+          "definition_en": "to become larger or make something larger in amount, number, or degree",
           "synonyms": [
             "rise",
             "growth"
@@ -1948,8 +2093,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "sự gia tăng; tăng lên",
-          "definition_en": "a rise in number, amount, or level",
+          "meaning_vi": "sự gia tăng, mức tăng",
+          "definition_en": "a rise in the number, amount, rate, or level of something",
           "synonyms": [
             "rise",
             "growth"
@@ -1985,7 +2130,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Từ đa từ loại (v / n): khi làm danh từ thường nhấn âm đầu, khi làm động từ thường nhấn âm sau. Nhớ theo cặp: đồng nghĩa ≈ rise, growth; trái nghĩa ≠ decrease."
     },
     {
       "id": "incumbent-adj",
@@ -2014,13 +2160,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: 'incumbent upon someone to V' = ai đó có bổn phận phải làm.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "incumbent provider (nhà cung cấp hiện tại)",
+        "incumbent upon us (là bổn phận của chúng ta)"
+      ]
     },
     {
       "id": "incur-v",
       "word": "incur",
       "phonetic": {
-        "us": "/ˌɪn.ˈkɝ/"
+        "us": "/ˌɪn.ˈkɝ/",
+        "uk": "/ˌɪn.ˈkɜː/"
       },
       "senses": [
         {
@@ -2059,13 +2210,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"incur expenses\" hoặc \"incur a penalty\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "incurrence-n",
       "word": "incurrence",
       "phonetic": {
-        "us": "/ɪnˈkɜːr.əns/"
+        "us": "/ɪnˈkɜːr.əns/",
+        "uk": "/ɪnˈkɜːr.əns/"
       },
       "senses": [
         {
@@ -2098,13 +2251,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ence thường đi với tính từ gốc đuôi -ent. Cụm hay ra thi: \"incurrence of costs\"."
     },
     {
       "id": "indemnify-v",
       "word": "indemnify",
       "phonetic": {
-        "us": "/ˌɪn.ˈdem.nə.ˌfaɪ/"
+        "us": "/ˌɪn.ˈdem.nə.ˌfaɪ/",
+        "uk": "/ˌɪn.ˈdem.nə.ˌfaɪ/"
       },
       "senses": [
         {
@@ -2143,13 +2298,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ify biến gốc từ thành động từ mang nghĩa 'làm cho trở nên…'. Cụm hay ra thi: \"indemnify against loss\"."
     },
     {
       "id": "indemnity-n",
       "word": "indemnity",
       "phonetic": {
-        "us": "/ɪnˈdem.nə.t̬i/"
+        "us": "/ɪnˈdem.nə.t̬i/",
+        "uk": "/ɪnˈdem.nə.ti/"
       },
       "senses": [
         {
@@ -2182,7 +2339,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"indemnity clause\"."
     },
     {
       "id": "indicate-v",
@@ -2190,7 +2348,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.də.keɪt/"
+        "us": "/ˈɪn.də.keɪt/",
+        "uk": "/ˈɪn.də.keɪt/"
       },
       "senses": [
         {
@@ -2233,7 +2392,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ show, signal; trái nghĩa ≠ conceal. Cụm hay ra thi: \"indicate a trend\"."
     },
     {
       "id": "indicative-adj",
@@ -2262,13 +2422,18 @@
       "cefr_level": "C1",
       "tips": "Mẹo: Luôn đi với giới từ OF: 'be indicative of'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "indicative of growth (dấu hiệu cho thấy tăng trưởng)",
+        "indicative price (giá tham khảo)"
+      ]
     },
     {
       "id": "indispensable-adj",
       "word": "indispensable",
       "phonetic": {
-        "us": "/ˌɪn.dɪˈspen.sə.bəl/"
+        "us": "/ˌɪn.dɪˈspen.sə.bəl/",
+        "uk": "/ˌɪn.dɪˈspen.sə.bəl/"
       },
       "senses": [
         {
@@ -2304,7 +2469,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng essential / vital."
     },
     {
       "id": "induce-v",
@@ -2333,13 +2499,18 @@
       "tips": "Mẹo: Induce + O + to V.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "induce buyers (thúc đẩy người mua)",
+        "induce sleepiness (gây buồn ngủ)"
+      ]
     },
     {
       "id": "induct-v",
       "word": "induct",
       "phonetic": {
-        "us": "/ˌɪn.ˈdʌkt/"
+        "us": "/ˌɪn.ˈdʌkt/",
+        "uk": "/ˌɪn.ˈdʌkt/"
       },
       "senses": [
         {
@@ -2378,13 +2549,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"induct new employees\" hoặc \"induct into office\". Thường gặp trong bối cảnh tuyển dụng, đào tạo và quản trị nhân sự."
     },
     {
       "id": "induction-n",
       "word": "induction",
       "phonetic": {
-        "us": "/ˌɪn.ˈdʌk.ʃən/"
+        "us": "/ˌɪn.ˈdʌk.ʃən/",
+        "uk": "/ˌɪn.ˈdʌk.ʃən/"
       },
       "senses": [
         {
@@ -2417,7 +2590,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"staff induction\"."
     },
     {
       "id": "industry-n",
@@ -2425,7 +2599,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.də.stri/"
+        "us": "/ˈɪn.də.stri/",
+        "uk": "/ˈɪn.də.stri/"
       },
       "senses": [
         {
@@ -2460,13 +2635,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng sector / field. Cụm hay ra thi: \"tourism industry\"."
     },
     {
       "id": "inevitable-adj",
       "word": "inevitable",
       "phonetic": {
-        "us": "/ˌɪ.ˈne.və.tə.bəl/"
+        "us": "/ˌɪ.ˈne.və.tə.bəl/",
+        "uk": "/ˌɪ.ˈne.və.tə.bəl/"
       },
       "senses": [
         {
@@ -2501,13 +2678,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"inevitable change\"."
     },
     {
       "id": "inflation-n",
       "word": "inflation",
       "phonetic": {
-        "us": "/ɪnˈfleɪ.ʃən/"
+        "us": "/ɪnˈfleɪ.ʃən/",
+        "uk": "/ɪnˈfleɪ.ʃən/"
       },
       "senses": [
         {
@@ -2542,7 +2721,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng price increase."
     },
     {
       "id": "inflexible-a",
@@ -2571,7 +2751,11 @@
       "tips": "Mẹo: Inflexible policy/terms.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inflexible schedule (lịch cứng nhắc)",
+        "inflexible stance (lập trường không nhượng bộ)"
+      ]
     },
     {
       "id": "information-n",
@@ -2613,7 +2797,8 @@
         "information desk"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Lưu ý TOEIC: information không đếm được — luôn đi với động từ số ít. Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "infrastructure-n",
@@ -2621,7 +2806,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.frəˌstrʌk.tʃɚ/"
+        "us": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+        "uk": "/ˈɪn.frəˌstrʌk.tʃə/"
       },
       "senses": [
         {
@@ -2656,7 +2842,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng framework / foundation. Cụm hay ra thi: \"digital infrastructure\"."
     },
     {
       "id": "infringe-v",
@@ -2685,13 +2872,18 @@
       "tips": "Mẹo: Infringe + ON/UPON.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "infringe a patent (xâm phạm bằng sáng chế)",
+        "infringe copyright (vi phạm bản quyền)"
+      ]
     },
     {
       "id": "infringement-n",
       "word": "infringement",
       "phonetic": {
-        "us": "/ɪnˈfrɪndʒ.mənt/"
+        "us": "/ɪnˈfrɪndʒ.mənt/",
+        "uk": "/ɪnˈfrɪndʒ.mənt/"
       },
       "senses": [
         {
@@ -2727,7 +2919,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"copyright infringement\"."
     },
     {
       "id": "ingenious-a",
@@ -2756,7 +2949,11 @@
       "tips": "Mẹo: Ingenious solution/design.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "ingenious solution (giải pháp thông minh)",
+        "ingenious gadget (thiết bị sáng tạo)"
+      ]
     },
     {
       "id": "ingredient-n",
@@ -2764,7 +2961,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈɡriː.di.ənt/"
+        "us": "/ɪnˈɡriː.di.ənt/",
+        "uk": "/ɪnˈɡriː.di.ənt/"
       },
       "senses": [
         {
@@ -2788,11 +2986,15 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "active ingredient (hoạt chất chính)",
+        "key ingredient (thành phần cốt lõi)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"active ingredient (hoạt chất chính)\" hoặc \"key ingredient (thành phần cốt lõi)\"."
     },
     {
       "id": "inherent-a",
@@ -2821,7 +3023,11 @@
       "tips": "Mẹo: Inherent + IN.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inherent risk (rủi ro vốn có)",
+        "inherent flaw (lỗi tiềm ẩn sẵn)"
+      ]
     },
     {
       "id": "inhibit-v",
@@ -2850,7 +3056,11 @@
       "tips": "Mẹo: Inhibit + growth/investment.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inhibit growth (kìm hãm tăng trưởng)",
+        "inhibit innovation (hạn chế sáng tạo)"
+      ]
     },
     {
       "id": "initiative-n",
@@ -2858,7 +3068,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪˈnɪʃ.ə.t̬ɪv/"
+        "us": "/ɪˈnɪʃ.ə.t̬ɪv/",
+        "uk": "/ɪˈnɪʃ.ə.tɪv/"
       },
       "senses": [
         {
@@ -2895,7 +3106,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Nhớ theo cặp: đồng nghĩa ≈ undertaking, program; trái nghĩa ≠ inaction."
     },
     {
       "id": "injury-n",
@@ -2903,7 +3115,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.dʒɚ.i/"
+        "us": "/ˈɪn.dʒɚ.i/",
+        "uk": "/ˈɪn.dʒə.ri/"
       },
       "senses": [
         {
@@ -2927,17 +3140,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "workplace injury (chấn thương lao động)",
+        "minor injury (vết thương nhẹ)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"workplace injury (chấn thương lao động)\" hoặc \"minor injury (vết thương nhẹ)\"."
     },
     {
       "id": "innovative-adj",
       "word": "innovative",
       "phonetic": {
-        "us": "/ˈɪn.ə.veɪ.tɪv/"
+        "us": "/ˈɪn.ə.veɪ.tɪv/",
+        "uk": "/ˈɪn.ə.veɪ.tɪv/"
       },
       "senses": [
         {
@@ -2973,13 +3191,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -ive thường là tính từ mô tả tính chất chủ động của người hoặc hệ thống. Cụm hay ra thi: \"innovative solutions\"."
     },
     {
       "id": "inquire-v",
       "word": "inquire",
       "phonetic": {
-        "us": "/ˌɪn.ˈkwaɪr/"
+        "us": "/ˌɪn.ˈkwaɪr/",
+        "uk": "/ˌɪn.ˈkwaɪə/"
       },
       "senses": [
         {
@@ -3018,13 +3238,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Giới từ/cấu trúc hay gặp: about/into (hỏi về/điều tra). Cụm hay ra thi: \"inquire about availability\"."
     },
     {
       "id": "inquiry-n",
       "word": "inquiry",
       "phonetic": {
-        "us": "/ɪnˈkwaɪ.ri/"
+        "us": "/ɪnˈkwaɪ.ri/",
+        "uk": "/ɪnˈkwaɪə.ri/"
       },
       "senses": [
         {
@@ -3048,13 +3270,17 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "general inquiry (yêu cầu hỏi đáp chung)",
+        "submit an inquiry (gửi thư thắc mắc)"
+      ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Phân biệt: inquiry (phổ biến AmE và nghĩa điều tra) ≈ enquiry (thường dùng BrE khi hỏi thông tin). Cụm hay ra thi: \"general inquiry (yêu cầu hỏi đáp chung)\"."
     },
     {
       "id": "inquisitive-a",
@@ -3083,13 +3309,18 @@
       "tips": "Mẹo: Inquisitive mind.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inquisitive mind (tư duy ham học hỏi)",
+        "inquisitive listener (người nghe hay đặt câu hỏi)"
+      ]
     },
     {
       "id": "insolvency-n",
       "word": "insolvency",
       "phonetic": {
-        "us": "/ˌɪn.ˈsɑl.vən.si/"
+        "us": "/ˌɪn.ˈsɑl.vən.si/",
+        "uk": "/ˌɪn.ˈsɒl.vən.si/"
       },
       "senses": [
         {
@@ -3122,13 +3353,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"declare insolvency\" hoặc \"insolvency proceedings\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "insolvent-adj",
       "word": "insolvent",
       "phonetic": {
-        "us": "/ˌɪn.ˈsɑl.vənt/"
+        "us": "/ˌɪn.ˈsɑl.vənt/",
+        "uk": "/ˌɪn.ˈsɒl.vənt/"
       },
       "senses": [
         {
@@ -3167,13 +3400,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: solvency (n). Cụm hay ra thi: \"become insolvent\"."
     },
     {
       "id": "inspect-v",
       "word": "inspect",
       "phonetic": {
-        "us": "/ɪnˈspekt/"
+        "us": "/ɪnˈspekt/",
+        "uk": "/ɪnˈspekt/"
       },
       "senses": [
         {
@@ -3228,13 +3463,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: inspection (n), inspector (n). Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng examine / check."
     },
     {
       "id": "inspection-n",
       "word": "inspection",
       "phonetic": {
-        "us": "/ˌɪn.ˈspek.ʃən/"
+        "us": "/ˌɪn.ˈspek.ʃən/",
+        "uk": "/ˌɪn.ˈspek.ʃən/"
       },
       "senses": [
         {
@@ -3269,19 +3506,24 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "safety inspection (kiểm tra an toàn)",
+        "pass inspection (đạt kiểm định)"
+      ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: inspect (v), inspector (n). Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó."
     },
     {
       "id": "inspection-report-n",
       "word": "inspection report",
       "phonetic": {
-        "us": "/ɪnˈspek.ʃən rɪˈpɔːrt/"
+        "us": "/ɪnˈspek.ʃən rɪˈpɔːrt/",
+        "uk": "/ɪnˈspek.ʃən rɪˈpɔːt/"
       },
       "senses": [
         {
@@ -3316,13 +3558,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"issue an inspection report\" hoặc \"inspection report findings\". Thường gặp trong bối cảnh cơ sở vật chất, bảo trì và an toàn lao động."
     },
     {
       "id": "inspector-n",
       "word": "inspector",
       "phonetic": {
-        "us": "/ˌɪn.ˈspek.tɚ/"
+        "us": "/ˌɪn.ˈspek.tɚ/",
+        "uk": "/ˌɪn.ˈspek.tə/"
       },
       "senses": [
         {
@@ -3366,7 +3610,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: inspect (v), inspection (n). Cụm hay ra thi: \"safety inspector\"."
     },
     {
       "id": "install-v",
@@ -3374,7 +3619,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈstɔːl/"
+        "us": "/ɪnˈstɔːl/",
+        "uk": "/ɪnˈstɔːl/"
       },
       "senses": [
         {
@@ -3417,13 +3663,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ set up, fit; trái nghĩa ≠ remove. Cụm hay ra thi: \"install software\"."
     },
     {
       "id": "installation-n",
       "word": "installation",
       "phonetic": {
-        "us": "/ˌɪn.stəˈleɪ.ʃən/"
+        "us": "/ˌɪn.stəˈleɪ.ʃən/",
+        "uk": "/ˌɪn.stəˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -3458,13 +3706,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"complete an installation\"."
     },
     {
       "id": "installment-n",
       "word": "installment",
       "phonetic": {
-        "us": "/ˌɪn.ˈstɔl.mənt/"
+        "us": "/ˌɪn.ˈstɔl.mənt/",
+        "uk": "/ˌɪn.ˈstɔl.mənt/"
       },
       "senses": [
         {
@@ -3497,7 +3747,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"monthly installment\"."
     },
     {
       "id": "instate-v",
@@ -3533,7 +3784,11 @@
       },
       "tips": "Mẹo: Tương tự 'institute / establish'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "instate a policy (thiết lập chính sách)",
+        "instate a curfew (áp dụng giờ giới nghiêm)"
+      ]
     },
     {
       "id": "instigate-v",
@@ -3562,7 +3817,11 @@
       "tips": "Mẹo: Instigate + reform/inquiry.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "instigate an inquiry (khởi xướng điều tra)",
+        "instigate change (châm ngòi thay đổi)"
+      ]
     },
     {
       "id": "instruction-n",
@@ -3570,7 +3829,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈstrʌk.ʃən/"
+        "us": "/ɪnˈstrʌk.ʃən/",
+        "uk": "/ɪnˈstrʌk.ʃən/"
       },
       "senses": [
         {
@@ -3605,7 +3865,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng direction / guideline."
     },
     {
       "id": "instructor-n",
@@ -3613,7 +3874,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈstrʌk.tɚ/"
+        "us": "/ɪnˈstrʌk.tɚ/",
+        "uk": "/ɪnˈstrʌk.tə/"
       },
       "senses": [
         {
@@ -3637,17 +3899,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "certified instructor (huấn luyện viên có chứng chỉ)",
+        "driving instructor (giáo viên dạy lái)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"certified instructor (huấn luyện viên có chứng chỉ)\" hoặc \"driving instructor (giáo viên dạy lái)\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "insulation-n",
       "word": "insulation",
       "phonetic": {
-        "us": "/ˌɪn.səˈleɪ.ʃən/"
+        "us": "/ˌɪn.səˈleɪ.ʃən/",
+        "uk": "/ˌɪn.səˈleɪ.ʃən/"
       },
       "senses": [
         {
@@ -3682,7 +3949,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"install insulation\"."
     },
     {
       "id": "insurance-n",
@@ -3690,7 +3958,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈʃʊr.əns/"
+        "us": "/ɪnˈʃʊr.əns/",
+        "uk": "/ɪnˈʃʊr.əns/"
       },
       "senses": [
         {
@@ -3725,13 +3994,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ance thường đi với tính từ gốc đuôi -ant. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng coverage / protection."
     },
     {
       "id": "insurance-policy-n",
       "word": "insurance policy",
       "phonetic": {
-        "us": "/ɪnˈʃɔːr.əns ˌpɑː.lə.si/"
+        "us": "/ɪnˈʃɔːr.əns ˌpɑː.lə.si/",
+        "uk": "/ɪnˈʃʊə.rəns ˌpɒl.ə.si/"
       },
       "senses": [
         {
@@ -3767,13 +4038,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"take out an insurance policy\" hoặc \"renew an insurance policy\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "insured-adj",
       "word": "insured",
       "phonetic": {
-        "us": "/ɪnˈʃʊrd/"
+        "us": "/ɪnˈʃʊrd/",
+        "uk": "/ɪnˈʃʊəd/"
       },
       "senses": [
         {
@@ -3808,13 +4081,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"insured person\" hoặc \"insured property\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "insurer-n",
       "word": "insurer",
       "phonetic": {
-        "us": "/ɪnˈʃʊr.ɚ/"
+        "us": "/ɪnˈʃʊr.ɚ/",
+        "uk": "/ɪnˈʃʊr.ə/"
       },
       "senses": [
         {
@@ -3850,7 +4125,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"health insurer\" hoặc \"commercial insurer\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "intact-a",
@@ -3879,7 +4155,11 @@
       "tips": "Mẹo: Arrive/Remain intact.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "arrive intact (giao tới còn nguyên vẹn)",
+        "seal intact (niêm phong nguyên vẹn)"
+      ]
     },
     {
       "id": "integral-a",
@@ -3908,13 +4188,18 @@
       "tips": "Mẹo: Integral + TO.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "integral part (phần không thể thiếu)",
+        "integral role (vai trò trọng yếu)"
+      ]
     },
     {
       "id": "integrate-v",
       "word": "integrate",
       "phonetic": {
-        "us": "/ˈɪn.t̬ə.ɡreɪt/"
+        "us": "/ˈɪn.t̬ə.ɡreɪt/",
+        "uk": "/ˈɪn.tə.ɡreɪt/"
       },
       "senses": [
         {
@@ -3956,13 +4241,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"integrate smoothly\" hoặc \"integrate systems\". Thường gặp trong bối cảnh công nghệ thông tin, phần mềm và hệ thống số."
     },
     {
       "id": "integration-n",
       "word": "integration",
       "phonetic": {
-        "us": "/ˌɪn.təˈɡreɪ.ʃən/"
+        "us": "/ˌɪn.təˈɡreɪ.ʃən/",
+        "uk": "/ˌɪn.təˈɡreɪ.ʃən/"
       },
       "senses": [
         {
@@ -3997,7 +4284,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng combination."
     },
     {
       "id": "intercept-v",
@@ -4026,7 +4314,11 @@
       "tips": "Mẹo: Intercept + package/signal.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "intercept a shipment (chặn lô hàng)",
+        "intercept data (chặn bắt dữ liệu)"
+      ]
     },
     {
       "id": "interest-rate-n",
@@ -4034,7 +4326,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.trəst ˌreɪt/"
+        "us": "/ˈɪn.trəst ˌreɪt/",
+        "uk": "/ˈɪn.trəst ˌreɪt/"
       },
       "senses": [
         {
@@ -4058,17 +4351,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "fixed interest rate (lãi suất cố định)",
+        "lower interest rates (hạ lãi suất)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"fixed interest rate (lãi suất cố định)\" hoặc \"lower interest rates (hạ lãi suất)\"."
     },
     {
       "id": "interest-bearing-adj",
       "word": "interest-bearing",
       "phonetic": {
-        "us": "/ˈɪn.trɪstˌber.ɪŋ/"
+        "us": "/ˈɪn.trɪstˌber.ɪŋ/",
+        "uk": "/ˈɪn.trəstˌbeə.rɪŋ/"
       },
       "senses": [
         {
@@ -4103,27 +4401,29 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"interest-bearing account\" hoặc \"interest-bearing deposit\"."
     },
     {
       "id": "interim-adj",
       "word": "interim",
       "phonetic": {
-        "us": "/ˈɪn.t̬ɚ.ɪm/"
+        "us": "/ˈɪn.t̬ɚ.ɪm/",
+        "uk": "/ˈɪn.tə.rɪm/"
       },
       "senses": [
         {
           "pos": "adj",
-          "meaning_vi": "tạm thời; trong thời gian chuyển tiếp",
-          "definition_en": "temporary and intended to last until something permanent is arranged",
+          "meaning_vi": "tạm thời, lâm thời (trong giai đoạn chuyển tiếp)",
+          "definition_en": "serving or intended to last only until permanent arrangements are made",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
         },
         {
           "pos": "n",
-          "meaning_vi": "tạm thời; trong thời gian chuyển tiếp",
-          "definition_en": "temporary and intended to last until something permanent is arranged",
+          "meaning_vi": "thời gian chuyển tiếp, giai đoạn tạm thời",
+          "definition_en": "the intervening period of time between two events or roles",
           "synonyms": [],
           "antonyms": [],
           "cefr_level": "B2"
@@ -4150,7 +4450,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (adj / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"interim report\"."
     },
     {
       "id": "intermittent-a",
@@ -4179,7 +4480,11 @@
       "tips": "Mẹo: Intermittent outage/rain.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "intermittent outage (mất kết nối chập chờn)",
+        "intermittent rain (mưa rải rác từng đợt)"
+      ]
     },
     {
       "id": "internship-n",
@@ -4187,7 +4492,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.tɝːn.ʃɪp/"
+        "us": "/ˈɪn.tɝːn.ʃɪp/",
+        "uk": "/ˈɪn.tɜːn.ʃɪp/"
       },
       "senses": [
         {
@@ -4211,17 +4517,22 @@
           "sense_index": 0
         }
       ],
-      "collocations": [],
+      "collocations": [
+        "paid internship (kỳ thực tập có lương)",
+        "summer internship (thực tập mùa hè)"
+      ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ship tạo danh từ chỉ vị trí, mối quan hệ hoặc kỹ năng. Cụm hay ra thi: \"paid internship (kỳ thực tập có lương)\"."
     },
     {
       "id": "interpret-v",
       "word": "interpret",
       "phonetic": {
-        "us": "/ˌɪn.ˈtɝ.prət/"
+        "us": "/ˌɪn.ˈtɝ.prət/",
+        "uk": "/ˌɪn.ˈtɜː.prət/"
       },
       "senses": [
         {
@@ -4262,7 +4573,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"interpret data\" hoặc \"interpret results\". Thường gặp trong bối cảnh học tập, khóa đào tạo và chứng chỉ."
     },
     {
       "id": "interview-v",
@@ -4270,14 +4582,15 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.t̬ɚ.vjuː/"
+        "us": "/ˈɪn.t̬ɚ.vjuː/",
+        "uk": "/ˈɪn.tə.vjuː/"
       },
       "senses": [
         {
           "pos": "v",
           "cefr_level": "A2",
-          "meaning_vi": "phỏng vấn; cuộc phỏng vấn",
-          "definition_en": "a formal meeting in which questions are asked",
+          "meaning_vi": "phỏng vấn (ứng viên/khách mời)",
+          "definition_en": "to ask someone formal questions to assess suitability for a job or gather information",
           "synonyms": [
             "meeting",
             "questioning"
@@ -4287,8 +4600,8 @@
         {
           "pos": "n",
           "cefr_level": "A2",
-          "meaning_vi": "phỏng vấn; cuộc phỏng vấn",
-          "definition_en": "a formal meeting in which questions are asked",
+          "meaning_vi": "buổi phỏng vấn, cuộc trao đổi chính thức",
+          "definition_en": "a formal meeting in which someone is questioned for employment or media purposes",
           "synonyms": [
             "meeting",
             "questioning"
@@ -4322,7 +4635,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (v / n): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng meeting / questioning."
     },
     {
       "id": "intricate-a",
@@ -4351,7 +4665,11 @@
       "tips": "Mẹo: Intricate design/process.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "intricate process (quy trình phức tạp)",
+        "intricate design (thiết kế tinh xảo)"
+      ]
     },
     {
       "id": "introduce-v",
@@ -4359,7 +4677,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˌɪn.trəˈduːs/"
+        "us": "/ˌɪn.trəˈduːs/",
+        "uk": "/ˌɪn.trəˈdjuːs/"
       },
       "senses": [
         {
@@ -4402,7 +4721,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Nhớ theo cặp: đồng nghĩa ≈ present, launch; trái nghĩa ≠ withdraw. Cụm hay ra thi: \"introduce a policy\"."
     },
     {
       "id": "inundate-v",
@@ -4431,7 +4751,11 @@
       "tips": "Mẹo: Be inundated WITH.",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "inundated with orders (quá tải đơn hàng)",
+        "inundated with emails (ngập tràn email)"
+      ]
     },
     {
       "id": "invaluable-a",
@@ -4460,7 +4784,11 @@
       "tips": "Mẹo: Invaluable = cực kỳ giá trị (KHÔNG phải vô giá trị!).",
       "contentSource": "toeic-lr-mega2",
       "editorialStatus": "approved",
-      "auditStatus": "VERIFIED_COMPLETE"
+      "auditStatus": "VERIFIED_COMPLETE",
+      "collocations": [
+        "invaluable advice (lời khuyên vô giá)",
+        "invaluable asset (tài sản quý giá)"
+      ]
     },
     {
       "id": "inventory-n",
@@ -4468,7 +4796,8 @@
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪn.vənˌtɔːr.i/"
+        "us": "/ˈɪn.vənˌtɔːr.i/",
+        "uk": "/ˈɪn.vən.tri/"
       },
       "senses": [
         {
@@ -4503,13 +4832,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng stock / goods. Cụm hay ra thi: \"inventory control\"."
     },
     {
       "id": "inventory-control-n",
       "word": "inventory control",
       "phonetic": {
-        "us": "/ˈɪn.vən.tɔːr.i kənˈtroʊl/"
+        "us": "/ˈɪn.vən.tɔːr.i kənˈtroʊl/",
+        "uk": "/ˈɪn.vən.tri kənˈtrəʊl/"
       },
       "senses": [
         {
@@ -4542,13 +4873,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"inventory control system\" hoặc \"inventory control procedure\"."
     },
     {
       "id": "inventory-turnover-n",
       "word": "inventory turnover",
       "phonetic": {
-        "us": "/ˈɪn.vənˌtɔr.i ˈtɝːnˌoʊ.vɚ/"
+        "us": "/ˈɪn.vənˌtɔr.i ˈtɝːnˌoʊ.vɚ/",
+        "uk": "/ˈɪn.vən.tri ˈtɜːnˌəʊ.və/"
       },
       "senses": [
         {
@@ -4584,7 +4917,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"inventory turnover ratio\" hoặc \"improve inventory turnover\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "investment-n",
@@ -4592,7 +4926,8 @@
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ɪnˈvest.mənt/"
+        "us": "/ɪnˈvest.mənt/",
+        "uk": "/ɪnˈvest.mənt/"
       },
       "senses": [
         {
@@ -4629,13 +4964,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Nhớ theo cặp: đồng nghĩa ≈ funding, capital; trái nghĩa ≠ withdrawal."
     },
     {
       "id": "invoice-nv",
       "word": "invoice",
       "phonetic": {
-        "us": "/ˈɪn.vɔɪs/"
+        "us": "/ˈɪn.vɔɪs/",
+        "uk": "/ˈɪn.vɔɪs/"
       },
       "senses": [
         {
@@ -4701,13 +5038,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Họ từ liên quan: invoicing (n)."
     },
     {
       "id": "invoiceable-adj",
       "word": "invoiceable",
       "phonetic": {
-        "us": "/ˈɪn.vɔɪ.sə.bəl/"
+        "us": "/ˈɪn.vɔɪ.sə.bəl/",
+        "uk": "/ˈɪn.vɔɪ.sə.bəl/"
       },
       "senses": [
         {
@@ -4740,13 +5079,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Đuôi -able tạo tính từ mang nghĩa 'có thể được…' (bị động hoặc khả năng). Cụm hay ra thi: \"invoiceable hours\"."
     },
     {
       "id": "invoicing-n",
       "word": "invoicing",
       "phonetic": {
-        "us": "/ˈɪn.ˌvɔɪ.sɪŋ/"
+        "us": "/ˈɪn.ˌvɔɪ.sɪŋ/",
+        "uk": "/ˈɪn.ˌvɔɪ.sɪŋ/"
       },
       "senses": [
         {
@@ -4785,7 +5126,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Họ từ liên quan: invoice (v). Cụm hay ra thi: \"automated invoicing\"."
     },
     {
       "id": "issue-v",
@@ -4793,7 +5135,8 @@
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
       "phonetic": {
-        "us": "/ˈɪʃ.uː/"
+        "us": "/ˈɪʃ.uː/",
+        "uk": "/ˈɪʃ.uː/"
       },
       "senses": [
         {
@@ -4850,7 +5193,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng problem / matter."
     },
     {
       "id": "item-n",
@@ -4892,13 +5236,15 @@
         "list of items"
       ],
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng article / product. Cụm hay ra thi: \"item number\"."
     },
     {
       "id": "itemize-v",
       "word": "itemize",
       "phonetic": {
-        "us": "/ˈaɪ.t̬ə.maɪz/"
+        "us": "/ˈaɪ.t̬ə.maɪz/",
+        "uk": "/ˈaɪ.tə.maɪz/"
       },
       "senses": [
         {
@@ -4940,7 +5286,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"itemize expenses\" hoặc \"itemize a receipt\". Thường gặp trong bối cảnh tài chính, kế toán, hóa đơn và ngân sách."
     },
     {
       "id": "itemized-adj",
@@ -4969,13 +5316,18 @@
       "cefr_level": "B2",
       "tips": "Mẹo: Cụm kinh điển TOEIC: 'itemized receipt / bill'.",
       "auditStatus": "NEEDS_REVIEW",
-      "auditIssues": []
+      "auditIssues": [],
+      "collocations": [
+        "itemized receipt (hóa đơn kê chi tiết)",
+        "itemized bill (bảng kê từng khoản)"
+      ]
     },
     {
       "id": "itinerary-n",
       "word": "itinerary",
       "phonetic": {
-        "us": "/aɪˈtɪn.ə.rer.i/"
+        "us": "/aɪˈtɪn.ə.rer.i/",
+        "uk": "/aɪˈtɪn.ə.rə.ri/"
       },
       "senses": [
         {
@@ -5012,13 +5364,15 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Trong bài đọc paraphrase TOEIC, từ này hay được thay bằng schedule / travel plan. Cụm hay ra thi: \"travel itinerary\"."
     },
     {
       "id": "itinerary-change-n",
       "word": "itinerary change",
       "phonetic": {
-        "us": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/"
+        "us": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/",
+        "uk": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/"
       },
       "senses": [
         {
@@ -5053,7 +5407,8 @@
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
         "phonetic_uk_missing"
-      ]
+      ],
+      "tips": "Học theo cụm thay vì nhớ rời: \"report an itinerary change\" hoặc \"travel itinerary change\". Thường gặp trong bối cảnh công tác, sân bay, khách sạn và đặt chỗ."
     }
   ],
   "total": 125
