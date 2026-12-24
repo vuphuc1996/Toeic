@@ -1124,7 +1124,7 @@ function readingQ(it){
     ${it.part==='Part 6'&&Math.min(RD.qi,qs.length-1)===4?`<p class="sm"><span class="badge">Câu bổ trợ – không thuộc 4 câu Part 6 chuẩn</span></p>`:''}
     <h3 class="wrap">${esc(q.question||q.prompt||'')}</h3>
     ${(()=>{const rperm=displayPerm('R:'+it.id+':'+RD.qi,q.choices.length);return rperm.map((oi,di)=>{const o=q.choices[oi];return rev?`<button class="opt ${oi===q.answerIndex?'ok':oi===RD.answered[RD.qi]?'bad':''}" disabled><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}${oi===q.answerIndex?' ✓ Đáp án đúng':oi===RD.answered[RD.qi]?' ✕ Bạn chọn':''}</span></button>`:`<button class="opt ${RD.answered[RD.qi]===oi?'sel':''}" data-act="rdans" data-arg="${oi}" aria-pressed="${RD.answered[RD.qi]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(o)}</span></button>`}).join('')})()}
-    ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{perm:displayPerm('R:'+it.id+':'+RD.qi,q.choices.length),userChoice:RD.answered[RD.qi],hlFn:hlText})}</div>`:''}
+    ${rev?`<div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(q,{perm:displayPerm('R:'+it.id+':'+RD.qi,q.choices.length),userChoice:RD.answered[RD.qi],hlFn:hlText,dedupeLetterLines:true})}</div>`:''}
     <div class="row">${rev?'':`<button class="btn p" data-act="rdconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="rdnqi" ${RD.qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
     <p class="sm mut">Đáp án và giải thích chỉ mở sau khi nộp toàn bộ bài đọc.</p></section>`;
 }
@@ -1197,6 +1197,8 @@ export async function readingConfirm(targetEl=null){
           choices:q.choices,
           answerIndex:q.answerIndex,
           explanation:q.explanation||'',
+          singleAnswerReason:q.singleAnswerReason||'',
+          choiceExplanations:Array.isArray(q.choiceExplanations)?q.choiceExplanations:(Array.isArray(q.optionExplanations)?q.optionExplanations:undefined),
           context:passageTxt,
           questionId:q.id||'',
           fingerprint:questionFingerprint(q)

@@ -13474,7 +13474,14 @@
             "D"
           ],
           "evidenceText": "Planetarium Show... $6 extra ticket",
-          "evidence": "Planetarium Show... $6 extra ticket"
+          "evidence": "Planetarium Show... $6 extra ticket",
+          "singleAnswerReason": "Chi tiết trực tiếp ở mục lịch trình lúc 11:30 A.M.: 'Planetarium Show: Deep Space (Dome Theater, $6 extra ticket)'.",
+          "optionExplanations": [
+            "Robotics Live Demo ghi chú 'Free with admission', tức không cần mua thêm vé phụ $6.",
+            "Khớp trực tiếp ghi chú '$6 extra ticket' của chương trình Planetarium Show lúc 11:30 A.M.",
+            "Kid's Chemistry Lab yêu cầu đăng ký tại bàn thông tin (Sign-up at Info Desk), không nhắc tới vé phụ $6.",
+            "Guest Talk của Dr. Maya Lin ghi rõ là 'Free'."
+          ]
         },
         {
           "id": "lr-rd-21-q2",
@@ -13494,7 +13501,14 @@
             "D"
           ],
           "evidenceText": "Ages 7–12",
-          "evidence": "Ages 7–12"
+          "evidence": "Ages 7–12",
+          "singleAnswerReason": "Chi tiết trực tiếp ở mục 1:30 P.M.: 'Kid's Chemistry Lab (Room 104, Ages 7–12, Sign-up at Info Desk)'.",
+          "optionExplanations": [
+            "Trẻ dưới 6 tuổi ('under 6') chỉ được miễn vé vào cổng chung, không thuộc độ tuổi tham gia phòng thí nghiệm hóa học.",
+            "Khớp chính xác nhóm tuổi quy định 'Ages 7–12' trong lịch trình lúc 1:30 P.M.",
+            "Sinh viên đại học không nằm trong độ tuổi 7–12 của hoạt động này (chỉ được nhắc ở mức vé $12 cho học sinh/sinh viên có thẻ).",
+            "Người lớn chỉ có giá vé vào cổng $18, không phải đối tượng của Kid's Chemistry Lab."
+          ]
         },
         {
           "id": "lr-rd-21-q3",
@@ -13514,7 +13528,14 @@
             "D"
           ],
           "evidenceText": "Auditorium, Free",
-          "evidence": "Auditorium, Free"
+          "evidence": "Auditorium, Free",
+          "singleAnswerReason": "Chi tiết trực tiếp ở mục 3:00 P.M.: 'Guest Talk: Future of Clean Energy by Dr. Maya Lin (Auditorium, Free)'.",
+          "optionExplanations": [
+            "Main Atrium là nơi diễn ra Robotics Live Demo lúc 10:00 A.M.",
+            "Dome Theater là phòng chiếu Planetarium Show lúc 11:30 A.M.",
+            "Room 104 là phòng tổ chức Kid's Chemistry Lab lúc 1:30 P.M.",
+            "Khớp chính xác địa điểm 'Auditorium' ghi trong ngoặc của buổi nói chuyện lúc 3:00 P.M."
+          ]
         },
         {
           "id": "lr-rd-21-q4",
@@ -13534,7 +13555,14 @@
             "D"
           ],
           "evidenceText": "$12 for students with ID... $6 extra ticket",
-          "evidence": "$12 for students with ID... $6 extra ticket"
+          "evidence": "$12 for students with ID... $6 extra ticket",
+          "singleAnswerReason": "Câu hỏi tính toán từ hai chi tiết trực tiếp: phần Note ghi vé vào cổng cho sinh viên có thẻ là $12 ('for students with ID'), cộng thêm vé phụ xem Planetarium Show là $6 ('$6 extra ticket') = $18.",
+          "optionExplanations": [
+            "$12 mới chỉ là giá vé vào cổng chung cho sinh viên, chưa cộng thêm $6 vé phụ của Planetarium Show.",
+            "Đúng từ phép cộng hai khoản chi phí ghi trong lịch trình: $12 (vé sinh viên) + $6 (vé phụ Planetarium Show) = $18.",
+            "$24 là tổng giá vé của người lớn ($18) cộng thêm Planetarium ($6), không phải mức giá của sinh viên.",
+            "$30 vượt quá tổng chi phí của cả người lớn lẫn sinh viên."
+          ]
         },
         {
           "id": "lr-rd-21-q5",
@@ -13554,7 +13582,14 @@
             "D"
           ],
           "evidenceText": "Museum Café closes at 4:30 P.M.",
-          "evidence": "Museum Café closes at 4:30 P.M."
+          "evidence": "Museum Café closes at 4:30 P.M.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu cuối phần Note: 'Museum Café closes at 4:30 P.M.'.",
+          "optionExplanations": [
+            "3:00 P.M. là giờ bắt đầu buổi nói chuyện của Dr. Maya Lin tại Auditorium, không phải giờ đóng cửa quán cà phê.",
+            "4:00 P.M. không được nhắc đến trong lịch trình.",
+            "Khớp chính xác câu cuối bài: 'Museum Café closes at 4:30 P.M.'.",
+            "5:00 P.M. không xuất hiện trong thông báo của bảo tàng."
+          ]
         }
       ],
       "wordCount": 87,
@@ -15868,7 +15903,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Trước danh từ 'charges' cần tính từ 'additional'.",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Chỗ trống đứng ngay trước danh từ số nhiều 'charges' để bổ nghĩa về mặt loại chi phí, nên cần tính từ 'additional' (các khoản phí bổ sung).",
+          "optionExplanations": [
+            "'additional' là tính từ đứng trước danh từ 'charges' để tạo cụm 'additional charges for express delivery' (phí giao hàng nhanh tính thêm).",
+            "'additionally' là trạng từ, không dùng để bổ nghĩa trực tiếp cho danh từ 'charges'.",
+            "'addition' là danh từ ('sự thêm vào'), không phù hợp bằng tính từ 'additional' trong cụm bổ nghĩa trực tiếp cho 'charges'.",
+            "'add' là động từ, sai chức năng ngữ pháp ở vị trí trước danh từ làm chủ ngữ mệnh đề 'that'."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -15880,7 +15922,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Động từ chính chia số ít theo 'our annual contract' -> 'includes'.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Chủ ngữ của mệnh đề là danh từ số ít 'our annual contract' đang mô tả điều khoản hợp đồng còn hiệu lực ở hiện tại, nên động từ chính phải chia ngôi thứ 3 số ít 'includes'.",
+          "optionExplanations": [
+            "'includes' là động từ chia thì hiện tại đơn số ít, hòa hợp chính xác với chủ ngữ 'our annual contract' và nhận 'free two-day shipping' làm tân ngữ.",
+            "'including' là hiện tại phân từ/giới từ; nếu chọn sẽ khiến mệnh đề chính bị khuyết động từ chia thì.",
+            "'included to' sai cấu trúc cả về thiếu trợ động từ chia thì lẫn giới từ thừa 'to'.",
+            "'inclusion' là danh từ, khiến câu không có động từ chính."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -15892,7 +15941,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Chỉ nguyên nhân 'Vì đơn hàng đạt $460...' -> 'Since'.",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Mệnh đề đầu ('our order totaled $460') là nguyên nhân dẫn tới kết luận ở mệnh đề sau ('that fee should not apply'), nên cần liên từ chỉ nguyên nhân 'Since' (Bởi vì).",
+          "optionExplanations": [
+            "'Since' là liên từ chỉ nguyên nhân đứng đầu câu nối hai mệnh đề S+V ('Vì đơn hàng của chúng tôi đạt $460, khoản phí đó lẽ ra không nên áp dụng').",
+            "'Despite' là giới từ nhượng bộ ('Mặc dù'), vừa sai nghĩa nhân-quả vừa không đứng trước mệnh đề 'our order totaled $460'.",
+            "'Unless' mang nghĩa điều kiện phủ định ('Trừ phi'), làm ngược hoàn toàn lập luận đòi miễn phí giao hàng.",
+            "'Although' diễn tả sự tương phản nhượng bộ ('Mặc dù'), trái với mối quan hệ nguyên nhân–kết quả giữa đơn trên $300 và việc miễn phí."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -15904,7 +15960,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Hạn chót hoàn thành hành động 'issue ... by Friday'.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Cụm 'issue a revised invoice [4] _____ Friday' yêu cầu mốc hạn chót phải hoàn tất việc gửi hóa đơn chỉnh sửa, nên dùng giới từ 'by' (trước/chậm nhất vào thứ Sáu).",
+          "optionExplanations": [
+            "'by' diễn tả hạn chót hoàn tất một hành động dứt điểm ('phát hành hóa đơn sửa lại chậm nhất vào thứ Sáu').",
+            "'until' dùng cho trạng thái/hành động kéo dài liên tục tới một mốc thời gian, không dùng với hành động hoàn thành một lần như 'issue an invoice'.",
+            "'among' chỉ sự phân bổ giữa ba đối tượng trở lên, không đi với mốc ngày 'Friday'.",
+            "'during' mang nghĩa 'trong suốt khoảng thời gian', không thể kết hợp với một ngày đơn lẻ mang tính hạn chót như 'Friday'."
+          ]
         },
         {
           "prompt": "Why does the sender request a revised invoice?",
@@ -15917,7 +15980,14 @@
           "answerIndex": 0,
           "explanation": "Đơn $460 được miễn phí giao hàng 2 ngày nhưng vẫn bị tính phí.",
           "question": "Why does the sender request a revised invoice?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Suy luận từ hai dữ kiện trực tiếp trong email: hợp đồng miễn phí ship 2 ngày cho đơn trên $300 và đơn hàng lần này đạt $460, nhưng hóa đơn #4821 lại tính thêm phí giao nhanh.",
+          "optionExplanations": [
+            "Tổng hợp đúng lý do gửi email: đơn đạt $460 (vượt ngưỡng $300 được miễn phí giao hàng) nhưng vẫn bị tính nhầm phí giao nhanh.",
+            "Email không hề nói thiếu số lượng máy in hay hàng hóa; nội dung chỉ khiếu nại khoản phí vận chuyển trên hóa đơn.",
+            "Trái ngược hoàn toàn với bài: đơn hàng thực tế đạt $460, không phải dưới $300.",
+            "Email khẳng định hợp đồng năm vẫn đang áp dụng miễn phí vận chuyển, không phải đã hết hạn."
+          ]
         }
       ],
       "wordCount": 71,
@@ -16218,7 +16288,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm 'be eligible for' = đủ điều kiện hưởng.",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Sau động từ 'are' và trước giới từ 'for', chính sách dùng tính từ trong cụm cố định 'be eligible for' (đủ điều kiện hưởng quyền lợi).",
+          "optionExplanations": [
+            "'eligible' là tính từ kết hợp chuẩn với giới từ 'for' ('are eligible for this benefit' = đủ điều kiện nhận trợ cấp này).",
+            "'eligibility' là danh từ ('tính đủ điều kiện'), không tạo cấu trúc tính từ mô tả trạng thái nhân viên sau 'are ... for'.",
+            "'eligibly' là trạng từ, sai từ loại khi làm vị ngữ sau động từ liên kết 'are'.",
+            "'enabled' nghĩa là 'được bật/được trao quyền kỹ thuật', không đi theo cấu trúc 'enabled for a benefit' như 'eligible for'."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -16230,7 +16307,14 @@
           ],
           "answerIndex": 0,
           "explanation": "'within 30 days of purchase' = trong vòng 30 ngày kể từ khi mua.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Cấu trúc 'within + khoảng thời gian + of + sự kiện' quy định hạn tối đa kể từ một mốc (phải tải hóa đơn lên cổng HR trong vòng 30 ngày kể từ ngày mua).",
+          "optionExplanations": [
+            "'within' chỉ giới hạn khoảng thời gian tối đa ('trong vòng 30 ngày kể từ khi mua hàng').",
+            "'until' chỉ mốc kéo dài tới một thời điểm cụ thể, không đi với khoảng thời lượng '30 days of purchase'.",
+            "'since' diễn tả mốc bắt đầu trong quá khứ cho đến hiện tại, không dùng để quy định hạn nộp chứng từ sau khi mua.",
+            "'between' đòi hỏi hai mốc giới hạn ('between A and B'), không đi với một khoảng '30 days'."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -16242,7 +16326,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Bị động 'may not be reimbursed' = có thể không được hoàn tiền.",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Chủ ngữ 'Items' (các món đồ đã mua) là đối tượng chịu tác động hoàn tiền, nên sau 'may not be' phải dùng phân từ quá khứ 'reimbursed' để tạo cấu trúc bị động.",
+          "optionExplanations": [
+            "'reimbursed' là phân từ quá khứ (V3/ed) tạo thể bị động chuẩn 'may not be reimbursed' (có thể không được hoàn tiền).",
+            "'reimburse' là động từ nguyên mẫu, sai ngữ pháp sau trợ động từ bị động 'may not be'.",
+            "'reimbursement' là danh từ ('sự hoàn tiền'), không hợp nghĩa khi chủ ngữ là 'Items' (món đồ không thể là sự hoàn tiền).",
+            "'reimbursing' là V-ing mang nghĩa chủ động tiếp diễn, sai vì đồ vật không tự thực hiện việc hoàn tiền."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -16254,7 +16345,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm động từ 'roll over into' = chuyển tiếp sang năm sau.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Cụm động từ 'roll over into + mốc thời gian mới' diễn tả việc chuyển phần tiền chưa dùng hết sang năm dương lịch tiếp theo.",
+          "optionExplanations": [
+            "'into' đi cùng 'roll over' mang nghĩa chuyển tiếp phần ngân sách dư sang kỳ tiếp theo ('roll over into the next calendar year').",
+            "'at' chỉ điểm vị trí hoặc giờ giấc, không diễn tả sự chuyển tiếp sang một năm kế tiếp.",
+            "'among' chỉ mối quan hệ giữa nhiều đối tượng, sai nghĩa với 'the next calendar year'.",
+            "'during' nghĩa là 'trong suốt', không thể hiện sự chuyển số dư từ năm này sang năm sau."
+          ]
         },
         {
           "prompt": "Who qualifies for the $400 stipend?",
@@ -16267,7 +16365,14 @@
           "answerIndex": 0,
           "explanation": "Full-time employees who have completed their 90-day probation.",
           "question": "Who qualifies for the $400 stipend?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu thứ hai nêu rõ hai điều kiện hưởng trợ cấp: phải là nhân viên toàn thời gian (full-time) và đã hoàn thành 90 ngày thử việc.",
+          "optionExplanations": [
+            "Diễn đạt lại chính xác cụm 'Full-time employees who have completed their 90-day probation' trong chính sách.",
+            "Thực tập sinh bán thời gian không đáp ứng điều kiện 'full-time employees' nêu trong văn bản.",
+            "Nhà thầu bên ngoài không thuộc diện nhân viên toàn thời gian được hưởng phúc lợi nội bộ.",
+            "Nhân viên mới ngay ngày đầu chưa hoàn thành thời gian thử việc 90 ngày nên chưa đủ điều kiện."
+          ]
         }
       ],
       "wordCount": 67,
@@ -17445,7 +17550,14 @@
             "At the hotel"
           ],
           "answerIndex": 0,
-          "explanation": "'I just arrived at Hall C, Booth 214.'"
+          "explanation": "'I just arrived at Hall C, Booth 214.'",
+          "singleAnswerReason": "Chi tiết trực tiếp trong tin nhắn đầu tiên lúc 9:10 a.m. của Maya Lin: 'I just arrived at Hall C, Booth 214'.",
+          "optionExplanations": [
+            "Khớp trực tiếp lời Maya Lin lúc 9:10 a.m.: cô vừa tới Hall C, Booth 214.",
+            "Gate 4 là nơi hãng CourierVan dỡ ba kiện hàng theo tin nhắn của Alex Tran, không phải vị trí của Maya.",
+            "Venue office là nơi Sam Patel đang đi từ đó ra để hỗ trợ, không phải chỗ của Maya.",
+            "Khách sạn không được nhắc tới trong chuỗi tin nhắn."
+          ]
         },
         {
           "prompt": "What items are missing at the booth at 9:10 a.m.?",
@@ -17456,7 +17568,14 @@
             "Laptop chargers"
           ],
           "answerIndex": 0,
-          "explanation": "'the two banner stands haven't arrived yet.'"
+          "explanation": "'the two banner stands haven't arrived yet.'",
+          "singleAnswerReason": "Chi tiết trực tiếp trong tin nhắn lúc 9:10 a.m.: Maya báo bàn trưng bày đã có, 'but the two banner stands haven't arrived yet' (hai chân đế biểu ngữ vẫn chưa tới).",
+          "optionExplanations": [
+            "Khớp trực tiếp chi tiết 'the two banner stands haven't arrived yet' trong tin nhắn đầu.",
+            "Bàn trưng bày ('display table') đã có sẵn tại gian hàng 214.",
+            "Hộp tài liệu giới thiệu (brochure boxes) không được nhắc tới trong hội thoại.",
+            "Bộ sạc máy tính xách tay không xuất hiện trong chuỗi tin nhắn."
+          ]
         },
         {
           "prompt": "Where were the three crates unloaded?",
@@ -17467,7 +17586,14 @@
             "Outside the hotel"
           ],
           "answerIndex": 0,
-          "explanation": "'unloaded three crates at Gate 4'."
+          "explanation": "'unloaded three crates at Gate 4'.",
+          "singleAnswerReason": "Chi tiết trực tiếp trong tin nhắn lúc 9:14 a.m. của Alex Tran: 'CourierVan unloaded three crates at Gate 4 ten minutes ago'.",
+          "optionExplanations": [
+            "Khớp chính xác thông tin từ quầy hàng hóa mà Alex báo lại: 'unloaded three crates at Gate 4'.",
+            "Booth 214 là vị trí gian hàng cần đưa đồ về, không phải nơi xe giao hàng dỡ kiện hàng.",
+            "Hall A không có trong đoạn hội thoại (gian hàng nằm ở Hall C).",
+            "Bên ngoài khách sạn không được đề cập."
+          ]
         },
         {
           "prompt": "What additional problem does Maya report at 9:18 a.m.?",
@@ -17478,7 +17604,14 @@
             "The table is broken"
           ],
           "answerIndex": 0,
-          "explanation": "'the power outlet under the table isn't live.'"
+          "explanation": "'the power outlet under the table isn't live.'",
+          "singleAnswerReason": "Diễn đạt lại (paraphrase) từ tin nhắn lúc 9:18 a.m. của Maya: 'Also, the power outlet under the table isn't live' — 'isn't live' mang nghĩa ổ cắm không có điện ('has no power').",
+          "optionExplanations": [
+            "Diễn đạt lại chuẩn xác cụm 'the power outlet under the table isn't live' thành 'has no power', khớp với việc Sam mang theo thợ điện.",
+            "Vấn đề mật khẩu Wi-Fi không được nhắc đến trong hội thoại.",
+            "Thẻ đeo (badge) không bị mất trong chuỗi tin nhắn.",
+            "Bàn đã có tại gian hàng và không hề được báo là bị hỏng."
+          ]
         },
         {
           "prompt": "Who is bringing an electrician to the booth?",
@@ -17489,7 +17622,14 @@
             "CourierVan"
           ],
           "answerIndex": 0,
-          "explanation": "Sam Patel nói: 'I'm walking over ... with an electrician'."
+          "explanation": "Sam Patel nói: 'I'm walking over ... with an electrician'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở tin nhắn cuối lúc 9:22 a.m. của Sam Patel: 'I'm walking over from the venue office with an electrician and a dolly...'.",
+          "optionExplanations": [
+            "Khớp chính xác người gửi tin nhắn cuối lúc 9:22 a.m.: Sam Patel đi cùng thợ điện và mang xe đẩy hàng.",
+            "Alex Tran là người hỏi quầy hàng hóa hội chợ và báo vị trí ba kiện hàng tại Gate 4.",
+            "Maya Lin là người đang đứng ở Booth 214 để báo các sự cố cần hỗ trợ.",
+            "CourierVan là đơn vị vận chuyển đã dỡ ba kiện hàng ở Gate 4."
+          ]
         }
       ],
       "wordCount": 93,
@@ -17532,7 +17672,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Câu mệnh lệnh 'Simply + V0' -> 'place' (place an order/meal).",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Câu bắt đầu bằng trạng từ 'Simply' theo cấu trúc câu mệnh lệnh hướng dẫn thao tác trên ứng dụng, nên cần động từ nguyên mẫu 'place' (cụm 'place your meal/order').",
+          "optionExplanations": [
+            "'place' là động từ nguyên mẫu (V0) đứng sau 'Simply' tạo câu mệnh lệnh chuẩn để hướng dẫn nhân viên đặt bữa ăn trước 11:15 sáng.",
+            "'placed' là dạng quá khứ/V3, không dùng trong câu mệnh lệnh bắt đầu bằng 'Simply'.",
+            "'placing' là V-ing, thiếu động từ chia thì nếu đứng sau trạng từ 'Simply' ở đầu mệnh đề chính.",
+            "'places' chia ngôi thứ 3 số ít, sai cấu trúc câu mệnh lệnh không chủ ngữ."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -17544,7 +17691,14 @@
           ],
           "answerIndex": 0,
           "explanation": "'prepared fresh for your chosen slot' = chuẩn bị tươi cho khung giờ bạn chọn.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Cụm 'prepared fresh [2] _____ your chosen slot' diễn tả món ăn được chế biến tươi mới để phục vụ đúng khung giờ nhận đồ đã chọn, nên cần giới từ chỉ mục đích/đối tượng 'for'.",
+          "optionExplanations": [
+            "'for' diễn tả mục đích và mốc khung giờ phục vụ ('cho khung giờ bạn đã chọn').",
+            "'since' mang nghĩa 'kể từ khi' (chỉ điểm bắt đầu trong quá khứ) hoặc 'bởi vì', không hợp ngữ cảnh chuẩn bị món cho một khung giờ.",
+            "'among' dùng với tập hợp từ ba đối tượng trở lên ('ở giữa nhiều cái'), sai nghĩa với danh từ số ít 'your chosen slot'.",
+            "'during' nghĩa là 'trong suốt quá trình'; đồ ăn được nấu sẵn để kịp giao vào khung giờ đó chứ không nấu suốt khung giờ."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -17556,7 +17710,14 @@
           ],
           "answerIndex": 0,
           "explanation": "'When you arrive...' = Khi bạn đến...",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Sau chỗ trống là mệnh đề thời gian đầy đủ 'you arrive', nối với vế mệnh lệnh 'look for the green Express Shelf', nên cần liên từ chỉ thời gian 'When'.",
+          "optionExplanations": [
+            "'When' là liên từ mở đầu mệnh đề trạng ngữ chỉ thời gian ('Khi bạn đến nơi, hãy tìm kệ Express màu xanh').",
+            "'Despite' là giới từ mang nghĩa nhượng bộ ('mặc dù'), vừa sai nghĩa vừa không thể đứng trực tiếp trước mệnh đề 'you arrive'.",
+            "'Unless' mang nghĩa điều kiện phủ định ('trừ khi'), làm câu trở nên vô lý ('trừ khi bạn đến, hãy tìm kệ').",
+            "'Because of' là giới từ chỉ nguyên nhân, đòi hỏi cụm danh từ/V-ing thay vì mệnh đề 'you arrive'."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -17568,7 +17729,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm 'deducted from + balance' = trừ từ số dư.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Động từ 'deducted' (bị trừ tiền) đi với giới từ cố định 'from' để chỉ nguồn tiền bị khấu trừ ('deducted directly from your employee badge balance').",
+          "optionExplanations": [
+            "'from' kết hợp chuẩn với 'deducted' để chỉ nguồn số dư bị trừ tiền ('khấu trừ trực tiếp từ số dư thẻ nhân viên').",
+            "'with' diễn tả công cụ hoặc sự đồng hành ('bằng/cùng với'), không dùng để chỉ nguồn bị khấu trừ tiền.",
+            "'into' diễn tả hướng chuyển vào bên trong (thường dùng khi nạp tiền vào tài khoản, ngược hướng với 'deducted').",
+            "'onto' chỉ hướng lên bề mặt hoặc chuyển sang nền tảng khác, sai collocation với 'deducted'."
+          ]
         },
         {
           "prompt": "By what time must mobile orders be placed?",
@@ -17581,7 +17749,14 @@
           "answerIndex": 0,
           "explanation": "'before 11:15 a.m.'",
           "question": "By what time must mobile orders be placed?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu thứ hai quy định hạn chót đặt món trên ứng dụng: 'Simply place your meal before 11:15 a.m.' (trước 11:15 sáng).",
+          "optionExplanations": [
+            "Đúng theo chi tiết trực tiếp 'before 11:15 a.m.' nêu ở bước hướng dẫn đặt bữa ăn.",
+            "12:00 p.m. (noon) là thời điểm bắt đầu khung giờ nhận đồ ('pickup window between noon and 1:30 p.m.'), không phải hạn chót đặt món.",
+            "1:30 p.m. là giờ kết thúc khung giờ nhận bữa trưa, không phải hạn đặt.",
+            "10:00 a.m. không được đề cập trong thông báo của GreenLeaf Café."
+          ]
         }
       ],
       "wordCount": 73,
@@ -19103,7 +19278,14 @@
             "A tray was missing"
           ],
           "answerIndex": 0,
-          "explanation": "Đơn $345 > $300 nên được miễn phí giao $20."
+          "explanation": "Đơn $345 > $300 nên được miễn phí giao $20.",
+          "singleAnswerReason": "Đối chiếu liên văn bản (Document 1 & Document 2): Document 1 quy định phí giao hàng $20 được miễn cho đơn trên $300 ('free for orders over $300'); Document 2 ghi tổng đơn của Delta Media là $345 nên được miễn phí giao hàng.",
+          "optionExplanations": [
+            "Tổng hợp đúng dữ kiện giữa chính sách miễn phí giao hàng cho đơn >$300 ở Document 1 và tổng giá trị $345 trên hóa đơn #BW-319 ở Document 2.",
+            "Cả ba tài liệu không nhắc đến ưu đãi nào dành cho đơn đặt hàng lần đầu.",
+            "Hóa đơn Document 2 và ghi chú tài xế Document 3 đều xác nhận đơn được giao tận nơi tới Floor 7 Kitchen, không phải tự đến lấy.",
+            "Việc để sót Fruit Tray xảy ra lúc giao hàng (Document 3), không phải lý do miễn phí vận chuyển trên hóa đơn Document 2."
+          ]
         },
         {
           "prompt": "Which item was missing from the 11:25 a.m. drop-off?",
@@ -19114,7 +19296,14 @@
             "The cookies"
           ],
           "answerIndex": 0,
-          "explanation": "'The Fruit Tray was left at our prep kitchen by mistake'."
+          "explanation": "'The Fruit Tray was left at our prep kitchen by mistake'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở Document 3 (Driver Note lúc 11:25 a.m.): tài xế đã giao 2 Executive Platters và 2 Salad Bowls, còn 'The Fruit Tray was left at our prep kitchen by mistake'.",
+          "optionExplanations": [
+            "Khớp trực tiếp thông báo ở Document 3: khay trái cây ('The Fruit Tray') bị bỏ sót tại bếp sơ chế.",
+            "Hóa đơn Document 2 đặt 2 Executive Platters và Document 3 xác nhận cả 2 đĩa này đã được giao tới nơi.",
+            "Hai phần Salad Bowls đã được giao đầy đủ trong lượt đầu theo Document 3.",
+            "Hộp bánh quy (cookies) là quà tặng kèm thêm để xin lỗi trong chuyến giao thứ hai, không phải món khách đặt ban đầu."
+          ]
         },
         {
           "prompt": "When will the missing item arrive?",
@@ -19125,7 +19314,14 @@
             "At 11:30 a.m."
           ],
           "answerIndex": 0,
-          "explanation": "'bringing it over by 11:50 a.m.'"
+          "explanation": "'bringing it over by 11:50 a.m.'",
+          "singleAnswerReason": "Chi tiết trực tiếp ở Document 3 (Driver Note): 'a second driver is bringing it over by 11:50 a.m.' (tài xế thứ hai sẽ mang khay trái cây tới chậm nhất lúc 11:50 sáng).",
+          "optionExplanations": [
+            "Khớp chính xác mốc thời gian 'by 11:50 a.m.' trong ghi chú của tài xế ở Document 3.",
+            "12:30 p.m. không xuất hiện ở bất kỳ tài liệu nào trong bộ ba văn bản.",
+            "Món thiếu được giao bổ sung ngay trong ngày 14/5 trước trưa, không phải sáng hôm sau.",
+            "11:30 a.m. là giờ giao hàng dự kiến ghi trên hóa đơn Document 2, không phải giờ giao bù món bị sót."
+          ]
         },
         {
           "prompt": "What extra item is BistroWorks sending as an apology?",
@@ -19136,7 +19332,14 @@
             "Free coffee urns"
           ],
           "answerIndex": 0,
-          "explanation": "'along with a complimentary box of cookies.'"
+          "explanation": "'along with a complimentary box of cookies.'",
+          "singleAnswerReason": "Chi tiết trực tiếp ở cuối Document 3 (Driver Note): tài xế thứ hai sẽ mang phần thiếu tới 'along with a complimentary box of cookies' (kèm một hộp bánh quy miễn phí).",
+          "optionExplanations": [
+            "Khớp trực tiếp cụm 'a complimentary box of cookies' ở cuối Document 3.",
+            "BistroWorks không gửi hoàn tiền mặt $20 (đơn hàng vốn đã được miễn phí giao hàng từ trước).",
+            "Không có phần Salad Bowl tặng thêm nào được đề cập.",
+            "Bình cà phê (coffee urns) không xuất hiện trong thực đơn hay ghi chú giao hàng."
+          ]
         },
         {
           "prompt": "Who signed for the first delivery on Floor 7?",
@@ -19147,7 +19350,14 @@
             "The second driver"
           ],
           "answerIndex": 0,
-          "explanation": "'(signed by Mia).'."
+          "explanation": "'(signed by Mia).'.",
+          "singleAnswerReason": "Chi tiết trực tiếp trong câu đầu Document 3 (Driver Note): 'Delivered 2 Executive Platters and 2 Salad Bowls to Floor 7 Kitchen (signed by Mia)'.",
+          "optionExplanations": [
+            "Khớp chính xác chi tiết '(signed by Mia)' tại điểm nhận hàng Floor 7 Kitchen trong Document 3.",
+            "BistroWorks là tên đơn vị cung cấp suất ăn (Document 1), không phải người ký nhận tại văn phòng.",
+            "Delta Media là tên công ty khách hàng trên hóa đơn Document 2, không phải tên cá nhân ký nhận.",
+            "Người lái xe thứ hai đang trên đường mang bù khay trái cây, không phải người ký nhận lượt giao đầu."
+          ]
         }
       ],
       "wordCount": 121,
@@ -19205,7 +19415,14 @@
           ],
           "answerIndex": 1,
           "explanation": "Cấu trúc bị động 'be informed that' (được thông báo rằng).",
-          "question": "Choose the best word for [1]."
+          "question": "Choose the best word for [1].",
+          "singleAnswerReason": "Sau 'Please be' và trước mệnh đề 'that...', câu cần phân từ quá khứ 'informed' để tạo cấu trúc bị động lịch sự 'be informed that...' (xin được thông báo rằng).",
+          "optionExplanations": [
+            "'inform' là động từ nguyên mẫu (V0); sau 'be' không dùng dạng nguyên mẫu để diễn đạt nghĩa bị động 'được thông báo'.",
+            "'informed' là phân từ quá khứ (V3/ed) tạo cấu trúc bị động chuẩn 'Please be informed that...' trong thông báo nội bộ.",
+            "'informing' là V-ing/hiện tại phân từ; ghép thành 'be informing' sẽ mang nghĩa chủ động tiếp diễn (đang thông báo cho ai), sai logic người nhận thông báo.",
+            "'information' là danh từ không đếm được, không kết hợp trực tiếp với 'that + mệnh đề' sau 'Please be' trong cấu trúc này."
+          ]
         },
         {
           "prompt": "Choose the best word for [2].",
@@ -19217,7 +19434,14 @@
           ],
           "answerIndex": 1,
           "explanation": "Bổ nghĩa cho động từ 'paused' cần trạng từ 'temporarily'.",
-          "question": "Choose the best word for [2]."
+          "question": "Choose the best word for [2].",
+          "singleAnswerReason": "Chỗ trống đứng giữa trợ động từ 'will be' và phân từ 'paused', nên cần trạng từ 'temporarily' (tạm thời) để bổ nghĩa cho động từ bị động 'will be paused'.",
+          "optionExplanations": [
+            "'temporary' là tính từ, không dùng để bổ nghĩa trực tiếp cho cụm động từ bị động 'will be paused'.",
+            "'temporarily' là trạng từ đứng đúng vị trí giữa 'be' và V3 ('will be temporarily paused') để diễn tả các lệnh in bị tạm dừng trong khung giờ bảo trì.",
+            "'temporize' là động từ (trì hoãn để câu giờ), sai từ loại và nghĩa so với trạng thái tạm ngưng kỹ thuật.",
+            "'temp' là danh từ/động từ rút gọn (nhân viên thời vụ / làm thời vụ), không thể đứng bổ nghĩa cho 'paused'."
+          ]
         },
         {
           "prompt": "Choose the best sentence for [3].",
@@ -19229,7 +19453,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Câu nối tiếp giải thích kỹ thuật viên sẽ làm gì trong lúc bảo trì.",
-          "question": "Choose the best sentence for [3]."
+          "question": "Choose the best sentence for [3].",
+          "singleAnswerReason": "Câu trước nói lệnh in sẽ tạm dừng trong khung giờ 1:00–3:00 P.M., câu sau hướng dẫn nơi in khẩn cấp; câu chèn đúng phải nối mạch bằng cách nêu công việc cụ thể của kỹ thuật viên trong lúc bảo trì.",
+          "optionExplanations": [
+            "Giải thích trực tiếp kỹ thuật viên sẽ thay con lăn mòn và cập nhật phần mềm, nối liền mạch giữa thông báo tạm dừng in và hướng dẫn dùng máy dự phòng.",
+            "Nói về thực đơn căng tin tuần tới — lệch hoàn toàn chủ đề bảo trì máy in tầng 3–4.",
+            "Nói về thẻ đỗ xe hết hạn cuối tháng 5 — không liên quan đến máy in hay quy trình bảo trì.",
+            "Nói về lịch định hướng nhân viên mới thứ Hai — phá vỡ mạch hướng dẫn xử lý việc in ấn."
+          ]
         },
         {
           "prompt": "Choose the best word for [4].",
@@ -19241,7 +19472,14 @@
           ],
           "answerIndex": 2,
           "explanation": "Cụm quen thuộc: 'apologize for any inconvenience'.",
-          "question": "Choose the best word for [4]."
+          "question": "Choose the best word for [4].",
+          "singleAnswerReason": "Sau 'We apologize for any', cấu trúc xin lỗi trang trọng đòi hỏi danh từ mang nghĩa tiêu cực 'inconvenience' (sự bất tiện) để khớp ngữ cảnh gián đoạn dịch vụ.",
+          "optionExplanations": [
+            "'convenient' là tính từ mang nghĩa 'thuận tiện'; sau 'any' cần danh từ và phải mang nghĩa bất tiện.",
+            "'convenience' là danh từ nhưng nghĩa tích cực ('sự thuận tiện'), trái ngược với mục đích xin lỗi vì máy in tạm ngừng.",
+            "'inconvenience' là danh từ phù hợp cả ngữ pháp sau 'any' lẫn collocation chuẩn 'apologize for any inconvenience'.",
+            "'inconvenient' là tính từ ('bất tiện'), không thể đứng làm tân ngữ trực tiếp sau 'for any' khi không có danh từ theo sau."
+          ]
         },
         {
           "prompt": "Where should staff print urgent files during maintenance?",
@@ -19254,7 +19492,14 @@
           "answerIndex": 2,
           "explanation": "Thông báo ghi rõ dùng máy in dự phòng tại Room 205.",
           "question": "Where should staff print urgent files during maintenance?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu áp chót nêu rõ: khi có tài liệu cần in gấp trong lúc bảo trì, nhân viên hãy sử dụng máy in dự phòng ở Room 205.",
+          "optionExplanations": [
+            "Sảnh tầng 3 không phải nơi đặt máy in dự phòng; bài chỉ nhắc máy in màu chính ở Floors 3 and 4 đang bảo trì.",
+            "Phòng nghỉ tầng 4 không được nhắc tới; tầng 4 chỉ có máy in chính đang tạm ngưng hoạt động.",
+            "Đúng theo chi tiết trực tiếp 'use the backup printer in Room 205' dành cho tài liệu cần in khẩn cấp.",
+            "Building B hoàn toàn không xuất hiện trong thông báo bảo trì này."
+          ]
         }
       ],
       "wordCount": 80,
@@ -19312,7 +19557,14 @@
           ],
           "answerIndex": 0,
           "explanation": "'out of stock' = hết hàng.",
-          "question": "Choose the best word for [1]."
+          "question": "Choose the best word for [1].",
+          "singleAnswerReason": "Trước danh từ 'stock' và sau 'are currently', cụm giới từ cố định 'out of stock' diễn tả tình trạng sản phẩm hiện đã hết hàng trong kho.",
+          "optionExplanations": [
+            "'out of' kết hợp với 'stock' tạo thành cụm thành ngữ thương mại chuẩn 'out of stock' (hết hàng), khớp với câu kế tiếp nói lô hàng mới sẽ về thứ Ba.",
+            "'away from' chỉ khoảng cách vật lý ('xa khỏi'), không kết hợp với 'stock' để báo hết hàng.",
+            "'off to' diễn tả sự khởi hành tới một nơi ('lên đường đi đâu'), sai nghĩa và cấu trúc.",
+            "'outside' mang nghĩa bên ngoài không gian vật lý, không đi với 'stock' trong ngữ cảnh tồn kho."
+          ]
         },
         {
           "prompt": "Choose the best sentence for [2].",
@@ -19324,7 +19576,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Câu xin lỗi nối mạch hợp lý sau khi báo hết hàng.",
-          "question": "Choose the best sentence for [2]."
+          "question": "Choose the best sentence for [2].",
+          "singleAnswerReason": "Câu trước thông báo ghế công thái học đang hết hàng, câu sau báo lịch hàng mới về vào thứ Ba; câu chèn đúng là lời xin lỗi ngắn gọn cho sự chậm trễ ngoài dự kiến.",
+          "optionExplanations": [
+            "Nối mạch tự nhiên giữa thông báo hết hàng ('Unfortunately...') và phương án khắc phục ('We expect a new shipment...').",
+            "Mâu thuẫn trực tiếp với thông tin sản phẩm đang hết hàng và chưa thể giao cho khách.",
+            "Thông báo đóng cửa hàng vĩnh viễn mâu thuẫn với việc công ty đang chờ lô hàng mới về kho vào thứ Ba.",
+            "Yêu cầu thanh toán tiền mặt tại quầy không liên quan đến email chăm sóc đơn hàng trực tuyến #4829."
+          ]
         },
         {
           "prompt": "Choose the best word for [3].",
@@ -19336,7 +19595,14 @@
           ],
           "answerIndex": 1,
           "explanation": "Trước thứ trong tuần 'Wednesday morning' dùng 'on'.",
-          "question": "Choose the best word for [3]."
+          "question": "Choose the best word for [3].",
+          "singleAnswerReason": "Trước cụm chỉ thứ kết hợp buổi cụ thể ('Wednesday morning'), quy tắc giới từ thời gian bắt buộc dùng 'on'.",
+          "optionExplanations": [
+            "'by' chỉ hạn chót ('chậm nhất vào'), không dùng để báo lịch xuất kho chính xác vào sáng thứ Tư.",
+            "'on' dùng chuẩn xác trước ngày/thứ trong tuần hoặc buổi của một thứ cụ thể ('on Wednesday morning').",
+            "'at' dùng cho mốc giờ cụ thể (như 'at 9:00 a.m.'), không dùng trước 'Wednesday morning'.",
+            "'for' diễn tả khoảng thời gian kéo dài, sai chức năng trước tên ngày cụ thể."
+          ]
         },
         {
           "prompt": "Choose the best word for [4].",
@@ -19348,7 +19614,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Trước danh từ 'invoice' cần tính từ 'total'.",
-          "question": "Choose the best word for [4]."
+          "question": "Choose the best word for [4].",
+          "singleAnswerReason": "Chỗ trống đứng giữa tính từ sở hữu 'your' và danh từ 'invoice', nên cần tính từ 'total' (tổng) để tạo cụm danh từ 'your total invoice' (tổng hóa đơn của bạn).",
+          "optionExplanations": [
+            "'total' là tính từ bổ nghĩa cho danh từ 'invoice', diễn tả mức giảm giá 15% được áp dụng lên tổng giá trị hóa đơn.",
+            "'totally' là trạng từ ('hoàn toàn'), không đứng trực tiếp bổ nghĩa cho danh từ 'invoice'.",
+            "'totaled' là động từ quá khứ/phân từ mang nghĩa 'tổng cộng lại bằng', không dùng để chỉ 'tổng hóa đơn' trong cụm này.",
+            "'totals' là danh từ số nhiều hoặc động từ chia ngôi thứ 3 số ít, sai vị trí bổ nghĩa trước danh từ 'invoice'."
+          ]
         },
         {
           "prompt": "When is the order expected to ship?",
@@ -19361,7 +19634,14 @@
           "answerIndex": 2,
           "explanation": "Email nêu rõ 'your order will ship on Wednesday morning'.",
           "question": "When is the order expected to ship?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu thứ tư khẳng định rõ: 'your order will ship on Wednesday morning' (đơn hàng sẽ được gửi đi vào sáng thứ Tư).",
+          "optionExplanations": [
+            "Thứ Hai không được nhắc đến trong email phản hồi đơn hàng #4829.",
+            "Thứ Ba là ngày lô hàng mới về tới kho ('arrive at our warehouse on Tuesday'), chưa phải ngày gửi đi cho khách.",
+            "Khớp chính xác chi tiết trực tiếp 'your order will ship on Wednesday morning'.",
+            "Thứ Sáu không xuất hiện trong lịch giao hàng của email này."
+          ]
         }
       ],
       "wordCount": 70,
@@ -19632,7 +19912,14 @@
             "To order new uniforms"
           ],
           "answerIndex": 1,
-          "explanation": "Email báo cáo kết quả kiểm tra an toàn và yêu cầu khắc phục 2 lỗi nhỏ."
+          "explanation": "Email báo cáo kết quả kiểm tra an toàn và yêu cầu khắc phục 2 lỗi nhỏ.",
+          "singleAnswerReason": "Câu hỏi mục đích tổng quát: email cảm ơn việc chuẩn bị kiểm tra an toàn hôm qua, báo điểm kiểm toán (96%) của Kho A, chỉ ra 2 lỗi nhỏ cần khắc phục và hạn tải ảnh xác minh.",
+          "optionExplanations": [
+            "Bài không hề lên lịch đào tạo lái xe nâng; 'forklift lane standards' chỉ được nhắc là một tiêu chuẩn đã đạt trong đợt kiểm tra.",
+            "Tóm tắt chính xác mục đích của email từ Safety Compliance Team: báo cáo kết quả kiểm toán an toàn và hướng dẫn các bước khắc phục tiếp theo.",
+            "Không có nội dung nào thông báo đóng cửa nhà kho.",
+            "Email không đề cập đến việc đặt đồng phục mới."
+          ]
         },
         {
           "prompt": "What score did Warehouse A achieve?",
@@ -19643,7 +19930,14 @@
             "100%"
           ],
           "answerIndex": 2,
-          "explanation": "Đoạn văn nêu rõ 'Warehouse A scored 96%'."
+          "explanation": "Đoạn văn nêu rõ 'Warehouse A scored 96%'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu thứ hai trong nội dung email khẳng định rõ: 'Overall, Warehouse A scored 96%'.",
+          "optionExplanations": [
+            "86% là con số sai lệch so với mức 96% ghi trong email.",
+            "90% không xuất hiện trong báo cáo kiểm toán này.",
+            "Khớp trực tiếp chi tiết 'Warehouse A scored 96%' ở câu thứ hai.",
+            "100% không đúng vì kho vẫn còn 2 lỗi nhỏ tại khu vực bốc dỡ hàng."
+          ]
         },
         {
           "prompt": "Where were the minor issues found?",
@@ -19654,7 +19948,14 @@
             "In the parking lot"
           ],
           "answerIndex": 1,
-          "explanation": "Nêu rõ 'two minor issues in the loading bay'."
+          "explanation": "Nêu rõ 'two minor issues in the loading bay'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu thứ ba nêu chính xác vị trí phát hiện sự cố: 'inspectors noted two minor issues in the loading bay'.",
+          "optionExplanations": [
+            "Phòng nghỉ nhân viên không được đề cập trong báo cáo kiểm tra.",
+            "Khớp trực tiếp cụm 'two minor issues in the loading bay' (3 bình chữa cháy cần cập nhật tem và 2 đèn phía trên Dock 4 cần thay).",
+            "Văn phòng chính không phải khu vực được nêu có lỗi.",
+            "Bãi đỗ xe không xuất hiện trong email."
+          ]
         },
         {
           "prompt": "What must supervisors do by October 15?",
@@ -19665,7 +19966,14 @@
             "Close Dock 4 permanently"
           ],
           "answerIndex": 2,
-          "explanation": "Yêu cầu 'resolve both items by October 15 and upload photos'."
+          "explanation": "Yêu cầu 'resolve both items by October 15 and upload photos'.",
+          "singleAnswerReason": "Chi tiết trực tiếp kết hợp diễn đạt lại: câu áp chót yêu cầu 'Please resolve both items by October 15 and upload photos to the compliance portal', tương ứng 'fix the two issues and upload photos'.",
+          "optionExplanations": [
+            "Email không đề cập đến việc đóng tiền phạt.",
+            "Không có yêu cầu tham dự hội thảo an toàn nào trước ngày 15/10.",
+            "Diễn đạt lại chính xác yêu cầu giải quyết cả hai lỗi nhỏ và tải ảnh lên cổng tuân thủ trước ngày 15/10.",
+            "Dock 4 chỉ cần thay hai bóng đèn phía trên, không phải đóng cửa vĩnh viễn."
+          ]
         },
         {
           "prompt": "When is a follow-up visit unnecessary?",
@@ -19676,7 +19984,14 @@
             "When new staff are hired"
           ],
           "answerIndex": 0,
-          "explanation": "Câu cuối: 'No follow-up visit will be required once photos are verified.'"
+          "explanation": "Câu cuối: 'No follow-up visit will be required once photos are verified.'",
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu cuối cùng của email: 'No follow-up visit will be required once photos are verified' (không cần kiểm tra lại trực tiếp sau khi ảnh được xác minh).",
+          "optionExplanations": [
+            "Khớp chính xác điều kiện 'once photos are verified' ở câu cuối email.",
+            "Bài không có điều kiện nào liên quan đến việc đóng cửa nhà kho.",
+            "October 8 là ngày gửi email này, không phải điều kiện miễn kiểm tra lại.",
+            "Việc tuyển nhân viên mới không được nhắc đến trong email."
+          ]
         }
       ],
       "wordCount": 89,
@@ -20137,7 +20452,14 @@
             "May 25"
           ],
           "answerIndex": 1,
-          "explanation": "Tin tuyển dụng ghi 'by May 18'."
+          "explanation": "Tin tuyển dụng ghi 'by May 18'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở Document 1 (Job Posting): dòng cuối tin tuyển dụng ghi rõ hạn nộp hồ sơ là 'Send your resume and cover letter to jobs@brightport.example by May 18'.",
+          "optionExplanations": [
+            "May 15 (trong Document 2) là ngày ứng viên Minh Phạm gửi email ứng tuyển, không phải hạn chót nộp hồ sơ.",
+            "Khớp trực tiếp hạn chót 'by May 18' nêu trong Document 1 (Job Posting).",
+            "May 20 không xuất hiện ở cả hai tài liệu.",
+            "May 25 không xuất hiện trong bài đọc."
+          ]
         },
         {
           "prompt": "How many years of experience does Minh Pham have?",
@@ -20148,7 +20470,14 @@
             "Five years"
           ],
           "answerIndex": 2,
-          "explanation": "Email ghi 'three years of experience'."
+          "explanation": "Email ghi 'three years of experience'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở Document 2 (Email): Minh Phạm viết rõ trong đoạn thân bài 'I have three years of experience tracking sea shipments and creating inventory dashboards in Excel'.",
+          "optionExplanations": [
+            "Một năm là ít hơn số kinh nghiệm thực tế 3 năm mà Minh nêu trong Document 2.",
+            "Hai năm (2+ years) là mức yêu cầu tối thiểu trong Document 1, còn kinh nghiệm thực tế của Minh ở Document 2 là 3 năm.",
+            "Khớp chính xác chi tiết 'three years of experience' trong Document 2.",
+            "Năm năm không có trong email của ứng viên."
+          ]
         },
         {
           "prompt": "Which requirement from the posting did Minh omit from the email attachments?",
@@ -20159,7 +20488,14 @@
             "Subject code"
           ],
           "answerIndex": 1,
-          "explanation": "Tin tuyển dụng yêu cầu 'resume and cover letter', nhưng Minh chỉ viết 'Attached are my resume and references'."
+          "explanation": "Tin tuyển dụng yêu cầu 'resume and cover letter', nhưng Minh chỉ viết 'Attached are my resume and references'.",
+          "singleAnswerReason": "Đối chiếu liên văn bản (Document 1 & Document 2): Document 1 yêu cầu gửi 'resume and cover letter', nhưng trong Document 2 Minh chỉ đính kèm 'Attached are my resume and references' nên đã thiếu thư xin việc (cover letter).",
+          "optionExplanations": [
+            "Hồ sơ (resume) đã được Minh đính kèm đầy đủ theo câu 'Attached are my resume and references' ở Document 2.",
+            "Đúng vì đối chiếu giữa yêu cầu của Document 1 (resume and cover letter) và phần đính kèm ở Document 2 (resume and references) cho thấy thiếu 'cover letter'.",
+            "Kỹ năng Excel không bị bỏ sót; Minh nêu rõ kinh nghiệm lập bảng điều khiển bằng Excel trong thân email Document 2.",
+            "Mã vị trí JLC-09 đã được ghi đúng ở dòng tiêu đề 'Application for JLC-09' trong Document 2."
+          ]
         },
         {
           "prompt": "Did Minh follow the subject line instruction?",
@@ -20170,7 +20506,14 @@
             "He called instead"
           ],
           "answerIndex": 0,
-          "explanation": "Subject ghi 'Application for JLC-09'."
+          "explanation": "Subject ghi 'Application for JLC-09'.",
+          "singleAnswerReason": "Đối chiếu liên văn bản (Document 1 & Document 2): Document 1 yêu cầu 'Mention code JLC-09 in the subject line', và dòng Subject của Document 2 ghi đúng 'Application for JLC-09'.",
+          "optionExplanations": [
+            "Đúng vì dòng Subject ở Document 2 có ghi mã 'JLC-09' đúng như chỉ dẫn ở Document 1.",
+            "Sai vì dòng Subject trong Document 2 không hề để trống.",
+            "Sai vì mã JLC-09 trên tiêu đề email trùng khớp hoàn toàn với yêu cầu ở Document 1.",
+            "Sai vì ứng viên liên hệ qua email tới jobs@brightport.example chứ không gọi điện."
+          ]
         },
         {
           "prompt": "When is Minh available for an interview?",
@@ -20181,7 +20524,14 @@
             "After May 30"
           ],
           "answerIndex": 1,
-          "explanation": "'available for an interview any afternoon next week'."
+          "explanation": "'available for an interview any afternoon next week'.",
+          "singleAnswerReason": "Chi tiết trực tiếp ở câu cuối Document 2 (Email): ứng viên cho biết 'I am available for an interview any afternoon next week'.",
+          "optionExplanations": [
+            "Ứng viên ghi rõ là buổi chiều ('any afternoon'), không phải buổi sáng.",
+            "Khớp chính xác câu cuối của Document 2: 'available for an interview any afternoon next week'.",
+            "Không có chi tiết nào nói ứng viên chỉ rảnh cuối tuần.",
+            "Mốc thời gian sau ngày 30 tháng 5 không xuất hiện trong cả hai văn bản."
+          ]
         }
       ],
       "wordCount": 102,

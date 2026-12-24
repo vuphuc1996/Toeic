@@ -1,0 +1,117 @@
+{
+  "phase": "6B.1",
+  "title": "PHASE 6B.1 — READING EXPLANATION ENRICHMENT PILOT",
+  "date": "2026-12-23",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "verifiedRemoteMainHead": "3195a18c8665b7dee89e787ca20d6011cfd6a15b",
+  "candidateBranch": "candidate",
+  "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateModified": false,
+  "gitStatus": {
+    "commit": "NOT_COMMITTED",
+    "push": "NOT_PUSHED",
+    "reason": "Môi trường thực thi không có thư mục .git cục bộ, không có gh CLI và không có token đẩy GitHub."
+  },
+  "baseline": {
+    "readingLibraryPath": "data/readings/reading-library.json",
+    "totalPassages": 162,
+    "totalQuestions": 810,
+    "byPart": {
+      "Part 6": { "passages": 28, "questions": 140 },
+      "Part 7": { "passages": 121, "questions": 605 },
+      "Part 5 (archived-reading-part5)": { "passages": 13, "questions": 65 }
+    },
+    "byStatus": {
+      "approved": 77,
+      "verified": 12,
+      "internal-editorial-reviewed": 10,
+      "reserve-pending-independent-review": 22,
+      "archived-reading-part5": 13,
+      "missingStatus": 28
+    },
+    "hashes": {
+      "readingLibrarySha1Before": "738f10c92de454b5c973b347453a494fa67fde57",
+      "readingLibrarySha1After": "1671168907277e6f4f908e0d6d006fccdd91007e",
+      "readingLibrarySha256Before": "375c3bdedac91408fdc8450f4f017252f7544c319d29281dde7cca0b0be9b212",
+      "readingLibrarySha256After": "562f1492b254c8f89dcd895321b706df66267db5d38d5624a2163019429ace07",
+      "readingsDirSha256Before": "7189ef7fcc6dc7c90341c471c10a68f0e12f1b2f069f7540c77887b1da7ed7c0",
+      "readingsDirSha256After": "44d73854d94b9fdcbb706ab76efc81cdbe6c37f1dc3e94fd5bd669a7d5ad0945",
+      "dataDirSha256Before": "5a25944d0d3971a11bf2ef6130a7ba3261ecc86c5d571badc85fb4dee1581df4",
+      "dataDirSha256After": "96f592147d9da098486521c8effd1e6fc2ebcc5ef54a436773965eb8e1c91745"
+    }
+  },
+  "pilotScope": {
+    "totalPassagesEnriched": 10,
+    "part6PassagesEnriched": 5,
+    "part7PassagesEnriched": 5,
+    "totalQuestionsEnriched": 50,
+    "nonPilotPart6And7PassagesUntouched": 139,
+    "nonPilotPart6And7QuestionsUntouched": 695,
+    "archivedPart5PassagesUntouched": 13,
+    "archivedPart5QuestionsUntouched": 65,
+    "addedFieldsOnly": ["singleAnswerReason", "optionExplanations"],
+    "passages": [
+      { "id": "lr-part6-550-01", "part": "Part 6", "editorialStatus": "verified", "level": "B1", "topic": "OFFICE", "documentType": "Notice", "questions": 5 },
+      { "id": "lr-part6-550-02", "part": "Part 6", "editorialStatus": "verified", "level": "B1", "topic": "CUSTOMER", "documentType": "Email", "questions": 5 },
+      { "id": "lr-part6-cafeteria-menu", "part": "Part 6", "editorialStatus": "approved", "level": "A2", "topic": "FOOD", "documentType": "Announcement", "questions": 5 },
+      { "id": "lr-part6-invoice-clarification", "part": "Part 6", "editorialStatus": "approved", "level": "B2", "topic": "FINANCE", "documentType": "Email", "questions": 5 },
+      { "id": "lr-part6-policy-remote-stipend", "part": "Part 6", "editorialStatus": "approved", "level": "B2", "topic": "HR", "documentType": "Policy", "questions": 5 },
+      { "id": "lr-part7-550-01", "part": "Part 7", "editorialStatus": "verified", "level": "B1", "topic": "QUALITY", "documentType": "Email", "questions": 5 },
+      { "id": "lr-part7-550-06", "part": "Part 7", "editorialStatus": "verified", "level": "B2", "topic": "CAREER", "documentType": "Double Passage", "questions": 5 },
+      { "id": "lr-part7-museum-schedule", "part": "Part 7", "editorialStatus": "approved", "level": "A2", "topic": "Events & Tourism", "documentType": "Schedule", "questions": 5 },
+      { "id": "lr-part7-chat-booth-setup", "part": "Part 7", "editorialStatus": "approved", "level": "B1", "topic": "EVENT", "documentType": "Chat Chain", "questions": 5 },
+      { "id": "lr-part7-triple-office-catering", "part": "Part 7", "editorialStatus": "approved", "level": "C1", "topic": "FOOD", "documentType": "Triple Passage", "questions": 5 }
+    ]
+  },
+  "runtimeFixes": [
+    {
+      "file": "assets/js/modules/content.js",
+      "line": 1127,
+      "issue": "#/reading gọi formatExplanationHtml mà thiếu dedupeLetterLines: true khiến singleAnswerReason bị bỏ qua và chỉ hiển thị explanation cũ.",
+      "fix": "Truyền thêm dedupeLetterLines: true trong readingQ(); các bài chưa enrich (hasAllChoiceExps=false) giữ nguyên hành vi 100%."
+    },
+    {
+      "file": "assets/js/modules/content.js",
+      "line": 1199,
+      "issue": "readingConfirm() lưu questionReviewBank thiếu singleAnswerReason và choiceExplanations/optionExplanations nên Review Bank (#/review) không có dữ liệu chi tiết từ phiên học #/reading.",
+      "fix": "Bổ sung singleAnswerReason và choiceExplanations vào snapshot của recordQuestionReview() giống luồng Mock Test."
+    }
+  ],
+  "editorialAudit": {
+    "enrichedQuestionsVerified": 50,
+    "singleAnswerReasonMaxLength": 223,
+    "optionExplanationMaxLength": 156,
+    "reviewBankTruncationRisk": false,
+    "boilerplateHits": 0,
+    "hardcodedLetterLeaks": 0,
+    "permutationChecksPassed": 1200
+  },
+  "verification": {
+    "build": "PASS",
+    "lint": "PASS (0 warnings, 0 errors)",
+    "phase6b1TestSuite": "qa/test_phase6b1_reading_pilot.mjs — PASS",
+    "regressionSuitesExecutedAndPassed": [
+      "qa/test_phase6a_part5.mjs",
+      "qa/test_phase5_vocabulary.mjs",
+      "qa/test_phase4a_grammar_srs.mjs",
+      "qa/test_phase4b_grammar_expansion.mjs",
+      "qa/test_data_cache_update.mjs",
+      "qa/test_storage_integrity.mjs",
+      "qa/test_p0.mjs",
+      "qa/test_p1a.mjs",
+      "qa/test_p1b.mjs",
+      "qa/test_srs_classification.mjs",
+      "qa/test_flashcard_learning_flow.mjs",
+      "qa/test_hardening_phase.mjs",
+      "qa/test_grammar_shuffle_explanations.mjs",
+      "qa/test_finalization.mjs",
+      "qa/test_quality_corrections.mjs",
+      "qa/test_master_task.mjs",
+      "qa/test_global_loading_and_interaction_lock.mjs"
+    ],
+    "protectedDirectoriesVerifiedUnchanged": 9,
+    "manifestEntriesVerified": 88,
+    "swCacheVersionChanged": false
+  }
+}
