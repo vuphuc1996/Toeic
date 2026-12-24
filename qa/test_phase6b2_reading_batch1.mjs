@@ -64,6 +64,24 @@ const BATCH1_6B2_IDS = new Set([
   'lr-part7-triple-conference-refund'
 ]);
 
+const BATCH2_6B3_IDS = new Set([
+  'lr-part6-warehouse-safety-memo',
+  'lr-part6-employee-survey',
+  'lr-part6-hotel-spa-promo',
+  'mega-part6-green-office',
+  'lr-part6-branch-opening',
+  'lr-part7-550-05',
+  'lr-part7-museum-membership',
+  'lr-part7-clinic-lab-results',
+  'lr-part7-product-review',
+  'lr-part7-invoice-dispute-email',
+  'lr-part7-job-posting-qa-lead',
+  'lr-part7-double-catering-order',
+  'lr-part7-double-warranty-service',
+  'lr-part7-article-port-expansion',
+  'lr-part7-triple-office-relocation'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -195,7 +213,8 @@ function checkBatch1DataAndFormatting() {
   for (const r of readings) {
     const isPilot = PILOT_6B1_IDS.has(r.id);
     const isBatch1 = BATCH1_6B2_IDS.has(r.id);
-    assert(!(isPilot && isBatch1), `Passage cannot be in both 6B.1 and 6B.2: ${r.id}`);
+    const isBatch2 = BATCH2_6B3_IDS.has(r.id);
+    assert([isPilot, isBatch1, isBatch2].filter(Boolean).length <= 1, `Passage cannot overlap batches: ${r.id}`);
 
     const questions = r.questions || [];
     const hasAllEnrichedFields = questions.length > 0 && questions.every(q =>
@@ -213,7 +232,7 @@ function checkBatch1DataAndFormatting() {
       if (r.part === 'Part 7') batch1P7++;
     }
 
-    if (isPilot || isBatch1) {
+    if (isPilot || isBatch1 || isBatch2) {
       assert(hasAllEnrichedFields, `Expected enriched passage ${r.id} to have complete explanations`);
       enrichedTotal++;
       enrichedIds.add(r.id);
@@ -236,12 +255,8 @@ function checkBatch1DataAndFormatting() {
     }
 
     if (r.id === 'lr-part7-550-05') {
-      assert.equal(r.editorialStatus, 'verified', 'lr-part7-550-05 must remain editorialStatus=verified');
-      assert.equal(r.part, 'Part 7', 'lr-part7-550-05 must remain Part 7');
-      for (const [qi, q] of questions.entries()) {
-        assert.equal(q.singleAnswerReason, undefined, `lr-part7-550-05#${qi} must not have singleAnswerReason`);
-        assert.equal(q.optionExplanations, undefined, `lr-part7-550-05#${qi} must not have optionExplanations`);
-      }
+      assert.equal(r.editorialStatus, 'verified', 'lr-part7-550-05 must preserve editorialStatus=verified');
+      assert.equal(r.part, 'Part 7', 'lr-part7-550-05 must preserve Part 7');
     }
 
     for (const [qi, q] of questions.entries()) {
@@ -249,7 +264,7 @@ function checkBatch1DataAndFormatting() {
       assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < 4, `Invalid answerIndex on ${r.id}#${qi}`);
       assert(String(q.explanation || '').trim().length > 0, `Missing legacy explanation on ${r.id}#${qi}`);
 
-      if (isPilot || isBatch1) {
+      if (isPilot || isBatch1 || isBatch2) {
         if (isPilot) pilotQuestions++;
         if (isBatch1) batch1Questions++;
 
@@ -300,16 +315,16 @@ function checkBatch1DataAndFormatting() {
   assert.equal(batch1P6, 5);
   assert.equal(batch1P7, 10);
   assert.equal(batch1Questions, EXPECTED_BATCH1_QUESTIONS);
-  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES);
+  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES + 15);
   assert.equal(permChecks, EXPECTED_BATCH1_QUESTIONS * 24);
-  assert.equal(remainingApprovedVerified, 64);
-  assert.equal(remainingApproved, 63);
-  assert.equal(remainingVerified, 1);
-  assert.equal(remainingApprovedPart6, 10);
-  assert.equal(remainingApprovedPart7, 53);
+  assert.equal(remainingApprovedVerified, 49);
+  assert.equal(remainingApproved, 49);
+  assert.equal(remainingVerified, 0);
+  assert.equal(remainingApprovedPart6, 5);
+  assert.equal(remainingApprovedPart7, 44);
   assert.equal(remainingVerifiedPart6, 0);
-  assert.equal(remainingVerifiedPart7, 1);
-  assert.deepEqual(remainingVerifiedIds, ['lr-part7-550-05']);
+  assert.equal(remainingVerifiedPart7, 0);
+  assert.deepEqual(remainingVerifiedIds, []);
 
   return {
     totalPassages: readings.length,

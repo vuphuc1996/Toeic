@@ -62,6 +62,24 @@ const BATCH1_6B2_IDS = new Set([
   'lr-part7-triple-conference-refund'
 ]);
 
+const BATCH2_6B3_IDS = new Set([
+  'lr-part6-warehouse-safety-memo',
+  'lr-part6-employee-survey',
+  'lr-part6-hotel-spa-promo',
+  'mega-part6-green-office',
+  'lr-part6-branch-opening',
+  'lr-part7-550-05',
+  'lr-part7-museum-membership',
+  'lr-part7-clinic-lab-results',
+  'lr-part7-product-review',
+  'lr-part7-invoice-dispute-email',
+  'lr-part7-job-posting-qa-lead',
+  'lr-part7-double-catering-order',
+  'lr-part7-double-warranty-service',
+  'lr-part7-article-port-expansion',
+  'lr-part7-triple-office-relocation'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -219,7 +237,7 @@ function checkReadingPilotDataAndFormatting() {
           const decoded = stripTags(html);
           assert(decoded.includes(q.singleAnswerReason), `singleAnswerReason missing in rendered HTML on ${r.id}#${qi}`);
         }
-      } else if (!BATCH1_6B2_IDS.has(r.id)) {
+      } else if (!BATCH1_6B2_IDS.has(r.id) && !BATCH2_6B3_IDS.has(r.id)) {
         assert.equal(q.singleAnswerReason, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
         assert.equal(q.optionExplanations, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
       }

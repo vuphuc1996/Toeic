@@ -13,7 +13,7 @@ const EXPECTED_DATA_FILES = 89;
 const EXPECTED_PROTECTED = {
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
-  'data/readings': { count: 1, sha256: 'f73aa6c3be649541d5d2e45a0f5270bdd34b6bd767ae33be62cfa808f6030e27' },
+  'data/readings': { count: 1, sha256: 'fdd6ac9f8a41a31efba0fb1cdf4d90943fe49aae66061c00204f833baf17bdf2' },
   'data/listening': { count: 1, sha256: '8f36695afa74b8082d2c2deb0c4dee2f3ec54c347da48daecb1b848757d4089c' },
   'data/ielts': { count: 4, sha256: 'f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d' },
   'data/learning-path': { count: 11, sha256: 'a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751' },

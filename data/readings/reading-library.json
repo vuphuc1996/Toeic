@@ -11887,7 +11887,14 @@
             "D"
           ],
           "evidenceText": "paper consumption has [1] fallen by 55 percent",
-          "evidence": "paper consumption has [1] fallen by 55 percent"
+          "evidence": "paper consumption has [1] fallen by 55 percent",
+          "singleAnswerReason": "Chủ ngữ 'paper consumption' đi cùng trợ động từ 'has' để chia thì hiện tại hoàn thành diễn tả kết quả kéo dài đến hiện tại ('has _____ by 55 percent'), nên cần quá khứ phân từ (V3) là 'fallen'.",
+          "optionExplanations": [
+            "Sai dạng động từ: 'fall' là động từ nguyên mẫu (V0), không dùng sau trợ động từ 'has' của thì hiện tại hoàn thành.",
+            "Sai thì: 'fell' là dạng quá khứ đơn (V2), không kết hợp sau 'has'.",
+            "Đúng: 'fallen' là quá khứ phân từ (V3) của 'fall', tạo thì hiện tại hoàn thành 'has fallen' (đã giảm 55%).",
+            "Sai dạng động từ: 'falling' là hiện tại phân từ (V-ing), phải đi sau 'be' hoặc 'has been' chứ không đứng ngay sau 'has'."
+          ]
         },
         {
           "id": "mega-rd-09-q2",
@@ -11907,7 +11914,14 @@
             "D"
           ],
           "evidenceText": "[2] Encouraged by these results, management will install",
-          "evidence": "[2] Encouraged by these results, management will install"
+          "evidence": "[2] Encouraged by these results, management will install",
+          "singleAnswerReason": "Câu trước cho biết sáng kiến đã tiết kiệm gần $4,200; câu sau có chủ ngữ sau dấu phẩy là 'management' (ban quản lý là đối tượng 'được khích lệ bởi những kết quả này'), nên mệnh đề rút gọn đầu câu phải dùng quá khứ phân từ 'Encouraged'.",
+          "optionExplanations": [
+            "Sai dạng động từ: 'Encourage' là động từ nguyên mẫu, không dùng mở đầu cụm phân từ rút gọn đồng chủ ngữ.",
+            "Sai nghĩa chủ động: 'Encouraging' mang nghĩa 'gây khích lệ/đang động viên', không phù hợp vì 'management' không thể đi với 'by these results' theo nghĩa bị động.",
+            "Đúng: 'Encouraged' là quá khứ phân từ rút gọn từ 'Being encouraged by these results', khớp nghĩa bị động với chủ ngữ 'management'.",
+            "Sai chia thì: 'Encourages' là động từ chia ngôi thứ ba số ít, đứng đầu câu trước giới từ 'by' là sai cấu trúc."
+          ]
         },
         {
           "id": "mega-rd-09-q3",
@@ -11927,7 +11941,14 @@
             "D"
           ],
           "evidenceText": "can also [3] participate in",
-          "evidence": "can also [3] participate in"
+          "evidence": "can also [3] participate in",
+          "singleAnswerReason": "Sau động từ khuyết thiếu 'can' (cách ly bởi trạng từ 'also' trong 'Employees can also _____ in'), động từ chính bắt buộc giữ nguyên mẫu không 'to' là 'participate'.",
+          "optionExplanations": [
+            "Đúng: 'participate' là động từ nguyên mẫu (V0), đi đúng sau động từ khuyết thiếu 'can' ('can also participate in').",
+            "Sai chia ngôi: 'participates' thêm '-s', không dùng sau động từ khuyết thiếu 'can' và chủ ngữ số nhiều 'Employees'.",
+            "Sai thì: 'participated' là quá khứ/phân từ, sai ngữ pháp khi đi ngay sau 'can'.",
+            "Sai dạng động từ: 'participating' là V-ing, không đi trực tiếp sau 'can' ở thể chủ động đơn."
+          ]
         },
         {
           "id": "mega-rd-09-q4",
@@ -11947,7 +11968,14 @@
             "D"
           ],
           "evidenceText": "Every small habit [4] contributes to",
-          "evidence": "Every small habit [4] contributes to"
+          "evidence": "Every small habit [4] contributes to",
+          "singleAnswerReason": "Chủ ngữ là cụm danh từ số ít bắt đầu bằng 'Every' ('Every small habit') và câu diễn tả chân lý chung ở hiện tại đơn, nên động từ phải chia ở ngôi thứ ba số ít là 'contributes'.",
+          "optionExplanations": [
+            "Sai chia ngôi: 'contribute' là dạng nguyên mẫu/số nhiều, không hợp với chủ ngữ số ít 'Every small habit'.",
+            "Đúng: 'contributes' chia ngôi thứ ba số ít thì hiện tại đơn, hòa hợp chính xác với 'Every small habit'.",
+            "Sai dạng động từ: 'contributing' là V-ing, không thể làm động từ chính chia thì của mệnh đề khi thiếu trợ động từ 'be'.",
+            "Sai thì: 'contributed' là quá khứ đơn, không phù hợp với nhận định khái quát ở hiện tại của bài viết."
+          ]
         },
         {
           "id": "mega-rd-09-q5",
@@ -11968,7 +11996,14 @@
           ],
           "evidenceText": "saved nearly $4,200 in toner and paper costs during the third quarter",
           "evidence": "saved nearly $4,200 in toner and paper costs during the third quarter",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Bài viết nêu chính xác số tiền tiết kiệm được nhờ giảm giấy và mực in trong quý 3: 'This change alone saved nearly $4,200 in toner and paper costs during the third quarter.'",
+          "optionExplanations": [
+            "Sai số liệu: Con số '$550' nhầm lẫn từ tỷ lệ giảm tiêu thụ giấy 55 phần trăm ('55 percent').",
+            "Sai số liệu: '$1,400' không có trong báo cáo kết quả quý 3 của sáng kiến văn phòng xanh.",
+            "Đúng: Văn bản ghi rõ sự thay đổi này giúp tiết kiệm gần $4,200 ('nearly $4,200') chi phí mực in và giấy trong quý 3.",
+            "Sai số liệu: '$5,500' bị suy diễn nhầm từ con số 55% chứ không phải số tiền tiết kiệm được."
+          ]
         }
       ],
       "wordCount": 102,
@@ -15118,7 +15153,14 @@
             "D"
           ],
           "evidenceText": "BreezeMax Tower Fan",
-          "evidence": "BreezeMax Tower Fan"
+          "evidence": "BreezeMax Tower Fan",
+          "singleAnswerReason": "Câu mở đầu bài đánh giá của khách hàng nêu rõ tên sản phẩm đã mua: 'I bought the BreezeMax Tower Fan last week.' ('Tower Fan' = quạt tháp).",
+          "optionExplanations": [
+            "Sai sản phẩm: Ông Reyes không mua máy điều hòa ('air conditioner') mà mua quạt tháp.",
+            "Đúng: Sản phẩm được nêu rõ ngay câu đầu là chiếc quạt tháp BreezeMax ('BreezeMax Tower Fan').",
+            "Sai sản phẩm: Máy sưởi ('space heater') không được nhắc tới trong bài đánh giá.",
+            "Sai sản phẩm: Thiết bị được mua là quạt làm mát phòng ngủ, không phải máy lọc không khí ('air purifier')."
+          ]
         },
         {
           "id": "lr-rd-33-q2",
@@ -15138,7 +15180,14 @@
             "D"
           ],
           "evidenceText": "super quiet at night and cools my bedroom quickly",
-          "evidence": "super quiet at night and cools my bedroom quickly"
+          "evidence": "super quiet at night and cools my bedroom quickly",
+          "singleAnswerReason": "Ông Reyes khen hai điểm nổi bật của quạt ở câu thứ hai: 'It is super quiet at night and cools my bedroom quickly.' (diễn đạt lại là 'Quiet operation and fast cooling').",
+          "optionExplanations": [
+            "Sai chi tiết: Khách hàng không bình luận gì về giá rẻ ('Low price') của sản phẩm.",
+            "Đúng: 'Quiet operation and fast cooling' diễn đạt lại chính xác cụm 'super quiet at night and cools my bedroom quickly'.",
+            "Sai chi tiết: Độ dài dây điện ('Long power cord') không được nhắc trong đánh giá.",
+            "Sai chi tiết: Sản phẩm dùng điều khiển từ xa có pin chứ không đề cập tính năng điều khiển bằng giọng nói ('Voice control')."
+          ]
         },
         {
           "id": "lr-rd-33-q3",
@@ -15158,7 +15207,14 @@
             "D"
           ],
           "evidenceText": "remote control battery was missing",
-          "evidence": "remote control battery was missing"
+          "evidence": "remote control battery was missing",
+          "singleAnswerReason": "Khách hàng phàn nàn rõ về linh kiện bị thiếu trong hộp: 'My only complaint is that the remote control battery was missing from the box'.",
+          "optionExplanations": [
+            "Sai bộ phận: Sách hướng dẫn sử dụng ('user manual') không bị thiếu.",
+            "Đúng: Trong hộp sản phẩm bị thiếu viên pin của điều khiển từ xa ('remote control battery'), buộc khách phải tự mua.",
+            "Sai bộ phận: Đế quạt ('stand base') không được nhắc là bị thiếu.",
+            "Sai bộ phận: Phiếu bảo hành ('warranty card') không phải vật bị thiếu trong hộp."
+          ]
         },
         {
           "id": "lr-rd-33-q4",
@@ -15178,7 +15234,14 @@
             "D"
           ],
           "evidenceText": "mail you a spare battery pack plus a $10 gift card",
-          "evidence": "mail you a spare battery pack plus a $10 gift card"
+          "evidence": "mail you a spare battery pack plus a $10 gift card",
+          "singleAnswerReason": "Trong phần phản hồi, quản lý cửa hàng đề xuất mức đền bù cụ thể: 'we will mail you a spare battery pack plus a $10 gift card.'",
+          "optionExplanations": [
+            "Sai hình thức đền bù: Quản lý không hoàn tiền 100% ('full refund') cho chiếc quạt.",
+            "Đúng: Cửa hàng sẽ gửi qua bưu điện một bộ pin dự phòng kèm thẻ quà tặng trị giá $10 ('a spare battery pack plus a $10 gift card').",
+            "Sai hình thức đền bù: Khách hàng không được đổi nguyên một chiếc quạt mới ('brand-new fan').",
+            "Sai hình thức đền bù: Ưu đãi miễn phí vận chuyển cả năm ('Free shipping for a year') không có trong phản hồi."
+          ]
         },
         {
           "id": "lr-rd-33-q5",
@@ -15198,7 +15261,14 @@
             "D"
           ],
           "evidenceText": "with your order number",
-          "evidence": "with your order number"
+          "evidence": "with your order number",
+          "singleAnswerReason": "Quản lý hướng dẫn thông tin cần đính kèm khi liên hệ: 'Please stop by our Customer Care desk or email support@breezemax.com with your order number'.",
+          "optionExplanations": [
+            "Sai yêu cầu: Quản lý không yêu cầu chụp ảnh vỏ hộp ('photo of the box').",
+            "Đúng: Ông Reyes cần cung cấp mã đơn hàng ('order number') khi ghé quầy hoặc gửi email cho bộ phận hỗ trợ.",
+            "Sai yêu cầu: Số điện thoại nhà riêng ('home phone') không phải thông tin được yêu cầu gửi qua email.",
+            "Sai yêu cầu: Cửa hàng không đòi hỏi thông tin thẻ tín dụng ('credit card') để gửi bù pin và quà tặng."
+          ]
         }
       ],
       "wordCount": 92,
@@ -15249,7 +15319,14 @@
             "D"
           ],
           "evidenceText": "the branch [1] features self-service",
-          "evidence": "the branch [1] features self-service"
+          "evidence": "the branch [1] features self-service",
+          "singleAnswerReason": "Chủ ngữ số ít 'the branch' cần động từ chính chia thì hiện tại đơn mô tả đặc điểm thiết kế sẵn có của chi nhánh mới ('the branch _____ self-service video teller kiosks'), nên đáp án đúng là 'features'.",
+          "optionExplanations": [
+            "Đúng: 'features' chia ở ngôi thứ ba số ít hiện tại đơn, phù hợp với chủ ngữ 'the branch' và tân ngữ trực tiếp phía sau.",
+            "Sai dạng động từ: 'featuring' là V-ing, khiến cả câu thiếu động từ chính chia thì.",
+            "Sai cấu trúc: 'featured of' vừa sai thì vừa thừa giới từ 'of' vì 'feature' là ngoại động từ đi trực tiếp với tân ngữ.",
+            "Sai chia ngôi: 'feature' là dạng số nhiều/nguyên mẫu, không hòa hợp với chủ ngữ số ít 'the branch'."
+          ]
         },
         {
           "id": "lr-rd-34-q2",
@@ -15269,7 +15346,14 @@
             "D"
           ],
           "evidenceText": "will [2] receive a $150",
-          "evidence": "will [2] receive a $150"
+          "evidence": "will [2] receive a $150",
+          "singleAnswerReason": "Sau trợ động từ tương lai 'will' ('Visitors who open a checking account during opening week will _____ a $150 welcome bonus'), động từ chính phải ở dạng nguyên mẫu là 'receive'.",
+          "optionExplanations": [
+            "Đúng: 'receive' là động từ nguyên mẫu (V0) đi sau 'will', diễn tả quyền lợi khách hàng sẽ nhận được.",
+            "Sai dạng động từ: 'receiving' là V-ing, không đi trực tiếp sau 'will' khi thiếu 'be'.",
+            "Sai dạng động từ: 'received' là quá khứ/phân từ, không đứng ngay sau 'will' ở câu chủ động.",
+            "Sai chia ngôi: 'receives' có '-s', sai ngữ pháp sau động từ khuyết thiếu 'will'."
+          ]
         },
         {
           "id": "lr-rd-34-q3",
@@ -15289,7 +15373,14 @@
             "D"
           ],
           "evidenceText": "[3] In addition, extended weekday hours",
-          "evidence": "[3] In addition, extended weekday hours"
+          "evidence": "[3] In addition, extended weekday hours",
+          "singleAnswerReason": "Câu trước nói về tiền thưởng $150 khi mở tài khoản; câu sau giới thiệu thêm tiện ích bổ sung là giờ mở cửa kéo dài đến 7 giờ tối, nên từ nối bổ sung phù hợp là 'In addition'.",
+          "optionExplanations": [
+            "Đúng: 'In addition' (Ngoài ra/Thêm vào đó) nối tiếp mạch thông tin tích cực từ ưu đãi tiền thưởng sang giờ giao dịch mở rộng.",
+            "Sai nghĩa: 'However' diễn tả sự tương phản, không phù hợp vì hai câu đều liệt kê điểm tiện lợi của chi nhánh mới.",
+            "Sai nghĩa: 'Otherwise' (nếu không thì) chỉ hậu quả trái chiều, không ăn nhập với mạch thông báo tiện ích.",
+            "Sai nghĩa: 'Instead' (thay vào đó) chỉ sự thay thế, trong khi giờ mở rộng là tiện ích cộng thêm chứ không thay cho tiền thưởng."
+          ]
         },
         {
           "id": "lr-rd-34-q4",
@@ -15309,7 +15400,14 @@
             "D"
           ],
           "evidenceText": "[4] at the adjacent Market Garage",
-          "evidence": "[4] at the adjacent Market Garage"
+          "evidence": "[4] at the adjacent Market Garage",
+          "singleAnswerReason": "Để chỉ địa điểm đỗ xe cụ thể tại một tòa nhà/nhà xe ('_____ the adjacent Market Garage'), tiếng Anh dùng giới từ chỉ vị trí xác định 'at'.",
+          "optionExplanations": [
+            "Đúng: Giới từ 'at' chỉ địa điểm cụ thể là nhà xe Market Garage kế bên ('validated... at the adjacent Market Garage').",
+            "Sai giới từ: 'on' dùng cho bề mặt hoặc tên đường chứ không dùng tự nhiên trước tên một bãi/nhà xe cụ thể.",
+            "Sai giới từ: 'into' chỉ hướng chuyển động đi vào bên trong, không phù hợp với hành động xác thực vé đỗ xe tại điểm cố định.",
+            "Sai giới từ: 'from' chỉ xuất phát điểm ('từ'), không diễn đạt nơi áp dụng xác thực vé đỗ xe miễn phí 2 giờ."
+          ]
         },
         {
           "id": "lr-rd-34-q5",
@@ -15330,7 +15428,14 @@
           ],
           "evidenceText": "extended weekday hours until 7:00 P.M.",
           "evidence": "extended weekday hours until 7:00 P.M.",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Thông báo ghi trực tiếp khung giờ kéo dài các ngày làm việc trong tuần: 'extended weekday hours until 7:00 P.M. will accommodate busy commuters.'",
+          "optionExplanations": [
+            "Sai giờ: '5:00 P.M.' không được đề cập; đây có thể là giờ đóng cửa thông thường chứ không phải giờ mở rộng của chi nhánh.",
+            "Sai giờ: '6:00 P.M.' không xuất hiện trong thông báo khai trương chi nhánh mới.",
+            "Đúng: Chi nhánh áp dụng giờ mở cửa kéo dài các ngày trong tuần đến '7:00 P.M.' để phục vụ người đi làm.",
+            "Sai giờ: '8:00 P.M.' vượt quá mốc 7 giờ tối được nêu rõ trong bài."
+          ]
         }
       ],
       "wordCount": 90,
@@ -16535,7 +16640,14 @@
             "Increased the total price"
           ],
           "answerIndex": 0,
-          "explanation": "'substituted fresh fruit cups with the 20 vegan boxes at no extra cost.'"
+          "explanation": "'substituted fresh fruit cups with the 20 vegan boxes at no extra cost.'",
+          "singleAnswerReason": "Đối chiếu Document 1 (đơn hàng yêu cầu bánh quy giòn không gluten kèm phần ăn chay) với Document 2 (email xác nhận của Harvest Bakery): tiệm hết bánh nên đã đổi sang hoa quả tươi ('we ran out of gluten-free crackers... so we substituted fresh fruit cups with the 20 vegan boxes').",
+          "optionExplanations": [
+            "Đúng: Document 2 xác nhận tiệm bánh đã thay thế bánh quy không gluten (theo yêu cầu ở Document 1) bằng các phần hoa quả tươi ('fresh fruit cups').",
+            "Sai giờ giao: Cả Document 1 và Document 2 đều giữ nguyên giờ giao lúc 11:45 a.m., không đổi sang 12:45 p.m.",
+            "Sai số lượng: Đơn đặt 3 bình cà phê ('3 Coffee Urns') không có thay đổi nào thành 4 bình.",
+            "Sai giá: Document 2 khẳng định tổng hóa đơn vẫn giữ nguyên $775 và đổi món không thu thêm phí."
+          ]
         },
         {
           "prompt": "How much does one Vegan Wrap Box cost?",
@@ -16546,7 +16658,14 @@
             "$20"
           ],
           "answerIndex": 0,
-          "explanation": "20 Vegan Wrap Boxes ($11 each)."
+          "explanation": "20 Vegan Wrap Boxes ($11 each).",
+          "singleAnswerReason": "Bảng kê món trong Document 1 ghi rõ đơn giá của từng hộp cuốn chay: '20 Vegan Wrap Boxes ($11 each)'.",
+          "optionExplanations": [
+            "Đúng: Theo Document 1, mỗi hộp Vegan Wrap Box có đơn giá $11 ('$11 each').",
+            "Sai món: '$12' là đơn giá của mỗi hộp Turkey Club Box ('40 Turkey Club Boxes ($12 each)').",
+            "Sai món: '$25' là giá của mỗi bình cà phê ('3 Coffee Urns ($25 each)').",
+            "Sai dữ liệu: '20' là số lượng hộp Vegan Wrap đặt mua, không phải giá tiền một hộp."
+          ]
         },
         {
           "prompt": "How will Apex Media Group pay for the order?",
@@ -16557,7 +16676,14 @@
             "By monthly invoice"
           ],
           "answerIndex": 0,
-          "explanation": "'payable upon delivery by corporate card.'"
+          "explanation": "'payable upon delivery by corporate card.'",
+          "singleAnswerReason": "Câu cuối trong Document 2 quy định hình thức và thời điểm thanh toán tổng đơn $775: 'Your total remains $775, payable upon delivery by corporate card.'",
+          "optionExplanations": [
+            "Đúng: Document 2 nêu rõ Apex Media Group sẽ thanh toán bằng thẻ công ty ngay khi nhận hàng ('payable upon delivery by corporate card').",
+            "Sai hình thức: Email không nhắc tới việc chuyển khoản ngân hàng từ tuần trước.",
+            "Sai hình thức: Khách hàng trả bằng thẻ công ty khi giao chứ không trả tiền mặt tại tiệm bánh.",
+            "Sai hình thức: Không có thỏa thuận thanh toán gộp theo hóa đơn hằng tháng ('monthly invoice')."
+          ]
         },
         {
           "prompt": "How many lunch boxes were ordered in total?",
@@ -16568,7 +16694,14 @@
             "63"
           ],
           "answerIndex": 0,
-          "explanation": "40 Turkey Club + 20 Vegan Wrap = 60 hộp."
+          "explanation": "40 Turkey Club + 20 Vegan Wrap = 60 hộp.",
+          "singleAnswerReason": "Dựa vào dòng món ăn trong Document 1: đơn hàng gồm 40 hộp Turkey Club và 20 hộp Vegan Wrap, tổng số hộp đồ ăn trưa là 40 + 20 = 60 hộp (3 bình cà phê không phải hộp ăn trưa).",
+          "optionExplanations": [
+            "Đúng: Cộng hai loại hộp ăn trưa trong Document 1 được 40 Turkey Club Boxes + 20 Vegan Wrap Boxes = 60 hộp.",
+            "Sai phép tính: '40' chỉ là số lượng riêng hộp Turkey Club, bỏ sót 20 hộp đồ chay.",
+            "Sai phép tính: '20' chỉ là số lượng riêng hộp Vegan Wrap.",
+            "Sai hạng mục: '63' cộng nhầm cả 3 bình cà phê ('3 Coffee Urns') vào số lượng hộp cơm trưa."
+          ]
         },
         {
           "prompt": "How much extra did the bakery charge for the fruit cups?",
@@ -16579,7 +16712,14 @@
             "$15"
           ],
           "answerIndex": 0,
-          "explanation": "'at no extra cost.'"
+          "explanation": "'at no extra cost.'",
+          "singleAnswerReason": "Document 2 khẳng định việc thay thế sang cốc hoa quả tươi không tính thêm phụ phí: 'we substituted fresh fruit cups with the 20 vegan boxes at no extra cost.'",
+          "optionExplanations": [
+            "Đúng: Tiệm bánh không tính thêm bất kỳ khoản phí nào ('at no extra cost' = Nothing).",
+            "Sai số tiền: '$25' là giá của một bình cà phê trong Document 1, không phải phí đổi món.",
+            "Sai số tiền: '$11' là đơn giá một hộp Vegan Wrap, không phải tiền phụ thu hoa quả.",
+            "Sai số tiền: '$15' không xuất hiện ở cả hai tài liệu."
+          ]
         }
       ],
       "wordCount": 104,
@@ -17163,7 +17303,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Câu mệnh lệnh 'please + V0' -> 'check'.",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Sau từ chỉ yêu cầu lịch sự 'please' trong câu mệnh lệnh ('please _____ the updated directional arrows'), động từ chính phải ở dạng nguyên mẫu không 'to' là 'check'.",
+          "optionExplanations": [
+            "Đúng: 'check' là động từ nguyên mẫu (V0), đi trực tiếp sau 'please' để tạo câu mệnh lệnh yêu cầu kiểm tra các mũi tên chỉ hướng mới.",
+            "Sai thì/dạng: 'checked' là quá khứ đơn hoặc quá khứ phân từ, không đứng sau 'please' trong câu mệnh lệnh chủ động.",
+            "Sai dạng động từ: 'checking' là V-ing/danh động từ, không thể làm động từ chính sau 'please' khi không có trợ động từ.",
+            "Sai chia ngôi: 'checks' chia ngôi thứ ba số ít hiện tại đơn, không dùng cho cấu trúc mệnh lệnh 'please + V0'."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -17175,7 +17322,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm 'designated walkways' = lối đi được chỉ định.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Trước cụm danh từ 'green walkways' cần một tính từ/quá khứ phân từ mang nghĩa bị động là 'designated' để tạo thành cụm 'designated green walkways' (các lối đi xanh được quy định riêng).",
+          "optionExplanations": [
+            "Đúng: 'designated' là phân từ quá khứ dùng như tính từ bổ nghĩa cho 'walkways', diễn tả lối đi đã được chỉ định sẵn cho người đi bộ.",
+            "Sai từ loại: 'designate' là động từ nguyên mẫu, không thể chen vào giữa mạo từ 'the' và cụm danh từ 'green walkways'.",
+            "Sai từ loại: 'designation' là danh từ chỉ sự bổ nhiệm/chỉ định, ghép trước 'green walkways' không phù hợp bằng tính từ phân từ chỉ quy hoạch sẵn.",
+            "Sai nghĩa phân từ: 'designating' mang nghĩa chủ động (tự chỉ định), không hợp vì lối đi là đối tượng được quy định bởi bộ phận an toàn."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -17187,7 +17341,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Câu điều kiện 'If you spot...' = Nếu bạn thấy...",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Mệnh đề đầu câu có cấu trúc 'S + V' ('you spot faded floor tape...') nêu tình huống giả định để dẫn tới hành động báo cáo ở mệnh đề chính, nên cần liên từ điều kiện 'If'.",
+          "optionExplanations": [
+            "Đúng: 'If' mở đầu mệnh đề điều kiện có thật ở hiện tại ('Nếu bạn phát hiện băng dán sàn bị mờ... thì báo ngay cho trưởng ca').",
+            "Sai nghĩa logic: 'Unless' nghĩa là 'trừ khi', sẽ làm ngược nghĩa thành không cần báo cáo nếu phát hiện băng dán mờ.",
+            "Sai ngữ pháp: 'Despite' là giới từ chỉ sự nhượng bộ đi với cụm danh từ/V-ing, không đi trực tiếp trước mệnh đề 'you spot...'.",
+            "Sai ngữ pháp: 'During' là giới từ chỉ khoảng thời gian đi với danh từ, không nối được mệnh đề có chủ ngữ và động từ chia thì."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -17199,7 +17360,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cấu trúc 'keep + O + Adj' -> 'safe'.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Động từ 'keep' kết hợp với tân ngữ 'our facility' theo cấu trúc 'keep + O + Adj' (giữ cho cơ sở ở trạng thái nào đó), nên chỗ trống cần tính từ 'safe'.",
+          "optionExplanations": [
+            "Đúng: 'safe' là tính từ hoàn chỉnh cho cấu trúc 'keep our facility safe' (giữ cho kho xưởng của chúng ta an toàn).",
+            "Sai từ loại: 'safely' là trạng từ chỉ cách thức, không dùng làm bổ ngữ trạng thái của tân ngữ 'our facility' sau 'keep'.",
+            "Sai từ loại: 'safety' là danh từ, sai ngữ pháp trong mẫu 'keep + O + Adj' miêu tả tính chất của cơ sở.",
+            "Sai tự nhiên: 'safeness' là danh từ hiếm dùng chỉ tính chất an toàn, không phù hợp vị trí tính từ bổ nghĩa cho 'facility'."
+          ]
         },
         {
           "prompt": "When will the lanes be repainted?",
@@ -17212,7 +17380,14 @@
           "answerIndex": 0,
           "explanation": "'This weekend, contractors will repaint all yellow forklift lanes'.",
           "question": "When will the lanes be repainted?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Câu mở đầu thông báo trực tiếp nêu thời điểm sơn lại làn xe nâng: 'This weekend, contractors will repaint all yellow forklift lanes in Zone A and Zone B.'",
+          "optionExplanations": [
+            "Đúng: Văn bản ghi rõ nhà thầu sẽ sơn lại toàn bộ các làn xe nâng màu vàng vào cuối tuần này ('This weekend').",
+            "Sai thời điểm: 'Monday morning' là sáng thứ Hai, thời điểm nhân viên phải kiểm tra mũi tên chỉ hướng mới sau khi sơn xong.",
+            "Sai chi tiết: Đoạn thông báo không hề nhắc tới tháng sau ('Next month') cho việc sơn kẻ lại sàn kho.",
+            "Sai tần suất: Đây là đợt bảo trì cụ thể vào cuối tuần này, không phải lịch sơn định kỳ mỗi thứ Sáu ('Every Friday')."
+          ]
         }
       ],
       "wordCount": 76,
@@ -18008,7 +18183,14 @@
             "To request extra window washing"
           ],
           "answerIndex": 0,
-          "explanation": "Thắc mắc phụ phí cuối tuần $300 bị tính thêm vào hóa đơn."
+          "explanation": "Thắc mắc phụ phí cuối tuần $300 bị tính thêm vào hóa đơn.",
+          "singleAnswerReason": "Email nêu lý do khiếu nại Hóa đơn #992: tổng hóa đơn $2,400 bị cộng thêm phụ phí cuối tuần $300 dù hợp đồng đã ký miễn phí khung giờ sáng thứ Bảy ('Could you please issue a corrected invoice for $2,100').",
+          "optionExplanations": [
+            "Đúng: Người gửi viết email để phản đối/khiếu nại khoản phụ phí cuối tuần $300 ('weekend surcharge') bị tính sai trên Hóa đơn #992.",
+            "Sai mục đích: Người gửi vẫn muốn giữ dịch vụ và chuẩn bị thanh toán vào thứ Sáu chứ không hủy hợp đồng.",
+            "Sai mục đích: Không có yêu cầu đặt lịch giặt thảm vào Chủ nhật.",
+            "Sai mục đích: Email yêu cầu chỉnh sửa hóa đơn cho đúng hợp đồng, không phải đặt thêm dịch vụ lau kính."
+          ]
         },
         {
           "prompt": "What does the signed contract state about Saturday mornings?",
@@ -18019,7 +18201,14 @@
             "Invoices are paid monthly"
           ],
           "answerIndex": 0,
-          "explanation": "'Saturday morning visits between 7:00 a.m. and 11:00 a.m. are covered under the standard $2,100 quarterly rate without extra fees.'"
+          "explanation": "'Saturday morning visits between 7:00 a.m. and 11:00 a.m. are covered under the standard $2,100 quarterly rate without extra fees.'",
+          "singleAnswerReason": "Người gửi trích dẫn điều khoản hợp đồng đã ký: 'our signed service contract specifies that Saturday morning visits between 7:00 a.m. and 11:00 a.m. are covered under the standard $2,100 quarterly rate without extra fees.'",
+          "optionExplanations": [
+            "Đúng: Các buổi vệ sinh sáng thứ Bảy từ 7:00 đến 11:00 nằm trong mức giá quý tiêu chuẩn và không phát sinh phụ phí ('without extra fees').",
+            "Sai điều khoản: Hợp đồng quy định ngược lại—làm việc sáng thứ Bảy trong khung giờ quy định không tốn thêm $300.",
+            "Sai ngày làm việc: Hợp đồng nói về lịch sáng thứ Bảy ('Saturday morning'), không giới hạn chỉ được làm vào Chủ nhật.",
+            "Sai chu kỳ thanh toán: Giá trong hợp đồng là mức theo quý ('$2,100 quarterly rate'), không phải thanh toán theo tháng."
+          ]
         },
         {
           "prompt": "What amount should the corrected invoice show?",
@@ -18030,7 +18219,14 @@
             "$1,800"
           ],
           "answerIndex": 0,
-          "explanation": "'issue a corrected invoice for $2,100'."
+          "explanation": "'issue a corrected invoice for $2,100'.",
+          "singleAnswerReason": "Vì hóa đơn gốc $2,400 cộng nhầm $300 phụ phí, mức chuẩn đúng hợp đồng ($2,400 - $300 = $2,100) được yêu cầu xuất lại: 'issue a corrected invoice for $2,100'.",
+          "optionExplanations": [
+            "Đúng: Hóa đơn sửa lại phải thể hiện đúng mức giá quý tiêu chuẩn là $2,100 (sau khi trừ $300 phụ phí tính nhầm).",
+            "Sai số tiền: '$2,400' là tổng tiền bị tính sai trên hóa đơn ban đầu do cộng thêm $300.",
+            "Sai số tiền: '$300' là khoản phụ phí cuối tuần đang bị khiếu nại, không phải tổng giá trị hóa đơn.",
+            "Sai số tiền: '$1,800' ($2,100 - $300) bị trừ nhầm thêm lần nữa; giá hợp đồng gốc là $2,100."
+          ]
         },
         {
           "prompt": "Which services are covered under Invoice #992?",
@@ -18041,7 +18237,14 @@
             "Landscaping"
           ],
           "answerIndex": 0,
-          "explanation": "'window and carpet cleaning at our Oak Street office.'"
+          "explanation": "'window and carpet cleaning at our Oak Street office.'",
+          "singleAnswerReason": "Câu mở đầu ghi rõ hai hạng mục dịch vụ của Hóa đơn #992: 'Invoice #992 for April–June window and carpet cleaning at our Oak Street office.'",
+          "optionExplanations": [
+            "Đúng: Hóa đơn #992 chi trả cho dịch vụ lau kính và giặt thảm ('window and carpet cleaning') quý tháng 4–6.",
+            "Sai dịch vụ: Sửa mái nhà và sơn tường ('Roof repair and painting') không thuộc hợp đồng của CleanPro.",
+            "Sai dịch vụ: Thu gom rác ('Trash pickup') không được đề cập trong email.",
+            "Sai dịch vụ: Chăm sóc cảnh quan ('Landscaping') không nằm trong hạng mục Hóa đơn #992."
+          ]
         },
         {
           "prompt": "When does the sender plan to pay once corrected?",
@@ -18052,7 +18255,14 @@
             "Saturday morning"
           ],
           "answerIndex": 0,
-          "explanation": "'so we can release payment this Friday'."
+          "explanation": "'so we can release payment this Friday'.",
+          "singleAnswerReason": "Câu kết email nêu thời điểm giải ngân sau khi nhận hóa đơn chỉnh sửa: 'so we can release payment this Friday?'",
+          "optionExplanations": [
+            "Đúng: Bên gửi dự kiến thanh toán vào thứ Sáu tuần này ('this Friday') ngay sau khi nhận hóa đơn đúng.",
+            "Sai thời điểm: 'Next Monday' không được nêu làm ngày thanh toán.",
+            "Sai thời điểm: 'End of June' là cuối giai đoạn dịch vụ April–June chứ không phải hạn thanh toán người gửi đề nghị.",
+            "Sai thời điểm: 'Saturday morning' là khung giờ nhân viên vệ sinh đến làm việc, không phải ngày phát hành thanh toán."
+          ]
         }
       ],
       "wordCount": 75,
@@ -18180,7 +18390,14 @@
             "12 months"
           ],
           "answerIndex": 0,
-          "explanation": "'after an 18-month construction project.'"
+          "explanation": "'after an 18-month construction project.'",
+          "singleAnswerReason": "Câu mở đầu bài báo nêu chính xác thời gian thi công Bến số 6: 'Saigon Freight Terminal inaugurated Berth 6 yesterday after an 18-month construction project.'",
+          "optionExplanations": [
+            "Đúng: Dự án xây dựng Bến số 6 kéo dài 18 tháng ('an 18-month construction project') trước khi khánh thành.",
+            "Sai thời gian: '22 months' nhầm từ con số 22 giờ thời gian quay vòng tàu mới.",
+            "Sai thời gian: '36 months' nhầm từ mốc 36 giờ thời gian quay vòng tàu trước đây.",
+            "Sai thời gian: '12 months' không được nhắc tới trong bài báo."
+          ]
         },
         {
           "prompt": "How much faster is average ship turnaround time now?",
@@ -18191,7 +18408,14 @@
             "4 hours faster"
           ],
           "answerIndex": 0,
-          "explanation": "Giảm từ 36 giờ xuống 22 giờ = nhanh hơn 14 giờ."
+          "explanation": "Giảm từ 36 giờ xuống 22 giờ = nhanh hơn 14 giờ.",
+          "singleAnswerReason": "Bài báo cho biết bến mới rút ngắn thời gian quay vòng tàu từ 36 giờ xuống 22 giờ ('cutting average ship turnaround time from 36 hours to 22 hours'), tức nhanh hơn: 36 - 22 = 14 giờ.",
+          "optionExplanations": [
+            "Đúng: Lấy thời gian cũ 36 giờ trừ thời gian mới 22 giờ cho kết quả quay vòng nhanh hơn 14 giờ ('14 hours faster').",
+            "Sai phép tính: '22 hours' là thời gian quay vòng trung bình mới sau cải tiến, không phải mức rút ngắn.",
+            "Sai phép tính: '36 hours' là thời gian quay vòng trung bình cũ trước khi mở bến mới.",
+            "Sai số liệu: '4' là số lượng cần cẩu giàn chạy điện ('four electric rail-mounted gantry cranes'), không phải số giờ tiết kiệm."
+          ]
         },
         {
           "prompt": "What environmental benefit do the electric cranes provide?",
@@ -18202,7 +18426,14 @@
             "They eliminate plastic wrap"
           ],
           "answerIndex": 0,
-          "explanation": "'trim diesel usage by 45% per container handled.'"
+          "explanation": "'trim diesel usage by 45% per container handled.'",
+          "singleAnswerReason": "Giám đốc cảng Phạm Quang nêu lợi ích môi trường trực tiếp của cần cẩu điện: 'electric cranes also trim diesel usage by 45% per container handled.'",
+          "optionExplanations": [
+            "Đúng: Cần cẩu chạy điện giúp giảm 45% lượng dầu diesel tiêu thụ trên mỗi container bốc dỡ ('trim diesel usage by 45% per container handled').",
+            "Sai chi tiết: Bài báo không đề cập hệ thống tái chế nước mưa ('recycle rainwater').",
+            "Sai chi tiết: Cần cẩu được mô tả là chạy điện ('electric'), bài báo không nói chạy bằng tua-bin gió.",
+            "Sai chi tiết: Việc loại bỏ màng bọc nhựa ('eliminate plastic wrap') không xuất hiện trong bài."
+          ]
         },
         {
           "prompt": "How many container ships can Berth 6 unload at the same time?",
@@ -18213,7 +18444,14 @@
             "Eight"
           ],
           "answerIndex": 0,
-          "explanation": "'unload two 8,000-container vessels simultaneously'."
+          "explanation": "'unload two 8,000-container vessels simultaneously'.",
+          "singleAnswerReason": "Bài báo mô tả năng lực tiếp nhận tàu đồng thời của Bến số 6: 'the new berth can unload two 8,000-container vessels simultaneously'.",
+          "optionExplanations": [
+            "Đúng: Bến mới có thể bốc dỡ cùng lúc hai tàu sức chở 8.000 container ('two 8,000-container vessels simultaneously').",
+            "Sai số liệu: 'Four' là số lượng cần cẩu giàn chạy điện trang bị trên bến, không phải số tàu.",
+            "Sai số liệu: 'Six' là số hiệu của bến mới ('Berth 6'), không phải sức chứa tàu đồng thời.",
+            "Sai số liệu: 'Eight' nhầm từ sức chở 8.000 container của mỗi con tàu."
+          ]
         },
         {
           "prompt": "What is noted about fourth-quarter export bookings?",
@@ -18224,7 +18462,14 @@
             "They start next year"
           ],
           "answerIndex": 0,
-          "explanation": "'Export bookings for the fourth quarter are already 85% full.'"
+          "explanation": "'Export bookings for the fourth quarter are already 85% full.'",
+          "singleAnswerReason": "Câu cuối bài báo cập nhật tình hình đặt chỗ xuất khẩu quý 4: 'Export bookings for the fourth quarter are already 85% full.' (đồng nghĩa với 'already 85% booked').",
+          "optionExplanations": [
+            "Đúng: 'already 85% booked' diễn đạt lại chính xác cụm 'already 85% full' cho đơn đặt chỗ xuất khẩu quý 4.",
+            "Sai thực tế: Đơn đặt hàng đã gần kín chỗ chứ hoàn toàn không bị đình chỉ ('suspended').",
+            "Sai số liệu: Con số 45% là mức giảm tiêu thụ dầu diesel, không phải mức sụt giảm lượng đặt chỗ xuất khẩu.",
+            "Sai thời điểm: Các đơn đặt chỗ được nhắc tới thuộc quý 4 hiện tại ('fourth quarter'), không phải bắt đầu từ năm sau."
+          ]
         }
       ],
       "wordCount": 66,
@@ -18267,7 +18512,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Trước danh từ 'schedules' cần tính từ 'flexible'.",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Trong chuỗi liệt kê song song trước danh từ 'schedules' ('workspace comfort, training budgets, and _____ schedules'), chỗ trống cần tính từ 'flexible' để bổ nghĩa cho 'schedules' (lịch làm việc linh hoạt).",
+          "optionExplanations": [
+            "Đúng: 'flexible' là tính từ đứng trước danh từ 'schedules', tạo thành cụm danh từ 'flexible schedules' (lịch trình linh hoạt).",
+            "Sai từ loại: 'flexibly' là trạng từ, không đứng trước để trực tiếp bổ nghĩa cho danh từ 'schedules'.",
+            "Sai từ loại: 'flexibility' là danh từ trừu tượng, không phối hợp tự nhiên như tính từ bổ nghĩa trong chuỗi liệt kê đặc điểm lịch làm việc.",
+            "Sai từ loại/nghĩa: 'flex' là động từ hoặc danh từ không chuẩn nghĩa 'linh hoạt' khi đứng trước 'schedules' trong ngữ cảnh nhân sự."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -18279,7 +18531,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Bổ nghĩa cho tính từ 'anonymous' dùng trạng từ 'completely'.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Đứng giữa động từ liên kết 'are' và tính từ 'anonymous' ('all responses are _____ anonymous'), cần một trạng từ chỉ mức độ để bổ nghĩa cho tính từ là 'completely'.",
+          "optionExplanations": [
+            "Đúng: 'completely' là trạng từ bổ nghĩa cho tính từ 'anonymous', tạo cụm chuẩn xác 'completely anonymous' (hoàn toàn ẩn danh).",
+            "Sai từ loại: 'complete' là tính từ hoặc động từ, không dùng để bổ nghĩa mức độ cho một tính từ khác là 'anonymous'.",
+            "Sai từ loại: 'completion' là danh từ chỉ sự hoàn thành, sai vị trí bổ ngữ trạng từ trước tính từ 'anonymous'.",
+            "Sai từ loại: 'completed' là phân từ/tính từ nghĩa 'đã xong', không diễn đạt mức độ 'hoàn toàn ẩn danh'."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -18291,7 +18550,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Điều kiện nhận thưởng: 'If we reach an 85% response rate...'",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Câu trước nói về việc khảo sát hoàn toàn ẩn danh; câu này mở đầu mệnh đề 'we reach an 85% response rate' dẫn tới phần thưởng 'HR will host an ice cream social', nên cần liên từ điều kiện 'If'.",
+          "optionExplanations": [
+            "Đúng: 'If' thiết lập điều kiện 'Nếu toàn công ty đạt tỷ lệ phản hồi 85%, bộ phận nhân sự sẽ tổ chức tiệc kem vào thứ Tư tuần tới'.",
+            "Sai nghĩa logic: 'Unless' (trừ phi) biến câu thành chỉ tổ chức tiệc khi không đạt 85%, trái mục đích khuyến khích tham gia.",
+            "Sai ngữ pháp: 'Despite' là giới từ đi kèm cụm danh từ hoặc V-ing, không thể đứng trước mệnh đề 'we reach...'.",
+            "Sai ngữ pháp: 'During' là giới từ chỉ khoảng thời gian, không nối được hai mệnh đề điều kiện - kết quả."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -18303,7 +18569,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Sau 'to' dùng V0 'begin'.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Cụm 'Click the personalized link below to _____' dùng cấu trúc chỉ mục đích 'to + V0' ('nhấp vào liên kết bên dưới để bắt đầu'), nên cần động từ nguyên mẫu 'begin'.",
+          "optionExplanations": [
+            "Đúng: 'begin' là động từ nguyên mẫu đi sau tiểu từ 'to' chỉ mục đích hành động (nhấp vào link để bắt đầu khảo sát).",
+            "Sai dạng động từ: 'beginning' là V-ing, không dùng sau 'to' trong cấu trúc chỉ mục đích này.",
+            "Sai thì: 'began' là động từ quá khứ đơn (V2), không bao giờ đi ngay sau 'to' nguyên mẫu.",
+            "Sai phân từ: 'begun' là quá khứ phân từ (V3), chỉ dùng sau 'have/be', không đi sau 'to' chỉ mục đích."
+          ]
         },
         {
           "prompt": "What happens if 85% of staff complete the survey?",
@@ -18316,7 +18589,14 @@
           "answerIndex": 0,
           "explanation": "'HR will host an ice cream social next Wednesday.'",
           "question": "What happens if 85% of staff complete the survey?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Email nêu rõ điều kiện và phần thưởng: 'If we reach an 85% response rate across the company, HR will host an ice cream social next Wednesday.'",
+          "optionExplanations": [
+            "Đúng: Nếu đạt tỷ lệ phản hồi 85%, bộ phận nhân sự (HR) sẽ tổ chức một buổi tiệc kem giao lưu ('host an ice cream social').",
+            "Sai chi tiết: Văn bản không hề hứa tặng ngày nghỉ phép có lương ('paid day off') cho nhân viên.",
+            "Sai chi tiết: Không có thông tin nào về việc tăng 5% tiền thưởng ('Bonuses increase by 5%').",
+            "Sai chi tiết: Việc cho nghỉ sớm vào trưa thứ Sáu ('end at noon') không được đề cập trong email khảo sát."
+          ]
         }
       ],
       "wordCount": 69,
@@ -18565,7 +18845,14 @@
             "$60 per year"
           ],
           "answerIndex": 0,
-          "explanation": "'for $120 per year!'"
+          "explanation": "'for $120 per year!'",
+          "singleAnswerReason": "Câu mở đầu tờ rơi quảng cáo ghi trực tiếp mức phí hội viên gia đình hằng năm: 'Join City Science Museum as an Annual Family Member for $120 per year!'",
+          "optionExplanations": [
+            "Đúng: Gói Annual Family Member có giá $120 mỗi năm ('for $120 per year').",
+            "Sai mức phí: '$15 per month' là con số nhầm lẫn từ ưu đãi giảm 15% tại quán cà phê và cửa hàng bảo tàng.",
+            "Sai hạng mục: '$5 per visit' là mức phí gửi xe ưu đãi tại gara bảo tàng, không phải giá thẻ hội viên.",
+            "Sai mức phí: '$60 per year' chỉ bằng một nửa mức phí thực tế được công bố."
+          ]
         },
         {
           "prompt": "How many children are covered by one Family Pass?",
@@ -18576,7 +18863,14 @@
             "Unlimited"
           ],
           "answerIndex": 0,
-          "explanation": "'up to four children under 18'."
+          "explanation": "'up to four children under 18'.",
+          "singleAnswerReason": "Quyền lợi số lượng thành viên trong gói được ghi rõ: 'Your pass covers unlimited general admission for two adults and up to four children under 18'.",
+          "optionExplanations": [
+            "Đúng: Thẻ gia đình bao gồm tối đa bốn trẻ em dưới 18 tuổi ('up to four children under 18').",
+            "Sai số lượng: 'Two' là số người lớn ('two adults') đi kèm trong thẻ, không phải số trẻ em.",
+            "Sai số lượng: Tổng số người có thể là 6 (2 người lớn + 4 trẻ em), nhưng riêng trẻ em chỉ tối đa 4 em.",
+            "Sai giới hạn: Tờ rơi ghi 'unlimited' cho số lượt tham quan, còn số trẻ em bị giới hạn tối đa bốn em."
+          ]
         },
         {
           "prompt": "What discount do members receive at the Museum Shop?",
@@ -18587,7 +18881,14 @@
             "25%"
           ],
           "answerIndex": 0,
-          "explanation": "'15% off at the Science Café and Museum Shop'."
+          "explanation": "'15% off at the Science Café and Museum Shop'.",
+          "singleAnswerReason": "Tờ rơi nêu rõ mức chiết khấu cho hội viên khi mua sắm và ăn uống: 'Members also enjoy 15% off at the Science Café and Museum Shop'.",
+          "optionExplanations": [
+            "Đúng: Hội viên được giảm giá 15% ('15% off') tại cả Science Café và Museum Shop.",
+            "Sai tỷ lệ: '10%' thấp hơn mức ưu đãi thực tế được ghi trong tờ rơi.",
+            "Sai tỷ lệ: '20%' không xuất hiện trong quyền lợi giảm giá của bảo tàng.",
+            "Sai tỷ lệ: '25%' cao hơn mức giảm 15% mà hội viên được hưởng."
+          ]
         },
         {
           "prompt": "How many free planetarium tickets are included per year?",
@@ -18598,7 +18899,14 @@
             "Twelve"
           ],
           "answerIndex": 0,
-          "explanation": "'four free planetarium show tickets annually.'"
+          "explanation": "'four free planetarium show tickets annually.'",
+          "singleAnswerReason": "Quyền lợi xem chiếu phim thiên văn hằng năm được ghi rõ ngay sau số lượng người: 'plus four free planetarium show tickets annually.'",
+          "optionExplanations": [
+            "Đúng: Mỗi năm gói thẻ tặng kèm bốn vé miễn phí xem chương trình tại nhà chiếu hình vũ trụ ('four free planetarium show tickets annually').",
+            "Sai số vé: 'Two' là số người lớn được bảo vệ trong thẻ, không phải số vé planetarium.",
+            "Sai số vé: 'Six' không phải số vé planetarium miễn phí hằng năm.",
+            "Sai số vé: 'Twelve' (12 vé/năm) không có trong ưu đãi của tờ rơi."
+          ]
         },
         {
           "prompt": "What is the member parking rate in the museum garage?",
@@ -18609,7 +18917,14 @@
             "$12 per day"
           ],
           "answerIndex": 0,
-          "explanation": "'Parking in the museum garage is discounted to $5 per visit.'"
+          "explanation": "'Parking in the museum garage is discounted to $5 per visit.'",
+          "singleAnswerReason": "Câu cuối cùng của tờ rơi quy định mức phí đỗ xe dành riêng cho hội viên: 'Parking in the museum garage is discounted to $5 per visit.'",
+          "optionExplanations": [
+            "Đúng: Phí gửi xe tại gara bảo tàng cho hội viên được giảm xuống còn $5 mỗi lượt tham quan ('$5 per visit').",
+            "Sai chi tiết: Vé miễn phí áp dụng cho 4 suất planetarium, còn gửi xe vẫn tính phí ưu đãi $5/lượt.",
+            "Sai mức phí: '$15 per visit' nhầm với con số giảm giá 15% tại cửa hàng và quán cà phê.",
+            "Sai mức phí: '$12 per day' không xuất hiện trong bảng quyền lợi hội viên."
+          ]
         }
       ],
       "wordCount": 71,
@@ -18651,7 +18966,14 @@
             "Sales and Legal"
           ],
           "answerIndex": 0,
-          "explanation": "'All Marketing and Design staff will move from Floor 3 to the newly renovated Floor 6'."
+          "explanation": "'All Marketing and Design staff will move from Floor 3 to the newly renovated Floor 6'.",
+          "singleAnswerReason": "Document 1 (Relocation Memo) nêu rõ hai bộ phận chuyển từ tầng 3 lên tầng 6 mới cải tạo: 'All Marketing and Design staff will move from Floor 3 to the newly renovated Floor 6'.",
+          "optionExplanations": [
+            "Đúng: Theo Document 1, toàn bộ nhân viên hai phòng Marketing và Design sẽ chuyển lên tầng 6.",
+            "Sai bộ phận: Hai phòng Finance và HR không được nhắc tới trong đợt chuyển văn phòng này.",
+            "Sai bộ phận: Bộ phận IT phụ trách tháo lắp thiết bị theo Document 1 và 2 chứ không phải nhóm nhân sự chuyển chỗ lên tầng 6.",
+            "Sai bộ phận: Sales và Legal không nằm trong thông báo chuyển lên tầng 6."
+          ]
         },
         {
           "prompt": "What should staff do with their monitors on Thursday?",
@@ -18662,7 +18984,14 @@
             "Bring them to Floor 1"
           ],
           "answerIndex": 0,
-          "explanation": "'Leave monitors and docking stations plugged in—IT will move and reconnect all hardware.'"
+          "explanation": "'Leave monitors and docking stations plugged in—IT will move and reconnect all hardware.'",
+          "singleAnswerReason": "Document 1 hướng dẫn cách xử lý màn hình và đế kết nối trước ngày chuyển: 'Leave monitors and docking stations plugged in—IT will move and reconnect all hardware.'",
+          "optionExplanations": [
+            "Đúng: Document 1 yêu cầu nhân viên giữ nguyên màn hình cắm điện tại bàn để bộ phận IT tự di chuyển và kết nối lại.",
+            "Sai hướng dẫn: Thùng nhựa chỉ dùng để đóng gói đồ cá nhân ('personal desk items'), không bỏ màn hình vào thùng.",
+            "Sai hướng dẫn: Nhân viên không được yêu cầu mang màn hình về nhà dịp cuối tuần.",
+            "Sai hướng dẫn: Không có chỉ thị mang màn hình xuống tầng 1."
+          ]
         },
         {
           "prompt": "When were staff scheduled to report to their Floor 6 desks?",
@@ -18673,7 +19002,14 @@
             "Monday morning"
           ],
           "answerIndex": 0,
-          "explanation": "'Friday 2:00 p.m.: Staff report to new Floor 6 desks.'"
+          "explanation": "'Friday 2:00 p.m.: Staff report to new Floor 6 desks.'",
+          "singleAnswerReason": "Document 2 (Moving Schedule) ghi rõ mốc thời gian nhân viên có mặt tại bàn làm việc mới trên tầng 6: 'Friday 2:00 p.m.: Staff report to new Floor 6 desks.'",
+          "optionExplanations": [
+            "Đúng: Theo lịch trình ở Document 2, nhân viên được hẹn có mặt tại bàn mới trên tầng 6 vào 2:00 chiều thứ Sáu ('Friday 2:00 p.m.').",
+            "Sai giờ: 'Friday at 8:00 a.m.' là khung giờ bắt đầu chuyển các thùng đồ lên tầng 6 (8:00–10:30 a.m.).",
+            "Sai ngày: 'Thursday at 4:00 p.m.' là hạn chót đóng gói đồ cá nhân ở Document 1.",
+            "Sai ngày: Toàn bộ lịch chuyển và ổn định chỗ ngồi diễn ra trong ngày thứ Sáu, không phải sáng thứ Hai."
+          ]
         },
         {
           "prompt": "What problem did Nora Vance report at 2:20 p.m.?",
@@ -18684,7 +19020,14 @@
             "No electrical power"
           ],
           "answerIndex": 0,
-          "explanation": "'my desk has no active Ethernet port connection yet.'"
+          "explanation": "'my desk has no active Ethernet port connection yet.'",
+          "singleAnswerReason": "Document 3 (phiếu hỗ trợ IT lúc 2:20 chiều thứ Sáu) nêu cụ thể lỗi kỹ thuật tại bàn 6-14 của Nora Vance: 'power works, but my desk has no active Ethernet port connection yet.'",
+          "optionExplanations": [
+            "Đúng: Document 3 ghi rõ bàn làm việc của Nora chưa có kết nối cổng mạng dây Ethernet hoạt động ('no active Ethernet port connection yet').",
+            "Sai chi tiết: Cô ấy xác nhận thùng đồ cá nhân đã tới bàn 6-14 ('My two monitors and crate arrived').",
+            "Sai chi tiết: Không có báo cáo nào về việc gãy chân đế màn hình.",
+            "Sai chi tiết: Document 3 khẳng định nguồn điện hoạt động bình thường ('power works')."
+          ]
         },
         {
           "prompt": "By what time on Thursday did staff have to pack personal items?",
@@ -18695,7 +19038,14 @@
             "5:00 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "'by 4:00 p.m. Thursday.'"
+          "explanation": "'by 4:00 p.m. Thursday.'",
+          "singleAnswerReason": "Document 1 quy định hạn hoàn tất đóng gói đồ cá nhân vào chiều thứ Năm: 'Please pack personal desk items into labeled plastic crates by 4:00 p.m. Thursday.'",
+          "optionExplanations": [
+            "Đúng: Theo Document 1, nhân viên phải đóng gói xong đồ cá nhân vào thùng dán nhãn trước 4:00 chiều thứ Năm ('by 4:00 p.m. Thursday').",
+            "Sai mốc giờ: '2:00 p.m.' là giờ thứ Sáu nhân viên quay lại bàn tầng 6 trong Document 2 (và hoàn thành IT reconnect).",
+            "Sai mốc giờ: '10:30 a.m.' là thời điểm kết thúc khâu chuyển thùng đồ vào sáng thứ Sáu trong Document 2.",
+            "Sai mốc giờ: '5:00 p.m.' không xuất hiện trong cả ba tài liệu."
+          ]
         }
       ],
       "wordCount": 122,
@@ -19122,7 +19472,14 @@
             "On Fridays only"
           ],
           "answerIndex": 0,
-          "explanation": "'within 24 hours of lab processing.'"
+          "explanation": "'within 24 hours of lab processing.'",
+          "singleAnswerReason": "Câu đầu hướng dẫn nêu chính xác thời gian kết quả xét nghiệm hiển thị trên cổng thông tin: 'view blood test and X-ray summaries directly in the MyMedCare portal within 24 hours of lab processing.'",
+          "optionExplanations": [
+            "Đúng: Bệnh nhân có thể xem tóm tắt kết quả máu và X-quang trong vòng 24 giờ sau khi phòng lab xử lý xong ('within 24 hours of lab processing').",
+            "Sai thời hạn: 'Within one week' chậm hơn nhiều so với cam kết 24 giờ của cổng MyMedCare.",
+            "Sai thời điểm: Kết quả không hiện ngay lập tức khi vừa lấy máu ('Immediately after blood draw') mà cần phòng xét nghiệm xử lý.",
+            "Sai lịch trình: Hướng dẫn không hề giới hạn chỉ đăng kết quả vào các ngày thứ Sáu ('On Fridays only')."
+          ]
         },
         {
           "prompt": "What does an amber flag indicate?",
@@ -19133,7 +19490,14 @@
             "A normal test result"
           ],
           "answerIndex": 0,
-          "explanation": "'any value requiring doctor review is flagged in amber.'"
+          "explanation": "'any value requiring doctor review is flagged in amber.'",
+          "singleAnswerReason": "Văn bản giải thích ý nghĩa ký hiệu màu hổ phách: 'while any value requiring doctor review is flagged in amber.'",
+          "optionExplanations": [
+            "Đúng: Cờ màu hổ phách ('flagged in amber') đánh dấu chỉ số cần bác sĩ xem xét lại ('requiring doctor review').",
+            "Sai nội dung: Màu hổ phách liên quan đến chỉ số y khoa cần xem xét, không phải hóa đơn chưa thanh toán.",
+            "Sai nội dung: Hướng dẫn không nói cờ này báo thiếu chữ ký bệnh nhân.",
+            "Sai màu sắc: Kết quả bình thường được gắn nhãn màu xanh lá ('Normal Range'), không phải màu hổ phách."
+          ]
         },
         {
           "prompt": "What happens when a result is flagged in amber?",
@@ -19144,7 +19508,14 @@
             "Patients must visit the ER"
           ],
           "answerIndex": 0,
-          "explanation": "'Your physician will call you within one business day'."
+          "explanation": "'Your physician will call you within one business day'.",
+          "singleAnswerReason": "Câu tiếp theo nêu rõ quy trình xử lý khi có chỉ số đánh dấu màu hổ phách: 'Your physician will call you within one business day for flagged items.'",
+          "optionExplanations": [
+            "Đúng: Bác sĩ điều trị sẽ chủ động gọi điện cho bệnh nhân trong vòng một ngày làm việc ('within one business day').",
+            "Sai quy trình: Tài liệu không nói xét nghiệm sẽ tự động được làm lại ('automatically repeated').",
+            "Sai quy trình: Cổng thông tin không khóa file PDF khi có chỉ số cần bác sĩ xem xét.",
+            "Sai mức độ: Bệnh nhân không bị yêu cầu phải tới phòng cấp cứu ('visit the ER') chỉ vì nhãn amber."
+          ]
         },
         {
           "prompt": "How can patients get an official PDF for insurance?",
@@ -19155,7 +19526,14 @@
             "Request postal mail"
           ],
           "answerIndex": 0,
-          "explanation": "'click Export Signed Report at the top right'."
+          "explanation": "'click Export Signed Report at the top right'.",
+          "singleAnswerReason": "Câu cuối hướng dẫn thao tác lấy bản PDF chính thức nộp bảo hiểm: 'To download an official PDF for insurance claims, click Export Signed Report at the top right of your test screen.'",
+          "optionExplanations": [
+            "Đúng: Người dùng chỉ cần nhấp nút 'Export Signed Report' ở góc trên bên phải màn hình kết quả để tải PDF có chữ ký.",
+            "Sai thao tác: Không cần gửi email cho kỹ thuật viên phòng xét nghiệm để xin bản PDF.",
+            "Sai thao tác: Hướng dẫn tập trung vào việc tải trực tuyến trên cổng MyMedCare chứ không yêu cầu đến quầy lễ tân nhận bản giấy.",
+            "Sai thao tác: Không có bước yêu cầu gửi qua đường bưu điện ('postal mail') để lấy bản PDF bảo hiểm."
+          ]
         },
         {
           "prompt": "What color badge marks normal results?",
@@ -19166,7 +19544,14 @@
             "Red"
           ],
           "answerIndex": 0,
-          "explanation": "'display a green Normal Range badge'."
+          "explanation": "'display a green Normal Range badge'.",
+          "singleAnswerReason": "Hướng dẫn mô tả rõ nhãn cho chỉ số trong ngưỡng chuẩn: 'Standard results display a green Normal Range badge'.",
+          "optionExplanations": [
+            "Đúng: Kết quả chuẩn/bình thường hiển thị huy hiệu màu xanh lá ('green Normal Range badge').",
+            "Sai ý nghĩa màu: 'Amber' (màu hổ phách) dành cho các giá trị cần bác sĩ xem xét lại.",
+            "Sai màu sắc: Màu xanh dương ('Blue') không được nhắc đến trong hệ thống nhãn kết quả.",
+            "Sai màu sắc: Màu đỏ ('Red') không xuất hiện trong tài liệu hướng dẫn MyMedCare."
+          ]
         }
       ],
       "wordCount": 70,
@@ -19209,7 +19594,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Trước danh từ 'access' cần tính từ 'unlimited' (không giới hạn).",
-          "question": "Choose the best word for [1]:"
+          "question": "Choose the best word for [1]:",
+          "singleAnswerReason": "Sau liên từ 'and' và trước danh từ 'access' ('two 60-minute massages and _____ access to our mineral hot springs'), cần một tính từ bổ nghĩa cho 'access' là 'unlimited' (không giới hạn).",
+          "optionExplanations": [
+            "Đúng: 'unlimited' là tính từ tạo thành cụm 'unlimited access' (quyền sử dụng không giới hạn suối khoáng nóng).",
+            "Sai từ loại: 'unlimit' là động từ (hiếm gặp), không thể làm định ngữ đứng trước danh từ 'access'.",
+            "Sai từ loại: 'unlimitedly' là trạng từ, không dùng trực tiếp để bổ nghĩa cho danh từ 'access'.",
+            "Sai từ loại/nghĩa: 'limits' là danh từ số nhiều hoặc động từ chia ngôi, trái ngược hoàn toàn về ngữ pháp và nghĩa ưu đãi."
+          ]
         },
         {
           "prompt": "Choose the best word for [2]:",
@@ -19221,7 +19613,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm phân từ cố định 'weather permitting' = nếu thời tiết cho phép.",
-          "question": "Choose the best word for [2]:"
+          "question": "Choose the best word for [2]:",
+          "singleAnswerReason": "Cuối câu về lớp yoga ngoài trời có cụm phân từ độc lập cố định 'weather _____' mang nghĩa 'nếu thời tiết cho phép', cấu trúc chuẩn là 'weather permitting'.",
+          "optionExplanations": [
+            "Đúng: 'weather permitting' là thành ngữ/cụm phân từ cố định mang nghĩa chủ động có điều kiện (nếu thời tiết thuận lợi/cho phép).",
+            "Sai dạng phân từ: 'permitted' là phân từ bị động, không dùng trong thành ngữ cố định 'weather permitting'.",
+            "Sai cấu trúc câu: 'permits' là động từ chia thì hiện tại, nếu dùng sẽ tạo hai mệnh đề thiếu liên từ nối sau dấu phẩy.",
+            "Sai từ loại: 'permission' là danh từ, đứng sau 'weather' không tạo thành cụm điều kiện có nghĩa đúng."
+          ]
         },
         {
           "prompt": "Choose the best word for [3]:",
@@ -19233,7 +19632,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Điều kiện 'If you prefer indoor workouts...'",
-          "question": "Choose the best word for [3]:"
+          "question": "Choose the best word for [3]:",
+          "singleAnswerReason": "Câu trước nói về lớp yoga ngoài trời tùy thời tiết; câu sau nối ý chuyển sang lựa chọn thay thế cho người thích tập trong nhà ('_____ you prefer indoor workouts...'), nên cần liên từ điều kiện 'If'.",
+          "optionExplanations": [
+            "Đúng: 'If' mở đầu câu điều kiện lịch sự giới thiệu tiện ích thay thế ('Nếu bạn thích tập luyện trong nhà hơn, phòng gym 24 giờ luôn sẵn sàng').",
+            "Sai nghĩa logic: 'Unless' nghĩa là 'trừ khi', gây mâu thuẫn khi giới thiệu phòng gym cho khách thích tập trong nhà.",
+            "Sai ngữ pháp: 'Despite' là giới từ đi với cụm danh từ/V-ing, không đứng trước mệnh đề 'you prefer...'.",
+            "Sai ngữ pháp: 'During' là giới từ thời gian đi kèm danh từ, không nối được mệnh đề hoàn chỉnh."
+          ]
         },
         {
           "prompt": "Choose the best word for [4]:",
@@ -19245,7 +19651,14 @@
           ],
           "answerIndex": 0,
           "explanation": "Cụm 'save 20% on + sản phẩm/dịch vụ'.",
-          "question": "Choose the best word for [4]:"
+          "question": "Choose the best word for [4]:",
+          "singleAnswerReason": "Động từ 'save' đi với mức giảm giá phần trăm theo cấu trúc chuẩn 'save [percentage] on [item/service]' ('save 20% _____ spa add-ons'), nên giới từ đúng là 'on'.",
+          "optionExplanations": [
+            "Đúng: Giới từ 'on' kết hợp tự nhiên trong cụm 'save 20% on spa add-ons' (tiết kiệm 20% cho các dịch vụ spa bổ sung).",
+            "Sai giới từ: 'at' thường dùng cho mức giá hoặc địa điểm cụ thể, không đi sau 'save 20%' để chỉ hạng mục được giảm.",
+            "Sai giới từ: 'for' không phải giới từ chuẩn đi liền sau 'save X%' để chỉ mặt hàng được chiết khấu.",
+            "Sai giới từ: 'with' thường dùng với mã giảm giá ('save with code') chứ không gắn trực tiếp vào sản phẩm 'spa add-ons'."
+          ]
         },
         {
           "prompt": "What is included in the Autumn Wellness Retreat?",
@@ -19258,7 +19671,14 @@
           "answerIndex": 0,
           "explanation": "'two 60-minute massages and unlimited access to our mineral hot springs.'",
           "question": "What is included in the Autumn Wellness Retreat?",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Bản tin nêu rõ quyền lợi gói nghỉ dưỡng mùa thu: 'receive two 60-minute massages and unlimited access to our mineral hot springs.'",
+          "optionExplanations": [
+            "Đúng: Khách đặt gói sẽ nhận hai suất massage 60 phút và quyền sử dụng suối khoáng nóng không giới hạn.",
+            "Sai chi tiết: Bản tin không hề đề cập dịch vụ xe limousine đưa đón sân bay miễn phí ('airport limousine').",
+            "Sai số đêm: Đoạn đầu ghi rõ gói nghỉ dưỡng kéo dài hai đêm ('two-night Wellness Retreat'), không phải ba đêm.",
+            "Sai chi tiết: Bữa tối buffet miễn phí ('dinner buffet') không xuất hiện trong quyền lợi gói khuyến mãi."
+          ]
         }
       ],
       "wordCount": 76,
@@ -19300,7 +19720,14 @@
             "Six"
           ],
           "answerIndex": 0,
-          "explanation": "'leading a team of eight inspectors'."
+          "explanation": "'leading a team of eight inspectors'.",
+          "singleAnswerReason": "Mục mô tả trách nhiệm công việc nêu chính xác quy mô nhóm cần quản lý: 'Responsibilities include leading a team of eight inspectors'.",
+          "optionExplanations": [
+            "Đúng: Trưởng nhóm QA sẽ trực tiếp dẫn dắt một đội gồm tám thanh tra viên ('eight inspectors').",
+            "Sai số lượng: 'Four' là số năm kinh nghiệm giám sát QA tối thiểu yêu cầu, không phải số nhân sự.",
+            "Sai số lượng: Con số 'Twelve' (12) không xuất hiện trong tin tuyển dụng.",
+            "Sai số lượng: 'Six' không được nhắc đến trong mô tả quy mô đội ngũ."
+          ]
         },
         {
           "prompt": "How many years of supervisory QA experience are required?",
@@ -19311,7 +19738,14 @@
             "Ten years"
           ],
           "answerIndex": 0,
-          "explanation": "'at least four years of QA supervisory experience.'"
+          "explanation": "'at least four years of QA supervisory experience.'",
+          "singleAnswerReason": "Điều kiện kinh nghiệm bắt buộc ghi rõ trong tin tuyển dụng: 'Candidates must have a bachelor's degree in industrial engineering and at least four years of QA supervisory experience.'",
+          "optionExplanations": [
+            "Đúng: Ứng viên bắt buộc phải có ít nhất bốn năm kinh nghiệm giám sát QA ('at least four years of QA supervisory experience').",
+            "Sai số năm: 'Two years' ít hơn mức yêu cầu tối thiểu bốn năm.",
+            "Sai số năm: 'One year' không đáp ứng tiêu chuẩn tuyển dụng vị trí Lead.",
+            "Sai số năm: 'Ten years' cao quá mức tối thiểu được ghi trong tin tuyển dụng."
+          ]
         },
         {
           "prompt": "Which skill is listed as 'strongly preferred' rather than required?",
@@ -19322,7 +19756,14 @@
             "Full-time availability"
           ],
           "answerIndex": 0,
-          "explanation": "'Knowledge of statistical process control (SPC) is strongly preferred.'"
+          "explanation": "'Knowledge of statistical process control (SPC) is strongly preferred.'",
+          "singleAnswerReason": "Tin tuyển dụng phân biệt rõ yêu cầu bắt buộc và kỹ năng ưu tiên: 'Knowledge of statistical process control (SPC) is strongly preferred.'",
+          "optionExplanations": [
+            "Đúng: Kiến thức về kiểm soát quá trình bằng thống kê (SPC) được ghi là 'strongly preferred' (ưu tiên cao) thay vì bắt buộc.",
+            "Sai mức độ: Bằng cử nhân kỹ thuật công nghiệp nằm trong cụm bắt buộc 'Candidates must have'.",
+            "Sai mức độ: Kinh nghiệm giám sát 4 năm là điều kiện bắt buộc ('must have'), không chỉ dừng ở mức ưu tiên.",
+            "Sai phân loại: Công việc yêu cầu làm toàn thời gian ('full-time'), không phải tiêu chí ưu tiên thêm."
+          ]
         },
         {
           "prompt": "Where is the plant located?",
@@ -19333,7 +19774,14 @@
             "Can Tho"
           ],
           "answerIndex": 0,
-          "explanation": "'our Binh Duong assembly plant.'"
+          "explanation": "'our Binh Duong assembly plant.'",
+          "singleAnswerReason": "Câu đầu tiên nêu địa điểm nhà máy lắp ráp nơi vị trí này làm việc: 'Quality Assurance Lead for our Binh Duong assembly plant.'",
+          "optionExplanations": [
+            "Đúng: Nhà máy lắp ráp của Precision Parts Co. tọa lạc tại Bình Dương ('Binh Duong assembly plant').",
+            "Sai địa điểm: 'Hai Phong' không được đề cập trong tin tuyển dụng.",
+            "Sai địa điểm: 'Da Nang' không phải vị trí của nhà máy này.",
+            "Sai địa điểm: 'Can Tho' không xuất hiện trong văn bản."
+          ]
         },
         {
           "prompt": "When do applications close?",
@@ -19344,7 +19792,14 @@
             "July 1"
           ],
           "answerIndex": 0,
-          "explanation": "'by July 30.'"
+          "explanation": "'by July 30.'",
+          "singleAnswerReason": "Câu cuối cùng ấn định hạn chót nộp hồ sơ trực tuyến: 'Apply at precisionparts.example/jobs by July 30.'",
+          "optionExplanations": [
+            "Đúng: Hạn nhận hồ sơ đóng vào ngày 30 tháng 7 ('by July 30').",
+            "Sai ngày: 'June 30' sớm hơn một tháng so với hạn chót thực tế.",
+            "Sai ngày: 'August 15' vượt quá hạn nộp hồ sơ ngày 30 tháng 7.",
+            "Sai ngày: 'July 1' không xuất hiện trong thông báo tuyển dụng."
+          ]
         }
       ],
       "wordCount": 67,
@@ -19386,7 +19841,14 @@
             "The owner paid $95 upfront"
           ],
           "answerIndex": 0,
-          "explanation": "Mua 18 tháng (< 24 tháng) và tẩy cặn mỗi 90 ngày (= 3 tháng)."
+          "explanation": "Mua 18 tháng (< 24 tháng) và tẩy cặn mỗi 90 ngày (= 3 tháng).",
+          "singleAnswerReason": "Kết hợp hai tài liệu: Document 1 bảo hành miễn phí lỗi bơm trong 24 tháng nếu tẩy cặn mỗi 3 tháng; Document 2 cho biết máy mới mua 18 tháng (< 24 tháng) và được tẩy cặn đúng hạn mỗi 90 ngày (= 3 tháng).",
+          "optionExplanations": [
+            "Đúng: Máy mua cách đây 18 tháng (trong hạn 24 tháng ở Document 1) và tẩy cặn mỗi 90 ngày (tức đúng 3 tháng/lần theo yêu cầu) nên đủ điều kiện bảo hành miễn phí.",
+            "Sai mốc thời gian: Document 2 ghi chủ quán mua máy từ 18 tháng trước ('18 months ago'), không phải tuần trước.",
+            "Sai chính sách: Document 1 nêu rõ sửa bơm hết bảo hành tốn $95 cố định, không phải lúc nào cũng miễn phí.",
+            "Sai chi tiết: Chủ quán hỏi mang đi sửa bảo hành miễn phí chứ không hề trả trước $95."
+          ]
         },
         {
           "prompt": "Which component failed on the owner's machine?",
@@ -19397,7 +19859,14 @@
             "The power switch"
           ],
           "answerIndex": 0,
-          "explanation": "'the water pump stopped building pressure.'"
+          "explanation": "'the water pump stopped building pressure.'",
+          "singleAnswerReason": "Email trong Document 2 mô tả chính xác linh kiện gặp sự cố: 'Yesterday the water pump stopped building pressure.'",
+          "optionExplanations": [
+            "Đúng: Máy gặp lỗi ở bơm nước ('the water pump') khi không còn tạo được áp suất.",
+            "Sai linh kiện: Thanh gia nhiệt ('heating element') tuy được bảo hành trong Document 1 nhưng không phải bộ phận hỏng trên máy này.",
+            "Sai linh kiện: Vòi đánh sữa ('steam wand') không được nhắc đến trong email.",
+            "Sai linh kiện: Công tắc nguồn ('power switch') không phải bộ phận bị hỏng được báo cáo."
+          ]
         },
         {
           "prompt": "How much does an out-of-warranty pump repair cost?",
@@ -19408,7 +19877,14 @@
             "$180"
           ],
           "answerIndex": 0,
-          "explanation": "'Out-of-warranty pump repairs cost $95 flat.'"
+          "explanation": "'Out-of-warranty pump repairs cost $95 flat.'",
+          "singleAnswerReason": "Câu cuối trong Document 1 nêu mức giá cố định cho lỗi bơm ngoài bảo hành: 'Out-of-warranty pump repairs cost $95 flat.'",
+          "optionExplanations": [
+            "Đúng: Document 1 quy định rõ phí sửa bơm ngoài thời hạn bảo hành là $95 trọn gói ('$95 flat').",
+            "Sai dữ liệu: '24' là số tháng thời hạn bảo hành ('24 months'), không phải giá tiền sửa chữa.",
+            "Sai dữ liệu: '90' là số ngày giữa các lần tẩy cặn mà chủ quán nêu ở Document 2 ('every 90 days').",
+            "Sai dữ liệu: '$180' không xuất hiện ở cả chính sách lẫn email."
+          ]
         },
         {
           "prompt": "How often must owners descale the machine?",
@@ -19419,7 +19895,14 @@
             "Every 6 months"
           ],
           "answerIndex": 0,
-          "explanation": "'Descaling every 3 months is required'."
+          "explanation": "'Descaling every 3 months is required'.",
+          "singleAnswerReason": "Document 1 quy định tần suất bảo dưỡng bắt buộc để duy trì hiệu lực bảo hành: 'Descaling every 3 months is required to maintain coverage.'",
+          "optionExplanations": [
+            "Đúng: Chủ máy phải tẩy cặn mỗi 3 tháng ('every 3 months', tương ứng 90 ngày) để giữ quyền lợi bảo hành.",
+            "Sai tần suất: Chính sách không bắt buộc tẩy cặn hằng tháng ('Every month').",
+            "Sai tần suất: Chỉ tẩy cặn mỗi năm một lần ('Once a year') sẽ không đạt yêu cầu mỗi 3 tháng.",
+            "Sai tần suất: Chu kỳ 6 tháng ('Every 6 months') thưa gấp đôi mức 3 tháng bắt buộc của hãng."
+          ]
         },
         {
           "prompt": "When does the owner want to visit the District 1 center?",
@@ -19430,7 +19913,14 @@
             "Saturday morning"
           ],
           "answerIndex": 0,
-          "explanation": "'this Thursday'."
+          "explanation": "'this Thursday'.",
+          "singleAnswerReason": "Câu kết email trong Document 2 đề xuất ngày mang máy tới trung tâm Quận 1: 'Can I bring it to your District 1 service center for a free warranty repair this Thursday?'",
+          "optionExplanations": [
+            "Đúng: Chủ quán muốn mang máy tới trung tâm bảo hành Quận 1 vào thứ Năm tuần này ('this Thursday').",
+            "Sai ngày hẹn: 'Next Monday' không được đề cập trong email.",
+            "Sai ý nghĩa: '90 days' là chu kỳ tẩy cặn quá khứ, không phải lịch hẹn sửa chữa tương lai.",
+            "Sai ngày hẹn: 'Saturday morning' không xuất hiện trong Document 2."
+          ]
         }
       ],
       "wordCount": 96,
@@ -20806,7 +21296,14 @@
             "Every 45 minutes"
           ],
           "answerIndex": 1,
-          "explanation": "Nêu rõ 'will depart every 20 minutes instead of every 30 minutes'."
+          "explanation": "Nêu rõ 'will depart every 20 minutes instead of every 30 minutes'.",
+          "singleAnswerReason": "Thông báo ghi rõ tần suất mới của tuyến A1 từ thứ Hai, ngày 2 tháng 6: 'Route A1 ... will depart every 20 minutes instead of every 30 minutes'.",
+          "optionExplanations": [
+            "Sai tần suất: 'Every 15 minutes' không được nêu trong thông báo cập nhật lịch chạy xe.",
+            "Đúng: Từ ngày 2 tháng 6, tuyến A1 chạy mỗi 20 phút một chuyến ('every 20 minutes'), nhanh hơn lịch cũ.",
+            "Sai dữ liệu cũ: 'Every 30 minutes' là tần suất cũ trước khi thay đổi ('instead of every 30 minutes').",
+            "Sai tần suất: 'Every 45 minutes' là khoảng cách thời gian hoàn toàn không có trong văn bản."
+          ]
         },
         {
           "prompt": "How much is a one-way ticket bought on the app?",
@@ -20817,7 +21314,14 @@
             "$12"
           ],
           "answerIndex": 1,
-          "explanation": "'$8 when purchased via the CityTransit app'."
+          "explanation": "'$8 when purchased via the CityTransit app'.",
+          "singleAnswerReason": "Thông báo nêu rõ hai mức giá vé một chiều: 'One-way tickets remain $8 when purchased via the CityTransit app, or $10 if paid onboard.'",
+          "optionExplanations": [
+            "Sai giá vé: '$6' không được nhắc tới trong bảng giá vé xe buýt sân bay.",
+            "Đúng: Vé một chiều mua qua ứng dụng CityTransit có giá giữ nguyên là $8 ('when purchased via the CityTransit app').",
+            "Sai điều kiện: '$10' là mức giá nếu hành khách trả trực tiếp trên xe ('if paid onboard'), không phải qua ứng dụng.",
+            "Sai giá vé: '$12' không có trong thông báo giá vé tuyến A1."
+          ]
         },
         {
           "prompt": "Why is the Central Park Plaza stop closed?",
@@ -20828,7 +21332,14 @@
             "Weather damage"
           ],
           "answerIndex": 1,
-          "explanation": "'temporarily closed for roadwork'."
+          "explanation": "'temporarily closed for roadwork'.",
+          "singleAnswerReason": "Câu cuối thông báo giải thích nguyên nhân tạm đóng điểm dừng Central Park Plaza: 'the stop at Central Park Plaza is temporarily closed for roadwork'.",
+          "optionExplanations": [
+            "Sai nguyên nhân: Thông báo không đề cập sự kiện chạy marathon nào làm đóng trạm.",
+            "Đúng: Điểm dừng Central Park Plaza tạm đóng cửa do đang thi công sửa đường ('temporarily closed for roadwork').",
+            "Sai nguyên nhân: Không có thông tin nói trạm bị đóng vì ít hành khách ('Low passenger demand').",
+            "Sai nguyên nhân: Thiệt hại do thời tiết ('Weather damage') không được nêu làm lý do đóng trạm."
+          ]
         },
         {
           "prompt": "Where should affected passengers board instead?",
@@ -20839,7 +21350,14 @@
             "Central Park West"
           ],
           "answerIndex": 2,
-          "explanation": "'passengers should board at Oak Street Station'."
+          "explanation": "'passengers should board at Oak Street Station'.",
+          "singleAnswerReason": "Vì trạm Central Park Plaza đóng cửa, thông báo hướng dẫn hành khách bị ảnh hưởng: 'passengers should board at Oak Street Station, one block east.'",
+          "optionExplanations": [
+            "Sai điểm thay thế: 'Downtown Station' là điểm đầu cố định của tuyến A1, không phải điểm đón thay thế cho trạm đóng cửa.",
+            "Sai điểm thay thế: 'International Terminal' là điểm cuối sân bay của tuyến, không phải trạm thay cho Central Park Plaza.",
+            "Đúng: Hành khách cần lên xe tại trạm Oak Street Station nằm cách đó một dãy nhà về phía đông.",
+            "Sai tên địa điểm: 'Central Park West' không xuất hiện; trạm thay thế được ghi rõ là Oak Street Station."
+          ]
         },
         {
           "prompt": "When does the daily shuttle service end?",
@@ -20850,7 +21368,14 @@
             "Midnight"
           ],
           "answerIndex": 2,
-          "explanation": "Hoạt động 'between 5:00 A.M. and 10:00 P.M.'."
+          "explanation": "Hoạt động 'between 5:00 A.M. and 10:00 P.M.'.",
+          "singleAnswerReason": "Khung giờ hoạt động hằng ngày của tuyến A1 được ghi cụ thể trong câu đầu: 'between 5:00 A.M. and 10:00 P.M.'",
+          "optionExplanations": [
+            "Sai giờ kết thúc: '8:00 P.M.' sớm hơn 2 tiếng so với khung giờ hoạt động công bố.",
+            "Sai giờ kết thúc: '9:00 P.M.' chưa phải chuyến cuối trong ngày theo thông báo.",
+            "Đúng: Dịch vụ xe buýt tuyến A1 hoạt động từ 5:00 sáng đến 10:00 tối ('10:00 P.M.').",
+            "Sai giờ kết thúc: 'Midnight' (nửa đêm) kéo dài quá mốc 10:00 P.M. nêu trong lịch trình."
+          ]
         }
       ],
       "wordCount": 73,
