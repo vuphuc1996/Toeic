@@ -4,6 +4,7 @@
   "date": "2026-12-24",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
+  "verifiedRemoteMainHead": "91e0764dfdff6010412104f5ea26ac249737c474",
   "verifiedRemoteMainHeadBeforeBatch2": "64cc9c7c0123ac68f8a8d498c3977a507a9a81fe",
   "verifiedRemoteCiBeforeBatch2": {
     "runId": 51541439292,
@@ -15,11 +16,15 @@
   "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
   "gitStatus": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "CI_RUN": "NOT_TRIGGERED",
-    "DEPLOY_STATUS": "NOT_DEPLOYED",
-    "reason": "Môi trường thực thi container không có thư mục .git cục bộ, không có gh CLI và không có GitHub token để commit/push lên remote."
+    "scope": "Phase 6B.3 Batch 2 implementation commit (distinct from subsequent Phase 6B.3.1 report-closeout commit)",
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "91e0764dfdff6010412104f5ea26ac249737c474",
+    "PUSH": "PUSHED",
+    "CI_RUN_51545840646": "SUCCESS",
+    "QA_JOB_159305666304": "SUCCESS",
+    "DEPLOY_JOB_159308189813": "SUCCESS",
+    "RELEASE_STATUS": "COMPLETE_AND_DEPLOYED",
+    "DEPLOYED_SHA": "91e0764dfdff6010412104f5ea26ac249737c474"
   },
   "baseline": {
     "readingLibraryPath": "data/readings/reading-library.json",
