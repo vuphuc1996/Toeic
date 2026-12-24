@@ -44,6 +44,24 @@ const PILOT_IDS = new Set([
   'lr-part7-triple-office-catering'
 ]);
 
+const BATCH1_6B2_IDS = new Set([
+  'lr-part6-550-03',
+  'lr-part6-550-04',
+  'lr-part6-software-renewal',
+  'lr-part6-bank-card-security',
+  'lr-part6-warehouse-inventory-email',
+  'lr-part7-550-02',
+  'lr-part7-550-03',
+  'lr-part7-550-04',
+  'lr-part7-550-07',
+  'lr-part7-550-08',
+  'lr-part7-gym-promo',
+  'lr-part7-article-solar-factory',
+  'lr-part7-product-manual-printer',
+  'lr-part7-double-travel-itinerary',
+  'lr-part7-triple-conference-refund'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -201,7 +219,7 @@ function checkReadingPilotDataAndFormatting() {
           const decoded = stripTags(html);
           assert(decoded.includes(q.singleAnswerReason), `singleAnswerReason missing in rendered HTML on ${r.id}#${qi}`);
         }
-      } else {
+      } else if (!BATCH1_6B2_IDS.has(r.id)) {
         assert.equal(q.singleAnswerReason, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
         assert.equal(q.optionExplanations, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
       }
