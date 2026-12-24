@@ -2,12 +2,19 @@
 
 - **Ngày thực hiện:** `2026-12-23`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline HEAD xác minh trên GitHub: `3195a18c8665b7dee89e787ca20d6011cfd6a15b`)
+- **Branch làm việc:** `main`
+  - Baseline trước Phase 6B.1: `3195a18c8665b7dee89e787ca20d6011cfd6a15b`
+  - Commit Phase 6B.1 đã xác minh trên remote `main`: `d4625efdd413f685a018d6ad10eb9357d910d752` (`feat(reading): add reading pilot tests and update question explanations`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Git cục bộ / Remote:**
-  - `COMMIT: NOT_COMMITTED`
-  - `PUSH: NOT_PUSHED`
-  - *Lý do:* Môi trường thực thi container không có thư mục `.git`, không có `gh` CLI và không có GitHub token để commit/push.
+- **Trạng thái phát hành & GitHub CI (`d4625efdd413f685a018d6ad10eb9357d910d752`):**
+  - `COMMIT: COMMITTED`
+  - `COMMIT_SHA: d4625efdd413f685a018d6ad10eb9357d910d752`
+  - `PUSH: PUSHED`
+  - `CI_RUN_51500880748: SUCCESS`
+  - `QA_JOB_159158926503: SUCCESS`
+  - `DEPLOY_JOB_159161018533: SUCCESS`
+  - `RELEASE_STATUS: COMPLETE_AND_DEPLOYED`
+  - *Xác minh phát hành:* Commit `d4625efdd413f685a018d6ad10eb9357d910d752` là phiên bản đã được GitHub Actions Run `51500880748` xác minh đầy đủ và deploy lên GitHub Pages (`deployment #8810751347`, `state: success`, `https://vuphuc1996.github.io/Toeic/`).
 
 ---
 
@@ -85,17 +92,12 @@ Qua kiểm tra thực tế luồng chạy của 3 màn hình:
 
 ---
 
-## 6. Hướng dẫn Commit / Push khi đưa lên GitHub
+## 6. Xác nhận Phát hành & Đóng Phase 6B.1 (Phase 6B.1.1)
 
-Vì môi trường container không có quyền đẩy Git, chủ repository có thể kiểm tra lại thay đổi và chạy khi sẵn sàng:
+- Commit `d4625efdd413f685a018d6ad10eb9357d910d752` (parent `3195a18c8665b7dee89e787ca20d6011cfd6a15b`) đã được push lên `main` và xác minh toàn bộ bởi GitHub Actions Run `51500880748`:
+  - `QA_JOB_159158926503` (`Syntax, Lint & Playwright QA`): `SUCCESS`
+  - `DEPLOY_JOB_159161018533` (`Deploy Verified Build to GitHub Pages`): `SUCCESS`
+  - GitHub Pages deployment `8810751347` khớp SHA `d4625efdd413f685a018d6ad10eb9357d910d752` (`state: success`, URL `https://vuphuc1996.github.io/Toeic/`).
+- Branch `candidate` giữ nguyên tại `120259d96773bca267c0f9e918e4c398a45f14ba`.
+- Mọi dữ liệu (`data/**`, `data/manifest.json`), runtime JS/CSS/HTML, test và workflow giữ nguyên trạng thái đã được xác minh trong commit `d4625efdd413f685a018d6ad10eb9357d910d752`.
 
-```bash
-git status
-git add data/readings/reading-library.json data/manifest.json assets/js/modules/content.js \
-  package.json .github/workflows/qa.yml qa/test_phase6b1_reading_pilot.mjs \
-  qa/test_phase5_vocabulary.mjs qa/test_phase6a_part5.mjs qa/test_hardening_phase.mjs \
-  qa/test_srs_classification.mjs qa/test_flashcard_learning_flow.mjs \
-  docs/reports/PHASE_6B_1_READING_PILOT_REPORT.md docs/reports/PHASE_6B_1_READING_PILOT_REPORT.json
-git commit -m "feat(reading): phase 6b.1 pilot explanations for 10 approved/verified passages"
-git push origin main
-```
