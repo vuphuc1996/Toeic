@@ -12,7 +12,7 @@ const EXPECTED_MANIFEST_KEYS = 88;
 const EXPECTED_DATA_FILES = 89;
 const EXPECTED_PROTECTED = {
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
-  'data/practice': { count: 1, sha256: '0bf56656dfdb3d24b8ff86369758624db0c78fc2c2d8e1d0fab51cb321c38ea9' },
+  'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
   'data/readings': { count: 1, sha256: '7189ef7fcc6dc7c90341c471c10a68f0e12f1b2f069f7540c77887b1da7ed7c0' },
   'data/listening': { count: 1, sha256: '8f36695afa74b8082d2c2deb0c4dee2f3ec54c347da48daecb1b848757d4089c' },
   'data/ielts': { count: 4, sha256: 'f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d' },

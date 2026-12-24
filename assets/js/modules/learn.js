@@ -1310,7 +1310,7 @@ function renderReviewActive(r){
         <p class="sm" style="margin:0">Nghĩa: <b>${esc(item.meaning)}</b>${item.definition?` · <span class="mut">${esc(item.definition)}</span>`:''}</p>
         ${item.example?.en?`<p class="sm mut" style="margin:0">“${esc(item.example.en)}”${item.example.vi?` — ${esc(item.example.vi)}`:''}</p>`:''}
         ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo nhớ:</b> ${esc(item.tip)}</p>`:''}`
-      :`<div class="exp-detail">${formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation,answerExplanation:item.answerExplanation,choiceExplanations:item.choiceExplanations,grammarRule:item.grammarRule},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm,userChoice:lr.chosenOrig})}</div>
+      :`<div class="exp-detail">${formatExplanationHtml({choices:item.choices,answerIndex:item.answerIndex,explanation:item.explanation,answerExplanation:item.answerExplanation,singleAnswerReason:item.singleAnswerReason,choiceExplanations:item.choiceExplanations||item.optionExplanations,grammarRule:item.grammarRule},{segs:(item.rawSegments||[]).map(t=>({text:t})),isPart1:!!item.isPart1,perm:item.perm,userChoice:lr.chosenOrig,dedupeLetterLines:true})}</div>
         ${item.tip?`<p class="sm" style="margin:0"><b>Mẹo ngữ pháp:</b> ${esc(item.tip)}</p>`:''}
         ${item.kind==='listening'&&item.context?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Xem transcript audio</summary><p class="sm mut wrap" style="margin-top:6px;white-space:pre-line">${esc(item.context)}</p></details>`:''}`
     }
@@ -1929,7 +1929,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
       <h3 class="wrap">${esc(curQ.sentence||curQ.question||curQ.prompt||'')}</h3>
       ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
-      <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur]})}</div>
+      <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur],includeTip:true,dedupeLetterLines:true})}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
     </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="row sm mut" style="gap:6px"><span class="badge badge-ok">Đúng</span><span class="badge badge-err">Sai</span><span class="badge badge-warn">Bỏ trống (${blankCount})</span></div><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
   }
@@ -2209,6 +2209,8 @@ async function finalizeMock(m){
           choices:q.choices||[],
           answerIndex:q.answerIndex,
           explanation:q.explanation||'',
+          singleAnswerReason:q.singleAnswerReason||'',
+          choiceExplanations:Array.isArray(q.choiceExplanations)?q.choiceExplanations:(Array.isArray(q.optionExplanations)?q.optionExplanations:undefined),
           tip:q.tip||'',
           context:q._context||q._transcript||'',
           photo:q._photo||'',

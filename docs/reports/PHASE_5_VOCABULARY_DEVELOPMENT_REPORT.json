@@ -8,10 +8,11 @@
   "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateStatus": "UNCHANGED",
   "status": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "DEPLOY": "NOT_VERIFIED",
-    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+    "COMMIT": "COMMITTED",
+    "PUSH": "PUSHED",
+    "DEPLOY": "VERIFIED_BY_OWNER_BASELINE",
+    "COMMIT_SHA": "b5505fff9647f8340c1f5648040038c3bccdab0d",
+    "REASON": "Owner committed and pushed Phase 5 to main at b5505fff9647f8340c1f5648040038c3bccdab0d (baseline for Phase 6A)."
   },
   "scope": {
     "activeVocabularyFiles": "data/vocabulary/A.json..Z.json (26 files, 2454 entries, runtime-loaded)",

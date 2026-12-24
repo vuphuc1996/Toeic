@@ -531,7 +531,8 @@ export function formatExplanationHtml(q, opts={}){
   const segs=opts.segs||[],transList=opts.transList||[];
   const ch=q.choices||[];
   const perm=Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i);
-  const choiceExps=Array.isArray(q.choiceExplanations)&&q.choiceExplanations.length===ch.length?q.choiceExplanations:null;
+  const rawChoiceExps=Array.isArray(q.choiceExplanations)&&q.choiceExplanations.length===ch.length?q.choiceExplanations:(Array.isArray(q.optionExplanations)&&q.optionExplanations.length===ch.length?q.optionExplanations:null);
+  const choiceExps=rawChoiceExps;
   const lines=perm.map((oi,di)=>{
     const ltr='ABCD'[di]||String(di+1);
     const isOk=oi===q.answerIndex,isUser=opts.userChoice===oi;
@@ -542,11 +543,16 @@ export function formatExplanationHtml(q, opts={}){
     return `<div class="exp-line"><b>${ltr}.</b> ${esc(txt||'')}${vi} · ${tag}${cExp?`<div class="sm mut" style="margin-top:2px">${fmt(cExp)}</div>`:''}</div>`;
   }).join('');
   const hasAllChoiceExps=!!(choiceExps&&choiceExps.every(x=>String(x||'').trim().length>0));
+  const reasonTxt=String(q.singleAnswerReason||'').trim();
   let rawExp=String(q.answerExplanation||q.explanation||'').trim()
     .replace(/\s+(?=[A-D][\.:]\s)/g,'\n')
     .replace(/\s+(?=Đáp án\s+[A-D])/g,'\n');
   const skipRawForDup=!!(opts.dedupeLetterLines&&hasAllChoiceExps&&rawExp&&(/^[A-D][\.:]\s/.test(rawExp)||/^[A-D]\s+đúng[:\s]/i.test(rawExp)));
   if(skipRawForDup)rawExp='';
+  else if(opts.dedupeLetterLines&&hasAllChoiceExps){
+    if(reasonTxt)rawExp=reasonTxt;
+    else if(rawExp)rawExp=rawExp.split(/\n+/).filter(p=>!/^[A-D][\.:]\s/.test(p)).join('\n').trim();
+  }
   const isShuffled=perm.some((oi,di)=>oi!==di);
   if(rawExp&&isShuffled){
     const ltrMap={};

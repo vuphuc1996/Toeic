@@ -70,7 +70,7 @@ function readBank(){
 
 const STRING_SNAPSHOT_KEYS=[
   'kind','sourceId','sourceTitle','grammarCategory','grammarLevel','topic','cefr','pos',
-  'prompt','explanation','answerExplanation','grammarRule','tip','context','part','photo','questionId','fingerprint','legacySrsKey',
+  'prompt','explanation','answerExplanation','singleAnswerReason','grammarRule','tip','context','part','photo','questionId','fingerprint','legacySrsKey',
   'wordId','word','phonetic','meaning','definition'
 ];
 
@@ -82,7 +82,8 @@ function cleanSnapshot(snapshot={}){
     if(typeof value==='string')out[key]=value.slice(0,key==='context'?1800:1200);
   }
   if(Array.isArray(snapshot.choices))out.choices=snapshot.choices.slice(0,8).map(x=>String(x).slice(0,300));
-  if(Array.isArray(snapshot.choiceExplanations))out.choiceExplanations=snapshot.choiceExplanations.slice(0,8).map(x=>String(x||'').slice(0,400));
+  const srcChoiceExps=Array.isArray(snapshot.choiceExplanations)?snapshot.choiceExplanations:(Array.isArray(snapshot.optionExplanations)?snapshot.optionExplanations:null);
+  if(srcChoiceExps)out.choiceExplanations=srcChoiceExps.slice(0,8).map(x=>String(x||'').slice(0,400));
   if(Array.isArray(snapshot.rawSegments))out.rawSegments=snapshot.rawSegments.slice(0,8).map(x=>String(x).slice(0,300));
   if(Number.isInteger(snapshot.answerIndex))out.answerIndex=snapshot.answerIndex;
   if(Number.isInteger(snapshot.contentVersion)&&snapshot.contentVersion>=1)out.contentVersion=snapshot.contentVersion;
@@ -302,7 +303,8 @@ export function buildUnifiedReviewQueue(progress={}, vocabList=[], opts={}){
       answerIndex:q.answerIndex,
       explanation:q.explanation||q.answerExplanation||'',
       answerExplanation:q.answerExplanation||q.explanation||'',
-      choiceExplanations:Array.isArray(q.choiceExplanations)?clone(q.choiceExplanations):null,
+      singleAnswerReason:q.singleAnswerReason||'',
+      choiceExplanations:Array.isArray(q.choiceExplanations)?clone(q.choiceExplanations):(Array.isArray(q.optionExplanations)?clone(q.optionExplanations):null),
       grammarRule:q.grammarRule||'',
       tip:q.tip||'',
       context:q.context||'',

@@ -4,7 +4,7 @@
 - **Repository:** `vuphuc1996/Toeic`
 - **Branch chính thức:** `main` (baseline SHA chủ sở hữu cung cấp: `6932c69d8a6855bc0854177b2fe40e475c8d227d`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái GitHub:** `COMMIT: NOT_COMMITTED` · `PUSH: NOT_PUSHED` · `DEPLOY: NOT_VERIFIED` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token)
+- **Trạng thái GitHub:** `COMMIT: COMMITTED` · `PUSH: PUSHED` (`b5505fff9647f8340c1f5648040038c3bccdab0d` trên `main`, xác nhận làm baseline Phase 6A) · `DEPLOY: VERIFIED_BY_OWNER_BASELINE`
 
 ## 1. Phạm vi dữ liệu thực tế
 
