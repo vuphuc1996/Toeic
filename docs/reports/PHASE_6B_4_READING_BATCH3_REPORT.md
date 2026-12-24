@@ -2,14 +2,18 @@
 
 - **Ngày thực hiện:** `2026-12-24`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline remote HEAD trước Batch 3 đã xác minh trên GitHub: `5c69316b40bc271e63ee863f96d4f1e9ae3b9c55`)
+- **Branch làm việc:** `main` (Baseline trước Batch 3: `5c69316b40bc271e63ee863f96d4f1e9ae3b9c55` · Implementation HEAD đã xác minh trên GitHub: `1252adf2cf01c551c2788ff3b9cd1c55a7f3da37`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Phát hành tại Workspace hiện tại:**
-  - `COMMIT: NOT_COMMITTED` (môi trường sandbox hiện tại không có `.git`)
-  - `PUSH: NOT_PUSHED` (không có `gh` CLI / GitHub token để push lên `origin/main`)
-  - `CI_RUN: NOT_TRIGGERED`
-  - `DEPLOY_STATUS: NOT_DEPLOYED`
-  - *Baseline remote trước Batch 3 đã xác nhận:* `5c69316b40bc271e63ee863f96d4f1e9ae3b9c55` (Actions run `51553433214`, QA job `159330766737`, Deploy job `159333329282` = `SUCCESS`).
+- **Trạng thái Phát hành của Implementation Batch 3 (`test(qa): add reading batch 3 QA test and update data hashes`):**
+  - `COMMIT: COMMITTED`
+  - `COMMIT_SHA: 1252adf2cf01c551c2788ff3b9cd1c55a7f3da37`
+  - `PUSH: PUSHED`
+  - `CI_RUN_51556926804: SUCCESS`
+  - `QA_JOB_159342315248: SUCCESS`
+  - `DEPLOY_JOB_159344783051: SUCCESS`
+  - `RELEASE_STATUS: COMPLETE_AND_DEPLOYED`
+  - `DEPLOYED_SHA: 1252adf2cf01c551c2788ff3b9cd1c55a7f3da37`
+  - *Ghi chú phân biệt:* Đây là trạng thái phát hành đã được GitHub Actions & GitHub Pages xác nhận cho implementation Batch 3 (`1252adf2cf01c551c2788ff3b9cd1c55a7f3da37`), tách biệt với bước closeout cập nhật báo cáo tiếp theo (`Phase 6B.4.1`).
 
 ---
 

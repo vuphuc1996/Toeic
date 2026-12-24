@@ -4,6 +4,7 @@
   "date": "2026-12-24",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
+  "verifiedRemoteMainHead": "1252adf2cf01c551c2788ff3b9cd1c55a7f3da37",
   "verifiedRemoteMainHeadBeforeBatch3": "5c69316b40bc271e63ee863f96d4f1e9ae3b9c55",
   "verifiedRemoteCiBeforeBatch3": {
     "runId": 51553433214,
@@ -15,11 +16,15 @@
   "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
   "gitStatus": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "CI_RUN": "NOT_TRIGGERED",
-    "DEPLOY_STATUS": "NOT_DEPLOYED",
-    "reason": "Sandbox environment contains no .git directory, no gh CLI, and no GitHub token; changes verified locally and ready for commit/push outside sandbox."
+    "scope": "Phase 6B.4 Batch 3 implementation commit (distinct from subsequent Phase 6B.4.1 report-closeout update)",
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "1252adf2cf01c551c2788ff3b9cd1c55a7f3da37",
+    "PUSH": "PUSHED",
+    "CI_RUN_51556926804": "SUCCESS",
+    "QA_JOB_159342315248": "SUCCESS",
+    "DEPLOY_JOB_159344783051": "SUCCESS",
+    "RELEASE_STATUS": "COMPLETE_AND_DEPLOYED",
+    "DEPLOYED_SHA": "1252adf2cf01c551c2788ff3b9cd1c55a7f3da37"
   },
   "baseline": {
     "readingLibraryPath": "data/readings/reading-library.json",
