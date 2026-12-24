@@ -10940,7 +10940,14 @@
             "D"
           ],
           "evidenceText": "I am writing regarding Invoice #PS-4821... lists 25 chairs and includes a $150 freight charge",
-          "evidence": "I am writing regarding Invoice #PS-4821... lists 25 chairs and includes a $150 freight charge"
+          "evidence": "I am writing regarding Invoice #PS-4821... lists 25 chairs and includes a $150 freight charge",
+          "singleAnswerReason": "Ông Daniel Cho gửi email để báo cáo sai sót trên Hóa đơn #PS-4821: đơn đặt hàng duyệt 20 ghế tổng $3,600 miễn phí giao hàng, nhưng hóa đơn lại ghi 25 ghế kèm $150 phí vận chuyển thành $4,650 ('Could you please issue a corrected invoice for $3,600').",
+          "optionExplanations": [
+            "Sai mục đích: Công ty đã nhận đủ 20 chiếc ghế từ ngày 10/5 và muốn thanh toán đúng giá $3,600 chứ không hủy đơn.",
+            "Đúng: Ông Cho viết thư nhằm thông báo lỗi sai số lượng và phụ phí trên Hóa đơn #PS-4821.",
+            "Sai mục đích: Hàng đã được giao xong từ ngày 10/5 ('delivered on May 10'), không phải yêu cầu giao nhanh hơn.",
+            "Sai mục đích: Ông yêu cầu sửa hóa đơn về đúng giá đã duyệt trên #PO-993, không phải xin chiết khấu mua số lượng lớn."
+          ]
         },
         {
           "id": "mega-rd-02-q2",
@@ -10960,7 +10967,14 @@
             "D"
           ],
           "evidenceText": "Our warehouse confirmed that exactly 20 chairs were delivered on May 10.",
-          "evidence": "Our warehouse confirmed that exactly 20 chairs were delivered on May 10."
+          "evidence": "Our warehouse confirmed that exactly 20 chairs were delivered on May 10.",
+          "singleAnswerReason": "Email xác nhận số lượng thực tế nhập kho: 'Our warehouse confirmed that exactly 20 chairs were delivered on May 10.'",
+          "optionExplanations": [
+            "Sai số lượng: '15' không xuất hiện; cả đơn đặt hàng #PO-993 và xác nhận kho đều là 20 chiếc.",
+            "Đúng: Bộ phận kho xác nhận đã nhận đúng 20 chiếc ghế ('exactly 20 chairs') vào ngày 10/5.",
+            "Sai số lượng: '25' là con số bị ghi sai trên Hóa đơn #PS-4821 chứ không phải số hàng thực giao.",
+            "Sai số lượng: '30' không được đề cập trong email."
+          ]
         },
         {
           "id": "mega-rd-02-q3",
@@ -10980,7 +10994,14 @@
             "D"
           ],
           "evidenceText": "includes a $150 freight charge",
-          "evidence": "includes a $150 freight charge"
+          "evidence": "includes a $150 freight charge",
+          "singleAnswerReason": "Ông Cho chỉ ra khoản phí phát sinh bất hợp lý trên hóa đơn so với thỏa thuận giao miễn phí: 'However, the invoice we received lists 25 chairs and includes a $150 freight charge'.",
+          "optionExplanations": [
+            "Sai loại phí: Không có phí trả chậm ('late payment fee') trên hóa đơn.",
+            "Đúng: Hóa đơn #PS-4821 tính thêm một khoản phí vận chuyển $150 ('$150 freight charge') dù đơn #PO-993 được miễn phí giao hàng vùng.",
+            "Sai loại phí: Phí lắp ráp ('assembly fee') không được nhắc đến.",
+            "Sai loại phí: Không có khoản thuế giao gấp ('rush tax') nào trong hóa đơn."
+          ]
         },
         {
           "id": "mega-rd-02-q4",
@@ -11000,7 +11021,14 @@
             "D"
           ],
           "evidenceText": "specified 20 chairs at $180 each",
-          "evidence": "specified 20 chairs at $180 each"
+          "evidence": "specified 20 chairs at $180 each",
+          "singleAnswerReason": "Email trích dẫn đơn đặt hàng được phê duyệt #PO-993 nêu rõ đơn giá mỗi chiếc ghế: 'Our approved purchase order (#PO-993) specified 20 chairs at $180 each, totaling $3,600' (20 × $180 = $3,600).",
+          "optionExplanations": [
+            "Sai dữ liệu: '$150' là khoản phí vận chuyển bị tính nhầm trên hóa đơn, không phải đơn giá ghế.",
+            "Đúng: Đơn giá thỏa thuận trên đơn #PO-993 là $180 cho mỗi chiếc ghế ('at $180 each').",
+            "Sai số tiền: '$200' không có trong báo giá hoặc hóa đơn.",
+            "Sai số tiền: '$220' không xuất hiện trong email."
+          ]
         },
         {
           "id": "mega-rd-02-q5",
@@ -11020,7 +11048,14 @@
             "D"
           ],
           "evidenceText": "issue a corrected invoice for $3,600",
-          "evidence": "issue a corrected invoice for $3,600"
+          "evidence": "issue a corrected invoice for $3,600",
+          "singleAnswerReason": "Câu cuối email nêu yêu cầu trực tiếp của ông Cho gửi bộ phận thanh toán Pacific Supplies: 'Could you please issue a corrected invoice for $3,600 so we can process payment by Friday's payment run?'",
+          "optionExplanations": [
+            "Sai yêu cầu: Công ty chỉ đặt 20 chiếc và đã nhận đủ, không yêu cầu giao thêm 5 chiếc ghế nữa.",
+            "Đúng: Ông Cho đề nghị Pacific Supplies gửi lại hóa đơn đã chỉnh sửa ('issue a corrected invoice' = 'Send a revised invoice') với đúng số tiền $3,600.",
+            "Sai yêu cầu: Ông muốn thanh toán ngay trong đợt chi thứ Sáu chứ không xin gia hạn công nợ 30 ngày.",
+            "Sai chi tiết: Không có chiếc ghế nào bị hư hỏng cần thu hồi."
+          ]
         }
       ],
       "wordCount": 98,
@@ -11076,7 +11111,14 @@
             "D"
           ],
           "evidenceText": "the portal will be [1] unavailable",
-          "evidence": "the portal will be [1] unavailable"
+          "evidence": "the portal will be [1] unavailable",
+          "singleAnswerReason": "Trong cụm 'the portal will be [1] unavailable to all users', đứng giữa động từ liên kết 'be' và tính từ 'unavailable', cần một trạng từ bổ nghĩa cho tính từ là 'temporarily' (tạm thời không truy cập được).",
+          "optionExplanations": [
+            "Đúng: 'temporarily' là trạng từ chỉ thời gian bổ nghĩa trực tiếp cho tính từ 'unavailable' ('tạm thời không khả dụng').",
+            "Sai từ loại: 'temporary' là tính từ, không đứng ngay trước một tính từ khác để bổ nghĩa trong cụm 'be _____ unavailable'.",
+            "Sai từ loại/số: 'temporaries' là danh từ số nhiều, sai hoàn toàn cả từ loại lẫn ngữ nghĩa ở vị trí trạng từ.",
+            "Sai cấu trúc: 'temporary of' là cụm sai ngữ pháp trong tiếng Anh, không thể dùng trước tính từ 'unavailable'."
+          ]
         },
         {
           "id": "mega-rd-03-q2",
@@ -11096,7 +11138,14 @@
             "D"
           ],
           "evidenceText": "export any client reports you need [2] prior to Friday evening",
-          "evidence": "export any client reports you need [2] prior to Friday evening"
+          "evidence": "export any client reports you need [2] prior to Friday evening",
+          "singleAnswerReason": "Câu nhắc nhân viên xuất báo cáo trước tối thứ Sáu ('export any client reports you need for weekend calls [2] prior to Friday evening'), vì hệ thống bảo trì từ sáng thứ Bảy, nên cụm giới từ chỉ thời điểm trước đó là 'prior to'.",
+          "optionExplanations": [
+            "Đúng: 'prior to' là cụm giới từ nghĩa là 'trước khi' ('prior to Friday evening' = trước tối thứ Sáu), hợp logic trước lịch nâng cấp sáng thứ Bảy.",
+            "Sai nghĩa: 'in spite of' nghĩa là 'mặc dù', diễn tả sự nhượng bộ nên không phù hợp với hạn chót xuất dữ liệu.",
+            "Sai nghĩa: 'on behalf of' nghĩa là 'thay mặt cho ai đó', không dùng để chỉ mốc thời gian trước tối thứ Sáu.",
+            "Sai nghĩa: 'because of' (vì/bởi vì) chỉ nguyên nhân, không khớp mối quan hệ thời gian trước khi hệ thống ngừng hoạt động."
+          ]
         },
         {
           "id": "mega-rd-03-q3",
@@ -11116,7 +11165,14 @@
             "D"
           ],
           "evidenceText": "[3] In addition, a new mobile dashboard",
-          "evidence": "[3] In addition, a new mobile dashboard"
+          "evidence": "[3] In addition, a new mobile dashboard",
+          "singleAnswerReason": "Câu trước nêu lợi ích thứ nhất sau nâng cấp (tải hồ sơ nhanh hơn 40%); câu này bổ sung lợi ích thứ hai ('a new mobile dashboard will allow reps to log meeting notes...'), nên từ nối thêm ý phù hợp là 'In addition'.",
+          "optionExplanations": [
+            "Sai nghĩa: 'However' diễn tả sự đối lập, không phù hợp khi hai câu liên tiếp đều nêu tính năng mới có lợi.",
+            "Đúng: 'In addition' (Ngoài ra/Thêm vào đó) nối mạch liệt kê hai cải tiến tích cực của bản nâng cấp CRM.",
+            "Sai nghĩa: 'Otherwise' (nếu không thì) nêu kết quả giả định ngược lại, không ăn nhập giữa hai lợi ích song song.",
+            "Sai nghĩa: 'Instead' (thay vào đó) chỉ sự thay thế, trong khi bảng điều khiển di động đi kèm bổ sung chứ không thay thế tốc độ tải nhanh."
+          ]
         },
         {
           "id": "mega-rd-03-q4",
@@ -11136,7 +11192,14 @@
             "D"
           ],
           "evidenceText": "please [4] submit a helpdesk ticket",
-          "evidence": "please [4] submit a helpdesk ticket"
+          "evidence": "please [4] submit a helpdesk ticket",
+          "singleAnswerReason": "Sau từ chỉ đề nghị lịch sự 'please' trong mệnh đề chính của câu điều kiện loại 1 ('If you experience login issues..., please [4] submit a helpdesk ticket'), động từ chính phải ở dạng nguyên mẫu không 'to' là 'submit'.",
+          "optionExplanations": [
+            "Đúng: 'submit' là động từ nguyên mẫu (V0), đi chuẩn xác sau 'please' để tạo câu mệnh lệnh hướng dẫn gửi yêu cầu hỗ trợ.",
+            "Sai chia ngôi: 'submits' chia ngôi thứ ba số ít hiện tại đơn, không dùng sau 'please' trong câu mệnh lệnh.",
+            "Sai thì: 'submitted' là quá khứ/phân từ, sai ngữ pháp trong cấu trúc hướng dẫn 'please + V0'.",
+            "Sai dạng động từ: 'submitting' là V-ing, không làm động từ chính cho mệnh lệnh sau 'please'."
+          ]
         },
         {
           "id": "mega-rd-03-q5",
@@ -11157,7 +11220,14 @@
           ],
           "evidenceText": "from 6:00 A.M. to 11:00 A.M. During this five-hour window",
           "evidence": "from 6:00 A.M. to 11:00 A.M. During this five-hour window",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Thông báo ghi rõ khung giờ bảo trì là từ 6:00 A.M. đến 11:00 A.M. ('from 6:00 A.M. to 11:00 A.M. During this five-hour window...'), tức kéo dài 11 - 6 = 5 giờ ('Five hours').",
+          "optionExplanations": [
+            "Sai thời lượng: 'Two hours' ít hơn 3 tiếng so với khoảng thời gian 6:00 A.M. đến 11:00 A.M.",
+            "Sai thời lượng: 'Three hours' không khớp với mốc 'five-hour window' ghi trực tiếp trong bài.",
+            "Đúng: Từ 6:00 sáng tới 11:00 trưa (11 - 6 = 5 tiếng) và bài cũng ghi rõ 'this five-hour window'.",
+            "Sai phạm vi: Hệ thống chỉ ngoại tuyến 5 tiếng sáng thứ Bảy, không phải suốt cả cuối tuần ('All weekend')."
+          ]
         }
       ],
       "wordCount": 115,
@@ -12721,7 +12791,14 @@
             "D"
           ],
           "evidenceText": "[1] so that security can issue",
-          "evidence": "[1] so that security can issue"
+          "evidence": "[1] so that security can issue",
+          "singleAnswerReason": "Phía sau chỗ trống là một mệnh đề đầy đủ chủ ngữ và động từ ('security can issue your building access badge') diễn tả mục đích của việc đến sớm lúc 8:45 sáng, nên cần liên từ chỉ mục đích 'so that'.",
+          "optionExplanations": [
+            "Đúng: 'so that' nối mệnh đề chỉ mục đích hoàn chỉnh có chủ ngữ 'security' và động từ 'can issue' ('để bộ phận an ninh kịp cấp thẻ').",
+            "Sai cấu trúc: 'in order to' phải đi với động từ nguyên mẫu (V0), không đứng trước cả mệnh đề có chủ ngữ 'security'.",
+            "Sai cấu trúc & nghĩa: 'despite' đi với cụm danh từ/V-ing và mang nghĩa nhượng bộ ('mặc dù'), sai cả ngữ pháp lẫn logic mục đích.",
+            "Sai cấu trúc & nghĩa: 'because of' là giới từ chỉ nguyên nhân đi với danh từ, không nối mệnh đề mục đích."
+          ]
         },
         {
           "id": "lr-rd-15-q2",
@@ -12741,7 +12818,14 @@
             "D"
           ],
           "evidenceText": "[2] In the afternoon, you will meet",
-          "evidence": "[2] In the afternoon, you will meet"
+          "evidence": "[2] In the afternoon, you will meet",
+          "singleAnswerReason": "Câu trước mô tả lịch trình buổi sáng ('During the morning session...'); câu tiếp theo chuyển sang hoạt động tiếp nối trong cùng ngày định hướng ('you will meet your team lead...'), nên cụm thời gian nối mạch hợp lý là 'In the afternoon'.",
+          "optionExplanations": [
+            "Đúng: 'In the afternoon' (Vào buổi chiều) đối ứng trực tiếp với 'During the morning session' ở câu trước trong lịch trình ngày đầu đi làm.",
+            "Sai thì & ngữ cảnh: 'Last week' chỉ quá khứ, xung đột với thì tương lai 'will meet' của lịch định hướng sắp tới.",
+            "Sai ngữ pháp: 'Prior to' là giới từ cần danh từ theo sau, không đứng độc lập trước dấu phẩy mở đầu mệnh đề.",
+            "Sai thì & nghĩa: 'Until now' (cho đến nay) đi với hiện tại hoàn thành, không hợp lịch trình tương lai buổi chiều."
+          ]
         },
         {
           "id": "lr-rd-15-q3",
@@ -12761,7 +12845,14 @@
             "D"
           ],
           "evidenceText": "[3] as required by federal employment regulations",
-          "evidence": "[3] as required by federal employment regulations"
+          "evidence": "[3] as required by federal employment regulations",
+          "singleAnswerReason": "Sau cụm danh từ 'two forms of government-issued photo ID', cần cụm phân từ rút gọn cố định 'as required by federal employment regulations' mang nghĩa 'theo đúng yêu cầu của quy định liên bang'.",
+          "optionExplanations": [
+            "Đúng: 'as required' là dạng rút gọn chuẩn của 'as it is required' mang nghĩa bị động ('như được yêu cầu bởi quy định').",
+            "Sai thể chủ/bị động: 'as requiring' mang nghĩa chủ động, không hợp vì giấy tờ tùy thân là đối tượng được quy định yêu cầu.",
+            "Sai ngữ pháp: 'that requires' thiếu tân ngữ sau ngoại động từ 'require' và sai nghĩa chủ động.",
+            "Sai từ loại: 'requirement' là danh từ, đứng sau 'photo ID' trước giới từ 'by' gây lỗi cấu trúc câu."
+          ]
         },
         {
           "id": "lr-rd-15-q4",
@@ -12781,7 +12872,14 @@
             "D"
           ],
           "evidenceText": "Lunch will be [4] provided",
-          "evidence": "Lunch will be [4] provided"
+          "evidence": "Lunch will be [4] provided",
+          "singleAnswerReason": "Chủ ngữ 'Lunch' (bữa trưa) chịu tác động của hành động cung cấp, đi sau 'will be' để tạo câu bị động tương lai đơn ('Lunch will be [4] provided'), nên cần quá khứ phân từ (V3) là 'provided'.",
+          "optionExplanations": [
+            "Sai thể bị động: 'provide' là động từ nguyên mẫu (V0), không đi sau 'will be' để diễn tả bữa trưa được phục vụ.",
+            "Sai thể: 'providing' tạo thì tương lai tiếp diễn chủ động ('Lunch will be providing'), vô nghĩa vì bữa trưa không tự cung cấp.",
+            "Đúng: 'provided' là quá khứ phân từ (V3), hoàn thiện cấu trúc bị động tương lai 'will be provided' (sẽ được phục vụ).",
+            "Sai dạng động từ: 'provides' là chia ngôi hiện tại đơn, không bao giờ đứng sau 'will be'."
+          ]
         },
         {
           "id": "lr-rd-15-q5",
@@ -12802,7 +12900,14 @@
           ],
           "evidenceText": "arrive at the main lobby by 8:45 A.M.",
           "evidence": "arrive at the main lobby by 8:45 A.M.",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Email hướng dẫn rõ giờ có mặt tại sảnh trước buổi định hướng: 'Please arrive at the main lobby by 8:45 A.M. ... before orientation begins at 9:00 A.M.'",
+          "optionExplanations": [
+            "Sai giờ: '8:30 A.M.' sớm hơn 15 phút so với mốc yêu cầu ghi trong email.",
+            "Đúng: Nhân viên mới được yêu cầu đến sảnh chính chậm nhất lúc 8:45 sáng ('by 8:45 A.M.') để kịp làm thẻ an ninh.",
+            "Sai mốc: '9:00 A.M.' là giờ bắt đầu buổi định hướng ('orientation begins'), không phải giờ yêu cầu có mặt làm thẻ.",
+            "Sai mốc: '12:00 P.M.' (noon) là giờ ăn trưa tại căng-tin tầng 4."
+          ]
         }
       ],
       "wordCount": 102,
@@ -12984,7 +13089,14 @@
             "D"
           ],
           "evidenceText": "Business class is permitted only for international flights exceeding 7 hours",
-          "evidence": "Business class is permitted only for international flights exceeding 7 hours"
+          "evidence": "Business class is permitted only for international flights exceeding 7 hours",
+          "singleAnswerReason": "Mục 1 (Airfare) của chính sách quy định điều kiện duy nhất được bay hạng thương gia: 'Business class is permitted only for international flights exceeding 7 hours.'",
+          "optionExplanations": [
+            "Sai quy định: Các chuyến bay nội địa ('Domestic flights') bắt buộc phải đặt hạng phổ thông ('economy class').",
+            "Sai quy định: Quy định đặt trước 14 ngày áp dụng cho vé máy bay nội địa hạng phổ thông, không cấp quyền bay thương gia.",
+            "Đúng: Hạng thương gia chỉ được phép cho các chuyến bay quốc tế kéo dài trên 7 giờ ('international flights exceeding 7 hours').",
+            "Sai điều kiện: Chính sách căn cứ theo loại chuyến bay và thời lượng trên 7 giờ chứ không dựa vào chức danh quản lý cấp cao."
+          ]
         },
         {
           "id": "lr-rd-17-q2",
@@ -13004,7 +13116,14 @@
             "D"
           ],
           "evidenceText": "capped at $190 per night in major metro areas",
-          "evidence": "capped at $190 per night in major metro areas"
+          "evidence": "capped at $190 per night in major metro areas",
+          "singleAnswerReason": "Mục 2 (Lodging) nêu rõ mức trần tiền phòng khách sạn mỗi đêm tại khu vực đô thị lớn: 'Hotel rates are capped at $190 per night in major metro areas and $140 elsewhere.'",
+          "optionExplanations": [
+            "Sai hạng mục: '$65' là mức khoán tiền ăn hằng ngày ('flat per diem of $65 per day'), không phải tiền phòng.",
+            "Sai khu vực: '$140' là mức trần khách sạn tại các khu vực khác ngoài đô thị lớn ('elsewhere').",
+            "Đúng: Mức giá khách sạn tối đa tại các đô thị lớn là $190 mỗi đêm ('$190 per night in major metro areas').",
+            "Sai số tiền: '$250' không có trong chính sách công tác phí."
+          ]
         },
         {
           "id": "lr-rd-17-q3",
@@ -13024,7 +13143,14 @@
             "D"
           ],
           "evidenceText": "itemized receipts are required only for client entertainment meals over $100",
-          "evidence": "itemized receipts are required only for client entertainment meals over $100"
+          "evidence": "itemized receipts are required only for client entertainment meals over $100",
+          "singleAnswerReason": "Mục 3 (Meals) quy định trường hợp duy nhất phải nộp hóa đơn ăn uống chi tiết: 'itemized receipts are required only for client entertainment meals over $100.'",
+          "optionExplanations": [
+            "Sai quy định: Bữa ăn cá nhân được trả khoán $65/ngày nên không cần nộp hóa đơn cho mọi bữa ăn.",
+            "Đúng: Hóa đơn chi tiết chỉ bắt buộc đối với các bữa tiếp khách có hóa đơn trên $100 ('client entertainment meals over $100').",
+            "Sai quy định: Vẫn có ngoại lệ bắt buộc hóa đơn chi tiết khi tiếp khách vượt $100, không phải không bao giờ cần.",
+            "Sai chi tiết: Chính sách không nhắc riêng đến hóa đơn bữa sáng tại khách sạn."
+          ]
         },
         {
           "id": "lr-rd-17-q4",
@@ -13044,7 +13170,14 @@
             "D"
           ],
           "evidenceText": "flat per diem of $65 per day",
-          "evidence": "flat per diem of $65 per day"
+          "evidence": "flat per diem of $65 per day",
+          "singleAnswerReason": "Mục 3 (Meals) ghi rõ mức phụ cấp ăn uống cố định hằng ngày cho nhân viên: 'Employees receive a flat per diem of $65 per day'.",
+          "optionExplanations": [
+            "Sai số tiền: '$50' thấp hơn mức khoán $65/ngày quy định trong chính sách.",
+            "Đúng: Nhân viên được hưởng mức phụ cấp ăn uống trọn gói $65 mỗi ngày ('$65 per day').",
+            "Sai ngưỡng: '$100' là ngưỡng giá trị của bữa tiếp khách bắt buộc có hóa đơn chi tiết.",
+            "Sai hạng mục: '$140' là mức trần tiền phòng khách sạn ở khu vực ngoài đô thị lớn."
+          ]
         },
         {
           "id": "lr-rd-17-q5",
@@ -13064,7 +13197,14 @@
             "D"
           ],
           "evidenceText": "within 10 business days of returning",
-          "evidence": "within 10 business days of returning"
+          "evidence": "within 10 business days of returning",
+          "singleAnswerReason": "Mục 4 (Submission) ấn định thời hạn nộp chứng từ thanh toán công tác phí: 'All claims must be filed within 10 business days of returning.'",
+          "optionExplanations": [
+            "Sai thời hạn: 'Within 5 days' ngắn hơn một nửa so với quy định 10 ngày làm việc.",
+            "Đúng: Mọi yêu cầu thanh toán phải được nộp trong vòng 10 ngày làm việc kể từ ngày trở về ('within 10 business days of returning').",
+            "Sai quy tắc: '14 days' là số ngày tối thiểu phải đặt vé máy bay nội địa trước ngày khởi hành ở Mục 1.",
+            "Sai thời hạn: 'Within 30 days' kéo dài gấp ba lần thời hạn thực tế 10 ngày làm việc."
+          ]
         }
       ],
       "wordCount": 91,
@@ -13246,7 +13386,14 @@
             "D"
           ],
           "evidenceText": "snowstorms in the Midwest have [1] delayed",
-          "evidence": "snowstorms in the Midwest have [1] delayed"
+          "evidence": "snowstorms in the Midwest have [1] delayed",
+          "singleAnswerReason": "Chủ ngữ số nhiều 'severe snowstorms' kết hợp với trợ động từ 'have' để chia thì hiện tại hoàn thành diễn tả nguyên nhân dẫn tới giao hàng trễ hiện tại ('have [1] delayed freight transit'), nên cần quá khứ phân từ 'delayed'.",
+          "optionExplanations": [
+            "Đúng: 'delayed' là quá khứ phân từ (V3), đi sau trợ động từ 'have' tạo thì hiện tại hoàn thành 'have delayed' (đã làm trì hoãn).",
+            "Sai thì: 'delaying' là V-ing, không đi ngay sau 'have' khi thiếu 'been'.",
+            "Sai dạng động từ: 'delays' là ngôi thứ ba số ít hiện tại đơn, không đứng sau trợ động từ 'have'.",
+            "Sai dạng động từ: 'delay' là nguyên mẫu (V0), không dùng sau 'have' trong thì hiện tại hoàn thành."
+          ]
         },
         {
           "id": "lr-rd-19-q2",
@@ -13266,7 +13413,14 @@
             "D"
           ],
           "evidenceText": "two days later than [2] originally scheduled",
-          "evidence": "two days later than [2] originally scheduled"
+          "evidence": "two days later than [2] originally scheduled",
+          "singleAnswerReason": "Đứng giữa 'than' và quá khứ phân từ 'scheduled' trong cụm so sánh 'two days later than [2] originally scheduled' ('muộn hơn hai ngày so với dự kiến ban đầu'), cần một trạng từ bổ nghĩa cho 'scheduled' là 'originally'.",
+          "optionExplanations": [
+            "Sai từ loại: 'origin' là danh từ ('nguồn gốc'), không dùng để bổ nghĩa cho phân từ 'scheduled'.",
+            "Sai từ loại: 'original' là tính từ, không đảm nhận chức năng trạng từ bổ nghĩa cho 'scheduled'.",
+            "Đúng: 'originally' là trạng từ chỉ thời gian bổ nghĩa cho 'scheduled' ('được lên lịch ban đầu').",
+            "Sai từ loại: 'originate' là động từ ('bắt nguồn'), sai cấu trúc sau 'than _____ scheduled'."
+          ]
         },
         {
           "id": "lr-rd-19-q3",
@@ -13286,7 +13440,14 @@
             "D"
           ],
           "evidenceText": "we have [3] issued a $35 credit",
-          "evidence": "we have [3] issued a $35 credit"
+          "evidence": "we have [3] issued a $35 credit",
+          "singleAnswerReason": "Chủ ngữ 'we' đi cùng trợ động từ 'have' để thông báo hành động vừa thực hiện nhằm bù đắp cho khách ('we have [3] issued a $35 credit'), nên chỗ trống cần quá khứ phân từ (V3) là 'issued'.",
+          "optionExplanations": [
+            "Đúng: 'issued' là quá khứ phân từ (V3) tạo thì hiện tại hoàn thành 'we have issued' (chúng tôi đã cấp khoản tín dụng $35).",
+            "Sai thì: 'issuing' là V-ing, không kết hợp trực tiếp ngay sau 'have' khi không có 'been'.",
+            "Sai dạng động từ: 'issue' là nguyên mẫu (V0), không dùng sau trợ động từ 'have' của thì hiện tại hoàn thành.",
+            "Sai chia ngôi: 'issues' thêm '-s', sai ngữ pháp khi đứng sau 'have'."
+          ]
         },
         {
           "id": "lr-rd-19-q4",
@@ -13306,7 +13467,14 @@
             "D"
           ],
           "evidenceText": "[4] by clicking the link",
-          "evidence": "[4] by clicking the link"
+          "evidence": "[4] by clicking the link",
+          "singleAnswerReason": "Để diễn tả phương thức thực hiện hành động theo dõi đơn hàng trực tuyến ('track live delivery updates anytime [4] by clicking the link...'), tiếng Anh dùng cấu trúc 'by + V-ing' ('bằng cách nhấp vào liên kết').",
+          "optionExplanations": [
+            "Đúng: 'by clicking' tuân theo cấu trúc chuẩn 'by + V-ing' chỉ cách thức thực hiện việc theo dõi lộ trình giao hàng.",
+            "Sai giới từ & dạng động từ: 'for click' dùng sai cả giới từ 'for' lẫn động từ nguyên mẫu 'click' thay vì V-ing.",
+            "Sai ngữ pháp: 'to clicking' không đúng nghĩa phương thức trong ngữ cảnh hướng dẫn thao tác này.",
+            "Sai phân từ: 'with clicked' sai hoàn toàn cấu trúc giới từ và biến phân từ thành bị động vô nghĩa."
+          ]
         },
         {
           "id": "lr-rd-19-q5",
@@ -13327,7 +13495,14 @@
           ],
           "evidenceText": "issued a $35 credit to your account",
           "evidence": "issued a $35 credit to your account",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Email nêu rõ khoản đền bù dành cho khách hàng vì giao trễ: 'we have issued a $35 credit to your account for future purchases.'",
+          "optionExplanations": [
+            "Sai chi tiết: Công ty không tặng gói giao hàng qua đêm miễn phí ('Free overnight shipping').",
+            "Đúng: Khách hàng được cấp một khoản tín dụng trị giá $35 vào tài khoản ('A $35 account credit') cho đơn mua sau.",
+            "Sai chi tiết: Email không hề đề cập mức hoàn tiền 50% ('A 50% refund').",
+            "Sai chi tiết: Đơn hàng là bàn đứng ('standing desk') và công ty tặng $35 tín dụng chứ không tặng ghế miễn phí."
+          ]
         }
       ],
       "wordCount": 88,
@@ -13806,7 +13981,14 @@
             "D"
           ],
           "evidenceText": "Corner Booth (3m x 4m)... reserving one Corner Booth",
-          "evidence": "Corner Booth (3m x 4m)... reserving one Corner Booth"
+          "evidence": "Corner Booth (3m x 4m)... reserving one Corner Booth",
+          "singleAnswerReason": "Đối chiếu Document 2 (NovaCloud đặt một 'Corner Booth') với bảng giá ở Document 1 ('Corner Booth (3m x 4m): $1,650'), kích thước gian hàng NovaCloud đã đặt là 3m x 4m.",
+          "optionExplanations": [
+            "Sai loại gian hàng: Theo Document 1, '3m x 3m' là kích thước của Standard Booth, trong khi Document 2 xác nhận NovaCloud đặt Corner Booth.",
+            "Đúng: Kết hợp Document 2 (Corner Booth) và Document 1 cho thấy kích thước tương ứng là 3m x 4m.",
+            "Sai kích thước: '4m x 4m' không tồn tại trong bảng giá Document 1.",
+            "Sai kích thước: '5m x 5m' không có trong tài liệu."
+          ]
         },
         {
           "id": "lr-rd-23-q2",
@@ -13826,7 +14008,14 @@
             "D"
           ],
           "evidenceText": "payment was received before August 15",
-          "evidence": "payment was received before August 15"
+          "evidence": "payment was received before August 15",
+          "singleAnswerReason": "Document 1 quy định điều kiện giảm 10% ('Early-Bird Discount: 10% off if paid by August 15'), và Document 2 xác nhận 'your payment was received before August 15' (ngày 10/8).",
+          "optionExplanations": [
+            "Sai lý do: Document 2 ghi NovaCloud chỉ đặt một Corner Booth, không phải hai gian hàng.",
+            "Đúng: Cả Document 1 và Document 2 cho thấy họ được giảm 10% vì đã thanh toán trước hạn ngày 15 tháng 8 (ngày 10/8).",
+            "Sai lý do: Tài liệu không nhắc tới ưu đãi dành cho nhà tài trợ cũ ('returning sponsor').",
+            "Sai lý do: Không có thông tin họ từ chối nhận ghế để được giảm giá."
+          ]
         },
         {
           "id": "lr-rd-23-q3",
@@ -13846,7 +14035,14 @@
             "D"
           ],
           "evidenceText": "4 exhibitor passes",
-          "evidence": "4 exhibitor passes"
+          "evidence": "4 exhibitor passes",
+          "singleAnswerReason": "Document 1 ghi Corner Booth gồm '4 exhibitor passes', và Document 2 khẳng định trực tiếp số thẻ sắp gửi cho NovaCloud: 'Your 4 exhibitor passes will be mailed on October 1.'",
+          "optionExplanations": [
+            "Sai số lượng: '1' là số lượng bàn đi kèm Standard Booth trong Document 1, không phải số thẻ.",
+            "Sai số lượng: '2' là số thẻ đi kèm Standard Booth, không phải Corner Booth của NovaCloud.",
+            "Đúng: Cả bảng quyền lợi Corner Booth ở Document 1 và xác nhận ở Document 2 đều ghi rõ 4 thẻ ('4 exhibitor passes').",
+            "Sai số lượng: '6' không khớp với quyền lợi 4 thẻ của Corner Booth."
+          ]
         },
         {
           "id": "lr-rd-23-q4",
@@ -13866,7 +14062,14 @@
             "D"
           ],
           "evidenceText": "one Add-on Power Outlet",
-          "evidence": "one Add-on Power Outlet"
+          "evidence": "one Add-on Power Outlet",
+          "singleAnswerReason": "Đối chiếu hạng mục mua thêm ở Document 2 ('one Add-on Power Outlet') với Document 1 ('Add-on Power Outlet: $95'), phụ kiện NovaCloud đặt thêm là một ổ cắm điện.",
+          "optionExplanations": [
+            "Sai hạng mục: Không có gói phụ trội thêm ghế ('Extra chairs') trong Document 1.",
+            "Đúng: Document 2 xác nhận NovaCloud đặt kèm một ổ cắm điện bổ sung ('one Add-on Power Outlet').",
+            "Sai hạng mục: Wi-Fi tốc độ cao ('High-speed Wi-Fi') không được nhắc trong hai văn bản.",
+            "Sai hạng mục: Màn hình trình chiếu ('display monitor') không có trong đơn đặt hàng."
+          ]
         },
         {
           "id": "lr-rd-23-q5",
@@ -13886,7 +14089,14 @@
             "D"
           ],
           "evidenceText": "mailed on October 1",
-          "evidence": "mailed on October 1"
+          "evidence": "mailed on October 1",
+          "singleAnswerReason": "Câu cuối của Document 2 nêu ngày gửi thẻ qua đường bưu điện: 'Your 4 exhibitor passes will be mailed on October 1.'",
+          "optionExplanations": [
+            "Sai ngày: 'August 10' là ngày gửi email xác nhận đặt gian hàng ở Document 2.",
+            "Sai ngày: 'August 15' là hạn chót thanh toán để nhận ưu đãi Early-Bird 10% ở Document 1.",
+            "Đúng: Bốn thẻ dự triển lãm sẽ được gửi qua bưu điện vào ngày 1 tháng 10 ('on October 1').",
+            "Sai ngày: 'October 14' là ngày khai mạc triển lãm Autumn Tech Expo (October 14–16)."
+          ]
         }
       ],
       "wordCount": 113,
@@ -14068,7 +14278,14 @@
             "D"
           ],
           "evidenceText": "Survey is [1] open to all staff",
-          "evidence": "Survey is [1] open to all staff"
+          "evidence": "Survey is [1] open to all staff",
+          "singleAnswerReason": "Sau động từ liên kết 'is' và trước giới từ 'to' ('our annual Employee Engagement Survey is [1] open to all staff members'), cấu trúc chuẩn 'be open to + đối tượng' (đang mở cho ai tham gia) cần tính từ 'open'.",
+          "optionExplanations": [
+            "Đúng: 'open' là tính từ trong cụm cố định 'be open to all staff members' (đang mở cho toàn thể nhân viên tham gia).",
+            "Sai dạng/nghĩa: 'opening' tạo tiếp diễn hoặc danh động từ không hợp cấu trúc 'be open to' diễn tả trạng thái tiếp nhận phản hồi.",
+            "Sai cấu trúc: 'opened of' thừa và sai giới từ 'of' trước 'to all staff members'.",
+            "Sai từ loại: 'openly' là trạng từ ('một cách cởi mở'), không làm tính từ vị ngữ sau 'is' trong cụm '_____ to all staff'."
+          ]
         },
         {
           "id": "lr-rd-25-q2",
@@ -14088,7 +14305,14 @@
             "D"
           ],
           "evidenceText": "all responses are strictly [2] confidential",
-          "evidence": "all responses are strictly [2] confidential"
+          "evidence": "all responses are strictly [2] confidential",
+          "singleAnswerReason": "Sau động từ liên kết 'are' và trạng từ 'strictly' ('all responses are strictly [2] confidential'), cần một tính từ chỉ tính chất bảo mật của câu trả lời là 'confidential'.",
+          "optionExplanations": [
+            "Sai nghĩa: 'confident' là tính từ nghĩa 'tự tin', hoàn toàn sai ngữ cảnh bảo mật câu trả lời khảo sát.",
+            "Đúng: 'confidential' là tính từ nghĩa 'bảo mật/tuyệt mật', kết hợp chuẩn xác trong cụm 'strictly confidential'.",
+            "Sai từ loại: 'confidentially' là trạng từ, không dùng làm bổ ngữ chính cho chủ ngữ 'all responses' sau 'are strictly'.",
+            "Sai từ loại: 'confide' là động từ ('tâm sự/giãi bày'), sai ngữ pháp sau 'are strictly'."
+          ]
         },
         {
           "id": "lr-rd-25-q3",
@@ -14108,7 +14332,14 @@
             "D"
           ],
           "evidenceText": "[3] Instead, an independent research firm",
-          "evidence": "[3] Instead, an independent research firm"
+          "evidence": "[3] Instead, an independent research firm",
+          "singleAnswerReason": "Câu trước khẳng định câu trả lời cá nhân sẽ không bao giờ bị chia sẻ với cấp trên; câu này chuyển sang phương án thay thế ('an independent research firm will compile department-level summaries'), nên từ nối chỉ sự thay thế là 'Instead'.",
+          "optionExplanations": [
+            "Đúng: 'Instead' (Thay vào đó) tạo liên kết đối ứng mạch lạc giữa việc không gửi sếp trực tiếp và việc đơn vị độc lập tổng hợp theo phòng ban.",
+            "Sai nghĩa & cấu trúc: 'Because' mở đầu mệnh đề nguyên nhân phụ thuộc, không đứng đầu câu đơn trước dấu phẩy để thay thế hành động.",
+            "Sai ngữ pháp: 'Despite' là giới từ đi với danh từ/V-ing, không đứng độc lập trước dấu phẩy để nối hai câu.",
+            "Sai nghĩa & cấu trúc: 'Unless' là liên từ điều kiện phủ định ('trừ khi'), không đứng một mình trước dấu phẩy."
+          ]
         },
         {
           "id": "lr-rd-25-q4",
@@ -14128,7 +14359,14 @@
             "D"
           ],
           "evidenceText": "Thank you in advance for [4] sharing",
-          "evidence": "Thank you in advance for [4] sharing"
+          "evidence": "Thank you in advance for [4] sharing",
+          "singleAnswerReason": "Sau giới từ 'for' trong lời cảm ơn ('Thank you in advance for [4] sharing your honest feedback'), động từ bắt buộc chia ở dạng danh động từ (V-ing) là 'sharing'.",
+          "optionExplanations": [
+            "Sai dạng động từ: 'share' là động từ nguyên mẫu (V0), không đứng ngay sau giới từ 'for'.",
+            "Đúng: 'sharing' là danh động từ (V-ing) đi đúng quy tắc sau giới từ 'for' ('cảm ơn vì đã chia sẻ').",
+            "Sai dạng động từ: 'shared' là quá khứ/phân từ, không dùng trực tiếp sau giới từ 'for'.",
+            "Sai chia ngôi: 'shares' chia hiện tại đơn, sai ngữ pháp sau giới từ 'for'."
+          ]
         },
         {
           "id": "lr-rd-25-q5",
@@ -14149,7 +14387,14 @@
           ],
           "evidenceText": "takes roughly 10 minutes",
           "evidence": "takes roughly 10 minutes",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Email cho biết thời gian ước tính hoàn thành bảng hỏi: 'The questionnaire takes roughly 10 minutes to complete'.",
+          "optionExplanations": [
+            "Sai thời gian: '5 minutes' ngắn hơn một nửa so với thời lượng ước tính trong email.",
+            "Đúng: Bảng khảo sát mất khoảng 10 phút ('roughly 10 minutes') để hoàn thành.",
+            "Sai thời gian: '20 minutes' gấp đôi thời lượng thực tế nêu trong bài.",
+            "Sai thời gian: '30 minutes' không xuất hiện trong thông báo khảo sát."
+          ]
         }
       ],
       "wordCount": 79,
@@ -14200,7 +14445,14 @@
             "D"
           ],
           "evidenceText": "Book by 11:00 A.M.",
-          "evidence": "Book by 11:00 A.M."
+          "evidence": "Book by 11:00 A.M.",
+          "singleAnswerReason": "Bảng giá SwiftParcel ghi rõ giờ chốt đơn của gói hỏa tốc trong ngày: 'Same-Day Metro ($22 up to 5 kg): Book by 11:00 A.M. for delivery by 6:00 P.M. same day.'",
+          "optionExplanations": [
+            "Đúng: Khách phải đặt đơn gói Same-Day Metro trước 11:00 sáng ('Book by 11:00 A.M.').",
+            "Sai mốc giờ: '12:00 P.M.' (noon) là giờ giao dự kiến ngày hôm sau của gói Next-Day Express.",
+            "Sai gói dịch vụ: '4:30 P.M.' là giờ chốt đơn của gói Next-Day Express.",
+            "Sai gói dịch vụ: '5:00 P.M.' là giờ chốt đơn của gói Standard Ground."
+          ]
         },
         {
           "id": "lr-rd-26-q2",
@@ -14220,7 +14472,14 @@
             "D"
           ],
           "evidenceText": "Next-Day Express ($14 up to 5 kg)... $2 per additional kilogram",
-          "evidence": "Next-Day Express ($14 up to 5 kg)... $2 per additional kilogram"
+          "evidence": "Next-Day Express ($14 up to 5 kg)... $2 per additional kilogram",
+          "singleAnswerReason": "Theo bảng giá: Next-Day Express có mức cơ bản '$14 up to 5 kg' và 'Overweight Fee: $2 per additional kilogram above 5 kg'. Với kiện 7 kg (dư 7 - 5 = 2 kg), tổng cước là $14 + (2 × $2) = $14 + $4 = $18.",
+          "optionExplanations": [
+            "Sai phép tính: '$14' chỉ là giá cước cơ bản cho kiện tối đa 5 kg, chưa tính 2 kg phụ trội.",
+            "Sai phép tính: '$16' ($14 + $2) mới cộng thêm 1 kg vượt mức, thiếu mất 1 kg nữa.",
+            "Đúng: Gói 5 kg là $14 cộng thêm 2 kg vượt mức (2 × $2 = $4) cho tổng chi phí $18.",
+            "Sai gói dịch vụ: '$22' là giá cơ bản của gói Same-Day Metro trong ngày, không phải Next-Day Express 7 kg."
+          ]
         },
         {
           "id": "lr-rd-26-q3",
@@ -14240,7 +14499,14 @@
             "D"
           ],
           "evidenceText": "by noon next business day",
-          "evidence": "by noon next business day"
+          "evidence": "by noon next business day",
+          "singleAnswerReason": "Dòng thứ hai của bảng hướng dẫn nêu thời gian phát hàng của gói Next-Day Express: 'Book by 4:30 P.M. for delivery by noon next business day.'",
+          "optionExplanations": [
+            "Sai gói dịch vụ: 'By 6:00 P.M. same day' là thời gian giao của gói Same-Day Metro.",
+            "Đúng: Kiện Next-Day Express được giao trước trưa ngày làm việc kế tiếp ('by noon next business day').",
+            "Sai gói dịch vụ: 'In 2–4 business days' là thời gian vận chuyển của gói Standard Ground.",
+            "Sai chi tiết: Bảng giá ghi rõ giao vào ngày làm việc ('next business day'), không cam kết giao cuối tuần."
+          ]
         },
         {
           "id": "lr-rd-26-q4",
@@ -14260,7 +14526,14 @@
             "D"
           ],
           "evidenceText": "Standard Ground... 2–4 business days",
-          "evidence": "Standard Ground... 2–4 business days"
+          "evidence": "Standard Ground... 2–4 business days",
+          "singleAnswerReason": "Dòng thứ ba của bảng cước ghi rõ thời gian giao hàng của gói tiêu chuẩn: 'Standard Ground ($8 up to 5 kg): Book by 5:00 P.M. for 2–4 business days delivery.'",
+          "optionExplanations": [
+            "Sai gói dịch vụ: 'Same-Day Metro' giao trong ngày trước 6:00 P.M.",
+            "Sai gói dịch vụ: 'Next-Day Express' giao trước trưa ngày làm việc tiếp theo.",
+            "Đúng: 'Standard Ground' là dịch vụ có thời gian vận chuyển từ 2–4 ngày làm việc ('2–4 business days delivery').",
+            "Sai tên gói: 'Priority Air' không tồn tại trong bảng giá nội địa SwiftParcel."
+          ]
         },
         {
           "id": "lr-rd-26-q5",
@@ -14280,7 +14553,14 @@
             "D"
           ],
           "evidenceText": "Fragile handling stickers are free",
-          "evidence": "Fragile handling stickers are free"
+          "evidence": "Fragile handling stickers are free",
+          "singleAnswerReason": "Câu cuối cùng của hướng dẫn nêu rõ chi phí tem dán hàng dễ vỡ: 'Fragile handling stickers are free at all drop-off counters.'",
+          "optionExplanations": [
+            "Đúng: Tem dán hàng dễ vỡ được phát miễn phí ('free') tại tất cả quầy gửi hàng.",
+            "Sai hạng mục: '$2' là phụ phí cho mỗi kilôgam vượt quá mốc 5 kg ('Overweight Fee').",
+            "Sai dữ liệu: '5' là ngưỡng khối lượng tối đa 5 kg trong giá cước cơ bản, không phải giá tem.",
+            "Sai hạng mục: '$8' là giá cước của gói Standard Ground đến 5 kg."
+          ]
         }
       ],
       "wordCount": 77,
@@ -14462,7 +14742,14 @@
             "D"
           ],
           "evidenceText": "100+ User Seats: $15/user/month... 120 employee seats",
-          "evidence": "100+ User Seats: $15/user/month... 120 employee seats"
+          "evidence": "100+ User Seats: $15/user/month... 120 employee seats",
+          "singleAnswerReason": "Document 2 cho biết khách hàng đăng ký 120 tài khoản nhân viên ('120 employee seats'); đối chiếu bậc giá trên Document 1 ('100+ User Seats: $15/user/month'), mức phí áp dụng là $15/người/tháng.",
+          "optionExplanations": [
+            "Sai mức giá: '$12' không xuất hiện trong bảng báo giá Document 1.",
+            "Đúng: Với 120 người dùng (thuộc bậc 100+ User Seats ở Document 1), đơn giá tháng là $15/người.",
+            "Sai bậc giá: '$18' chỉ áp dụng cho bậc thấp hơn từ 50–99 chỗ ('50–99 User Seats').",
+            "Sai mức giá: '$20' không có trong báo giá #CS-901."
+          ]
         },
         {
           "id": "lr-rd-28-q2",
@@ -14482,7 +14769,14 @@
             "D"
           ],
           "evidenceText": "120 employee seats... $15/user/month",
-          "evidence": "120 employee seats... $15/user/month"
+          "evidence": "120 employee seats... $15/user/month",
+          "singleAnswerReason": "Kết hợp số lượng 120 chỗ ở Document 2 với đơn giá $15/người/tháng (bậc 100+ ở Document 1), tổng chi phí thuê bao hằng tháng là: 120 × $15 = $1,800.",
+          "optionExplanations": [
+            "Sai phép tính: '$1,500' ứng với 100 chỗ × $15, bỏ sót 20 chỗ trong tổng 120 chỗ ở Document 2.",
+            "Đúng: Lấy 120 tài khoản (Document 2) nhân đơn giá $15/tháng (bậc 100+ ở Document 1) bằng $1,800.",
+            "Sai phép tính: '$2,160' tính nhầm theo đơn giá bậc 50–99 chỗ ($18 × 120 = $2,160).",
+            "Sai phép tính: '$2,400' ($1,800 + $600) cộng nhầm cả phí thiết lập ban đầu $600 một lần vào tiền thuê bao tháng."
+          ]
         },
         {
           "id": "lr-rd-28-q3",
@@ -14502,7 +14796,14 @@
             "D"
           ],
           "evidenceText": "waive the $600 onboarding fee",
-          "evidence": "waive the $600 onboarding fee"
+          "evidence": "waive the $600 onboarding fee",
+          "singleAnswerReason": "Trong Document 2, người mua đề nghị miễn khoản phí thiết lập được liệt kê ở Document 1: 'please waive the $600 onboarding fee since we are signing a 12-month contract.'",
+          "optionExplanations": [
+            "Sai hạng mục: Phí thuê bao hằng tháng theo chỗ ngồi vẫn trả bình thường, không xin miễn.",
+            "Sai hạng mục: Thuế năm ('Annual tax') không được nhắc tới trong báo giá hoặc email.",
+            "Đúng: Cả Document 1 và Document 2 đều chỉ rõ khoản được đề nghị miễn là phí thiết lập $600 một lần ('$600 onboarding fee').",
+            "Sai hạng mục: Phí hỗ trợ ('Support fee') không xuất hiện trong báo giá #CS-901."
+          ]
         },
         {
           "id": "lr-rd-28-q4",
@@ -14522,7 +14823,14 @@
             "D"
           ],
           "evidenceText": "since we are signing a 12-month contract",
-          "evidence": "since we are signing a 12-month contract"
+          "evidence": "since we are signing a 12-month contract",
+          "singleAnswerReason": "Document 2 nêu thẳng lý do đề nghị miễn phí $600: 'please waive the $600 onboarding fee since we are signing a 12-month contract.'",
+          "optionExplanations": [
+            "Sai lý do: Email không hề nói khách hàng thanh toán bằng tiền mặt ('paid in cash').",
+            "Đúng: Họ đề nghị miễn phí thiết lập vì ký hợp đồng cam kết 12 tháng ('signing a 12-month contract').",
+            "Sai lý do: Không có thông tin giới thiệu công ty khác ('referred another firm').",
+            "Sai lý do: Không có chuyện từ chối gói hỗ trợ để giảm chi phí."
+          ]
         },
         {
           "id": "lr-rd-28-q5",
@@ -14542,7 +14850,14 @@
             "D"
           ],
           "evidenceText": "starting July 1",
-          "evidence": "starting July 1"
+          "evidence": "starting July 1",
+          "singleAnswerReason": "Document 2 nêu rõ ngày bắt đầu gói đăng ký năm cho 120 người dùng: 'subscribe for 120 employee seats on the annual plan starting July 1.'",
+          "optionExplanations": [
+            "Sai tháng: 'June 1' sớm hơn một tháng so với ngày khởi động ghi trong email.",
+            "Đúng: Gói thuê bao chính thức bắt đầu từ ngày 1 tháng 7 ('starting July 1').",
+            "Sai tháng: 'August 1' muộn hơn một tháng so với mốc thực tế.",
+            "Sai tháng: 'September 1' không xuất hiện trong cả hai tài liệu."
+          ]
         }
       ],
       "wordCount": 69,
@@ -14724,7 +15039,14 @@
             "D"
           ],
           "evidenceText": "to [1] prevent congestion",
-          "evidence": "to [1] prevent congestion"
+          "evidence": "to [1] prevent congestion",
+          "singleAnswerReason": "Sau động từ nguyên mẫu chỉ mục đích 'to' ('apply at Loading Bays 1–6 to [1] prevent congestion and improve safety'), động từ cần giữ dạng nguyên mẫu (V0) song song với 'improve' là 'prevent'.",
+          "optionExplanations": [
+            "Đúng: 'prevent' là động từ nguyên mẫu (V0), đi sau 'to' chỉ mục đích và song song với động từ nguyên mẫu 'improve'.",
+            "Sai dạng động từ: 'preventing' là V-ing, không dùng sau tiểu từ 'to' chỉ mục đích ở cấu trúc này.",
+            "Sai dạng động từ: 'prevented' là quá khứ/phân từ, không đứng sau 'to' nguyên mẫu.",
+            "Sai từ loại: 'prevention' là danh từ, không song song với động từ 'improve' sau 'to'."
+          ]
         },
         {
           "id": "lr-rd-30-q2",
@@ -14744,7 +15066,14 @@
             "D"
           ],
           "evidenceText": "[2] prior to backing into",
-          "evidence": "[2] prior to backing into"
+          "evidence": "[2] prior to backing into",
+          "singleAnswerReason": "Trước cụm danh động từ chỉ hành động lùi xe vào bến ('backing into any bay'), để diễn đạt trình tự tài xế phải trình diện ở trạm cổng trước khi lùi xe, cụm giới từ đúng là 'prior to'.",
+          "optionExplanations": [
+            "Đúng: 'prior to + V-ing' nghĩa là 'trước khi' ('trình diện tại nhà cổng trước khi lùi xe vào bất kỳ bến nào').",
+            "Sai nghĩa: 'in spite of' (mặc dù) chỉ sự nhượng bộ, sai hoàn toàn trình tự an toàn trước khi lùi xe.",
+            "Sai nghĩa: 'on behalf of' (thay mặt cho) không diễn đạt thứ tự thời gian trước khi lùi xe.",
+            "Sai cấu trúc: 'instead' là trạng từ đứng độc lập hoặc cần 'of' ('instead of'), không nối trực tiếp với 'backing'."
+          ]
         },
         {
           "id": "lr-rd-30-q3",
@@ -14764,7 +15093,14 @@
             "D"
           ],
           "evidenceText": "[3] Furthermore, wheel chocks must be placed",
-          "evidence": "[3] Furthermore, wheel chocks must be placed"
+          "evidence": "[3] Furthermore, wheel chocks must be placed",
+          "singleAnswerReason": "Câu trước đưa ra quy định tắt máy ngay khi đỗ xe; câu sau bổ sung tiếp một quy định an toàn bắt buộc khác ('wheel chocks must be placed under the rear tires'), nên từ nối bổ sung phù hợp là 'Furthermore'.",
+          "optionExplanations": [
+            "Đúng: 'Furthermore' (Hơn nữa/Ngoài ra) bổ sung quy định chèn bánh xe nối tiếp quy định tắt máy ngay trước đó.",
+            "Sai nghĩa: 'However' diễn tả sự tương phản, không phù hợp khi hai câu cùng liệt kê các bước an toàn bắt buộc.",
+            "Sai nghĩa: 'Otherwise' (nếu không thì) chỉ hệ quả tiêu cực nếu làm trái điều kiện trước, không khớp quy định nối tiếp.",
+            "Sai nghĩa: 'Instead' (thay vào đó) mang ý thay thế, trong khi tài xế phải làm cả hai bước chứ không chọn một bỏ một."
+          ]
         },
         {
           "id": "lr-rd-30-q4",
@@ -14784,7 +15120,14 @@
             "D"
           ],
           "evidenceText": "should [4] vacate the bay",
-          "evidence": "should [4] vacate the bay"
+          "evidence": "should [4] vacate the bay",
+          "singleAnswerReason": "Sau động từ khuyết thiếu 'should' ('Drivers who finish unloading early should [4] vacate the bay promptly'), động từ chính bắt buộc giữ nguyên mẫu không 'to' là 'vacate'.",
+          "optionExplanations": [
+            "Đúng: 'vacate' là động từ nguyên mẫu (V0) đi sau 'should' ('nên nhanh chóng rời khỏi bến đỗ').",
+            "Sai dạng động từ: 'vacating' là V-ing, không đi trực tiếp ngay sau 'should'.",
+            "Sai thì: 'vacated' là quá khứ/phân từ, sai ngữ pháp sau động từ khuyết thiếu 'should'.",
+            "Sai chia ngôi: 'vacates' thêm '-s', không dùng sau 'should' và chủ ngữ số nhiều 'Drivers'."
+          ]
         },
         {
           "id": "lr-rd-30-q5",
@@ -14805,7 +15148,14 @@
           ],
           "evidenceText": "immediately once the truck is parked",
           "evidence": "immediately once the truck is parked",
-          "mockEligible": false
+          "mockEligible": false,
+          "singleAnswerReason": "Thông báo ghi rõ thời điểm bắt buộc tắt động cơ xe tải: 'Engines must be turned off immediately once the truck is parked.'",
+          "optionExplanations": [
+            "Sai thời điểm: Trước khi vào cổng ('Before entering the gate'), tài xế phải trình diện ở gatehouse chứ không phải tắt máy xe.",
+            "Đúng: Động cơ phải được tắt ngay lập tức một khi xe đã đỗ vào bến ('once the truck is parked').",
+            "Sai thời điểm: 'After unloading finishes' là thời điểm tài xế rời bến sớm để nhường xe khác, quá muộn so với quy định tắt máy.",
+            "Sai chi tiết: Quy định áp dụng cho mọi xe tải ở Loading Bays 1–6 chứ không chỉ vào ban đêm ('Only at night')."
+          ]
         }
       ],
       "wordCount": 79,
@@ -15617,7 +15967,14 @@
             "D"
           ],
           "evidenceText": "$40/month via payroll deduction",
-          "evidence": "$40/month via payroll deduction"
+          "evidence": "$40/month via payroll deduction",
+          "singleAnswerReason": "Thông báo ghi rõ mức phí gửi xe hằng tháng khấu trừ qua lương của nhân viên: 'keep their monthly garage pass ($40/month via payroll deduction)'.",
+          "optionExplanations": [
+            "Sai loại phí: '$15' là phí vãng lai tính theo ngày ('$15 daily visitor rate') cho xe không có thẻ xanh sau ngày 1/7.",
+            "Sai số liệu: Con số '$25' bị nhầm từ ngày 'June 25' phát hành thẻ treo mới.",
+            "Đúng: Mức phí thẻ đỗ xe nhân viên hằng tháng là $40 ('$40/month via payroll deduction').",
+            "Sai số liệu: '$60' không có trong thông báo phí đỗ xe."
+          ]
         },
         {
           "id": "lr-rd-36-q2",
@@ -15637,7 +15994,14 @@
             "D"
           ],
           "evidenceText": "by June 20",
-          "evidence": "by June 20"
+          "evidence": "by June 20",
+          "singleAnswerReason": "Văn bản nêu chính xác hạn chót nộp biểu mẫu đăng ký xe trực tuyến: 'must complete the online vehicle form by June 20.'",
+          "optionExplanations": [
+            "Đúng: Nhân viên phải hoàn thành biểu mẫu phương tiện trực tuyến chậm nhất ngày 20 tháng 6 ('by June 20').",
+            "Sai mốc: 'June 25' là ngày bắt đầu phát thẻ treo màu xanh mới tại bàn An ninh B.",
+            "Sai mốc: 'June 30' là ngày hết hạn của thẻ đỗ xe màu xanh lá hiện tại.",
+            "Sai mốc: 'July 1' là mốc bắt đầu tính phí $15/ngày đối với xe không có thẻ xanh dương hợp lệ."
+          ]
         },
         {
           "id": "lr-rd-36-q3",
@@ -15657,7 +16021,14 @@
             "D"
           ],
           "evidenceText": "at Security Desk B",
-          "evidence": "at Security Desk B"
+          "evidence": "at Security Desk B",
+          "singleAnswerReason": "Thông báo ghi rõ địa điểm nhận thẻ treo màu xanh dương mới: 'New blue hangtags will be distributed at Security Desk B starting June 25.'",
+          "optionExplanations": [
+            "Sai địa điểm: Quầy lễ tân ('Reception') không phải nơi phát thẻ xe mới.",
+            "Đúng: Nhân viên nhận thẻ mới tại bàn An ninh B ('at Security Desk B') từ ngày 25 tháng 6.",
+            "Sai địa điểm: Văn phòng nhân sự ('HR Office') không phụ trách phát thẻ treo xe.",
+            "Sai hình thức: Thẻ được phát trực tiếp tại bàn An ninh B chứ không gửi qua đường bưu điện ('By mail')."
+          ]
         },
         {
           "id": "lr-rd-36-q4",
@@ -15677,7 +16048,14 @@
             "D"
           ],
           "evidenceText": "expire on June 30",
-          "evidence": "expire on June 30"
+          "evidence": "expire on June 30",
+          "singleAnswerReason": "Câu mở đầu nêu rõ ngày hết hiệu lực của thẻ cũ màu xanh lá: 'Current green permits expire on June 30.'",
+          "optionExplanations": [
+            "Sai mốc: 'June 20' là hạn chót điền form đăng ký xe trực tuyến.",
+            "Sai mốc: 'June 25' là ngày bắt đầu cấp phát thẻ xanh dương mới.",
+            "Đúng: Các thẻ đỗ xe màu xanh lá hiện tại hết hạn vào ngày 30 tháng 6 ('expire on June 30').",
+            "Sai mốc: 'July 1' là thời điểm sau khi thẻ cũ đã hết hạn và bắt đầu áp dụng phạt/phí khách vãng lai."
+          ]
         },
         {
           "id": "lr-rd-36-q5",
@@ -15697,7 +16075,14 @@
             "D"
           ],
           "evidenceText": "charged the $15 daily visitor rate",
-          "evidence": "charged the $15 daily visitor rate"
+          "evidence": "charged the $15 daily visitor rate",
+          "singleAnswerReason": "Câu cuối cùng quy định rõ mức phí áp dụng sau ngày 1/7 nếu thiếu thẻ xanh dương: 'Cars without a valid blue tag after July 1 will be charged the $15 daily visitor rate.'",
+          "optionExplanations": [
+            "Sai hình thức xử lý: Thông báo không nói xe bị kéo đi ('towed') mà chỉ bị tính phí khách vãng lai.",
+            "Đúng: Xe không có thẻ xanh dương hợp lệ sau ngày 1/7 sẽ bị tính phí khách vãng lai $15 mỗi ngày ('charged the $15 daily visitor rate').",
+            "Sai chi tiết: Không có quy định buộc đỗ xe ngoài đường ('park on the street').",
+            "Sai mức tiền: '$40' là phí thẻ tháng của nhân viên, không phải tiền phạt hằng ngày."
+          ]
         }
       ],
       "wordCount": 66,
@@ -16169,7 +16554,14 @@
             "Construction contractors"
           ],
           "answerIndex": 0,
-          "explanation": "Quảng cáo không gian làm việc chung linh hoạt không cần hợp đồng dài hạn."
+          "explanation": "Quảng cáo không gian làm việc chung linh hoạt không cần hợp đồng dài hạn.",
+          "singleAnswerReason": "Quảng cáo nhắm vào người đi làm và các nhóm cần chỗ làm việc linh hoạt không ràng buộc hợp đồng dài hạn: 'Need a quiet place to work downtown without a long lease? MetroDesk offers flexible monthly passes... For teams needing privacy, Dedicated Suites include...'",
+          "optionExplanations": [
+            "Đúng: Đối tượng chính là các cá nhân đi làm và đội nhóm muốn thuê không gian văn phòng linh hoạt theo tháng.",
+            "Sai đối tượng: Quảng cáo cho thuê chỗ ngồi và phòng làm việc chung, không bán nội thất cho chủ nhà.",
+            "Sai đối tượng: Đây là không gian làm việc chung (coworking), không phải quảng cáo đặt phòng khách sạn cho khách du lịch.",
+            "Sai đối tượng: Nhà thầu xây dựng ('Construction contractors') không phải nhóm khách hàng mục tiêu được nhắc tới."
+          ]
         },
         {
           "prompt": "What is included with Dedicated Suites but NOT Hot Desk?",
@@ -16180,7 +16572,14 @@
             "A $190 monthly rate"
           ],
           "answerIndex": 0,
-          "explanation": "Dedicated Suites có 24/7 keycard entry, còn Hot Desk chỉ mở 7am-9pm T2-T7."
+          "explanation": "Dedicated Suites có 24/7 keycard entry, còn Hot Desk chỉ mở 7am-9pm T2-T7.",
+          "singleAnswerReason": "Quảng cáo đối chiếu rõ hai gói: Hot Desk chỉ mở '7:00 a.m.–9:00 p.m., Monday–Saturday', trong khi 'Dedicated Suites include 24/7 keycard entry'.",
+          "optionExplanations": [
+            "Đúng: Quyền ra vào bằng thẻ từ 24/7 ('24/7 keycard entry') chỉ đi kèm gói Dedicated Suites, còn Hot Desk bị giới hạn giờ.",
+            "Sai ngày mở cửa: Không có gói nào chỉ mở riêng Chủ nhật; Hot Desk mở từ thứ Hai đến thứ Bảy.",
+            "Sai chi tiết: Cà phê miễn phí ('Free coffee') không được nhắc đến trong quảng cáo.",
+            "Sai gói dịch vụ: Mức giá '$190 per month' là giá khởi điểm của gói Hot Desk, không phải quyền lợi riêng của Dedicated Suites."
+          ]
         },
         {
           "prompt": "How can new members get 50% off their first month?",
@@ -16191,7 +16590,14 @@
             "Attend a 3:00 p.m. tour"
           ],
           "answerIndex": 0,
-          "explanation": "Sign up before October 31... with code METRO50."
+          "explanation": "Sign up before October 31... with code METRO50.",
+          "singleAnswerReason": "Ưu đãi tháng đầu tiên được ghi cụ thể ở câu áp chót: 'Sign up before October 31 and receive your first month at 50% off with code METRO50.'",
+          "optionExplanations": [
+            "Đúng: Thành viên mới cần đăng ký trước ngày 31 tháng 10 và nhập mã METRO50 để được giảm 50% tháng đầu.",
+            "Sai điều kiện: Quảng cáo không yêu cầu giới thiệu ba đồng nghiệp để nhận ưu đãi.",
+            "Sai điều kiện: Không cần đóng trước 2 năm; mô hình ở đây nhấn mạnh thuê linh hoạt theo tháng không cần hợp đồng dài hạn.",
+            "Sai điều kiện: Tham quan cơ sở lúc 3:00 chiều là lịch tour hằng ngày chứ không phải điều kiện giảm 50%."
+          ]
         },
         {
           "prompt": "How many free conference room hours come with Dedicated Suites?",
@@ -16202,7 +16608,14 @@
             "None"
           ],
           "answerIndex": 0,
-          "explanation": "'four free hours of conference room booking each month'."
+          "explanation": "'four free hours of conference room booking each month'.",
+          "singleAnswerReason": "Quyền lợi đặt phòng họp miễn phí của gói Dedicated Suites được nêu rõ: 'and four free hours of conference room booking each month.'",
+          "optionExplanations": [
+            "Đúng: Gói Dedicated Suites tặng kèm 4 giờ đặt phòng họp miễn phí mỗi tháng ('four free hours... each month').",
+            "Sai số giờ & chu kỳ: '2 hours per week' không khớp với mức 4 giờ tính theo tháng trong quảng cáo.",
+            "Sai số liệu: Con số '7' bị nhầm từ giờ mở cửa 7:00 a.m. của Hot Desk.",
+            "Sai thông tin: Dedicated Suites có 4 giờ miễn phí hằng tháng chứ không phải không có ('None')."
+          ]
         },
         {
           "prompt": "When are facility tours offered?",
@@ -16213,7 +16626,14 @@
             "Every hour 24/7"
           ],
           "answerIndex": 0,
-          "explanation": "Tours run daily at 10:00 a.m. and 3:00 p.m."
+          "explanation": "Tours run daily at 10:00 a.m. and 3:00 p.m.",
+          "singleAnswerReason": "Câu cuối quảng cáo nêu chính xác lịch tham quan không gian làm việc: 'Tours run daily at 10:00 a.m. and 3:00 p.m.'",
+          "optionExplanations": [
+            "Đúng: Các buổi tham quan diễn ra hằng ngày vào 10:00 sáng và 3:00 chiều ('daily at 10:00 a.m. and 3:00 p.m.').",
+            "Sai lịch trình: Lịch tham quan mở hằng ngày ('daily'), không giới hạn chỉ vào các ngày thứ Bảy.",
+            "Sai hình thức: Quảng cáo không yêu cầu đặt lịch riêng vào thứ Sáu qua email.",
+            "Sai tần suất: Chỉ có hai khung giờ cố định 10:00 a.m. và 3:00 p.m., không phải mỗi giờ suốt 24/7."
+          ]
         }
       ],
       "wordCount": 78,
@@ -16255,7 +16675,14 @@
             "Atrium"
           ],
           "answerIndex": 0,
-          "explanation": "Lịch trình ghi 1:30 p.m. Keynote tại Main Hall."
+          "explanation": "Lịch trình ghi 1:30 p.m. Keynote tại Main Hall.",
+          "singleAnswerReason": "Document 1 (Expo Schedule) ghi rõ địa điểm bài phát biểu chính lúc 1:30 chiều của Tiến sĩ Kenji Sato: '1:30 p.m. – Keynote: Zero-Waste Supply Chains (Main Hall) - Dr. Kenji Sato', và Document 2 giữ nguyên khung giờ này.",
+          "optionExplanations": [
+            "Đúng: Theo lịch trình Document 1, bài Keynote lúc 1:30 p.m. của Tiến sĩ Sato diễn ra tại hội trường chính Main Hall.",
+            "Sai phòng: 'Room B' là nơi diễn ra phiên thảo luận Solar Microgrids lúc 10:15 sáng.",
+            "Sai phòng: 'Room C' dành cho phiên Battery Recycling lúc 10:15 sáng.",
+            "Sai khu vực: 'Atrium' là sảnh tổ chức hoạt động kết nối nhà cung cấp lúc 3:00 chiều."
+          ]
         },
         {
           "prompt": "Why is Dr. Sato emailing the organizers?",
@@ -16266,7 +16693,14 @@
             "To request a hotel refund"
           ],
           "answerIndex": 0,
-          "explanation": "Báo chuyến bay trễ 2 giờ và đính kèm slide cập nhật."
+          "explanation": "Báo chuyến bay trễ 2 giờ và đính kèm slide cập nhật.",
+          "singleAnswerReason": "Tiêu đề Document 2 ('Subject: Flight Delay & Slide Deck') cùng nội dung thư cho thấy ông viết để báo chuyến bay trễ 2 giờ và gửi tệp trình chiếu cập nhật ('Attached is my updated presentation').",
+          "optionExplanations": [
+            "Đúng: Tiến sĩ Sato báo tin chuyến bay đến Chicago bị trễ ('delayed by two hours') và gửi kèm bộ slide cập nhật.",
+            "Sai mục đích: Ông khẳng định vẫn kịp dự và nhờ giữ nguyên suất phát biểu 1:30 p.m. ('Please keep my 1:30 p.m. keynote slot'), không phải hủy.",
+            "Sai mục đích: Ông không xin dời bài nói của mình sang Room B.",
+            "Sai mục đích: Thư không đề cập việc hoàn tiền phòng khách sạn ('hotel refund')."
+          ]
         },
         {
           "prompt": "Which session in Room B will Dr. Sato miss?",
@@ -16277,7 +16711,14 @@
             "Opening Remarks"
           ],
           "answerIndex": 0,
-          "explanation": "Ông nói sẽ lỡ buổi Solar Microgrids lúc 10:15 sáng (ở Room B)."
+          "explanation": "Ông nói sẽ lỡ buổi Solar Microgrids lúc 10:15 sáng (ở Room B).",
+          "singleAnswerReason": "Kết hợp Document 2 ('miss the 10:15 a.m. Solar Microgrids panel') và Document 1 ('10:15 a.m. – Solar Microgrids (Room B)'), phiên thảo luận ở Room B mà ông bị lỡ là Solar Microgrids.",
+          "optionExplanations": [
+            "Đúng: Cả Document 1 (xác định Room B lúc 10:15 a.m.) và Document 2 (xác nhận bị lỡ) đều chỉ rõ phiên 'Solar Microgrids'.",
+            "Sai phòng: 'Battery Recycling' diễn ra cùng lúc 10:15 a.m. nhưng ở Room C, không phải Room B.",
+            "Sai thời gian & phòng: 'Vendor Networking' diễn ra lúc 3:00 p.m. tại Atrium.",
+            "Sai thời gian & phòng: 'Opening Remarks' diễn ra lúc 9:00 a.m. tại Main Hall."
+          ]
         },
         {
           "prompt": "When did Dr. Sato originally expect to land in Chicago?",
@@ -16288,7 +16729,14 @@
             "9:00 a.m."
           ],
           "answerIndex": 0,
-          "explanation": "'I will land at 12:45 p.m. instead of 10:45 a.m.'"
+          "explanation": "'I will land at 12:45 p.m. instead of 10:45 a.m.'",
+          "singleAnswerReason": "Document 2 cho biết chuyến bay bị trễ hai tiếng so với kế hoạch hạ cánh ban đầu: 'My morning flight into Chicago was delayed by two hours, so I will land at 12:45 p.m. instead of 10:45 a.m.' (12:45 p.m. lùi 2 giờ = 10:45 a.m.).",
+          "optionExplanations": [
+            "Đúng: Giờ hạ cánh dự kiến ban đầu là 10:45 sáng ('instead of 10:45 a.m.'), trước khi bị trễ 2 tiếng sang 12:45 trưa.",
+            "Sai thời điểm: '12:45 p.m.' là giờ hạ cánh mới sau khi bị trễ hai tiếng.",
+            "Sai thời điểm: '1:15 p.m.' là giờ ông dự kiến có mặt tại địa điểm tổ chức sự kiện bằng taxi.",
+            "Sai mốc sự kiện: '9:00 a.m.' là giờ khai mạc Opening Remarks của hội chợ trong Document 1."
+          ]
         },
         {
           "prompt": "How will Dr. Sato travel from the airport to the venue?",
@@ -16299,7 +16747,14 @@
             "By rental car"
           ],
           "answerIndex": 0,
-          "explanation": "'I will take a taxi straight to the venue'."
+          "explanation": "'I will take a taxi straight to the venue'.",
+          "singleAnswerReason": "Document 2 ghi trực tiếp phương tiện Tiến sĩ Sato dùng để đi thẳng từ sân bay tới hội trường: 'I will take a taxi straight to the venue and arrive by 1:15 p.m.'",
+          "optionExplanations": [
+            "Đúng: Ông sẽ bắt taxi ('take a taxi') đi thẳng từ sân bay tới địa điểm sự kiện để kịp trước 1:30 p.m.",
+            "Sai phương tiện: Xe buýt đưa đón ('shuttle bus') không được nhắc đến trong email.",
+            "Sai phương tiện: Tàu điện ngầm ('subway') không phải lựa chọn di chuyển của ông.",
+            "Sai phương tiện: Ông không thuê xe tự lái ('rental car')."
+          ]
         }
       ],
       "wordCount": 122,
@@ -19386,7 +19841,14 @@
             "240"
           ],
           "answerIndex": 0,
-          "explanation": "'has replaced 60 diesel vans with electric delivery vehicles'."
+          "explanation": "'has replaced 60 diesel vans with electric delivery vehicles'.",
+          "singleAnswerReason": "Câu mở đầu bài báo nêu chính xác số xe tải điện đã được SwiftBox đưa vào vận hành: 'Urban courier SwiftBox has replaced 60 diesel vans with electric delivery vehicles across Ho Chi Minh City and Hanoi.'",
+          "optionExplanations": [
+            "Đúng: SwiftBox đã thay thế và đưa vào sử dụng 60 xe tải giao hàng chạy điện ('60 diesel vans with electric delivery vehicles').",
+            "Sai trạng thái: '90' là số xe khu vực còn lại dự kiến chuyển đổi vào cuối năm sau ('remaining 90 regional vans').",
+            "Sai đơn vị: '110' là số km quãng đường giao hàng trung bình hằng ngày trong nội đô.",
+            "Sai đơn vị: '240' là tầm hoạt động tối đa 240 km sau một lần sạc qua đêm."
+          ]
         },
         {
           "prompt": "What is the average daily distance of a city route?",
@@ -19397,7 +19859,14 @@
             "35 kilometers"
           ],
           "answerIndex": 0,
-          "explanation": "'the average 110-kilometer daily city route.'"
+          "explanation": "'the average 110-kilometer daily city route.'",
+          "singleAnswerReason": "Bài báo ghi rõ cự ly tuyến giao hàng nội thành trung bình mỗi ngày: 'more than enough for the average 110-kilometer daily city route.'",
+          "optionExplanations": [
+            "Đúng: Tuyến giao hàng nội thành trung bình dài 110 km mỗi ngày ('average 110-kilometer daily city route').",
+            "Sai khái niệm: '240 kilometers' là quãng đường tối đa xe đi được sau một lần sạc, không phải độ dài tuyến chạy trung bình.",
+            "Sai đơn vị: '60' là số lượng xe điện đã triển khai tại TP.HCM và Hà Nội.",
+            "Sai đơn vị: '35' là tỷ lệ 35% chi phí bảo dưỡng đã giảm được."
+          ]
         },
         {
           "prompt": "Why did maintenance expenses fall by 35%?",
@@ -19408,7 +19877,14 @@
             "Warranty periods doubled"
           ],
           "answerIndex": 0,
-          "explanation": "'because electric motors have far fewer moving parts.'"
+          "explanation": "'because electric motors have far fewer moving parts.'",
+          "singleAnswerReason": "Quản lý đội xe Nguyễn Tuấn giải thích nguyên nhân chi phí bảo trì giảm 35%: 'Fleet manager Tuan Nguyen reported that maintenance costs dropped 35% because electric motors have far fewer moving parts.'",
+          "optionExplanations": [
+            "Đúng: Động cơ điện có ít bộ phận chuyển động cơ khí hơn nhiều ('far fewer moving parts') nên giảm 35% chi phí bảo dưỡng.",
+            "Sai chi tiết: Bài báo không nói điện sạc ban đêm được miễn phí ('Electricity is free at night').",
+            "Sai chi tiết: Quãng đường tuyến đường không bị rút ngắn mà vẫn giữ trung bình 110 km/ngày.",
+            "Sai chi tiết: Thời hạn bảo hành tăng gấp đôi ('Warranty periods doubled') không có trong bài viết."
+          ]
         },
         {
           "prompt": "How many regional vans remain to be replaced?",
@@ -19419,7 +19895,14 @@
             "35"
           ],
           "answerIndex": 0,
-          "explanation": "'electrify its remaining 90 regional vans'."
+          "explanation": "'electrify its remaining 90 regional vans'.",
+          "singleAnswerReason": "Câu cuối bài báo nêu số xe khu vực còn lại chưa chuyển đổi: 'SwiftBox plans to electrify its remaining 90 regional vans by late next year.'",
+          "optionExplanations": [
+            "Đúng: Còn lại 90 xe khu vực ('remaining 90 regional vans') đang nằm trong kế hoạch điện hóa vào cuối năm tới.",
+            "Sai trạng thái: '60' là số xe đã được thay thế xong tại TP.HCM và Hà Nội.",
+            "Sai phép tính: '150' là tổng đội xe (60 + 90 = 150), không phải số xe còn lại cần thay.",
+            "Sai đơn vị: '35' là phần trăm chi phí bảo trì giảm được."
+          ]
         },
         {
           "prompt": "When are the electric vans charged?",
@@ -19430,7 +19913,14 @@
             "Only on Sundays"
           ],
           "answerIndex": 0,
-          "explanation": "'on a single overnight charge'."
+          "explanation": "'on a single overnight charge'.",
+          "singleAnswerReason": "Bài báo nêu thời điểm sạc pin cho mỗi xe tải điện: 'up to 240 kilometers on a single overnight charge'.",
+          "optionExplanations": [
+            "Đúng: Xe được sạc qua đêm ('on a single overnight charge') để đủ chạy hơn 110 km tuyến nội thành hôm sau.",
+            "Sai thời điểm: Không có thông tin xe phải sạc vào buổi trưa ('At noon').",
+            "Sai thời điểm: Xe không sạc lúc đang bốc dỡ hàng ('During unloading').",
+            "Sai tần suất: Xe phục vụ tuyến chạy hằng ngày với cự ly 110 km trên mỗi lần sạc qua đêm chứ không phải chỉ sạc mỗi Chủ nhật."
+          ]
         }
       ],
       "wordCount": 72,
@@ -19962,7 +20452,14 @@
             "Laptop battery checks"
           ],
           "answerIndex": 0,
-          "explanation": "'IT will run routine phishing awareness drills.'"
+          "explanation": "'IT will run routine phishing awareness drills.'",
+          "singleAnswerReason": "Câu mở đầu bản ghi nhớ thông báo kế hoạch tháng tới của bộ phận CNTT: 'Next month, IT will run routine phishing awareness drills.'",
+          "optionExplanations": [
+            "Đúng: Tháng tới bộ phận IT sẽ tiến hành các đợt diễn tập nhận diện email lừa đảo định kỳ ('phishing awareness drills').",
+            "Sai nội dung: Thông báo không nói về việc thay phần cứng máy chủ ('Server hardware swaps').",
+            "Sai nội dung: Không có yêu cầu đặt lại mật khẩu bắt buộc toàn công ty ('Mandatory password resets').",
+            "Sai nội dung: Kiểm tra pin laptop ('Laptop battery checks') không được nhắc đến."
+          ]
         },
         {
           "prompt": "What should staff do when they see a suspicious email?",
@@ -19973,7 +20470,14 @@
             "Delete their inbox"
           ],
           "answerIndex": 0,
-          "explanation": "'click the orange Report Phish button in your toolbar'."
+          "explanation": "'click the orange Report Phish button in your toolbar'.",
+          "singleAnswerReason": "Bản ghi nhớ hướng dẫn hành động đúng khi nghi ngờ một email: 'If an email looks doubtful, click the orange Report Phish button in your toolbar'.",
+          "optionExplanations": [
+            "Đúng: Nhân viên cần nhấn nút màu cam 'Report Phish' trên thanh công cụ ('click the orange Report Phish button in your toolbar').",
+            "Sai quy trình: Tài liệu nghiêm cấm chuyển tiếp email khả nghi cho đồng nghiệp chứ không khuyên chuyển tiếp cho quản lý.",
+            "Sai quy trình: Không được hướng dẫn trả lời email để hỏi xác minh.",
+            "Sai thao tác: Không có chỉ dẫn xóa toàn bộ hộp thư đến ('Delete their inbox')."
+          ]
         },
         {
           "prompt": "What are employees warned NOT to do?",
@@ -19984,7 +20488,14 @@
             "Check sender addresses"
           ],
           "answerIndex": 0,
-          "explanation": "'do not forward the suspicious message to colleagues.'"
+          "explanation": "'do not forward the suspicious message to colleagues.'",
+          "singleAnswerReason": "Thông báo cảnh báo rõ hành vi bị cấm ngay sau hướng dẫn báo cáo: 'do not forward the suspicious message to colleagues.'",
+          "optionExplanations": [
+            "Đúng: Nhân viên được cảnh báo KHÔNG chuyển tiếp tin nhắn đáng ngờ cho đồng nghiệp ('do not forward the suspicious message to colleagues').",
+            "Sai hướng dẫn: Dùng nút 'Report Phish' trên thanh công cụ là việc nên làm, không phải điều bị cấm.",
+            "Sai hướng dẫn: Báo cáo đúng các email diễn tập còn giúp nhân viên tích điểm thưởng cho đội.",
+            "Sai hướng dẫn: Kiểm tra địa chỉ người gửi ('Check sender addresses') không nằm trong điều cấm."
+          ]
         },
         {
           "prompt": "What do the simulated emails ask for?",
@@ -19995,7 +20506,14 @@
             "Parking permits"
           ],
           "answerIndex": 0,
-          "explanation": "'asking for login credentials or urgent wire approvals.'"
+          "explanation": "'asking for login credentials or urgent wire approvals.'",
+          "singleAnswerReason": "Mô tả về nội dung email giả lập ghi rõ: 'Some employees will receive simulated suspicious emails asking for login credentials or urgent wire approvals.'",
+          "optionExplanations": [
+            "Đúng: Các email giả lập sẽ yêu cầu cung cấp thông tin đăng nhập hoặc phê duyệt chuyển khoản khẩn ('login credentials or urgent wire approvals').",
+            "Sai nội dung: Ngày nghỉ phép ('Vacation dates') không xuất hiện trong kịch bản giả lập.",
+            "Sai nội dung: Khảo sát nhà ăn ('Cafeteria feedback') không có trong thông báo.",
+            "Sai nội dung: Thẻ đỗ xe ('Parking permits') không liên quan đến email lừa đảo mô phỏng."
+          ]
         },
         {
           "prompt": "What incentive is offered for reporting drills?",
@@ -20006,7 +20524,14 @@
             "Cash bonuses"
           ],
           "answerIndex": 0,
-          "explanation": "'earn points toward quarterly team prizes.'"
+          "explanation": "'earn points toward quarterly team prizes.'",
+          "singleAnswerReason": "Câu kết thông báo nêu hình thức khích lệ khi báo cáo đúng các email diễn tập: 'Staff who report drills correctly earn points toward quarterly team prizes.'",
+          "optionExplanations": [
+            "Đúng: Nhân viên báo cáo đúng sẽ tích điểm để hướng tới giải thưởng nhóm hằng quý ('points toward quarterly team prizes').",
+            "Sai phần thưởng: Không có thưởng ngày nghỉ phép có lương ('Extra paid leave').",
+            "Sai phần thưởng: Không đề cập phiếu ăn trưa miễn phí ('Free lunch vouchers').",
+            "Sai phần thưởng: Phần thưởng là giải thưởng nhóm theo quý chứ không hứa thưởng tiền mặt trực tiếp ('Cash bonuses')."
+          ]
         }
       ],
       "wordCount": 73,
