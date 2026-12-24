@@ -118,15 +118,44 @@ async function main() {
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:5:${initInfo.qs[5].ans}"]`);
       await pg.click(`#gram-quiz [data-act=gans][data-arg="${initInfo.id}:6:${initInfo.qs[6].ans}"]`);
       await pg.click('[data-act=gdone]');
-      await pg.waitForSelector('.badge-ok, .badge-warn');
+      try {
+        await pg.waitForFunction((lid) => {
+          const row = [...document.querySelectorAll('#gres button[data-act="gsel"]')].find(el => el.dataset.arg === lid);
+          if (!row) return false;
+          const badge = row.querySelector('.badge-warn');
+          return row.getAttribute('data-status') === 'warn' && !!badge && badge.textContent.includes('6/7');
+        }, initInfo.id, { timeout: 10000 });
+      } catch (waitErr) {
+        const diag = await pg.evaluate(async (lid) => {
+          const { ctx } = await import('./assets/js/modules/screens.js');
+          const row = [...document.querySelectorAll('#gres button[data-act="gsel"]')].find(el => el.dataset.arg === lid);
+          const curRow = document.querySelector('#gres [aria-current="true"]');
+          return {
+            lessonId: lid,
+            lessonRowDom: row ? row.outerHTML : null,
+            currentRowDom: curRow ? curRow.outerHTML : null,
+            currentSelArg: curRow?.getAttribute('data-arg') || null,
+            grammarScore: ctx.progress?.grammarScore?.[lid] || null,
+            grammarDone: ctx.progress?.grammar?.[lid] || null,
+            grammarPartial: ctx.progress?.grammarPartial?.[lid] || null
+          };
+        }, initInfo.id).catch(e => ({ diagError: String(e) }));
+        throw new Error(`Timed out waiting for 6/7 badge on #gres row (${initInfo.id}): ${waitErr.message}\nDiagnostics: ${JSON.stringify(diag)}`);
+      }
       const doneCheck = await pg.evaluate(async (lid) => {
         const { ctx } = await import('./assets/js/modules/screens.js');
+        const row = [...document.querySelectorAll('#gres button[data-act="gsel"]')].find(el => el.dataset.arg === lid);
+        const badgeEl = row?.querySelector('.badge-ok, .badge-warn, .badge-err');
         return {
           score: ctx.progress?.grammarScore?.[lid],
-          badge: document.querySelector('#gres [aria-current=true] .badge-ok, #gres [aria-current=true] .badge-warn')?.textContent || ''
+          status: row?.getAttribute('data-status') || '',
+          ariaCurrent: row?.getAttribute('aria-current') || '',
+          badge: badgeEl?.textContent || ''
         };
       }, initInfo.id);
       assert.deepEqual(doneCheck.score, { correct: 6, total: 7 }, `Expected 6/7 grammarScore, got ${JSON.stringify(doneCheck)}`);
+      assert.equal(doneCheck.status, 'warn', `Expected data-status="warn" on lesson row, got ${JSON.stringify(doneCheck)}`);
+      assert.equal(doneCheck.ariaCurrent, 'true', `Expected aria-current="true" on lesson row, got ${JSON.stringify(doneCheck)}`);
       assert(doneCheck.badge.includes('6/7'), `Expected 6/7 badge in lesson list, got ${doneCheck.badge}`);
       results['5_score_6_of_7_persisted'] = 'PASS';
 
@@ -165,7 +194,12 @@ async function main() {
       const expNodes = await pg.locator('#gram-quiz [data-gram-exp]').count();
       assert.equal(expNodes, 0, 'Empty/missing explanation must NOT fabricate explanation block');
       await pg.click('[data-act=gdone]');
-      await pg.waitForSelector('.badge-ok');
+      await pg.waitForFunction((targetId) => {
+        const row = [...document.querySelectorAll('#gres button[data-act="gsel"]')].find(el => el.dataset.arg === targetId);
+        if (!row) return false;
+        const badge = row.querySelector('.badge-ok');
+        return row.getAttribute('data-status') === 'ok' && !!badge && badge.textContent.includes('100%');
+      }, lid, { timeout: 10000 });
       const edgeScore = await pg.evaluate(async id => (await import('./assets/js/modules/screens.js')).ctx.progress.grammarScore[id], lid);
       assert.deepEqual(edgeScore, { correct: 2, total: 2 });
       results['6_lt5_sentence_prompt_no_fake_exp'] = 'PASS';

@@ -7,11 +7,16 @@
   "baselineHead": "b5505fff9647f8340c1f5648040038c3bccdab0d",
   "candidateBranch": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateStatus": "UNCHANGED",
+  "phase6aCommit": "d580cadd542b8153a2a036e98a0ddce3edb48475",
   "status": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "DEPLOY": "NOT_VERIFIED",
-    "REASON": "No .git directory, gh CLI, or GitHub token is available in the container environment."
+    "PHASE_6A_COMMIT": "COMMITTED",
+    "PHASE_6A_PUSH": "PUSHED",
+    "PHASE_6A_CI_RUN_51489621267": "FAILED_AT_QA_TEST_P1B_LINE_130",
+    "PHASE_6A_DEPLOY": "SKIPPED",
+    "PHASE_6A1_FIX_COMMIT": "NOT_COMMITTED",
+    "PHASE_6A1_FIX_PUSH": "NOT_PUSHED",
+    "RELEASE_STATUS": "PENDING_CI_AND_DEPLOY",
+    "REASON": "Phase 6A was committed/pushed at d580cadd542b8153a2a036e98a0ddce3edb48475 and failed CI Run 51489621267 at qa/test_p1b.mjs:130. Phase 6A.1 fix is verified locally; container has no .git, gh CLI, or GitHub token to commit/push and observe the new CI/deploy run."
   },
   "scope": {
     "targetFile": "data/practice/part5-sentence-completion.json",
@@ -3055,6 +3060,8 @@
   "testsExecuted": {
     "npmRunBuild": "PASS",
     "npmRunLint": "PASS (25 runtime, 20 qa, 5 core JSON, 0 warnings, 0 errors)",
+    "npmRunQa": "PASS (18/18 scripts including qa/run_qa.mjs, exit code 0)",
+    "test_p1b_3x_stress": "PASS (3/3 consecutive runs, P1B_TESTS_PASS)",
     "test_phase6a_part5": "PASS (PHASE6A_PART5_PASS; 3897 active, 106 archived, 508 verified, 3389 approved, 0 boilerplate/fake words, 0 same-answer near-duplicates, 24-perm formatExplanationHtml, Playwright #/mocktest Review DOM + IndexedDB SRS persistence + #/review/#flashcards/#grammar smoke)",
     "test_phase5_vocabulary": "PASS",
     "test_phase4b_grammar_expansion": "PASS",
@@ -3071,9 +3078,30 @@
     "test_flashcard_learning_flow": "PASS",
     "test_srs_classification": "PASS",
     "test_global_loading_and_interaction_lock": "PASS",
-    "test_hardening_phase": "PASS"
+    "test_hardening_phase": "PASS",
+    "run_qa": "PASS"
   },
-  "changedFiles": [
+  "phase6a1Stabilization": {
+    "date": "2026-12-23",
+    "failedRunId": "51489621267",
+    "failedAt": "qa/test_p1b.mjs:130",
+    "error": "Expected 6/7 badge in lesson list, got '' (while grammarScore was {correct: 6, total: 7})",
+    "rootCause": "In qa/test_p1b.mjs (lines 121 and 168), after clicking [data-act=gdone], screens.js:445 calls grammarDone() synchronously and then awaits persistProgress() (async IndexedDB) before redraw() re-renders #gres. Generic waitForSelector('.badge-ok, .badge-warn') resolved immediately against pre-existing feedback badges inside #gram-quiz before #gres updated.",
+    "fixFiles": [
+      "qa/test_p1b.mjs"
+    ],
+    "fixSummary": "Replaced generic .badge-ok/.badge-warn waits in sections 5 and 6 with pg.waitForFunction targeting #gres button[data-act='gsel'] matching the active lessonId with expected data-status and badge text ('6/7' / '100%'), plus timeout diagnostics without weakening any assertion.",
+    "runtimeJsOrDataModified": false,
+    "protectedBaselinesVerified": {
+      "dataFilesCount": 89,
+      "dataSha256": "5a25944d0d3971a11bf2ef6130a7ba3261ecc86c5d571badc85fb4dee1581df4",
+      "listeningFilesCount": 13,
+      "listeningSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "swCacheVersion": "toeic-workspace-shell-v2.96.18-r19"
+    },
+    "recommendedCommitMessage": "test(qa): stabilize grammar progress badge assertion"
+  },
+  "phase6aChangedFiles": [
     "data/practice/part5-sentence-completion.json",
     "data/manifest.json",
     "assets/js/modules/shared.js",
@@ -3091,5 +3119,10 @@
     "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.md",
     "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.json"
   ],
-  "recommendedCommitMessage": "feat(part5): enrich explanations, tips and question quality"
+  "phase6a1ChangedFiles": [
+    "qa/test_p1b.mjs",
+    "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.md",
+    "docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.json"
+  ],
+  "recommendedCommitMessage": "test(qa): stabilize grammar progress badge assertion"
 }

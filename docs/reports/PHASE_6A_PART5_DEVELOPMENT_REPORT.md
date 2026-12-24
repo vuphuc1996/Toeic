@@ -2,9 +2,12 @@
 
 - **Ngày thực hiện:** `2026-12-23`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch chính thức:** `main` (baseline SHA chủ sở hữu cung cấp: `b5505fff9647f8340c1f5648040038c3bccdab0d`)
+- **Branch chính thức:** `main`
+  - Baseline trước Phase 6A: `b5505fff9647f8340c1f5648040038c3bccdab0d`
+  - Commit Phase 6A trên `main`: `d580cadd542b8153a2a036e98a0ddce3edb48475` (`COMMIT: COMMITTED`, `PUSH: PUSHED`)
+  - GitHub Actions Run `51489621267` (trên `d580cadd542b8153a2a036e98a0ddce3edb48475`): `CI: FAILED` tại `qa/test_p1b.mjs:130` (`DEPLOY: SKIPPED`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái GitHub:** `COMMIT: NOT_COMMITTED` · `PUSH: NOT_PUSHED` · `DEPLOY: NOT_VERIFIED` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token)
+- **Trạng thái Phase 6A.1 (sửa ổn định `qa/test_p1b.mjs`):** `FIX_COMMIT: NOT_COMMITTED` · `FIX_PUSH: NOT_PUSHED` · `RELEASE_STATUS: PENDING_CI_AND_DEPLOY` (môi trường container không có `.git`, `gh` CLI hoặc GitHub token; chưa thể tự push và xác minh Run CI mới sau khi sửa)
 
 ## 1. Bảng KPI Trước / Sau Phase 6A
 
@@ -22,7 +25,7 @@
 | `RUNTIME_RENDERING_GAP` | `optionExplanations` / `singleAnswerReason` / Mock-Review `tip` bị bỏ qua | **Đã vá sạch** (`shared.js`, `learn.js`, `review-bank.js`) | PASS |
 | `DATA_MANIFEST_SHA1` | 88 / 88 | **88 / 88** khớp disk | PASS |
 | `BUILD_&_LINT` | — | `npm run build` PASS · `npm run lint` (`0 warnings, 0 errors`) | PASS |
-| `QA_SCRIPTS` | — | **17 / 17** script cục bộ PASS (gồm `qa/test_phase6a_part5.mjs`) | PASS |
+| `QA_SCRIPTS` | — | **18 / 18** script trong `npm run qa` PASS cục bộ sau Phase 6A.1 (gồm `run_qa.mjs`, `test_p1b.mjs` x3, `test_phase6a_part5.mjs`) | PASS (local) |
 | `PROTECTED_DATA` | — | **9 / 9** thư mục bảo vệ khác khớp SHA-256 baseline 100% | PASS |
 
 ## 2. Hoàn thiện giải thích & mẹo cho 2.441 câu thiếu + nâng cấp p5-sc-*
@@ -158,34 +161,46 @@
 | `data/verbs` | 1 | `577acf27b31f28f4a5c0eea6c06919d9078ccadb1741bd118b584aa87df18090` | UNCHANGED |
 | `assets/listening` | 13 | `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1` | UNCHANGED |
 
-## 8. Kết quả kiểm thử & SRS
+## 8. Kết quả kiểm thử, SRS & Ổn định CI (Phase 6A.1)
 
+### Trạng thái CI trên Phase 6A (`d580cadd542b8153a2a036e98a0ddce3edb48475`)
+- GitHub Actions Run `51489621267`: Build, Lint (`0 warnings, 0 errors`), Protected data checks, Grammar Phase 4A/4B, Vocabulary Phase 5, Phase 6A Part 5, Data cache, Storage integrity, P0, P1A đều **PASS**.
+- Dừng tại `qa/test_p1b.mjs:130`: `Expected 6/7 badge in lesson list, got ''` trong khi `grammarScore` đã đúng `{ correct: 6, total: 7 }` → job `deploy` bị `SKIPPED`.
+
+### Nguyên nhân & Sửa lỗi Phase 6A.1 (`qa/test_p1b.mjs`)
+- **Nguyên nhân gốc (race condition trong test):** Khi click `[data-act=gdone]`, `screens.js:445` gọi `grammarDone()` (cập nhật đồng bộ `ctx.progress.grammarScore[id]`), sau đó chạy `await withLoading({ fn: async () => { await persistProgress(); redraw(); } })`. Vì `persistProgress()` ghi IndexedDB bất đồng bộ trước khi `redraw()` vẽ lại `#gres`, lệnh cũ `pg.waitForSelector('.badge-ok, .badge-warn')` (dòng 121 và mẫu tương tự ở dòng 168) khớp ngay với badge phản hồi đã có sẵn trong `#gram-quiz` trước khi `#gres` kịp cập nhật.
+- **Sửa tối giản:** Chỉ sửa `qa/test_p1b.mjs` (không hạ chuẩn assertion `6/7`, không sửa runtime JS hay dữ liệu):
+  - Mục 5 (dòng 121–144): thay bằng `pg.waitForFunction(...)` chờ đúng hàng bài học đích trong `#gres button[data-act="gsel"]` khớp `initInfo.id` có `data-status="warn"` và `.badge-warn` chứa `'6/7'`; bổ sung khối chẩn đoán khi timeout (`lessonId`, `lessonRowDom`, `currentRowDom`, `currentSelArg`, `grammarScore`, `grammarDone`, `grammarPartial`).
+  - Mục 6 (dòng 197–202): thay `waitForSelector('.badge-ok')` bằng `pg.waitForFunction(...)` chờ đúng hàng `lid` trong `#gres` có `data-status="ok"` và `.badge-ok` chứa `'100%'`.
+
+### Kết quả kiểm thử cục bộ sau sửa Phase 6A.1
 - `npm run build` — **PASS**
 - `npm run lint` — **PASS** (`25` runtime, `20` qa, `5` core JSON, `0 warnings, 0 errors`)
-- `node qa/test_phase6a_part5.mjs` — **PASS** (`PHASE6A_PART5_PASS`, Playwright E2E `#/mocktest` hiển thị đủ 4 `.exp-line .sm.mut`, `.exp-detail` và `Mẹo nhanh:`, bảo toàn dữ liệu SRS `p5Wrong` & `questionReviewBank` `part5:*` qua `reload()`, smoke `#/review`, `#/flashcards`, `#/grammar` 0 lỗi)
-- Toàn bộ **16 / 16** script kiểm thử hồi quy còn lại trong `package.json` (`test_grammar_shuffle_explanations`, `test_phase4a_grammar_srs`, `test_phase4b_grammar_expansion`, `test_phase5_vocabulary`, `test_data_cache_update`, `test_storage_integrity`, `test_p0`, `test_p1a`, `test_p1b`, `test_finalization`, `test_quality_corrections`, `test_master_task`, `test_flashcard_learning_flow`, `test_srs_classification`, `test_global_loading_and_interaction_lock`, `test_hardening_phase`) — **PASS** (`run_qa.mjs` bỏ qua để không tạo artifact ảnh QA tạm).
+- `node qa/test_p1b.mjs` (chạy **3 lần liên tiếp**) — **3 / 3 PASS** (`P1B_TESTS_PASS`, không còn race condition)
+- `node qa/test_phase6a_part5.mjs` — **PASS** (`PHASE6A_PART5_PASS`)
+- `npm run qa` (toàn bộ **18 / 18** script gồm `run_qa.mjs` và mọi bài kiểm thử hồi quy SRS/Grammar/Vocabulary/Part 5/Flashcards/Review Bank) — **PASS** (exit code 0)
+- `data/**` (`89` tệp, SHA-256 `5a25944d0d3971a11bf2ef6130a7ba3261ecc86c5d571badc85fb4dee1581df4`), `assets/listening/**` (`13` tệp, SHA-256 `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`), `sw.js` (`CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r19'`) — **KHÔNG THAY ĐỔI**.
 
-## 9. Hướng dẫn commit/push cho chủ sở hữu
+## 9. Hướng dẫn commit/push Phase 6A.1 & xác minh deploy cho chủ sở hữu
+
+> Trạng thái hiện tại: **`PENDING_CI_AND_DEPLOY`** (chưa gán `COMPLETE_AND_DEPLOYED` cho tới khi push bản sửa Phase 6A.1 và GitHub Actions chạy xanh hoàn toàn).
 
 ```bash
 git checkout main
+git status
+# Lưu ý: chạy npm run qa có thể cập nhật qa/REPORT_LATEST.md, qa/report.json và qa/screenshots/*.png.
+# Nếu chỉ muốn commit bản sửa ổn định CI + báo cáo, khôi phục các artifact ảnh/report tạm nếu không cần:
+# git checkout -- qa/REPORT_LATEST.md qa/report.json qa/screenshots
+
 git add \
-  data/practice/part5-sentence-completion.json \
-  data/manifest.json \
-  assets/js/modules/shared.js \
-  assets/js/modules/learn.js \
-  assets/js/modules/review-bank.js \
-  package.json \
-  qa/test_phase6a_part5.mjs \
-  qa/test_phase5_vocabulary.mjs \
-  qa/test_srs_classification.mjs \
-  qa/test_flashcard_learning_flow.mjs \
-  qa/test_hardening_phase.mjs \
-  .github/workflows/qa.yml \
-  docs/reports/PHASE_5_VOCABULARY_DEVELOPMENT_REPORT.md \
-  docs/reports/PHASE_5_VOCABULARY_DEVELOPMENT_REPORT.json \
+  qa/test_p1b.mjs \
   docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.md \
   docs/reports/PHASE_6A_PART5_DEVELOPMENT_REPORT.json
-git commit -m "feat(part5): enrich explanations, tips and question quality"
+git commit -m "test(qa): stabilize grammar progress badge assertion"
 git push origin main
 ```
+
+Sau khi push lên `main`:
+1. Kiểm tra GitHub Actions workflow `TOEIC Dictionary QA & Pages Deploy`: job `qa` (`Syntax, Lint & Playwright QA`) và job `deploy` (`Deploy Verified Build to GitHub Pages`) đều phải đạt `SUCCESS`.
+2. Kiểm tra site GitHub Pages thực tế (`build-sha.txt` khớp commit HEAD mới vừa push) trước khi chốt trạng thái `COMPLETE_AND_DEPLOYED`.
+
