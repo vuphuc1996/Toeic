@@ -4,6 +4,7 @@
   "date": "2026-12-24",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
+  "verifiedRemoteMainHead": "7ff4772ec1767db880b9cbb17934bb3b773d7721",
   "verifiedRemoteMainHeadBeforeBatch4": "360c61c76bbaa0568f8ffaa31ca861eaade6549b",
   "verifiedRemoteCiBeforeBatch4": {
     "runId": 51558486351,
@@ -13,11 +14,20 @@
   "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
   "gitStatus": {
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "CI_RUN": "NOT_TRIGGERED",
-    "DEPLOY_STATUS": "NOT_DEPLOYED",
-    "reason": "Sandbox environment contains no .git directory, no gh CLI, and no GitHub token; changes verified locally and ready for commit/push outside sandbox."
+    "scope": "Phase 6B.5 Batch 4 implementation commit (distinct from Phase 6B.5.1 documentation closeout)",
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "7ff4772ec1767db880b9cbb17934bb3b773d7721",
+    "PUSH": "PUSHED",
+    "CI_RUN": "SUCCESS",
+    "CI_RUN_ID": 51561139186,
+    "QA_JOB_ID": 159356393815,
+    "QA_JOB_STATUS": "SUCCESS",
+    "DEPLOY_JOB_ID": 159358801046,
+    "DEPLOY_JOB_STATUS": "SUCCESS",
+    "DEPLOY_STATUS": "DEPLOYED",
+    "PAGES_DEPLOYMENT": "SUCCESS",
+    "DEPLOYED_SHA": "7ff4772ec1767db880b9cbb17934bb3b773d7721",
+    "note": "Initial NOT_COMMITTED/NOT_PUSHED status only reflected the offline sandbox environment at initial report creation and did not reflect subsequent GitHub state after 7ff4772ec1767db880b9cbb17934bb3b773d7721 was pushed, verified, and deployed."
   },
   "baseline": {
     "readingLibraryPath": "data/readings/reading-library.json",

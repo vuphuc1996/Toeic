@@ -2,13 +2,16 @@
 
 - **Ngày thực hiện:** `2026-12-24`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline remote HEAD trước Batch 4 đã xác minh trên GitHub: `360c61c76bbaa0568f8ffaa31ca861eaade6549b`, GitHub Actions run `51558486351` = `SUCCESS`)
+- **Branch làm việc:** `main` (Baseline trước Batch 4: `360c61c76bbaa0568f8ffaa31ca861eaade6549b` · Batch 4 Implementation HEAD đã xác minh trên GitHub: `7ff4772ec1767db880b9cbb17934bb3b773d7721`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Phát hành tại Workspace hiện tại:**
-  - `COMMIT: NOT_COMMITTED` (môi trường sandbox hiện tại không có `.git`)
-  - `PUSH: NOT_PUSHED` (không có `gh` CLI / GitHub token để push lên `origin/main`)
-  - `CI_RUN: NOT_TRIGGERED`
-  - `DEPLOY_STATUS: NOT_DEPLOYED`
+- **Trạng thái Phát hành của Implementation Batch 4 (`feat(reading): add reading batch 4 and update QA tests`):**
+  - `COMMIT: COMMITTED` (`7ff4772ec1767db880b9cbb17934bb3b773d7721`)
+  - `PUSH: PUSHED`
+  - `CI_RUN: SUCCESS` (Actions run `51561139186`)
+  - `QA_JOB: SUCCESS` (Job `159356393815`)
+  - `DEPLOY_JOB: SUCCESS` (Job `159358801046`)
+  - `DEPLOY_STATUS: DEPLOYED` (GitHub Pages deployment: `SUCCESS`, `DEPLOYED_SHA: 7ff4772ec1767db880b9cbb17934bb3b773d7721`, khớp chính xác `main` HEAD)
+  - *Ghi chú lịch sử:* Trạng thái `NOT_COMMITTED` / `NOT_PUSHED` ban đầu trong bản báo cáo trước chỉ phản ánh môi trường sandbox tại thời điểm lập báo cáo, không phản ánh trạng thái GitHub sau khi commit `7ff4772ec1767db880b9cbb17934bb3b773d7721` được push và phát hành thành công (tách biệt với bước closeout tài liệu Phase 6B.5.1).
 
 ---
 
