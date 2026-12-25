@@ -1,7 +1,7 @@
 # PHASE 6C.3.3 — WAVE C: PART 2 PRINTED STEM & TRANSLATION SPOILER REMEDIATION REPORT
 
 - **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` · **Date:** `2026-12-25`
-- **Execution Status:** **`PARTIAL`** *(30/30 DF-03 corrections, focused Wave C test, Wave A & B tests, lint, build, manifest integrity, and snapshot allowlist checks all **PASS**; one unmodified legacy test `qa/test_phase6c2a_listening_p0.mjs:146` fails strictly on hardcoded pre-Wave-C `data/**` SHA-256)*
+- **Reconciled Execution Status:** **`PASS`** *(historical Wave C execution was **`PARTIAL`**; Phase 6C.3.3.1 reconciled the single stale assertion in `qa/test_phase6c2a_listening_p0.mjs:146` and all 6/6 required validation commands now **PASS**)*
 - **Local Git Status:** `LOCAL_GIT_UNAVAILABLE` *(no Git diff, remote HEAD, commit, push, CI, deployment, or candidate branch claims)*
 - **Scope:** Wave C only (`0` passages promoted, `0` `q.id` backfilled, `0` runtime/media edits)
 
@@ -91,7 +91,7 @@
 | `data/` tree (89 files, double-space) | `db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90` | **`2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a`** |
 | `assets/listening/**` (13 files) | `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1` | `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1` *(UNCHANGED)* |
 
-## 6. Verification Results (5/6 PASS; 1 Expected Stale Checksum)
+## 6. Historical Wave C Verification Results (5/6 PASS; 1 Expected Stale Checksum)
 
 - `node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs`: **PASS** (exit `0`)
 - `node qa/test_phase6c3_waveA_quarantine.mjs`: **PASS** (exit `0`)
@@ -113,3 +113,51 @@
 
 - `LOCAL_GIT_UNAVAILABLE` — no Git diff, commit, push, CI, or deployment claims.
 - **Waves D–H remain `NOT STARTED`.**
+
+## 9. Phase 6C.3.3.1 — Wave C Regression Reconciliation
+
+- **Reconciliation Status:** **`PASS`** *(historical Phase 6C.3.3 Wave C execution remains preserved above as **`PARTIAL`**)*
+- **Date:** `2026-12-25` · **Mode:** `CONTROLLED TEST MAINTENANCE` · **Git:** `LOCAL_GIT_UNAVAILABLE`
+- **Runtime / Data / Media / Manifest Changes:** `0` *(strictly 3-file allowlist: `qa/test_phase6c2a_listening_p0.mjs` + these two Wave C reports)*
+
+### 9.1 Pre-Change Baseline Verification (Exact Match)
+
+- **Excluding two Wave C reports (`382` files, `39,094,811` bytes):**
+  - Single-space SHA-256: `114193ab3389c7903f05cedb788f09936356a5b97cd64be92a5304c115b06834` (**MATCH**)
+  - Double-space SHA-256: `4819bd099d8e321221e90fdb3eda474e23e680f9b4a5ded8aee88c8ee86a577e` (**MATCH**)
+- **Complete pre-change workspace (`384` files, `39,141,559` bytes):**
+  - Single-space SHA-256: `1b47387843b48ea58d637c57d11106574cf8ff4ee8d1247d11505269db51b5f5` · Double-space SHA-256: `c5c6133fad493098e33f44e123b2d11b60ddb65bdc85829846f4e4bbf10ffb5a`
+
+### 9.2 QA Stale-Reference Scan & Exact Assertion Fix
+
+- Searched `qa/` for `a67485561169cd69918a967f1536e1c158bdb71e`, `d6d9bef2cf447baaa8e60d434be9555776053ceeab3b2786875ec839469cd57b`, `db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90`, and `562`: **exact 2 hits**.
+  1. `qa/test_phase6c2a_listening_p0.mjs:146` — **Active stale assertion (UPDATED):**
+     - Before: `assert.equal(dataHash.sha256, 'db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90');`
+     - After: `assert.equal(dataHash.sha256, '2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a');`
+     - Verified `dirTreeSha256('data')` hashes `89` `data/**` files using sorted repo-relative paths, SHA-256, double-space (`${h}  ${f}\n`), and trailing newline.
+  2. `qa/test_phase6c3_waveB_part1_part3.mjs:78` — **Intentional explanatory formula (LEFT UNTOUCHED):** `'Expected 647 segments (562 - 31 + 116)'` (asserts `647`).
+
+### 9.3 Final Post-Reconciliation Verification Results (6/6 PASS)
+
+| Command | Exit | Result |
+|---|---:|---|
+| `node qa/test_phase6c2a_listening_p0.mjs` | `0` | **PASS** (`PHASE_6C_2A_LISTENING_P0_PASS`; statusCounts `0/0/91/240/6/0`; all 5 checks PASS) |
+| `node qa/test_phase6c3_waveA_quarantine.mjs` | `0` | **PASS** (`quarantinedCount: 6`, `manifestSha1: f1050d289618e52b47d7732f0ce883eb93ef20d8`, `rbCheckOk: true`) |
+| `node qa/test_phase6c3_waveB_part1_part3.mjs` | `0` | **PASS** (`337/710/647`, `ttsOk: 31/31`, `manifestEntriesOk: 88`, `eligibleCount: 0`) |
+| `node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs` | `0` | **PASS** (`targetsVerified: 30`, `remainingPart2StemLeaks: 0`, `manifestEntriesOk: 88`, `reviewBankOk: true`) |
+| `npm run lint` | `0` | **PASS** (`25` runtime / `31` QA / `5` core JSON, `0` warnings / `0` errors) |
+| `npm run build` | `0` | **PASS** (`server.mjs`, `assets/js/**`, `sw.js` syntax clean) |
+
+### 9.4 Live Post-Wave-C Integrity Confirmation (Unchanged)
+
+- **Inventory:** `337` passages · `710` questions · `647` segments · `0` `approved` · `0` `verified` · `91` `reserve-pending-independent-review` · `240` `missing` · `6` `archived-duplicate` · `0` `other` · `46` existing / `664` missing `q.id`.
+- **Checksums & Manifest:** Listening SHA-1 `f1050d289618e52b47d7732f0ce883eb93ef20d8`, SHA-256 `4f060ad0713340cfea040191d723271c4e2de81aff67b035366daa1d49cd5aee`, `data/` double-space (`89` files) `2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a`, `assets/listening/**` (`13` files) `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`, `data/manifest.json` v`2.96.6` (`88/88` entries OK).
+- **Deferred findings (unchanged, NOT auto-added to Wave D):** all `10` em-dash (`" — "`) Part 2 records (`9` `reserve-pending-independent-review` + `1` `archived-duplicate`: `part2-visitor-parking`) remain untouched and explicitly deferred pending owner scheduling; `lr-part2-50` remains untouched.
+
+### 9.5 C.1 Allowlisted Changes & Post-Reconciliation Baseline
+
+- **Modified (3):** `qa/test_phase6c2a_listening_p0.mjs`, `docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.md`, `docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.json`
+- **Added / deleted / renamed / unexpected:** `0` (`381` non-allowlisted files byte-identical)
+- **Post-reconciliation baseline excluding two Wave C reports (`382` files, `39,094,811` bytes):**
+  - Single-space SHA-256: `7e26cbe6efe032c84bc220f15f86eef0f9653028a4446940651c4a29c92265a6`
+  - Double-space SHA-256: `79405d959337c5e46a3a32c718061b7d25608d6492f6e349646030e20efcaa01`

@@ -4,8 +4,8 @@
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
   "date": "2026-12-25",
-  "executionStatus": "PARTIAL",
-  "executionStatusReason": "Wave C content remediation (30/30 DF-03 targets), focused test, Wave A & Wave B tests, lint, build, manifest integrity, and snapshot allowlist verification all PASS. One unmodified legacy test (qa/test_phase6c2a_listening_p0.mjs line 146) fails strictly on hardcoded pre-Wave-C data/** double-space SHA-256 (db5d57ec... vs live 2a184e98...). Additionally, 10 separate out-of-scope Part 2 records (9 reserve + 1 already-quarantined) carry em-dash answer suffixes in transcriptTranslation and were NOT modified pending explicit owner scheduling.",
+  "executionStatus": "PASS",
+  "executionStatusReason": "Phase 6C.3.3 Wave C originally closed PARTIAL (30/30 DF-03 corrections and 5/6 checks PASS; qa/test_phase6c2a_listening_p0.mjs:146 failed strictly on hardcoded pre-Wave-C data/** double-space SHA-256). Phase 6C.3.3.1 reconciled that single stale active assertion with zero runtime/data/media/manifest changes; all 6/6 required validation commands now PASS.",
   "gitStatus": "LOCAL_GIT_UNAVAILABLE",
   "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch state is claimed.",
   "preWaveCBaselineVerification": {
@@ -669,5 +669,211 @@
     "singleSpaceSha256": "114193ab3389c7903f05cedb788f09936356a5b97cd64be92a5304c115b06834",
     "doubleSpaceSha256": "4819bd099d8e321221e90fdb3eda474e23e680f9b4a5ded8aee88c8ee86a577e"
   },
-  "stopBoundary": "Wave C only. Waves D–H remain NOT_STARTED."
+  "stopBoundary": "Wave C and Phase 6C.3.3.1 reconciliation complete. Waves D–H remain NOT_STARTED.",
+  "historicalWaveCExecution": {
+    "executionStatus": "PARTIAL",
+    "executionStatusReason": "Wave C content remediation (30/30 DF-03 targets), focused test, Wave A & Wave B tests, lint, build, manifest integrity, and snapshot allowlist verification all PASS. One unmodified legacy test (qa/test_phase6c2a_listening_p0.mjs line 146) fails strictly on hardcoded pre-Wave-C data/** double-space SHA-256 (db5d57ec... vs live 2a184e98...). Additionally, 10 separate out-of-scope Part 2 records (9 reserve + 1 already-quarantined) carry em-dash answer suffixes in transcriptTranslation and were NOT modified pending explicit owner scheduling.",
+    "testsAndChecks": {
+      "waveCFocusedTest": {
+        "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "targetsVerified: 30, remainingPart2StemLeaks: 0, manifestEntriesOk: 88, reviewBankOk: true, eligibleCount: 0"
+      },
+      "legacyPhase6c2aListeningP0Test": {
+        "command": "node qa/test_phase6c2a_listening_p0.mjs",
+        "passed": false,
+        "exitCode": 1,
+        "reason": "Unmodified legacy test failed at line 146 asserting pre-Wave-C data/** double-space SHA-256 (expected db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90, actual 2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a)."
+      },
+      "waveAQuarantineTest": {
+        "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "quarantinedCount: 6, manifestSha1: f1050d289618e52b47d7732f0ce883eb93ef20d8, rbCheckOk: true"
+      },
+      "waveBPart1Part3Test": {
+        "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "segments: 647, ttsOk: 31/31, manifestEntriesOk: 88"
+      },
+      "lint": {
+        "command": "npm run lint",
+        "passed": true,
+        "exitCode": 0,
+        "output": "LINT_PASS {\"runtimeFilesChecked\":25,\"qaFilesChecked\":31,\"coreJsonChecked\":5,\"warnings\":0,\"errors\":0}"
+      },
+      "build": {
+        "command": "npm run build",
+        "passed": true,
+        "exitCode": 0
+      }
+    },
+    "preWaveDBaselineExcludingSelfReports": {
+      "fileCount": 382,
+      "totalBytes": 39094811,
+      "singleSpaceSha256": "114193ab3389c7903f05cedb788f09936356a5b97cd64be92a5304c115b06834",
+      "doubleSpaceSha256": "4819bd099d8e321221e90fdb3eda474e23e680f9b4a5ded8aee88c8ee86a577e"
+    }
+  },
+  "reconciledExecutionStatus": "PASS",
+  "phase6c331Reconciliation": {
+    "phase": "PHASE_6C_3_3_1_WAVE_C_REGRESSION_RECONCILIATION",
+    "title": "Wave C Regression Reconciliation",
+    "date": "2026-12-25",
+    "mode": "CONTROLLED_TEST_MAINTENANCE",
+    "executionStatus": "PASS",
+    "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+    "preChangeBaselineVerification": {
+      "excludingTwoWaveCReports": {
+        "fileCount": 382,
+        "totalBytes": 39094811,
+        "singleSpaceSha256": "114193ab3389c7903f05cedb788f09936356a5b97cd64be92a5304c115b06834",
+        "doubleSpaceSha256": "4819bd099d8e321221e90fdb3eda474e23e680f9b4a5ded8aee88c8ee86a577e",
+        "singleMatched": true,
+        "doubleMatched": true
+      },
+      "completeWorkspaceBeforeFirstWrite": {
+        "fileCount": 384,
+        "totalBytes": 39141559,
+        "singleSpaceSha256": "1b47387843b48ea58d637c57d11106574cf8ff4ee8d1247d11505269db51b5f5",
+        "doubleSpaceSha256": "c5c6133fad493098e33f44e123b2d11b60ddb65bdc85829846f4e4bbf10ffb5a"
+      },
+      "snapshotPersistenceNote": "Saved temporarily outside repo (/tmp/phase6c331_pre_snapshot.json) to span separate Node invocations, then deleted after final comparison."
+    },
+    "qaStaleReferenceScan": {
+      "directory": "qa/",
+      "patternsSearched": [
+        "a67485561169cd69918a967f1536e1c158bdb71e",
+        "d6d9bef2cf447baaa8e60d434be9555776053ceeab3b2786875ec839469cd57b",
+        "db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90",
+        "562"
+      ],
+      "totalHits": 2,
+      "hits": [
+        {
+          "location": "qa/test_phase6c2a_listening_p0.mjs:146",
+          "classification": "ACTIVE_STALE_ASSERTION",
+          "action": "UPDATED",
+          "detail": "Replaced hardcoded pre-Wave-C data/** double-space SHA-256 ('db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90') with post-Wave-C ('2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a')."
+        },
+        {
+          "location": "qa/test_phase6c3_waveB_part1_part3.mjs:78",
+          "classification": "INTENTIONAL_EXPLANATORY_FORMULA",
+          "action": "LEFT_UNTOUCHED",
+          "detail": "Explanatory message 'Expected 647 segments (562 - 31 + 116)' asserting 647."
+        }
+      ]
+    },
+    "testCorrection": {
+      "file": "qa/test_phase6c2a_listening_p0.mjs",
+      "line": 146,
+      "before": "  assert.equal(dataHash.sha256, 'db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90');",
+      "after": "  assert.equal(dataHash.sha256, '2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a');",
+      "hashFunctionVerified": "dirTreeSha256(data): 89 data/** files, sorted repo-relative paths, SHA-256, double-space (${h}  ${f}\\n), trailing newline."
+    },
+    "validationCommands": [
+      {
+        "command": "node qa/test_phase6c2a_listening_p0.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "PHASE_6C_2A_LISTENING_P0_PASS (statusCounts: approved=0, verified=0, reserve=91, missing=240, quarantined=6, other=0; all 5 checks PASS)"
+      },
+      {
+        "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "status=PASS, quarantinedCount=6, inventory={approved:0,verified:0,reserve:91,missing:240,quarantined:6,other:0}, manifestSha1=f1050d289618e52b47d7732f0ce883eb93ef20d8, rbCheckOk=true"
+      },
+      {
+        "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "status=PASS, passages=337, questions=710, segments=647, part1Updated=4, part3Split=31, qIds={hasQId:46,missingQId:664}, manifestEntriesOk=88, ttsOk=31/31, pauseCheckOk=true, eligibleCount=0"
+      },
+      {
+        "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, passages=337, questions=710, segments=647, qIds={hasQId:46,missingQId:664}, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+      },
+      {
+        "command": "npm run lint",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:31, coreJsonChecked:5, warnings:0, errors:0}"
+      },
+      {
+        "command": "npm run build",
+        "passed": true,
+        "exitCode": 0,
+        "summary": "node --check server.mjs && find assets/js sw.js -name \"*.js\" -print0 | xargs -0 -n1 node --check (exit 0)"
+      }
+    ],
+    "postReconciliationIntegrityVerification": {
+      "passages": 337,
+      "questions": 710,
+      "segments": 647,
+      "statuses": {
+        "approved": 0,
+        "verified": 0,
+        "reservePendingIndependentReview": 91,
+        "missing": 240,
+        "archivedDuplicate": 6,
+        "other": 0
+      },
+      "qIds": {
+        "hasQId": 46,
+        "missingQId": 664
+      },
+      "listeningLibrarySha1": "f1050d289618e52b47d7732f0ce883eb93ef20d8",
+      "listeningLibrarySha256": "4f060ad0713340cfea040191d723271c4e2de81aff67b035366daa1d49cd5aee",
+      "dataTreeDoubleSpace": {
+        "files": 89,
+        "sha256": "2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a"
+      },
+      "assetsListeningDoubleSpace": {
+        "files": 13,
+        "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+      },
+      "manifestVersion": "2.96.6",
+      "manifestIntegrityEntriesChecked": 88,
+      "manifestIntegrityEntriesOk": 88,
+      "manifestIntegrityEntriesBad": 0,
+      "runtimeDataMediaManifestModified": false,
+      "passagesPromoted": 0,
+      "qIdsBackfilled": 0
+    },
+    "deferredFindingsPolicyNote": {
+      "emDashPart2RecordsCount": 10,
+      "breakdown": {
+        "reservePendingIndependentReview": 9,
+        "archivedDuplicate": 1
+      },
+      "status": "DEFERRED_OUT_OF_SCOPE",
+      "autoAddedToWaveD": false,
+      "verifiedUnchangedOnDisk": true,
+      "lrPart250VerifiedUnchanged": true
+    },
+    "allowlistedFileChanges": {
+      "modified": [
+        "qa/test_phase6c2a_listening_p0.mjs",
+        "docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.md",
+        "docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.json"
+      ],
+      "added": [],
+      "deleted": [],
+      "renamed": [],
+      "unexpected": [],
+      "unchangedNonAllowlistedFiles": 381
+    },
+    "postReconciliationBaselineExcludingTwoWaveCReports": {
+      "fileCount": 382,
+      "totalBytes": 39094811,
+      "singleSpaceSha256": "7e26cbe6efe032c84bc220f15f86eef0f9653028a4446940651c4a29c92265a6",
+      "doubleSpaceSha256": "79405d959337c5e46a3a32c718061b7d25608d6492f6e349646030e20efcaa01"
+    },
+    "stopBoundary": "Wave C reconciliation (Phase 6C.3.3.1) complete. Waves D–H remain NOT_STARTED."
+  }
 }
