@@ -2561,7 +2561,16 @@
         "v2Value": "Proper conversational responses [\"The client called this morning.\",\"Let me check the consultant’s calendar first.\",\"It was held in Conference Room B.\"], explicit q.id, full multi-option explanation.",
         "evidenceSufficientToQuarantineV1": true,
         "recommendation": "Quarantine/retire v1 (non-eligible editorialStatus, keep ID); keep v2 in reserve-pending-independent-review pending independent review.",
-        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-client-appointment:1) in JSON so history/traceability remains reversible."
+        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-client-appointment:1) in JSON so history/traceability remains reversible.",
+        "ownerDecision": {
+          "decisionId": "DEC-01",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "decisionSource": "explicit owner confirmation in this conversation",
+          "quarantine": "batch025-part2-client-appointment",
+          "keepInReserve": "batch025-part2-client-appointment-v2",
+          "physicalDeletionAuthorized": false
+        }
       },
       {
         "pairId": "DUP-EXACT-02",
@@ -2576,7 +2585,16 @@
         "v2Value": "Proper conversational responses [\"Yes, it was delivered earlier this morning.\",\"We ordered extra ink cartridges too.\",\"The branch manager is reviewing the purchase request.\"], explicit q.id, detailed distractor analysis.",
         "evidenceSufficientToQuarantineV1": true,
         "recommendation": "Quarantine/retire v1; keep v2 in reserve-pending-independent-review pending independent review.",
-        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-equipment-status:1) in JSON with pointer to v2."
+        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-equipment-status:1) in JSON with pointer to v2.",
+        "ownerDecision": {
+          "decisionId": "DEC-01",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "decisionSource": "explicit owner confirmation in this conversation",
+          "quarantine": "batch025-part2-equipment-status",
+          "keepInReserve": "batch025-part2-equipment-status-v2",
+          "physicalDeletionAuthorized": false
+        }
       }
     ],
     "nearDuplicatePairs": [
@@ -3419,7 +3437,8 @@
       ],
       "reclassifiedToHold": [
         "lr-part2-50"
-      ]
+      ],
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-04",
@@ -3447,9 +3466,11 @@
       "decisionDate": "2026-12-25",
       "policyAuthorizationOnly": true,
       "blanketReleaseApproval": false,
-      "confirmedDecision": "Keep all valid CONTENT_VARIANT pairs (8 valid pairs; DUP-VAR-02 references malformed v1 handled under DEC-01 while retaining -v2). Similarity alone never deletes or quarantines an item.",
+      "confirmedDecision": "Keep all 8 valid CONTENT_VARIANT pairs and preserve the complete audit record of all 9 findings. The malformed v1 item in DUP-VAR-02 is handled by DEC-01 while retaining its corresponding -v2 record. Do not quarantine content variants solely because of textual similarity.",
       "validPairsRetained": 8,
-      "similarityAloneNeverDeletesOrQuarantines": true
+      "similarityAloneNeverDeletesOrQuarantines": true,
+      "physicalDeletionAuthorized": false,
+      "auditFindingsPreserved": 9
     },
     {
       "decisionId": "DEC-05",
@@ -3484,7 +3505,8 @@
       "practiceAllows4To5Questions": true,
       "mockTestQuestionsPerPassageLimit": 3,
       "preserveMockEligibleFalseCount": 13,
-      "keepPracticedItemsInReviewBank": true
+      "keepPracticedItemsInReviewBank": true,
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-06",
@@ -3515,7 +3537,8 @@
         "part1-airport-suitcase": "outside/beside terminal (not through)",
         "part1-reception-plant": "title only",
         "part1-photocopier": "title \"Operating a photocopier\" + consider tightening \"employee\" -> \"person\""
-      }
+      },
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-07",
@@ -3547,7 +3570,8 @@
       "acceptEasyDistractorsForInitialWarmUpPractice": true,
       "independentAnswerVerificationRequired": true,
       "improveBeforeOfficialMockTestUse": true,
-      "noSilentMockEligibilityPromotion": true
+      "noSilentMockEligibilityPromotion": true,
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-08",
@@ -3568,7 +3592,7 @@
       "decisionDate": "2026-12-25",
       "policyAuthorizationOnly": true,
       "blanketReleaseApproval": false,
-      "confirmedDecision": "Backfill deterministic q.id = listening:<passageId>:<1-based-question-index> for all 664 missing questions (512 missing-status + 152 reserve) BEFORE first promotion, with collision check, stable identity, and safe Review Bank migration (listening:<pid>:q<idx> -> listening:<pid>:<qid>).",
+      "confirmedDecision": "Backfill deterministic q.id = listening:<passageId>:<1-based-question-index> for all 664 missing questions (512 missing-status + 152 reserve) in a later approved wave BEFORE first promotion, with uniqueness/collision checks and Review Bank history preserved via the planned phase6c3-listening-srs-id-v1 migration. No backfill or migration executed in Step 4.",
       "format": "listening:<passageId>:<1-based-question-index>",
       "targetMissingQIdCount": 664,
       "breakdown": {
@@ -3577,7 +3601,9 @@
       },
       "requireCollisionCheck": true,
       "requireSafeReviewBankMigration": true,
-      "executeBeforeFirstPromotion": true
+      "executeBeforeFirstPromotion": true,
+      "physicalDeletionAuthorized": false,
+      "plannedMigrationId": "phase6c3-listening-srs-id-v1"
     },
     {
       "decisionId": "DEC-09",
@@ -3606,7 +3632,8 @@
         "targeted_qa_full_regression_and_perf_gates",
         "explicit_owner_approval_of_release_batch"
       ],
-      "autoPromotionAllowed": false
+      "autoPromotionAllowed": false,
+      "physicalDeletionAuthorized": false
     }
   ],
   "performanceGate": {
@@ -3647,7 +3674,7 @@
       "Targeted Wave QA + full npm run lint, npm run build, and npm run qa (executed in Phase 6C.3, NOT in 6C.2C)",
       "Independent human second-person semantic review of promoted batch",
       "TTS audio playback/voice check (LIS-07) on Part 1–4 sample including split Part 3 turns",
-      "Explicit owner sign-off flipping PENDING_OWNER_CONFIRMATION decisions"
+      "Explicit owner sign-off for each specific release batch (policy decisions DEC-01–DEC-09 locked 2026-12-25; batch release approval remains pending)"
     ]
   },
   "limitations": [
@@ -3689,6 +3716,7 @@
     ],
     "reclassifiedToHold": [
       "lr-part2-50"
-    ]
+    ],
+    "physicalDeletionAuthorized": false
   }
 }
