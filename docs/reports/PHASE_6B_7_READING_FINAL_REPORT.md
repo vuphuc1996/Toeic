@@ -2,9 +2,20 @@
 
 - **Ngày thực hiện:** `2026-12-24`
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch làm việc:** `main` (Baseline remote HEAD đã xác minh trước Phase 6B.7: `627b584638842d55fe958e0f1d1287d6d84d99bd` — `docs(reports): update reading batch 5 deployment and CI status`, Actions run `51570548710` SUCCESS, QA job `159387941125` SUCCESS, Deploy job `159390396624` SUCCESS, Pages SUCCESS)
+- **Branch làm việc:** `main` (Baseline trước Final Batch: `627b584638842d55fe958e0f1d1287d6d84d99bd` · Phase 6B.7 Implementation HEAD đã xác minh trên GitHub: `ff98d508de5f950f46b84c074412949f14cb8d7e`)
 - **Backup branch `candidate`:** `120259d96773bca267c0f9e918e4c398a45f14ba` — **KHÔNG THAY ĐỔI**
-- **Trạng thái Git / CI / Deploy của Phase 6B.7 trong sandbox hiện tại (không có `.git`, `gh`, hay GitHub token):**
+- **Trạng thái Phát hành của Implementation Phase 6B.7 (`feat(reading): add final reading test suite and expand reading library`, parent `627b584638842d55fe958e0f1d1287d6d84d99bd`):**
+  - `COMMIT: COMMITTED`
+  - `COMMIT_SHA: ff98d508de5f950f46b84c074412949f14cb8d7e`
+  - `PUSH: PUSHED`
+  - `CI_RUN: SUCCESS` (`51698956607`)
+  - `QA_JOB: SUCCESS` (`159815424959`)
+  - `DEPLOY_JOB: SUCCESS` (`159817183585`)
+  - `DEPLOY_STATUS: DEPLOYED`
+  - `PAGES_DEPLOYMENT: SUCCESS`
+  - `DEPLOYED_SHA: ff98d508de5f950f46b84c074412949f14cb8d7e`
+  - *Ghi chú lịch sử:* Trạng thái `NOT_COMMITTED` / `NOT_PUSHED` ban đầu trong báo cáo chỉ phản ánh môi trường sandbox offline tại thời điểm tạo báo cáo, không phải trạng thái GitHub sau khi implementation commit `ff98d508de5f950f46b84c074412949f14cb8d7e` được commit, push, kiểm tra và deploy lên GitHub Pages (`EXPECTED_SHA` khớp `CURRENT_HEAD`).
+- **Trạng thái Documentation Closeout Phase 6B.7.1 (tách biệt với implementation commit Phase 6B.7; sandbox hiện tại không có `.git`, `gh`, hay GitHub token):**
   - `COMMIT: NOT_COMMITTED`
   - `PUSH: NOT_PUSHED`
   - `CI_RUN: NOT_TRIGGERED`
@@ -72,7 +83,7 @@
 | **Phase 6B.4 (Batch 3)** | 5 Part 6 + 10 Part 7 | 15 | 75 | `1252adf2cf01c551c2788ff3b9cd1c55a7f3da37` — COMMITTED / PUSHED / CI & Pages SUCCESS |
 | **Phase 6B.5 (Batch 4)** | 8 Single + 7 Double Part 7 | 15 | 75 | `7ff4772ec1767db880b9cbb17934bb3b773d7721` — COMMITTED / PUSHED / CI & Pages SUCCESS |
 | **Phase 6B.6 (Batch 5)** | 13 Single + 2 Double Part 7 (closeout `6B.6.1`: `627b5846...`) | 15 | 75 | `07984b79b4c0286929f53000909cd240c9a3ae6c` — COMMITTED / PUSHED / CI & Pages SUCCESS |
-| **Phase 6B.7 (Final Batch)** | 4 Single Part 7 | 4 | 20 | `NOT_COMMITTED` / `NOT_PUSHED` (chờ commit & push ngoài sandbox) |
+| **Phase 6B.7 (Final Batch)** | 4 Single Part 7 (closeout `6B.7.1`: `NOT_COMMITTED` trong sandbox) | 4 | 20 | `ff98d508de5f950f46b84c074412949f14cb8d7e` — COMMITTED / PUSHED / CI & Pages SUCCESS |
 | **Tổng Phase 6B Reading** | **Toàn bộ `approved` + `verified` (`77` + `12`)** | **89** | **445** | **Đóng Phase 6B Reading (`0` pending)** |
 
 - **Tồn đọng ngoài scope (giữ nguyên, không tự ý xử lý):** `73` passages (`365` câu hỏi) không thuộc nhóm `approved`/`verified`, gồm `13` `archived-reading-part5`, `22` `reserve-pending-independent-review`, `10` `internal-editorial-reviewed`, và `28` chưa gán `editorialStatus`. Không bắt đầu **Phase 6C Listening**.

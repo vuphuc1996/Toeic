@@ -5,6 +5,7 @@
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
   "verifiedRemoteMainHeadBeforeFinalBatch": "627b584638842d55fe958e0f1d1287d6d84d99bd",
+  "verifiedRemoteMainHeadAfterFinalBatch": "ff98d508de5f950f46b84c074412949f14cb8d7e",
   "verifiedRemoteCiBeforeFinalBatch": {
     "phase6b6CloseoutCommit": "627b584638842d55fe958e0f1d1287d6d84d99bd",
     "commitMessage": "docs(reports): update reading batch 5 deployment and CI status",
@@ -18,7 +19,27 @@
   "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
   "gitStatus": {
+    "scope": "Phase 6B.7 Final Batch implementation commit (distinct from Phase 6B.7.1 documentation closeout)",
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "ff98d508de5f950f46b84c074412949f14cb8d7e",
+    "PARENT_SHA": "627b584638842d55fe958e0f1d1287d6d84d99bd",
+    "COMMIT_MESSAGE": "feat(reading): add final reading test suite and expand reading library",
+    "PUSH": "PUSHED",
+    "CI_RUN": "SUCCESS",
+    "CI_RUN_ID": 51698956607,
+    "QA_JOB_ID": 159815424959,
+    "QA_JOB_STATUS": "SUCCESS",
+    "DEPLOY_JOB_ID": 159817183585,
+    "DEPLOY_JOB_STATUS": "SUCCESS",
+    "DEPLOY_STATUS": "DEPLOYED",
+    "DEPLOYED_SHA": "ff98d508de5f950f46b84c074412949f14cb8d7e",
+    "PAGES_DEPLOYMENT": "SUCCESS",
+    "note": "Initial NOT_COMMITTED/NOT_PUSHED status only reflected the offline sandbox environment at initial report creation and did not reflect subsequent GitHub state after ff98d508de5f950f46b84c074412949f14cb8d7e was pushed, verified, and deployed."
+  },
+  "closeoutGitStatus": {
+    "phase": "6B.7.1",
     "environment": "offline sandbox without .git, gh CLI, or GitHub token",
+    "proposedCommitMessage": "docs: close out phase 6b reading final deployment status",
     "COMMIT": "NOT_COMMITTED",
     "PUSH": "NOT_PUSHED",
     "CI_RUN": "NOT_TRIGGERED",
@@ -140,7 +161,7 @@
       { "phase": "6B.4", "passages": 15, "questions": 75, "commitSha": "1252adf2cf01c551c2788ff3b9cd1c55a7f3da37", "status": "COMMITTED / PUSHED / DEPLOYED" },
       { "phase": "6B.5", "passages": 15, "questions": 75, "commitSha": "7ff4772ec1767db880b9cbb17934bb3b773d7721", "status": "COMMITTED / PUSHED / DEPLOYED" },
       { "phase": "6B.6", "passages": 15, "questions": 75, "commitSha": "07984b79b4c0286929f53000909cd240c9a3ae6c", "status": "COMMITTED / PUSHED / DEPLOYED (closeout 627b584638842d55fe958e0f1d1287d6d84d99bd)" },
-      { "phase": "6B.7", "passages": 4, "questions": 20, "commitSha": null, "status": "NOT_COMMITTED / NOT_PUSHED (sandbox offline)" }
+      { "phase": "6B.7", "passages": 4, "questions": 20, "commitSha": "ff98d508de5f950f46b84c074412949f14cb8d7e", "status": "COMMITTED / PUSHED / DEPLOYED (closeout 6B.7.1 NOT_COMMITTED in offline sandbox)" }
     ],
     "totalEnrichedPassages": 89,
     "totalEnrichedQuestions": 445,
