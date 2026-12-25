@@ -81,7 +81,7 @@ async function main() {
   const totalQ = items.reduce((s, it) => s + (it.questions || []).length, 0);
   const totalSeg = items.reduce((s, it) => s + (it.segments || []).length, 0);
   assert.equal(totalQ, 710);
-  assert.equal(totalSeg, 562);
+  assert.equal(totalSeg, 647);
 
   // Exact six quarantined IDs; no other record quarantined
   const quarantinedItems = items.filter(it => it.editorialStatus === 'archived-duplicate');

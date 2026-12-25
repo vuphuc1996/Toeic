@@ -1,7 +1,7 @@
 # PHASE 6C.3.2 — WAVE B: PART 1 VISUAL WORDING & PART 3 DIALOGUE SEGMENTATION REPORT
 
 - **Repository:** `vuphuc1996/Toeic` · **Branch:** `main` · **Date:** `2026-12-25`
-- **Execution Status:** **`PARTIAL`** *(Wave B content remediation, focused test, lint, build, manifest integrity, and snapshot allowlist checks all **PASS**; two unmodified pre-Wave-B tests fail strictly on hardcoded `segmentsTotal === 562` now equal to `647`)*
+- **Execution Status:** **`PASS`** *(Phase 6C.3.2 Wave B content remediation was historically `PARTIAL` due to two unmodified pre-Wave-B tests; Phase 6C.3.2.1 reconciled those stale assertions and all **5/5** post-reconciliation commands now **PASS**)*
 - **Local Git Status:** `LOCAL_GIT_UNAVAILABLE` *(no Git diff, remote HEAD, commit, push, CI, deployment, or candidate branch claims)*
 - **Owner Authorization:** Wave B1 + Wave B2 only (`DEC-01`–`DEC-09`, `0` passages promoted, `blanketReleaseApproval: false`)
 
@@ -95,7 +95,7 @@ Images, image paths, choices, `answerIndex`, `choiceIds`, and `editorialStatus` 
 - **`302`** untouched Listening records are byte-for-byte identical.
 - Review Bank, sessions, Reading, Grammar, Vocabulary, Part 5, runtime JS, SW, loader, and image assets are untouched.
 
-## 7. Verification Results
+## 7. Historical Phase 6C.3.2 Verification Results (Prior to Test Reconciliation)
 
 - `node qa/test_phase6c3_waveB_part1_part3.mjs`: **PASS** (exit `0`)
 - `npm run lint`: **PASS** (exit `0` — `25` runtime / `30` QA / `5` core JSON, `0` warnings / `0` errors)
@@ -112,9 +112,34 @@ Images, image paths, choices, `answerIndex`, `choiceIds`, and `editorialStatus` 
   - Single-space SHA-256: `32587f3cc57dd899d3684cb53b4140c3ef51d6b9fd8f3f74ec5471c3e921edb0`
   - Double-space SHA-256: `7c8392dc36152d3e258e8301311e8d3983a0b1995d9c48750ec6a8fa09ef67d8`
 
-## 9. Limitations & Stop Boundary
+## 9. Historical Wave B Limitations & Stop Boundary
 
 - Two unmodified legacy QA tests fail strictly on hardcoded pre-Wave-B `segmentsTotal === 562` (requires a separate test-only reconciliation authorization outside Wave B allowlist).
 - No passage is `approved`, `verified`, or released to learners; no `q.id` backfill; no Review Bank migration; no new audio assets.
 - `LOCAL_GIT_UNAVAILABLE` — no Git diff, commit, push, CI, or deployment claims.
 - **Waves C–H remain `NOT STARTED`.**
+
+## 10. Phase 6C.3.2.1 — Regression Test Reconciliation (2026-12-25)
+
+- **Pre-Wave-C Baseline Verified (`379` files, `39,041,498` bytes, excluding these two self-referential reports):**
+  - Single-space SHA-256: `32587f3cc57dd899d3684cb53b4140c3ef51d6b9fd8f3f74ec5471c3e921edb0` (**MATCH**)
+  - Double-space SHA-256: `7c8392dc36152d3e258e8301311e8d3983a0b1995d9c48750ec6a8fa09ef67d8` (**MATCH**)
+- **Why legacy tests failed & exact assertions updated (no other active stale assertions found in `qa/`; `qa/test_phase6c3_waveB_part1_part3.mjs:78` kept intentional formula message `(562 - 31 + 116)`):**
+  - `qa/test_phase6c2a_listening_p0.mjs:137`: `segmentsTotal` `562` → `647`
+  - `qa/test_phase6c2a_listening_p0.mjs:146`: `dataHash.sha256` `72c7b7c2...` → `db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90`
+  - `qa/test_phase6c3_waveA_quarantine.mjs:84`: `totalSeg` `562` → `647`
+- **Zero runtime, data, media, manifest, or other QA files modified in Phase 6C.3.2.1.**
+  - Listening library unchanged: `337` passages / `710` questions / `647` segments; `0/0/91/240/6/0`; `46` existing / `664` missing `q.id`; SHA-1 `a67485561169cd69918a967f1536e1c158bdb71e`; SHA-256 `d6d9bef2cf447baaa8e60d434be9555776053ceeab3b2786875ec839469cd57b`.
+  - Manifest v`2.96.6`: `88/88` integrity entries OK. `assets/listening/**` (`13` files): unchanged at `e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`.
+  - Six quarantined IDs, six retained partners, `lr-part2-50`, and `lr-part2-22` all verified unchanged.
+- **Post-Reconciliation Verification Results (5/5 PASS):**
+  - `node qa/test_phase6c2a_listening_p0.mjs`: **PASS** (exit `0`, all 5 suites PASS)
+  - `node qa/test_phase6c3_waveA_quarantine.mjs`: **PASS** (exit `0`, `quarantinedCount: 6`, `rbCheckOk: true`)
+  - `node qa/test_phase6c3_waveB_part1_part3.mjs`: **PASS** (exit `0`, `segments: 647`, `ttsOk: 31/31`)
+  - `npm run lint`: **PASS** (exit `0` — `25` runtime / `30` QA / `5` core JSON, `0` warnings / `0` errors)
+  - `npm run build`: **PASS** (exit `0`)
+- **Post-Reconciliation Baseline (excluding these two self-referential reports — `379` files, `39,041,498` bytes):**
+  - Single-space SHA-256: `ea73c5e026ef154194dbc368f309c18b55a59307c30c94a9143189630c50296f`
+  - Double-space SHA-256: `0ae3a3cd12a4d4935452fdb13af22cfe2d2c881a014c42847184ba912be4c854`
+- **Allowlisted files modified (4 existing, 0 added, 0 deleted):** `qa/test_phase6c2a_listening_p0.mjs`, `qa/test_phase6c3_waveA_quarantine.mjs`, `docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.md`, `docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.json`.
+- **`LOCAL_GIT_UNAVAILABLE`** — no Git diff, commit, push, CI, or deployment claims. **Waves C–H remain `NOT STARTED`.**

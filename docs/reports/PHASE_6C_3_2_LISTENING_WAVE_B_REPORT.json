@@ -4,8 +4,8 @@
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
   "date": "2026-12-25",
-  "executionStatus": "PARTIAL",
-  "executionStatusReason": "Wave B implementation, focused test, lint, build, manifest integrity, and snapshot allowlist verification all PASS. Two unmodified pre-Wave-B tests (qa/test_phase6c2a_listening_p0.mjs line 137 and qa/test_phase6c3_waveA_quarantine.mjs line 84) fail strictly on hardcoded pre-Wave-B segmentsTotal === 562 (now 647); modifying old QA tests is forbidden by the Wave B allowlist.",
+  "executionStatus": "PASS",
+  "executionStatusReason": "Wave B content remediation passed in Phase 6C.3.2 (historically PARTIAL due to two unmodified legacy tests). Phase 6C.3.2.1 updated only the stale assertions in those two legacy tests; all five post-reconciliation commands now PASS with zero runtime, data, media, or manifest modifications.",
   "gitStatus": "LOCAL_GIT_UNAVAILABLE",
   "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch state is claimed.",
   "ownerAuthorization": {
@@ -788,10 +788,125 @@
     "doubleSpaceSha256": "7c8392dc36152d3e258e8301311e8d3983a0b1995d9c48750ec6a8fa09ef67d8"
   },
   "unresolvedLimitations": [
-    "Two unmodified legacy QA tests (qa/test_phase6c2a_listening_p0.mjs and qa/test_phase6c3_waveA_quarantine.mjs) fail on hardcoded pre-Wave-B segmentsTotal === 562; updating them requires a separate test-only reconciliation authorization outside Wave B allowlist.",
-    "Phase 6C.3.2 prompt quoted the Wave A closeout single-space hash (7c008b8c...) while labeling it double-space; both formats were verified and recorded.",
     "No passage is approved, verified, or released to learners (0/0 eligible).",
+    "Phase 6C.3.2 prompt quoted the Wave A closeout single-space hash (7c008b8c...) while labeling it double-space; both formats were verified and recorded.",
     "LOCAL_GIT_UNAVAILABLE — no Git diff, commit, push, CI, deployment, or candidate branch verification."
   ],
-  "stopBoundary": "Wave B only. Waves C–H remain NOT_STARTED."
+  "stopBoundary": "Phase 6C.3.2.1 complete. Waves C–H remain NOT_STARTED.",
+  "reconciliationPhase": "PHASE_6C_3_2_1_TEST_RECONCILIATION",
+  "historicalWaveBExecutionStatus": "PARTIAL",
+  "historicalWaveBTestsAndChecks": {
+    "waveBFocusedTest": {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": "{\"status\":\"PASS\",\"passages\":337,\"questions\":710,\"segments\":647,\"part1Updated\":4,\"part3Split\":31,\"part3Turns\":{\"turn4\":23,\"turn3\":8,\"total\":116},\"qIds\":{\"hasQId\":46,\"missingQId\":664},\"manifestSha1\":\"a67485561169cd69918a967f1536e1c158bdb71e\",\"manifestEntriesOk\":88,\"ttsCompatibility\":{\"allowlist\":[\"approved\",\"verified\"],\"eligibleCount\":0,\"quarantinedLeaked\":false,\"ttsChecked\":31,\"ttsOk\":31,\"pauseCheckOk\":true}}"
+    },
+    "legacyPhase6c2aListeningP0Test": {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "passed": false,
+      "exitCode": 1,
+      "reason": "Unmodified legacy test failed at line 137 asserting segmentsTotal === 562 (now 647). Line 145 also expects pre-Wave-B data/ SHA-256 (72c7b7c2... instead of db5d57ec...)."
+    },
+    "legacyWaveAQuarantineTest": {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "passed": false,
+      "exitCode": 1,
+      "reason": "Unmodified legacy Wave A test failed at line 84 asserting segmentsTotal === 562 (now 647)."
+    },
+    "lint": {
+      "command": "npm run lint",
+      "passed": true,
+      "exitCode": 0,
+      "output": "LINT_PASS {\"runtimeFilesChecked\":25,\"qaFilesChecked\":30,\"coreJsonChecked\":5,\"warnings\":0,\"errors\":0}"
+    },
+    "build": {
+      "command": "npm run build",
+      "passed": true,
+      "exitCode": 0,
+      "output": "> build\n> node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  },
+  "reconciliationPhase6c321": {
+    "date": "2026-12-25",
+    "mode": "CONTROLLED_TEST_MAINTENANCE",
+    "preWaveCBaselineVerified": {
+      "fileCount": 379,
+      "totalBytes": 39041498,
+      "singleSpaceSha256": "32587f3cc57dd899d3684cb53b4140c3ef51d6b9fd8f3f74ec5471c3e921edb0",
+      "doubleSpaceSha256": "7c8392dc36152d3e258e8301311e8d3983a0b1995d9c48750ec6a8fa09ef67d8",
+      "singleSpaceMatched": true,
+      "doubleSpaceMatched": true
+    },
+    "whyLegacyTestsFailed": [
+      "qa/test_phase6c2a_listening_p0.mjs line 137 asserted pre-Wave-B segmentsTotal === 562 (actual 647) and line 146 asserted pre-Wave-B data/** double-space SHA-256 72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c (actual db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90).",
+      "qa/test_phase6c3_waveA_quarantine.mjs line 84 asserted pre-Wave-B totalSeg === 562 (actual 647)."
+    ],
+    "exactAssertionsUpdated": {
+      "qa/test_phase6c2a_listening_p0.mjs": [
+        "Line 137: assert.equal(segmentsTotal, 562) -> assert.equal(segmentsTotal, 647)",
+        "Line 146: assert.equal(dataHash.sha256, \"72c7b7c2...\") -> assert.equal(dataHash.sha256, \"db5d57ec...\")"
+      ],
+      "qa/test_phase6c3_waveA_quarantine.mjs": [
+        "Line 84: assert.equal(totalSeg, 562) -> assert.equal(totalSeg, 647)"
+      ]
+    },
+    "qaDirectoryStaleScan": {
+      "patternsSearched": [
+        "562",
+        "27666201b6fa61e8c71b813106c6a9ef01782314",
+        "8eb21a0502409dbf3141992808c3ddc40f12a7f91849a6ba18c5ed295330d579",
+        "72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c"
+      ],
+      "otherActiveStaleAssertionsFound": 0,
+      "intentionalHistoricalReferenceKept": [
+        "qa/test_phase6c3_waveB_part1_part3.mjs:78 — message text \"(562 - 31 + 116)\" asserting 647"
+      ]
+    },
+    "noRuntimeDataMediaManifestModified": true,
+    "postReconciliationCommands": {
+      "phase6c2aListeningP0": {
+        "command": "node qa/test_phase6c2a_listening_p0.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "output": "PHASE_6C_2A_LISTENING_P0_PASS (all 5 suites PASS; segmentsTotal=647, dataHash=db5d57ec...)"
+      },
+      "waveAQuarantine": {
+        "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "output": "{\"status\":\"PASS\",\"quarantinedCount\":6,\"inventory\":{\"approved\":0,\"verified\":0,\"reserve\":91,\"missing\":240,\"quarantined\":6,\"other\":0},\"manifestSha1\":\"a67485561169cd69918a967f1536e1c158bdb71e\",\"rbCheckOk\":true}"
+      },
+      "waveBPart1Part3": {
+        "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+        "passed": true,
+        "exitCode": 0,
+        "output": "{\"status\":\"PASS\",\"passages\":337,\"questions\":710,\"segments\":647,\"part1Updated\":4,\"part3Split\":31,\"part3Turns\":{\"turn4\":23,\"turn3\":8,\"total\":116},\"qIds\":{\"hasQId\":46,\"missingQId\":664},\"manifestSha1\":\"a67485561169cd69918a967f1536e1c158bdb71e\",\"manifestEntriesOk\":88}"
+      },
+      "lint": {
+        "command": "npm run lint",
+        "passed": true,
+        "exitCode": 0,
+        "output": "LINT_PASS {\"runtimeFilesChecked\":25,\"qaFilesChecked\":30,\"coreJsonChecked\":5,\"warnings\":0,\"errors\":0}"
+      },
+      "build": {
+        "command": "npm run build",
+        "passed": true,
+        "exitCode": 0,
+        "output": "> build\\n> node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+      }
+    },
+    "allowlistedModifiedFiles": [
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveA_quarantine.mjs",
+      "docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.md",
+      "docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.json"
+    ],
+    "postReconciliationBaselineExclWaveBReports": {
+      "fileCount": 379,
+      "totalBytes": 39041498,
+      "singleSpaceSha256": "ea73c5e026ef154194dbc368f309c18b55a59307c30c94a9143189630c50296f",
+      "doubleSpaceSha256": "0ae3a3cd12a4d4935452fdb13af22cfe2d2c881a014c42847184ba912be4c854"
+    }
+  }
 }

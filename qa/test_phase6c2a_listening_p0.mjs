@@ -134,7 +134,7 @@ async function main() {
 
   assert.equal(items.length, 337);
   assert.equal(questionsTotal, 710);
-  assert.equal(segmentsTotal, 562);
+  assert.equal(segmentsTotal, 647);
   assert.equal(hasQuestion, 430);
   assert.equal(promptOnly, 280);
   assert.equal(missingStem, 0);
@@ -143,7 +143,7 @@ async function main() {
   const dataHash = dirTreeSha256('data');
   const audioHash = dirTreeSha256('assets/listening');
   assert.equal(dataHash.count, 89);
-  assert.equal(dataHash.sha256, '72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c');
+  assert.equal(dataHash.sha256, 'db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90');
   assert.equal(audioHash.count, 13);
   assert.equal(audioHash.sha256, 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1');
   results['1_real_baseline_and_checksums'] = { status: 'PASS', partBreakdown, statusCounts };
