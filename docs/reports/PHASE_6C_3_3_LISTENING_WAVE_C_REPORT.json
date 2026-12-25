@@ -1,0 +1,673 @@
+{
+  "phase": "PHASE_6C_3_3_WAVE_C",
+  "title": "Part 2 Printed Stem & Translation Answer Spoiler Remediation Report",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "executionStatus": "PARTIAL",
+  "executionStatusReason": "Wave C content remediation (30/30 DF-03 targets), focused test, Wave A & Wave B tests, lint, build, manifest integrity, and snapshot allowlist verification all PASS. One unmodified legacy test (qa/test_phase6c2a_listening_p0.mjs line 146) fails strictly on hardcoded pre-Wave-C data/** double-space SHA-256 (db5d57ec... vs live 2a184e98...). Additionally, 10 separate out-of-scope Part 2 records (9 reserve + 1 already-quarantined) carry em-dash answer suffixes in transcriptTranslation and were NOT modified pending explicit owner scheduling.",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch state is claimed.",
+  "preWaveCBaselineVerification": {
+    "excludingTwoWaveBReports": {
+      "fileCount": 379,
+      "totalBytes": 39041498,
+      "singleSpaceSha256": "ea73c5e026ef154194dbc368f309c18b55a59307c30c94a9143189630c50296f",
+      "doubleSpaceSha256": "0ae3a3cd12a4d4935452fdb13af22cfe2d2c881a014c42847184ba912be4c854",
+      "singleMatched": true,
+      "doubleMatched": true
+    },
+    "completeWorkspaceBeforeFirstWrite": {
+      "fileCount": 381,
+      "totalBytes": 39086938,
+      "singleSpaceSha256": "e1bdbf307609e8369164d8395529314ac7664f3fc21904aa6975cf7838dd3c3d",
+      "doubleSpaceSha256": "e72bf8daa6be1e490e54de90e4bc3b45d2e55e4e09314dd53ec45e22a210376c"
+    },
+    "snapshotPersistenceNote": "Saved temporarily outside repo (/tmp/phase6c33_pre_snapshot.json) to span separate Node invocations, then deleted after final comparison."
+  },
+  "targetSelectionAndReconciliation": {
+    "preflightSource": "DF-03 in PHASE_6C_2C_OWNER_DECISION_AND_SCOPE_LOCK.{md,json} — 30 missing Part 2 passages (4 mega-part2-* + 26 lr-part2-*)",
+    "targetsReconciled": 30,
+    "matchesPreflightExactly": true,
+    "spoilerIdentificationMethod": "All 30 targets had (1) questions[0].question strictly equal to spoken segments[0].text (printed stem leak) and (2) transcriptTranslation containing exactly one \" - \" separator appending the Vietnamese translation of choices[answerIndex] beyond the spoken audio source.",
+    "remediationRule": {
+      "questionField": "Replaced with existing generic Part 2 instruction \"Choose the most appropriate response.\" (original question field schema retained; no prompt field introduced).",
+      "translationField": "Stripped only the \" - <answer spoiler>\" suffix; retained the exact Vietnamese translation of the spoken question (all 30 end cleanly in ?/./!)."
+    },
+    "changes": [
+      {
+        "id": "mega-part2-01",
+        "arrayIndex": 148,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Where is the quarterly budget review being held?",
+        "beforeStem": "Where is the quarterly budget review being held?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Cuộc họp rà soát ngân sách quý được tổ chức ở đâu? - Ở Phòng họp B trên tầng bốn.",
+        "afterTranslation": "Cuộc họp rà soát ngân sách quý được tổ chức ở đâu?",
+        "removedSpoilerSuffix": "Ở Phòng họp B trên tầng bốn.",
+        "answerChoicePreserved": "In Conference Room B on the fourth floor.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "mega-part2-02",
+        "arrayIndex": 149,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "When do you need the final sales figures?",
+        "beforeStem": "When do you need the final sales figures?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Khi nào bạn cần số liệu bán hàng cuối cùng? - Trước 4 giờ chiều mai.",
+        "afterTranslation": "Khi nào bạn cần số liệu bán hàng cuối cùng?",
+        "removedSpoilerSuffix": "Trước 4 giờ chiều mai.",
+        "answerChoicePreserved": "By 4:00 P.M. tomorrow.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "mega-part2-03",
+        "arrayIndex": 150,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Has the IT team fixed the office Wi-Fi yet?",
+        "beforeStem": "Has the IT team fixed the office Wi-Fi yet?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Đội CNTT đã sửa xong Wi-Fi văn phòng chưa? - Họ vẫn đang xử lý bộ định tuyến chính.",
+        "afterTranslation": "Đội CNTT đã sửa xong Wi-Fi văn phòng chưa?",
+        "removedSpoilerSuffix": "Họ vẫn đang xử lý bộ định tuyến chính.",
+        "answerChoicePreserved": "They're still working on the main router.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "mega-part2-04",
+        "arrayIndex": 151,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Who is leading tomorrow's software orientation?",
+        "beforeStem": "Who is leading tomorrow's software orientation?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Ai sẽ dẫn dắt buổi định hướng phần mềm ngày mai? - Bà Chen bên phòng CNTT.",
+        "afterTranslation": "Ai sẽ dẫn dắt buổi định hướng phần mềm ngày mai?",
+        "removedSpoilerSuffix": "Bà Chen bên phòng CNTT.",
+        "answerChoicePreserved": "Ms. Chen from the IT department.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-05",
+        "arrayIndex": 160,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Where do we keep the extra copy paper?",
+        "beforeStem": "Where do we keep the extra copy paper?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Chúng ta để giấy in dự phòng ở đâu? - Trong tủ văn phòng phẩm cuối hành lang.",
+        "afterTranslation": "Chúng ta để giấy in dự phòng ở đâu?",
+        "removedSpoilerSuffix": "Trong tủ văn phòng phẩm cuối hành lang.",
+        "answerChoicePreserved": "In the supply closet down the hall.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-06",
+        "arrayIndex": 161,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "How are you getting to the airport tomorrow morning?",
+        "beforeStem": "How are you getting to the airport tomorrow morning?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Sáng mai bạn ra sân bay bằng cách nào? - Tôi đi tàu tốc hành.",
+        "afterTranslation": "Sáng mai bạn ra sân bay bằng cách nào?",
+        "removedSpoilerSuffix": "Tôi đi tàu tốc hành.",
+        "answerChoicePreserved": "I'm taking the express train.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-07",
+        "arrayIndex": 162,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Should we schedule the client call for Monday or Tuesday?",
+        "beforeStem": "Should we schedule the client call for Monday or Tuesday?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Chúng ta nên xếp lịch gọi khách vào thứ Hai hay thứ Ba? - Chiều thứ Ba là ổn nhất.",
+        "afterTranslation": "Chúng ta nên xếp lịch gọi khách vào thứ Hai hay thứ Ba?",
+        "removedSpoilerSuffix": "Chiều thứ Ba là ổn nhất.",
+        "answerChoicePreserved": "Tuesday afternoon works best.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-08",
+        "arrayIndex": 163,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "You already submitted the travel receipts, didn't you?",
+        "beforeStem": "You already submitted the travel receipts, didn't you?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn đã nộp hóa đơn công tác rồi phải không? - Vâng, tôi nộp hôm qua rồi.",
+        "afterTranslation": "Bạn đã nộp hóa đơn công tác rồi phải không?",
+        "removedSpoilerSuffix": "Vâng, tôi nộp hôm qua rồi.",
+        "answerChoicePreserved": "Yes, I turned them in yesterday.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-09",
+        "arrayIndex": 164,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Why was the warehouse inspection postponed?",
+        "beforeStem": "Why was the warehouse inspection postponed?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Tại sao buổi kiểm tra kho bị hoãn? - Vì thanh tra an toàn đang nghỉ ốm.",
+        "afterTranslation": "Tại sao buổi kiểm tra kho bị hoãn?",
+        "removedSpoilerSuffix": "Vì thanh tra an toàn đang nghỉ ốm.",
+        "answerChoicePreserved": "Because the safety inspector is out sick.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-10",
+        "arrayIndex": 170,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Where can I pick up my conference badge?",
+        "beforeStem": "Where can I pick up my conference badge?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Tôi có thể nhận thẻ hội nghị ở đâu? - Tại quầy đăng ký ngay cổng chính.",
+        "afterTranslation": "Tôi có thể nhận thẻ hội nghị ở đâu?",
+        "removedSpoilerSuffix": "Tại quầy đăng ký ngay cổng chính.",
+        "answerChoicePreserved": "At the registration booth by the main entrance.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-11",
+        "arrayIndex": 171,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Who needs to sign off on this vendor contract?",
+        "beforeStem": "Who needs to sign off on this vendor contract?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Ai cần ký duyệt hợp đồng nhà cung cấp này? - Giám đốc Tài chính hoặc Giám đốc Pháp chế.",
+        "afterTranslation": "Ai cần ký duyệt hợp đồng nhà cung cấp này?",
+        "removedSpoilerSuffix": "Giám đốc Tài chính hoặc Giám đốc Pháp chế.",
+        "answerChoicePreserved": "Either the CFO or the legal director.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-12",
+        "arrayIndex": 172,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Could you help me connect my laptop to the projector?",
+        "beforeStem": "Could you help me connect my laptop to the projector?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn giúp tôi nối laptop với máy chiếu được không? - Chắc chắn rồi, để tôi lấy đầu chuyển HDMI.",
+        "afterTranslation": "Bạn giúp tôi nối laptop với máy chiếu được không?",
+        "removedSpoilerSuffix": "Chắc chắn rồi, để tôi lấy đầu chuyển HDMI.",
+        "answerChoicePreserved": "Sure, let me grab an HDMI adapter.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-13",
+        "arrayIndex": 177,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "When is the office supply shipment expected to arrive?",
+        "beforeStem": "When is the office supply shipment expected to arrive?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Khi nào lô văn phòng phẩm dự kiến tới? - Khoảng trước trưa nay.",
+        "afterTranslation": "Khi nào lô văn phòng phẩm dự kiến tới?",
+        "removedSpoilerSuffix": "Khoảng trước trưa nay.",
+        "answerChoicePreserved": "Sometime before noon today.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-14",
+        "arrayIndex": 178,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Who organized today's cybersecurity training?",
+        "beforeStem": "Who organized today's cybersecurity training?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Ai đã tổ chức buổi đào tạo an ninh mạng hôm nay? - David bên đội CNTT.",
+        "afterTranslation": "Ai đã tổ chức buổi đào tạo an ninh mạng hôm nay?",
+        "removedSpoilerSuffix": "David bên đội CNTT.",
+        "answerChoicePreserved": "David from the IT team.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-15",
+        "arrayIndex": 179,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Would you like me to call a taxi to the airport?",
+        "beforeStem": "Would you like me to call a taxi to the airport?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn có muốn tôi gọi taxi ra sân bay giúp không? - Cảm ơn, vậy thì tốt quá.",
+        "afterTranslation": "Bạn có muốn tôi gọi taxi ra sân bay giúp không?",
+        "removedSpoilerSuffix": "Cảm ơn, vậy thì tốt quá.",
+        "answerChoicePreserved": "Thanks, that would be very helpful.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-16",
+        "arrayIndex": 180,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "How much does it cost to upgrade to the annual plan?",
+        "beforeStem": "How much does it cost to upgrade to the annual plan?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Nâng cấp lên gói năm tốn bao nhiêu? - Khoảng $120 một năm.",
+        "afterTranslation": "Nâng cấp lên gói năm tốn bao nhiêu?",
+        "removedSpoilerSuffix": "Khoảng $120 một năm.",
+        "answerChoicePreserved": "About $120 per year.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-17",
+        "arrayIndex": 181,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Do you know if Mr. Park is joining the 3:00 P.M. call?",
+        "beforeStem": "Do you know if Mr. Park is joining the 3:00 P.M. call?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn có biết ông Park có tham gia cuộc gọi lúc 3 giờ không? - Chuyến bay của ông ấy 4 giờ mới hạ cánh.",
+        "afterTranslation": "Bạn có biết ông Park có tham gia cuộc gọi lúc 3 giờ không?",
+        "removedSpoilerSuffix": "Chuyến bay của ông ấy 4 giờ mới hạ cánh.",
+        "answerChoicePreserved": "His flight doesn't land until 4:00.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-18",
+        "arrayIndex": 182,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Why don't we review the slides over lunch?",
+        "beforeStem": "Why don't we review the slides over lunch?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Sao chúng ta không xem lại slide trong lúc ăn trưa nhỉ? - Được đấy, tôi sẽ mang laptop.",
+        "afterTranslation": "Sao chúng ta không xem lại slide trong lúc ăn trưa nhỉ?",
+        "removedSpoilerSuffix": "Được đấy, tôi sẽ mang laptop.",
+        "answerChoicePreserved": "Sure, I'll bring my laptop.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-19",
+        "arrayIndex": 183,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Which budget spreadsheet should I attach to the client email?",
+        "beforeStem": "Which budget spreadsheet should I attach to the client email?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Tôi nên đính kèm bảng tính ngân sách nào vào email khách hàng? - Bản chỉnh sửa ghi nhãn V3.",
+        "afterTranslation": "Tôi nên đính kèm bảng tính ngân sách nào vào email khách hàng?",
+        "removedSpoilerSuffix": "Bản chỉnh sửa ghi nhãn V3.",
+        "answerChoicePreserved": "The revised version labeled V3.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-20",
+        "arrayIndex": 184,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "How long will the software maintenance take?",
+        "beforeStem": "How long will the software maintenance take?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Việc bảo trì phần mềm mất bao lâu? - Khoảng bốn mươi lăm phút.",
+        "afterTranslation": "Việc bảo trì phần mềm mất bao lâu?",
+        "removedSpoilerSuffix": "Khoảng bốn mươi lăm phút.",
+        "answerChoicePreserved": "Roughly forty-five minutes.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-21",
+        "arrayIndex": 185,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Did you order more black toner cartridges?",
+        "beforeStem": "Did you order more black toner cartridges?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn đã đặt thêm hộp mực đen chưa? - Rồi, ngày mai hàng sẽ tới.",
+        "afterTranslation": "Bạn đã đặt thêm hộp mực đen chưa?",
+        "removedSpoilerSuffix": "Rồi, ngày mai hàng sẽ tới.",
+        "answerChoicePreserved": "Yes, they should arrive tomorrow.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-22",
+        "arrayIndex": 186,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Can reception validate my parking ticket?",
+        "beforeStem": "Can reception validate my parking ticket?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Lễ tân có đóng dấu miễn phí vé xe cho tôi được không? - Được chứ, chỉ cần xuất trình thẻ khách.",
+        "afterTranslation": "Lễ tân có đóng dấu miễn phí vé xe cho tôi được không?",
+        "removedSpoilerSuffix": "Được chứ, chỉ cần xuất trình thẻ khách.",
+        "answerChoicePreserved": "Yes, just show your visitor badge.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-23",
+        "arrayIndex": 199,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Is Conference Room A free at 2:00 P.M.?",
+        "beforeStem": "Is Conference Room A free at 2:00 P.M.?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Phòng họp A có trống lúc 2 giờ chiều không? - Không, đội tiếp thị đặt rồi.",
+        "afterTranslation": "Phòng họp A có trống lúc 2 giờ chiều không?",
+        "removedSpoilerSuffix": "Không, đội tiếp thị đặt rồi.",
+        "answerChoicePreserved": "No, the marketing team booked it.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-24",
+        "arrayIndex": 200,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Where should visiting clients park their cars?",
+        "beforeStem": "Where should visiting clients park their cars?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Khách đến thăm nên đậu xe ở đâu? - Ở khu vực dành cho khách gần Cổng 2.",
+        "afterTranslation": "Khách đến thăm nên đậu xe ở đâu?",
+        "removedSpoilerSuffix": "Ở khu vực dành cho khách gần Cổng 2.",
+        "answerChoicePreserved": "In the visitor spaces near Gate 2.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-25",
+        "arrayIndex": 201,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Who is picking up our guest speaker from the airport?",
+        "beforeStem": "Who is picking up our guest speaker from the airport?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Ai sẽ đón diễn giả khách mời ở sân bay? - Mark xung phong lái xe đi đón.",
+        "afterTranslation": "Ai sẽ đón diễn giả khách mời ở sân bay?",
+        "removedSpoilerSuffix": "Mark xung phong lái xe đi đón.",
+        "answerChoicePreserved": "Mark volunteered to drive.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-26",
+        "arrayIndex": 202,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "How long is the warranty on this laser printer?",
+        "beforeStem": "How long is the warranty on this laser printer?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Máy in laser này bảo hành bao lâu? - Bảo hành linh kiện trong hai năm.",
+        "afterTranslation": "Máy in laser này bảo hành bao lâu?",
+        "removedSpoilerSuffix": "Bảo hành linh kiện trong hai năm.",
+        "answerChoicePreserved": "It covers parts for two years.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-27",
+        "arrayIndex": 203,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Did you receive the updated floor plan I emailed?",
+        "beforeStem": "Did you receive the updated floor plan I emailed?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Bạn nhận được sơ đồ mặt bằng cập nhật tôi gửi email chưa? - Rồi, tôi đang xem đây.",
+        "afterTranslation": "Bạn nhận được sơ đồ mặt bằng cập nhật tôi gửi email chưa?",
+        "removedSpoilerSuffix": "Rồi, tôi đang xem đây.",
+        "answerChoicePreserved": "Yes, I'm reviewing it now.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-28",
+        "arrayIndex": 204,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "When is our morning coffee break?",
+        "beforeStem": "When is our morning coffee break?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Khi nào chúng ta nghỉ giải lao uống cà phê buổi sáng? - Ngay sau bài phát biểu khai mạc.",
+        "afterTranslation": "Khi nào chúng ta nghỉ giải lao uống cà phê buổi sáng?",
+        "removedSpoilerSuffix": "Ngay sau bài phát biểu khai mạc.",
+        "answerChoicePreserved": "Right after the keynote speech.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-29",
+        "arrayIndex": 205,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Should we send these samples by courier or regular mail?",
+        "beforeStem": "Should we send these samples by courier or regular mail?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Chúng ta nên gửi mẫu này bằng chuyển phát nhanh hay thư thường? - Dùng chuyển phát nhanh để mai tới kịp.",
+        "afterTranslation": "Chúng ta nên gửi mẫu này bằng chuyển phát nhanh hay thư thường?",
+        "removedSpoilerSuffix": "Dùng chuyển phát nhanh để mai tới kịp.",
+        "answerChoicePreserved": "Use express courier so they arrive tomorrow.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      },
+      {
+        "id": "lr-part2-30",
+        "arrayIndex": 206,
+        "questionIndex": 0,
+        "fieldChanged": "question",
+        "spokenSegment": "Why are there contractors working in the main lobby?",
+        "beforeStem": "Why are there contractors working in the main lobby?",
+        "afterStem": "Choose the most appropriate response.",
+        "beforeTranslation": "Sao có nhà thầu làm việc ở sảnh chính thế? - Họ đang lắp đặt cổng kiểm soát an ninh mới.",
+        "afterTranslation": "Sao có nhà thầu làm việc ở sảnh chính thế?",
+        "removedSpoilerSuffix": "Họ đang lắp đặt cổng kiểm soát an ninh mới.",
+        "answerChoicePreserved": "They're installing new security turnstiles.",
+        "answerIndex": 0,
+        "directSourceVerifiable": true
+      }
+    ]
+  },
+  "separateOutOfScopeFindingsUnchanged": {
+    "emDashAnswerSuffixRecords": {
+      "count": 10,
+      "breakdown": {
+        "reservePendingIndependentReview": 9,
+        "archivedDuplicateQuarantined": 1
+      },
+      "note": "All 10 already use the generic question \"Choose the most appropriate response.\" (no printed stem leak), but transcriptTranslation appends \" — <answer translation>\". Not in the 30-passage DF-03 target list; left untouched and flagged for explicit owner scheduling before any reserve promotion.",
+      "records": [
+        {
+          "id": "part2-monitor-delivery-arrival",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Màn hình thay thế đã được giao đến chưa? — Chưa; đơn vị chuyển phát dự kiến giao sau bữa trưa."
+        },
+        {
+          "id": "part2-revised-budget-approval",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Ai cần phê duyệt ngân sách đã điều chỉnh? — Giám đốc khu vực."
+        },
+        {
+          "id": "part2-visitor-parking",
+          "editorialStatus": "archived-duplicate",
+          "transcriptTranslation": "Khách nên đỗ xe ở đâu trong thời gian sửa chữa? — Trong nhà để xe đối diện lối vào chính."
+        },
+        {
+          "id": "part2-training-session-reschedule",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Bạn có phiền chuyển buổi đào tạo sang thứ Năm không? — Được thôi; giảng viên rảnh vào ngày đó."
+        },
+        {
+          "id": "part2-customer-survey-sent",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Bạn vẫn chưa gửi khảo sát khách hàng à? — Tôi gửi rồi; sáng nay tôi đã gửi email đến danh sách nhận thư."
+        },
+        {
+          "id": "part2-vendor-credit-note",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Nhà cung cấp đã phát hành phiếu ghi có chưa? — Chưa; bộ phận kế toán dự kiến sẽ nhận được vào ngày mai."
+        },
+        {
+          "id": "part2-warehouse-shipment-hold",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Bạn có thể nhờ kho giữ lô hàng đến thứ Hai không? — Được, tôi sẽ thông báo cho bộ phận điều phối xuất hàng."
+        },
+        {
+          "id": "part2-purchase-order-return",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Tại sao đơn đặt hàng mua bị trả lại? — Vì thiếu mã trung tâm chi phí."
+        },
+        {
+          "id": "part2-orientation-leader",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Ai sẽ phụ trách buổi định hướng nhân viên mới? — Cô Alvarez thuộc bộ phận Nhân sự."
+        },
+        {
+          "id": "part2-inventory-report-frequency",
+          "editorialStatus": "reserve-pending-independent-review",
+          "transcriptTranslation": "Báo cáo tồn kho được cập nhật bao lâu một lần? — Vào mỗi chiều thứ Sáu."
+        }
+      ]
+    },
+    "lrPart250Note": "lr-part2-50 retains generic prompt \"Choose the best response:\" and EN-only transcriptTranslation (belongs to Wave D). Its title leak (\"Part 2 Q&A: Where can I validate my parking ticket?\") was not modified because title is outside the Wave C permitted field list.",
+    "enOnlyPart2RecordsNote": "40 English-only lr-part2 translation records had 0 overlap with the 30 targets and remain untouched for Wave D."
+  },
+  "inventory": {
+    "before": {
+      "totalPassages": 337,
+      "totalQuestions": 710,
+      "totalSegments": 647,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    },
+    "after": {
+      "totalPassages": 337,
+      "totalQuestions": 710,
+      "totalSegments": 647,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    }
+  },
+  "preservationChecks": {
+    "untouchedListeningRecordsByteIdentical": 307,
+    "targetNonAllowedFieldsIdentical": true,
+    "spokenAudioSegmentsPreserved": true,
+    "choicesAndAnswerIndexUnchanged": true,
+    "qIdsBackfilled": 0,
+    "waveBPart1AndPart3Preserved": true,
+    "sixQuarantinedRecordsPreserved": true,
+    "reviewBankCodeAndHistoryUntouched": true,
+    "passagesPromoted": 0,
+    "editorialStateDistinction": "All 30 remediated records remain missing (awaiting Wave D–G remediation, independent human semantic review, and explicit owner approval). Zero passages are release-eligible."
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestOnlyListeningSha1Changed": true,
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "a67485561169cd69918a967f1536e1c158bdb71e",
+    "listeningLibrarySha1After": "f1050d289618e52b47d7732f0ce883eb93ef20d8",
+    "listeningLibrarySha256Before": "d6d9bef2cf447baaa8e60d434be9555776053ceeab3b2786875ec839469cd57b",
+    "listeningLibrarySha256After": "4f060ad0713340cfea040191d723271c4e2de81aff67b035366daa1d49cd5aee",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90",
+      "after": "2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "testsAndChecks": {
+    "waveCFocusedTest": {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "summary": "targetsVerified: 30, remainingPart2StemLeaks: 0, manifestEntriesOk: 88, reviewBankOk: true, eligibleCount: 0"
+    },
+    "legacyPhase6c2aListeningP0Test": {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "passed": false,
+      "exitCode": 1,
+      "reason": "Unmodified legacy test failed at line 146 asserting pre-Wave-C data/** double-space SHA-256 (expected db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90, actual 2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a)."
+    },
+    "waveAQuarantineTest": {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "summary": "quarantinedCount: 6, manifestSha1: f1050d289618e52b47d7732f0ce883eb93ef20d8, rbCheckOk: true"
+    },
+    "waveBPart1Part3Test": {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "summary": "segments: 647, ttsOk: 31/31, manifestEntriesOk: 88"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "passed": true,
+      "exitCode": 0,
+      "output": "LINT_PASS {\"runtimeFilesChecked\":25,\"qaFilesChecked\":31,\"coreJsonChecked\":5,\"warnings\":0,\"errors\":0}"
+    },
+    "build": {
+      "command": "npm run build",
+      "passed": true,
+      "exitCode": 0
+    }
+  },
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json"
+    ],
+    "added": [
+      "qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.md",
+      "docs/reports/PHASE_6C_3_3_LISTENING_WAVE_C_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "unexpected": []
+  },
+  "preWaveDBaselineExcludingSelfReports": {
+    "fileCount": 382,
+    "totalBytes": 39094811,
+    "singleSpaceSha256": "114193ab3389c7903f05cedb788f09936356a5b97cd64be92a5304c115b06834",
+    "doubleSpaceSha256": "4819bd099d8e321221e90fdb3eda474e23e680f9b4a5ded8aee88c8ee86a577e"
+  },
+  "stopBoundary": "Wave C only. Waves D–H remain NOT_STARTED."
+}

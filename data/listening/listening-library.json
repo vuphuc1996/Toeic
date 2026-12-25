@@ -12759,7 +12759,7 @@
       ],
       "questions": [
         {
-          "question": "Where is the quarterly budget review being held?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "In Conference Room B on the fourth floor.",
             "Next Tuesday at 10:00 A.M.",
@@ -12774,7 +12774,7 @@
           "explanation": "Câu hỏi 'Where' hỏi địa điểm → đáp án chỉ nơi chốn 'In Conference Room B'."
         }
       ],
-      "transcriptTranslation": "Cuộc họp rà soát ngân sách quý được tổ chức ở đâu? - Ở Phòng họp B trên tầng bốn.",
+      "transcriptTranslation": "Cuộc họp rà soát ngân sách quý được tổ chức ở đâu?",
       "vocabulary": [
         {
           "word": "budget review",
@@ -12803,7 +12803,7 @@
       ],
       "questions": [
         {
-          "question": "When do you need the final sales figures?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "By 4:00 P.M. tomorrow.",
             "On the second shelf.",
@@ -12818,7 +12818,7 @@
           "explanation": "Câu hỏi 'When' hỏi thời gian → chọn mốc thời gian 'By 4:00 P.M. tomorrow.'"
         }
       ],
-      "transcriptTranslation": "Khi nào bạn cần số liệu bán hàng cuối cùng? - Trước 4 giờ chiều mai.",
+      "transcriptTranslation": "Khi nào bạn cần số liệu bán hàng cuối cùng?",
       "vocabulary": [
         {
           "word": "sales figures",
@@ -12847,7 +12847,7 @@
       ],
       "questions": [
         {
-          "question": "Has the IT team fixed the office Wi-Fi yet?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "They're still working on the main router.",
             "Yes, I sent the email.",
@@ -12862,7 +12862,7 @@
           "explanation": "Câu trả lời gián tiếp cho biết bộ phận IT vẫn đang sửa bộ định tuyến (nghĩa là chưa xong)."
         }
       ],
-      "transcriptTranslation": "Đội CNTT đã sửa xong Wi-Fi văn phòng chưa? - Họ vẫn đang xử lý bộ định tuyến chính.",
+      "transcriptTranslation": "Đội CNTT đã sửa xong Wi-Fi văn phòng chưa?",
       "vocabulary": [
         {
           "word": "router",
@@ -12891,7 +12891,7 @@
       ],
       "questions": [
         {
-          "question": "Who is leading tomorrow's software orientation?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Ms. Chen from the IT department.",
             "It lasts about two hours.",
@@ -12906,7 +12906,7 @@
           "explanation": "Câu hỏi 'Who' hỏi người → chọn tên người/chức danh 'Ms. Chen from the IT department'."
         }
       ],
-      "transcriptTranslation": "Ai sẽ dẫn dắt buổi định hướng phần mềm ngày mai? - Bà Chen bên phòng CNTT.",
+      "transcriptTranslation": "Ai sẽ dẫn dắt buổi định hướng phần mềm ngày mai?",
       "vocabulary": [
         {
           "word": "orientation",
@@ -13679,7 +13679,7 @@
       ],
       "questions": [
         {
-          "question": "Where do we keep the extra copy paper?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "In the supply closet down the hall.",
             "I need twenty copies.",
@@ -13694,7 +13694,7 @@
           "explanation": "Câu hỏi 'Where' → đáp án chỉ địa điểm 'In the supply closet'."
         }
       ],
-      "transcriptTranslation": "Chúng ta để giấy in dự phòng ở đâu? - Trong tủ văn phòng phẩm cuối hành lang.",
+      "transcriptTranslation": "Chúng ta để giấy in dự phòng ở đâu?",
       "vocabulary": [
         {
           "word": "supply closet",
@@ -13723,7 +13723,7 @@
       ],
       "questions": [
         {
-          "question": "How are you getting to the airport tomorrow morning?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "I'm taking the express train.",
             "At 7:30 A.M.",
@@ -13738,7 +13738,7 @@
           "explanation": "Câu hỏi 'How' hỏi phương tiện → 'I'm taking the express train.'"
         }
       ],
-      "transcriptTranslation": "Sáng mai bạn ra sân bay bằng cách nào? - Tôi đi tàu tốc hành.",
+      "transcriptTranslation": "Sáng mai bạn ra sân bay bằng cách nào?",
       "vocabulary": [
         {
           "word": "express train",
@@ -13767,7 +13767,7 @@
       ],
       "questions": [
         {
-          "question": "Should we schedule the client call for Monday or Tuesday?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Tuesday afternoon works best.",
             "Yes, I called them.",
@@ -13782,7 +13782,7 @@
           "explanation": "Câu hỏi lựa chọn 'A or B' KHÔNG trả lời bằng Yes/No, phải chọn 1 trong 2 (Tuesday)."
         }
       ],
-      "transcriptTranslation": "Chúng ta nên xếp lịch gọi khách vào thứ Hai hay thứ Ba? - Chiều thứ Ba là ổn nhất.",
+      "transcriptTranslation": "Chúng ta nên xếp lịch gọi khách vào thứ Hai hay thứ Ba?",
       "vocabulary": [
         {
           "word": "works best",
@@ -13811,7 +13811,7 @@
       ],
       "questions": [
         {
-          "question": "You already submitted the travel receipts, didn't you?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Yes, I turned them in yesterday.",
             "A round-trip ticket.",
@@ -13826,7 +13826,7 @@
           "explanation": "Câu hỏi đuôi xác nhận việc đã nộp hóa đơn chưa → 'Yes, I turned them in yesterday' (turned in = submitted)."
         }
       ],
-      "transcriptTranslation": "Bạn đã nộp hóa đơn công tác rồi phải không? - Vâng, tôi nộp hôm qua rồi.",
+      "transcriptTranslation": "Bạn đã nộp hóa đơn công tác rồi phải không?",
       "vocabulary": [
         {
           "word": "turn in",
@@ -13855,7 +13855,7 @@
       ],
       "questions": [
         {
-          "question": "Why was the warehouse inspection postponed?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Because the safety inspector is out sick.",
             "Every Tuesday morning.",
@@ -13870,7 +13870,7 @@
           "explanation": "Câu hỏi 'Why' → trả lời lý do 'Because...'"
         }
       ],
-      "transcriptTranslation": "Tại sao buổi kiểm tra kho bị hoãn? - Vì thanh tra an toàn đang nghỉ ốm.",
+      "transcriptTranslation": "Tại sao buổi kiểm tra kho bị hoãn?",
       "vocabulary": [
         {
           "word": "out sick",
@@ -14359,7 +14359,7 @@
       ],
       "questions": [
         {
-          "question": "Where can I pick up my conference badge?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "At the registration booth by the main entrance.",
             "The conference starts at nine.",
@@ -14374,7 +14374,7 @@
           "explanation": "Câu hỏi 'Where' → chỉ vị trí 'At the registration booth'."
         }
       ],
-      "transcriptTranslation": "Tôi có thể nhận thẻ hội nghị ở đâu? - Tại quầy đăng ký ngay cổng chính.",
+      "transcriptTranslation": "Tôi có thể nhận thẻ hội nghị ở đâu?",
       "vocabulary": [
         {
           "word": "registration booth",
@@ -14403,7 +14403,7 @@
       ],
       "questions": [
         {
-          "question": "Who needs to sign off on this vendor contract?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Either the CFO or the legal director.",
             "Next Friday afternoon.",
@@ -14418,7 +14418,7 @@
           "explanation": "Câu hỏi 'Who' → trả lời bằng chức danh người ký duyệt."
         }
       ],
-      "transcriptTranslation": "Ai cần ký duyệt hợp đồng nhà cung cấp này? - Giám đốc Tài chính hoặc Giám đốc Pháp chế.",
+      "transcriptTranslation": "Ai cần ký duyệt hợp đồng nhà cung cấp này?",
       "vocabulary": [
         {
           "word": "sign off on",
@@ -14447,7 +14447,7 @@
       ],
       "questions": [
         {
-          "question": "Could you help me connect my laptop to the projector?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Sure, let me grab an HDMI adapter.",
             "The meeting room is on floor 3.",
@@ -14462,7 +14462,7 @@
           "explanation": "Lời nhờ giúp đỡ lịch sự → đồng ý 'Sure, let me grab an HDMI adapter.'"
         }
       ],
-      "transcriptTranslation": "Bạn giúp tôi nối laptop với máy chiếu được không? - Chắc chắn rồi, để tôi lấy đầu chuyển HDMI.",
+      "transcriptTranslation": "Bạn giúp tôi nối laptop với máy chiếu được không?",
       "vocabulary": [
         {
           "word": "adapter",
@@ -14845,7 +14845,7 @@
       ],
       "questions": [
         {
-          "question": "When is the office supply shipment expected to arrive?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Sometime before noon today.",
             "Twenty boxes of paper.",
@@ -14860,7 +14860,7 @@
           "explanation": "Câu hỏi 'When' → trả lời mốc thời gian 'Sometime before noon today'."
         }
       ],
-      "transcriptTranslation": "Khi nào lô văn phòng phẩm dự kiến tới? - Khoảng trước trưa nay.",
+      "transcriptTranslation": "Khi nào lô văn phòng phẩm dự kiến tới?",
       "vocabulary": [
         {
           "word": "expected to arrive",
@@ -14889,7 +14889,7 @@
       ],
       "questions": [
         {
-          "question": "Who organized today's cybersecurity training?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "David from the IT team.",
             "In Training Room 2.",
@@ -14904,7 +14904,7 @@
           "explanation": "Câu hỏi 'Who' → trả lời tên người 'David from the IT team'."
         }
       ],
-      "transcriptTranslation": "Ai đã tổ chức buổi đào tạo an ninh mạng hôm nay? - David bên đội CNTT.",
+      "transcriptTranslation": "Ai đã tổ chức buổi đào tạo an ninh mạng hôm nay?",
       "vocabulary": [
         {
           "word": "cybersecurity",
@@ -14933,7 +14933,7 @@
       ],
       "questions": [
         {
-          "question": "Would you like me to call a taxi to the airport?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Thanks, that would be very helpful.",
             "Terminal 1, Gate 5.",
@@ -14948,7 +14948,7 @@
           "explanation": "Lời đề nghị giúp đỡ → cảm ơn và đồng ý 'Thanks, that would be very helpful.'"
         }
       ],
-      "transcriptTranslation": "Bạn có muốn tôi gọi taxi ra sân bay giúp không? - Cảm ơn, vậy thì tốt quá.",
+      "transcriptTranslation": "Bạn có muốn tôi gọi taxi ra sân bay giúp không?",
       "vocabulary": [
         {
           "word": "helpful",
@@ -14977,7 +14977,7 @@
       ],
       "questions": [
         {
-          "question": "How much does it cost to upgrade to the annual plan?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "About $120 per year.",
             "Every January.",
@@ -14992,7 +14992,7 @@
           "explanation": "Câu hỏi 'How much' → trả lời số tiền '$120 per year'."
         }
       ],
-      "transcriptTranslation": "Nâng cấp lên gói năm tốn bao nhiêu? - Khoảng $120 một năm.",
+      "transcriptTranslation": "Nâng cấp lên gói năm tốn bao nhiêu?",
       "vocabulary": [
         {
           "word": "annual plan",
@@ -15021,7 +15021,7 @@
       ],
       "questions": [
         {
-          "question": "Do you know if Mr. Park is joining the 3:00 P.M. call?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "His flight doesn't land until 4:00.",
             "Yes, the call was yesterday.",
@@ -15036,7 +15036,7 @@
           "explanation": "Trả lời gián tiếp: chuyến bay 4 giờ mới hạ cánh nên ông ấy không kịp họp lúc 3 giờ."
         }
       ],
-      "transcriptTranslation": "Bạn có biết ông Park có tham gia cuộc gọi lúc 3 giờ không? - Chuyến bay của ông ấy 4 giờ mới hạ cánh.",
+      "transcriptTranslation": "Bạn có biết ông Park có tham gia cuộc gọi lúc 3 giờ không?",
       "vocabulary": [
         {
           "word": "land",
@@ -15065,7 +15065,7 @@
       ],
       "questions": [
         {
-          "question": "Why don't we review the slides over lunch?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Sure, I'll bring my laptop.",
             "Because the cafeteria is closed.",
@@ -15080,7 +15080,7 @@
           "explanation": "'Why don't we...' là lời rủ/gợi ý (không phải hỏi lý do Because!) → 'Sure, I'll bring my laptop.'"
         }
       ],
-      "transcriptTranslation": "Sao chúng ta không xem lại slide trong lúc ăn trưa nhỉ? - Được đấy, tôi sẽ mang laptop.",
+      "transcriptTranslation": "Sao chúng ta không xem lại slide trong lúc ăn trưa nhỉ?",
       "vocabulary": [
         {
           "word": "over lunch",
@@ -15109,7 +15109,7 @@
       ],
       "questions": [
         {
-          "question": "Which budget spreadsheet should I attach to the client email?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "The revised version labeled V3.",
             "Please email it by noon.",
@@ -15124,7 +15124,7 @@
           "explanation": "Câu hỏi 'Which' → chỉ định rõ phiên bản 'The revised version labeled V3.'"
         }
       ],
-      "transcriptTranslation": "Tôi nên đính kèm bảng tính ngân sách nào vào email khách hàng? - Bản chỉnh sửa ghi nhãn V3.",
+      "transcriptTranslation": "Tôi nên đính kèm bảng tính ngân sách nào vào email khách hàng?",
       "vocabulary": [
         {
           "word": "attach",
@@ -15153,7 +15153,7 @@
       ],
       "questions": [
         {
-          "question": "How long will the software maintenance take?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Roughly forty-five minutes.",
             "At 6:00 A.M. Sunday.",
@@ -15168,7 +15168,7 @@
           "explanation": "'How long' hỏi khoảng thời gian → 'Roughly forty-five minutes.'"
         }
       ],
-      "transcriptTranslation": "Việc bảo trì phần mềm mất bao lâu? - Khoảng bốn mươi lăm phút.",
+      "transcriptTranslation": "Việc bảo trì phần mềm mất bao lâu?",
       "vocabulary": [
         {
           "word": "roughly",
@@ -15197,7 +15197,7 @@
       ],
       "questions": [
         {
-          "question": "Did you order more black toner cartridges?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Yes, they should arrive tomorrow.",
             "On the third floor.",
@@ -15212,7 +15212,7 @@
           "explanation": "Câu hỏi Yes/No quá khứ → 'Yes, they should arrive tomorrow.'"
         }
       ],
-      "transcriptTranslation": "Bạn đã đặt thêm hộp mực đen chưa? - Rồi, ngày mai hàng sẽ tới.",
+      "transcriptTranslation": "Bạn đã đặt thêm hộp mực đen chưa?",
       "vocabulary": [
         {
           "word": "toner cartridge",
@@ -15241,7 +15241,7 @@
       ],
       "questions": [
         {
-          "question": "Can reception validate my parking ticket?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Yes, just show your visitor badge.",
             "Two hours ago.",
@@ -15256,7 +15256,7 @@
           "explanation": "Hỏi lễ tân có xác nhận vé đậu xe được không → 'Yes, just show your visitor badge.'"
         }
       ],
-      "transcriptTranslation": "Lễ tân có đóng dấu miễn phí vé xe cho tôi được không? - Được chứ, chỉ cần xuất trình thẻ khách.",
+      "transcriptTranslation": "Lễ tân có đóng dấu miễn phí vé xe cho tôi được không?",
       "vocabulary": [
         {
           "word": "validate",
@@ -16323,7 +16323,7 @@
       ],
       "questions": [
         {
-          "question": "Is Conference Room A free at 2:00 P.M.?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "No, the marketing team booked it.",
             "On the second floor.",
@@ -16338,7 +16338,7 @@
           "explanation": "Trả lời trực tiếp: 'No, the marketing team booked it.'"
         }
       ],
-      "transcriptTranslation": "Phòng họp A có trống lúc 2 giờ chiều không? - Không, đội tiếp thị đặt rồi.",
+      "transcriptTranslation": "Phòng họp A có trống lúc 2 giờ chiều không?",
       "vocabulary": [
         {
           "word": "free",
@@ -16367,7 +16367,7 @@
       ],
       "questions": [
         {
-          "question": "Where should visiting clients park their cars?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "In the visitor spaces near Gate 2.",
             "At 9:00 A.M. sharp.",
@@ -16382,7 +16382,7 @@
           "explanation": "Câu hỏi 'Where' → chỉ địa điểm 'In the visitor spaces near Gate 2.'"
         }
       ],
-      "transcriptTranslation": "Khách đến thăm nên đậu xe ở đâu? - Ở khu vực dành cho khách gần Cổng 2.",
+      "transcriptTranslation": "Khách đến thăm nên đậu xe ở đâu?",
       "vocabulary": [
         {
           "word": "visitor spaces",
@@ -16411,7 +16411,7 @@
       ],
       "questions": [
         {
-          "question": "Who is picking up our guest speaker from the airport?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Mark volunteered to drive.",
             "The flight lands at noon.",
@@ -16426,7 +16426,7 @@
           "explanation": "Câu hỏi 'Who' → tên người 'Mark volunteered to drive.'"
         }
       ],
-      "transcriptTranslation": "Ai sẽ đón diễn giả khách mời ở sân bay? - Mark xung phong lái xe đi đón.",
+      "transcriptTranslation": "Ai sẽ đón diễn giả khách mời ở sân bay?",
       "vocabulary": [
         {
           "word": "volunteer",
@@ -16455,7 +16455,7 @@
       ],
       "questions": [
         {
-          "question": "How long is the warranty on this laser printer?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "It covers parts for two years.",
             "At the customer service desk.",
@@ -16470,7 +16470,7 @@
           "explanation": "'How long' → khoảng thời gian 'for two years'."
         }
       ],
-      "transcriptTranslation": "Máy in laser này bảo hành bao lâu? - Bảo hành linh kiện trong hai năm.",
+      "transcriptTranslation": "Máy in laser này bảo hành bao lâu?",
       "vocabulary": [
         {
           "word": "covers",
@@ -16499,7 +16499,7 @@
       ],
       "questions": [
         {
-          "question": "Did you receive the updated floor plan I emailed?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Yes, I'm reviewing it now.",
             "On the fourth floor.",
@@ -16514,7 +16514,7 @@
           "explanation": "Câu hỏi Yes/No → 'Yes, I'm reviewing it now.'"
         }
       ],
-      "transcriptTranslation": "Bạn nhận được sơ đồ mặt bằng cập nhật tôi gửi email chưa? - Rồi, tôi đang xem đây.",
+      "transcriptTranslation": "Bạn nhận được sơ đồ mặt bằng cập nhật tôi gửi email chưa?",
       "vocabulary": [
         {
           "word": "floor plan",
@@ -16543,7 +16543,7 @@
       ],
       "questions": [
         {
-          "question": "When is our morning coffee break?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Right after the keynote speech.",
             "In the main lobby.",
@@ -16558,7 +16558,7 @@
           "explanation": "'When' → thời điểm 'Right after the keynote speech.'"
         }
       ],
-      "transcriptTranslation": "Khi nào chúng ta nghỉ giải lao uống cà phê buổi sáng? - Ngay sau bài phát biểu khai mạc.",
+      "transcriptTranslation": "Khi nào chúng ta nghỉ giải lao uống cà phê buổi sáng?",
       "vocabulary": [
         {
           "word": "coffee break",
@@ -16587,7 +16587,7 @@
       ],
       "questions": [
         {
-          "question": "Should we send these samples by courier or regular mail?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "Use express courier so they arrive tomorrow.",
             "Yes, I mailed them.",
@@ -16602,7 +16602,7 @@
           "explanation": "Câu hỏi lựa chọn 'A or B' → chọn 'express courier'."
         }
       ],
-      "transcriptTranslation": "Chúng ta nên gửi mẫu này bằng chuyển phát nhanh hay thư thường? - Dùng chuyển phát nhanh để mai tới kịp.",
+      "transcriptTranslation": "Chúng ta nên gửi mẫu này bằng chuyển phát nhanh hay thư thường?",
       "vocabulary": [
         {
           "word": "express courier",
@@ -16631,7 +16631,7 @@
       ],
       "questions": [
         {
-          "question": "Why are there contractors working in the main lobby?",
+          "question": "Choose the most appropriate response.",
           "choices": [
             "They're installing new security turnstiles.",
             "Until Friday evening.",
@@ -16646,7 +16646,7 @@
           "explanation": "Câu hỏi 'Why' → giải thích mục đích 'They're installing new security turnstiles.'"
         }
       ],
-      "transcriptTranslation": "Sao có nhà thầu làm việc ở sảnh chính thế? - Họ đang lắp đặt cổng kiểm soát an ninh mới.",
+      "transcriptTranslation": "Sao có nhà thầu làm việc ở sảnh chính thế?",
       "vocabulary": [
         {
           "word": "turnstile",
