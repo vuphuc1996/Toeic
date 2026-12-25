@@ -1,11 +1,23 @@
 # PHASE 6C.2A — LISTENING P0 RUNTIME CONTAINMENT & PROMPT COMPATIBILITY
 
 - **Repository:** `vuphuc1996/Toeic`
-- **Branch (expected):** `main`
-- **Expected Baseline HEAD:** `6f044cd8ddfb0a4ba88badf2e92dd6922823813b` *(cannot be locally verified via git: `.git` directory is absent in sandbox)*
-- **Candidate Backup:** `120259d96773bca267c0f9e918e4c398a45f14ba` *(untouched)*
-- **Scope:** Phase 6C.2A ONLY — P0 fixes `LIS-01` & `LIS-02`, `#/data` inventory honesty, QA regression alignment, and closeout reports.
-- **Release Status:** `NOT_COMMITTED` / `NOT_PUSHED` / `NOT_DEPLOYED` (sandbox has no `.git` metadata).
+- **Branch:** `main`
+- **Scope:** Phase 6C.2A ONLY — P0 fixes `LIS-01` & `LIS-02`, `#/data` inventory honesty, QA regression alignment, and closeout reports (reconciled in Phase 6C.2A.1).
+- **Candidate Backup:** `120259d96773bca267c0f9e918e4c398a45f14ba` *(unchanged)*
+- **Local Workspace Git Status:** `LOCAL_GIT_UNAVAILABLE` *(sandbox has no `.git` directory; `git status` returns `fatal: not a git repository (or any of the parent directories): .git`. Sandbox itself did not commit or push.)*
+- **Remote GitHub Release Status (Independently Verified):**
+  - `COMMIT`: `COMMITTED`
+  - `COMMIT_SHA`: `710f1a6af823d4c8db934493bd230d6fa12d3b49`
+  - `COMMIT_MESSAGE`: `feat: add mock history and listening inventory tools`
+  - `PARENT_SHA` / Phase 6C.2A baseline: `6f044cd8ddfb0a4ba88badf2e92dd6922823813b`
+  - `MAIN_HEAD`: `710f1a6af823d4c8db934493bd230d6fa12d3b49`
+  - `PUSH`: `PUSHED`
+  - `CI_RUN`: `SUCCESS` — run ID `51709813855` (run number `41`)
+  - `QA_JOB`: `SUCCESS` — job ID `159851032716`
+  - `DEPLOY_JOB`: `SUCCESS` — job ID `159853050784`
+  - `DEPLOY_STATUS`: `DEPLOYED`
+  - `PAGES_DEPLOYMENT`: `SUCCESS` (`Reported success!`)
+  - `DEPLOYED_SHA`: `710f1a6af823d4c8db934493bd230d6fa12d3b49` *(deploy log verified `EXPECTED_SHA` matched `CURRENT_HEAD`)*
 
 ---
 
@@ -102,6 +114,10 @@ Runtime enforcement:
 - **`npm run build`:** PASS
 - **`npm run lint`:** PASS (`runtimeFilesChecked: 25`, `qaFilesChecked: 28`, `coreJsonChecked: 5`, `warnings: 0`, `errors: 0`)
 - **`node qa/test_phase6c2a_listening_p0.mjs`:** PASS (all 5 test groups PASS)
+  - **`lr40` / `lr100` / `lr200` Coverage Breakdown (Direct vs Shared Logic):**
+    - Unmocked preflight rejection (`LISTENING_MOCK_UNAVAILABLE`): **directly tested** on all three modes (`lr40`, `lr100`, `lr200`).
+    - Controlled sufficient-pool boundary (`19/20` vs `20/20`) and prompt-only E2E mock: **directly tested** on `lr40`; sufficient-pool handling for `lr100` and `lr200` relies on the shared `buildMockPool()` logic.
+    - Existing regression suite with in-transit approved Listening fixtures: directly exercised `lr40` (`test_finalization.mjs`, `test_master_task.mjs`, `test_global_loading_and_interaction_lock.mjs`), `lr100` (`test_p0.mjs`), and `lr200` (`test_finalization.mjs`).
 - **Full Regression Suite (`npm run qa`):**
   - First pass ran `run_qa.mjs` through `test_p1b.mjs` (all PASS) and surfaced a test cache timing issue in `qa/test_finalization.mjs` (fixed by clearing CacheStorage & reloading onto `#/mocktest` with approved fixture).
   - Second pass ran `test_finalization.mjs` and `test_quality_corrections.mjs` (both PASS) and surfaced route placement in `qa/test_master_task.mjs` (moved `ctx.route` from block A to block B).

@@ -4,15 +4,34 @@
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
   "expectedBaselineHead": "6f044cd8ddfb0a4ba88badf2e92dd6922823813b",
-  "localGitVerified": false,
-  "localGitNote": "Sandbox workspace has no .git directory (git status: fatal: not a git repository).",
   "candidateBackupSha": "120259d96773bca267c0f9e918e4c398a45f14ba",
   "candidateModified": false,
-  "releaseStatus": {
-    "commit": "NOT_COMMITTED",
-    "push": "NOT_PUSHED",
-    "ciRun": "NOT_TRIGGERED",
-    "deployStatus": "NOT_DEPLOYED"
+  "localWorkspaceGitStatus": {
+    "status": "LOCAL_GIT_UNAVAILABLE",
+    "hasGitDir": false,
+    "localGitVerified": false,
+    "sandboxCommittedOrPushed": false,
+    "note": "Sandbox workspace has no .git directory (git status: fatal: not a git repository (or any of the parent directories): .git)."
+  },
+  "remoteReleaseStatus": {
+    "commit": "COMMITTED",
+    "commitSha": "710f1a6af823d4c8db934493bd230d6fa12d3b49",
+    "commitMessage": "feat: add mock history and listening inventory tools",
+    "parentSha": "6f044cd8ddfb0a4ba88badf2e92dd6922823813b",
+    "mainHead": "710f1a6af823d4c8db934493bd230d6fa12d3b49",
+    "push": "PUSHED",
+    "ciRun": "SUCCESS",
+    "ciRunId": "51709813855",
+    "ciRunNumber": 41,
+    "qaJob": "SUCCESS",
+    "qaJobId": "159851032716",
+    "deployJob": "SUCCESS",
+    "deployJobId": "159853050784",
+    "deployStatus": "DEPLOYED",
+    "pagesDeployment": "SUCCESS",
+    "pagesMessage": "Reported success!",
+    "deployedSha": "710f1a6af823d4c8db934493bd230d6fa12d3b49",
+    "expectedShaMatchedCurrentHead": true
   },
   "protectedBaselines": {
     "data": {
@@ -131,6 +150,21 @@
         "3_existing_review_and_history_preserved": "PASS",
         "4_controlled_editorial_matrix_and_mock_preflight": "PASS",
         "5_lis01_prompt_only_e2e": "PASS"
+      },
+      "mockTestCoverageBreakdown": {
+        "unmockedPreflightRejectionDirect": ["lr40", "lr100", "lr200"],
+        "controlledSufficientPoolDirect": ["lr40"],
+        "controlledSufficientPoolSharedLogic": ["lr100", "lr200"],
+        "promptOnlyE2EMockDirect": ["lr40"],
+        "regressionWithApprovedFixturesDirect": {
+          "lr40": [
+            "qa/test_finalization.mjs",
+            "qa/test_master_task.mjs",
+            "qa/test_global_loading_and_interaction_lock.mjs"
+          ],
+          "lr100": ["qa/test_p0.mjs"],
+          "lr200": ["qa/test_finalization.mjs"]
+        }
       }
     },
     "regressionSuite": {
