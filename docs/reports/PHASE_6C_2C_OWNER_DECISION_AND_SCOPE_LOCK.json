@@ -1,0 +1,3493 @@
+{
+  "phase": "6C.2C",
+  "title": "Listening Owner Review, Editorial Decisions & Remediation Scope Lock (Strict Read-Only)",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "expectedBaselineHead": "07a6208920b9219766366eb7d2e2902a4be94ec3",
+  "phase6c2aImplementationSha": "710f1a6af823d4c8db934493bd230d6fa12d3b49",
+  "candidateBackupSha": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "readOnly": true,
+  "sourceMutation": false,
+  "candidateModified": false,
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "gitStatusNote": "Sandbox workspace has no .git directory; remote commits and deployments are not inferred or mutated.",
+  "protectedChecksumsVerified": {
+    "dataDir": {
+      "fileCount": 89,
+      "sha256": "95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332"
+    },
+    "assetsListeningDir": {
+      "fileCount": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "listeningLibraryJson": {
+      "fileCount": 1,
+      "sha256": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656"
+    }
+  },
+  "inventoryBaseline": {
+    "totalPassages": 337,
+    "totalSegments": 562,
+    "totalQuestions": 710,
+    "editorialStatuses": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 94,
+      "missing": 243,
+      "other": 0
+    },
+    "missingByPart": {
+      "Part 1": 8,
+      "Part 2": 107,
+      "Part 3": 68,
+      "Part 4": 60
+    },
+    "triageRecommendationCounts": {
+      "CANDIDATE_FOR_INDEPENDENT_REVIEW": 47,
+      "HOLD_NEEDS_EDITORIAL_FIX": 192,
+      "QUARANTINE_DUPLICATE_OR_MALFORMED": 4
+    },
+    "sourceReportPaths": [
+      "docs/reports/PHASE_6C_2B_LISTENING_EDITORIAL_TRIAGE_REPORT.md",
+      "docs/reports/PHASE_6C_2B_LISTENING_EDITORIAL_TRIAGE_REPORT.json"
+    ],
+    "sourceReportNote": "Triage labels are report-only; runtime editorialStatus remains 0 approved / 0 verified / 94 reserve / 243 missing / 0 other."
+  },
+  "candidateReview": {
+    "totalPassages": 47,
+    "totalQuestions": 92,
+    "classificationCounts": {
+      "READY_FOR_INDEPENDENT_REVIEW": 1,
+      "REQUIRES_MINOR_PRE_REVIEW_FIX": 22,
+      "REQUIRES_ADDITIONAL_EVIDENCE": 24
+    },
+    "disclaimer": "READY_FOR_INDEPENDENT_REVIEW is NOT approved or verified. 223 non-pilot missing passages have NOT undergone deep semantic review.",
+    "items": [
+      {
+        "id": "part2-report-deadline",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.04, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-meeting-room",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.06, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part3-shipping-delay",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          0,
+          3,
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.61)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.61, answerIndices=[0,3,1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-business-trip",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          0,
+          3,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.63)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.63, answerIndices=[0,3,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-interview-schedule",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          3,
+          2,
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.48)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.48, answerIndices=[3,2,1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-invoice-error",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          3,
+          0,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.56)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.56, answerIndices=[3,0,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-facility-repair",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          3,
+          1,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.54)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.54, answerIndices=[3,1,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part4-office-announcement",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          3,
+          0,
+          2,
+          0
+        ],
+        "inPilot": true,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.52)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA"
+        ],
+        "evidence": "Deep-reviewed in Phase 6C.2B pilot (rubric + every question checked).",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-conference-update",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.51)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.51, answerIndices=[0,2,3,1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part1-meeting-documents",
+        "part": "Part 1",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": true,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "PART1_EASY_UNRELATED_DISTRACTORS"
+        ],
+        "evidence": "Deep-reviewed in Phase 6C.2B pilot (rubric + every question checked). Real photo pixels verified directly.",
+        "prerequisitesBeforeIndependentReview": [
+          "Backfill deterministic q.id",
+          "Owner decision on Part 1 distractor difficulty policy"
+        ],
+        "nextRecommendation": "Photo pixel match verified in pilot; backfill q.id and confirm whether easy/unrelated distractors are acceptable or should be hardened before independent review."
+      },
+      {
+        "id": "part1-warehouse-box",
+        "part": "Part 1",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "PART1_EASY_UNRELATED_DISTRACTORS",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Real photo pixels verified directly in Phase 6C.2B; question/distractors assessed via structural audit only (outside 20-passage pilot).",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id",
+          "Part 1 distractor difficulty policy decision"
+        ],
+        "nextRecommendation": "Photo pixel match verified in 6C.2B, but full question/distractor semantic audit was outside the 20-passage pilot; complete semantic check, q.id backfill, and distractor policy check before independent review."
+      },
+      {
+        "id": "part1-presentation-room",
+        "part": "Part 1",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": true,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "PART1_EASY_UNRELATED_DISTRACTORS"
+        ],
+        "evidence": "Deep-reviewed in Phase 6C.2B pilot (rubric + every question checked). Real photo pixels verified directly.",
+        "prerequisitesBeforeIndependentReview": [
+          "Backfill deterministic q.id",
+          "Owner decision on Part 1 distractor difficulty policy"
+        ],
+        "nextRecommendation": "Photo pixel match verified in pilot; backfill q.id and confirm whether easy/unrelated distractors are acceptable or should be hardened before independent review."
+      },
+      {
+        "id": "part1-restaurant-setting",
+        "part": "Part 1",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "PART1_EASY_UNRELATED_DISTRACTORS",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Real photo pixels verified directly in Phase 6C.2B; question/distractors assessed via structural audit only (outside 20-passage pilot).",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id",
+          "Part 1 distractor difficulty policy decision"
+        ],
+        "nextRecommendation": "Photo pixel match verified in 6C.2B, but full question/distractor semantic audit was outside the 20-passage pilot; complete semantic check, q.id backfill, and distractor policy check before independent review."
+      },
+      {
+        "id": "part2-visitor-badge",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "DUP_FLAG:CONTENT_VARIANT",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.84, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id",
+          "Confirm CONTENT_VARIANT distinction vs lr-part2-10"
+        ],
+        "nextRecommendation": "Outside 20-passage pilot and flagged CONTENT_VARIANT vs lr-part2-10 (sim=0.556); confirm distinct learning value, complete semantic audit, and backfill q.id."
+      },
+      {
+        "id": "part2-invoice-approval",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.05, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-training-date",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.02, answerIndices=[2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-database-owner",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.04, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-printer-arrival",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.76, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-seat-preference",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.84, answerIndices=[2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-room-unavailable",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.98, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-workshop-copies",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.06, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-sales-figures",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.28, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-wrong-branch",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": true,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "READY_FOR_INDEPENDENT_REVIEW",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID"
+        ],
+        "evidence": "Deep-reviewed in Phase 6C.2B pilot (rubric + every question checked).",
+        "prerequisitesBeforeIndependentReview": [
+          "Backfill deterministic q.id prior to live promotion",
+          "Audio/TTS naturalness spot-check (LIS-07)"
+        ],
+        "nextRecommendation": "Submit directly to second-person independent review; backfill deterministic q.id before promoting to approved/verified."
+      },
+      {
+        "id": "part2-business-trip",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.86, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-proposal-selection",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SHORT_TRANSLATION_CHECK(ratio=0.68)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.68, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Verify translation completeness (ratio 0.68)",
+          "Deep semantic reading",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Confirm concise translation completeness, complete semantic reading (outside pilot), and backfill q.id prior to independent review."
+      },
+      {
+        "id": "part2-airport-taxi",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.03, answerIndices=[2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-product-demo",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.07, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-access-code",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.9, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-inspection-duration",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.81, answerIndices=[2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-missing-payment",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.04, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-cafeteria-notice",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.84, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-contract-review",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": true,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "CHOICE_LENGTH_CUE"
+        ],
+        "evidence": "Deep-reviewed in Phase 6C.2B pilot (rubric + every question checked).",
+        "prerequisitesBeforeIndependentReview": [
+          "Backfill deterministic q.id",
+          "Check/optionally rebalance choice length cue"
+        ],
+        "nextRecommendation": "Deep pilot passed pedagogy; optionally tighten choice-length balance on correct answer and backfill q.id before independent review."
+      },
+      {
+        "id": "part2-registration-extension",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.75, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-first-shuttle",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.09, answerIndices=[1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-website-update",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=1.17, answerIndices=[2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part2-supplier-samples",
+        "part": "Part 2",
+        "questionCount": 1,
+        "answerIndices": [
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_ADDITIONAL_EVIDENCE",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.95, answerIndices=[0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Deep semantic review (not covered by 20-passage pilot)",
+          "Backfill deterministic q.id"
+        ],
+        "nextRecommendation": "Structurally clean (generic stem, VI translation, balanced batch A/B/C), but outside the 20-passage deep pilot; complete semantic/answer verification and q.id backfill before independent review."
+      },
+      {
+        "id": "part3-client-presentation",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.46)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.46, answerIndices=[0,1,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-procurement-quotation",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          3,
+          0,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.47)",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.47, answerIndices=[3,0,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-hotel-reservation",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          1,
+          2,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.44)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.44, answerIndices=[1,2,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-marketing-campaign",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          1,
+          0,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.5)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.5, answerIndices=[1,0,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part3-elevator-maintenance",
+        "part": "Part 3",
+        "questionCount": 3,
+        "answerIndices": [
+          1,
+          2,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.49)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.49, answerIndices=[1,2,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full turn-by-turn Vietnamese translation, backfill q.id, then send to independent review."
+      },
+      {
+        "id": "part4-quarterly-town-hall",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.55)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "CHOICE_LENGTH_CUE",
+          "HAS_CHOICE_ORDER_REVISION_METADATA",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.55, answerIndices=[1,2,3,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Review/balance option length cue",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-customer-voicemail",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          1,
+          3,
+          0,
+          1
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.47)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.47, answerIndices=[1,3,0,1].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-warehouse-safety-briefing",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          1,
+          2,
+          0,
+          2
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.5)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.5, answerIndices=[1,2,0,2].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-training-registration",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.47)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.47, answerIndices=[0,1,2,3].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-travel-service-update",
+        "part": "Part 4",
+        "questionCount": 4,
+        "answerIndices": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.48)",
+          "PART4_OVER_3_QS(mockEligibleFalse=1)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.48, answerIndices=[1,0,2,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      },
+      {
+        "id": "part4-quarterly-inventory-report",
+        "part": "Part 4",
+        "questionCount": 5,
+        "answerIndices": [
+          1,
+          2,
+          3,
+          1,
+          0
+        ],
+        "inPilot": false,
+        "initialTriage": "CANDIDATE_FOR_INDEPENDENT_REVIEW",
+        "classification": "REQUIRES_MINOR_PRE_REVIEW_FIX",
+        "remainingIssues": [
+          "MISSING_QUESTION_ID",
+          "SUMMARY_TRANSCRIPT_TRANSLATION(ratio=0.51)",
+          "PART4_OVER_3_QS(mockEligibleFalse=2)",
+          "NOT_IN_20_PASSAGE_DEEP_PILOT"
+        ],
+        "evidence": "Structural/schema/translation/duplicate audit only in Phase 6C.2B (outside 20-passage pilot); trRatio=0.51, answerIndices=[1,2,3,1,0].",
+        "prerequisitesBeforeIndependentReview": [
+          "Replace summary transcriptTranslation with full Vietnamese translation",
+          "Backfill deterministic q.id for all questions",
+          "Owner confirmation of Part 4 4–5 Q Practice vs Mock policy",
+          "Complete deep semantic reading during independent review"
+        ],
+        "nextRecommendation": "Expand summary translation to full Vietnamese translation, lock Part 4 4–5 Q Practice policy, backfill q.id, tighten choice length cue if present, then send to independent review."
+      }
+    ]
+  },
+  "holdReview": {
+    "totalPassages": 192,
+    "totalIdsVerified": 192,
+    "allHoldIds": [
+      "part3-budget-review",
+      "part3-interview-arrangement",
+      "part3-software-upgrade",
+      "part4-safety-announcement",
+      "part4-product-launch",
+      "part1-technician-inspection",
+      "part1-airport-suitcase",
+      "part1-reception-plant",
+      "part1-photocopier",
+      "mega-part2-01",
+      "mega-part2-02",
+      "mega-part2-03",
+      "mega-part2-04",
+      "mega-part3-01",
+      "mega-part3-02",
+      "mega-part3-03",
+      "mega-part3-04",
+      "mega-part4-01",
+      "mega-part4-02",
+      "mega-part4-03",
+      "mega-part4-04",
+      "lr-part2-05",
+      "lr-part2-06",
+      "lr-part2-07",
+      "lr-part2-08",
+      "lr-part2-09",
+      "lr-part3-05",
+      "lr-part3-06",
+      "lr-part3-07",
+      "lr-part4-05",
+      "lr-part4-06",
+      "lr-part2-10",
+      "lr-part2-11",
+      "lr-part2-12",
+      "lr-part3-08",
+      "lr-part3-09",
+      "lr-part4-07",
+      "lr-part4-08",
+      "lr-part2-13",
+      "lr-part2-14",
+      "lr-part2-15",
+      "lr-part2-16",
+      "lr-part2-17",
+      "lr-part2-18",
+      "lr-part2-19",
+      "lr-part2-20",
+      "lr-part2-21",
+      "lr-part2-22",
+      "lr-part3-10",
+      "lr-part3-11",
+      "lr-part3-12",
+      "lr-part3-13",
+      "lr-part3-14",
+      "lr-part4-09",
+      "lr-part4-10",
+      "lr-part4-11",
+      "lr-part4-12",
+      "lr-part4-13",
+      "lr-part4-14",
+      "lr-part4-15",
+      "lr-part2-23",
+      "lr-part2-24",
+      "lr-part2-25",
+      "lr-part2-26",
+      "lr-part2-27",
+      "lr-part2-28",
+      "lr-part2-29",
+      "lr-part2-30",
+      "lr-part2-31",
+      "lr-part2-32",
+      "lr-part2-33",
+      "lr-part2-34",
+      "lr-part2-35",
+      "lr-part2-36",
+      "lr-part2-37",
+      "lr-part2-38",
+      "lr-part2-39",
+      "lr-part2-40",
+      "lr-part3-51",
+      "lr-part3-52",
+      "lr-part3-53",
+      "lr-part3-54",
+      "lr-part3-55",
+      "lr-part3-56",
+      "lr-part3-57",
+      "lr-part4-41",
+      "lr-part4-42",
+      "lr-part4-43",
+      "lr-part4-44",
+      "lr-part4-45",
+      "lr-part4-46",
+      "lr-part2-41",
+      "lr-part2-42",
+      "lr-part2-43",
+      "lr-part2-44",
+      "lr-part2-45",
+      "lr-part2-46",
+      "lr-part2-47",
+      "lr-part2-48",
+      "lr-part2-49",
+      "lr-part3-58",
+      "lr-part3-59",
+      "lr-part3-60",
+      "lr-part3-61",
+      "lr-part3-62",
+      "lr-part3-63",
+      "lr-part3-64",
+      "lr-part3-65",
+      "lr-part4-47",
+      "lr-part4-48",
+      "lr-part4-49",
+      "lr-part4-50",
+      "lr-part4-51",
+      "lr-part4-52",
+      "lr-part4-53",
+      "lr-part2-51",
+      "lr-part2-52",
+      "lr-part2-53",
+      "lr-part2-54",
+      "lr-part2-55",
+      "lr-part2-56",
+      "lr-part2-57",
+      "lr-part2-58",
+      "lr-part2-59",
+      "lr-part2-60",
+      "lr-part3-66",
+      "lr-part3-67",
+      "lr-part3-68",
+      "lr-part3-69",
+      "lr-part3-70",
+      "lr-part3-71",
+      "lr-part3-72",
+      "lr-part3-73",
+      "lr-part4-54",
+      "lr-part4-55",
+      "lr-part4-56",
+      "lr-part4-57",
+      "lr-part4-58",
+      "lr-part4-59",
+      "lr-part4-60",
+      "lr-part2-61",
+      "lr-part2-62",
+      "lr-part2-63",
+      "lr-part2-64",
+      "lr-part2-65",
+      "lr-part2-66",
+      "lr-part2-67",
+      "lr-part2-68",
+      "lr-part2-69",
+      "lr-part2-70",
+      "lr-part3-74",
+      "lr-part3-75",
+      "lr-part3-76",
+      "lr-part3-77",
+      "lr-part3-78",
+      "lr-part3-79",
+      "lr-part3-80",
+      "lr-part3-81",
+      "lr-part4-61",
+      "lr-part4-62",
+      "lr-part4-63",
+      "lr-part4-64",
+      "lr-part4-65",
+      "lr-part4-66",
+      "lr-part4-67",
+      "lr-part2-550-02",
+      "lr-part2-550-03",
+      "lr-part2-550-04",
+      "lr-part2-550-05",
+      "lr-part2-550-06",
+      "lr-part2-550-07",
+      "lr-part2-550-08",
+      "lr-part2-550-09",
+      "lr-part2-550-11",
+      "lr-part2-550-12",
+      "lr-part3-550-01",
+      "lr-part3-550-02",
+      "lr-part3-550-03",
+      "lr-part3-550-04",
+      "lr-part3-550-05",
+      "lr-part3-550-06",
+      "lr-part3-550-07",
+      "lr-part3-550-08",
+      "lr-part3-550-09",
+      "lr-part3-550-10",
+      "lr-part4-550-01",
+      "lr-part4-550-02",
+      "lr-part4-550-03",
+      "lr-part4-550-05",
+      "lr-part4-550-06",
+      "lr-part4-550-07",
+      "lr-part4-550-08"
+    ],
+    "defectFamilies": [
+      {
+        "familyId": "DF-01",
+        "name": "Generic placeholder explanations (plus separate terse/quoted tracking)",
+        "severity": "P1",
+        "passageCount": 58,
+        "questionCount": 174,
+        "ids": [
+          "lr-part3-51",
+          "lr-part3-52",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part3-55",
+          "lr-part3-56",
+          "lr-part3-57",
+          "lr-part4-41",
+          "lr-part4-42",
+          "lr-part4-43",
+          "lr-part4-44",
+          "lr-part4-45",
+          "lr-part4-46",
+          "lr-part3-58",
+          "lr-part3-59",
+          "lr-part3-60",
+          "lr-part3-61",
+          "lr-part3-62",
+          "lr-part3-63",
+          "lr-part3-64",
+          "lr-part3-65",
+          "lr-part4-47",
+          "lr-part4-48",
+          "lr-part4-49",
+          "lr-part4-50",
+          "lr-part4-51",
+          "lr-part4-52",
+          "lr-part4-53",
+          "lr-part3-66",
+          "lr-part3-67",
+          "lr-part3-68",
+          "lr-part3-69",
+          "lr-part3-70",
+          "lr-part3-71",
+          "lr-part3-72",
+          "lr-part3-73",
+          "lr-part4-54",
+          "lr-part4-55",
+          "lr-part4-56",
+          "lr-part4-57",
+          "lr-part4-58",
+          "lr-part4-59",
+          "lr-part4-60",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part3-76",
+          "lr-part3-77",
+          "lr-part3-78",
+          "lr-part3-79",
+          "lr-part3-80",
+          "lr-part3-81",
+          "lr-part4-61",
+          "lr-part4-62",
+          "lr-part4-63",
+          "lr-part4-64",
+          "lr-part4-65",
+          "lr-part4-66",
+          "lr-part4-67"
+        ],
+        "supplementaryTerseOrQuotedCount": 69,
+        "supplementaryTerseOrQuotedIds": [
+          "mega-part3-02",
+          "mega-part3-03",
+          "mega-part3-04",
+          "mega-part4-01",
+          "mega-part4-02",
+          "mega-part4-03",
+          "mega-part4-04",
+          "lr-part3-05",
+          "lr-part3-06",
+          "lr-part3-07",
+          "lr-part4-05",
+          "lr-part3-08",
+          "lr-part3-09",
+          "lr-part4-07",
+          "lr-part4-08",
+          "lr-part2-18",
+          "lr-part2-20",
+          "lr-part3-10",
+          "lr-part3-11",
+          "lr-part3-12",
+          "lr-part3-13",
+          "lr-part3-14",
+          "lr-part4-09",
+          "lr-part4-10",
+          "lr-part4-11",
+          "lr-part4-12",
+          "lr-part4-13",
+          "lr-part4-14",
+          "lr-part4-15",
+          "lr-part2-26",
+          "lr-part2-28",
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-35",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-59",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-550-02",
+          "lr-part2-550-03",
+          "lr-part2-550-04",
+          "lr-part2-550-09",
+          "lr-part2-550-12",
+          "lr-part3-550-01",
+          "lr-part3-550-02",
+          "lr-part3-550-03",
+          "lr-part3-550-04",
+          "lr-part3-550-05",
+          "lr-part3-550-06",
+          "lr-part3-550-07",
+          "lr-part3-550-08",
+          "lr-part3-550-09",
+          "lr-part3-550-10",
+          "lr-part4-550-01",
+          "lr-part4-550-02",
+          "lr-part4-550-03",
+          "lr-part4-550-05",
+          "lr-part4-550-06",
+          "lr-part4-550-07",
+          "lr-part4-550-08"
+        ],
+        "rootCause": "Batch-imported lr-part3-51..81 (31 passages, 93 qs) wrote \"Theo nội dung hội thoại.\" and lr-part4-41..67 (27 passages, 81 qs) wrote \"Theo nội dung bài nói.\"; mega-*/lr-part2-550-*/lr-part4-550-* used terse fragments.",
+        "proposedFix": "Author evidence-grounded Vietnamese explanations citing the exact transcript cue and why key distractors fail. Do NOT overwrite with auto-templated boilerplate.",
+        "runtimeSchemaDependency": "None on schema shape; improves post-submit explanation box in content.js:915 and Review Bank explanation field.",
+        "answerVerification": "Verify keyed answer against actual transcript text BEFORE writing each explanation; re-verify choice letter matches updated answerIndex after Workstream G.",
+        "exitCriteria": "0 placeholder explanations; every explanation cites transcript evidence and remains letter-consistent after any choice reordering."
+      },
+      {
+        "familyId": "DF-02",
+        "name": "English-only or placeholder transcriptTranslation",
+        "severity": "P1",
+        "passageCount": 44,
+        "subCounts": {
+          "englishOnlyLrPart2": 39,
+          "placeholderCorePart3And4": 5
+        },
+        "ids": [
+          "part3-budget-review",
+          "part3-interview-arrangement",
+          "part3-software-upgrade",
+          "part4-safety-announcement",
+          "part4-product-launch",
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70"
+        ],
+        "englishOnlyIds": [
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70"
+        ],
+        "placeholderIds": [
+          "part3-budget-review",
+          "part3-interview-arrangement",
+          "part3-software-upgrade",
+          "part4-safety-announcement",
+          "part4-product-launch"
+        ],
+        "rootCause": "39 held lr-part2-* prompt-only records (plus 1 quarantined: lr-part2-50 = 40 total) copied the English question verbatim into transcriptTranslation; 5 core Part 3/4 records used generic boilerplate \"Hội thoại/thông báo tiếng Anh trong bối cảnh công việc.\".",
+        "proposedFix": "Replace all 39 English-only translations with natural Vietnamese (without appending the answer) and all 5 placeholder translations with complete turn-by-turn/sentence-by-sentence Vietnamese translations.",
+        "runtimeSchemaDependency": "None; feeds post-submit transcript toggle (content.js:890) via pairTranscriptTranslations().",
+        "answerVerification": "Confirm translated question/dialogue preserves exact negation, numbers, times, and speakers from English segments.",
+        "exitCriteria": "100% Vietnamese translation present, no English-only copy, no boilerplate placeholder, no answer spoiler."
+      },
+      {
+        "familyId": "DF-03",
+        "name": "Part 2 stem prints spoken question AND translation appends answer spoiler",
+        "severity": "P1",
+        "passageCount": 30,
+        "ids": [
+          "mega-part2-01",
+          "mega-part2-02",
+          "mega-part2-03",
+          "mega-part2-04",
+          "lr-part2-05",
+          "lr-part2-06",
+          "lr-part2-07",
+          "lr-part2-08",
+          "lr-part2-09",
+          "lr-part2-10",
+          "lr-part2-11",
+          "lr-part2-12",
+          "lr-part2-13",
+          "lr-part2-14",
+          "lr-part2-15",
+          "lr-part2-16",
+          "lr-part2-17",
+          "lr-part2-18",
+          "lr-part2-19",
+          "lr-part2-20",
+          "lr-part2-21",
+          "lr-part2-22",
+          "lr-part2-23",
+          "lr-part2-24",
+          "lr-part2-25",
+          "lr-part2-26",
+          "lr-part2-27",
+          "lr-part2-28",
+          "lr-part2-29",
+          "lr-part2-30"
+        ],
+        "rootCause": "4 mega-part2-* and 26 lr-part2-* records populated q.question with the exact spoken question AND appended \"? - [correct answer]\" in transcriptTranslation.",
+        "proposedFix": "Replace q.question with standard generic Part 2 instruction (\"Choose the most appropriate response.\") and strip the \" - [answer]\" suffix from transcriptTranslation.",
+        "runtimeSchemaDependency": "CRITICAL: Preserves authentic TOEIC Part 2 listening test validity (learners must listen, not read the stem). No code change needed; update review fingerprint awareness before live promotion.",
+        "answerVerification": "Verify stripped Vietnamese question matches the spoken English segment and the remaining choices have exactly one valid conversational response.",
+        "exitCriteria": "0 Part 2 passages expose the spoken question in question/prompt; 0 Part 2 translations leak the answer."
+      },
+      {
+        "familyId": "DF-04",
+        "name": "Part 3 embedded M:/W: turns inside a single segment",
+        "severity": "P1",
+        "passageCount": 31,
+        "ids": [
+          "lr-part3-51",
+          "lr-part3-52",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part3-55",
+          "lr-part3-56",
+          "lr-part3-57",
+          "lr-part3-58",
+          "lr-part3-59",
+          "lr-part3-60",
+          "lr-part3-61",
+          "lr-part3-62",
+          "lr-part3-63",
+          "lr-part3-64",
+          "lr-part3-65",
+          "lr-part3-66",
+          "lr-part3-67",
+          "lr-part3-68",
+          "lr-part3-69",
+          "lr-part3-70",
+          "lr-part3-71",
+          "lr-part3-72",
+          "lr-part3-73",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part3-76",
+          "lr-part3-77",
+          "lr-part3-78",
+          "lr-part3-79",
+          "lr-part3-80",
+          "lr-part3-81"
+        ],
+        "rootCause": "lr-part3-51..81 packed full multi-turn conversations into 1 segment with speaker=\"Dialogue\" and inline \"M:\" / \"W:\" prefixes (all 31 previously verified cleanly splittable).",
+        "proposedFix": "Split each single segment into separate Man/Woman segments preserving exact spoken words and assigning distinct voices for TTS alternation.",
+        "runtimeSchemaDependency": "Directly improves TTS multi-voice playback (buildListeningAudioParts) and transcript turn rendering. Re-check pairTranscriptTranslations() line-count alignment when editing.",
+        "answerVerification": "Concatenate normalized split segment texts and assert 100% exact word match with pre-split text; verify speaker labels match question pronouns (\"the man\"/\"the woman\").",
+        "exitCriteria": "All 31 passages have >= 2 alternating Man/Woman segments, 0 embedded M:/W: prefixes, and aligned Vietnamese translation lines."
+      },
+      {
+        "familyId": "DF-05",
+        "name": "AnswerIndex bias & answer-correctness verification risk",
+        "severity": "P2",
+        "passageCount": 183,
+        "allSameIndexP34Count": 81,
+        "part2Index0Count": 76,
+        "ids": [
+          "mega-part2-01",
+          "mega-part2-02",
+          "mega-part2-03",
+          "mega-part2-04",
+          "mega-part3-01",
+          "mega-part3-02",
+          "mega-part3-03",
+          "mega-part3-04",
+          "mega-part4-01",
+          "mega-part4-02",
+          "mega-part4-03",
+          "mega-part4-04",
+          "lr-part2-05",
+          "lr-part2-06",
+          "lr-part2-07",
+          "lr-part2-08",
+          "lr-part2-09",
+          "lr-part3-05",
+          "lr-part3-06",
+          "lr-part3-07",
+          "lr-part4-05",
+          "lr-part4-06",
+          "lr-part2-10",
+          "lr-part2-11",
+          "lr-part2-12",
+          "lr-part3-08",
+          "lr-part3-09",
+          "lr-part4-07",
+          "lr-part4-08",
+          "lr-part2-13",
+          "lr-part2-14",
+          "lr-part2-15",
+          "lr-part2-16",
+          "lr-part2-17",
+          "lr-part2-18",
+          "lr-part2-19",
+          "lr-part2-20",
+          "lr-part2-21",
+          "lr-part2-22",
+          "lr-part3-10",
+          "lr-part3-11",
+          "lr-part3-12",
+          "lr-part3-13",
+          "lr-part3-14",
+          "lr-part4-09",
+          "lr-part4-10",
+          "lr-part4-11",
+          "lr-part4-12",
+          "lr-part4-13",
+          "lr-part4-14",
+          "lr-part4-15",
+          "lr-part2-23",
+          "lr-part2-24",
+          "lr-part2-25",
+          "lr-part2-26",
+          "lr-part2-27",
+          "lr-part2-28",
+          "lr-part2-29",
+          "lr-part2-30",
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part3-51",
+          "lr-part3-52",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part3-55",
+          "lr-part3-56",
+          "lr-part3-57",
+          "lr-part4-41",
+          "lr-part4-42",
+          "lr-part4-43",
+          "lr-part4-44",
+          "lr-part4-45",
+          "lr-part4-46",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part3-58",
+          "lr-part3-59",
+          "lr-part3-60",
+          "lr-part3-61",
+          "lr-part3-62",
+          "lr-part3-63",
+          "lr-part3-64",
+          "lr-part3-65",
+          "lr-part4-47",
+          "lr-part4-48",
+          "lr-part4-49",
+          "lr-part4-50",
+          "lr-part4-51",
+          "lr-part4-52",
+          "lr-part4-53",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part3-66",
+          "lr-part3-67",
+          "lr-part3-68",
+          "lr-part3-69",
+          "lr-part3-70",
+          "lr-part3-71",
+          "lr-part3-72",
+          "lr-part3-73",
+          "lr-part4-54",
+          "lr-part4-55",
+          "lr-part4-56",
+          "lr-part4-57",
+          "lr-part4-58",
+          "lr-part4-59",
+          "lr-part4-60",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part3-76",
+          "lr-part3-77",
+          "lr-part3-78",
+          "lr-part3-79",
+          "lr-part3-80",
+          "lr-part3-81",
+          "lr-part4-61",
+          "lr-part4-62",
+          "lr-part4-63",
+          "lr-part4-64",
+          "lr-part4-65",
+          "lr-part4-66",
+          "lr-part4-67",
+          "lr-part2-550-02",
+          "lr-part2-550-03",
+          "lr-part2-550-04",
+          "lr-part2-550-05",
+          "lr-part2-550-06",
+          "lr-part2-550-07",
+          "lr-part2-550-08",
+          "lr-part2-550-09",
+          "lr-part2-550-11",
+          "lr-part2-550-12",
+          "lr-part3-550-01",
+          "lr-part3-550-02",
+          "lr-part3-550-03",
+          "lr-part3-550-04",
+          "lr-part3-550-05",
+          "lr-part3-550-06",
+          "lr-part3-550-07",
+          "lr-part3-550-08",
+          "lr-part3-550-09",
+          "lr-part3-550-10",
+          "lr-part4-550-01",
+          "lr-part4-550-02",
+          "lr-part4-550-03",
+          "lr-part4-550-05",
+          "lr-part4-550-06",
+          "lr-part4-550-07",
+          "lr-part4-550-08"
+        ],
+        "rootCause": "Systematic positional generation bias across mega-*, lr-*, and lr-*-550-* batches (e.g., 100% A in lr-part2-*/mega-part2-*, 81/128 held P3/P4 passages with identical answerIndex across all 3 Qs — 82 including quarantined lr-part4-550-04).",
+        "proposedFix": "After content & explanation verification (Workstreams E & F), deterministically rebalance choice order (recording choiceOrderRevision), updating answerIndex and any letter references in explanation. Note Part 2 already shuffles at runtime via p2Perms (content.js:844), so raw data rebalancing primarily benefits Part 3/4 and data hygiene.",
+        "runtimeSchemaDependency": "Re-ordering choices shifts raw answerIndex; any in-flight Listening/Mock session uses stored permutations (p2Perms) and raw answerIndex — MUST be done while releaseEligible === 0 (before promotion).",
+        "answerVerification": "Assert choices[newAnswerIndex] === oldChoices[oldAnswerIndex] byte-for-byte for every single reordered question, and verify explanation text references the new option letter if letters appear.",
+        "exitCriteria": "Batch-level A/B/C(/D) distribution balanced (no batch 100% single-index, minimal all-identical P3/P4 passages) and 100% answer-text preservation verified."
+      },
+      {
+        "familyId": "DF-06",
+        "name": "Missing explicit question.id",
+        "severity": "P2",
+        "passageCount": 192,
+        "questionCount": 414,
+        "ids": [
+          "part3-budget-review",
+          "part3-interview-arrangement",
+          "part3-software-upgrade",
+          "part4-safety-announcement",
+          "part4-product-launch",
+          "part1-technician-inspection",
+          "part1-airport-suitcase",
+          "part1-reception-plant",
+          "part1-photocopier",
+          "mega-part2-01",
+          "mega-part2-02",
+          "mega-part2-03",
+          "mega-part2-04",
+          "mega-part3-01",
+          "mega-part3-02",
+          "mega-part3-03",
+          "mega-part3-04",
+          "mega-part4-01",
+          "mega-part4-02",
+          "mega-part4-03",
+          "mega-part4-04",
+          "lr-part2-05",
+          "lr-part2-06",
+          "lr-part2-07",
+          "lr-part2-08",
+          "lr-part2-09",
+          "lr-part3-05",
+          "lr-part3-06",
+          "lr-part3-07",
+          "lr-part4-05",
+          "lr-part4-06",
+          "lr-part2-10",
+          "lr-part2-11",
+          "lr-part2-12",
+          "lr-part3-08",
+          "lr-part3-09",
+          "lr-part4-07",
+          "lr-part4-08",
+          "lr-part2-13",
+          "lr-part2-14",
+          "lr-part2-15",
+          "lr-part2-16",
+          "lr-part2-17",
+          "lr-part2-18",
+          "lr-part2-19",
+          "lr-part2-20",
+          "lr-part2-21",
+          "lr-part2-22",
+          "lr-part3-10",
+          "lr-part3-11",
+          "lr-part3-12",
+          "lr-part3-13",
+          "lr-part3-14",
+          "lr-part4-09",
+          "lr-part4-10",
+          "lr-part4-11",
+          "lr-part4-12",
+          "lr-part4-13",
+          "lr-part4-14",
+          "lr-part4-15",
+          "lr-part2-23",
+          "lr-part2-24",
+          "lr-part2-25",
+          "lr-part2-26",
+          "lr-part2-27",
+          "lr-part2-28",
+          "lr-part2-29",
+          "lr-part2-30",
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part3-51",
+          "lr-part3-52",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part3-55",
+          "lr-part3-56",
+          "lr-part3-57",
+          "lr-part4-41",
+          "lr-part4-42",
+          "lr-part4-43",
+          "lr-part4-44",
+          "lr-part4-45",
+          "lr-part4-46",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part3-58",
+          "lr-part3-59",
+          "lr-part3-60",
+          "lr-part3-61",
+          "lr-part3-62",
+          "lr-part3-63",
+          "lr-part3-64",
+          "lr-part3-65",
+          "lr-part4-47",
+          "lr-part4-48",
+          "lr-part4-49",
+          "lr-part4-50",
+          "lr-part4-51",
+          "lr-part4-52",
+          "lr-part4-53",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part3-66",
+          "lr-part3-67",
+          "lr-part3-68",
+          "lr-part3-69",
+          "lr-part3-70",
+          "lr-part3-71",
+          "lr-part3-72",
+          "lr-part3-73",
+          "lr-part4-54",
+          "lr-part4-55",
+          "lr-part4-56",
+          "lr-part4-57",
+          "lr-part4-58",
+          "lr-part4-59",
+          "lr-part4-60",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part3-76",
+          "lr-part3-77",
+          "lr-part3-78",
+          "lr-part3-79",
+          "lr-part3-80",
+          "lr-part3-81",
+          "lr-part4-61",
+          "lr-part4-62",
+          "lr-part4-63",
+          "lr-part4-64",
+          "lr-part4-65",
+          "lr-part4-66",
+          "lr-part4-67",
+          "lr-part2-550-02",
+          "lr-part2-550-03",
+          "lr-part2-550-04",
+          "lr-part2-550-05",
+          "lr-part2-550-06",
+          "lr-part2-550-07",
+          "lr-part2-550-08",
+          "lr-part2-550-09",
+          "lr-part2-550-11",
+          "lr-part2-550-12",
+          "lr-part3-550-01",
+          "lr-part3-550-02",
+          "lr-part3-550-03",
+          "lr-part3-550-04",
+          "lr-part3-550-05",
+          "lr-part3-550-06",
+          "lr-part3-550-07",
+          "lr-part3-550-08",
+          "lr-part3-550-09",
+          "lr-part3-550-10",
+          "lr-part4-550-01",
+          "lr-part4-550-02",
+          "lr-part4-550-03",
+          "lr-part4-550-05",
+          "lr-part4-550-06",
+          "lr-part4-550-07",
+          "lr-part4-550-08"
+        ],
+        "rootCause": "512/512 missing-passage questions (664/710 across the full 337-passage library; only 46 reserve questions have q.id) were authored without explicit question IDs.",
+        "proposedFix": "Assign deterministic stable IDs following existing convention listening:<passageId>:<1-based-index> (matching batch025-part2-*:1).",
+        "runtimeSchemaDependency": "HIGH (verified in assets/js/modules/review-bank.js:40-41): questionReviewKey(\"listening\", pid, qi, q) switches from listening:${pid}:q${idx} to listening:${pid}:${qid} once q.id is present! Safe to backfill while releaseEligible === 0; if any legacy pre-6C.2A records exist, review-bank migration note is required (migrateGrammarReviewBank only handles Grammar).",
+        "answerVerification": "Assert 100% uniqueness across all 710 questions, deterministic 1:1 mapping from (passageId, qi) -> q.id, and zero changes to question content.",
+        "exitCriteria": "0 missing q.id across promoted passages; uniqueness test passes; Mock Test key compatibility (`L:${it.id}:${qi}` in learn.js:2013) verified."
+      },
+      {
+        "familyId": "DF-07",
+        "name": "Prompt-only legacy question schema",
+        "severity": "P2",
+        "passageCount": 124,
+        "questionCount": 274,
+        "ids": [
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part3-51",
+          "lr-part3-52",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part3-55",
+          "lr-part3-56",
+          "lr-part3-57",
+          "lr-part4-41",
+          "lr-part4-42",
+          "lr-part4-43",
+          "lr-part4-44",
+          "lr-part4-45",
+          "lr-part4-46",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part3-58",
+          "lr-part3-59",
+          "lr-part3-60",
+          "lr-part3-61",
+          "lr-part3-62",
+          "lr-part3-63",
+          "lr-part3-64",
+          "lr-part3-65",
+          "lr-part4-47",
+          "lr-part4-48",
+          "lr-part4-49",
+          "lr-part4-50",
+          "lr-part4-51",
+          "lr-part4-52",
+          "lr-part4-53",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part3-66",
+          "lr-part3-67",
+          "lr-part3-68",
+          "lr-part3-69",
+          "lr-part3-70",
+          "lr-part3-71",
+          "lr-part3-72",
+          "lr-part3-73",
+          "lr-part4-54",
+          "lr-part4-55",
+          "lr-part4-56",
+          "lr-part4-57",
+          "lr-part4-58",
+          "lr-part4-59",
+          "lr-part4-60",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part3-76",
+          "lr-part3-77",
+          "lr-part3-78",
+          "lr-part3-79",
+          "lr-part3-80",
+          "lr-part3-81",
+          "lr-part4-61",
+          "lr-part4-62",
+          "lr-part4-63",
+          "lr-part4-64",
+          "lr-part4-65",
+          "lr-part4-66",
+          "lr-part4-67",
+          "lr-part2-550-02",
+          "lr-part2-550-03",
+          "lr-part2-550-04",
+          "lr-part2-550-05",
+          "lr-part2-550-06",
+          "lr-part2-550-07",
+          "lr-part2-550-08",
+          "lr-part2-550-09",
+          "lr-part2-550-11",
+          "lr-part2-550-12",
+          "lr-part3-550-01",
+          "lr-part3-550-02",
+          "lr-part3-550-03",
+          "lr-part3-550-04",
+          "lr-part3-550-05",
+          "lr-part3-550-06",
+          "lr-part3-550-07",
+          "lr-part3-550-08",
+          "lr-part3-550-09",
+          "lr-part3-550-10",
+          "lr-part4-550-01",
+          "lr-part4-550-02",
+          "lr-part4-550-03",
+          "lr-part4-550-05",
+          "lr-part4-550-06",
+          "lr-part4-550-07",
+          "lr-part4-550-08"
+        ],
+        "rootCause": "Legacy batches (lr-part2-31..70, lr-part3-51..81, lr-part4-41..67, lr-*-550-*) stored stem in q.prompt instead of q.question (280 prompt-only questions total across 243 missing: 274 in HOLD + 6 in 4 QUARANTINE passages).",
+        "proposedFix": "Normalize q.prompt -> q.question consistently (and keep runtime getListeningQuestionText() fallback in shared.js:445 untouched for backwards compatibility).",
+        "runtimeSchemaDependency": "Runtime already supports both via getListeningQuestionText(q) = q?.question ?? q?.prompt ?? \"\" (LIS-01). Normalization cleans data schema and simplifies future editorial tooling.",
+        "answerVerification": "Assert getListeningQuestionText(after) === getListeningQuestionText(before) for every non-Part-2-stem-leak question.",
+        "exitCriteria": "All remediated passages use canonical q.question field; getListeningQuestionText() fallback remains intact."
+      },
+      {
+        "familyId": "DF-08",
+        "name": "Weak, easy, or unrelated distractors",
+        "severity": "P2",
+        "passageCount": 5,
+        "ids": [
+          "part1-technician-inspection",
+          "part1-airport-suitcase",
+          "part1-reception-plant",
+          "part1-photocopier",
+          "lr-part4-42"
+        ],
+        "scopeNote": "Only confirmed via pixel/pilot review on 4 HOLD Part 1 passages + lr-part4-42 Q3; remaining ~187 non-pilot HOLD passages have NOT yet undergone deep distractor-plausibility human reading.",
+        "rootCause": "Early Part 1 authoring prioritized clearly-absent scenes (e.g., waiter/stacked chairs) over subtle visual traps; some Part 4 Qs (e.g., lr-part4-42 Q3) used obviously unrelated roles.",
+        "proposedFix": "Establish owner distractor-difficulty bar first (keep easy items for A2–B1 warm-up vs upgrade to subtle TOEIC traps); rewrite distractors only after policy approval.",
+        "runtimeSchemaDependency": "Rewriting choice text changes questionFingerprint() in review-bank.js:18-23; safe before promotion.",
+        "answerVerification": "Verify new distractors are unambiguously FALSE against the photo/transcript (zero accidental double-correct answers!).",
+        "exitCriteria": "Independent human reviewer confirms exactly one best answer and plausible same-type distractors."
+      },
+      {
+        "familyId": "DF-09",
+        "name": "Generic or inaccurate titles/metadata",
+        "severity": "P3",
+        "passageCount": 31,
+        "subCounts": {
+          "genericPartXPrefixTitles": 27,
+          "part1TitleOrAltMismatches": 4
+        },
+        "ids": [
+          "part1-technician-inspection",
+          "part1-airport-suitcase",
+          "part1-reception-plant",
+          "part1-photocopier",
+          "lr-part2-550-02",
+          "lr-part2-550-03",
+          "lr-part2-550-04",
+          "lr-part2-550-05",
+          "lr-part2-550-06",
+          "lr-part2-550-07",
+          "lr-part2-550-08",
+          "lr-part2-550-09",
+          "lr-part2-550-11",
+          "lr-part2-550-12",
+          "lr-part3-550-01",
+          "lr-part3-550-02",
+          "lr-part3-550-03",
+          "lr-part3-550-04",
+          "lr-part3-550-05",
+          "lr-part3-550-06",
+          "lr-part3-550-07",
+          "lr-part3-550-08",
+          "lr-part3-550-09",
+          "lr-part3-550-10",
+          "lr-part4-550-01",
+          "lr-part4-550-02",
+          "lr-part4-550-03",
+          "lr-part4-550-05",
+          "lr-part4-550-06",
+          "lr-part4-550-07",
+          "lr-part4-550-08"
+        ],
+        "rootCause": "Batch 550 used template titles (\"Part 2: Office Question\", \"Part 3: ...\", \"Part 4: ...\") and 4 Part 1 items carry inaccurate/over-claimed titles (e.g., \"Collecting printed documents\" on photocopier photo).",
+        "proposedFix": "Replace generic titles with descriptive topic titles (without leaking Part 1/2 answers when shown) and fix the 4 Part 1 titles/alts per Group F.",
+        "runtimeSchemaDependency": "Note content.js:882/885 already hides Part 1 titles until confirmed/done; Part 2/3/4 titles appear in dropdown & cards.",
+        "answerVerification": "Confirm new titles do not spoil the answer for Part 1/2 items.",
+        "exitCriteria": "No misleading Part 1 title; no bare \"Part X: ... Question\" boilerplate titles."
+      },
+      {
+        "familyId": "DF-10",
+        "name": "Missing or incomplete (summary/truncated) Vietnamese transcriptTranslation",
+        "severity": "P2",
+        "passageCount": 96,
+        "missingCompletelyCount": 0,
+        "untranslatedEnglishOrPlaceholderCount": 44,
+        "shortVietnameseRatioUnder075Count": 52,
+        "ids": [
+          "part3-budget-review",
+          "part3-interview-arrangement",
+          "part3-software-upgrade",
+          "part4-safety-announcement",
+          "part4-product-launch",
+          "mega-part3-04",
+          "lr-part3-05",
+          "lr-part3-06",
+          "lr-part3-07",
+          "lr-part4-05",
+          "lr-part4-06",
+          "lr-part3-08",
+          "lr-part3-09",
+          "lr-part4-07",
+          "lr-part4-08",
+          "lr-part3-10",
+          "lr-part3-11",
+          "lr-part3-13",
+          "lr-part3-14",
+          "lr-part4-09",
+          "lr-part4-10",
+          "lr-part4-11",
+          "lr-part4-12",
+          "lr-part4-13",
+          "lr-part4-14",
+          "lr-part4-15",
+          "lr-part2-31",
+          "lr-part2-32",
+          "lr-part2-33",
+          "lr-part2-34",
+          "lr-part2-35",
+          "lr-part2-36",
+          "lr-part2-37",
+          "lr-part2-38",
+          "lr-part2-39",
+          "lr-part2-40",
+          "lr-part3-53",
+          "lr-part3-54",
+          "lr-part4-42",
+          "lr-part4-44",
+          "lr-part4-45",
+          "lr-part4-46",
+          "lr-part2-41",
+          "lr-part2-42",
+          "lr-part2-43",
+          "lr-part2-44",
+          "lr-part2-45",
+          "lr-part2-46",
+          "lr-part2-47",
+          "lr-part2-48",
+          "lr-part2-49",
+          "lr-part3-58",
+          "lr-part4-47",
+          "lr-part4-48",
+          "lr-part4-49",
+          "lr-part4-50",
+          "lr-part4-51",
+          "lr-part4-52",
+          "lr-part4-53",
+          "lr-part2-51",
+          "lr-part2-52",
+          "lr-part2-53",
+          "lr-part2-54",
+          "lr-part2-55",
+          "lr-part2-56",
+          "lr-part2-57",
+          "lr-part2-58",
+          "lr-part2-59",
+          "lr-part2-60",
+          "lr-part4-54",
+          "lr-part4-55",
+          "lr-part4-56",
+          "lr-part4-57",
+          "lr-part4-59",
+          "lr-part2-61",
+          "lr-part2-62",
+          "lr-part2-63",
+          "lr-part2-64",
+          "lr-part2-65",
+          "lr-part2-66",
+          "lr-part2-67",
+          "lr-part2-68",
+          "lr-part2-69",
+          "lr-part2-70",
+          "lr-part3-74",
+          "lr-part3-75",
+          "lr-part4-61",
+          "lr-part4-62",
+          "lr-part4-63",
+          "lr-part4-64",
+          "lr-part4-65",
+          "lr-part4-66",
+          "lr-part4-67",
+          "lr-part2-550-02",
+          "lr-part2-550-07",
+          "lr-part4-550-03"
+        ],
+        "rootCause": "Zero records are completely blank, but 44 HOLD items are EN-only/placeholder and 52 HOLD Part 2/3/4 items have Vietnamese text shorter than 0.75x English length (many omit final sentences or summarize in third person).",
+        "proposedFix": "Complete sentence-by-sentence/turn-by-turn Vietnamese translations aligned with segments (especially for Part 3/4 where pairTranscriptTranslations() maps segments to lines).",
+        "runtimeSchemaDependency": "Improves post-submit transcript display in content.js:890.",
+        "answerVerification": "Check every number, date, time, location, and speaker action from the English transcript appears accurately in Vietnamese.",
+        "exitCriteria": "No blank, English-only, placeholder, or detail-omitting summary translations remain."
+      }
+    ]
+  },
+  "quarantineReview": {
+    "totalPassages": 4,
+    "note": "No files, passages, or questions deleted; no editorialStatus mutated.",
+    "items": [
+      {
+        "id": "lr-part2-50",
+        "part": "Part 2",
+        "currentEditorialStatus": "missing",
+        "initialTriage": "QUARANTINE_DUPLICATE_OR_MALFORMED",
+        "partnerId": "lr-part2-22",
+        "jaccardSimilarity": 0.714,
+        "structuralEvidence": {
+          "spokenText": "Where can I validate my parking ticket?",
+          "partnerSpokenText": "Can reception validate my parking ticket?",
+          "translation": "Where can I validate my parking ticket?",
+          "title": "Part 2 Q&A: Where can I validate my parking ticket?",
+          "questionField": "prompt",
+          "answerIndex": 0
+        },
+        "riskIfUsedAsIs": "HIGH if unmodified: raw English transcriptTranslation, title prints the full spoken question, Answer-A batch skew, brief explanation, missing q.id.",
+        "phase6c2cReassessment": "IMPORTANT CORRECTION/NUANCE: Side-by-side comparison shows lr-part2-22 asks a Yes/No capability question (\"Can reception validate my parking ticket?\" -> \"Yes, just show your visitor badge.\") while lr-part2-50 asks a Wh-location question (\"Where can I validate my parking ticket?\" -> \"At the reception desk in the lobby.\"). These test DIFFERENT Part 2 listening skills — it is NOT a pure redundant clone.",
+        "recommendation": "REQUIRES_OWNER_CHOICE_HOLD_TO_FIX_OR_QUARANTINE",
+        "recommendedOption": "Option 1 (Preferred for pedagogy): Reclassify to HOLD, fix EN-only translation, title leak, explanation, prompt->question, answerIndex skew, and keep alongside lr-part2-22. Option 2 (Strict hygiene): Quarantine as topic-overlap near-duplicate.",
+        "historyPreservation": "Do NOT delete record or ID. If quarantined, mark editorialStatus=\"quarantined-near-duplicate\" (only in Phase 6C.3 after owner approval) and record supersededBy/relatedId in metadata report."
+      },
+      {
+        "id": "lr-part2-550-01",
+        "part": "Part 2",
+        "currentEditorialStatus": "missing",
+        "initialTriage": "QUARANTINE_DUPLICATE_OR_MALFORMED",
+        "partnerId": "mega-part2-01",
+        "jaccardSimilarity": 0.778,
+        "structuralEvidence": {
+          "spokenText": "Where is the quarterly budget meeting being held?",
+          "partnerSpokenText": "Where is the quarterly budget review being held?",
+          "translation": "Cuộc họp ngân sách quý được tổ chức ở đâu?",
+          "title": "Part 2: Office Question",
+          "questionField": "prompt",
+          "answerIndex": 0
+        },
+        "riskIfUsedAsIs": "True semantic near-duplicate of mega-part2-01 (both ask \"Where is the quarterly budget review/meeting being held?\", both answer \"In Conference Room B...\", both share the exact distractor \"Yes, the budget was approved.\"). Weak generic title, terse explanation, Answer-A skew.",
+        "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Note: mega-part2-01 is cleaner overall (better title/distractor/explanation) but needs its printed stem & spoiler stripped.",
+        "recommendation": "RECOMMEND_QUARANTINE_KEEP_PARTNER",
+        "recommendedOption": "Quarantine lr-part2-550-01 and keep/remediate mega-part2-01 (strip stem leak, spoiler translation, rebalance answerIndex).",
+        "historyPreservation": "Retain record in archive/non-eligible status without deleting ID; log duplicateOf=\"mega-part2-01\" in remediation changelog."
+      },
+      {
+        "id": "lr-part2-550-10",
+        "part": "Part 2",
+        "currentEditorialStatus": "missing",
+        "initialTriage": "QUARANTINE_DUPLICATE_OR_MALFORMED",
+        "partnerId": "lr-part2-56",
+        "jaccardSimilarity": 0.778,
+        "structuralEvidence": {
+          "spokenText": "How many copies of the brochure should I print?",
+          "partnerSpokenText": "How many copies of the handout should I print?",
+          "translation": "Tôi nên in bao nhiêu bản tờ rơi?",
+          "title": "Part 2: Marketing Question",
+          "questionField": "prompt",
+          "answerIndex": 0
+        },
+        "riskIfUsedAsIs": "True semantic near-duplicate of lr-part2-56 (\"How many copies of the brochure/handout should I print?\"), both test identical quantity-response skill at Answer A with terse explanation and generic title.",
+        "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Trade-off note: lr-part2-550-10 already has Vietnamese translation and clean non-leaking title (\"Part 2: Marketing Question\"), whereas lr-part2-56 has untranslated English translation and a truncated question-leaking title! Owner may prefer keeping EITHER one after remediation (keeping lr-part2-56 requires fixing its EN-only translation; keeping lr-part2-550-10 requires expanding its explanation).",
+        "recommendation": "RECOMMEND_QUARANTINE_ONE_OF_PAIR",
+        "recommendedOption": "Quarantine lr-part2-550-10 (consistent with 6C.2B) AND remediate lr-part2-56, OR swap if owner prefers keeping the already-translated lr-part2-550-10 record.",
+        "historyPreservation": "Retain both IDs; never delete; record duplicateOf pointer in remediation changelog."
+      },
+      {
+        "id": "lr-part4-550-04",
+        "part": "Part 4",
+        "currentEditorialStatus": "missing",
+        "initialTriage": "QUARANTINE_DUPLICATE_OR_MALFORMED",
+        "partnerId": "mega-part4-02",
+        "jaccardSimilarity": 0.667,
+        "structuralEvidence": {
+          "spokenText": "Attention shoppers, GreenMart will be closing in 15 minutes. Please bring your final selections to the front registers. As a reminder, all fresh bakery items are 40% off until closing tonight. Thank you for shopping with us, and we look forward to seeing you tomorrow at 7:00 A.M.",
+          "partnerSpokenText": "Good evening, shoppers. Central Market will be closing in 15 minutes at 9:00 P.M. Please bring your final selections to the front checkout lanes. As a reminder, all bakery items are 30 percent off during our final hour. Thank you for shopping with us, and we look forward to seeing you tomorrow at 7:00 A.M.",
+          "translationTruncated": true,
+          "title": "Part 4: Store Closing Announcement",
+          "questionField": "prompt",
+          "answerIndices": [
+            1,
+            1,
+            1
+          ]
+        },
+        "riskIfUsedAsIs": "True semantic near-duplicate of mega-part4-02 (store closing in 15 min, bakery % off, reopen 7:00 A.M.). Worse quality: truncates final sentence in Vietnamese translation, uses quoted-fragment explanations, B/B/B skew, generic title, prompt-only schema.",
+        "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE; mega-part4-02 is strictly stronger (includes 8:45/9:15 time traps, full Vietnamese translation, canonical question field).",
+        "recommendation": "RECOMMEND_QUARANTINE_KEEP_PARTNER",
+        "recommendedOption": "Quarantine lr-part4-550-04; keep & remediate mega-part4-02 (expand explanations, rebalance answerIndex, add q.id).",
+        "historyPreservation": "Retain record & ID with non-eligible status; log duplicateOf=\"mega-part4-02\" in changelog."
+      }
+    ]
+  },
+  "duplicatePolicy": {
+    "scopePassagesChecked": 337,
+    "duplicatePassageIds": 0,
+    "exactDuplicatePairs": [
+      {
+        "pairId": "DUP-EXACT-01",
+        "a": "batch025-part2-client-appointment",
+        "b": "batch025-part2-client-appointment-v2",
+        "currentStatuses": [
+          "reserve-pending-independent-review",
+          "reserve-pending-independent-review"
+        ],
+        "similarity": 1,
+        "v1Defect": "Malformed comprehension-style choices [\"On Wednesday morning\",\"On Thursday afternoon\",\"After the monthly review\"] for a Yes/No request \"Could we move the client appointment to Thursday afternoon?\". Not valid TOEIC Part 2 conversational responses.",
+        "v2Value": "Proper conversational responses [\"The client called this morning.\",\"Let me check the consultant’s calendar first.\",\"It was held in Conference Room B.\"], explicit q.id, full multi-option explanation.",
+        "evidenceSufficientToQuarantineV1": true,
+        "recommendation": "Quarantine/retire v1 (non-eligible editorialStatus, keep ID); keep v2 in reserve-pending-independent-review pending independent review.",
+        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-client-appointment:1) in JSON so history/traceability remains reversible."
+      },
+      {
+        "pairId": "DUP-EXACT-02",
+        "a": "batch025-part2-equipment-status",
+        "b": "batch025-part2-equipment-status-v2",
+        "currentStatuses": [
+          "reserve-pending-independent-review",
+          "reserve-pending-independent-review"
+        ],
+        "similarity": 1,
+        "v1Defect": "Malformed noun-clause meta-choices [\"Whether the replacement printer has arrived\",\"Who approved the purchase\",\"Why the meeting was canceled\"] for \"Has the replacement printer arrived at the branch yet?\".",
+        "v2Value": "Proper conversational responses [\"Yes, it was delivered earlier this morning.\",\"We ordered extra ink cartridges too.\",\"The branch manager is reviewing the purchase request.\"], explicit q.id, detailed distractor analysis.",
+        "evidenceSufficientToQuarantineV1": true,
+        "recommendation": "Quarantine/retire v1; keep v2 in reserve-pending-independent-review pending independent review.",
+        "historyPreservation": "Keep v1 object & ID (listening:batch025-part2-equipment-status:1) in JSON with pointer to v2."
+      }
+    ],
+    "nearDuplicatePairs": [
+      {
+        "pairId": "DUP-NEAR-01",
+        "a": "part2-visitor-parking",
+        "b": "batch027-part2-parking-access",
+        "currentStatuses": [
+          "reserve-pending-independent-review",
+          "reserve-pending-independent-review"
+        ],
+        "similarity": 0.75,
+        "contentComparison": "Near-identical spoken question (\"Where should/can visitors park during the renovation?\"). Different choices & answer wording (\"garage across from main entrance\" vs \"visitor lot behind Building C\"). Note part2-visitor-parking leaks an answer spoiler in transcriptTranslation (\"— Trong nhà để xe...\").",
+        "distinctLearningValue": "LOW (same Wh-word, same noun/context, same expected response type).",
+        "recommendation": "DIFFERENTIATE_OR_QUARANTINE_ONE",
+        "detail": "Keep batch027-part2-parking-access (no spoiler) or keep part2-visitor-parking after stripping spoiler; quarantine the other, OR rewrite one to test a different question type (e.g., Yes/No permission)."
+      },
+      {
+        "pairId": "DUP-NEAR-02",
+        "a": "mega-part2-01",
+        "b": "lr-part2-550-01",
+        "currentStatuses": [
+          "missing",
+          "missing"
+        ],
+        "similarity": 0.778,
+        "contentComparison": "Near-identical (\"Where is the quarterly budget review/meeting being held?\"), same answer core (\"In Conference Room B...\"), identical distractor (\"Yes, the budget was approved.\").",
+        "distinctLearningValue": "NONE (true clone).",
+        "recommendation": "QUARANTINE_B_KEEP_A",
+        "detail": "Quarantine lr-part2-550-01; keep & fix mega-part2-01."
+      },
+      {
+        "pairId": "DUP-NEAR-03",
+        "a": "mega-part4-02",
+        "b": "lr-part4-550-04",
+        "currentStatuses": [
+          "missing",
+          "missing"
+        ],
+        "similarity": 0.667,
+        "contentComparison": "Store-closing announcement template clone (15 min close, bakery discount, reopen 7:00 A.M.). mega-part4-02 has stronger time traps (8:45/9:15) and full translation; lr-part4-550-04 truncates last translated sentence and uses B/B/B.",
+        "distinctLearningValue": "LOW (identical scenario & question structure).",
+        "recommendation": "QUARANTINE_B_KEEP_A",
+        "detail": "Quarantine lr-part4-550-04; keep & fix mega-part4-02."
+      },
+      {
+        "pairId": "DUP-NEAR-04",
+        "a": "lr-part2-22",
+        "b": "lr-part2-50",
+        "currentStatuses": [
+          "missing",
+          "missing"
+        ],
+        "similarity": 0.714,
+        "contentComparison": "A asks Yes/No capability (\"Can reception validate my parking ticket?\" -> \"Yes, just show your visitor badge.\"). B asks Wh-location (\"Where can I validate my parking ticket?\" -> \"At the reception desk in the lobby.\").",
+        "distinctLearningValue": "MODERATE-HIGH (tests two different Part 2 question/response structures despite lexical overlap).",
+        "recommendation": "KEEP_BOTH_AFTER_FIX_OR_OWNER_QUARANTINE",
+        "detail": "Side-by-side review overturns pure-Jaccard quarantine assumption: recommend keeping both after fixing lr-part2-50 defects (EN-only translation, title leak, Answer-A skew, explanation), unless owner mandates strict single-topic rule."
+      },
+      {
+        "pairId": "DUP-NEAR-05",
+        "a": "lr-part2-56",
+        "b": "lr-part2-550-10",
+        "currentStatuses": [
+          "missing",
+          "missing"
+        ],
+        "similarity": 0.778,
+        "contentComparison": "Near-identical (\"How many copies of the handout/brochure should I print?\"), both test quantity response at Answer A.",
+        "distinctLearningValue": "LOW (same skill & phrasing).",
+        "recommendation": "QUARANTINE_B_KEEP_A_OR_SWAP",
+        "detail": "Quarantine one of the pair. Note: lr-part2-56 needs EN-only translation & title leak fixed; lr-part2-550-10 already has VI translation & non-leaking title (needs fuller explanation)."
+      }
+    ],
+    "contentVariantPairs": [
+      {
+        "pairId": "DUP-VAR-01",
+        "a": "part2-visitor-badge",
+        "b": "lr-part2-10",
+        "sim": 0.556,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "Visitor badge at reception vs conference badge at registration booth; distinct settings and distractors."
+      },
+      {
+        "pairId": "DUP-VAR-02",
+        "a": "part2-monitor-delivery-arrival",
+        "b": "batch025-part2-equipment-status",
+        "sim": 0.556,
+        "category": "PARTNER_OF_MALFORMED_V1",
+        "action": "RESOLVED_BY_V1_QUARANTINE",
+        "note": "B is malformed v1 reserve duplicate (covered by DUP-EXACT-02)."
+      },
+      {
+        "pairId": "DUP-VAR-03",
+        "a": "part2-monitor-delivery-arrival",
+        "b": "batch025-part2-equipment-status-v2",
+        "sim": 0.556,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "Monitor (No/Not yet) vs printer (Yes, delivered earlier); opposite polarity and different vocabulary."
+      },
+      {
+        "pairId": "DUP-VAR-04",
+        "a": "mega-part2-01",
+        "b": "lr-part2-31",
+        "sim": 0.5,
+        "category": "SAME_TOPIC_DIFFERENT_OBJECTIVE",
+        "action": "KEEP_BOTH",
+        "note": "Where (location) vs When (time) for quarterly budget review — complementary Part 2 skills."
+      },
+      {
+        "pairId": "DUP-VAR-05",
+        "a": "mega-part4-01",
+        "b": "lr-part4-550-01",
+        "sim": 0.54,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH_WITH_EDIT_REVIEW",
+        "note": "Airport boarding template: BlueSky 412 Vancouver (delay reason + boarding order) vs Flight 214 Singapore (destination + gate + docs)."
+      },
+      {
+        "pairId": "DUP-VAR-06",
+        "a": "lr-part2-09",
+        "b": "lr-part2-550-04",
+        "sim": 0.5,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "Warehouse inspection (direct Because) vs client presentation (indirect reason without Because) — useful contrast."
+      },
+      {
+        "pairId": "DUP-VAR-07",
+        "a": "lr-part2-18",
+        "b": "lr-part2-550-12",
+        "sim": 0.545,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "Both teach \"Why don't we\" suggestion trap, different scenarios (slides over lunch vs sales figures after lunch)."
+      },
+      {
+        "pairId": "DUP-VAR-08",
+        "a": "lr-part2-36",
+        "b": "lr-part2-550-07",
+        "sim": 0.5,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "Express train travel time (How long vs How often trap) vs airport taxi travel time (duration vs location/Yes-No traps)."
+      },
+      {
+        "pairId": "DUP-VAR-09",
+        "a": "lr-part4-42",
+        "b": "lr-part4-550-02",
+        "sim": 0.528,
+        "category": "SAME_TEMPLATE_DIFFERENT_CONTENT",
+        "action": "KEEP_BOTH",
+        "note": "BrightSmile (Sat hours + emergency phone) vs Metro (Mon–Sat hours + billing/nurse) — distinct questions & distractors."
+      }
+    ],
+    "unifiedDedupRules": [
+      "Rule 1 (Exact ID): 0 duplicate passage IDs allowed; never delete retired IDs.",
+      "Rule 2 (Exact Transcript): Normalized exact matches must retain only the highest-quality valid version; archive/quarantine malformed versions.",
+      "Rule 3 (Near-Duplicate Jaccard >= 0.65): Mandatory side-by-side semantic review — do NOT auto-quarantine by Jaccard score alone (proven by lr-part2-22 vs lr-part2-50). Quarantine only when question type, target skill, AND answer structure substantially overlap.",
+      "Rule 4 (Content Variant 0.50–0.65): Keep both by default if they test distinct skills, opposite polarity, different WH-types, or distinct workplace facts; avoid placing both in the same Mock Test run if future pairing rules are added."
+    ]
+  },
+  "part4PracticePolicy": {
+    "passageCount": 10,
+    "totalMockEligibleFalseQuestions": 13,
+    "currentRuntimeBehavior": {
+      "practice": "Shows ALL questions on the passage (4 or 5) in content.js:896.",
+      "mockTest": "Strictly skips q.mockEligible === false in assets/js/modules/learn.js:2012 and :2100, keeping exactly 3 Mock-eligible questions per Part 4 passage.",
+      "reviewBank": "Records every practiced question (including Practice-only Q4/Q5) via recordQuestionReview() in content.js:980."
+    },
+    "recommendation": {
+      "allow4To5InPractice": true,
+      "keepMockLimitAt3PerPassage": true,
+      "reviewBankRetention": "Keep all practiced Practice-only questions in Review Bank using deterministic q.id (never drop or hide once a user has answered them).",
+      "rationale": "Preserves richer inference/main-purpose comprehension practice (Q4/Q5 are pedagogically strong) while keeping Mock Test strictly TOEIC-authentic (3 questions per talk)."
+    },
+    "conditionsBeforeChange": [
+      "Owner confirms whether Practice should display a subtle \"Practice-only\" label (optional UX, NOT required in data) or leave seamless.",
+      "Confirm all 13 Practice-only questions receive q.id, full translation check, and length-cue audit (e.g., part4-office-announcement Q4)."
+    ],
+    "passages": [
+      {
+        "id": "part4-office-announcement",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.52,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What will most likely happen after employees finish packing their belongings?"
+          }
+        ]
+      },
+      {
+        "id": "part4-conference-update",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.51,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What should participants most likely do before attending the afternoon workshop?"
+          }
+        ]
+      },
+      {
+        "id": "part4-safety-announcement",
+        "totalQuestions": 5,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 2,
+        "transcriptTranslationRatio": 0.12,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What will a visitor most likely need before entering the inspection zone?"
+          },
+          {
+            "index": 5,
+            "mockEligible": false,
+            "stem": "What is the main purpose of the announcement?"
+          }
+        ]
+      },
+      {
+        "id": "part4-product-launch",
+        "totalQuestions": 5,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 2,
+        "transcriptTranslationRatio": 0.09,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "Which task will team leaders most likely need to complete before the platform is released?"
+          },
+          {
+            "index": 5,
+            "mockEligible": false,
+            "stem": "What is the speaker mainly discussing?"
+          }
+        ]
+      },
+      {
+        "id": "part4-quarterly-town-hall",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.55,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What can an employee who cannot attend the town hall most likely do afterward?"
+          }
+        ]
+      },
+      {
+        "id": "part4-customer-voicemail",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.47,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What does Natalie most likely expect the company to do first?"
+          }
+        ]
+      },
+      {
+        "id": "part4-warehouse-safety-briefing",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.5,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What should an employee do next after noticing a blocked walkway?"
+          }
+        ]
+      },
+      {
+        "id": "part4-training-registration",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.47,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What will applicants most likely receive after the registration deadline?"
+          }
+        ]
+      },
+      {
+        "id": "part4-travel-service-update",
+        "totalQuestions": 4,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 1,
+        "transcriptTranslationRatio": 0.48,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What should a passenger do next to avoid missing tomorrow's airport shuttle?"
+          }
+        ]
+      },
+      {
+        "id": "part4-quarterly-inventory-report",
+        "totalQuestions": 5,
+        "mockEligibleTrueCount": 3,
+        "mockEligibleFalseCount": 2,
+        "transcriptTranslationRatio": 0.51,
+        "extraQuestions": [
+          {
+            "index": 4,
+            "mockEligible": false,
+            "stem": "What should a branch employee do next if a product code is missing from the system?"
+          },
+          {
+            "index": 5,
+            "mockEligible": false,
+            "stem": "What is the main purpose of the manager’s instructions?"
+          }
+        ]
+      }
+    ]
+  },
+  "part1VisualDecisions": {
+    "totalMissingPart1Checked": 8,
+    "nuanceCount": 4,
+    "cleanCount": 4,
+    "items": [
+      {
+        "id": "part1-meeting-documents",
+        "title": "Reviewing documents at a meeting",
+        "alt": "Two coworkers seated at a desk reviewing printed documents together",
+        "keyedStatement": "Two employees are reviewing documents at a table.",
+        "answerIndex": 0,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": false,
+        "decision": {
+          "priority": "P2",
+          "directObservation": "Verified clean visual match in Phase 6C.2B pixel inspection.",
+          "inferenceToAvoid": "None identified on keyed statement.",
+          "keyedAccuracy": "ACCURATE",
+          "titleAltChange": "No change needed; only easy-distractor policy decision and q.id backfill.",
+          "replacePhotoOrWording": "NONE"
+        }
+      },
+      {
+        "id": "part1-warehouse-box",
+        "title": "Organizing warehouse inventory",
+        "alt": "A warehouse worker organizing cartons on storage shelving",
+        "keyedStatement": "A worker is organizing cartons on a warehouse shelf.",
+        "answerIndex": 1,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": false,
+        "decision": {
+          "priority": "P2",
+          "directObservation": "Verified clean visual match in Phase 6C.2B pixel inspection.",
+          "inferenceToAvoid": "None identified on keyed statement.",
+          "keyedAccuracy": "ACCURATE",
+          "titleAltChange": "No change needed; only easy-distractor policy decision and q.id backfill.",
+          "replacePhotoOrWording": "NONE"
+        }
+      },
+      {
+        "id": "part1-technician-inspection",
+        "title": "Repairing an outdoor air conditioner",
+        "alt": "A technician repairing an outdoor air-conditioning unit with a manifold gauge",
+        "keyedStatement": "A technician is repairing an air-conditioning unit outdoors.",
+        "answerIndex": 2,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": true,
+        "decision": {
+          "priority": "P1",
+          "directObservation": "Man in dark teal T-shirt (Spanish HVAC text, mask, glasses, rag in pocket) crouching next to an outdoor Carrier AC unit beside a concrete wall and red satellite dish; hands hold a blue/red manifold pressure gauge connected via hoses to the unit.",
+          "inferenceToAvoid": "Cannot prove active repair/disassembly (no wrench/tool opening unit); checking/inspecting pressure gauges is directly visible.",
+          "keyedAccuracy": "OVER-CLAIMS slightly (\"repairing\" vs reading/inspecting gauges).",
+          "titleAltChange": "Update title (\"Repairing...\" -> \"Inspecting an outdoor air conditioner\"), alt, keyed statement (\"A technician is inspecting an air-conditioning unit outdoors.\"), and explanation.",
+          "replacePhotoOrWording": "WORDING_ONLY"
+        }
+      },
+      {
+        "id": "part1-airport-suitcase",
+        "title": "Traveling through an airport",
+        "alt": "A traveler pulling a wheeled suitcase beside an airport terminal",
+        "keyedStatement": "A traveler is pulling a suitcase through the terminal.",
+        "answerIndex": 3,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": true,
+        "decision": {
+          "priority": "P1",
+          "directObservation": "Woman (cropped below chin) in olive plaid coat and black boots walking left-to-right outdoors on brick pavement/plaza, pulling a black wheeled suitcase, holding a black tote and boarding pass booklet; glass terminal facade blurred behind.",
+          "inferenceToAvoid": "NOT inside the terminal (\"through the terminal\" over-claims interior). Even ATTRIBUTION.csv and alt already say \"beside an airport terminal\".",
+          "keyedAccuracy": "INACCURATE location preposition (\"through the terminal\").",
+          "titleAltChange": "Revise spoken keyed statement to \"A traveler is pulling a suitcase outside an airport terminal.\" (or \"beside\"), update title (\"Traveling outside an airport terminal\") and explanation (\"bên ngoài nhà ga\").",
+          "replacePhotoOrWording": "WORDING_ONLY"
+        }
+      },
+      {
+        "id": "part1-presentation-room",
+        "title": "Preparing a conference room",
+        "alt": "An empty conference room with a projection screen set up at the front",
+        "keyedStatement": "A presentation screen has been set up at the front of the room.",
+        "answerIndex": 0,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": false,
+        "decision": {
+          "priority": "P2",
+          "directObservation": "Verified clean visual match in Phase 6C.2B pixel inspection.",
+          "inferenceToAvoid": "None identified on keyed statement.",
+          "keyedAccuracy": "ACCURATE",
+          "titleAltChange": "No change needed; only easy-distractor policy decision and q.id backfill.",
+          "replacePhotoOrWording": "NONE"
+        }
+      },
+      {
+        "id": "part1-reception-plant",
+        "title": "Watering a plant at reception",
+        "alt": "A woman watering an indoor potted plant with a watering can",
+        "keyedStatement": "A woman is watering a potted plant indoors.",
+        "answerIndex": 1,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": true,
+        "decision": {
+          "priority": "P2",
+          "directObservation": "Young woman in floral headband, plaid shirt, and red apron pouring water from a red watering can into a brown potted plant on a table; stylized black-and-white building-silhouette cutout backdrop.",
+          "inferenceToAvoid": "NO reception desk/counter is visible anywhere in the photo.",
+          "keyedAccuracy": "ACCURATE (\"A woman is watering a potted plant indoors.\").",
+          "titleAltChange": "Change title ONLY from \"Watering a plant at reception\" to \"Watering a potted plant indoors\". Keep keyed statement & alt.",
+          "replacePhotoOrWording": "TITLE_ONLY"
+        }
+      },
+      {
+        "id": "part1-restaurant-setting",
+        "title": "Setting a restaurant table",
+        "alt": "A restaurant employee arranging tableware on a dining table",
+        "keyedStatement": "A restaurant employee is setting the table.",
+        "answerIndex": 2,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": false,
+        "decision": {
+          "priority": "P2",
+          "directObservation": "Verified clean visual match in Phase 6C.2B pixel inspection.",
+          "inferenceToAvoid": "None identified on keyed statement.",
+          "keyedAccuracy": "ACCURATE",
+          "titleAltChange": "No change needed; only easy-distractor policy decision and q.id backfill.",
+          "replacePhotoOrWording": "NONE"
+        }
+      },
+      {
+        "id": "part1-photocopier",
+        "title": "Collecting printed documents",
+        "alt": "An office employee operating a multifunction photocopier",
+        "keyedStatement": "An employee is operating a photocopier.",
+        "answerIndex": 3,
+        "licenseSource": "Pexels licensed-stock (verified in assets/listening/ATTRIBUTION.csv)",
+        "hasVisualOrTitleNuance": true,
+        "decision": {
+          "priority": "P1",
+          "directObservation": "Tight close-up (torso/arms only, no face, no badge, no room context) of a person in striped shirt lifting a white copier/scanner lid with one hand and touching the touchscreen panel with the other index finger. No printed sheets being collected.",
+          "inferenceToAvoid": "\"Collecting printed documents\" is NOT shown; \"employee\" is mildly inferred from context.",
+          "keyedAccuracy": "ACCEPTABLE (\"An employee is operating a photocopier.\") or tighten to \"A person is operating a photocopier.\".",
+          "titleAltChange": "MUST rename title from \"Collecting printed documents\" to \"Operating a photocopier\"; optionally tighten \"employee\" -> \"person\" in spoken statement/alt.",
+          "replacePhotoOrWording": "TITLE_AND_OPTIONAL_WORDING"
+        }
+      }
+    ]
+  },
+  "remediationWorkstreams": [
+    {
+      "order": 1,
+      "code": "A",
+      "name": "Quarantine owner-approved malformed/duplicate passages",
+      "targets": "2 reserve malformed v1 (batch025-part2-*) + owner-confirmed true near-duplicates (lr-part2-550-01, lr-part4-550-04, choice on lr-part2-550-10 vs lr-part2-56, reserve parking pair, optional lr-part2-50)",
+      "dependencies": [],
+      "independent": true,
+      "runtimeCompatibility": "Uses non-eligible editorialStatus (not approved/verified) so LIS-02 automatically excludes them from Practice & Mock Test. Never delete IDs.",
+      "ownerApprovalRequired": true,
+      "batchSizingRationale": "Tiny, high-impact set (~5–7 passages). Execute first so later remediation never wastes effort on retired records."
+    },
+    {
+      "order": 2,
+      "code": "B",
+      "name": "Part 1 visual wording & title corrections",
+      "targets": "4 Part 1 nuance items (part1-technician-inspection, part1-airport-suitcase, part1-reception-plant, part1-photocopier)",
+      "dependencies": [],
+      "independent": true,
+      "runtimeCompatibility": "Zero schema change; remember content.js hides Part 1 title pre-submit. Preserve choiceIds/answerIndex.",
+      "ownerApprovalRequired": true,
+      "batchSizingRationale": "Single atomic batch of 4 passages; easy to diff and verify visually."
+    },
+    {
+      "order": 3,
+      "code": "E",
+      "name": "Split Part 3 embedded M:/W: single-segment transcripts",
+      "targets": "31 lr-part3-51..81 passages",
+      "dependencies": [],
+      "independent": true,
+      "runtimeCompatibility": "Directly affects TTS multi-voice playback and pairTranscriptTranslations() line pairing; MUST precede writing explanations (F) and translation alignment (J) for these 31 items.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "Mechanically verifiable batch (assert concatenated word equality before/after). Split in 1–2 sub-batches of ~15–16."
+    },
+    {
+      "order": 4,
+      "code": "C",
+      "name": "Fix Part 2 printed stems & translation answer spoilers",
+      "targets": "30 missing Part 2 passages (4 mega-part2-* + 26 lr-part2-*) + check reserve part2-visitor-parking spoiler",
+      "dependencies": [
+        "A"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "Restores real TOEIC Part 2 blind-listening validity. Runs before D/I/G so Part 2 translations and question fields are clean.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "Group by generation batch (4 mega + 26 lr-part2) — verify stripped translation has no answer text left."
+    },
+    {
+      "order": 5,
+      "code": "D",
+      "name": "Translate English-only Part 2 transcriptTranslation",
+      "targets": "39–40 lr-part2-* prompt-only passages (excluding quarantined items if any)",
+      "dependencies": [
+        "A",
+        "C"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "No schema change; verifies no Vietnamese answer spoiler is introduced.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "2 sub-batches (~20 passages each) for careful human translation review."
+    },
+    {
+      "order": 6,
+      "code": "J",
+      "name": "Complete placeholder & summary Vietnamese translations + lock Part 4 policy",
+      "targets": "5 core placeholders (part3-budget-review, part3-interview-arrangement, part3-software-upgrade, part4-safety-announcement, part4-product-launch) + 18 candidate P3/P4 summaries + 52 short-ratio HOLD translations",
+      "dependencies": [
+        "A",
+        "E",
+        "C"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "Align translation segments with post-split Part 3 turns (depends on E). Part 4 Practice policy requires owner confirmation before changing mockEligible (default: keep unchanged).",
+      "ownerApprovalRequired": true,
+      "batchSizingRationale": "Start with 5 core placeholders (high value), then 18 core candidate summaries, then remaining 52 HOLD summaries in batches scaled by passage length."
+    },
+    {
+      "order": 7,
+      "code": "I",
+      "name": "Normalize legacy prompt-only fields to canonical question field",
+      "targets": "274–280 prompt-only questions (after A removes quarantined items from active scope)",
+      "dependencies": [
+        "A",
+        "C"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "Keep getListeningQuestionText() fallback in shared.js:445 intact for full backward compatibility.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "Deterministic migration; assert getListeningQuestionText() invariance for every question."
+    },
+    {
+      "order": 8,
+      "code": "F",
+      "name": "Author substantive evidence-grounded explanations",
+      "targets": "58 placeholder passages (174 qs) + 69 terse/quoted-fragment passages",
+      "dependencies": [
+        "A",
+        "E",
+        "D",
+        "J"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "MUST run after transcript splitting (E) and translation completion (J) so cues match final text, and BEFORE or synchronized with answerIndex rebalancing (G) so option letters stay accurate.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "High editorial effort — batch by difficulty/part (~10–15 Part 3/4 passages per reviewable PR, not arbitrary quota)."
+    },
+    {
+      "order": 9,
+      "code": "G",
+      "name": "Rebalance answerIndex bias after answer verification",
+      "targets": "Held passages with 100% single-index or batch A/B skew (up to 183 passages; prioritize 81 P3/P4 all-identical + lr-part2-*/mega-part2-*)",
+      "dependencies": [
+        "A",
+        "F"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "CRITICAL: Perform while releaseEligible === 0. Record choiceOrderRevision and update any option-letter text inside explanations simultaneously. Assert choices[newIdx] === oldChoices[oldIdx].",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "Run deterministically per batch after explanations are reviewed; keep diff strictly auditable."
+    },
+    {
+      "order": 10,
+      "code": "H",
+      "name": "Backfill deterministic unique question.id",
+      "targets": "512 missing-passage questions (and plan separate decision for 152 reserve questions lacking q.id = 664 total)",
+      "dependencies": [
+        "A",
+        "I",
+        "G"
+      ],
+      "independent": false,
+      "runtimeCompatibility": "CRITICAL: Changes Review Bank key format in review-bank.js:40-41 (`listening:${pid}:q${idx}` -> `listening:${pid}:${qid}`). MUST execute BEFORE promoting any passage to approved/verified while releaseEligible === 0. Keep Mock Test _key (`L:${it.id}:${qi}`) compatibility tested.",
+      "ownerApprovalRequired": false,
+      "batchSizingRationale": "Final pre-review structural pass; deterministic, 100% idempotent, zero semantic risk."
+    }
+  ],
+  "dependencyGraph": {
+    "orderedPhases": [
+      "Wave 1 (Parallel, independent): A (Quarantine), B (Part 1 Wording/Title), E (Split Part 3 M:/W:)",
+      "Wave 2 (Part 2 cleanup): C (Part 2 Stem/Spoiler) -> D (Part 2 EN->VI translations)",
+      "Wave 3 (Alignment & schema prep): J (Complete P3/P4 translations + Part 4 policy), I (prompt -> question)",
+      "Wave 4 (Pedagogy & integrity): F (Substantive explanations) -> G (Rebalance answerIndex + sync letters)",
+      "Wave 5 (Identity & release prep): H (Backfill unique q.id) -> Update manifest SHA-1 & cache version -> Independent Review (2nd person) -> Owner Promotion Gate"
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "C",
+        "reason": "Avoid fixing Part 2 items selected for quarantine"
+      },
+      {
+        "from": "A",
+        "to": "D",
+        "reason": "Avoid translating quarantined items"
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "reason": "Ensure spoiler-free clean source before translating remaining items"
+      },
+      {
+        "from": "A",
+        "to": "J",
+        "reason": "Avoid completing translations on quarantined items"
+      },
+      {
+        "from": "E",
+        "to": "J",
+        "reason": "Align Vietnamese lines with split Man/Woman segments"
+      },
+      {
+        "from": "A",
+        "to": "I",
+        "reason": "Normalize active scope only"
+      },
+      {
+        "from": "C",
+        "to": "I",
+        "reason": "Replace Part 2 printed question stems before canonicalizing"
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "reason": "Write explanations referencing final speaker turns"
+      },
+      {
+        "from": "D",
+        "to": "F",
+        "reason": "Consistent Vietnamese terminology across Part 2"
+      },
+      {
+        "from": "J",
+        "to": "F",
+        "reason": "Verify transcript comprehension before authoring explanations"
+      },
+      {
+        "from": "F",
+        "to": "G",
+        "reason": "Sync any option-letter references when reordering choices"
+      },
+      {
+        "from": "I",
+        "to": "H",
+        "reason": "Assign q.id on canonical question schema"
+      },
+      {
+        "from": "G",
+        "to": "H",
+        "reason": "Finalize content/order before locking stable question identity"
+      }
+    ],
+    "combinedMutationRisks": [
+      "Combining E + F + G in one huge commit makes human diff verification impossible and risks silent answer-key mismatch.",
+      "Editing choices/order (G) or q.id (H) AFTER promoting passages to live breaks Review Bank keys (review-bank.js:40-41) and invalidates in-progress Mock sessions (learn.js:2101).",
+      "Modifying data/listening/listening-library.json without updating data/manifest.json integrity SHA-1 (5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0) and DATA_PATHS.listening cache busting causes stale offline data / SHA-1 diagnostic failures."
+    ],
+    "rollbackAndValidation": [
+      "Snapshot SHA-256 of data/listening/listening-library.json, data/**, and assets/listening/** before and after each wave.",
+      "Keep Phase 6C.3 edits strictly in separate scoped commits per wave so git revert cleanly rolls back one workstream without losing others.",
+      "Assert non-mutation of Reading, Grammar, Vocabulary, Part 5, and assets/listening/** on every data-only wave.",
+      "Verify choices[newIdx] === oldChoices[oldIdx] for every reordered question and concatenated text equality for every split Part 3 segment.",
+      "Never promote editorialStatus to approved/verified until independent review & full QA pass on the remediated wave."
+    ]
+  },
+  "ownerDecisionLedger": [
+    {
+      "decisionId": "DEC-01",
+      "topic": "Reserve malformed v1 exact-duplicate quarantine",
+      "issueOrPassageIds": [
+        "batch025-part2-client-appointment",
+        "batch025-part2-equipment-status"
+      ],
+      "evidence": "Identical transcript/title to -v2 counterparts; v1 uses malformed comprehension/noun-clause choices; v2 uses valid Part 2 responses and explicit q.id.",
+      "recommendedChoice": "Quarantine/retire both v1 records (non-eligible status, keep IDs); retain both -v2 records in reserve pending independent review.",
+      "alternativeChoices": [
+        "Keep v1 as hidden archive only",
+        "Rewrite v1 into distinct items (low ROI)"
+      ],
+      "riskOfEachChoice": "Quarantine: zero learner impact, reversible. Keep active: would fail TOEIC Part 2 validity if ever promoted.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Workstream A (2 reserve passages); no runtime code change.",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-02",
+      "topic": "True semantic near-duplicate quarantine (missing & reserve)",
+      "issueOrPassageIds": [
+        "lr-part2-550-01",
+        "lr-part4-550-04",
+        "lr-part2-550-10",
+        "part2-visitor-parking",
+        "batch027-part2-parking-access"
+      ],
+      "evidence": "Side-by-side comparison confirms near-identical questions, skills, and answers (sims 0.667–0.778). Note: for lr-part2-56 vs lr-part2-550-10, 550-10 already has VI translation while 56 has EN-only.",
+      "recommendedChoice": "Quarantine lr-part2-550-01, lr-part4-550-04, one of (lr-part2-550-10 / lr-part2-56), and one of reserve parking pair (strip spoiler if keeping part2-visitor-parking).",
+      "alternativeChoices": [
+        "Keep all and rewrite half into distinct scenarios",
+        "Quarantine both members of weak pairs"
+      ],
+      "riskOfEachChoice": "Quarantine: reduces duplicate exposure while preserving history. Rewrite: higher editorial cost, lower ROI.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Workstream A (3–4 passages).",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-03",
+      "topic": "Disposition of lr-part2-50 vs lr-part2-22 (Can vs Where)",
+      "issueOrPassageIds": [
+        "lr-part2-50",
+        "lr-part2-22"
+      ],
+      "evidence": "Jaccard 0.714 due to shared noun phrase (\"validate my parking ticket\"), BUT lr-part2-22 tests Yes/No capability (\"Can reception...\") while lr-part2-50 tests Wh-location (\"Where can I...\").",
+      "recommendedChoice": "Reclassify lr-part2-50 from QUARANTINE to HOLD, fix EN-only translation/title leak/skew/explanation, and keep both.",
+      "alternativeChoices": [
+        "Keep lr-part2-50 quarantined for strict topic-separation hygiene"
+      ],
+      "riskOfEachChoice": "Keep & fix: preserves pedagogical variety, costs 1 small Part 2 edit. Quarantine: slightly simpler cleanup, loses 1 distinct Wh-location item.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Determines whether lr-part2-50 enters Workstreams D/I/F/G/H or A.",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-04",
+      "topic": "Keep all 9 CONTENT_VARIANT pairs",
+      "issueOrPassageIds": [
+        "part2-visitor-badge/lr-part2-10",
+        "part2-monitor-delivery-arrival/batch025-part2-equipment-status-v2",
+        "mega-part2-01/lr-part2-31",
+        "mega-part4-01/lr-part4-550-01",
+        "lr-part2-09/lr-part2-550-04",
+        "lr-part2-18/lr-part2-550-12",
+        "lr-part2-36/lr-part2-550-07",
+        "lr-part4-42/lr-part4-550-02"
+      ],
+      "evidence": "All pairs (excl. malformed v1) test distinct scenarios, WH-words, polarity, or question sets despite sharing TOEIC templates (sims 0.50–0.556).",
+      "recommendedChoice": "Keep all 8 valid variant pairs; apply unified dedup rules so similarity alone never deletes valid items.",
+      "alternativeChoices": [
+        "Prune template siblings to one per scenario"
+      ],
+      "riskOfEachChoice": "Keep: richer Practice pool, minimal repetition across 337 items. Prune: unnecessary content loss.",
+      "ownerConfirmationRequired": false,
+      "implementationImpact": "None (policy lock).",
+      "state": "PROPOSED"
+    },
+    {
+      "decisionId": "DEC-05",
+      "topic": "Part 4 4–5 question Practice & Mock Test policy",
+      "issueOrPassageIds": [
+        "part4-office-announcement",
+        "part4-conference-update",
+        "part4-safety-announcement",
+        "part4-product-launch",
+        "part4-quarterly-town-hall",
+        "part4-customer-voicemail",
+        "part4-warehouse-safety-briefing",
+        "part4-training-registration",
+        "part4-travel-service-update",
+        "part4-quarterly-inventory-report"
+      ],
+      "evidence": "10 core Part 4 passages have 4–5 Qs with 13 flagged mockEligible:false; runtime already shows all in Practice, limits Mock Test to 3/passage (learn.js:2012), and keeps practiced items in Review Bank.",
+      "recommendedChoice": "Allow 4–5 Qs in Practice, keep Mock Test strictly at 3/passage (mockEligible:false on extras), keep all practiced items in Review Bank.",
+      "alternativeChoices": [
+        "Trim all Part 4 passages to 3 Qs (delete/archive 13 Qs)",
+        "Allow 4–5 Qs in Mock Test (violates TOEIC format)"
+      ],
+      "riskOfEachChoice": "Recommended: zero loss, authentic Mock format. Trim: discards 13 strong inference/main-purpose Qs. Allow in Mock: breaks authentic TOEIC timing/structure.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Policy lock; zero data deletion.",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-06",
+      "topic": "Part 1 visual wording/title fixes (4 nuance photos)",
+      "issueOrPassageIds": [
+        "part1-technician-inspection",
+        "part1-airport-suitcase",
+        "part1-reception-plant",
+        "part1-photocopier"
+      ],
+      "evidence": "Direct pixel inspection verified: outdoor pavement vs \"through the terminal\"; gauge inspection vs \"repairing\"; missing reception desk in title; lid/touchscreen vs \"Collecting printed documents\".",
+      "recommendedChoice": "Apply wording/title edits only (no photo replacement needed). Prioritize part1-airport-suitcase, part1-technician-inspection, and part1-photocopier (P1); title-only fix on part1-reception-plant (P2).",
+      "alternativeChoices": [
+        "Replace stock photos with new generated assets (higher cost, unnecessary)"
+      ],
+      "riskOfEachChoice": "Wording-only: fast, faithful to pixels, zero binary asset bloat. Photo replacement: extra cost/attribution work.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Workstream B (4 passages).",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-07",
+      "topic": "Part 1 distractor difficulty bar",
+      "issueOrPassageIds": [
+        "part1-meeting-documents",
+        "part1-warehouse-box",
+        "part1-technician-inspection",
+        "part1-airport-suitcase",
+        "part1-presentation-room",
+        "part1-reception-plant",
+        "part1-restaurant-setting",
+        "part1-photocopier"
+      ],
+      "evidence": "All 8 missing Part 1 passages test clearly absent scenes/objects rather than subtle visual traps (P2 concern).",
+      "recommendedChoice": "Accept current easy distractors for A2–B1 warm-up in initial release, OR authorize optional follow-up hardening batch (do not block Phase 6C.3 Wave 1–2).",
+      "alternativeChoices": [
+        "Rewrite all 24 distractors across 8 Part 1 photos before any promotion"
+      ],
+      "riskOfEachChoice": "Accept: faster release of verified photos, slightly easier practice. Rewrite: higher exam realism, extra audio/text review cycle.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Determines whether Part 1 needs extra distractor authoring in Phase 6C.3.",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "decisionId": "DEC-08",
+      "topic": "Backfill deterministic q.id before promoting any Listening passage",
+      "issueOrPassageIds": [
+        "All 512 missing-passage questions (+ optional 152 reserve questions lacking q.id)"
+      ],
+      "evidence": "review-bank.js:40-41 switches key format from listening:${pid}:q${idx} to listening:${pid}:${qid} once q.id is added.",
+      "recommendedChoice": "Backfill deterministic listening:<passageId>:<1-based-index> while releaseEligible === 0 (before first promotion). Keep Mock Test _key L:${it.id}:${qi} verified.",
+      "alternativeChoices": [
+        "Promote without q.id and migrate later (risks Review Bank orphan/dup keys)"
+      ],
+      "riskOfEachChoice": "Pre-promotion backfill: eliminates future migration hazard cleanly. Defer: guarantees painful live SRS key migration later.",
+      "ownerConfirmationRequired": false,
+      "implementationImpact": "Workstream H; coordinate manifest SHA-1 & DATA_PATHS.listening cache busting.",
+      "state": "PROPOSED"
+    },
+    {
+      "decisionId": "DEC-09",
+      "topic": "Second-person independent review workflow & promotion gate",
+      "issueOrPassageIds": [
+        "All 243 missing + 94 reserve passages"
+      ],
+      "evidence": "223 non-pilot missing passages have NOT received deep semantic reading; no TTS audio playback review (LIS-07) has been executed; releaseEligible is currently 0.",
+      "recommendedChoice": "Lock rule: zero passages move to approved/verified without (1) remediated defects, (2) independent human semantic review, (3) TTS audio spot-check, (4) passing QA + perf gates, and (5) explicit owner approval.",
+      "alternativeChoices": [
+        "Auto-promote structurally clean passages (REJECTED — violates quality baseline)"
+      ],
+      "riskOfEachChoice": "Strict gate: slower ramp-up, high pedagogical integrity. Auto-promote: risks shipping factual/translation/answer defects.",
+      "ownerConfirmationRequired": true,
+      "implementationImpact": "Governs Phase 6C.3 -> promotion transition.",
+      "state": "PENDING_OWNER_CONFIRMATION"
+    }
+  ],
+  "performanceGate": {
+    "baselineMeasuredReadOnly": {
+      "listeningLibraryRawBytes": 949868,
+      "listeningLibraryRawKB": 927.6,
+      "listeningLibraryGzipBytes": 165000,
+      "listeningLibraryGzipKB": 161.1,
+      "nodeJsonParseMsSingleRun": 13.42,
+      "part1ImageCount": 12,
+      "part1ImageTotalBytes": 2907697,
+      "part1ImageTotalMB": 2.77,
+      "part1LoadingStrategy": "loading=\"lazy\" decoding=\"async\" (content.js:872)",
+      "audioDelivery": "Browser SpeechSynthesis TTS (0 bundled MP3 bytes)",
+      "swDataCaching": "sw.js:66 skips data/**; loader.js manages DATA_CACHE_NAME",
+      "listeningCacheBustParam": "NONE currently in assets/js/data/loader.js:279 (unlike reading ?v=2.96.18-r7)",
+      "manifestVersion": "2.96.6",
+      "manifestListeningIntegritySha1": "5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0"
+    },
+    "metricsToCaptureBeforePhase6c3": [
+      "Cold & warm Listening route load time (ms) in Chromium via Playwright",
+      "JSON payload delta (raw + gzip bytes) after expanding explanations & Vietnamese translations",
+      "JS heap memory delta on Listening Practice & Mock Test (lr40/lr100/lr200) screens",
+      "CacheStorage size & SHA-1 integrity verification latency (dataSha1 diagnostic)",
+      "Part 1 image lazy-load behavior (confirm only active image fetched on route open)"
+    ],
+    "thresholdPolicy": "NO arbitrary PASS threshold locked yet — establish browser baselines first in Phase 6C.3 before defining regression tolerances."
+  },
+  "releaseGate": {
+    "nonRegressionScopes": [
+      "Reading, Grammar, Vocabulary, Part 5 data & checksums untouched",
+      "Listening Practice (Part 1–4), Review Bank recording/queue, Mock Test (lr40/lr100/lr200) remain functional",
+      "User SRS, mock history, and IndexedDB progress preserved across schema/data updates",
+      "No bulk eager loading of audio or all Part 1 images",
+      "PWA offline shell (sw.js) and DATA_CACHE_NAME invalidation (manifest SHA-1 + optional ?v= bump on loader.js) verified"
+    ],
+    "mandatoryChecksBeforeAnyPromotion": [
+      "Targeted Wave QA + full npm run lint, npm run build, and npm run qa (executed in Phase 6C.3, NOT in 6C.2C)",
+      "Independent human second-person semantic review of promoted batch",
+      "TTS audio playback/voice check (LIS-07) on Part 1–4 sample including split Part 3 turns",
+      "Explicit owner sign-off flipping PENDING_OWNER_CONFIRMATION decisions"
+    ]
+  },
+  "limitations": [
+    "223 of 243 missing passages (outside the 20-passage pilot) have NOT received deep second-person human semantic reading.",
+    "Zero owner decisions are marked OWNER_CONFIRMED; all decisions remain PROPOSED or PENDING_OWNER_CONFIRMATION.",
+    "No TTS audio synthesis/playback check (LIS-07) was executed in this read-only phase.",
+    "No npm run qa / qa/run_qa.mjs was executed in this strict read-only phase.",
+    "Local sandbox has no .git directory (LOCAL_GIT_UNAVAILABLE); remote commit/deployment status is not inferred.",
+    "Node JSON.parse timing is a single-run reference only, not a browser performance threshold."
+  ]
+}
