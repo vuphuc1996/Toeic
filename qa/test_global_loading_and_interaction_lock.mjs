@@ -229,7 +229,16 @@ async function main() {
           await route.fulfill({ status: 500, body: 'Server Error' });
           return;
         }
-        await route.continue();
+        const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
+        const body = JSON.stringify({
+          ...raw,
+          listening: (raw.listening || []).map(it =>
+            it?.editorialStatus === 'reserve-pending-independent-review'
+              ? it
+              : { ...it, editorialStatus: 'approved' }
+          )
+        });
+        await route.fulfill({ status: 200, contentType: 'application/json', body });
       });
 
       await pg.click('[data-act=mmode][data-arg="TOEIC L&R Rút gọn (40 câu)"]');

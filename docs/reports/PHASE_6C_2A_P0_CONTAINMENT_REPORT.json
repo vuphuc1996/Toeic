@@ -1,0 +1,151 @@
+{
+  "phase": "6C.2A",
+  "title": "Listening P0 Runtime Containment & Prompt Compatibility",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "expectedBaselineHead": "6f044cd8ddfb0a4ba88badf2e92dd6922823813b",
+  "localGitVerified": false,
+  "localGitNote": "Sandbox workspace has no .git directory (git status: fatal: not a git repository).",
+  "candidateBackupSha": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateModified": false,
+  "releaseStatus": {
+    "commit": "NOT_COMMITTED",
+    "push": "NOT_PUSHED",
+    "ciRun": "NOT_TRIGGERED",
+    "deployStatus": "NOT_DEPLOYED"
+  },
+  "protectedBaselines": {
+    "data": {
+      "fileCount": 89,
+      "sha256": "95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332",
+      "unchanged": true
+    },
+    "assetsListening": {
+      "fileCount": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    },
+    "listeningLibraryJson": {
+      "path": "data/listening/listening-library.json",
+      "sha256": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656",
+      "unchanged": true
+    },
+    "swJsModified": false
+  },
+  "listeningInventoryBaseline": {
+    "passages": 337,
+    "segments": 562,
+    "questions": 710,
+    "editorialStatuses": {
+      "approved": 0,
+      "verified": 0,
+      "releaseEligible": 0,
+      "reservePendingIndependentReview": 94,
+      "missing": 243,
+      "other": 0
+    },
+    "questionStemFields": {
+      "hasQuestion": 430,
+      "promptOnly": 280,
+      "missingStem": 0,
+      "byPart": {
+        "Part 1": { "total": 12, "hasQuestion": 12, "promptOnly": 0 },
+        "Part 2": { "total": 145, "hasQuestion": 93, "promptOnly": 52 },
+        "Part 3": { "total": 288, "hasQuestion": 165, "promptOnly": 123 },
+        "Part 4": { "total": 265, "hasQuestion": 160, "promptOnly": 105 }
+      }
+    }
+  },
+  "fixesImplemented": {
+    "LIS_01": {
+      "helper": "getListeningQuestionText(q) in assets/js/modules/shared.js",
+      "resolutionOrder": ["q.question", "q.prompt", ""],
+      "part2PromptRepeatedInAudio": false,
+      "part2PermsPreserved": true,
+      "updatedPaths": [
+        "assets/js/modules/shared.js (buildListeningAudioParts Part 3/4, buildAiPrompt listening)",
+        "assets/js/modules/content.js (listeningQ, listeningSpeakQuestion, listeningConfirm Review Bank snapshot, contentAiPayload listening)",
+        "assets/js/modules/learn.js (Mock Test render/review/snapshot/AI payload)"
+      ]
+    },
+    "LIS_02": {
+      "allowlist": ["approved", "verified"],
+      "helpers": [
+        "LISTENING_RELEASE_STATUSES",
+        "isListeningReleaseEligible(it)",
+        "summarizeListeningInventory(list)"
+      ],
+      "listeningEmptyState": "Thư viện Listening đang trong quá trình kiểm duyệt. Hiện chưa có bài nghe được phê duyệt để phát hành.",
+      "mockTestPreflight": {
+        "modes": { "lr40": 20, "lr100": 50, "lr200": 100 },
+        "errorCode": "LISTENING_MOCK_UNAVAILABLE",
+        "preservesPart5AndWrongModes": true,
+        "preservesMockHistoryCard": true,
+        "preservesLegacyRestoreWithAllowReserve": true,
+        "preservesReviewBankHistory": true
+      },
+      "dataManagementInventoryDisplay": "337 tổng (0 đạt chuẩn phát hành · 94 chờ duyệt độc lập (reserve) · 243 chưa phân loại (missing))"
+    }
+  },
+  "filesChanged": {
+    "runtimeModified": [
+      "assets/js/modules/shared.js",
+      "assets/js/modules/content.js",
+      "assets/js/modules/learn.js",
+      "assets/js/modules/screens.js"
+    ],
+    "qaAdded": [
+      "qa/test_phase6c2a_listening_p0.mjs"
+    ],
+    "qaAndConfigModified": [
+      "package.json",
+      "qa/test_p1a.mjs",
+      "qa/run_qa.mjs",
+      "qa/test_p0.mjs",
+      "qa/test_finalization.mjs",
+      "qa/test_master_task.mjs",
+      "qa/test_global_loading_and_interaction_lock.mjs"
+    ],
+    "reportsAdded": [
+      "docs/reports/PHASE_6C_2A_P0_CONTAINMENT_REPORT.md",
+      "docs/reports/PHASE_6C_2A_P0_CONTAINMENT_REPORT.json"
+    ],
+    "regressionTestAdaptationReason": "Disk data/listening/listening-library.json legitimately contains 0 approved/verified items under LIS-02 and is protected read-only. Five interactive Playwright regression scripts (run_qa.mjs, test_p0.mjs, test_finalization.mjs, test_master_task.mjs, test_global_loading_and_interaction_lock.mjs) were updated strictly inside test browser route handlers to tag non-reserve Listening items as 'approved' in-transit so existing interactive TTS/Part 2/Mock Test/loading regression checks remain active without altering production code or disk data."
+  },
+  "verification": {
+    "build": "PASS",
+    "lint": {
+      "status": "PASS",
+      "runtimeFilesChecked": 25,
+      "qaFilesChecked": 28,
+      "coreJsonChecked": 5,
+      "warnings": 0,
+      "errors": 0
+    },
+    "phase6c2aTest": {
+      "script": "qa/test_phase6c2a_listening_p0.mjs",
+      "status": "PASS",
+      "groups": {
+        "1_real_baseline_and_checksums": "PASS",
+        "2_unmocked_quarantine_and_inventory": "PASS",
+        "3_existing_review_and_history_preserved": "PASS",
+        "4_controlled_editorial_matrix_and_mock_preflight": "PASS",
+        "5_lis01_prompt_only_e2e": "PASS"
+      }
+    },
+    "regressionSuite": {
+      "command": "npm run qa",
+      "totalScripts": 26,
+      "passed": 26,
+      "failed": 0,
+      "note": "All 26 scripts passed across execution chunks after updating qa/test_finalization.mjs (purge CacheStorage before mock route) and qa/test_master_task.mjs (move route from block A to block B)."
+    }
+  },
+  "deferredIssues": [
+    "Editorial review/classification of 243 missing-status and 94 reserve Listening passages",
+    "Listening deduplication, answerIndex rebalancing, and prompt->question schema normalization",
+    "LIS-07 TTS accent/voiceschanged/Pause-Resume improvements",
+    "LIS-06 Review Bank Part 2-4 rawSegments/replay context overhaul",
+    "LIS-08 Listening content enrichment"
+  ]
+}

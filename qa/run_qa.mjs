@@ -45,6 +45,18 @@ function prof(w) {
   return w < 600 ? 'mobile' : w < 1024 ? 'tablet' : w < 1440 ? 'desktop' : 'large';
 }
 
+function buildApprovedListeningFixture() {
+  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
+  return JSON.stringify({
+    ...raw,
+    listening: (raw.listening || []).map(it =>
+      it?.editorialStatus === 'reserve-pending-independent-review'
+        ? it
+        : { ...it, editorialStatus: 'approved' }
+    )
+  });
+}
+
 async function main() {
   fs.mkdirSync('qa/screenshots', { recursive: true });
   const { srv, port } = await startServer();
@@ -187,6 +199,9 @@ async function main() {
       const url = baseUrls[idx];
       const label = idx === 0 ? 'root' : 'subpath_Toeic';
       const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
+      await ctx.route('**/data/listening/listening-library.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      );
       const pg = await ctx.newPage();
 
       // Cross-platform zoom blocking check (viewport meta + gesture/wheel/keydown guards)

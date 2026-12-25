@@ -58,6 +58,18 @@ async function onboardedContext(browser, width = 1366, height = 768) {
   return ctx;
 }
 
+function buildApprovedListeningFixture() {
+  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
+  return JSON.stringify({
+    ...raw,
+    listening: (raw.listening || []).map(it =>
+      it?.editorialStatus === 'reserve-pending-independent-review'
+        ? it
+        : { ...it, editorialStatus: 'approved' }
+    )
+  });
+}
+
 async function main() {
   const { srv, port } = await startServer();
   const baseUrl = `http://127.0.0.1:${port}/index.html`;
@@ -234,9 +246,20 @@ async function main() {
       assert(postShardTxt.includes('Shard lỗi: 0') && postShardTxt.includes('Thực tế đọc được: 2.454'), `Unexpected shard scan result: ${postShardTxt}`);
 
       // Mock Test lr40 Pause -> Resume -> Reload + lr200 build + Auto-submit on timer expiry
+      await pg.route('**/data/listening/listening-library.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      );
+      await pg.evaluate(async () => {
+        if ('caches' in window) {
+          const keys = await caches.keys();
+          for (const k of keys) await caches.delete(k);
+        }
+      });
       await pg.goto(baseUrl + '#/mocktest');
+      await pg.reload();
       await pg.waitForSelector('[data-act=mmode]');
       await pg.click('[data-act=mmode][data-arg="TOEIC L&R Rút gọn (40 câu)"]');
+      await pg.waitForFunction(() => (document.getElementById('main')?.innerText || '').includes('40 câu hỏi'));
       await pg.click('[data-act=mstart]');
       await pg.waitForSelector('.qmap button');
       assert.equal(await pg.locator('.qmap button').count(), 40, 'lr40 did not generate 40 questions');

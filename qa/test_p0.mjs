@@ -55,6 +55,18 @@ function installTtsStubCode() {
   };
 }
 
+function buildApprovedListeningFixture() {
+  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
+  return JSON.stringify({
+    ...raw,
+    listening: (raw.listening || []).map(it =>
+      it?.editorialStatus === 'reserve-pending-independent-review'
+        ? it
+        : { ...it, editorialStatus: 'approved' }
+    )
+  });
+}
+
 async function main() {
   const { srv, port } = await startServer();
   const baseUrl = `http://127.0.0.1:${port}/index.html`;
@@ -119,6 +131,9 @@ async function main() {
         }
       });
       await ctx.addInitScript(installTtsStubCode());
+      await ctx.route('**/data/listening/listening-library.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      );
       const pg = await ctx.newPage();
       const errs = [];
       pg.on('pageerror', e => errs.push(String(e)));
@@ -141,7 +156,7 @@ async function main() {
       const sessPermInfo = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const { listeningLibrary } = await import('./assets/js/data/loader.js');
-        const lib = (await listeningLibrary()).filter(x => x?.editorialStatus !== 'reserve-pending-independent-review' && x.part === 'Part 2');
+        const lib = (await listeningLibrary()).filter(x => ['approved', 'verified'].includes(x?.editorialStatus) && x.part === 'Part 2');
         const s = getSession('listening');
         const it0 = lib[0];
         const key0 = 'L:' + it0.id + ':0';
@@ -232,7 +247,7 @@ async function main() {
       const item2 = await pg.evaluate(async () => {
         const { getSession } = await import('./assets/js/modules/sessions.js');
         const { listeningLibrary } = await import('./assets/js/data/loader.js');
-        const lib = (await listeningLibrary()).filter(x => x?.editorialStatus !== 'reserve-pending-independent-review' && x.part === 'Part 2');
+        const lib = (await listeningLibrary()).filter(x => ['approved', 'verified'].includes(x?.editorialStatus) && x.part === 'Part 2');
         const it1 = lib[1];
         const s = getSession('listening');
         return {
@@ -271,7 +286,7 @@ async function main() {
         const slot = await pg.evaluate(async (idx) => {
           const { getSession } = await import('./assets/js/modules/sessions.js');
           const { listeningLibrary } = await import('./assets/js/data/loader.js');
-          const lib = (await listeningLibrary()).filter(x => x?.editorialStatus !== 'reserve-pending-independent-review' && x.part === 'Part 2');
+          const lib = (await listeningLibrary()).filter(x => ['approved', 'verified'].includes(x?.editorialStatus) && x.part === 'Part 2');
           const it = lib[idx];
           const p = getSession('listening').p2Perms['L:' + it.id + ':0'];
           return p.indexOf(it.questions[0].answerIndex);
@@ -292,7 +307,7 @@ async function main() {
       await pg.evaluate(async () => {
         const { setSession, flushSessions, states } = await import('./assets/js/modules/sessions.js');
         const { listeningLibrary } = await import('./assets/js/data/loader.js');
-        const lib = (await listeningLibrary()).filter(x => x?.editorialStatus !== 'reserve-pending-independent-review' && x.part === 'Part 2');
+        const lib = (await listeningLibrary()).filter(x => ['approved', 'verified'].includes(x?.editorialStatus) && x.part === 'Part 2');
         const legacyIt = lib[3];
         setSession('listening', {
           state: states.ACTIVE,
@@ -362,6 +377,9 @@ async function main() {
         }
       });
       await ctx.addInitScript(installTtsStubCode());
+      await ctx.route('**/data/listening/listening-library.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      );
       const pg = await ctx.newPage();
       const errs = [];
       pg.on('pageerror', e => errs.push(String(e)));

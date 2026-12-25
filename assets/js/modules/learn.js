@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,states} from './sessions.js';
 import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
@@ -1887,16 +1887,26 @@ function estScore(correct,total){
   return Math.max(5,Math.min(495,raw));
 }
 
+function mockHistoryCard(){
+  const hist=(ctx.progress?.mockHistory||[]).slice(0,10);
+  if(!hist.length)return '';
+  return `<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map((h,hi)=>{const ansMeta=Number.isFinite(h.answered)?` · đã trả lời ${h.answered}/${h.total}`:'';const metaLine=`${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}${ansMeta}`;return h.qids?.length?`<li><button class="item" data-act="mhist" data-arg="${hi}"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span><span class="sm" style="color:var(--blue);font-weight:600">Xem lại →</span></button></li>`:`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span></li>`}).join('')}</ul></section>`;
+}
+
 reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   const m=mk(),qs=ctx.p5||[],total=Math.min(m.limit||qs.length,qs.length);
   const meta=modeMeta(m.mode),modeLabel=meta.label;
   if(mkRestoreErr)return `${head('Thi thử TOEIC','Khôi phục phiên thi thử.')}${badData('Không thể khôi phục phiên thi thử đã lưu.',mkRestoreErr)}<div class="row" style="margin-top:12px"><button class="btn" data-act="mreload">Thử khôi phục lại</button><button class="btn p" data-act="mreset">Bỏ phiên lỗi &amp; tạo đề mới</button></div>`;
-  if(m.err)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
+  if(m.err){
+    if(m.errCode==='LISTENING_MOCK_UNAVAILABLE'){
+      return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}<div class="stack">${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${empty('Mock Test Listening tạm thời chưa khả dụng',m.err,'<button class="btn p" data-act="mmode" data-arg="part5">Làm Part 5 Ngẫu nhiên</button><button class="btn" data-act="mmode" data-arg="wrong">Ôn câu từng sai</button>')}${mockHistoryCard()}</div>`;
+    }
+    return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
+  }
   if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${m.mode==='wrong'?empty('Chưa có câu từng sai nào','Bạn chưa có câu trả lời sai nào trong Part 5 cần ôn lại, hoặc đã trả lời đúng lại các câu trước đó.','<button class="btn p" data-act="mmode" data-arg="part5">Làm Part 5 Ngẫu nhiên</button>'):empty('Chưa có câu hỏi phù hợp','Hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
   const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>m.ans[i]===q.answerIndex).length;
   if(m.state===states.IDLE){
     mockStopTimer();
-    const hist=(ctx.progress?.mockHistory||[]).slice(0,10);
     const sugMin=Math.round((m.limitSec||meta.min*60)/60);
     return `${head('Thi thử TOEIC','Chọn chế độ, thời lượng gợi ý và bắt đầu làm bài.')}
     <div class="stack">
@@ -1908,7 +1918,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
           <button class="btn p" data-act="mstart">Bắt đầu làm bài</button>
         </div>
       </section>
-      ${hist.length?`<section class="card stack"><h3>Lịch sử 10 lần thi gần nhất</h3><ul class="list">${hist.map((h,hi)=>{const ansMeta=Number.isFinite(h.answered)?` · đã trả lời ${h.answered}/${h.total}`:'';const metaLine=`${new Date(h.at).toLocaleString('vi-VN')}${h.durationSec?` · ${fmtSec(h.durationSec)}`:''}${h.limitSec?` / ${Math.round(h.limitSec/60)}p`:''}${ansMeta}`;return h.qids?.length?`<li><button class="item" data-act="mhist" data-arg="${hi}"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span><span class="sm" style="color:var(--blue);font-weight:600">Xem lại →</span></button></li>`:`<li class="item" style="cursor:default"><span class="grow wrap"><b>${esc(modeMeta(h.mode).label)}</b><small>${metaLine}</small></span><span class="badge">${h.good}/${h.total}</span></li>`}).join('')}</ul></section>`:''}
+      ${mockHistoryCard()}
     </div>`;
   }
   if(m.state===states.COMPLETED&&rev){
@@ -1927,7 +1937,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
       <div class="row sp"><span class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</span>${isBlankCur?`<span class="badge badge-warn">Bỏ trống (Chưa trả lời)</span>`:''}</div>
       ${curQ._photo?`<img class="listening-image" src="${esc(curQ._photo)}" alt="${esc(curQ._imageAlt||curQ._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
-      <h3 class="wrap">${esc(curQ.sentence||curQ.question||curQ.prompt||'')}</h3>
+      <h3 class="wrap">${esc(curQ.sentence||getListeningQuestionText(curQ))}</h3>
       ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
       <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur],includeTip:true,dedupeLetterLines:true})}</div>
       <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
@@ -1956,7 +1966,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
     ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
-    <h3 class="wrap">${esc(q.sentence||q.question||q.prompt||'')}</h3>
+    <h3 class="wrap">${esc(q.sentence||getListeningQuestionText(q))}</h3>
     ${permFor(q,m,m.cur).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
   </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
@@ -1993,7 +2003,7 @@ async function buildMockPool(mode){
     const [lis,rds]=await Promise.all([listeningLibrary(),readingLibraryActive()]);
     const lPool=[];
     for(const it of lis){
-      if(!it?.id||it.editorialStatus==='reserve-pending-independent-review')continue;
+      if(!isListeningReleaseEligible(it))continue;
       const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
       const hasAudio=Boolean((it.segments||[]).length||(it.questions||[]).length);
       const qs=it.questions||[];
@@ -2014,7 +2024,19 @@ async function buildMockPool(mode){
         rPool.push({...q,_key:`R:${it.id}:${qi}`,_sec:'R',_part:it.part||'Part 7',_context:ctxTxt});
       }
     }
-    return [...dedupPool(shuffle(lPool)).slice(0,half),...dedupPool(shuffle(rPool)).slice(0,half)];
+    const pickedL=dedupPool(shuffle(lPool));
+    const pickedR=dedupPool(shuffle(rPool));
+    if(pickedL.length<half){
+      const err=new Error(`Hiện có ${pickedL.length}/${half} câu Listening đạt chuẩn phát hành (approved/verified), chưa đủ để tạo đề ${mode.toUpperCase()}. Thư viện Listening đang trong quá trình kiểm duyệt; bạn vẫn có thể làm Part 5 Ngẫu nhiên hoặc Ôn câu từng sai.`);
+      err.code='LISTENING_MOCK_UNAVAILABLE';
+      throw err;
+    }
+    if(pickedR.length<half){
+      const err=new Error(`Hiện có ${pickedR.length}/${half} câu Reading/Part 5 khả dụng, chưa đủ để tạo đề ${mode.toUpperCase()}.`);
+      err.code='READING_MOCK_UNAVAILABLE';
+      throw err;
+    }
+    return [...pickedL.slice(0,half),...pickedR.slice(0,half)];
   }
   return dedupPool(shuffle(cleanP5)).slice(0,20);
 }
@@ -2034,7 +2056,7 @@ export async function mockMode(label, targetEl=null){
     targetEl,
     lockSelector:'[data-act=mmode],[data-act=mreload],[data-act=mreset]',
     fn:async()=>{
-      const m=mkDefault(mode);m.err=null;
+      const m=mkDefault(mode);m.err=null;m.errCode=null;
       try{
         const pool=await buildMockPool(mode);
         if(!isLatestToken('mock',tok))return;
@@ -2044,7 +2066,7 @@ export async function mockMode(label, targetEl=null){
         m.perms=makePerms(ctx.p5);
       }catch(e){
         if(!isLatestToken('mock',tok))return;
-        ctx.p5=[];m.err=String(e?.message||e);
+        ctx.p5=[];m.err=String(e?.message||e);m.errCode=e?.code||'';
       }
       if(!isLatestToken('mock',tok))return;
       m.limit=ctx.p5.length;
@@ -2069,7 +2091,7 @@ async function restoreMockPool(saved, opts={}){
   }
   for(const it of lis){
     if(!it?.id)continue;
-    if(!allowReserve&&it.editorialStatus==='reserve-pending-independent-review')continue;
+    if(!allowReserve&&!isListeningReleaseEligible(it))continue;
     const ctxTxt=(it.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
     const hasAudio=Boolean((it.segments||[]).length||(it.questions||[]).length);
     const qs=it.questions||[];
@@ -2205,7 +2227,7 @@ async function finalizeMock(m){
           sourceTitle:`${q._part||'TOEIC Mock'} (${modeMeta(m.mode).label})`,
           part:q._part||'',
           topic:q.grammarPoint||q.topic||q._part||'',
-          prompt:q.sentence||q.question||q.prompt||'',
+          prompt:q.sentence||getListeningQuestionText(q),
           choices:q.choices||[],
           answerIndex:q.answerIndex,
           explanation:q.explanation||'',
@@ -2392,5 +2414,5 @@ export function mockAiPayload(){
   const review=m.state===states.COMPLETED&&m.ph==='review';
   const perm=permFor(q,m,Math.min(m.cur,Math.max(0,qs.length-1)));
   const dispChoices=perm.map(i=>q.choices[i]);
-  return {sentence:q.sentence||q.question||q.prompt||'',choices:dispChoices,rawChoices:q.choices,perm,rawAnswerIndex:q.answerIndex,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
+  return {sentence:q.sentence||getListeningQuestionText(q),choices:dispChoices,rawChoices:q.choices,perm,rawAnswerIndex:q.answerIndex,review,answerIndex:review?perm.indexOf(q.answerIndex):undefined,explanation:review?q.explanation:undefined};
 }

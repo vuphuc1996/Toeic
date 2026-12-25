@@ -46,6 +46,18 @@ async function onboardedContext(browser, width = 1366, height = 768) {
   return ctx;
 }
 
+function buildApprovedListeningFixture() {
+  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
+  return JSON.stringify({
+    ...raw,
+    listening: (raw.listening || []).map(it =>
+      it?.editorialStatus === 'reserve-pending-independent-review'
+        ? it
+        : { ...it, editorialStatus: 'approved' }
+    )
+  });
+}
+
 async function main() {
   const { srv, port } = await startServer();
   const baseUrl = `http://127.0.0.1:${port}/index.html`;
@@ -206,6 +218,9 @@ async function main() {
     // B. Multi-source Review Bank Integration (Grammar + Listening Part 1 + Reading + MockTest mockWrong) + Unified Review Engine + Buddy Intelligence
     {
       const ctx = await onboardedContext(browser, 1366, 768);
+      await ctx.route('**/data/listening/listening-library.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      );
       const pg = await ctx.newPage();
       const errs = [];
       pg.on('pageerror', e => errs.push(String(e)));

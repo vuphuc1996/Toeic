@@ -330,7 +330,8 @@ export function buildAiPrompt(kind, data={}){
   }
   if(kind==='listening'&&data.title){
     const segs=(data.segments||[]).map(s=>(s.speaker?s.speaker+': ':'')+s.text).join('\n');
-    const q=data.question?`\nCâu hỏi hiện tại: ${data.question}\nCác lựa chọn: ${(data.choices||[]).map((c,i)=>'ABCD'[i]+'. '+c).join(' | ')}`:'';
+    const qTxt=getListeningQuestionText(data);
+    const q=qTxt?`\nCâu hỏi hiện tại: ${qTxt}\nCác lựa chọn: ${(data.choices||[]).map((c,i)=>'ABCD'[i]+'. '+c).join(' | ')}`:'';
     return `Hãy phân tích bài luyện nghe TOEIC (${data.part||''}) "${data.title}".\nTranscript:\n${segs}${q}\nHãy giải thích từ khóa bẫy nghe và ngữ cảnh tình huống công sở.`;
   }
   if(kind==='reading'&&data.title){
@@ -439,6 +440,26 @@ const PART_CUE={
   'Part 4':'Now listen to the talk.'
 };
 
+export const LISTENING_RELEASE_STATUSES=new Set(['approved','verified']);
+export const isListeningReleaseEligible=it=>Boolean(it?.id&&LISTENING_RELEASE_STATUSES.has(String(it.editorialStatus||'').trim()));
+export function getListeningQuestionText(q){
+  const raw=q?.question??q?.prompt??'';
+  return typeof raw==='string'?raw.trim():String(raw||'').trim();
+}
+export function summarizeListeningInventory(list){
+  const items=Array.isArray(list)?list:[];
+  let releaseEligible=0,approved=0,verified=0,reserve=0,missing=0,other=0;
+  for(const it of items){
+    const st=it&&typeof it.editorialStatus==='string'?it.editorialStatus.trim():'';
+    if(!st){missing++;continue}
+    if(st==='approved'){approved++;releaseEligible++;}
+    else if(st==='verified'){verified++;releaseEligible++;}
+    else if(st==='reserve-pending-independent-review'){reserve++;}
+    else{other++;}
+  }
+  return {total:items.length,releaseEligible,approved,verified,reserve,missing,other};
+}
+
 export function buildListeningAudioParts(it, opts={}){
   if(!it)return [];
   const parts=[];
@@ -506,9 +527,10 @@ export function buildListeningAudioParts(it, opts={}){
   }
   if(opts.includeQuestions!==false && (it.questions||[]).length){
     (it.questions||[]).forEach((q,qi)=>{
-      if(q?.question){
+      const qTxt=getListeningQuestionText(q);
+      if(qTxt){
         parts.push({text:`Question ${qi+1}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600,noSplit:true});
-        parts.push({text:q.question,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
+        parts.push({text:qTxt,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
       }
       const ch=q?.choices||[];
       const pList=Array.isArray(opts.perms?.[qi])&&opts.perms[qi].length===ch.length?opts.perms[qi]:(Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i));
