@@ -1,9 +1,11 @@
 {
   "phase": "PHASE_6C_3_1_WAVE_A",
+  "reconciliationPhase": "PHASE_6C_3_1_1_CLOSEOUT",
   "title": "Owner-Approved Listening Quarantine & /data Inventory Counter Closeout Report",
   "repository": "vuphuc1996/Toeic",
   "branch": "main",
   "date": "2026-12-25",
+  "status": "PASS_WITH_HISTORICAL_SNAPSHOT_NOT_VERIFIED",
   "gitStatus": "LOCAL_GIT_UNAVAILABLE",
   "remoteStateNote": "Local sandbox has no .git directory; no remote main HEAD, commit, push, GitHub Actions, deployment, or candidate branch state is claimed.",
   "ownerAuthorization": {
@@ -22,7 +24,15 @@
     "policyAuthorizationOnly": true,
     "blanketReleaseApproval": false,
     "physicalDeletionAuthorized": false,
-    "passagesApprovedOrPromoted": 0
+    "passagesApprovedOrPromoted": 0,
+    "retroactivePathCorrection": {
+      "date": "2026-12-25",
+      "incorrectAllowlistPath": "assets/js/screens/screens.js",
+      "authorizedActualPath": "assets/js/modules/screens.js",
+      "authorizedScope": "Existing Wave A modification at line 436 only (quarantined Listening inventory counter and bilingual label).",
+      "otherRuntimeFilesAuthorized": false,
+      "separateContentJsTypoNote": "Documentation typo referencing assets/js/screens/content.js in Phase 6C.3.0 preflight report does NOT authorize any modification to content.js or other runtime modules."
+    }
   },
   "inventory": {
     "before": {
@@ -110,13 +120,41 @@
       "hasQId": false
     }
   ],
-  "retainedPartners": [
-    "batch025-part2-client-appointment-v2",
-    "batch025-part2-equipment-status-v2",
-    "mega-part2-01",
-    "mega-part4-02",
-    "lr-part2-550-10",
-    "batch027-part2-parking-access"
+  "retainedPartnersLiveCheck": [
+    {
+      "id": "batch025-part2-client-appointment-v2",
+      "editorialStatus": "reserve-pending-independent-review"
+    },
+    {
+      "id": "batch025-part2-equipment-status-v2",
+      "editorialStatus": "reserve-pending-independent-review"
+    },
+    {
+      "id": "mega-part2-01",
+      "editorialStatus": null
+    },
+    {
+      "id": "mega-part4-02",
+      "editorialStatus": null
+    },
+    {
+      "id": "lr-part2-550-10",
+      "editorialStatus": null
+    },
+    {
+      "id": "batch027-part2-parking-access",
+      "editorialStatus": "reserve-pending-independent-review"
+    }
+  ],
+  "unrelatedDuplicateCandidatesUnchanged": [
+    {
+      "id": "lr-part2-50",
+      "editorialStatus": null
+    },
+    {
+      "id": "lr-part2-22",
+      "editorialStatus": null
+    }
   ],
   "preservationVerification": {
     "onlyEditorialStatusChangedOnSixTargets": true,
@@ -126,16 +164,37 @@
     "v2PartnersKeptInReserve": true,
     "lrPart250And22Unchanged": true,
     "qIdsBackfilled": false,
-    "reviewBankMigrationExecuted": false
+    "reviewBankMigrationExecuted": false,
+    "waveAImplementationFilesModifiedInReconciliation": false
   },
   "runtimeUpdates": {
     "releaseAllowlistUnchanged": [
       "approved",
       "verified"
     ],
+    "releaseAllowlistType": "Set",
     "isListeningReleaseEligibleUnchanged": true,
-    "sharedJsChange": "assets/js/modules/shared.js — summarizeListeningInventory() now counts editorialStatus === 'archived-duplicate' separately as 'quarantined' (not 'other').",
-    "screensJsChange": "assets/js/modules/screens.js:436 — /data 'Bài nghe' row now renders '${n(iv.quarantined)} đã cách ly (quarantined)' separately from 'trạng thái khác'."
+    "sharedJsChange": "assets/js/modules/shared.js — summarizeListeningInventory() counts editorialStatus === 'archived-duplicate' separately as 'quarantined' (not 'other').",
+    "screensJsChange": "assets/js/modules/screens.js:436 — /data 'Bài nghe' row renders '${n(iv.quarantined)} đã cách ly (quarantined)' separately from 'trạng thái khác' (retroactively authorized 2026-12-25)."
+  },
+  "testOnlyReconciliation": {
+    "phase": "PHASE_6C_3_1_1",
+    "fileModified": "qa/test_phase6c2a_listening_p0.mjs",
+    "linesUpdated": [
+      "105-113 (add quarantined bucket to statusCounts)",
+      "140 (expected statusCounts: reserve 91, missing 240, quarantined 6, other 0)",
+      "145 (expected data dir tree SHA-256: 72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c)",
+      "205-208 (#/data UI text assertions: 91 reserve, 240 missing, 6 quarantined, no trạng thái khác)",
+      "229 (unitCheck.inv expectation includes quarantined: 6)",
+      "451-459 (controlled fixture #/data breakdown: 1 quarantined, 2 trạng thái khác)"
+    ],
+    "safeguardsPreserved": [
+      "Release eligibility allowlist enforcement (approved/verified only)",
+      "Mock Test lr40/lr100/lr200 preflight rejection and non-leakage into ctx.p5",
+      "Historical Review Bank readability and legacy mockHistory/session restoration",
+      "ctrl-archived-dup exclusion from Practice and Mock Test pools",
+      "LIS-01 prompt-only E2E coverage (Part 2, Part 3, Part 4, Mock Test)"
+    ]
   },
   "reviewBankHistoryCheck": {
     "reviewBankJsModified": false,
@@ -146,24 +205,43 @@
   "checksumsAndManifest": {
     "manifestVersion": "2.96.6",
     "manifestOnlyListeningSha1Changed": true,
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
     "listeningLibrarySha1Before": "5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0",
     "listeningLibrarySha1After": "27666201b6fa61e8c71b813106c6a9ef01782314",
     "listeningLibrarySha256Before": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656",
     "listeningLibrarySha256After": "8eb21a0502409dbf3141992808c3ddc40f12a7f91849a6ba18c5ed295330d579",
     "manifestMatchesCalculatedSha1After": true,
+    "dataTreeSha256DoubleSpace": {
+      "files": 89,
+      "before": "95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332",
+      "after": "72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c"
+    },
     "assetsListeningDir": {
       "files": 13,
       "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
       "matchesBaseline": true
     },
-    "nonAllowlistedDataFiles": {
+    "keyFileSha256": {
+      "assets/js/modules/shared.js": "29d5bca6a9a1fcece5b5eaa4708eeac158d8bf9cd36bca666e7e44588659b19b",
+      "assets/js/modules/screens.js": "a215dffb10d0b2966d69436bfe07adbf6d6e724fa3ef2d7ee193d28af55584b2",
+      "data/manifest.json": "91aff50dab7452a73f4e067525b5df51b296becb20ad0825f38f5a648ce0c0b4",
+      "qa/test_phase6c2a_listening_p0.mjs": "295b356917c4abd979a059a69e4c8b57954d0c6a0a59cb9992379ef12030823f",
+      "qa/test_phase6c3_waveA_quarantine.mjs": "934046a22e1218c4df8ebf7af6928c6881b2a4f9352c66aa0e339ce861be0979"
+    },
+    "nonAllowlistedDataFilesHistoricalCheck": {
       "count": 87,
-      "allByteIdenticalToPreSnapshot": true
+      "waveACheckPassed": true,
+      "liveManifestIntegrityOk": 88,
+      "reconciliationHistoricalSnapshotComparison": "NOT_VERIFIED"
     }
   },
   "workspaceSnapshotControl": {
     "algorithm": "Recursive regular files (incl. hidden files like .github; excluding .git & node_modules), sorted relative paths, format '${sha256} ${relativePath}\\n'",
-    "preChangeSnapshot": {
+    "historicalSnapshotComparisonStatus": "NOT_VERIFIED",
+    "historicalSnapshotNote": "The original pre-Wave-A in-memory per-file SHA-256 map from the earlier Node process is no longer available (no snapshot file was written to disk). Full file-by-file historical diff verification against the pre-Wave-A snapshot is therefore NOT_VERIFIED.",
+    "previouslyRecordedPreChangeSnapshot": {
       "fileCount": 375,
       "totalBytes": 38989160,
       "aggregateSha256": "cfd380d68952b62040d15b61a7fc790260fd59f744bd660c88574a46229c8a9f",
@@ -202,7 +280,13 @@
         }
       }
     },
-    "preReportDiffCheck": {
+    "freshPreWaveBBaselineExcludingSelfReports": {
+      "note": "Deterministic pre-Wave-B baseline excluding the two self-referential Wave A closeout report files to avoid circular hashes. A complete 378-file in-memory SHA-256 snapshot was also captured immediately after saving both closeout reports.",
+      "fileCount": 376,
+      "totalBytes": 39000281,
+      "aggregateSha256": "7c008b8c4c643280c6c91ee32c42ac1a30603f1b161a49ddfb4eb66dc56782ef"
+    },
+    "preWaveAReportedChangeSet": {
       "modified": [
         "assets/js/modules/screens.js",
         "assets/js/modules/shared.js",
@@ -210,15 +294,17 @@
         "data/manifest.json"
       ],
       "added": [
-        "qa/test_phase6c3_waveA_quarantine.mjs"
+        "qa/test_phase6c3_waveA_quarantine.mjs",
+        "docs/reports/PHASE_6C_3_1_LISTENING_WAVE_A_QUARANTINE_REPORT.md",
+        "docs/reports/PHASE_6C_3_1_LISTENING_WAVE_A_QUARANTINE_REPORT.json"
       ],
       "deleted": []
     },
-    "finalReportFilesAdded": [
+    "phase6c311ReconciliationModified": [
+      "qa/test_phase6c2a_listening_p0.mjs",
       "docs/reports/PHASE_6C_3_1_LISTENING_WAVE_A_QUARANTINE_REPORT.md",
       "docs/reports/PHASE_6C_3_1_LISTENING_WAVE_A_QUARANTINE_REPORT.json"
-    ],
-    "postReportSnapshotNote": "After fixing the rbCheck call signature in qa/test_phase6c3_waveA_quarantine.mjs and refreshing these two closeout reports, file count remains 378 (exact 4 modified + 3 added, 0 unexpected, 0 deleted)."
+    ]
   },
   "testsAndChecks": {
     "waveAFocusedTest": {
@@ -226,6 +312,12 @@
       "passed": true,
       "exitCode": 0,
       "output": "{\"status\":\"PASS\",\"quarantinedCount\":6,\"inventory\":{\"approved\":0,\"verified\":0,\"reserve\":91,\"missing\":240,\"quarantined\":6,\"other\":0},\"manifestSha1\":\"27666201b6fa61e8c71b813106c6a9ef01782314\",\"rbCheckOk\":true}"
+    },
+    "phase6c2aListeningP0Test": {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": "PHASE_6C_2A_LISTENING_P0_PASS (1_real_baseline_and_checksums, 2_unmocked_quarantine_and_inventory, 3_existing_review_and_history_preserved, 4_controlled_editorial_matrix_and_mock_preflight, 5_lis01_prompt_only_e2e — all PASS)"
     },
     "lint": {
       "command": "npm run lint",
@@ -238,13 +330,6 @@
       "passed": true,
       "exitCode": 0,
       "output": "> build\n> node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
-    },
-    "legacyPhase6c2aListeningP0Test": {
-      "command": "node qa/test_phase6c2a_listening_p0.mjs",
-      "passed": false,
-      "exitCode": 1,
-      "note": "Unmodified legacy Phase 6C.2A test failed at qa/test_phase6c2a_listening_p0.mjs:140 asserting pre-Wave-A counts ({ approved: 0, verified: 0, reserve: 94, missing: 243, other: 0 }); reflects intentional Wave A quarantine, not a regression.",
-      "outputTail": "PHASE_6C_2A_LISTENING_P0_FAIL AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    approved: 0,\n+   missing: 240,\n+   other: 6,\n+   reserve: 91,\n-   missing: 243,\n-   other: 0,\n-   reserve: 94,\n    verified: 0\n  }\n\n    at main (file:///app/applet/qa/test_phase6c2a_listening_p0.mjs:140:10)\n    at file:///app/applet/qa/test_phase6c2a_listening_p0.mjs:718:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [Object],\n  expected: [Object],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}"
     }
   },
   "unmeasuredAndNonClaims": [
@@ -252,7 +337,8 @@
     "No passage was approved, verified, or released to learners.",
     "No Review Bank migration (phase6c3-listening-srs-id-v1) was executed.",
     "No missing question IDs (664) were backfilled.",
+    "Historical per-file diff against pre-Wave-A in-memory snapshot is NOT_VERIFIED.",
     "No remote GitHub/CI/deployment/candidate branch claims (LOCAL_GIT_UNAVAILABLE)."
   ],
-  "stopBoundary": "Wave A only. Waves B–H remain NOT_STARTED."
+  "stopBoundary": "Phase 6C.3.1.1 closeout complete. Waves B–H remain NOT_STARTED."
 }

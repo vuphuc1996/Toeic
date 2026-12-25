@@ -102,7 +102,7 @@ async function main() {
   const items = rawJson.listening || [];
   let questionsTotal = 0, segmentsTotal = 0, hasQuestion = 0, promptOnly = 0, missingStem = 0;
   const partBreakdown = {};
-  const statusCounts = { approved: 0, verified: 0, reserve: 0, missing: 0, other: 0 };
+  const statusCounts = { approved: 0, verified: 0, reserve: 0, missing: 0, quarantined: 0, other: 0 };
 
   for (const it of items) {
     const st = typeof it?.editorialStatus === 'string' ? it.editorialStatus.trim() : '';
@@ -110,6 +110,7 @@ async function main() {
     else if (st === 'approved') statusCounts.approved++;
     else if (st === 'verified') statusCounts.verified++;
     else if (st === 'reserve-pending-independent-review') statusCounts.reserve++;
+    else if (st === 'archived-duplicate') statusCounts.quarantined++;
     else statusCounts.other++;
 
     segmentsTotal += (it.segments || []).length;
@@ -137,12 +138,12 @@ async function main() {
   assert.equal(hasQuestion, 430);
   assert.equal(promptOnly, 280);
   assert.equal(missingStem, 0);
-  assert.deepEqual(statusCounts, { approved: 0, verified: 0, reserve: 94, missing: 243, other: 0 });
+  assert.deepEqual(statusCounts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const dataHash = dirTreeSha256('data');
   const audioHash = dirTreeSha256('assets/listening');
   assert.equal(dataHash.count, 89);
-  assert.equal(dataHash.sha256, '95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332');
+  assert.equal(dataHash.sha256, '72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c');
   assert.equal(audioHash.count, 13);
   assert.equal(audioHash.sha256, 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1');
   results['1_real_baseline_and_checksums'] = { status: 'PASS', partBreakdown, statusCounts };
@@ -202,8 +203,10 @@ async function main() {
       const lisStatTxt = await pg.innerText('[data-stat-src="Bài nghe"]');
       assert(lisStatTxt.includes('337 tổng'), `Missing 337 total: ${lisStatTxt}`);
       assert(lisStatTxt.includes('0 đạt chuẩn phát hành'), `Missing 0 releaseEligible: ${lisStatTxt}`);
-      assert(lisStatTxt.includes('94 chờ duyệt độc lập (reserve)'), `Missing 94 reserve: ${lisStatTxt}`);
-      assert(lisStatTxt.includes('243 chưa phân loại (missing)'), `Missing 243 missing: ${lisStatTxt}`);
+      assert(lisStatTxt.includes('91 chờ duyệt độc lập (reserve)'), `Missing 91 reserve: ${lisStatTxt}`);
+      assert(lisStatTxt.includes('240 chưa phân loại (missing)'), `Missing 240 missing: ${lisStatTxt}`);
+      assert(lisStatTxt.includes('6 đã cách ly (quarantined)'), `Missing 6 quarantined: ${lisStatTxt}`);
+      assert(!lisStatTxt.includes('trạng thái khác'), `Quarantined items should not be bucketed under trạng thái khác: ${lisStatTxt}`);
       assert(!lisStatTxt.includes('243 hoạt động'), `Misleading "243 hoạt động" still shown: ${lisStatTxt}`);
 
       // Unit check across all 710 real questions using shared.getListeningQuestionText & summarizeListeningInventory
@@ -226,7 +229,7 @@ async function main() {
           nonEmpty
         };
       });
-      assert.deepEqual(unitCheck.inv, { total: 337, releaseEligible: 0, approved: 0, verified: 0, reserve: 94, missing: 243, other: 0 });
+      assert.deepEqual(unitCheck.inv, { total: 337, releaseEligible: 0, approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
       assert.equal(unitCheck.eligibleCount, 0);
       assert.equal(unitCheck.totalQ, 710);
       assert.equal(unitCheck.nonEmpty, 710);
@@ -448,7 +451,7 @@ async function main() {
           assert(!pracIds.includes(badId), `Disallowed item ${badId} leaked into Practice`);
         }
 
-        // #/data breakdown reflects exact counts (26 total = 20 releaseEligible + 1 reserve + 2 missing + 3 other)
+        // #/data breakdown reflects exact counts (26 total = 20 releaseEligible + 1 reserve + 2 missing + 1 quarantined + 2 other)
         await pg.goto(baseUrl + '#/data');
         await pg.waitForFunction(() => document.querySelector('[data-stat-src="Bài nghe"]')?.dataset?.statStatus === 'loaded');
         const statTxt = await pg.innerText('[data-stat-src="Bài nghe"]');
@@ -456,7 +459,8 @@ async function main() {
         assert(statTxt.includes('20 đạt chuẩn phát hành'), statTxt);
         assert(statTxt.includes('1 chờ duyệt độc lập (reserve)'), statTxt);
         assert(statTxt.includes('2 chưa phân loại (missing)'), statTxt);
-        assert(statTxt.includes('3 trạng thái khác'), statTxt);
+        assert(statTxt.includes('1 đã cách ly (quarantined)'), statTxt);
+        assert(statTxt.includes('2 trạng thái khác'), statTxt);
 
         // lr40 with 19 mock-eligible questions MUST fail preflight cleanly!
         await pg.goto(baseUrl + '#/mocktest');
