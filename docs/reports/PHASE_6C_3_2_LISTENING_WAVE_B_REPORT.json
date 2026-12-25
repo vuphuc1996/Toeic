@@ -1,0 +1,797 @@
+{
+  "phase": "PHASE_6C_3_2_WAVE_B",
+  "title": "Part 1 Visual Wording Corrections & Part 3 Dialogue Segmentation Report",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "executionStatus": "PARTIAL",
+  "executionStatusReason": "Wave B implementation, focused test, lint, build, manifest integrity, and snapshot allowlist verification all PASS. Two unmodified pre-Wave-B tests (qa/test_phase6c2a_listening_p0.mjs line 137 and qa/test_phase6c3_waveA_quarantine.mjs line 84) fail strictly on hardcoded pre-Wave-B segmentsTotal === 562 (now 647); modifying old QA tests is forbidden by the Wave B allowlist.",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch state is claimed.",
+  "ownerAuthorization": {
+    "decisionsReferenced": [
+      "DEC-01",
+      "DEC-02",
+      "DEC-03",
+      "DEC-04",
+      "DEC-05",
+      "DEC-06",
+      "DEC-07",
+      "DEC-08",
+      "DEC-09"
+    ],
+    "scope": "Wave B1 (4 Part 1 visual wording corrections) + Wave B2 (31 Part 3 dialogue segmentations: lr-part3-51 through lr-part3-81).",
+    "blanketReleaseApproval": false,
+    "passagesApprovedOrPromoted": 0,
+    "qIdBackfillAuthorized": false,
+    "runtimeCodeChangesAuthorized": false,
+    "imageAssetChangesAuthorized": false
+  },
+  "preWaveBBaselineVerification": {
+    "excludingTwoWaveAReports": {
+      "fileCount": 376,
+      "totalBytes": 39000281,
+      "singleSpaceSha256": "7c008b8c4c643280c6c91ee32c42ac1a30603f1b161a49ddfb4eb66dc56782ef",
+      "doubleSpaceSha256": "e2de170cee09fd23208bbbb21b5eb6315afcfb0629da4aab0e203de0d9516c96",
+      "note": "Exact byte-for-byte match against Phase 6C.3.1.1 closeout baseline under the documented single-space format."
+    },
+    "completeWorkspaceBeforeFirstWrite": {
+      "fileCount": 378,
+      "totalBytes": 39021479,
+      "singleSpaceSha256": "dfad3a6e3e00fade286151a03305d54ede3a1e83044067ae84cf9b6563d4076d",
+      "doubleSpaceSha256": "a675fa6fe81bb92bf236be599747ec4cc31210c210a467dc5fe748f43748bfa2",
+      "dataTreeDoubleSha256": "72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c",
+      "audioTreeDoubleSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "snapshotPersistenceNote": "Saved temporarily outside repository (/tmp/phase6c32_pre_wave_b_snapshot.json) to span separate Node tool invocations, then deleted after final comparison. Zero extra files written inside the repository."
+  },
+  "inventory": {
+    "before": {
+      "totalPassages": 337,
+      "totalQuestions": 710,
+      "totalSegments": 562,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    },
+    "after": {
+      "totalPassages": 337,
+      "totalQuestions": 710,
+      "totalSegments": 647,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    }
+  },
+  "waveB1Part1WordingCorrections": [
+    {
+      "id": "part1-technician-inspection",
+      "arrayIndex": 17,
+      "before": {
+        "title": "Repairing an outdoor air conditioner",
+        "imageAlt": "A technician repairing an outdoor air-conditioning unit with a manifold gauge",
+        "keyedSegmentIndex": 2,
+        "keyedSegmentText": "A technician is repairing an air-conditioning unit outdoors.",
+        "explanation": "Đáp án C: Ảnh chụp cho thấy kỹ thuật viên đang sửa cụm điều hòa ngoài trời và sử dụng đồng hồ đo chuyên dụng. Các lựa chọn còn lại không mô tả hành động đang diễn ra."
+      },
+      "after": {
+        "title": "Inspecting an outdoor air conditioner",
+        "imageAlt": "A technician inspecting an outdoor air-conditioning unit with a manifold gauge",
+        "keyedSegmentIndex": 2,
+        "keyedSegmentText": "A technician is inspecting an air-conditioning unit outdoors.",
+        "explanation": "Đáp án C: Ảnh chụp cho thấy kỹ thuật viên đang kiểm tra cụm điều hòa ngoài trời bằng đồng hồ đo chuyên dụng. Các lựa chọn còn lại không mô tả hành động đang diễn ra."
+      }
+    },
+    {
+      "id": "part1-airport-suitcase",
+      "arrayIndex": 18,
+      "before": {
+        "title": "Traveling through an airport",
+        "imageAlt": "A traveler pulling a wheeled suitcase beside an airport terminal",
+        "keyedSegmentIndex": 3,
+        "keyedSegmentText": "A traveler is pulling a suitcase through the terminal.",
+        "explanation": "Đáp án D: Hành khách đang kéo một chiếc vali có bánh xe qua khu vực nhà ga; lựa chọn D mô tả đúng hành động chính. Ảnh không cho thấy hành khách lên máy bay bằng cầu thang, cân vali tại quầy hay xách nhiều túi mua sắm."
+      },
+      "after": {
+        "title": "Walking outside an airport terminal",
+        "imageAlt": "A traveler pulling a wheeled suitcase beside an airport terminal",
+        "keyedSegmentIndex": 3,
+        "keyedSegmentText": "A traveler is pulling a suitcase outside the terminal.",
+        "explanation": "Đáp án D: Hành khách đang kéo một chiếc vali có bánh xe bên ngoài nhà ga; lựa chọn D mô tả đúng hành động chính. Ảnh không cho thấy hành khách lên máy bay bằng cầu thang, cân vali tại quầy hay xách nhiều túi mua sắm."
+      }
+    },
+    {
+      "id": "part1-reception-plant",
+      "arrayIndex": 20,
+      "before": {
+        "title": "Watering a plant at reception"
+      },
+      "after": {
+        "title": "Watering a potted plant"
+      }
+    },
+    {
+      "id": "part1-photocopier",
+      "arrayIndex": 22,
+      "before": {
+        "title": "Collecting printed documents",
+        "imageAlt": "An office employee operating a multifunction photocopier",
+        "keyedSegmentIndex": 3,
+        "keyedSegmentText": "An employee is operating a photocopier.",
+        "explanation": "Đáp án D: Nhân viên đang thao tác với máy photocopy đa chức năng; lựa chọn D mô tả đúng thiết bị và hoạt động trong ảnh. Các lựa chọn còn lại nói về sửa màn hình máy tính, cất giấy vào tủ hoặc vận hành máy hủy tài liệu."
+      },
+      "after": {
+        "title": "Operating a photocopier",
+        "imageAlt": "A person operating a multifunction photocopier",
+        "keyedSegmentIndex": 3,
+        "keyedSegmentText": "A person is operating a photocopier.",
+        "explanation": "Đáp án D: Một người đang thao tác với máy photocopy đa chức năng; lựa chọn D mô tả đúng thiết bị và hoạt động trong ảnh. Các lựa chọn còn lại nói về sửa màn hình máy tính, cất giấy vào tủ hoặc vận hành máy hủy tài liệu."
+      }
+    }
+  ],
+  "waveB2Part3Segmentation": {
+    "range": "lr-part3-51..lr-part3-81",
+    "passagesSplit": 31,
+    "fourTurnPassages": 23,
+    "threeTurnPassages": 8,
+    "totalCanonicalTurns": 116,
+    "segmentFormula": "562 - 31 + 116 = 647",
+    "canonicalMapping": {
+      "M:": {
+        "speaker": "Man",
+        "voice": "male"
+      },
+      "W:": {
+        "speaker": "Woman",
+        "voice": "female"
+      }
+    },
+    "exactNormalizedRoundtripMatches": "31/31",
+    "vietnameseAlignment1to1": "31/31",
+    "vietnameseTranslationsByteIdentical": true,
+    "anomalies": 0,
+    "passages": [
+      {
+        "id": "lr-part3-51",
+        "arrayIndex": 217,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "a207ebb65e79f264762804384c5094672489210de2c2647b0e85f0eb7ddcda40",
+        "trSha256": "73f653801521d4b859b3717819bb9d476a510fb991a0b1d39200151f63f1316b"
+      },
+      {
+        "id": "lr-part3-52",
+        "arrayIndex": 218,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "943558030e5688827ab5869f57c694cd21f2981428955f4742991d8e2ca7cf50",
+        "trSha256": "e74f3252932a7ee8a9582992b8671c1a25ce63a9c82ef7ff3dc6bd40183e50df"
+      },
+      {
+        "id": "lr-part3-53",
+        "arrayIndex": 219,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "20d316a3d238c5db6f4dce61b6333af3387f73ba9b9c5ca467e64f8c2b4f4321",
+        "trSha256": "4c49bfda689541c8dca6f3d01986f876787c9895e2334967c214639733214ab7"
+      },
+      {
+        "id": "lr-part3-54",
+        "arrayIndex": 220,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "2e10b9eeb7ca06fae9ac5b80894f2eb97334c821a0e4ffb7ac132453ad4c605a",
+        "trSha256": "df820158828936dde37ef691eda4324a59edb57422c272ae8e5ecba1e19e8623"
+      },
+      {
+        "id": "lr-part3-55",
+        "arrayIndex": 221,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "a3ebed5f32d7320ae5d25f41b188dbe26939c26ba73569fad6ddf5ddc30cf9ea",
+        "trSha256": "22a850c6fab44658aa9cf943cefa29a8660935379ae65fc92d7696c4be2142b9"
+      },
+      {
+        "id": "lr-part3-56",
+        "arrayIndex": 222,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "f312d01f96a4dd3d0af2128bc8076e96b840291e66799db1b2ccbee52cb151ba",
+        "trSha256": "5512618af8712e1832e3321834e8cc70256d942aea7e1dc6529f7954fc232127"
+      },
+      {
+        "id": "lr-part3-57",
+        "arrayIndex": 223,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "02a7134f40c0ee2b6962de37bda373bd290b936cc25e434c03b5611b2d315607",
+        "trSha256": "93a7cbd71313d5ef4fc5aad01838100032c25c395770253e1b8f6f97d58af0df"
+      },
+      {
+        "id": "lr-part3-58",
+        "arrayIndex": 240,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "0ba997706fe74eb65ec9ed9c32582c6e46bd567ea40e03d9906cb5006c3d5bc5",
+        "trSha256": "4861f008b1222e6b363bac51a8618354102c1a3cd4ea5e8576c03d4942f2e050"
+      },
+      {
+        "id": "lr-part3-59",
+        "arrayIndex": 241,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "704f80a62179494c92f97fc922db131f31455e86635ff750c97ad2284fd9a772",
+        "trSha256": "0446d099c934f95199c58b2bc79286c0b602facbc4ad02c6583b3ac617f44fd8"
+      },
+      {
+        "id": "lr-part3-60",
+        "arrayIndex": 242,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "5025281dc696b7a402792eff471304228b1da33728cbb8825d41f52f09157892",
+        "trSha256": "b4e283b3375957ed165417657dccf9915c317d503f7da12f7ce5ddb63a08aac2"
+      },
+      {
+        "id": "lr-part3-61",
+        "arrayIndex": 243,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "11fe3f494c9d28b22beb9ff871a71c05768bbdf87011c76c067949fbff921c0d",
+        "trSha256": "86ccff0f37ebcf8ee71a6cde4c1713217cebe3fa1485a54a2c48b3262b4cd1a7"
+      },
+      {
+        "id": "lr-part3-62",
+        "arrayIndex": 244,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "8f1945c030af2fe308f396d6e171d98d46fb9f0612e868d554ef4ef6caaf1aea",
+        "trSha256": "7ff453f5b421cc818730ed688a4f5ed9a32a8ed9a6ff8ad1319f30ee0d8046df"
+      },
+      {
+        "id": "lr-part3-63",
+        "arrayIndex": 245,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "73a14387d748c7286c0373c0514c9ded3dfbae64ea2626dfca052ab9bbdafa8e",
+        "trSha256": "9778eb326459450f9b0011187de637f947f442f692ac5a4395bff20684c9349b"
+      },
+      {
+        "id": "lr-part3-64",
+        "arrayIndex": 246,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "2306c7ededcef5a00dead0e56e1cb50ab2744a5f0f694950b56ce0542016d1d7",
+        "trSha256": "357353708d2f35744470e46436a09c2e2805b2226b1fd7b22124279feac9a4d3"
+      },
+      {
+        "id": "lr-part3-65",
+        "arrayIndex": 247,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "c7550d78db59ca7e832e617d6e29a9eac5ba3b94f77b447d8a7d90a68b1b8b87",
+        "trSha256": "d4b23db47a25021181f5eace2be577657c9607fe99a126c0161162d7b879bf08"
+      },
+      {
+        "id": "lr-part3-66",
+        "arrayIndex": 265,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "6ab102ae633008f933b519bf094d4e3f8a9ac362e1ee7cefd77c3a4cb8813e10",
+        "trSha256": "50967ecb4e67fc005165cd55deb5ba87c0755dcbd85ad06054e8ab9afbbb9d98"
+      },
+      {
+        "id": "lr-part3-67",
+        "arrayIndex": 266,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "835eea36b722fc679e073ab774d75d45f273bc71f62e4e3c288436f524ceb372",
+        "trSha256": "c32da9b9c1de1f28a2db3564ed5ffad1b66bbbe4a34ff9416e28d4ea735b7880"
+      },
+      {
+        "id": "lr-part3-68",
+        "arrayIndex": 267,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "303d88ea47561ff4325b58123cce2c83fc302e10e31847d84e7d604a2f65c5d1",
+        "trSha256": "bc7efdd429f673ef03d0b2140f3a0613742ff8f167295e0af640bac382a1859e"
+      },
+      {
+        "id": "lr-part3-69",
+        "arrayIndex": 268,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "c922b204b61340ef24e12e02bd33e99623fec4e931f9f882c1248d3f99c29b6b",
+        "trSha256": "0aa00e2adab4c9ed943ecf8bf15ed43cf9c427e5cbe1bc18e6cab6646e42112d"
+      },
+      {
+        "id": "lr-part3-70",
+        "arrayIndex": 269,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "df2f2235f4671d621909557b52ab7588778ec14a9a372c8d559ddc1be1c547be",
+        "trSha256": "aeb02eddc960fa71de453786cd2d0e5eab1735508ef76f3b24adb13584a0d2a0"
+      },
+      {
+        "id": "lr-part3-71",
+        "arrayIndex": 270,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "f6ac6ed076db81898966962f472d79f7c408fd57552820b3fc6c3cc668d4f95b",
+        "trSha256": "b5a315473974eccbbee8cd478b2d324a1c5d64b5841ab563047fd9c28d70125e"
+      },
+      {
+        "id": "lr-part3-72",
+        "arrayIndex": 271,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "fb2a6d752b15b35cd8a991a1f54a33539b42c6fd37e2f6a2b8c5b8de74b8c4db",
+        "trSha256": "136dafa816e063ed82855f27ed66f6bd2257ccc2823e82fe0d62b482c493f703"
+      },
+      {
+        "id": "lr-part3-73",
+        "arrayIndex": 272,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "2054a7234cf2a2ceb5a6dea6cbb18c2a7c85041b8d1624c8b77a98113ccdacea",
+        "trSha256": "fb79bc168edae649caa1a2ba1e8fbbc0ec289156ad112522f73b27d979e2d9cf"
+      },
+      {
+        "id": "lr-part3-74",
+        "arrayIndex": 290,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "7c8e3c0acd2e7010664a462371f90f4ef9bf59be4639b152be12f4a4f49d789b",
+        "trSha256": "ea1f9ac28715ff24f5ea2fdd88ac876067a84a0e12066c9c428a119c50285ef5"
+      },
+      {
+        "id": "lr-part3-75",
+        "arrayIndex": 291,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "11b6c498b2fe200435318c92f06737c256adb6051a309c767b6a810c6bf1ed09",
+        "trSha256": "9ee73e9ee09d2fc33c6d390488c2ebb90473dec26ad7a8765aeaf5a4f09d55fb"
+      },
+      {
+        "id": "lr-part3-76",
+        "arrayIndex": 292,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "ee586cca51b947f9f6904139c971e4fb6552100c1e9854d9133022c0c4422350",
+        "trSha256": "65712332cc8402b59021c405db4b04923bbc51179ba7750879942dc11c43a2a1"
+      },
+      {
+        "id": "lr-part3-77",
+        "arrayIndex": 293,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "b91a55d72349ae0b73d69c1b612e778fae03c9bfb48d84ed83b7fd2da9948290",
+        "trSha256": "80351e22dc115857ac4c91e5f302df71e12d281c5115c9c8a7ba4ac729d0c750"
+      },
+      {
+        "id": "lr-part3-78",
+        "arrayIndex": 294,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 3,
+        "turnOrder": [
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 3,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "0b96d1d9f23e24ac19dccd0c4600acb3e185f4a8b79c34f60e470d78b973486e",
+        "trSha256": "46c9124b0921edc746178b9a5ae0994f3a1d4d478173e55c2ce2ea7872fd2914"
+      },
+      {
+        "id": "lr-part3-79",
+        "arrayIndex": 295,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "dd217d63946ac49b261590718c0fce64e089638a5de1e2b697769dc307e5b662",
+        "trSha256": "22f49852006cff228455cf0b773aafd4dd68b4e9fc401aec2296fa69ca854f27"
+      },
+      {
+        "id": "lr-part3-80",
+        "arrayIndex": 296,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "M",
+          "W",
+          "M",
+          "W"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "c1da63f68df5f4ceaa64d23c7354d05e1a0a6a9fab525d70816d2578e1caaabd",
+        "trSha256": "4d8755acd87ae4683053111a9ecfa52a2794f732f21eeaeed807f1ef49eb4a1c"
+      },
+      {
+        "id": "lr-part3-81",
+        "arrayIndex": 297,
+        "beforeSegmentCount": 1,
+        "afterSegmentCount": 4,
+        "turnOrder": [
+          "W",
+          "M",
+          "W",
+          "M"
+        ],
+        "viTurnCount": 4,
+        "aligned1to1": true,
+        "exactNormalizedRoundtrip": true,
+        "origNormSha256": "823df03fb0dee1ad5542f2e9ddf1a10b2a1480584c4b6b32716fe9726ce61e6b",
+        "trSha256": "ed1a5acf4a421c697f99360e4f14aa4e9f04ab24f1a6cb3d2d20a0b6ae424a4e"
+      }
+    ]
+  },
+  "ttsCompatibility": {
+    "inspectedFunctions": [
+      "buildListeningAudioParts",
+      "parseDialogueTurns",
+      "resolveTurnVoiceSlot"
+    ],
+    "runtimeFileInspected": "assets/js/modules/shared.js",
+    "runtimeCodeModified": false,
+    "actualChromiumVerification": {
+      "passed": true,
+      "passagesChecked": 31,
+      "passagesPassed": 31,
+      "voiceAndSpeakerMatchedEveryTurn": true,
+      "finalTurnPauseMsVerified": 900
+    },
+    "audioFilesCreated": 0
+  },
+  "preservationChecks": {
+    "untouchedListeningRecordsByteIdentical": 302,
+    "part3NonSegmentFieldsIdentical": true,
+    "part1ImagesUnchanged": true,
+    "part1ChoicesAndAnswerIndexUnchanged": true,
+    "part1EditorialStatusUnchanged": true,
+    "qIdsPreserved": {
+      "existing": 46,
+      "missing": 664,
+      "backfilled": 0
+    },
+    "reviewBankCodeAndHistoryUntouched": true,
+    "readingGrammarVocabPart5Untouched": true,
+    "otherNonAllowlistedFilesChanged": 0
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestOnlyListeningSha1Changed": true,
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "27666201b6fa61e8c71b813106c6a9ef01782314",
+    "listeningLibrarySha1After": "a67485561169cd69918a967f1536e1c158bdb71e",
+    "listeningLibrarySha256Before": "8eb21a0502409dbf3141992808c3ddc40f12a7f91849a6ba18c5ed295330d579",
+    "listeningLibrarySha256After": "d6d9bef2cf447baaa8e60d434be9555776053ceeab3b2786875ec839469cd57b",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "72c7b7c2258844c4c5a544969096a687d9fccd5afd85fc52a4270efeb48e0f9c",
+      "after": "db5d57ec6accb224a0159477f2bfa07ef11dc8b425f8767762f089fa84748c90"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "testsAndChecks": {
+    "waveBFocusedTest": {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": "{\"status\":\"PASS\",\"passages\":337,\"questions\":710,\"segments\":647,\"part1Updated\":4,\"part3Split\":31,\"part3Turns\":{\"turn4\":23,\"turn3\":8,\"total\":116},\"qIds\":{\"hasQId\":46,\"missingQId\":664},\"manifestSha1\":\"a67485561169cd69918a967f1536e1c158bdb71e\",\"manifestEntriesOk\":88,\"ttsCompatibility\":{\"allowlist\":[\"approved\",\"verified\"],\"eligibleCount\":0,\"quarantinedLeaked\":false,\"ttsChecked\":31,\"ttsOk\":31,\"pauseCheckOk\":true}}"
+    },
+    "legacyPhase6c2aListeningP0Test": {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "passed": false,
+      "exitCode": 1,
+      "reason": "Unmodified legacy test failed at line 137 asserting segmentsTotal === 562 (now 647). Line 145 also expects pre-Wave-B data/ SHA-256 (72c7b7c2... instead of db5d57ec...)."
+    },
+    "legacyWaveAQuarantineTest": {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "passed": false,
+      "exitCode": 1,
+      "reason": "Unmodified legacy Wave A test failed at line 84 asserting segmentsTotal === 562 (now 647)."
+    },
+    "lint": {
+      "command": "npm run lint",
+      "passed": true,
+      "exitCode": 0,
+      "output": "LINT_PASS {\"runtimeFilesChecked\":25,\"qaFilesChecked\":30,\"coreJsonChecked\":5,\"warnings\":0,\"errors\":0}"
+    },
+    "build": {
+      "command": "npm run build",
+      "passed": true,
+      "exitCode": 0,
+      "output": "> build\n> node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  },
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json"
+    ],
+    "added": [
+      "qa/test_phase6c3_waveB_part1_part3.mjs",
+      "docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.md",
+      "docs/reports/PHASE_6C_3_2_LISTENING_WAVE_B_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "unexpected": []
+  },
+  "preWaveCBaselineExcludingSelfReports": {
+    "fileCount": 379,
+    "totalBytes": 39041498,
+    "singleSpaceSha256": "32587f3cc57dd899d3684cb53b4140c3ef51d6b9fd8f3f74ec5471c3e921edb0",
+    "doubleSpaceSha256": "7c8392dc36152d3e258e8301311e8d3983a0b1995d9c48750ec6a8fa09ef67d8"
+  },
+  "unresolvedLimitations": [
+    "Two unmodified legacy QA tests (qa/test_phase6c2a_listening_p0.mjs and qa/test_phase6c3_waveA_quarantine.mjs) fail on hardcoded pre-Wave-B segmentsTotal === 562; updating them requires a separate test-only reconciliation authorization outside Wave B allowlist.",
+    "Phase 6C.3.2 prompt quoted the Wave A closeout single-space hash (7c008b8c...) while labeling it double-space; both formats were verified and recorded.",
+    "No passage is approved, verified, or released to learners (0/0 eligible).",
+    "LOCAL_GIT_UNAVAILABLE — no Git diff, commit, push, CI, deployment, or candidate branch verification."
+  ],
+  "stopBoundary": "Wave B only. Waves C–H remain NOT_STARTED."
+}

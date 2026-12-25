@@ -1871,10 +1871,10 @@
       "id": "part1-technician-inspection",
       "part": "Part 1",
       "type": "photograph",
-      "title": "Repairing an outdoor air conditioner",
+      "title": "Inspecting an outdoor air conditioner",
       "topic": "Facilities Maintenance",
       "level": "A2–B1",
-      "imageAlt": "A technician repairing an outdoor air-conditioning unit with a manifold gauge",
+      "imageAlt": "A technician inspecting an outdoor air-conditioning unit with a manifold gauge",
       "segments": [
         {
           "speaker": "Narrator",
@@ -1890,7 +1890,7 @@
         },
         {
           "speaker": "Narrator",
-          "text": "A technician is repairing an air-conditioning unit outdoors.",
+          "text": "A technician is inspecting an air-conditioning unit outdoors.",
           "voice": "female",
           "accent": "en-CA"
         },
@@ -1911,7 +1911,7 @@
             "Option D"
           ],
           "answerIndex": 2,
-          "explanation": "Đáp án C: Ảnh chụp cho thấy kỹ thuật viên đang sửa cụm điều hòa ngoài trời và sử dụng đồng hồ đo chuyên dụng. Các lựa chọn còn lại không mô tả hành động đang diễn ra.",
+          "explanation": "Đáp án C: Ảnh chụp cho thấy kỹ thuật viên đang kiểm tra cụm điều hòa ngoài trời bằng đồng hồ đo chuyên dụng. Các lựa chọn còn lại không mô tả hành động đang diễn ra.",
           "choiceIds": [
             "listening:part1-technician-inspection:1:choice:1",
             "listening:part1-technician-inspection:1:choice:2",
@@ -1953,7 +1953,7 @@
       "id": "part1-airport-suitcase",
       "part": "Part 1",
       "type": "photograph",
-      "title": "Traveling through an airport",
+      "title": "Walking outside an airport terminal",
       "topic": "Travel & Airport",
       "level": "A2–B1",
       "imageAlt": "A traveler pulling a wheeled suitcase beside an airport terminal",
@@ -1978,7 +1978,7 @@
         },
         {
           "speaker": "Narrator",
-          "text": "A traveler is pulling a suitcase through the terminal.",
+          "text": "A traveler is pulling a suitcase outside the terminal.",
           "voice": "female",
           "accent": "en-AU"
         }
@@ -1993,7 +1993,7 @@
             "Option D"
           ],
           "answerIndex": 3,
-          "explanation": "Đáp án D: Hành khách đang kéo một chiếc vali có bánh xe qua khu vực nhà ga; lựa chọn D mô tả đúng hành động chính. Ảnh không cho thấy hành khách lên máy bay bằng cầu thang, cân vali tại quầy hay xách nhiều túi mua sắm.",
+          "explanation": "Đáp án D: Hành khách đang kéo một chiếc vali có bánh xe bên ngoài nhà ga; lựa chọn D mô tả đúng hành động chính. Ảnh không cho thấy hành khách lên máy bay bằng cầu thang, cân vali tại quầy hay xách nhiều túi mua sắm.",
           "choiceIds": [
             "listening:part1-airport-suitcase:1:choice:1",
             "listening:part1-airport-suitcase:1:choice:2",
@@ -2117,7 +2117,7 @@
       "id": "part1-reception-plant",
       "part": "Part 1",
       "type": "photograph",
-      "title": "Watering a plant at reception",
+      "title": "Watering a potted plant",
       "topic": "Office & Administration",
       "level": "A2–B1",
       "imageAlt": "A woman watering an indoor potted plant with a watering can",
@@ -2281,10 +2281,10 @@
       "id": "part1-photocopier",
       "part": "Part 1",
       "type": "photograph",
-      "title": "Collecting printed documents",
+      "title": "Operating a photocopier",
       "topic": "Office & Administration",
       "level": "A2–B1",
-      "imageAlt": "An office employee operating a multifunction photocopier",
+      "imageAlt": "A person operating a multifunction photocopier",
       "segments": [
         {
           "speaker": "Narrator",
@@ -2306,7 +2306,7 @@
         },
         {
           "speaker": "Narrator",
-          "text": "An employee is operating a photocopier.",
+          "text": "A person is operating a photocopier.",
           "voice": "female",
           "accent": "en-AU"
         }
@@ -2321,7 +2321,7 @@
             "Option D"
           ],
           "answerIndex": 3,
-          "explanation": "Đáp án D: Nhân viên đang thao tác với máy photocopy đa chức năng; lựa chọn D mô tả đúng thiết bị và hoạt động trong ảnh. Các lựa chọn còn lại nói về sửa màn hình máy tính, cất giấy vào tủ hoặc vận hành máy hủy tài liệu.",
+          "explanation": "Đáp án D: Một người đang thao tác với máy photocopy đa chức năng; lựa chọn D mô tả đúng thiết bị và hoạt động trong ảnh. Các lựa chọn còn lại nói về sửa màn hình máy tính, cất giấy vào tủ hoặc vận hành máy hủy tài liệu.",
           "choiceIds": [
             "listening:part1-photocopier:1:choice:1",
             "listening:part1-photocopier:1:choice:2",
@@ -17089,8 +17089,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi, my laptop battery dies after twenty minutes even when fully charged.\nW: That sounds like a worn battery. What's your asset tag number?\nM: It's IT-4490. I have a client demo at 2:00 p.m., so I can't wait days for a repair.\nW: No problem. I'll issue you a loaner laptop right now and swap the battery by tomorrow morning."
+          "speaker": "Man",
+          "text": "Hi, my laptop battery dies after twenty minutes even when fully charged.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "That sounds like a worn battery. What's your asset tag number?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "It's IT-4490. I have a client demo at 2:00 p.m., so I can't wait days for a repair.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "No problem. I'll issue you a loaner laptop right now and swap the battery by tomorrow morning.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -17159,8 +17175,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Welcome to Grand Harbor Hotel. Checking in under Clara Lin?\nM: Actually, my reservation is under Carlos Mendez. Is a quiet room available?\nW: Let me check. We can move you from the street side to a courtyard suite on the eighth floor at no extra charge.\nM: That would be wonderful. Also, what time does breakfast start?"
+          "speaker": "Woman",
+          "text": "Welcome to Grand Harbor Hotel. Checking in under Clara Lin?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Actually, my reservation is under Carlos Mendez. Is a quiet room available?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let me check. We can move you from the street side to a courtyard suite on the eighth floor at no extra charge.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "That would be wonderful. Also, what time does breakfast start?",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -17229,8 +17261,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Priya, the manifest says twelve pallets of ceramic tiles arrived, but I only count eleven on Dock 3.\nW: Let me check the scanner log. Oh, Pallet 12 was flagged for a damaged corner and moved to the inspection bay.\nM: Good catch. Should I hold the rest of the order?\nW: No, load the eleven good pallets onto Truck 7 and email the supplier photos of the twelfth."
+          "speaker": "Man",
+          "text": "Priya, the manifest says twelve pallets of ceramic tiles arrived, but I only count eleven on Dock 3.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let me check the scanner log. Oh, Pallet 12 was flagged for a damaged corner and moved to the inspection bay.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Good catch. Should I hold the rest of the order?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "No, load the eleven good pallets onto Truck 7 and email the supplier photos of the twelfth.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -17299,8 +17347,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Did the print shop confirm our 2,000 trade show brochures?\nM: Yes, they sent a digital proof this morning, and everything looks crisp except the booth number on page 4—it still says B12 instead of B18.\nW: Glad you spotted that! Call them immediately to update it before they start the press.\nM: Will do. They promised delivery by Thursday at 3:00 p.m."
+          "speaker": "Woman",
+          "text": "Did the print shop confirm our 2,000 trade show brochures?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, they sent a digital proof this morning, and everything looks crisp except the booth number on page 4—it still says B12 instead of B18.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Glad you spotted that! Call them immediately to update it before they start the press.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Will do. They promised delivery by Thursday at 3:00 p.m.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -17369,8 +17433,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi Sofia, we have four new sales reps starting Monday. Is the training room ready?\nW: Almost. IT finished setting up their monitors, and I'm placing welcome packets on each desk.\nM: Great. I'll lead the product overview at 9:30 a.m. Could you handle benefits enrollment after lunch?\nW: Sure, I've blocked off 1:30 to 2:30 p.m. for that."
+          "speaker": "Man",
+          "text": "Hi Sofia, we have four new sales reps starting Monday. Is the training room ready?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Almost. IT finished setting up their monitors, and I'm placing welcome packets on each desk.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Great. I'll lead the product overview at 9:30 a.m. Could you handle benefits enrollment after lunch?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Sure, I've blocked off 1:30 to 2:30 p.m. for that.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -17439,8 +17519,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Have you noticed the north elevator making a grinding noise?\nM: Yes, I called the maintenance contractor this morning. They're sending a crew tomorrow at 7:00 a.m.\nW: Should we put up signs directing staff to the south elevators?\nM: Already done—and I emailed everyone on floors four through eight."
+          "speaker": "Woman",
+          "text": "Have you noticed the north elevator making a grinding noise?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, I called the maintenance contractor this morning. They're sending a crew tomorrow at 7:00 a.m.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Should we put up signs directing staff to the south elevators?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Already done—and I emailed everyone on floors four through eight.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -17509,8 +17605,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Excuse me, my expense claim from the Berlin trip was returned as incomplete.\nW: Let's pull it up. Ah, you attached the hotel folio and rail ticket, but the itemized meal receipts are missing—only the credit card slip is here.\nM: Oh, I have the itemized receipts in my briefcase. Can I upload them today?\nW: Yes, once uploaded, finance will approve payout for Friday's cycle."
+          "speaker": "Man",
+          "text": "Excuse me, my expense claim from the Berlin trip was returned as incomplete.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let's pull it up. Ah, you attached the hotel folio and rail ticket, but the itemized meal receipts are missing—only the credit card slip is here.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, I have the itemized receipts in my briefcase. Can I upload them today?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes, once uploaded, finance will approve payout for Friday's cycle.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18421,8 +18533,19 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Mark, we're supposed to join the London call in five minutes, and the speakerphone in Room 3B isn't picking up sound.\nM: Let me check. Oh, the mute button is stuck—and the cable looks loose. Let's switch to Room 3A across the hall; nobody booked it until 11:00.\nW: Good idea. Can you email the London team the new room link while I grab my laptop?"
+          "speaker": "Woman",
+          "text": "Mark, we're supposed to join the London call in five minutes, and the speakerphone in Room 3B isn't picking up sound.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Let me check. Oh, the mute button is stuck—and the cable looks loose. Let's switch to Room 3A across the hall; nobody booked it until 11:00.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Good idea. Can you email the London team the new room link while I grab my laptop?",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18491,8 +18614,24 @@
       "level": "A2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi, I'd like to buy this winter jacket, and I have a loyalty coupon on my phone.\nW: Let me scan that. Hmm, it looks like this coupon expired yesterday, on October 31.\nM: Oh, I didn't notice the date. Is there any other promotion running today?\nW: Actually, yes—if you sign up for our free email newsletter at the register, I can apply a 15% welcome discount right now."
+          "speaker": "Man",
+          "text": "Hi, I'd like to buy this winter jacket, and I have a loyalty coupon on my phone.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let me scan that. Hmm, it looks like this coupon expired yesterday, on October 31.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, I didn't notice the date. Is there any other promotion running today?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Actually, yes—if you sign up for our free email newsletter at the register, I can apply a 15% welcome discount right now.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18561,8 +18700,19 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Omar, the Munich client needs 200 spare valves by Wednesday morning, and sea freight takes three weeks.\nM: Then we'll have to send them via express air cargo tonight. Let me check the cutoff—if we pack the crates by 4:30 p.m., CourierJet can load them on the 8:00 p.m. flight.\nW: Great, ask the packing team to prioritize that order immediately."
+          "speaker": "Woman",
+          "text": "Omar, the Munich client needs 200 spare valves by Wednesday morning, and sea freight takes three weeks.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Then we'll have to send them via express air cargo tonight. Let me check the cutoff—if we pack the crates by 4:30 p.m., CourierJet can load them on the 8:00 p.m. flight.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Great, ask the packing team to prioritize that order immediately.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18631,8 +18781,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hey Nina, did you see HR's memo about Summer Fridays?\nW: Yes! Starting June 1, staff can leave at 1:00 p.m. on Fridays if they add 30 minutes Monday through Thursday.\nM: That's great for avoiding weekend highway traffic. Do we need manager sign-off?\nW: Just log your preferred schedule in the HR portal by May 25."
+          "speaker": "Man",
+          "text": "Hey Nina, did you see HR's memo about Summer Fridays?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes! Starting June 1, staff can leave at 1:00 p.m. on Fridays if they add 30 minutes Monday through Thursday.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "That's great for avoiding weekend highway traffic. Do we need manager sign-off?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Just log your preferred schedule in the HR portal by May 25.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18701,8 +18867,19 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Hi Carlos, the TechSummit dinner for 120 guests starts at 7:00 p.m., and the client just asked for a podium with two wireless microphones.\nM: No problem. I'll have AV deliver the podium and test both mics by 5:30 p.m. Did they also confirm the vegetarian meal count?\nW: Yes, 18 vegetarian plates and 102 standard meals."
+          "speaker": "Woman",
+          "text": "Hi Carlos, the TechSummit dinner for 120 guests starts at 7:00 p.m., and the client just asked for a podium with two wireless microphones.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "No problem. I'll have AV deliver the podium and test both mics by 5:30 p.m. Did they also confirm the vegetarian meal count?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes, 18 vegetarian plates and 102 standard meals.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18771,8 +18948,19 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Good morning, I need to send a $35,000 wire transfer to a machinery vendor in Osaka, but the app stops me at $20,000.\nW: For security, standard business accounts have a $20,000 daily mobile limit. I can raise your temporary limit to $50,000 for today once I verify your business ID and two-factor code.\nM: Here is my ID. Let's do that right away."
+          "speaker": "Man",
+          "text": "Good morning, I need to send a $35,000 wire transfer to a machinery vendor in Osaka, but the app stops me at $20,000.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "For security, standard business accounts have a $20,000 daily mobile limit. I can raise your temporary limit to $50,000 for today once I verify your business ID and two-factor code.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Here is my ID. Let's do that right away.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -18841,8 +19029,19 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Hi Ken, the city inspector is coming Thursday at 9:00 a.m. to sign off on our new rooftop solar panels.\nM: Everything is wired and labeled, except we still need to clear two pallets of empty cardboard near the roof hatch.\nW: I'll ask the janitorial crew to recycle those boxes this afternoon so the path is completely clear."
+          "speaker": "Woman",
+          "text": "Hi Ken, the city inspector is coming Thursday at 9:00 a.m. to sign off on our new rooftop solar panels.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Everything is wired and labeled, except we still need to clear two pallets of empty cardboard near the roof hatch.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "I'll ask the janitorial crew to recycle those boxes this afternoon so the path is completely clear.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -18911,8 +19110,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Our ad agency suggests sponsoring a weekly tech podcast instead of buying print magazine ads next quarter.\nW: What's the estimated reach?\nM: About 80,000 listeners per episode, mostly software managers—and the host reads a 30-second promo with our discount code.\nW: Let's test a four-episode trial and track how many sign-ups use that code."
+          "speaker": "Man",
+          "text": "Our ad agency suggests sponsoring a weekly tech podcast instead of buying print magazine ads next quarter.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "What's the estimated reach?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "About 80,000 listeners per episode, mostly software managers—and the host reads a 30-second promo with our discount code.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let's test a four-episode trial and track how many sign-ups use that code.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -19894,8 +20109,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi, I'm in Room 612. My flight isn't until 6:30 p.m., so could I get a late checkout today?\nW: Standard checkout is noon, and we can offer complimentary 2:00 p.m. checkout for loyalty members—or 4:00 p.m. for a $30 fee.\nM: I'm a Silver member, so 2:00 p.m. works great. Can I also leave my suitcase at the bell desk until 4:30?\nW: Of course, luggage storage is always free."
+          "speaker": "Man",
+          "text": "Hi, I'm in Room 612. My flight isn't until 6:30 p.m., so could I get a late checkout today?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Standard checkout is noon, and we can offer complimentary 2:00 p.m. checkout for loyalty members—or 4:00 p.m. for a $30 fee.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "I'm a Silver member, so 2:00 p.m. works great. Can I also leave my suitcase at the bell desk until 4:30?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Of course, luggage storage is always free.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -19964,8 +20195,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Hey Leo, HR approved our request for six adjustable standing desks for the design pod.\nM: Awesome! When are they arriving?\nW: Next Wednesday morning. Facilities asked us to clear everything off our current desks Tuesday before we leave.\nM: Got it. I'll send a calendar reminder to the whole design team right now."
+          "speaker": "Woman",
+          "text": "Hey Leo, HR approved our request for six adjustable standing desks for the design pod.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Awesome! When are they arriving?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Next Wednesday morning. Facilities asked us to clear everything off our current desks Tuesday before we leave.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Got it. I'll send a calendar reminder to the whole design team right now.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -20034,8 +20281,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hello, I'm calling about Order #8841—a ceramic coffee maker I bought online. The glass carafe arrived cracked.\nW: I'm so sorry about that! Can you email a photo of the cracked carafe to support@brewco.example?\nM: I actually attached a photo in the app chat five minutes ago.\nW: Oh, I see it right here! I'm shipping a free replacement carafe today via overnight courier—you don't need to return the broken one."
+          "speaker": "Man",
+          "text": "Hello, I'm calling about Order #8841—a ceramic coffee maker I bought online. The glass carafe arrived cracked.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "I'm so sorry about that! Can you email a photo of the cracked carafe to support@brewco.example?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "I actually attached a photo in the app chat five minutes ago.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Oh, I see it right here! I'm shipping a free replacement carafe today via overnight courier—you don't need to return the broken one.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -20104,8 +20367,19 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Raj, the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.\nM: Let me check the door seal. Ah, a pallet jack bumped the rubber strip so the door isn't latching flush.\nW: Let's move the dairy crates into Cold Room 1 right away and call maintenance to replace that rubber seal."
+          "speaker": "Woman",
+          "text": "Raj, the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Let me check the door seal. Ah, a pallet jack bumped the rubber strip so the door isn't latching flush.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let's move the dairy crates into Cold Room 1 right away and call maintenance to replace that rubber seal.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -20174,8 +20448,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Clara, the university career fair starts at 10:00 a.m. Thursday. Do we have enough QR flyers for internship applications?\nW: We have 300 flyers, plus two tablets set up at the booth so students can apply on the spot.\nM: Smart! Who is joining us from Engineering to answer technical questions?\nW: David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift."
+          "speaker": "Man",
+          "text": "Clara, the university career fair starts at 10:00 a.m. Thursday. Do we have enough QR flyers for internship applications?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "We have 300 flyers, plus two tablets set up at the booth so students can apply on the spot.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Smart! Who is joining us from Engineering to answer technical questions?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -20244,8 +20534,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Our analytics software renewal went up 18% this year, from $10,000 to $11,800.\nM: Did we ask the account rep about a multi-year lock-in? We have 40 active seats and zero plans to switch.\nW: I just emailed him—he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.\nM: That saves $3,600 over two years. Let's send it to Legal for review today."
+          "speaker": "Woman",
+          "text": "Our analytics software renewal went up 18% this year, from $10,000 to $11,800.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Did we ask the account rep about a multi-year lock-in? We have 40 active seats and zero plans to switch.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "I just emailed him—he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "That saves $3,600 over two years. Let's send it to Legal for review today.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -20314,8 +20620,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Excuse me, my regional train arrived ten minutes late, and I just missed the 2:15 p.m. express to Lyon.\nW: Let me scan your ticket. Because your incoming train was delayed on our network, I can rebook you onto the 2:45 p.m. express at no charge.\nM: Thank you! Does it leave from the same platform?\nW: Actually, the 2:45 departs from Platform 6, one track over."
+          "speaker": "Man",
+          "text": "Excuse me, my regional train arrived ten minutes late, and I just missed the 2:15 p.m. express to Lyon.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let me scan your ticket. Because your incoming train was delayed on our network, I can rebook you onto the 2:45 p.m. express at no charge.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Thank you! Does it leave from the same platform?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Actually, the 2:45 departs from Platform 6, one track over.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -20384,8 +20706,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Hi Tom, clients keep mentioning that the main lobby echoes during morning check-in.\nM: An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.\nW: Would that require closing the lobby?\nM: Not at all—installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday."
+          "speaker": "Woman",
+          "text": "Hi Tom, clients keep mentioning that the main lobby echoes during morning check-in.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Would that require closing the lobby?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Not at all—installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -21354,8 +21692,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi, we just noticed that Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.\nW: Let me pull up the tracking. Good news—the truck hasn't left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.\nM: What a relief! Will that delay delivery?\nW: Not at all, it will still arrive tomorrow afternoon."
+          "speaker": "Man",
+          "text": "Hi, we just noticed that Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let me pull up the tracking. Good news—the truck hasn't left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "What a relief! Will that delay delivery?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Not at all, it will still arrive tomorrow afternoon.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -21424,8 +21778,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Kevin, the AC in the third-floor open office has been blowing warm air since 9:00 a.m.\nM: I logged a priority ticket with Building Maintenance. Their technician just texted—he's finishing a job on Floor 5 and will be down here in fifteen minutes.\nW: Great, should we open the courtyard windows meanwhile?\nM: Actually, Facilities asked us to keep windows closed while they test airflow."
+          "speaker": "Woman",
+          "text": "Kevin, the AC in the third-floor open office has been blowing warm air since 9:00 a.m.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "I logged a priority ticket with Building Maintenance. Their technician just texted—he's finishing a job on Floor 5 and will be down here in fifteen minutes.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Great, should we open the courtyard windows meanwhile?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Actually, Facilities asked us to keep windows closed while they test airflow.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -21494,8 +21864,24 @@
       "level": "A2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Excuse me, I'd like to buy this wireless keyboard using two $25 gift cards.\nW: Certainly! Let me scan both cards. Hmm, the first card has $25, and the second card has $18 remaining—so that's $43 total toward the $60 keyboard.\nM: Oh, I thought both were full. Can I pay the remaining $17 by debit card?\nW: Yes, of course! Just tap your card on the pad."
+          "speaker": "Man",
+          "text": "Excuse me, I'd like to buy this wireless keyboard using two $25 gift cards.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Certainly! Let me scan both cards. Hmm, the first card has $25, and the second card has $18 remaining—so that's $43 total toward the $60 keyboard.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, I thought both were full. Can I pay the remaining $17 by debit card?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes, of course! Just tap your card on the pad.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -21564,8 +21950,19 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Hi Sam, did you finish the online Data Privacy course yet? HR's deadline is this Friday.\nM: I passed the final quiz last night, and the screen showed 95%, but I forgot to download the completion PDF.\nW: You can still grab it—log back into LearnHub, click 'My Transcript', and save the certificate to upload to WorkPortal."
+          "speaker": "Woman",
+          "text": "Hi Sam, did you finish the online Data Privacy course yet? HR's deadline is this Friday.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "I passed the final quiz last night, and the screen showed 95%, but I forgot to download the completion PDF.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "You can still grab it—log back into LearnHub, click 'My Transcript', and save the certificate to upload to WorkPortal.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -21634,8 +22031,19 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hello, I just landed at Terminal 2 and collected my bag. Where do I catch the PineHotel shuttle?\nW: Exit through Door 4 on the Arrivals level and cross to the green Hotel Shuttle island. Our white van with the blue PineHotel logo arrives every 20 minutes—the next one pulls up at 3:40 p.m.\nM: Got it, that's in eight minutes. Thanks!"
+          "speaker": "Man",
+          "text": "Hello, I just landed at Terminal 2 and collected my bag. Where do I catch the PineHotel shuttle?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Exit through Door 4 on the Arrivals level and cross to the green Hotel Shuttle island. Our white van with the blue PineHotel logo arrives every 20 minutes—the next one pulls up at 3:40 p.m.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Got it, that's in eight minutes. Thanks!",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -21704,8 +22112,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: What giveaway item worked best at last month's trade show?\nM: Definitely the insulated stainless water bottles—attendees carried them everywhere, and our logo stayed visible all three days.\nW: Let's order 500 bottles for next month's Tokyo expo instead of pens and tote bags.\nM: Agreed. I'll ask the supplier for a mockup with our new tagline today."
+          "speaker": "Woman",
+          "text": "What giveaway item worked best at last month's trade show?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Definitely the insulated stainless water bottles—attendees carried them everywhere, and our logo stayed visible all three days.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Let's order 500 bottles for next month's Tokyo expo instead of pens and tote bags.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Agreed. I'll ask the supplier for a mockup with our new tagline today.",
+          "voice": "male"
         }
       ],
       "questions": [
@@ -21774,8 +22198,24 @@
       "level": "B2",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "M: Hi Maya, I'm flying to Berlin for a client workshop. Can I expense seat-selection fees on the airline?\nW: Yes, standard economy seat selection is covered up to $35 per leg. Extra-legroom upgrades aren't reimbursed unless the flight exceeds six hours.\nM: Good to know—my flight is seven and a half hours, so it qualifies!\nW: Just attach the flight duration receipt when you file."
+          "speaker": "Man",
+          "text": "Hi Maya, I'm flying to Berlin for a client workshop. Can I expense seat-selection fees on the airline?",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Yes, standard economy seat selection is covered up to $35 per leg. Extra-legroom upgrades aren't reimbursed unless the flight exceeds six hours.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Good to know—my flight is seven and a half hours, so it qualifies!",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Just attach the flight duration receipt when you file.",
+          "voice": "female"
         }
       ],
       "questions": [
@@ -21844,8 +22284,24 @@
       "level": "B1",
       "segments": [
         {
-          "speaker": "Dialogue",
-          "text": "W: Excuse me, I tried printing a contract to Floor 4 Color Printer, and my laptop says 'Printer Offline'.\nM: Oh, we moved all Floor 4 printers to a new secure print server this morning. You just need to click 'Add Printer' in Settings and select 'SecurePrint-F4'.\nW: Do I need an admin password for that?\nM: Nope, any staff account can add it in ten seconds."
+          "speaker": "Woman",
+          "text": "Excuse me, I tried printing a contract to Floor 4 Color Printer, and my laptop says 'Printer Offline'.",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Oh, we moved all Floor 4 printers to a new secure print server this morning. You just need to click 'Add Printer' in Settings and select 'SecurePrint-F4'.",
+          "voice": "male"
+        },
+        {
+          "speaker": "Woman",
+          "text": "Do I need an admin password for that?",
+          "voice": "female"
+        },
+        {
+          "speaker": "Man",
+          "text": "Nope, any staff account can add it in ten seconds.",
+          "voice": "male"
         }
       ],
       "questions": [
