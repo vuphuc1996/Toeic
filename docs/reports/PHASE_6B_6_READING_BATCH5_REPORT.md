@@ -13,11 +13,14 @@
   - `DEPLOY_STATUS: DEPLOYED` (`DEPLOYED_SHA: 07984b79b4c0286929f53000909cd240c9a3ae6c`)
   - `PAGES_DEPLOYMENT: SUCCESS`
   - *Ghi chú lịch sử:* Trạng thái `NOT_COMMITTED` / `NOT_PUSHED` ban đầu trong bản báo cáo trước chỉ phản ánh môi trường sandbox offline tại thời điểm lập báo cáo, không phản ánh trạng thái GitHub sau khi implementation commit `07984b79b4c0286929f53000909cd240c9a3ae6c` được push, kiểm tra và deploy thành công.
-- **Trạng thái Documentation Closeout Phase 6B.6.1 (tách biệt với implementation commit Batch 5; sandbox hiện tại không có `.git`, `gh`, hay GitHub token):**
-  - `COMMIT: NOT_COMMITTED`
-  - `PUSH: NOT_PUSHED`
-  - `CI_RUN: NOT_TRIGGERED`
-  - `DEPLOY_STATUS: NOT_DEPLOYED`
+- **Trạng thái Documentation Closeout Phase 6B.6.1 (`docs(reports): update reading batch 5 deployment and CI status` — đã xác minh trên GitHub):**
+  - `COMMIT: COMMITTED` (`COMMIT_SHA: 627b584638842d55fe958e0f1d1287d6d84d99bd`)
+  - `PUSH: PUSHED`
+  - `CI_RUN: SUCCESS` (`CI_RUN_ID: 51570548710`)
+  - `QA_JOB_STATUS: SUCCESS` (`QA_JOB_ID: 159387941125`)
+  - `DEPLOY_JOB_STATUS: SUCCESS` (`DEPLOY_JOB_ID: 159390396624`)
+  - `DEPLOY_STATUS: DEPLOYED` (`DEPLOYED_SHA: 627b584638842d55fe958e0f1d1287d6d84d99bd`)
+  - `PAGES_DEPLOYMENT: SUCCESS`
 
 ---
 

@@ -150,6 +150,13 @@ const BATCH5_6B6_IDS = new Set([
   'lr-part7-double-hotel-conference'
 ]);
 
+const FINAL_6B7_IDS = new Set([
+  'lr-part7-library-room-booking',
+  'lr-part7-warranty-claim-form',
+  'lr-part7-job-posting-supply-analyst',
+  'lr-part7-shuttle-schedule-notice'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -315,7 +322,8 @@ function checkBatch4DataAndFormatting() {
     const isBatch3 = BATCH3_6B4_IDS.has(r.id);
     const isBatch4 = BATCH4_6B5_IDS.has(r.id);
     const isBatch5 = BATCH5_6B6_IDS.has(r.id);
-    const memberships = [isPilot, isBatch1, isBatch2, isBatch3, isBatch4, isBatch5].filter(Boolean).length;
+    const isFinal = FINAL_6B7_IDS.has(r.id);
+    const memberships = [isPilot, isBatch1, isBatch2, isBatch3, isBatch4, isBatch5, isFinal].filter(Boolean).length;
     assert(memberships <= 1, `Passage overlaps across batches: ${r.id}`);
     const isPrior = isPilot || isBatch1 || isBatch2 || isBatch3;
 
@@ -329,13 +337,13 @@ function checkBatch4DataAndFormatting() {
 
     if (r.editorialStatus === 'archived-reading-part5') {
       archivedP5Checked++;
-      assert(!isPrior && !isBatch4 && !isBatch5, `Archived Part 5 must never be in enrichment batch: ${r.id}`);
+      assert(!isPrior && !isBatch4 && !isBatch5 && !isFinal, `Archived Part 5 must never be in enrichment batch: ${r.id}`);
     } else if (r.editorialStatus === 'reserve-pending-independent-review') {
       reserveChecked++;
-      assert(!isPrior && !isBatch4 && !isBatch5 && !hasAllEnrichedFields, `Reserve passage must not be enriched: ${r.id}`);
+      assert(!isPrior && !isBatch4 && !isBatch5 && !isFinal && !hasAllEnrichedFields, `Reserve passage must not be enriched: ${r.id}`);
     } else if (!r.editorialStatus) {
       unclassifiedChecked++;
-      assert(!isPrior && !isBatch4 && !isBatch5 && !hasAllEnrichedFields, `Unclassified passage must not be enriched: ${r.id}`);
+      assert(!isPrior && !isBatch4 && !isBatch5 && !isFinal && !hasAllEnrichedFields, `Unclassified passage must not be enriched: ${r.id}`);
     }
 
     if (isPrior) priorCount++;
@@ -350,7 +358,7 @@ function checkBatch4DataAndFormatting() {
       else assert.fail(`Unexpected Batch 4 classification on ${r.id}`);
     }
 
-    if (isPrior || isBatch4 || isBatch5) {
+    if (isPrior || isBatch4 || isBatch5 || isFinal) {
       assert(hasAllEnrichedFields, `Expected enriched passage ${r.id} to have complete explanations`);
       enrichedTotal++;
       enrichedIds.add(r.id);
@@ -372,7 +380,7 @@ function checkBatch4DataAndFormatting() {
       assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < 4, `Invalid answerIndex on ${r.id}#${qi}`);
       assert(String(q.explanation || '').trim().length > 0, `Missing legacy explanation on ${r.id}#${qi}`);
 
-      if (isPrior || isBatch4 || isBatch5) {
+      if (isPrior || isBatch4 || isBatch5 || isFinal) {
         enrichedQuestionsTotal++;
         if (isPrior) priorQuestions++;
         if (isBatch4) batch4Questions++;
@@ -446,13 +454,13 @@ function checkBatch4DataAndFormatting() {
   assert.equal(unclassifiedChecked, 28);
   assert.equal(permChecks, EXPECTED_BATCH4_QUESTIONS * 24);
 
-  assert.equal(enrichedTotal, 85);
-  assert.equal(enrichedQuestionsTotal, 425);
-  assert.equal(remainingApproved, 4);
+  assert.equal(enrichedTotal, 89);
+  assert.equal(enrichedQuestionsTotal, 445);
+  assert.equal(remainingApproved, 0);
   assert.equal(remainingVerified, 0);
   assert.equal(remainingPart6Pending, 0);
-  assert.equal(remainingPart7Pending, 4);
-  assert.equal(remainingTotalPending, 4);
+  assert.equal(remainingPart7Pending, 0);
+  assert.equal(remainingTotalPending, 0);
 
   return {
     totalPassages: readings.length,

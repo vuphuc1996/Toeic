@@ -37,11 +37,19 @@
   },
   "closeoutGitStatus": {
     "phase": "6B.6.1",
-    "environment": "offline sandbox without .git, gh CLI, or GitHub token",
-    "COMMIT": "NOT_COMMITTED",
-    "PUSH": "NOT_PUSHED",
-    "CI_RUN": "NOT_TRIGGERED",
-    "DEPLOY_STATUS": "NOT_DEPLOYED"
+    "COMMIT": "COMMITTED",
+    "COMMIT_SHA": "627b584638842d55fe958e0f1d1287d6d84d99bd",
+    "COMMIT_MESSAGE": "docs(reports): update reading batch 5 deployment and CI status",
+    "PUSH": "PUSHED",
+    "CI_RUN": "SUCCESS",
+    "CI_RUN_ID": 51570548710,
+    "QA_JOB_ID": 159387941125,
+    "QA_JOB_STATUS": "SUCCESS",
+    "DEPLOY_JOB_ID": 159390396624,
+    "DEPLOY_JOB_STATUS": "SUCCESS",
+    "DEPLOY_STATUS": "DEPLOYED",
+    "PAGES_DEPLOYMENT": "SUCCESS",
+    "DEPLOYED_SHA": "627b584638842d55fe958e0f1d1287d6d84d99bd"
   },
   "baseline": {
     "readingLibraryPath": "data/readings/reading-library.json",

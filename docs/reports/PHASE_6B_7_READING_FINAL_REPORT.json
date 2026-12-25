@@ -1,0 +1,220 @@
+{
+  "phase": "6B.7",
+  "title": "PHASE 6B.7 — READING FINAL ENRICHMENT & PHASE 6B CLOSEOUT",
+  "date": "2026-12-24",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "verifiedRemoteMainHeadBeforeFinalBatch": "627b584638842d55fe958e0f1d1287d6d84d99bd",
+  "verifiedRemoteCiBeforeFinalBatch": {
+    "phase6b6CloseoutCommit": "627b584638842d55fe958e0f1d1287d6d84d99bd",
+    "commitMessage": "docs(reports): update reading batch 5 deployment and CI status",
+    "runId": 51570548710,
+    "qaJobId": 159387941125,
+    "deployJobId": 159390396624,
+    "pagesDeployment": "SUCCESS",
+    "conclusion": "success"
+  },
+  "candidateBranch": "candidate",
+  "candidateCommit": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "candidateModified": false,
+  "gitStatus": {
+    "environment": "offline sandbox without .git, gh CLI, or GitHub token",
+    "COMMIT": "NOT_COMMITTED",
+    "PUSH": "NOT_PUSHED",
+    "CI_RUN": "NOT_TRIGGERED",
+    "DEPLOY_STATUS": "NOT_DEPLOYED"
+  },
+  "baseline": {
+    "readingLibraryPath": "data/readings/reading-library.json",
+    "totalPassages": 162,
+    "totalQuestions": 810,
+    "byPart": {
+      "Part 6": { "passages": 28, "questions": 140 },
+      "Part 7": { "passages": 121, "questions": 605 },
+      "Part 5 (archived-reading-part5)": { "passages": 13, "questions": 65 }
+    },
+    "byEditorialStatus": {
+      "approved": 77,
+      "verified": 12,
+      "archived-reading-part5": 13,
+      "reserve-pending-independent-review": 22,
+      "internal-editorial-reviewed": 10,
+      "unclassified": 28
+    },
+    "approvedAndVerifiedTotal": 89,
+    "previouslyEnrichedCount": 85,
+    "previouslyEnrichedQuestions": 425,
+    "eligiblePendingBeforeFinalBatch": 4,
+    "remainingPendingAfterFinalBatch": {
+      "approvedPending": { "part6": 0, "part7": 0, "total": 0 },
+      "verifiedPending": { "part6": 0, "part7": 0, "total": 0 },
+      "totalPending": { "part6": 0, "part7": 0, "total": 0 }
+    },
+    "hashes": {
+      "readingLibrarySha1Before": "1c8ffcb6c1fd118d56ca730a9eff5ece466a2004",
+      "readingLibrarySha1After": "6f0049875fcbd46b99a302808c407a185fde3eb1",
+      "readingLibrarySha256Before": "8f352e21600628aa317ee7dfb5eb644224fa748920164cbc64063fca908ca0c5",
+      "readingLibrarySha256After": "cf6697d3e1f76ab02b24a507cdebc3557259ca222d42d0e6961c27c2ad2dad6f",
+      "readingsDirSha256Before": "3d3541392a4486f5211922a2b1cf898968e3f4f63a7ff5fcc288afacbec23030",
+      "readingsDirSha256After": "f6c0a017b68f4d85e62388049fb6189030ae59ae6d78301f710379bca1122970",
+      "dataDirSha256Before": "85d4b43989024521cce915a470777d18294b5266c42b19d5c4094ee99e4962e4",
+      "dataDirSha256After": "95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332"
+    }
+  },
+  "finalBatchScope": {
+    "totalPassagesEnriched": 4,
+    "singlePassagesEnriched": 4,
+    "doublePassagesEnriched": 0,
+    "part6PassagesEnriched": 0,
+    "part7PassagesEnriched": 4,
+    "approvedPassagesEnriched": 4,
+    "verifiedPassagesEnriched": 0,
+    "totalQuestionsEnriched": 20,
+    "singleAnswerReasonAdded": 20,
+    "optionExplanationsSetsAdded": 20,
+    "optionExplanationsStringsAdded": 80,
+    "previousEnrichedPassagesUntouched": 85,
+    "outOfScopeUntouched": {
+      "archivedPart5": 13,
+      "reserve": 22,
+      "internalEditorialReviewed": 10,
+      "unclassified": 28,
+      "totalPassages": 73,
+      "totalQuestions": 365
+    },
+    "addedFieldsOnly": ["singleAnswerReason", "optionExplanations"],
+    "passages": [
+      {
+        "id": "lr-part7-library-room-booking",
+        "title": "Guidelines: Central Business Library Study Pod Reservations",
+        "group": "Single",
+        "part": "Part 7",
+        "editorialStatus": "approved",
+        "level": "B1",
+        "topic": "EDUCATION",
+        "documentType": "Guidelines",
+        "questions": 5
+      },
+      {
+        "id": "lr-part7-warranty-claim-form",
+        "title": "Customer Service: AeroPure Air Purifier Warranty Claim",
+        "group": "Single",
+        "part": "Part 7",
+        "editorialStatus": "approved",
+        "level": "B1",
+        "topic": "CUSTOMER",
+        "documentType": "Policy",
+        "questions": 5
+      },
+      {
+        "id": "lr-part7-job-posting-supply-analyst",
+        "title": "Job Posting: Junior Supply Chain Analyst",
+        "group": "Single",
+        "part": "Part 7",
+        "editorialStatus": "approved",
+        "level": "B2",
+        "topic": "CAREER",
+        "documentType": "Job Posting",
+        "questions": 5
+      },
+      {
+        "id": "lr-part7-shuttle-schedule-notice",
+        "title": "Commuter Notice: Airport Express Bus Route 10",
+        "group": "Single",
+        "part": "Part 7",
+        "editorialStatus": "approved",
+        "level": "B1",
+        "topic": "TRANSPORT",
+        "documentType": "Notice",
+        "questions": 5
+      }
+    ]
+  },
+  "phase6bCloseoutSummary": {
+    "status": "CLOSED",
+    "phase6cListeningStarted": false,
+    "batches": [
+      { "phase": "6B.1", "passages": 10, "questions": 50, "commitSha": "d4625efdd413f685a018d6ad10eb9357d910d752", "status": "COMMITTED / PUSHED / DEPLOYED" },
+      { "phase": "6B.2", "passages": 15, "questions": 75, "commitSha": "1b87c09ab23885eae2bff686f48a03383c9a3204", "status": "COMMITTED / PUSHED / DEPLOYED" },
+      { "phase": "6B.3", "passages": 15, "questions": 75, "commitSha": "91e0764dfdff6010412104f5ea26ac249737c474", "status": "COMMITTED / PUSHED / DEPLOYED" },
+      { "phase": "6B.4", "passages": 15, "questions": 75, "commitSha": "1252adf2cf01c551c2788ff3b9cd1c55a7f3da37", "status": "COMMITTED / PUSHED / DEPLOYED" },
+      { "phase": "6B.5", "passages": 15, "questions": 75, "commitSha": "7ff4772ec1767db880b9cbb17934bb3b773d7721", "status": "COMMITTED / PUSHED / DEPLOYED" },
+      { "phase": "6B.6", "passages": 15, "questions": 75, "commitSha": "07984b79b4c0286929f53000909cd240c9a3ae6c", "status": "COMMITTED / PUSHED / DEPLOYED (closeout 627b584638842d55fe958e0f1d1287d6d84d99bd)" },
+      { "phase": "6B.7", "passages": 4, "questions": 20, "commitSha": null, "status": "NOT_COMMITTED / NOT_PUSHED (sandbox offline)" }
+    ],
+    "totalEnrichedPassages": 89,
+    "totalEnrichedQuestions": 445,
+    "remainingApprovedOrVerifiedPending": 0
+  },
+  "editorialAudit": {
+    "finalBatchQuestionsVerified": 20,
+    "cumulativeEnrichedPassages": 89,
+    "cumulativeEnrichedQuestions": 445,
+    "singleAnswerReasonMinLength": 107,
+    "singleAnswerReasonMaxLength": 214,
+    "optionExplanationMinLength": 58,
+    "optionExplanationMaxLength": 138,
+    "duplicateReasonsAcrossAllEnriched": 0,
+    "boilerplateHits": 0,
+    "hardcodedLetterLeaks": 0,
+    "specificDistractorReasonsVerified": 60,
+    "finalBatchPermutationChecksPassed": 480
+  },
+  "modifiedFiles": [
+    { "path": "data/readings/reading-library.json", "reason": "Bổ sung singleAnswerReason và optionExplanations cho đúng 4 Single passages / 20 câu hỏi Final Batch." },
+    { "path": "data/manifest.json", "reason": "Cập nhật SHA-1 của data/readings/reading-library.json (1c8ffcb6... -> 6f004987...)." },
+    { "path": "qa/test_phase6b7_reading_final.mjs", "reason": "Tạo bộ kiểm thử chất lượng, inventory 89/445/0 pending, 480 hoán vị và Playwright E2E cho Phase 6B.7." },
+    { "path": "qa/test_phase6b1_reading_pilot.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch trong kiểm tra phạm vi ngoài pilot." },
+    { "path": "qa/test_phase6b2_reading_batch1.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch và đồng bộ kỳ vọng tồn đọng sau Phase 6B.7 (0 pending)." },
+    { "path": "qa/test_phase6b3_reading_batch2.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch và đồng bộ kỳ vọng tồn đọng sau Phase 6B.7 (0 pending)." },
+    { "path": "qa/test_phase6b4_reading_batch3.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch và đồng bộ kỳ vọng tồn đọng sau Phase 6B.7 (89 enriched, 445 Q, 0 pending)." },
+    { "path": "qa/test_phase6b5_reading_batch4.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch và đồng bộ kỳ vọng tồn đọng sau Phase 6B.7 (89 enriched, 445 Q, 0 pending)." },
+    { "path": "qa/test_phase6b6_reading_batch5.mjs", "reason": "Miễn trừ có kiểm soát 4 ID Final Batch và đồng bộ kỳ vọng tồn đọng sau Phase 6B.7 (89 enriched, 445 Q, 0 pending)." },
+    { "path": "package.json", "reason": "Thêm node qa/test_phase6b7_reading_final.mjs vào script npm run qa." },
+    { "path": "qa/test_phase5_vocabulary.mjs", "reason": "Cập nhật hash bảo vệ data/readings sau Phase 6B.7." },
+    { "path": "qa/test_phase6a_part5.mjs", "reason": "Cập nhật hash bảo vệ data/readings sau Phase 6B.7." },
+    { "path": "qa/test_srs_classification.mjs", "reason": "Cập nhật BASELINE_DATA_SHA256 sau Phase 6B.7." },
+    { "path": "qa/test_flashcard_learning_flow.mjs", "reason": "Cập nhật BASELINE_DATA_SHA256 sau Phase 6B.7." },
+    { "path": "qa/test_hardening_phase.mjs", "reason": "Cập nhật BASELINE_DATA_SHA256 sau Phase 6B.7." },
+    { "path": ".github/workflows/qa.yml", "reason": "Cập nhật DATA_SHA và SITE_DATA_SHA baseline cho CI." },
+    { "path": "docs/reports/PHASE_6B_6_READING_BATCH5_REPORT.md", "reason": "Cập nhật trạng thái closeout Phase 6B.6.1 đã xác minh trên GitHub (627b584638842d55fe958e0f1d1287d6d84d99bd)." },
+    { "path": "docs/reports/PHASE_6B_6_READING_BATCH5_REPORT.json", "reason": "Cập nhật closeoutGitStatus của Phase 6B.6.1 theo trạng thái GitHub đã xác minh." },
+    { "path": "docs/reports/PHASE_6B_7_READING_FINAL_REPORT.md", "reason": "Báo cáo kết thúc Phase 6B.7 và tổng kết đóng Phase 6B Reading." },
+    { "path": "docs/reports/PHASE_6B_7_READING_FINAL_REPORT.json", "reason": "Báo cáo dữ liệu cấu trúc JSON cho Phase 6B.7 và Phase 6B closeout." }
+  ],
+  "verification": {
+    "build": "PASS",
+    "lint": "PASS (0 warnings, 0 errors)",
+    "runtimeDefectsFound": 0,
+    "phase6b7TestSuite": "qa/test_phase6b7_reading_final.mjs — PASS",
+    "regressionSuitesExecutedAndPassed": [
+      "qa/test_grammar_shuffle_explanations.mjs",
+      "qa/test_phase4a_grammar_srs.mjs",
+      "qa/test_phase4b_grammar_expansion.mjs",
+      "qa/test_phase5_vocabulary.mjs",
+      "qa/test_phase6a_part5.mjs",
+      "qa/test_phase6b1_reading_pilot.mjs",
+      "qa/test_phase6b2_reading_batch1.mjs",
+      "qa/test_phase6b3_reading_batch2.mjs",
+      "qa/test_phase6b4_reading_batch3.mjs",
+      "qa/test_phase6b5_reading_batch4.mjs",
+      "qa/test_phase6b6_reading_batch5.mjs",
+      "qa/test_data_cache_update.mjs",
+      "qa/test_storage_integrity.mjs",
+      "qa/test_p0.mjs",
+      "qa/test_p1a.mjs",
+      "qa/test_p1b.mjs",
+      "qa/test_finalization.mjs",
+      "qa/test_quality_corrections.mjs",
+      "qa/test_master_task.mjs",
+      "qa/test_flashcard_learning_flow.mjs",
+      "qa/test_srs_classification.mjs",
+      "qa/test_global_loading_and_interaction_lock.mjs",
+      "qa/test_hardening_phase.mjs"
+    ],
+    "runQaSkippedReason": "Omitted qa/run_qa.mjs to preserve qa/REPORT_LATEST.md and qa/screenshots/",
+    "protectedDirectoriesVerifiedUnchanged": 9,
+    "manifestEntriesVerified": 88,
+    "swCacheVersionChanged": false
+  }
+}

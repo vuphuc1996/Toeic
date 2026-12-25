@@ -136,6 +136,13 @@ const BATCH5_6B6_IDS = new Set([
   'lr-part7-double-hotel-conference'
 ]);
 
+const FINAL_6B7_IDS = new Set([
+  'lr-part7-library-room-booking',
+  'lr-part7-warranty-claim-form',
+  'lr-part7-job-posting-supply-analyst',
+  'lr-part7-shuttle-schedule-notice'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -271,7 +278,8 @@ function checkBatch1DataAndFormatting() {
     const isBatch3 = BATCH3_6B4_IDS.has(r.id);
     const isBatch4 = BATCH4_6B5_IDS.has(r.id);
     const isBatch5 = BATCH5_6B6_IDS.has(r.id);
-    assert([isPilot, isBatch1, isBatch2, isBatch3, isBatch4, isBatch5].filter(Boolean).length <= 1, `Passage cannot overlap batches: ${r.id}`);
+    const isFinal = FINAL_6B7_IDS.has(r.id);
+    assert([isPilot, isBatch1, isBatch2, isBatch3, isBatch4, isBatch5, isFinal].filter(Boolean).length <= 1, `Passage cannot overlap batches: ${r.id}`);
 
     const questions = r.questions || [];
     const hasAllEnrichedFields = questions.length > 0 && questions.every(q =>
@@ -289,7 +297,7 @@ function checkBatch1DataAndFormatting() {
       if (r.part === 'Part 7') batch1P7++;
     }
 
-    if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4 || isBatch5) {
+    if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4 || isBatch5 || isFinal) {
       assert(hasAllEnrichedFields, `Expected enriched passage ${r.id} to have complete explanations`);
       enrichedTotal++;
       enrichedIds.add(r.id);
@@ -321,7 +329,7 @@ function checkBatch1DataAndFormatting() {
       assert(Number.isInteger(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < 4, `Invalid answerIndex on ${r.id}#${qi}`);
       assert(String(q.explanation || '').trim().length > 0, `Missing legacy explanation on ${r.id}#${qi}`);
 
-      if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4 || isBatch5) {
+      if (isPilot || isBatch1 || isBatch2 || isBatch3 || isBatch4 || isBatch5 || isFinal) {
         if (isPilot) pilotQuestions++;
         if (isBatch1) batch1Questions++;
 
@@ -372,13 +380,13 @@ function checkBatch1DataAndFormatting() {
   assert.equal(batch1P6, 5);
   assert.equal(batch1P7, 10);
   assert.equal(batch1Questions, EXPECTED_BATCH1_QUESTIONS);
-  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES + 60);
+  assert.equal(enrichedTotal, EXPECTED_PILOT_PASSAGES + EXPECTED_BATCH1_PASSAGES + 64);
   assert.equal(permChecks, EXPECTED_BATCH1_QUESTIONS * 24);
-  assert.equal(remainingApprovedVerified, 4);
-  assert.equal(remainingApproved, 4);
+  assert.equal(remainingApprovedVerified, 0);
+  assert.equal(remainingApproved, 0);
   assert.equal(remainingVerified, 0);
   assert.equal(remainingApprovedPart6, 0);
-  assert.equal(remainingApprovedPart7, 4);
+  assert.equal(remainingApprovedPart7, 0);
   assert.equal(remainingVerifiedPart6, 0);
   assert.equal(remainingVerifiedPart7, 0);
   assert.deepEqual(remainingVerifiedIds, []);

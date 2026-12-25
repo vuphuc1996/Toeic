@@ -18581,7 +18581,14 @@
             "15 people"
           ],
           "answerIndex": 0,
-          "explanation": "'small-group meetings (up to 4 people)'."
+          "explanation": "'small-group meetings (up to 4 people)'.",
+          "singleAnswerReason": "Đoạn văn nêu rõ các phòng Study Pod dùng cho cuộc gọi yên tĩnh và họp nhóm nhỏ tối đa 4 người: 'small-group meetings (up to 4 people)'.",
+          "optionExplanations": [
+            "Đúng: Thông báo quy định sức chứa mỗi Study Pod là 'up to 4 people' (tối đa 4 người).",
+            "Sai đối tượng/số liệu: 8 là tổng số Study Pod thư viện có ('eight soundproof Study Pods'), không phải sức chứa mỗi phòng.",
+            "Sai đơn vị/số liệu: 2 là số giờ đặt tối đa mỗi ngày ('maximum of two hours'), không phải số người.",
+            "Sai thời lượng/số liệu: 15 là số phút giữ chỗ ('held for 15 minutes'), không phải sức chứa phòng."
+          ]
         },
         {
           "prompt": "How long can a cardholder book a pod per day?",
@@ -18592,7 +18599,14 @@
             "All day"
           ],
           "answerIndex": 0,
-          "explanation": "'for a maximum of two hours'."
+          "explanation": "'for a maximum of two hours'.",
+          "singleAnswerReason": "Quy định ghi rõ người có thẻ chỉ được đặt một phòng mỗi ngày tối đa 2 giờ: 'reserve one pod per day for a maximum of two hours'.",
+          "optionExplanations": [
+            "Đúng: Người có thẻ được đặt tối đa 2 giờ mỗi ngày theo cụm 'for a maximum of two hours'.",
+            "Sai số liệu: 4 là số người tối đa mỗi phòng ('up to 4 people'), không phải 4 giờ đặt phòng.",
+            "Sai khái niệm: 15 phút là thời gian giữ chỗ sau giờ bắt đầu ('held for 15 minutes past the start time'), không phải thời lượng sử dụng.",
+            "Sai điều kiện: Thư viện giới hạn tối đa hai giờ mỗi ngày, không cho phép đặt cả ngày."
+          ]
         },
         {
           "prompt": "What happens if a user is 20 minutes late?",
@@ -18603,7 +18617,14 @@
             "Library membership is revoked"
           ],
           "answerIndex": 0,
-          "explanation": "Giữ chỗ 15 phút; quá 15 phút sẽ nhường cho walk-in visitors."
+          "explanation": "Giữ chỗ 15 phút; quá 15 phút sẽ nhường cho walk-in visitors.",
+          "singleAnswerReason": "Lượt đặt chỉ được giữ 15 phút sau giờ hẹn ('held for 15 minutes past the start time'); trễ 20 phút tức quá hạn nên phòng sẽ nhường cho khách vãng lai ('unclaimed pods are released to walk-in visitors').",
+          "optionExplanations": [
+            "Đúng: Trễ 20 phút vượt quá mức giữ chỗ 15 phút nên phòng bị nhường cho khách đến trực tiếp ('released to walk-in visitors').",
+            "Sai chi tiết không có trong bài: Văn bản không hề đề cập khoản phí trễ hạn $10.",
+            "Sai nội dung: Phòng không bị khóa cả ngày mà được mở lại cho khách vãng lai sử dụng.",
+            "Sai suy luận không có căn cứ: Quy định không nêu việc thu hồi thẻ thành viên thư viện khi đến muộn."
+          ]
         },
         {
           "prompt": "What food or drink is allowed inside the pods?",
@@ -18614,7 +18635,14 @@
             "Catered trays"
           ],
           "answerIndex": 0,
-          "explanation": "'Covered beverages are welcome, though hot meals are restricted to the ground-floor café.'"
+          "explanation": "'Covered beverages are welcome, though hot meals are restricted to the ground-floor café.'",
+          "singleAnswerReason": "Thông báo cho phép mang đồ uống có nắp đậy vào phòng nhưng cấm đồ ăn nóng: 'Covered beverages are welcome, though hot meals are restricted to the ground-floor café'.",
+          "optionExplanations": [
+            "Đúng: Đồ uống có nắp đậy được chào đón trong Study Pod ('Covered beverages are welcome').",
+            "Sai quy định: Bữa ăn nóng bị giới hạn ở quán cà phê tầng trệt, không được mang vào phòng.",
+            "Sai điều kiện: Chỉ đồ uống có nắp ('covered') mới được phép mang vào, ly cà phê mở nắp không phù hợp quy định.",
+            "Sai đối tượng: Đồ ăn tiệc/bữa ăn không thuộc nhóm 'covered beverages' được phép mang vào phòng."
+          ]
         },
         {
           "prompt": "Where can visitors eat hot meals?",
@@ -18625,7 +18653,14 @@
             "At the check-in desk"
           ],
           "answerIndex": 0,
-          "explanation": "'restricted to the ground-floor café.'"
+          "explanation": "'restricted to the ground-floor café.'",
+          "singleAnswerReason": "Câu cuối quy định rõ thức ăn nóng chỉ được dùng tại quán cà phê ở tầng trệt: 'hot meals are restricted to the ground-floor café'.",
+          "optionExplanations": [
+            "Đúng: Văn bản nêu rõ bữa ăn nóng chỉ được dùng ở quán cà phê tầng trệt ('restricted to the ground-floor café').",
+            "Sai quy định: Bên trong Study Pod không cho phép dùng bữa ăn nóng mà chỉ cho đồ uống có nắp.",
+            "Sai địa điểm không có trong bài: Thông báo không nhắc tới khu vực sân hiên đọc sách yên tĩnh nào.",
+            "Sai địa điểm không có trong bài: Quầy làm thủ tục không được nêu là nơi ăn uống."
+          ]
         }
       ],
       "wordCount": 63,
@@ -18915,7 +18950,14 @@
             "48 hours"
           ],
           "answerIndex": 0,
-          "explanation": "'for two years from the original purchase date.'"
+          "explanation": "'for two years from the original purchase date.'",
+          "singleAnswerReason": "Chính sách nêu rõ AeroPure bảo hành máy lọc không khí AP-300 trong hai năm kể từ ngày mua gốc: 'warrants its AP-300 Air Purifier against manufacturing defects for two years from the original purchase date'.",
+          "optionExplanations": [
+            "Đúng: Thời hạn bảo hành lỗi sản xuất của AP-300 là hai năm ('for two years from the original purchase date').",
+            "Sai thời lượng: Tài liệu quy định thời hạn bảo hành là hai năm, không phải một năm.",
+            "Sai quy trình/thời gian: Năm ngày làm việc ('five business days') là thời gian gửi máy thay thế sau khi kiểm tra, không phải hạn bảo hành.",
+            "Sai quy trình/thời gian: 48 giờ ('within 48 hours') là thời gian nhận nhãn vận chuyển trả trước, không phải thời hạn bảo hành."
+          ]
         },
         {
           "prompt": "Which part is NOT covered by the warranty?",
@@ -18926,7 +18968,14 @@
             "Control panel"
           ],
           "answerIndex": 0,
-          "explanation": "'Filters and outer grilles are wearable items and are not covered'."
+          "explanation": "'Filters and outer grilles are wearable items and are not covered'.",
+          "singleAnswerReason": "Chính sách loại trừ bộ lọc và lưới ngoài khỏi phạm vi bảo hành vì là linh kiện hao mòn: 'Filters and outer grilles are wearable items and are not covered under warranty'.",
+          "optionExplanations": [
+            "Đúng: Bộ lọc nằm trong danh mục vật tư hao mòn không được bảo hành ('Filters and outer grilles are wearable items and are not covered').",
+            "Sai chi tiết: Động cơ bên trong không nằm trong danh sách bộ phận hao mòn bị loại trừ khỏi bảo hành.",
+            "Sai chi tiết: Bo mạch nguồn không bị liệt kê là bộ phận không được bảo hành trong văn bản.",
+            "Sai chi tiết: Bảng điều khiển không nằm trong nhóm 'filters and outer grilles' bị loại trừ."
+          ]
         },
         {
           "prompt": "What must customers send when filing a claim?",
@@ -18937,7 +18986,14 @@
             "A $20 inspection fee"
           ],
           "answerIndex": 0,
-          "explanation": "'email ... with your order receipt and a 10-second video'."
+          "explanation": "'email ... with your order receipt and a 10-second video'.",
+          "singleAnswerReason": "Hướng dẫn yêu cầu khách hàng gửi email kèm hóa đơn mua hàng và đoạn video 10 giây quay lỗi: 'email support@aeropure.example with your order receipt and a 10-second video showing the issue'.",
+          "optionExplanations": [
+            "Đúng: Khi gửi yêu cầu bảo hành cần đính kèm hóa đơn đặt hàng và video 10 giây ('order receipt and a 10-second video').",
+            "Sai đối tượng: Chính sách không yêu cầu gửi vỏ hộp bộ lọc cũ, hơn nữa bộ lọc không thuộc phạm vi bảo hành.",
+            "Sai điều kiện không có trong bài: Không có yêu cầu nộp thư công chứng mà chỉ cần gửi email kèm hóa đơn và video.",
+            "Sai chi tiết không có trong bài: Văn bản không hề nhắc tới khoản phí kiểm tra $20."
+          ]
         },
         {
           "prompt": "How soon do approved claimants receive a shipping label?",
@@ -18948,7 +19004,14 @@
             "At a local store"
           ],
           "answerIndex": 0,
-          "explanation": "'receive a prepaid shipping label within 48 hours'."
+          "explanation": "'receive a prepaid shipping label within 48 hours'.",
+          "singleAnswerReason": "Các yêu cầu được duyệt sẽ nhận nhãn vận chuyển trả trước trong vòng 48 giờ: 'Approved claims receive a prepaid shipping label within 48 hours'.",
+          "optionExplanations": [
+            "Đúng: Người có yêu cầu được chấp thuận nhận nhãn vận chuyển trong vòng 48 giờ ('within 48 hours').",
+            "Sai mốc quy trình: Năm ngày làm việc ('five business days') là thời gian gửi máy thay thế sau khi kiểm tra, không phải thời gian gửi nhãn.",
+            "Sai thời gian: Chính sách nêu 48 giờ, không phải hai tuần.",
+            "Sai hình thức: Nhãn vận chuyển được cấp cho yêu cầu qua email chứ không nhận tại cửa hàng địa phương."
+          ]
         },
         {
           "prompt": "Who pays for return shipping on approved claims?",
@@ -18959,7 +19022,14 @@
             "The retail store"
           ],
           "answerIndex": 0,
-          "explanation": "Hãng cấp 'prepaid shipping label' (nhãn vận chuyển trả trước)."
+          "explanation": "Hãng cấp 'prepaid shipping label' (nhãn vận chuyển trả trước).",
+          "singleAnswerReason": "Hãng AeroPure cung cấp nhãn vận chuyển trả trước cho yêu cầu hợp lệ ('Approved claims receive a prepaid shipping label'), nghĩa là AeroPure chi trả cước gửi trả.",
+          "optionExplanations": [
+            "Đúng: AeroPure cấp nhãn vận chuyển trả trước ('prepaid shipping label') nên hãng chịu phí vận chuyển hoàn trả.",
+            "Sai đối tượng: Khách hàng được nhận nhãn trả trước chứ không phải tự trả cước gửi trả.",
+            "Sai đối tượng: Nhân viên giao nhận chỉ vận chuyển hàng, không phải bên thanh toán cước.",
+            "Sai đối tượng: Quy trình bảo hành xử lý trực tiếp với AeroPure qua email, không do cửa hàng bán lẻ chi trả."
+          ]
         }
       ],
       "wordCount": 67,
@@ -19001,7 +19071,14 @@
             "Remote from home"
           ],
           "answerIndex": 0,
-          "explanation": "'for our Hai Phong Port office.'"
+          "explanation": "'for our Hai Phong Port office.'",
+          "singleAnswerReason": "Câu mở đầu tin tuyển dụng ghi rõ vị trí này làm việc cho văn phòng Cảng Hải Phòng của công ty: 'hiring a full-time Junior Supply Chain Analyst for our Hai Phong Port office'.",
+          "optionExplanations": [
+            "Đúng: Địa điểm làm việc được nêu trực tiếp là văn phòng Cảng Hải Phòng ('for our Hai Phong Port office').",
+            "Sai địa điểm không có trong bài: Tin tuyển dụng không nhắc tới chi nhánh hay trung tâm ở Đà Nẵng.",
+            "Sai địa điểm không có trong bài: Văn bản không đề cập trụ sở tại Hà Nội.",
+            "Sai hình thức làm việc: Vị trí toàn thời gian được tuyển cho văn phòng Cảng Hải Phòng, không nêu làm việc từ xa."
+          ]
         },
         {
           "prompt": "Which task is part of the job?",
@@ -19012,7 +19089,14 @@
             "Managing payroll taxes"
           ],
           "answerIndex": 0,
-          "explanation": "'tracking container dwell times, auditing carrier invoices, and preparing weekly KPI dashboards.'"
+          "explanation": "'tracking container dwell times, auditing carrier invoices, and preparing weekly KPI dashboards.'",
+          "singleAnswerReason": "Các nhiệm vụ chính của vị trí gồm theo dõi thời gian lưu container, kiểm toán hóa đơn hãng vận tải và lập bảng KPI hàng tuần: 'auditing carrier invoices, and preparing weekly KPI dashboards'.",
+          "optionExplanations": [
+            "Đúng: Kiểm tra/kiểm toán hóa đơn đơn vị vận tải ('auditing carrier invoices') là một trong ba nhiệm vụ chính được liệt kê.",
+            "Sai nhiệm vụ: Chuyên viên phân tích theo dõi thời gian lưu container trên dữ liệu, không lái xe tải chở container.",
+            "Sai lĩnh vực: Việc thiết kế mái nhà kho không hề được nhắc tới trong mô tả công việc.",
+            "Sai nội dung: Công việc kiểm toán hóa đơn vận tải và lập KPI, không quản lý thuế tiền lương."
+          ]
         },
         {
           "prompt": "How much experience with Excel pivot tables or SQL is required?",
@@ -19023,7 +19107,14 @@
             "Three months"
           ],
           "answerIndex": 0,
-          "explanation": "'at least one year of experience with Excel pivot tables or SQL.'"
+          "explanation": "'at least one year of experience with Excel pivot tables or SQL.'",
+          "singleAnswerReason": "Tin tuyển dụng yêu cầu ứng viên có tối thiểu một năm kinh nghiệm sử dụng Excel pivot tables hoặc SQL: 'at least one year of experience with Excel pivot tables or SQL'.",
+          "optionExplanations": [
+            "Đúng: Mức kinh nghiệm bắt buộc được ghi rõ là ít nhất một năm ('at least one year of experience').",
+            "Sai số liệu: Vị trí Junior chỉ yêu cầu tối thiểu một năm, không yêu cầu năm năm kinh nghiệm.",
+            "Sai điều kiện: Văn bản nêu rõ yêu cầu kinh nghiệm bắt buộc ('must ... have at least one year'), không phải không cần kinh nghiệm.",
+            "Sai số liệu: Ba tháng chưa đủ mức tối thiểu một năm theo yêu cầu tuyển dụng."
+          ]
         },
         {
           "prompt": "What language skill is mandatory?",
@@ -19034,7 +19125,14 @@
             "Spanish"
           ],
           "answerIndex": 0,
-          "explanation": "'Fluency in English and Vietnamese is required.'"
+          "explanation": "'Fluency in English and Vietnamese is required.'",
+          "singleAnswerReason": "Yêu cầu ngôn ngữ bắt buộc được nêu trực tiếp ở câu thứ tư: 'Fluency in English and Vietnamese is required'.",
+          "optionExplanations": [
+            "Đúng: Ứng viên bắt buộc phải thông thạo tiếng Anh và tiếng Việt ('Fluency in English and Vietnamese is required').",
+            "Sai chi tiết không có trong bài: Tiếng Nhật và tiếng Hàn không được nhắc tới trong tin tuyển dụng.",
+            "Sai ngôn ngữ: Tin tuyển dụng không yêu cầu tiếng Pháp mà yêu cầu tiếng Anh và tiếng Việt.",
+            "Sai chi tiết không có trong bài: Tiếng Tây Ban Nha hoàn toàn không xuất hiện trong văn bản."
+          ]
         },
         {
           "prompt": "What is the application deadline?",
@@ -19045,7 +19143,14 @@
             "July 31"
           ],
           "answerIndex": 0,
-          "explanation": "'by August 20.'"
+          "explanation": "'by August 20.'",
+          "singleAnswerReason": "Câu cuối cùng nêu hạn chót nộp hồ sơ qua email là ngày 20 tháng 8: 'Send your CV to careers@vanguardlog.example by August 20'.",
+          "optionExplanations": [
+            "Đúng: Hạn nộp CV được ghi rõ là trước hoặc trong ngày 20 tháng 8 ('by August 20').",
+            "Sai ngày: Mốc 1 tháng 9 trễ hơn hạn chót ngày 20 tháng 8 ghi trong tin tuyển dụng.",
+            "Sai ngày: Thông báo ghi hạn nộp là ngày 20 tháng 8, không phải ngày 1 tháng 8.",
+            "Sai ngày: Ngày 31 tháng 7 không xuất hiện trong thông báo tuyển dụng."
+          ]
         }
       ],
       "wordCount": 73,
@@ -20557,7 +20662,14 @@
             "Cash is no longer accepted"
           ],
           "answerIndex": 0,
-          "explanation": "'will add an early 4:30 a.m. departure'."
+          "explanation": "'will add an early 4:30 a.m. departure'.",
+          "singleAnswerReason": "Thông báo nêu thay đổi từ ngày 1/11 là tuyến Route 10 bổ sung chuyến khởi hành sớm lúc 4:30 sáng: 'Starting November 1, Airport Express Route 10 will add an early 4:30 a.m. departure'.",
+          "optionExplanations": [
+            "Đúng: Điểm mới từ 1/11 là tuyến xe bổ sung chuyến sớm lúc 4:30 sáng ('will add an early 4:30 a.m. departure').",
+            "Sai số liệu: Giá vé đồng hạng một chiều vẫn là $8 (hoặc $14 khứ hồi), không giảm xuống $5.",
+            "Sai tuyến đường: Xe vẫn chạy từ Central Rail Station đến Terminal 2 chứ không bỏ điểm dừng Terminal 2.",
+            "Sai suy luận: Văn bản nêu các cách trả qua thẻ không chạm hoặc ứng dụng MetroGo nhưng không hề thông báo cấm tiền mặt."
+          ]
         },
         {
           "prompt": "How much does a round-trip ticket cost?",
@@ -20568,7 +20680,14 @@
             "$20"
           ],
           "answerIndex": 0,
-          "explanation": "'or $14 round-trip.'"
+          "explanation": "'or $14 round-trip.'",
+          "singleAnswerReason": "Thông báo ghi rõ giá vé đồng hạng là $8 mỗi lượt hoặc $14 cho vé khứ hồi: 'with a flat one-way fare of $8 (or $14 round-trip)'.",
+          "optionExplanations": [
+            "Đúng: Giá vé khứ hồi được niêm yết trực tiếp là $14 ('or $14 round-trip').",
+            "Sai loại vé: $8 là giá vé một chiều ('flat one-way fare of $8'), không phải vé khứ hồi.",
+            "Sai phép tính/giá vé: Tuy hai lượt lẻ là 2 × $8 = $16, vé khứ hồi thực tế được giảm còn $14.",
+            "Sai số liệu: Mức giá $20 không xuất hiện trong thông báo giá vé."
+          ]
         },
         {
           "prompt": "How often do Route 10 buses operate?",
@@ -20579,7 +20698,14 @@
             "Once an hour"
           ],
           "answerIndex": 0,
-          "explanation": "'Buses run every 20 minutes'."
+          "explanation": "'Buses run every 20 minutes'.",
+          "singleAnswerReason": "Tần suất chạy xe được nêu trực tiếp ở câu thứ hai là mỗi 20 phút một chuyến cho tới 11:30 tối: 'Buses run every 20 minutes until 11:30 p.m.'.",
+          "optionExplanations": [
+            "Đúng: Xe buýt tuyến 10 chạy với tần suất 20 phút một chuyến ('Buses run every 20 minutes').",
+            "Sai số liệu: 10 là số hiệu tuyến ('Route 10'), không phải tần suất 10 phút một chuyến.",
+            "Sai số liệu: Thông báo ghi xe chạy mỗi 20 phút, không phải mỗi 30 phút.",
+            "Sai tần suất: Với chu kỳ 20 phút/chuyến tức có 3 chuyến mỗi giờ, không phải mỗi giờ chỉ một chuyến."
+          ]
         },
         {
           "prompt": "How can riders pay for their fare?",
@@ -20590,7 +20716,14 @@
             "By monthly invoice"
           ],
           "answerIndex": 0,
-          "explanation": "'tap contactless credit cards ... or buy QR passes in the MetroGo app.'"
+          "explanation": "'tap contactless credit cards ... or buy QR passes in the MetroGo app.'",
+          "singleAnswerReason": "Hành khách thanh toán bằng cách chạm thẻ tín dụng không tiếp xúc ở máy đọc của tài xế hoặc mua vé QR trên ứng dụng MetroGo: 'tap contactless credit cards at the driver's reader or buy QR passes in the MetroGo app'.",
+          "optionExplanations": [
+            "Đúng: Hai hình thức thanh toán được nêu là thẻ không tiếp xúc hoặc vé QR trên ứng dụng MetroGo.",
+            "Sai chi tiết không có trong bài: Thông báo không đề cập thẻ giấy hay chỉ nhận xu giấy.",
+            "Sai địa điểm: Việc thanh toán diễn ra tại máy đọc của tài xế hoặc qua app MetroGo, không phải tại quầy làm thủ tục sân bay.",
+            "Sai hình thức không có trong bài: Văn bản không nhắc tới thanh toán theo hóa đơn hàng tháng."
+          ]
         },
         {
           "prompt": "Where should large suitcases be placed?",
@@ -20601,7 +20734,14 @@
             "Beside the driver"
           ],
           "answerIndex": 0,
-          "explanation": "'stowed in the lower luggage bay.'"
+          "explanation": "'stowed in the lower luggage bay.'",
+          "singleAnswerReason": "Câu cuối cùng quy định hành lý cỡ lớn phải được cất ở khoang hành lý phía dưới: 'Oversized luggage must be stowed in the lower luggage bay'.",
+          "optionExplanations": [
+            "Đúng: Hành lý quá khổ bắt buộc để trong khoang hành lý bên dưới ('must be stowed in the lower luggage bay').",
+            "Sai quy định: Hành lý lớn phải cất ở khoang hành lý dưới gầm xe chứ không đặt lên ghế hành khách trống.",
+            "Sai vị trí: Thông báo yêu cầu cất ở khoang dưới ('lower luggage bay'), không dùng giá để đồ phía trên đầu.",
+            "Sai vị trí: Khu vực gần tài xế là nơi đặt máy quét thẻ thanh toán, không phải chỗ chứa vali lớn."
+          ]
         }
       ],
       "wordCount": 67,

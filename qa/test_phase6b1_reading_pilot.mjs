@@ -134,6 +134,13 @@ const BATCH5_6B6_IDS = new Set([
   'lr-part7-double-hotel-conference'
 ]);
 
+const FINAL_6B7_IDS = new Set([
+  'lr-part7-library-room-booking',
+  'lr-part7-warranty-claim-form',
+  'lr-part7-job-posting-supply-analyst',
+  'lr-part7-shuttle-schedule-notice'
+]);
+
 const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
@@ -291,7 +298,7 @@ function checkReadingPilotDataAndFormatting() {
           const decoded = stripTags(html);
           assert(decoded.includes(q.singleAnswerReason), `singleAnswerReason missing in rendered HTML on ${r.id}#${qi}`);
         }
-      } else if (!BATCH1_6B2_IDS.has(r.id) && !BATCH2_6B3_IDS.has(r.id) && !BATCH3_6B4_IDS.has(r.id) && !BATCH4_6B5_IDS.has(r.id) && !BATCH5_6B6_IDS.has(r.id)) {
+      } else if (!BATCH1_6B2_IDS.has(r.id) && !BATCH2_6B3_IDS.has(r.id) && !BATCH3_6B4_IDS.has(r.id) && !BATCH4_6B5_IDS.has(r.id) && !BATCH5_6B6_IDS.has(r.id) && !FINAL_6B7_IDS.has(r.id)) {
         assert.equal(q.singleAnswerReason, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
         assert.equal(q.optionExplanations, undefined, `Non-pilot passage unexpectedly enriched: ${r.id}#${qi}`);
       }
