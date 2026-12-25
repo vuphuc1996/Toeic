@@ -5039,7 +5039,7 @@
       "contentSource": "original-editorial",
       "sourceNote": "Original TOEIC-style practice item written for this project; not copied from ETS material.",
       "contentBatch": "batch-013-listening-reserve",
-      "editorialStatus": "reserve-pending-independent-review",
+      "editorialStatus": "archived-duplicate",
       "reviewNote": "internal-author-check; transcript-evidence-linked-v2.95.19; independent-second-review-pending",
       "tips": [
         "Mẹo Part 2: Nghe thật kỹ 2 từ đầu tiên của câu hỏi (Who, Where, When, Why, How, hay câu hỏi Yes/No).",
@@ -9506,7 +9506,7 @@
         }
       ],
       "contentSource": "original-editorial",
-      "editorialStatus": "reserve-pending-independent-review",
+      "editorialStatus": "archived-duplicate",
       "editorialBatch": "025",
       "contentBatch": "batch-025-listening-expansion",
       "reviewNote": "internal-author-check; independent-second-review-pending",
@@ -9569,7 +9569,7 @@
         }
       ],
       "contentSource": "original-editorial",
-      "editorialStatus": "reserve-pending-independent-review",
+      "editorialStatus": "archived-duplicate",
       "editorialBatch": "025",
       "contentBatch": "batch-025-listening-expansion",
       "reviewNote": "internal-author-check; independent-second-review-pending",
@@ -19722,7 +19722,8 @@
         }
       ],
       "tips": "Hỏi 'How many' -> số lượng 'Thirty'.",
-      "contentSource": "toeic-lr-mega4"
+      "contentSource": "toeic-lr-mega4",
+      "editorialStatus": "archived-duplicate"
     },
     {
       "id": "lr-part2-57",
@@ -22439,7 +22440,8 @@
         }
       ],
       "tips": "Mẹo Part 2: Câu hỏi 'Where' -> loại ngay câu trả lời Yes/No hoặc chỉ thời gian.",
-      "contentSource": "mega6-550plus"
+      "contentSource": "mega6-550plus",
+      "editorialStatus": "archived-duplicate"
     },
     {
       "id": "lr-part2-550-02",
@@ -23972,7 +23974,8 @@
         }
       ],
       "tips": "Mẹo Part 4: Thông báo siêu thị hay có mức giảm giá cuối ngày và giờ mở cửa ngày mai.",
-      "contentSource": "mega6-550plus"
+      "contentSource": "mega6-550plus",
+      "editorialStatus": "archived-duplicate"
     },
     {
       "id": "lr-part4-550-05",

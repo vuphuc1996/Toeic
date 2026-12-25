@@ -448,16 +448,17 @@ export function getListeningQuestionText(q){
 }
 export function summarizeListeningInventory(list){
   const items=Array.isArray(list)?list:[];
-  let releaseEligible=0,approved=0,verified=0,reserve=0,missing=0,other=0;
+  let releaseEligible=0,approved=0,verified=0,reserve=0,missing=0,quarantined=0,other=0;
   for(const it of items){
     const st=it&&typeof it.editorialStatus==='string'?it.editorialStatus.trim():'';
     if(!st){missing++;continue}
     if(st==='approved'){approved++;releaseEligible++;}
     else if(st==='verified'){verified++;releaseEligible++;}
     else if(st==='reserve-pending-independent-review'){reserve++;}
+    else if(st==='archived-duplicate'){quarantined++;}
     else{other++;}
   }
-  return {total:items.length,releaseEligible,approved,verified,reserve,missing,other};
+  return {total:items.length,releaseEligible,approved,verified,reserve,missing,quarantined,other};
 }
 
 export function buildListeningAudioParts(it, opts={}){
