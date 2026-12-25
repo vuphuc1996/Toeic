@@ -6,6 +6,7 @@
 - **Phase 6C.2A Implementation SHA:** `710f1a6af823d4c8db934493bd230d6fa12d3b49`
 - **Candidate Backup SHA:** `120259d96773bca267c0f9e918e4c398a45f14ba` *(unchanged)*
 - **Mode:** `STRICT READ-ONLY` (`sourceMutation: false`, `candidateModified: false`, no `npm run qa`, no auto-promotion)
+- **Owner Decision Lock (Phase 6C.2C.1):** `DEC-01`–`DEC-09` are **`OWNER_CONFIRMED`** as of `2026-12-25` (source: explicit owner confirmation in this conversation). *Policy and remediation-scope authorization only — NOT blanket passage release approval; `0` passages promoted to `approved` or `verified`.*
 - **Local Git Status:** `LOCAL_GIT_UNAVAILABLE` *(sandbox has no `.git`; remote state not inferred)*
 
 ---
@@ -186,6 +187,7 @@ Overlapping defect families across all **192** `HOLD_NEEDS_EDITORIAL_FIX` passag
 - **Phase 6C.2C Reassessment:** IMPORTANT CORRECTION/NUANCE: Side-by-side comparison shows lr-part2-22 asks a Yes/No capability question ("Can reception validate my parking ticket?" -> "Yes, just show your visitor badge.") while lr-part2-50 asks a Wh-location question ("Where can I validate my parking ticket?" -> "At the reception desk in the lobby."). These test DIFFERENT Part 2 listening skills — it is NOT a pure redundant clone.
 - **Recommendation (`REQUIRES_OWNER_CHOICE_HOLD_TO_FIX_OR_QUARANTINE`):** Option 1 (Preferred for pedagogy): Reclassify to HOLD, fix EN-only translation, title leak, explanation, prompt->question, answerIndex skew, and keep alongside lr-part2-22. Option 2 (Strict hygiene): Quarantine as topic-overlap near-duplicate.
 - **History Preservation:** Do NOT delete record or ID. If quarantined, mark editorialStatus="quarantined-near-duplicate" (only in Phase 6C.3 after owner approval) and record supersededBy/relatedId in metadata report.
+- **Owner Decision (`DEC-03` · `OWNER_CONFIRMED` · `2026-12-25`):** **KEEP BOTH** `lr-part2-22` and `lr-part2-50`; reclassify `lr-part2-50` from `QUARANTINE` to `HOLD` (fix EN-only translation, title/stem leak, `answerIndex` bias, and explanation).
 
 ### `lr-part2-550-01` (Part 2 · Partner: `mega-part2-01` · Jaccard `0.778`)
 - **Current Status:** `missing` *(unchanged)* | **Initial Triage:** `QUARANTINE_DUPLICATE_OR_MALFORMED`
@@ -193,6 +195,7 @@ Overlapping defect families across all **192** `HOLD_NEEDS_EDITORIAL_FIX` passag
 - **Phase 6C.2C Reassessment:** Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Note: mega-part2-01 is cleaner overall (better title/distractor/explanation) but needs its printed stem & spoiler stripped.
 - **Recommendation (`RECOMMEND_QUARANTINE_KEEP_PARTNER`):** Quarantine lr-part2-550-01 and keep/remediate mega-part2-01 (strip stem leak, spoiler translation, rebalance answerIndex).
 - **History Preservation:** Retain record in archive/non-eligible status without deleting ID; log duplicateOf="mega-part2-01" in remediation changelog.
+- **Owner Decision (`DEC-02` · `OWNER_CONFIRMED` · `2026-12-25`):** **QUARANTINE** `lr-part2-550-01` (retain ID/history); **KEEP** `mega-part2-01`.
 
 ### `lr-part2-550-10` (Part 2 · Partner: `lr-part2-56` · Jaccard `0.778`)
 - **Current Status:** `missing` *(unchanged)* | **Initial Triage:** `QUARANTINE_DUPLICATE_OR_MALFORMED`
@@ -200,6 +203,7 @@ Overlapping defect families across all **192** `HOLD_NEEDS_EDITORIAL_FIX` passag
 - **Phase 6C.2C Reassessment:** Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Trade-off note: lr-part2-550-10 already has Vietnamese translation and clean non-leaking title ("Part 2: Marketing Question"), whereas lr-part2-56 has untranslated English translation and a truncated question-leaking title! Owner may prefer keeping EITHER one after remediation (keeping lr-part2-56 requires fixing its EN-only translation; keeping lr-part2-550-10 requires expanding its explanation).
 - **Recommendation (`RECOMMEND_QUARANTINE_ONE_OF_PAIR`):** Quarantine lr-part2-550-10 (consistent with 6C.2B) AND remediate lr-part2-56, OR swap if owner prefers keeping the already-translated lr-part2-550-10 record.
 - **History Preservation:** Retain both IDs; never delete; record duplicateOf pointer in remediation changelog.
+- **Owner Decision (`DEC-02` · `OWNER_CONFIRMED` · `2026-12-25`):** **KEEP** `lr-part2-550-10` (owner selected the already-translated record) and **QUARANTINE** `lr-part2-56` (retain ID/history).
 
 ### `lr-part4-550-04` (Part 4 · Partner: `mega-part4-02` · Jaccard `0.667`)
 - **Current Status:** `missing` *(unchanged)* | **Initial Triage:** `QUARANTINE_DUPLICATE_OR_MALFORMED`
@@ -207,6 +211,7 @@ Overlapping defect families across all **192** `HOLD_NEEDS_EDITORIAL_FIX` passag
 - **Phase 6C.2C Reassessment:** Confirmed TRUE SEMANTIC NEAR-DUPLICATE; mega-part4-02 is strictly stronger (includes 8:45/9:15 time traps, full Vietnamese translation, canonical question field).
 - **Recommendation (`RECOMMEND_QUARANTINE_KEEP_PARTNER`):** Quarantine lr-part4-550-04; keep & remediate mega-part4-02 (expand explanations, rebalance answerIndex, add q.id).
 - **History Preservation:** Retain record & ID with non-eligible status; log duplicateOf="mega-part4-02" in changelog.
+- **Owner Decision (`DEC-02` · `OWNER_CONFIRMED` · `2026-12-25`):** **QUARANTINE** `lr-part4-550-04` (retain ID/history); **KEEP** `mega-part4-02`.
 
 ---
 
@@ -231,11 +236,11 @@ Overlapping defect families across all **192** `HOLD_NEEDS_EDITORIAL_FIX` passag
 
 | Pair ID | A ↔ B | Status | Sim | Learning Value | Recommendation | Detail |
 |---|---|---|---:|---|---|---|
-| DUP-NEAR-01 | `part2-visitor-parking` ↔ `batch027-part2-parking-access` | reserve-pending-independent-review / reserve-pending-independent-review | 0.75 | LOW (same Wh-word, same noun/context, same expected response type). | `DIFFERENTIATE_OR_QUARANTINE_ONE` | Keep batch027-part2-parking-access (no spoiler) or keep part2-visitor-parking after stripping spoiler; quarantine the other, OR rewrite one to test a different question type (e.g., Yes/No permission). |
-| DUP-NEAR-02 | `mega-part2-01` ↔ `lr-part2-550-01` | missing / missing | 0.778 | NONE (true clone). | `QUARANTINE_B_KEEP_A` | Quarantine lr-part2-550-01; keep & fix mega-part2-01. |
-| DUP-NEAR-03 | `mega-part4-02` ↔ `lr-part4-550-04` | missing / missing | 0.667 | LOW (identical scenario & question structure). | `QUARANTINE_B_KEEP_A` | Quarantine lr-part4-550-04; keep & fix mega-part4-02. |
-| DUP-NEAR-04 | `lr-part2-22` ↔ `lr-part2-50` | missing / missing | 0.714 | MODERATE-HIGH (tests two different Part 2 question/response structures despite lexical overlap). | `KEEP_BOTH_AFTER_FIX_OR_OWNER_QUARANTINE` | Side-by-side review overturns pure-Jaccard quarantine assumption: recommend keeping both after fixing lr-part2-50 defects (EN-only translation, title leak, Answer-A skew, explanation), unless owner mandates strict single-topic rule. |
-| DUP-NEAR-05 | `lr-part2-56` ↔ `lr-part2-550-10` | missing / missing | 0.778 | LOW (same skill & phrasing). | `QUARANTINE_B_KEEP_A_OR_SWAP` | Quarantine one of the pair. Note: lr-part2-56 needs EN-only translation & title leak fixed; lr-part2-550-10 already has VI translation & non-leaking title (needs fuller explanation). |
+| DUP-NEAR-01 | `part2-visitor-parking` ↔ `batch027-part2-parking-access` | reserve-pending-independent-review / reserve-pending-independent-review | 0.75 | LOW (same Wh-word, same noun/context, same expected response type). | `OWNER_CONFIRMED (DEC-02)` | **Keep `batch027-part2-parking-access`; quarantine `part2-visitor-parking`** (preserve ID/history). |
+| DUP-NEAR-02 | `mega-part2-01` ↔ `lr-part2-550-01` | missing / missing | 0.778 | NONE (true clone). | `OWNER_CONFIRMED (DEC-02)` | **Keep `mega-part2-01`; quarantine `lr-part2-550-01`** (preserve ID/history). |
+| DUP-NEAR-03 | `mega-part4-02` ↔ `lr-part4-550-04` | missing / missing | 0.667 | LOW (identical scenario & question structure). | `OWNER_CONFIRMED (DEC-02)` | **Keep `mega-part4-02`; quarantine `lr-part4-550-04`** (preserve ID/history). |
+| DUP-NEAR-04 | `lr-part2-22` ↔ `lr-part2-50` | missing / missing | 0.714 | MODERATE-HIGH (tests two different Part 2 question/response structures despite lexical overlap). | `OWNER_CONFIRMED (DEC-03)` | **Keep both**; reclassify `lr-part2-50` to `HOLD` (fix EN-only translation, title/stem leak, `answerIndex` bias, explanation). |
+| DUP-NEAR-05 | `lr-part2-56` ↔ `lr-part2-550-10` | missing / missing | 0.778 | LOW (same skill & phrasing). | `OWNER_CONFIRMED (DEC-02)` | **Keep `lr-part2-550-10`; quarantine `lr-part2-56`** (preserve ID/history). |
 
 ### D3. Nine `CONTENT_VARIANT` Pairs (`Jaccard 0.50–0.65`)
 
@@ -336,19 +341,19 @@ All 8 missing Part 1 `.jpg` files verified against `assets/listening/ATTRIBUTION
 
 ## 9. Owner Decision Ledger
 
-*Zero decisions are marked `OWNER_CONFIRMED` — all require owner review or remain `PROPOSED`.*
+*All nine decisions (`DEC-01`–`DEC-09`) are **`OWNER_CONFIRMED`** as of `2026-12-25` via explicit owner confirmation in this conversation. This lock is policy and remediation-scope authorization only — NOT blanket passage release approval. Zero passages are automatically promoted to `approved` or `verified`.*
 
-| ID | Topic | State | Owner Req? | Recommended Choice | Alternatives | Impact |
-|---|---|---|---|---|---|---|
-| `DEC-01` | Reserve malformed v1 exact-duplicate quarantine | `PENDING_OWNER_CONFIRMATION` | **YES** | Quarantine/retire both v1 records (non-eligible status, keep IDs); retain both -v2 records in reserve pending independent review. | Keep v1 as hidden archive only; Rewrite v1 into distinct items (low ROI) | Workstream A (2 reserve passages); no runtime code change. |
-| `DEC-02` | True semantic near-duplicate quarantine (missing & reserve) | `PENDING_OWNER_CONFIRMATION` | **YES** | Quarantine lr-part2-550-01, lr-part4-550-04, one of (lr-part2-550-10 / lr-part2-56), and one of reserve parking pair (strip spoiler if keeping part2-visitor-parking). | Keep all and rewrite half into distinct scenarios; Quarantine both members of weak pairs | Workstream A (3–4 passages). |
-| `DEC-03` | Disposition of lr-part2-50 vs lr-part2-22 (Can vs Where) | `PENDING_OWNER_CONFIRMATION` | **YES** | Reclassify lr-part2-50 from QUARANTINE to HOLD, fix EN-only translation/title leak/skew/explanation, and keep both. | Keep lr-part2-50 quarantined for strict topic-separation hygiene | Determines whether lr-part2-50 enters Workstreams D/I/F/G/H or A. |
-| `DEC-04` | Keep all 9 CONTENT_VARIANT pairs | `PROPOSED` | no | Keep all 8 valid variant pairs; apply unified dedup rules so similarity alone never deletes valid items. | Prune template siblings to one per scenario | None (policy lock). |
-| `DEC-05` | Part 4 4–5 question Practice & Mock Test policy | `PENDING_OWNER_CONFIRMATION` | **YES** | Allow 4–5 Qs in Practice, keep Mock Test strictly at 3/passage (mockEligible:false on extras), keep all practiced items in Review Bank. | Trim all Part 4 passages to 3 Qs (delete/archive 13 Qs); Allow 4–5 Qs in Mock Test (violates TOEIC format) | Policy lock; zero data deletion. |
-| `DEC-06` | Part 1 visual wording/title fixes (4 nuance photos) | `PENDING_OWNER_CONFIRMATION` | **YES** | Apply wording/title edits only (no photo replacement needed). Prioritize part1-airport-suitcase, part1-technician-inspection, and part1-photocopier (P1); title-only fix on part1-reception-plant (P2). | Replace stock photos with new generated assets (higher cost, unnecessary) | Workstream B (4 passages). |
-| `DEC-07` | Part 1 distractor difficulty bar | `PENDING_OWNER_CONFIRMATION` | **YES** | Accept current easy distractors for A2–B1 warm-up in initial release, OR authorize optional follow-up hardening batch (do not block Phase 6C.3 Wave 1–2). | Rewrite all 24 distractors across 8 Part 1 photos before any promotion | Determines whether Part 1 needs extra distractor authoring in Phase 6C.3. |
-| `DEC-08` | Backfill deterministic q.id before promoting any Listening passage | `PROPOSED` | no | Backfill deterministic listening:<passageId>:<1-based-index> while releaseEligible === 0 (before first promotion). Keep Mock Test _key L:${it.id}:${qi} verified. | Promote without q.id and migrate later (risks Review Bank orphan/dup keys) | Workstream H; coordinate manifest SHA-1 & DATA_PATHS.listening cache busting. |
-| `DEC-09` | Second-person independent review workflow & promotion gate | `PENDING_OWNER_CONFIRMATION` | **YES** | Lock rule: zero passages move to approved/verified without (1) remediated defects, (2) independent human semantic review, (3) TTS audio spot-check, (4) passing QA + perf gates, and (5) explicit owner approval. | Auto-promote structurally clean passages (REJECTED — violates quality baseline) | Governs Phase 6C.3 -> promotion transition. |
+| ID | Topic | State | Date / Source | Owner-Confirmed Decision | Impact |
+|---|---|---|---|---|---|
+| `DEC-01` | Reserve malformed v1 exact-duplicate quarantine | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Quarantine `batch025-part2-client-appointment` and `batch025-part2-equipment-status`; retain both original records, IDs, and history without physical deletion; retain both `-v2` records in `reserve-pending-independent-review`. | Workstream A (2 reserve passages); no deletion. |
+| `DEC-02` | True semantic near-duplicate quarantine (missing & reserve) | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Keep `mega-part2-01` / quarantine `lr-part2-550-01`; keep `mega-part4-02` / quarantine `lr-part4-550-04`; keep `lr-part2-550-10` / quarantine `lr-part2-56`; keep `batch027-part2-parking-access` / quarantine `part2-visitor-parking`. Preserve all quarantined records and IDs for history and reversibility. | Workstream A (4 passages). |
+| `DEC-03` | Disposition of `lr-part2-50` vs `lr-part2-22` (Can vs Where) | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Keep **both** `lr-part2-22` and `lr-part2-50`; reclassify `lr-part2-50` from `QUARANTINE` to `HOLD` to fix EN-only translation, title/stem leak, `answerIndex` bias, and explanation. | `lr-part2-50` enters HOLD remediation waves (not quarantine). |
+| `DEC-04` | Keep all valid `CONTENT_VARIANT` pairs | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Keep all 8 valid `CONTENT_VARIANT` pairs (`DUP-VAR-02` involves malformed v1 covered by `DEC-01`, keep `-v2`). Similarity alone never deletes or quarantines an item. | Policy lock; no deletion. |
+| `DEC-05` | Part 4 4–5 question Practice & Mock Test policy | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Keep 4–5 Qs in Listening Practice on all 10 Part 4 passages; Mock Test strictly 3/passage (`mockEligible:false` preserved on 13 extras); keep all practiced items in Review Bank. | Policy lock; zero data deletion. |
+| `DEC-06` | Part 1 visual wording/title fixes (4 nuance photos) | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | No photo replacement. `part1-technician-inspection` → inspecting/checking (not repairing); `part1-airport-suitcase` → outside/beside terminal (not through); `part1-reception-plant` → title only; `part1-photocopier` → title `"Operating a photocopier"` + consider tightening `"employee"` → `"person"`. | Workstream B (4 passages; no binary asset changes). |
+| `DEC-07` | Part 1 distractor difficulty bar | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Accept easy Part 1 distractors for A2–B1 warm-up Practice in initial release (subject to independent answer verification); improve before official Mock Test use; do not silently mark weak Qs Mock-eligible. | Unblocks Part 1 Practice; defers hardening before Mock Test eligibility. |
+| `DEC-08` | Backfill deterministic `q.id` before promoting any Listening passage | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Backfill `q.id = listening:<passageId>:<1-based-question-index>` for all 664 missing (`512` missing + `152` reserve) BEFORE first promotion, with collision check, stable identity, and safe Review Bank migration (`listening:${pid}:q${idx}` → `listening:${pid}:${qid}`). | Workstream H; paired with Review Bank migration, manifest SHA-1 & cache busting. |
+| `DEC-09` | Second-person independent review workflow & promotion gate | **`OWNER_CONFIRMED`** | `2026-12-25` · explicit owner confirmation | Zero passages move to `approved`/`verified` until (1) defects remediated, (2) 2nd reviewer independent check, (3) TTS spot-check, (4) targeted QA/full regression/perf gates pass, and (5) explicit owner approval of specific release batch. | Governs Phase 6C.3 → promotion transition. |
 
 ---
 
@@ -374,17 +379,17 @@ All 8 missing Part 1 `.jpg` files verified against `assets/listening/ATTRIBUTION
 - **Promotion Gate:** Targeted Wave QA + full npm run lint, npm run build, and npm run qa (executed in Phase 6C.3, NOT in 6C.2C)
 - **Promotion Gate:** Independent human second-person semantic review of promoted batch
 - **Promotion Gate:** TTS audio playback/voice check (LIS-07) on Part 1–4 sample including split Part 3 turns
-- **Promotion Gate:** Explicit owner sign-off flipping PENDING_OWNER_CONFIRMATION decisions
+- **Promotion Gate:** Explicit owner sign-off for each specific release batch *(policy decisions `DEC-01`–`DEC-09` locked `2026-12-25`; batch release approval remains pending)*
 
 ---
 
 ## 11. Limitations & Stop Boundary
 
 - 223 of 243 missing passages (outside the 20-passage pilot) have NOT received deep second-person human semantic reading.
-- Zero owner decisions are marked OWNER_CONFIRMED; all decisions remain PROPOSED or PENDING_OWNER_CONFIRMATION.
+- `DEC-01` through `DEC-09` are `OWNER_CONFIRMED` (`2026-12-25`, explicit owner confirmation in conversation) as policy and remediation-scope authorization ONLY; zero passages are approved, verified, or released.
 - No TTS audio synthesis/playback check (LIS-07) was executed in this read-only phase.
 - No npm run qa / qa/run_qa.mjs was executed in this strict read-only phase.
 - Local sandbox has no .git directory (LOCAL_GIT_UNAVAILABLE); remote commit/deployment status is not inferred.
 - Node JSON.parse timing is a single-run reference only, not a browser performance threshold.
 
-**Phase 6C.2C is COMPLETE and STOPPED cleanly. No data, audio, runtime, QA test, workflow, manifest, or Service Worker files were modified. Do NOT start Phase 6C.3 until owner decisions are confirmed.**
+**Phase 6C.2C / 6C.2C.1 is COMPLETE and STOPPED cleanly. Owner decisions `DEC-01`–`DEC-09` are locked as policy/scope only. No data, audio, runtime, QA test, workflow, manifest, or Service Worker files were modified.**

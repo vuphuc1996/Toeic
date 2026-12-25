@@ -1,0 +1,348 @@
+{
+  "phase": "PHASE_6C_3_0",
+  "title": "Listening Pre-Remediation Safety Preflight Report",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "expectedBaselineHead": "07a6208920b9219766366eb7d2e2902a4be94ec3",
+  "phase6c2aImplementationSha": "710f1a6af823d4c8db934493bd230d6fa12d3b49",
+  "candidateBackupSha": "120259d96773bca267c0f9e918e4c398a45f14ba",
+  "preflightDate": "2026-12-25",
+  "readOnly": true,
+  "sourceMutation": false,
+  "candidateModified": false,
+  "qaExecuted": false,
+  "waveAStarted": false,
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "gitStatusNote": "Sandbox has no .git directory; remote commit, branch, and deployment state are not inferred.",
+  "protectedChecksums": {
+    "dataDir": {
+      "files": 89,
+      "sha256": "95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332",
+      "status": "UNCHANGED"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "status": "UNCHANGED"
+    },
+    "listeningLibraryJson": {
+      "files": 1,
+      "bytes": 949868,
+      "sha256": "4223e73203435acd29fc82e65088a366bc74b464508c489c04efde30f8814656",
+      "sha1": "5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0",
+      "manifestIntegrityMatch": true,
+      "status": "UNCHANGED"
+    }
+  },
+  "ownerDecisionSummary": {
+    "lockPhase": "PHASE_6C_2C_1",
+    "decisionSource": "explicit owner confirmation in this conversation",
+    "decisionDate": "2026-12-25",
+    "policyAuthorizationOnly": true,
+    "blanketReleaseApproval": false,
+    "passagesPromotedToApproved": 0,
+    "passagesPromotedToVerified": 0,
+    "decisions": [
+      { "id": "DEC-01", "state": "OWNER_CONFIRMED", "summary": "Quarantine batch025-part2-client-appointment & batch025-part2-equipment-status; retain IDs/history; keep both -v2 records in reserve." },
+      { "id": "DEC-02", "state": "OWNER_CONFIRMED", "summary": "Keep mega-part2-01 / quarantine lr-part2-550-01; keep mega-part4-02 / quarantine lr-part4-550-04; keep lr-part2-550-10 / quarantine lr-part2-56; keep batch027-part2-parking-access / quarantine part2-visitor-parking." },
+      { "id": "DEC-03", "state": "OWNER_CONFIRMED", "summary": "Keep both lr-part2-22 and lr-part2-50; reclassify lr-part2-50 to HOLD for remediation." },
+      { "id": "DEC-04", "state": "OWNER_CONFIRMED", "summary": "Keep all 8 valid CONTENT_VARIANT pairs (DUP-VAR-02 v1 handled by DEC-01, keep -v2). Similarity alone never deletes/quarantines." },
+      { "id": "DEC-05", "state": "OWNER_CONFIRMED", "summary": "Keep 4–5 Qs in Practice across 10 Part 4 passages; Mock Test strictly 3/passage (mockEligible:false preserved on 13 extras); keep all practiced items in Review Bank." },
+      { "id": "DEC-06", "state": "OWNER_CONFIRMED", "summary": "No photo replacement for 4 Part 1 nuance photos; wording/title edits only." },
+      { "id": "DEC-07", "state": "OWNER_CONFIRMED", "summary": "Accept easy Part 1 distractors for A2–B1 warm-up Practice in initial release (subject to independent answer verification); improve before official Mock Test use." },
+      { "id": "DEC-08", "state": "OWNER_CONFIRMED", "summary": "Backfill q.id = listening:<passageId>:<1-based-question-index> for all 664 missing (512 missing + 152 reserve) before first promotion with collision check & safe Review Bank migration." },
+      { "id": "DEC-09", "state": "OWNER_CONFIRMED", "summary": "No passage moves to approved/verified without defects fixed, 2nd reviewer check, TTS spot-check, QA/regression/perf gates, and explicit owner approval of specific release batch." }
+    ]
+  },
+  "currentEditorialStatusAndFilters": {
+    "inventoryCounts": {
+      "passages": 337,
+      "questions": 710,
+      "segments": 562,
+      "listening": {
+        "approved": 0,
+        "verified": 0,
+        "reserve-pending-independent-review": 94,
+        "missing": 243,
+        "other": 0
+      },
+      "reading": {
+        "total": 162,
+        "approved": 77,
+        "verified": 12,
+        "reserve-pending-independent-review": 22,
+        "archived-reading-part5": 13,
+        "internal-editorial-reviewed": 10,
+        "missing": 28
+      },
+      "part5": {
+        "total": 4003,
+        "approved": 3389,
+        "verified": 508,
+        "archived-duplicate": 106
+      }
+    },
+    "runtimeFilters": {
+      "releaseStatuses": ["approved", "verified"],
+      "helper": "isListeningReleaseEligible() at assets/js/modules/shared.js:443-444",
+      "practiceFilter": "assets/js/screens/content.js:819",
+      "mockTestFilters": ["assets/js/screens/learn.js:2006-2015", "assets/js/screens/learn.js:2094-2104"],
+      "aiHandoffFilter": "assets/js/screens/content.js:1425-1433 (operates on currentListening())",
+      "inventorySummaryHelper": "summarizeListeningInventory() at assets/js/modules/shared.js:449-461",
+      "dataScreenCallsites": ["assets/js/screens/screens.js:297", "assets/js/screens/screens.js:436"],
+      "existingQuarantineTest": "qa/test_phase6c2a_listening_p0.mjs:418 (already asserts 'archived-duplicate' is excluded)"
+    }
+  },
+  "quarantineDesign": {
+    "recommendedEditorialStatus": "archived-duplicate",
+    "rationale": "Reuses existing repository status convention (106 records in Part 5 already use 'archived-duplicate') and is already verified excluded by qa/test_phase6c2a_listening_p0.mjs:418. Zero new status enum required; LISTENING_RELEASE_STATUSES remains strictly ['approved', 'verified'].",
+    "runtimeExclusionCheck": {
+      "practice": "EXCLUDED automatically via isListeningReleaseEligible()",
+      "mockTest": "EXCLUDED automatically via isListeningReleaseEligible()",
+      "aiHandoff": "EXCLUDED automatically because currentListening() filters to release-eligible items",
+      "dataInventoryGap": {
+        "gapFound": true,
+        "location": "assets/js/modules/shared.js:449-461 & assets/js/screens/screens.js:297,436",
+        "currentBehavior": "Counts any status other than '', 'approved', 'verified', or 'reserve-pending-independent-review' under 'other' ('trạng thái khác').",
+        "plannedFix": "Wave A companion runtime update: extend summarizeListeningInventory() and /data row label to report 'archived-duplicate' separately as 'quarantined' without altering LISTENING_RELEASE_STATUSES."
+      }
+    },
+    "ownerApprovedTargets": [
+      { "id": "batch025-part2-client-appointment", "currentStatus": "reserve-pending-independent-review", "hasQId": true, "decision": "DEC-01", "retainPartner": "batch025-part2-client-appointment-v2" },
+      { "id": "batch025-part2-equipment-status", "currentStatus": "reserve-pending-independent-review", "hasQId": true, "decision": "DEC-01", "retainPartner": "batch025-part2-equipment-status-v2" },
+      { "id": "lr-part2-550-01", "currentStatus": "missing", "hasQId": false, "decision": "DEC-02", "retainPartner": "mega-part2-01" },
+      { "id": "lr-part4-550-04", "currentStatus": "missing", "hasQId": false, "decision": "DEC-02", "retainPartner": "mega-part4-02" },
+      { "id": "lr-part2-56", "currentStatus": "missing", "hasQId": false, "decision": "DEC-02", "retainPartner": "lr-part2-550-10" },
+      { "id": "part2-visitor-parking", "currentStatus": "reserve-pending-independent-review", "hasQId": false, "decision": "DEC-02", "retainPartner": "batch027-part2-parking-access" }
+    ],
+    "physicalDeletion": false
+  },
+  "reviewBankMigrationDesign": {
+    "storageArchitecture": {
+      "bankKey": "questionReviewBank",
+      "primaryStore": "IndexedDB sessions store via setSession(BANK_KEY, bank) (assets/js/modules/sessions.js:43)",
+      "syncMirror": "localStorage['tw.sessions.mirror.v1']",
+      "dirtyFlag": "localStorage['tw.sessions.pending.v1'] = '1'",
+      "recovery": "initSessions() recovers from localStorage mirror if pending flag is '1'",
+      "sourceFiles": ["assets/js/modules/review-bank.js", "assets/js/modules/sessions.js"]
+    },
+    "keyFormats": {
+      "legacy": "listening:${pid}:q${idx}",
+      "canonical": "listening:${pid}:${qid}",
+      "mockTestKey": "L:${it.id}:${qi} (learn.js:2013,2101)",
+      "historyCap": 500,
+      "historyField": "h.id"
+    },
+    "provenPatternToReuse": "migrateGrammarReviewBank() (assets/js/modules/review-bank.js:602-696)",
+    "plannedMigrationId": "phase6c3-listening-srs-id-v1",
+    "archiveStrategy": {
+      "archiveMap": "bank.archivedItems[oldKey]",
+      "fields": {
+        "superseded": false,
+        "migratedTo": "newKey",
+        "archiveReason": "listening-schema-id-normalized"
+      },
+      "migratedRecordMetadata": ["legacySrsKey", "migratedFromKey", "migratedAt"],
+      "commitMode": "single atomic setSession(BANK_KEY, bank)"
+    },
+    "edgeCasesAndMitigations": [
+      { "case": "Both oldKey and newKey exist", "mitigation": "Merge without double-counting when last timestamp matches; otherwise sum counters, keep latest snapshot, and keep earliest due if unresolved wrong." },
+      { "case": "Malformed or missing fields", "mitigation": "Skip safely without throwing; record anomaly in migration log." },
+      { "case": "localStorage ~5 MB quota exceeded", "mitigation": "Catch quota error, emit non-fatal warning, retain IndexedDB write path." },
+      { "case": "Offline / reload idempotency", "mitigation": "Gate on bank.migrations entry ID ('phase6c3-listening-srs-id-v1'); re-running produces zero duplicate writes or counter inflation." },
+      { "case": "Display choice shuffling", "mitigation": "Note content.js:423-429 applies random p2Perms for Part 2 and content.js:432 applies deterministic displayPerm('L:' + it.id + ':' + qi, ch.length) for Part 3/4." }
+    ],
+    "testMatrix": [
+      "Legacy-only entry migrates cleanly to newKey and archives oldKey with migratedTo pointer",
+      "Both oldKey and newKey present merges without double-counting identical last event",
+      "Both oldKey and newKey with distinct attempts sums counters and keeps earliest due when unresolved wrong",
+      "Malformed entry skipped safely without crashing app startup",
+      "Re-running migration twice is strictly idempotent",
+      "Reload with tw.sessions.pending.v1='1' recovers migrated bank intact",
+      "Non-listening (Grammar/Reading/Part 5/Vocab) Review Bank records remain byte-identical"
+    ]
+  },
+  "qIdInventoryAndCollisionAudit": {
+    "totalQuestions": 710,
+    "hasQId": 46,
+    "missingQId": 664,
+    "hasQIdBreakdown": { "scope": "reserve-pending-independent-review", "part2": 4, "part3": 21, "part4": 21 },
+    "missingQIdBreakdown": {
+      "byStatus": { "missing": 512, "reserve": 152 },
+      "byPart": {
+        "Part 1": { "missing": 8, "reserve": 4, "total": 12 },
+        "Part 2": { "missing": 107, "reserve": 34, "total": 141, "alreadyPresent": 4 },
+        "Part 3": { "missing": 204, "reserve": 63, "total": 267, "alreadyPresent": 21 },
+        "Part 4": { "missing": 193, "reserve": 51, "total": 244, "alreadyPresent": 21 }
+      }
+    },
+    "canonicalFormat": "listening:<passageId>:<1-based-question-index>",
+    "existingFormatCompliance": { "matching": 46, "nonCanonical": 0, "duplicateExistingIds": [] },
+    "collisionCheck": {
+      "collisionsWithExisting": 0,
+      "collisionsAmongProposed": 0,
+      "verifiedDistinctV1V2": "batch025-part2-*:1 vs batch025-part2-*-v2:1 are distinct"
+    },
+    "choiceIdsInventory": { "missing": 280, "abcd": 117, "namespaced": 313, "other": 0 },
+    "stabilityRule": "Freeze question order inside every passage before Wave G backfill; editing choice text or transcript does NOT alter q.id."
+  },
+  "part3SegmentationPlan": {
+    "scope": "lr-part3-51..lr-part3-81 (31 passages)",
+    "splitRegex": "/(?=(?:^|\\s)[MW]:\\s*)/",
+    "cleanSplits": 31,
+    "roundtripExactMatches": 31,
+    "anomalies": 0,
+    "vietnameseTranslationAlignment": {
+      "exactOneToOneLineAligned": 31,
+      "fourTurnsFourLines": 23,
+      "threeTurnsThreeLines": 8
+    },
+    "ttsCompatibility": "buildListeningAudioParts() (assets/js/modules/shared.js:475-560, lines 513-526) already runs parseDialogueTurns() + resolveTurnVoiceSlot(), so canonical Man/Woman segments with voice: 'male'/'female' cleanly drive multi-voice TTS and post-submit transcripts.",
+    "sequencingNote": "Complete Wave B (Part 3 segmentation) before Wave D/E explanation & translation edits to avoid merge conflicts and keep diffs auditable."
+  },
+  "answerIndexAndLetterRefPlan": {
+    "totalPassagesChecked": 337,
+    "totalQuestionsChecked": 710,
+    "missingBiasedBatches": {
+      "mega-part2": "4/0/0/0",
+      "lr-part2": "66/0/0/0",
+      "lr-part2-550": "9/3/0/0",
+      "mega-part3": "0/9/3/0 (2/4 all-same)",
+      "mega-part4": "0/11/1/0 (3/4 all-same)",
+      "lr-part3": "96/26/1/0 (38/41 all-same)",
+      "lr-part4": "82/27/5/0 (33/38 all-same)",
+      "lr-part3-550": "2/21/7/0 (3/10 all-same)",
+      "lr-part4-550": "0/15/8/1 (3/8 all-same)"
+    },
+    "reserveBatchesWithSkew": {
+      "part2 [reserve]": "16/7/3/0",
+      "part3 [reserve]": "18/20/13/0",
+      "part4 [reserve]": "12/17/10/0",
+      "batch025-part3": "2/3/4/0",
+      "batch025-part4": "1/5/3/0",
+      "batch027-part2": "3/5/0/0",
+      "batch027-part3": "3/6/3/0"
+    },
+    "explicitLetterRefsInExplanations": 20,
+    "runtimeShuffleNote": "content.js:421-440 already shuffles choices at display time (random p2Perms for Part 2; deterministic displayPerm for Part 3/4).",
+    "safetyRules": [
+      "Verify semantic correctness against transcript or photo BEFORE rebalancing any answerIndex.",
+      "Do NOT redistribute answerIndex solely for cosmetic balance.",
+      "Assert choices[newIdx] === oldChoices[oldIdx] for every reordered question.",
+      "Remap all 20 explanations containing explicit A/B/C/D references and synchronize choiceIds.",
+      "Record choiceOrderRevision metadata on every reordered question."
+    ]
+  },
+  "performanceBaseline": {
+    "environment": {
+      "browser": "Chromium 155.0.8059.12 (/ms-playwright/chromium_headless_shell-1247/chrome-headless-shell-linux64/chrome-headless-shell)",
+      "node": "v22.24.0",
+      "platform": "linux",
+      "server": "Ephemeral port-0 Node HTTP server with gzip (zero temp files, zero screenshots)"
+    },
+    "payload": {
+      "rawBytes": 949868,
+      "rawKB": 927.6,
+      "gzipBytes": 165000,
+      "gzipKB": 161.1,
+      "transferSizeBytes": 165300
+    },
+    "nodeJsonParseMs": {
+      "samples": [15.2, 17.17, 10.22, 10.13, 10.8],
+      "n": 5
+    },
+    "coldListeningRoute": {
+      "n": 5,
+      "isolatedContexts": true,
+      "routeMs": [954, 816, 800, 814, 795],
+      "routeMedianMs": 814,
+      "fetchDurationMs": [32.6, 36.2, 28.6, 27.3, 31.0],
+      "browserFetchTextMs": [63.2, 62.7, 68.9, 66.8, 67.7],
+      "browserParseMs": [4.3, 4.5, 5.0, 5.1, 4.9],
+      "browserParseMedianMs": 4.9,
+      "performanceMemoryBucketMB": 9.54,
+      "memoryCaveat": "Quantized headless Chromium bucket (non-precise-memory-info); use for coarse drift detection only."
+    },
+    "warmListeningReload": {
+      "firstMs": 678,
+      "repeatedSamplesMs": [668, 688, 701],
+      "repeatedMedianMs": 688
+    },
+    "cacheStorage": {
+      "cacheName": "toeic-workspace-data-v1",
+      "entryCount": 3,
+      "totalBytes": 1066048,
+      "entries": [
+        { "file": "categories.json", "bytes": 5000 },
+        { "file": "robot-library.json", "bytes": 111180 },
+        { "file": "listening-library.json", "bytes": 949868 }
+      ]
+    },
+    "verifyAllCachedSha1OnListening": {
+      "latencyMs": 1.4,
+      "sha1Ok": 0,
+      "sha1Failed": 0,
+      "sha1Skipped": 3,
+      "skipReason": "missing_expected_sha1 (data/manifest.json is not fetched on #/listening)",
+      "withLoadedManifestLatency": "NOT_MEASURED_WITH_LOADED_MANIFEST",
+      "withLoadedManifestReason": "data/manifest.json was not loaded during the #/listening-only route probe; byte-level SHA-1 verification latency with manifest pre-loaded must be measured in Wave H / promotion gate."
+    },
+    "part1LazyImageLoad": {
+      "mode": "in-memory route-intercepted eligible view",
+      "imagesFetchedOnInitialLoad": 1,
+      "imageFetched": "part1-meeting-documents.jpg",
+      "attributes": "loading=\"lazy\" decoding=\"async\"",
+      "totalImagesOnDisk": 12,
+      "totalBytesOnDisk": 2907697,
+      "totalMBOnDisk": 2.77
+    },
+    "mockTestPoolBuild": {
+      "mode": "in-memory route-intercepted eligible view",
+      "n": 5,
+      "lPoolCount": 499,
+      "rPoolCount": 4504,
+      "lr40Ms": [758.6, 3.5, 3.2, 4.4, 12.9],
+      "lr40Note": "First sample includes cold fetch of Part 5 and Reading libraries.",
+      "lr100Ms": [5.1, 5.4, 4.1, 3.0, 3.9],
+      "lr200Ms": [2.9, 2.4, 7.5, 1.9, 1.2],
+      "unmockedMocktestHeap": { "usedMB": 20.69, "totalMB": 26.32 },
+      "liveUiStartup": "NOT_MEASURED",
+      "liveUiStartupReason": "Live lr40/lr100/lr200 UI startup is blocked by LIS-02 with 0 eligible Listening items; measure full E2E startup after first authorized promotion."
+    }
+  },
+  "manifestCacheAndOfflinePlan": {
+    "manifestVersion": "2.96.6",
+    "listeningIntegrityKey": "data/listening/listening-library.json",
+    "listeningIntegritySha1": "5a378a0e0847aeb27d7c10a3bcb5a6b30f8896c0",
+    "verifiedMatchesLiveFile": true,
+    "loaderPathNote": "DATA_PATHS.listening (assets/js/data/loader.js:279) currently has NO ?v= query param (unlike reading which uses ?v=2.96.18-r7).",
+    "serviceWorkerNote": "sw.js:66 skips data/** requests; loader.js:118-137 (syncIntegrity) evicts stale mem, sessionStorage, and CacheStorage entries when manifest.integrity[rel] changes ONLY after manifest() is revalidated.",
+    "perWaveChecklist": [
+      "Recompute data/manifest.json integrity['data/listening/listening-library.json'] SHA-1 after every Listening data wave.",
+      "Consider adding/bumping ?v= on DATA_PATHS.listening in assets/js/data/loader.js for cache-busting independent of manifest revalidation.",
+      "Bump sw.js CACHE_VERSION only on waves that modify runtime JS/CSS/HTML.",
+      "Verify cold & warm offline behavior and confirm Reading, Grammar, Vocabulary, and Part 5 CacheStorage entries remain untouched."
+    ]
+  },
+  "executionWaves": [
+    { "wave": "Wave 0", "name": "Safety Baseline & Preflight (THIS PHASE)", "status": "COMPLETE", "dependsOn": [], "scope": "Lock DEC-01–DEC-09, audit quarantine/Review Bank/q.id/Part 3/answerIndex/cache/perf baselines. Zero source mutations." },
+    { "wave": "Wave A", "name": "Quarantine 6 Owner-Approved Records + /data Counter", "status": "NOT_STARTED", "dependsOn": ["Wave 0"], "scope": "Mark 6 records editorialStatus='archived-duplicate' (preserve IDs/history; zero deletions). Companion small runtime update to summarizeListeningInventory() (shared.js:449-461) & /data label (screens.js:297,436) to report 'archived-duplicate' as quarantined rather than 'other'." },
+    { "wave": "Wave B", "name": "Part 1 Wording/Title Fixes & Part 3 M:/W: Split", "status": "NOT_STARTED", "dependsOn": ["Wave A"], "scope": "Apply DEC-06 wording/title edits on 4 Part 1 passages (no photo replacement) and split 31 lr-part3-51..81 embedded M:/W: dialogues into canonical Man/Woman segments. Execute before Wave D/E." },
+    { "wave": "Wave C", "name": "Part 2 Stem/Spoiler & Title Leak Cleanup", "status": "NOT_STARTED", "dependsOn": ["Wave A"], "scope": "Strip question/answer leaks from titles & translations across Part 2 HOLD items (incl. lr-part2-50 per DEC-03)." },
+    { "wave": "Wave D", "name": "Part 2 EN-to-VI Translations", "status": "NOT_STARTED", "dependsOn": ["Wave B", "Wave C"], "scope": "Replace English-only/placeholder transcriptTranslation values with accurate Vietnamese translations (incl. lr-part2-50)." },
+    { "wave": "Wave E", "name": "Part 3/4 Translation Expansion & prompt->question", "status": "NOT_STARTED", "dependsOn": ["Wave B", "Wave D"], "scope": "Expand summary translations on core Part 3/4 passages, normalize prompt->question schema field, preserve mockEligible:false on 13 Part 4 extras (DEC-05)." },
+    { "wave": "Wave F", "name": "Substantive Explanations & Semantic Answer Verification", "status": "NOT_STARTED", "dependsOn": ["Wave E"], "scope": "Expand weak/quoted explanations and independently verify semantic correctness of every answerIndex prior to rebalancing." },
+    { "wave": "Wave G", "name": "Deterministic answerIndex Rebalance + Letter-Ref Sync", "status": "NOT_STARTED", "dependsOn": ["Wave F"], "scope": "Rebalance biased batches deterministically where verified safe; assert choices[newIdx] === oldChoices[oldIdx]; remap all 20 explicit A/B/C/D explanation references and sync choiceIds; record choiceOrderRevision." },
+    { "wave": "Wave H", "name": "q.id Backfill, Review Bank Migration, Manifest & Release Gate", "status": "NOT_STARTED", "dependsOn": ["Wave G"], "scope": "Backfill deterministic q.id for all 664 missing (512+152) with collision check; ship Review Bank migration ('phase6c3-listening-srs-id-v1'); update manifest SHA-1 (+ optional DATA_PATHS.listening ?v=); run targeted QA, full regression, perf baseline delta (incl. manifest-loaded SHA-1), TTS spot-check, 2nd-person review, and stop for explicit owner batch approval (DEC-09)." }
+  ],
+  "risksAndOpenQuestions": [
+    "223 of 243 missing passages outside the 20-passage pilot have NOT yet received deep second-person human semantic review.",
+    "verifyAllCachedSha1() returned 3 skipped ('missing_expected_sha1') on #/listening because manifest.json is not fetched on that route; determine whether manifest should be pre-fetched before diagnostics or verified separately.",
+    "DATA_PATHS.listening lacks a ?v= query param; confirm whether Wave A should introduce ?v= alongside manifest SHA-1 updates.",
+    "Live unmocked Mock Test lr40/lr100/lr200 startup timing cannot be measured until at least one Listening batch is promoted (blocked by LIS-02).",
+    "Owner must specify batch size and priority order for independent second-person review and TTS spot-check before any promotion wave after Wave H.",
+    "Reserve batches also exhibit mild answerIndex skew (no D in several batches); confirm whether Wave G covers reserve batches alongside missing-status batches.",
+    "Local sandbox lacks .git (LOCAL_GIT_UNAVAILABLE); wave-by-wave git revert isolation must be performed outside this sandbox."
+  ],
+  "stopBoundary": "Phase 6C.3.0 strict read-only preflight is COMPLETE. Wave A has NOT started. Zero data, asset, runtime, QA, workflow, manifest, or Service Worker files were modified."
+}

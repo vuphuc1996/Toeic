@@ -2449,7 +2449,13 @@
         "phase6c2cReassessment": "IMPORTANT CORRECTION/NUANCE: Side-by-side comparison shows lr-part2-22 asks a Yes/No capability question (\"Can reception validate my parking ticket?\" -> \"Yes, just show your visitor badge.\") while lr-part2-50 asks a Wh-location question (\"Where can I validate my parking ticket?\" -> \"At the reception desk in the lobby.\"). These test DIFFERENT Part 2 listening skills — it is NOT a pure redundant clone.",
         "recommendation": "REQUIRES_OWNER_CHOICE_HOLD_TO_FIX_OR_QUARANTINE",
         "recommendedOption": "Option 1 (Preferred for pedagogy): Reclassify to HOLD, fix EN-only translation, title leak, explanation, prompt->question, answerIndex skew, and keep alongside lr-part2-22. Option 2 (Strict hygiene): Quarantine as topic-overlap near-duplicate.",
-        "historyPreservation": "Do NOT delete record or ID. If quarantined, mark editorialStatus=\"quarantined-near-duplicate\" (only in Phase 6C.3 after owner approval) and record supersededBy/relatedId in metadata report."
+        "historyPreservation": "Do NOT delete record or ID. If quarantined, mark editorialStatus=\"quarantined-near-duplicate\" (only in Phase 6C.3 after owner approval) and record supersededBy/relatedId in metadata report.",
+        "ownerDecision": {
+          "decisionId": "DEC-03",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "disposition": "KEEP_AND_RECLASSIFY_TO_HOLD"
+        }
       },
       {
         "id": "lr-part2-550-01",
@@ -2470,7 +2476,13 @@
         "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Note: mega-part2-01 is cleaner overall (better title/distractor/explanation) but needs its printed stem & spoiler stripped.",
         "recommendation": "RECOMMEND_QUARANTINE_KEEP_PARTNER",
         "recommendedOption": "Quarantine lr-part2-550-01 and keep/remediate mega-part2-01 (strip stem leak, spoiler translation, rebalance answerIndex).",
-        "historyPreservation": "Retain record in archive/non-eligible status without deleting ID; log duplicateOf=\"mega-part2-01\" in remediation changelog."
+        "historyPreservation": "Retain record in archive/non-eligible status without deleting ID; log duplicateOf=\"mega-part2-01\" in remediation changelog.",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "disposition": "QUARANTINE_KEEP_MEGA_PART2_01"
+        }
       },
       {
         "id": "lr-part2-550-10",
@@ -2491,7 +2503,13 @@
         "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE. Trade-off note: lr-part2-550-10 already has Vietnamese translation and clean non-leaking title (\"Part 2: Marketing Question\"), whereas lr-part2-56 has untranslated English translation and a truncated question-leaking title! Owner may prefer keeping EITHER one after remediation (keeping lr-part2-56 requires fixing its EN-only translation; keeping lr-part2-550-10 requires expanding its explanation).",
         "recommendation": "RECOMMEND_QUARANTINE_ONE_OF_PAIR",
         "recommendedOption": "Quarantine lr-part2-550-10 (consistent with 6C.2B) AND remediate lr-part2-56, OR swap if owner prefers keeping the already-translated lr-part2-550-10 record.",
-        "historyPreservation": "Retain both IDs; never delete; record duplicateOf pointer in remediation changelog."
+        "historyPreservation": "Retain both IDs; never delete; record duplicateOf pointer in remediation changelog.",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "disposition": "KEEP_OWNER_SELECTED_QUARANTINE_LR_PART2_56"
+        }
       },
       {
         "id": "lr-part4-550-04",
@@ -2516,7 +2534,13 @@
         "phase6c2cReassessment": "Confirmed TRUE SEMANTIC NEAR-DUPLICATE; mega-part4-02 is strictly stronger (includes 8:45/9:15 time traps, full Vietnamese translation, canonical question field).",
         "recommendation": "RECOMMEND_QUARANTINE_KEEP_PARTNER",
         "recommendedOption": "Quarantine lr-part4-550-04; keep & remediate mega-part4-02 (expand explanations, rebalance answerIndex, add q.id).",
-        "historyPreservation": "Retain record & ID with non-eligible status; log duplicateOf=\"mega-part4-02\" in changelog."
+        "historyPreservation": "Retain record & ID with non-eligible status; log duplicateOf=\"mega-part4-02\" in changelog.",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "disposition": "QUARANTINE_KEEP_MEGA_PART4_02"
+        }
       }
     ]
   },
@@ -2568,7 +2592,14 @@
         "contentComparison": "Near-identical spoken question (\"Where should/can visitors park during the renovation?\"). Different choices & answer wording (\"garage across from main entrance\" vs \"visitor lot behind Building C\"). Note part2-visitor-parking leaks an answer spoiler in transcriptTranslation (\"— Trong nhà để xe...\").",
         "distinctLearningValue": "LOW (same Wh-word, same noun/context, same expected response type).",
         "recommendation": "DIFFERENTIATE_OR_QUARANTINE_ONE",
-        "detail": "Keep batch027-part2-parking-access (no spoiler) or keep part2-visitor-parking after stripping spoiler; quarantine the other, OR rewrite one to test a different question type (e.g., Yes/No permission)."
+        "detail": "Keep batch027-part2-parking-access (no spoiler) or keep part2-visitor-parking after stripping spoiler; quarantine the other, OR rewrite one to test a different question type (e.g., Yes/No permission).",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "keep": "batch027-part2-parking-access",
+          "quarantine": "part2-visitor-parking"
+        }
       },
       {
         "pairId": "DUP-NEAR-02",
@@ -2582,7 +2613,14 @@
         "contentComparison": "Near-identical (\"Where is the quarterly budget review/meeting being held?\"), same answer core (\"In Conference Room B...\"), identical distractor (\"Yes, the budget was approved.\").",
         "distinctLearningValue": "NONE (true clone).",
         "recommendation": "QUARANTINE_B_KEEP_A",
-        "detail": "Quarantine lr-part2-550-01; keep & fix mega-part2-01."
+        "detail": "Quarantine lr-part2-550-01; keep & fix mega-part2-01.",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "keep": "mega-part2-01",
+          "quarantine": "lr-part2-550-01"
+        }
       },
       {
         "pairId": "DUP-NEAR-03",
@@ -2596,7 +2634,14 @@
         "contentComparison": "Store-closing announcement template clone (15 min close, bakery discount, reopen 7:00 A.M.). mega-part4-02 has stronger time traps (8:45/9:15) and full translation; lr-part4-550-04 truncates last translated sentence and uses B/B/B.",
         "distinctLearningValue": "LOW (identical scenario & question structure).",
         "recommendation": "QUARANTINE_B_KEEP_A",
-        "detail": "Quarantine lr-part4-550-04; keep & fix mega-part4-02."
+        "detail": "Quarantine lr-part4-550-04; keep & fix mega-part4-02.",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "keep": "mega-part4-02",
+          "quarantine": "lr-part4-550-04"
+        }
       },
       {
         "pairId": "DUP-NEAR-04",
@@ -2610,7 +2655,14 @@
         "contentComparison": "A asks Yes/No capability (\"Can reception validate my parking ticket?\" -> \"Yes, just show your visitor badge.\"). B asks Wh-location (\"Where can I validate my parking ticket?\" -> \"At the reception desk in the lobby.\").",
         "distinctLearningValue": "MODERATE-HIGH (tests two different Part 2 question/response structures despite lexical overlap).",
         "recommendation": "KEEP_BOTH_AFTER_FIX_OR_OWNER_QUARANTINE",
-        "detail": "Side-by-side review overturns pure-Jaccard quarantine assumption: recommend keeping both after fixing lr-part2-50 defects (EN-only translation, title leak, Answer-A skew, explanation), unless owner mandates strict single-topic rule."
+        "detail": "Side-by-side review overturns pure-Jaccard quarantine assumption: recommend keeping both after fixing lr-part2-50 defects (EN-only translation, title leak, Answer-A skew, explanation), unless owner mandates strict single-topic rule.",
+        "ownerDecision": {
+          "decisionId": "DEC-03",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "keepBoth": true,
+          "reclassifiedToHold": "lr-part2-50"
+        }
       },
       {
         "pairId": "DUP-NEAR-05",
@@ -2624,7 +2676,14 @@
         "contentComparison": "Near-identical (\"How many copies of the handout/brochure should I print?\"), both test quantity response at Answer A.",
         "distinctLearningValue": "LOW (same skill & phrasing).",
         "recommendation": "QUARANTINE_B_KEEP_A_OR_SWAP",
-        "detail": "Quarantine one of the pair. Note: lr-part2-56 needs EN-only translation & title leak fixed; lr-part2-550-10 already has VI translation & non-leaking title (needs fuller explanation)."
+        "detail": "Quarantine one of the pair. Note: lr-part2-56 needs EN-only translation & title leak fixed; lr-part2-550-10 already has VI translation & non-leaking title (needs fuller explanation).",
+        "ownerDecision": {
+          "decisionId": "DEC-02",
+          "state": "OWNER_CONFIRMED",
+          "decisionDate": "2026-12-25",
+          "keep": "lr-part2-550-10",
+          "quarantine": "lr-part2-56"
+        }
       }
     ],
     "contentVariantPairs": [
@@ -3277,7 +3336,21 @@
       "riskOfEachChoice": "Quarantine: zero learner impact, reversible. Keep active: would fail TOEIC Part 2 validity if ever promoted.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Workstream A (2 reserve passages); no runtime code change.",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Quarantine batch025-part2-client-appointment and batch025-part2-equipment-status; retain both original records, IDs, and history without physical deletion; retain both corresponding -v2 records in reserve-pending-independent-review.",
+      "quarantineIds": [
+        "batch025-part2-client-appointment",
+        "batch025-part2-equipment-status"
+      ],
+      "retainInReserveIds": [
+        "batch025-part2-client-appointment-v2",
+        "batch025-part2-equipment-status-v2"
+      ],
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-02",
@@ -3298,7 +3371,26 @@
       "riskOfEachChoice": "Quarantine: reduces duplicate exposure while preserving history. Rewrite: higher editorial cost, lower ROI.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Workstream A (3–4 passages).",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Keep mega-part2-01 and quarantine lr-part2-550-01; keep mega-part4-02 and quarantine lr-part4-550-04; keep lr-part2-550-10 and quarantine lr-part2-56; keep batch027-part2-parking-access and quarantine part2-visitor-parking. Preserve all quarantined records and IDs for history and reversibility.",
+      "keepIds": [
+        "mega-part2-01",
+        "mega-part4-02",
+        "lr-part2-550-10",
+        "batch027-part2-parking-access"
+      ],
+      "quarantineIds": [
+        "lr-part2-550-01",
+        "lr-part4-550-04",
+        "lr-part2-56",
+        "part2-visitor-parking"
+      ],
+      "noteVs6c2cDefault": "Owner explicitly selected keeping lr-part2-550-10 (already has VI translation & non-leaking title) and quarantining lr-part2-56, and keeping batch027-part2-parking-access (no spoiler) and quarantining part2-visitor-parking.",
+      "physicalDeletionAuthorized": false
     },
     {
       "decisionId": "DEC-03",
@@ -3315,7 +3407,19 @@
       "riskOfEachChoice": "Keep & fix: preserves pedagogical variety, costs 1 small Part 2 edit. Quarantine: slightly simpler cleanup, loses 1 distinct Wh-location item.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Determines whether lr-part2-50 enters Workstreams D/I/F/G/H or A.",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Keep BOTH lr-part2-22 and lr-part2-50. Reclassify lr-part2-50 from QUARANTINE to HOLD to fix EN-only translation, title/stem leak, answerIndex bias, and brief explanation.",
+      "keepBothIds": [
+        "lr-part2-22",
+        "lr-part2-50"
+      ],
+      "reclassifiedToHold": [
+        "lr-part2-50"
+      ]
     },
     {
       "decisionId": "DEC-04",
@@ -3338,7 +3442,14 @@
       "riskOfEachChoice": "Keep: richer Practice pool, minimal repetition across 337 items. Prune: unnecessary content loss.",
       "ownerConfirmationRequired": false,
       "implementationImpact": "None (policy lock).",
-      "state": "PROPOSED"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Keep all valid CONTENT_VARIANT pairs (8 valid pairs; DUP-VAR-02 references malformed v1 handled under DEC-01 while retaining -v2). Similarity alone never deletes or quarantines an item.",
+      "validPairsRetained": 8,
+      "similarityAloneNeverDeletesOrQuarantines": true
     },
     {
       "decisionId": "DEC-05",
@@ -3364,7 +3475,16 @@
       "riskOfEachChoice": "Recommended: zero loss, authentic Mock format. Trim: discards 13 strong inference/main-purpose Qs. Allow in Mock: breaks authentic TOEIC timing/structure.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Policy lock; zero data deletion.",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Keep 4–5 questions in Listening Practice on all 10 Part 4 passages. Keep Mock Test strictly at 3 questions per passage (preserve mockEligible:false on the 13 extra questions). Keep all practiced items in Review Bank.",
+      "practiceAllows4To5Questions": true,
+      "mockTestQuestionsPerPassageLimit": 3,
+      "preserveMockEligibleFalseCount": 13,
+      "keepPracticedItemsInReviewBank": true
     },
     {
       "decisionId": "DEC-06",
@@ -3383,7 +3503,19 @@
       "riskOfEachChoice": "Wording-only: fast, faithful to pixels, zero binary asset bloat. Photo replacement: extra cost/attribution work.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Workstream B (4 passages).",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "No photo replacement on the 4 Part 1 nuance photos. Apply wording/title edits only: part1-technician-inspection -> inspecting/checking (not repairing); part1-airport-suitcase -> outside/beside terminal (not through); part1-reception-plant -> title only; part1-photocopier -> title \"Operating a photocopier\" plus consider tightening \"employee\" -> \"person\".",
+      "photoReplacementAuthorized": false,
+      "editsByPassage": {
+        "part1-technician-inspection": "inspecting/checking (not repairing)",
+        "part1-airport-suitcase": "outside/beside terminal (not through)",
+        "part1-reception-plant": "title only",
+        "part1-photocopier": "title \"Operating a photocopier\" + consider tightening \"employee\" -> \"person\""
+      }
     },
     {
       "decisionId": "DEC-07",
@@ -3406,7 +3538,16 @@
       "riskOfEachChoice": "Accept: faster release of verified photos, slightly easier practice. Rewrite: higher exam realism, extra audio/text review cycle.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Determines whether Part 1 needs extra distractor authoring in Phase 6C.3.",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Accept easy Part 1 distractors for A2–B1 warm-up Practice in initial release (subject to independent answer verification). Improve distractors before official Mock Test use; do not silently mark weak questions Mock-eligible.",
+      "acceptEasyDistractorsForInitialWarmUpPractice": true,
+      "independentAnswerVerificationRequired": true,
+      "improveBeforeOfficialMockTestUse": true,
+      "noSilentMockEligibilityPromotion": true
     },
     {
       "decisionId": "DEC-08",
@@ -3422,7 +3563,21 @@
       "riskOfEachChoice": "Pre-promotion backfill: eliminates future migration hazard cleanly. Defer: guarantees painful live SRS key migration later.",
       "ownerConfirmationRequired": false,
       "implementationImpact": "Workstream H; coordinate manifest SHA-1 & DATA_PATHS.listening cache busting.",
-      "state": "PROPOSED"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Backfill deterministic q.id = listening:<passageId>:<1-based-question-index> for all 664 missing questions (512 missing-status + 152 reserve) BEFORE first promotion, with collision check, stable identity, and safe Review Bank migration (listening:<pid>:q<idx> -> listening:<pid>:<qid>).",
+      "format": "listening:<passageId>:<1-based-question-index>",
+      "targetMissingQIdCount": 664,
+      "breakdown": {
+        "missingStatusPassages": 512,
+        "reservePassages": 152
+      },
+      "requireCollisionCheck": true,
+      "requireSafeReviewBankMigration": true,
+      "executeBeforeFirstPromotion": true
     },
     {
       "decisionId": "DEC-09",
@@ -3438,7 +3593,20 @@
       "riskOfEachChoice": "Strict gate: slower ramp-up, high pedagogical integrity. Auto-promote: risks shipping factual/translation/answer defects.",
       "ownerConfirmationRequired": true,
       "implementationImpact": "Governs Phase 6C.3 -> promotion transition.",
-      "state": "PENDING_OWNER_CONFIRMATION"
+      "state": "OWNER_CONFIRMED",
+      "decisionSource": "explicit owner confirmation in this conversation",
+      "decisionDate": "2026-12-25",
+      "policyAuthorizationOnly": true,
+      "blanketReleaseApproval": false,
+      "confirmedDecision": "Strict promotion gate locked: zero passages move to approved/verified until (1) defects are remediated, (2) 2nd reviewer completes independent check, (3) TTS spot-check passes, (4) targeted QA, full regression, and performance gates pass, and (5) owner explicitly approves the specific release batch.",
+      "requiredGates": [
+        "defects_remediated",
+        "independent_second_reviewer_check",
+        "tts_spot_check",
+        "targeted_qa_full_regression_and_perf_gates",
+        "explicit_owner_approval_of_release_batch"
+      ],
+      "autoPromotionAllowed": false
     }
   ],
   "performanceGate": {
@@ -3484,10 +3652,43 @@
   },
   "limitations": [
     "223 of 243 missing passages (outside the 20-passage pilot) have NOT received deep second-person human semantic reading.",
-    "Zero owner decisions are marked OWNER_CONFIRMED; all decisions remain PROPOSED or PENDING_OWNER_CONFIRMATION.",
+    "DEC-01 through DEC-09 are OWNER_CONFIRMED (2026-12-25, explicit owner confirmation in conversation) as policy and remediation-scope authorization ONLY; zero passages are approved, verified, or released.",
     "No TTS audio synthesis/playback check (LIS-07) was executed in this read-only phase.",
     "No npm run qa / qa/run_qa.mjs was executed in this strict read-only phase.",
     "Local sandbox has no .git directory (LOCAL_GIT_UNAVAILABLE); remote commit/deployment status is not inferred.",
     "Node JSON.parse timing is a single-run reference only, not a browser performance threshold."
-  ]
+  ],
+  "ownerDecisionLock": {
+    "lockPhase": "PHASE_6C_2C_1",
+    "decisionSource": "explicit owner confirmation in this conversation",
+    "decisionDate": "2026-12-25",
+    "allDecisionsConfirmed": true,
+    "confirmedDecisionIds": [
+      "DEC-01",
+      "DEC-02",
+      "DEC-03",
+      "DEC-04",
+      "DEC-05",
+      "DEC-06",
+      "DEC-07",
+      "DEC-08",
+      "DEC-09"
+    ],
+    "policyAuthorizationOnly": true,
+    "blanketReleaseApproval": false,
+    "passagesPromotedToApproved": 0,
+    "passagesPromotedToVerified": 0,
+    "note": "Owner confirmation authorizes editorial policy and Phase 6C.3 remediation scope ONLY. Zero passages are automatically approved, verified, or released.",
+    "quarantineTargetsApproved": [
+      "batch025-part2-client-appointment",
+      "batch025-part2-equipment-status",
+      "lr-part2-550-01",
+      "lr-part4-550-04",
+      "lr-part2-56",
+      "part2-visitor-parking"
+    ],
+    "reclassifiedToHold": [
+      "lr-part2-50"
+    ]
+  }
 }
