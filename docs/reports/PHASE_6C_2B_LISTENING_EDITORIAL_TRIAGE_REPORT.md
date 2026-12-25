@@ -2,7 +2,7 @@
 
 - **Repository:** `vuphuc1996/Toeic`
 - **Branch:** `main`
-- **Expected Remote Baseline HEAD:** `07a6208920b9219766366eb7d2e902a4be94ec3`
+- **Expected Remote Baseline HEAD:** `07a6208920b9219766366eb7d2e902a44be94ec3`
 - **Phase 6C.2A Implementation SHA:** `710f1a6af823d4c8db934493bd230d6fa12d3b49`
 - **Candidate Backup SHA:** `120259d96773bca267c0f9e918e4c398a45f14ba` *(unchanged)*
 - **Mode:** `STRICT READ-ONLY` (`sourceMutation: false`, `no auto-promotion`, `no npm run qa`)
