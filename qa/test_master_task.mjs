@@ -161,48 +161,133 @@ async function main() {
       await pg.waitForSelector('[data-act=fqcont]');
       await pg.click('[data-act=fqcont]');
 
-      // For Word 5 (i=4), simulate SRS box=4, right=3 before clicking fnext so Level 3 fill-in + case/space normalization is exercised E2E
+      // Select the first eligible remaining slot (index >= 1, >= 4 ASCII letters, non-empty meaning) and seed Level 3 SRS fixture deterministically
+      const fillSeed = await pg.evaluate(async () => {
+        const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
+        const f = getSession('flashcards');
+        const fixture = { box: 4, seen: 4, right: 3, wrong: 0, lastResult: 1 };
+        const checked = [];
+        for (let idx = 1; idx < f.items.length; idx++) {
+          const slot = f.items[idx];
+          const count = (String(slot?.word || '').match(/[a-zA-Z]/g) || []).length;
+          const meaningPresent = !!String(slot?.meaning || '').trim();
+          checked.push({ index: idx, word: slot?.word ?? null, letterCount: count, meaningPresent });
+          if (count >= 4 && meaningPresent) {
+            slot.srsBefore = { ...fixture };
+            setSession('flashcards', f);
+            return {
+              seeded: true,
+              targetIndex: idx,
+              word: slot.word,
+              letterCount: count,
+              meaningPresent,
+              srsBefore: slot.srsBefore,
+              checked
+            };
+          }
+        }
+        return {
+          seeded: false,
+          targetIndex: -1,
+          word: null,
+          letterCount: 0,
+          meaningPresent: false,
+          srsBefore: null,
+          checked
+        };
+      });
+      assert(
+        fillSeed.seeded,
+        `No eligible Flashcards slot found for fill-in SRS fixture among remaining slots: ${JSON.stringify(fillSeed.checked)}`
+      );
+
       let checkedFillNorm = false;
       for (let i = 1; i < 10; i++) {
         await pg.waitForSelector('[data-act=fnext]');
         assert((await pg.innerText('#main')).includes(`Từ ${i + 1} / 10`), `Expected Từ ${i + 1} / 10`);
-        if (i === 4) {
-          await pg.evaluate(async () => {
-            const { getSession, setSession } = await import('./assets/js/modules/sessions.js');
-            const f = getSession('flashcards');
-            const slot = f.items[f.i];
-            if ((slot.word.match(/[a-zA-Z]/g) || []).length >= 4 && slot.meaning) {
-              slot.srsBefore = { box: 4, seen: 4, right: 3, wrong: 0, lastResult: 1 };
-              setSession('flashcards', f);
-            }
-          });
-        }
         await pg.click('[data-act=fnext]');
         await pg.waitForSelector('[data-act=fquizans],[data-act=ffillsub]');
         const qInfo = await pg.evaluate(async () => {
           const { getSession } = await import('./assets/js/modules/sessions.js');
           const f = getSession('flashcards');
-          const it = f.items[f.i].quiz;
-          return { mode: it.mode, word: it.word, ansIdx: it.answerIndex, perm: it.perm };
+          const slot = f.items[f.i];
+          const it = slot.quiz;
+          return {
+            mode: it.mode,
+            word: it.word,
+            ansIdx: it.answerIndex,
+            perm: it.perm,
+            srsBefore: slot.srsBefore || null,
+            letterCount: (String(it.word || '').match(/[a-zA-Z]/g) || []).length
+          };
         });
+        if (i === fillSeed.targetIndex) {
+          assert.equal(
+            qInfo.mode,
+            'fill',
+            `Expected mode="fill" at targetIndex=${fillSeed.targetIndex}: ${JSON.stringify({
+              targetIndex: fillSeed.targetIndex,
+              word: qInfo.word,
+              mode: qInfo.mode,
+              srsBefore: qInfo.srsBefore,
+              letterCount: qInfo.letterCount
+            })}`
+          );
+        }
         if (qInfo.mode === 'fill') {
-          const inputVal = !checkedFillNorm ? `  ${qInfo.word.toUpperCase()}  ` : qInfo.word;
-          checkedFillNorm = true;
+          const isNormCheck = i === fillSeed.targetIndex || !checkedFillNorm;
+          const inputVal = isNormCheck ? `  ${qInfo.word.toUpperCase()}  ` : qInfo.word;
           await pg.fill('[data-in=ffill]', inputVal);
           await pg.click('[data-act=ffillsub]');
+          await pg.waitForSelector('[data-act=fqcont]');
+          const fillResult = await pg.evaluate(async () => {
+            const { getSession } = await import('./assets/js/modules/sessions.js');
+            const f = getSession('flashcards');
+            const slot = f.items[f.i];
+            return {
+              correct: !!slot.quiz?.lastResult?.correct,
+              mode: slot.quiz?.mode,
+              word: slot.quiz?.word,
+              wrongCount: slot.quiz?.wrongCount || 0
+            };
+          });
+          assert(
+            fillResult.correct,
+            `Fill-in answer rejected after normalization for input="${inputVal}": ${JSON.stringify(fillResult)}`
+          );
+          if (isNormCheck) checkedFillNorm = true;
+          await pg.click('[data-act=fqcont]');
         } else {
           const rightDi = qInfo.perm.indexOf(qInfo.ansIdx);
           await pg.click(`[data-act=fquizans][data-arg="${rightDi}"]`);
+          await pg.waitForSelector('[data-act=fqcont]');
+          await pg.click('[data-act=fqcont]');
         }
-        await pg.waitForSelector('[data-act=fqcont]');
-        await pg.click('[data-act=fqcont]');
       }
+      console.log('FILL_FIXTURE_VERIFIED', JSON.stringify({
+        seeded: fillSeed.seeded,
+        targetIndex: fillSeed.targetIndex,
+        word: fillSeed.word,
+        letterCount: fillSeed.letterCount,
+        meaningPresent: fillSeed.meaningPresent,
+        srsBefore: fillSeed.srsBefore,
+        checkedFillNorm
+      }));
 
       await pg.waitForSelector('.summary-card');
       const sumTxt = await pg.innerText('.summary-card');
       assert(sumTxt.includes('Đúng độc lập lần 1') && sumTxt.includes('9'), `Expected firstRightIndependent=9 in summary: ${sumTxt}`);
       assert(sumTxt.includes('Sai lần 1 · Đã sửa đúng') && sumTxt.includes('1 sai · 1 sửa'), `Expected firstWrong=1 & recovered=1 in summary: ${sumTxt}`);
-      assert(checkedFillNorm, 'Did not test fill-in case/whitespace normalization');
+      assert(
+        checkedFillNorm,
+        `Did not test fill-in case/whitespace normalization: ${JSON.stringify({
+          seeded: fillSeed.seeded,
+          targetIndex: fillSeed.targetIndex,
+          word: fillSeed.word,
+          letterCount: fillSeed.letterCount,
+          srsBefore: fillSeed.srsBefore
+        })}`
+      );
 
       // Responsive check on Summary Card at 320px width
       await pg.setViewportSize({ width: 320, height: 740 });
