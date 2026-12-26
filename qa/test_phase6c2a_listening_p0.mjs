@@ -143,7 +143,7 @@ async function main() {
   const dataHash = dirTreeSha256('data');
   const audioHash = dirTreeSha256('assets/listening');
   assert.equal(dataHash.count, 89);
-  assert.equal(dataHash.sha256, '6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5');
+  assert.equal(dataHash.sha256, 'f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf');
   assert.equal(audioHash.count, 13);
   assert.equal(audioHash.sha256, 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1');
   results['1_real_baseline_and_checksums'] = { status: 'PASS', partBreakdown, statusCounts };

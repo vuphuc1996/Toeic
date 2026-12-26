@@ -8,12 +8,12 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '71ebcfd87275ff072c360c3d3e4b1238e7259634';
-const EXPECTED_MANIFEST_SHA256 = 'f67828e361661da83572ab28dfe9a660648a2f886f9a11191472eaf97ec45cc8';
+const EXPECTED_MANIFEST_SHA1 = 'b84197103c93cc66993e5c9c88ee85ab807f8a26';
+const EXPECTED_MANIFEST_SHA256 = 'd937b06368dfad3fb1f3830ea81c6b37e40f25ca1517dcf1c075f85fd984df01';
 const EXPECTED_NON_TARGET_COUNT = 314;
-const EXPECTED_NON_TARGET_DIGEST = '0e71a40f29a1bfbbec6b36cf1a4942b88b79ed02f9fc14dbbb6ef3fbe7abf214';
+const EXPECTED_NON_TARGET_DIGEST = '44664c8028cf0d27d6d8a3d19e146314bc3e497809cf7371ea019707bf17fb27';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5';
+const EXPECTED_DATA_AGG_SHA256 = 'f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf';
 
 const EXPECTED_TARGETS = {
   'part3-budget-review': {

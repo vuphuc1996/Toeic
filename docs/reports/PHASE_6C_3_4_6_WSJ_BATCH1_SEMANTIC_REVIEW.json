@@ -1,0 +1,377 @@
+{
+  "phase": "PHASE_6C_3_4_6_STAGE_A",
+  "title": "Workstream J Batch 1 Semantic QA Report",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "reviewClassification": "AI_ASSISTED_SEMANTIC_QA",
+  "independentSecondPersonReviewCompleted": false,
+  "dec09ReleaseGatePending": true,
+  "historicalBatch1ReportModified": false,
+  "scope": {
+    "totalPassagesReviewed": 23,
+    "part3": 13,
+    "part4": 10,
+    "segments": 65,
+    "questions": 82
+  },
+  "overallResult": "PASS",
+  "passCount": 23,
+  "issueCount": 0,
+  "correctionsApplied": 0,
+  "dimensionSummaries": [
+    "D1: Names, people, organizations, and locations",
+    "D2: Numbers, dates, times, prices, and quantities",
+    "D3: Negation, conditions, exceptions, and restrictions",
+    "D4: Requests, commitments, actions, and speaker intent",
+    "D5: Completeness: no omitted meaning and no invented facts",
+    "D6: Terminology and translation consistency"
+  ],
+  "passages": [
+    {
+      "id": "part3-budget-review",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "department budget, finance meeting", "vietnameseEvaluated": "ngân sách của phòng ban, cuộc họp tài chính", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "twelve percent, two client visits, Thursday, this afternoon", "vietnameseEvaluated": "12%, hai chuyến thăm khách hàng, thứ Năm, chiều nay", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "separate additional costs from regular travel expenses", "vietnameseEvaluated": "tách riêng các khoản chi phí phát sinh đó khỏi chi phí đi lại thông thường", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Could you separate... / update spreadsheet and send revised copy", "vietnameseEvaluated": "anh có thể tách riêng... / cập nhật bảng tính và gửi một bản đã chỉnh sửa", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 dialogue turns", "vietnameseEvaluated": "4/4 turns faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "spreadsheet, presentation", "vietnameseEvaluated": "bảng tính, bài thuyết trình", "correction": null }
+      }
+    },
+    {
+      "id": "part3-interview-arrangement",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "recruitment team, head office", "vietnameseEvaluated": "bộ phận tuyển dụng, trụ sở chính", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Wednesday, afternoon, morning, 2:30 p.m.", "vietnameseEvaluated": "thứ Tư, buổi chiều, buổi sáng, 2 giờ 30 chiều", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "although I would prefer... because...", "vietnameseEvaluated": "nhưng tôi muốn hẹn vào buổi chiều hơn vì...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "invite for interview, Please bring..., Could you send... by email", "vietnameseEvaluated": "mời chị tham gia phỏng vấn, vui lòng mang theo..., có thể gửi... qua email", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 dialogue turns", "vietnameseEvaluated": "4/4 turns complete (Good afternoon -> polite greeting Chào chị)", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "operations coordinator, professional certificate, photo identification document", "vietnameseEvaluated": "điều phối viên vận hành, chứng chỉ chuyên môn, giấy tờ tùy thân có ảnh", "correction": null }
+      }
+    },
+    {
+      "id": "part3-software-upgrade",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "IT team, receiving team, warehouse", "vietnameseEvaluated": "Nhóm hệ thống thông tin, nhóm tiếp nhận, kho", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "this weekend, Saturday, Monday morning", "vietnameseEvaluated": "cuối tuần này, thứ Bảy, sáng thứ Hai", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "will not be able to submit, will not synchronize until...", "vietnameseEvaluated": "sẽ không thể gửi yêu cầu, chưa thể đồng bộ cho đến khi...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "inform warehouse supervisors and ask them to keep paper delivery logs", "vietnameseEvaluated": "thông báo cho các giám sát kho và đề nghị họ lưu giữ sổ giao nhận bản giấy", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 dialogue turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "inventory management platform, offline, paper delivery logs", "vietnameseEvaluated": "nền tảng quản lý tồn kho, ngoại tuyến, sổ giao nhận bản giấy", "correction": null }
+      }
+    },
+    {
+      "id": "part3-shipping-delay",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "distribution center, store, local warehouse", "vietnameseEvaluated": "trung tâm phân phối, cửa hàng, kho địa phương", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "order 5842, before Friday, tomorrow morning", "vietnameseEvaluated": "đơn hàng 5842, trước thứ Sáu, sáng mai", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "held up because of road construction, may be able to", "vietnameseEvaluated": "bị kẹt lại do công trình thi công đường bộ, có thể", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Can you arrange earlier delivery / check with local warehouse", "vietnameseEvaluated": "có thể sắp xếp giao sớm hơn / kiểm tra với kho địa phương", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "replacement parts, tracking page", "vietnameseEvaluated": "linh kiện thay thế, trang theo dõi", "correction": null }
+      }
+    },
+    {
+      "id": "part3-business-trip",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Singapore, exhibition center, airport", "vietnameseEvaluated": "Singapore, trung tâm triển lãm, sân bay", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "next week, two blocks, every hour, two rooms, this afternoon", "vietnameseEvaluated": "tuần tới, hai dãy nhà, mỗi giờ một chuyến, hai phòng, chiều nay", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "Not yet, fully booked, but...", "vietnameseEvaluated": "Chưa anh ạ, đã kín phòng, nhưng...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "I'll reserve two rooms this afternoon", "vietnameseEvaluated": "chiều nay tôi sẽ đặt trước hai phòng", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "shuttle service", "vietnameseEvaluated": "xe đưa đón", "correction": null }
+      }
+    },
+    {
+      "id": "part3-interview-schedule",
+      "part": "Part 3",
+      "segments": 5,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Maya, Human Resources", "vietnameseEvaluated": "Maya, bộ phận Nhân sự", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Thursday morning, Friday at ten, another copy", "vietnameseEvaluated": "sáng thứ Năm, 10 giờ thứ Sáu, thêm một bản", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "hiring manager has to attend urgent meeting", "vietnameseEvaluated": "Quản lý tuyển dụng phải tham dự một cuộc họp khẩn", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Could you come in on Friday / Please also bring your certificates", "vietnameseEvaluated": "có thể chuyển sang đến vào lúc 10 giờ thứ Sáu không / vui lòng mang theo các chứng chỉ", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "5/5 turns", "vietnameseEvaluated": "5/5 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "résumé, certificates", "vietnameseEvaluated": "sơ yếu lý lịch, các chứng chỉ", "correction": null }
+      }
+    },
+    {
+      "id": "part3-invoice-error",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Northstar Supplies, accounting department", "vietnameseEvaluated": "Northstar Supplies, bộ phận kế toán", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "added twice, end of the week, today", "vietnameseEvaluated": "cộng hai lần, trước cuối tuần, ngay trong hôm nay", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "higher than the quotation", "vietnameseEvaluated": "cao hơn so với báo giá", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "request a corrected invoice / email... ask for revised copy", "vietnameseEvaluated": "yêu cầu họ xuất lại hóa đơn đã chỉnh sửa / gửi email... yêu cầu gửi bản đã sửa", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "invoice, quotation, delivery fee", "vietnameseEvaluated": "hóa đơn, báo giá, phí giao hàng", "correction": null }
+      }
+    },
+    {
+      "id": "part3-facility-repair",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Meeting Room A, maintenance team", "vietnameseEvaluated": "Phòng họp A, đội bảo trì", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "last month, tomorrow, this afternoon, a filter", "vietnameseEvaluated": "tháng trước, Ngày mai, chiều nay, một bộ lọc", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "inspect it before then", "vietnameseEvaluated": "kiểm tra trước lúc ấy", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "mark as urgent and ask them to visit this afternoon", "vietnameseEvaluated": "đánh dấu yêu cầu là khẩn cấp và đề nghị họ sang kiểm tra ngay chiều nay", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "air conditioner", "vietnameseEvaluated": "Máy điều hòa", "correction": null }
+      }
+    },
+    {
+      "id": "part3-client-presentation",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Westbridge account, Logistics", "vietnameseEvaluated": "khách hàng Westbridge, bộ phận Logistics", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Friday morning, three o'clock today, this quarter vs previous one, end of the day", "vietnameseEvaluated": "sáng thứ Sáu, 3 giờ hôm nay, quý này với quý trước, cuối ngày", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "slides are ready, but waiting for updated figures", "vietnameseEvaluated": "Các trang trình chiếu đã sẵn sàng, nhưng tôi đang chờ số liệu cập nhật", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Could you add a chart / insert the chart... send review copy", "vietnameseEvaluated": "có thể thêm một biểu đồ / chèn biểu đồ và gửi cho chị một bản để xem", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "slides, delivery figures", "vietnameseEvaluated": "trang trình chiếu, số liệu giao hàng", "correction": null }
+      }
+    },
+    {
+      "id": "part3-procurement-quotation",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "supplier, department head", "vietnameseEvaluated": "nhà cung cấp, trưởng phòng", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "last month, twelve monitors, next Tuesday, by tomorrow, this afternoon", "vietnameseEvaluated": "tháng trước, 12 màn hình, thứ Ba tuần tới, trước ngày mai, chiều nay", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "Delivery is included, but installation is charged separately; if we confirm", "vietnameseEvaluated": "Giao hàng đã được tính gộp, nhưng lắp đặt được tính phí riêng; nếu chúng ta xác nhận", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "forward quotation to department head / check budget and get back", "vietnameseEvaluated": "chuyển tiếp báo giá đó cho trưởng phòng / kiểm tra ngân sách lắp đặt và phản hồi lại", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "quotation, unit price", "vietnameseEvaluated": "báo giá, đơn giá", "correction": null }
+      }
+    },
+    {
+      "id": "part3-hotel-reservation",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Mr. Alvarez", "vietnameseEvaluated": "ông Alvarez", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Thursday evening, one additional night, Friday, two in the afternoon", "vietnameseEvaluated": "tối thứ Năm, thêm một đêm nữa, thứ Sáu, 2 giờ chiều", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "not scheduled until two; subject to availability on the day", "vietnameseEvaluated": "đến 2 giờ chiều mới khởi hành; tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "arrange a late checkout / add request and send updated confirmation by email", "vietnameseEvaluated": "sắp xếp trả phòng muộn / ghi chú thêm yêu cầu và gửi xác nhận cập nhật qua email", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "corporate rate", "vietnameseEvaluated": "mức giá doanh nghiệp", "correction": null }
+      }
+    },
+    {
+      "id": "part3-marketing-campaign",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "regional offices, northern office, design team", "vietnameseEvaluated": "các văn phòng khu vực, văn phòng miền Bắc, nhóm/bộ phận Thiết kế", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "first of next month, another set, noon tomorrow, this morning, before lunch", "vietnameseEvaluated": "ngày mùng 1 tháng tới, thêm một bộ nữa, trước trưa mai, sáng nay, trước giờ ăn trưa", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "Most of them have; before placing the order", "vietnameseEvaluated": "Hầu hết các văn phòng đã nhận được rồi; trước khi đặt in", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "confirm the number / contact northern office and send confirmed quantity", "vietnameseEvaluated": "xác nhận con số / liên hệ văn phòng miền Bắc và gửi số lượng đã xác nhận", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "promotional materials, showroom", "vietnameseEvaluated": "tài liệu quảng bá, phòng trưng bày", "correction": null }
+      }
+    },
+    {
+      "id": "part3-elevator-maintenance",
+      "part": "Part 3",
+      "segments": 4,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "building manager, reception area", "vietnameseEvaluated": "Ban quản lý tòa nhà, khu vực lễ tân", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Wednesday, four hours, early Thursday, both elevator entrances", "vietnameseEvaluated": "thứ Tư, bốn giờ, sáng sớm thứ Năm, cả hai cửa thang máy", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "If they agree; once time is confirmed", "vietnameseEvaluated": "nếu họ đồng ý; ngay khi thời gian được xác nhận", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Could they come early on Thursday / put notices / prepare notices and inform assistants", "vietnameseEvaluated": "chuyển sang sáng sớm thứ Năm / dán thông báo / chuẩn bị thông báo và báo cho trợ lý", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseEvaluated": "4/4 turns complete", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "contractor, inspection", "vietnameseEvaluated": "nhà thầu, kiểm tra", "correction": null }
+      }
+    },
+    {
+      "id": "part4-safety-announcement",
+      "part": "Part 4",
+      "segments": 2,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "eastern storage area, reception desk", "vietnameseEvaluated": "khu vực kho phía Đông, quầy lễ tân", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "11:30 a.m.", "vietnameseEvaluated": "11 giờ 30 sáng", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "do not enter... unless accompanied by a facility supervisor", "vietnameseEvaluated": "không bước vào khu vực kiểm tra trừ khi có giám sát cơ sở đi cùng", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "use marked pedestrian walkway / contact reception desk for temporary access", "vietnameseEvaluated": "đi theo lối dành cho người đi bộ đã được đánh dấu / liên hệ quầy lễ tân để được sắp xếp quyền ra vào tạm thời", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "2/2 segments", "vietnameseEvaluated": "Both announcement paragraphs faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "visitors and contractors, routine safety inspection", "vietnameseEvaluated": "khách tham quan và nhà thầu, kiểm tra an toàn định kỳ", "correction": null }
+      }
+    },
+    {
+      "id": "part4-product-launch",
+      "part": "Part 4",
+      "segments": 2,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "implementation team, general help desk", "vietnameseEvaluated": "nhóm triển khai, bộ phận hỗ trợ chung", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "first Monday of next month, single workspace, twenty-sixth", "vietnameseEvaluated": "thứ Hai đầu tiên của tháng tới, một không gian làm việc duy nhất, ngày 26", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "rather than the general help desk; If you encounter technical problems...", "vietnameseEvaluated": "thay vì bộ phận hỗ trợ chung; nếu gặp sự cố kỹ thuật...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "team leaders must complete training module and submit readiness checklist", "vietnameseEvaluated": "tất cả trưởng nhóm phải hoàn thành học phần đào tạo trực tuyến và nộp bảng kiểm tra mức độ sẵn sàng", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "2/2 segments", "vietnameseEvaluated": "Both announcement paragraphs completely translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "customer service platform", "vietnameseEvaluated": "nền tảng chăm sóc khách hàng", "correction": null }
+      }
+    },
+    {
+      "id": "part4-office-announcement",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "customer service department, fourth floor, technology team, facilities office", "vietnameseEvaluated": "Bộ phận chăm sóc khách hàng, tầng bốn, đội ngũ công nghệ, văn phòng quản lý cơ sở vật chất", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "next Monday, Friday afternoon, over the weekend", "vietnameseEvaluated": "thứ Hai tuần tới, chiều thứ Sáu, vào cuối tuần", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "If you need assistance...", "vietnameseEvaluated": "Nếu cần hỗ trợ...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "pack personal belongings; Thank you for your cooperation", "vietnameseEvaluated": "đóng gói đồ dùng cá nhân; Cảm ơn sự hợp tác của mọi người", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "5/5 sentences", "vietnameseEvaluated": "All 5 sentences completely translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "personal belongings, computer equipment", "vietnameseEvaluated": "đồ dùng cá nhân, thiết bị máy tính", "correction": null }
+      }
+    },
+    {
+      "id": "part4-conference-update",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "main lobby, Room 204, Room 310, information desk", "vietnameseEvaluated": "sảnh chính, Phòng 204, Phòng 310, quầy thông tin", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "tomorrow, 8:30 a.m., nine, fifteen minute break", "vietnameseEvaluated": "ngày mai, 8 giờ 30, 9 giờ, 15 phút", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "moved from Room 204 to Room 310", "vietnameseEvaluated": "được chuyển từ Phòng 204 sang Phòng 310", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "Please note... updated schedules available", "vietnameseEvaluated": "Xin lưu ý... lịch trình cập nhật hiện có sẵn", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "6/6 sentences", "vietnameseEvaluated": "All 6 sentences faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "afternoon workshop, refreshments", "vietnameseEvaluated": "buổi hội thảo chuyên đề buổi chiều, đồ ăn nhẹ và nước uống", "correction": null }
+      }
+    },
+    {
+      "id": "part4-quarterly-town-hall",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "main auditorium, chief operating officer, staff portal", "vietnameseEvaluated": "hội trường chính, Giám đốc vận hành, cổng thông tin nhân viên", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "this Friday at 10 a.m., next quarter, Thursday afternoon", "vietnameseEvaluated": "thứ Sáu tuần này lúc 10 giờ sáng, quý tới, chiều thứ Năm", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "for anyone who cannot attend", "vietnameseEvaluated": "cho bất kỳ ai không thể tham dự", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "submit questions using online form by Thursday afternoon", "vietnameseEvaluated": "gửi câu hỏi qua biểu mẫu trực tuyến trước chiều thứ Năm", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "6/6 sentences", "vietnameseEvaluated": "All 6 sentences completely translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "quarterly town hall meeting", "vietnameseEvaluated": "cuộc họp toàn thể hằng quý", "correction": null }
+      }
+    },
+    {
+      "id": "part4-customer-voicemail",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "Natalie Brooks, Greenway Design", "vietnameseEvaluated": "Natalie Brooks, Greenway Design", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "G-2084, yesterday, two desk lamps, Wednesday, Thursday, 4 p.m. today", "vietnameseEvaluated": "G-2084, hôm qua, hai chiếc đèn bàn, thứ Tư, thứ Năm, 4 giờ chiều hôm nay", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "missing from shipment; confirmed lamps were not included", "vietnameseEvaluated": "bị thiếu; xác nhận rằng số đèn đó không có bên trong", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "arrange delivery by Wednesday / call before 4 p.m. to confirm address", "vietnameseEvaluated": "sắp xếp giao các mặt hàng còn thiếu trước thứ Tư / gọi trước 4 giờ chiều hôm nay để xác nhận địa chỉ", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "7/7 sentences", "vietnameseEvaluated": "All 7 sentences faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "purchase order, cartons", "vietnameseEvaluated": "đơn đặt hàng, thùng hàng", "correction": null }
+      }
+    },
+    {
+      "id": "part4-warehouse-safety-briefing",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "west wall, loading area, each entrance", "vietnameseEvaluated": "bức tường phía Tây, khu vực bốc dỡ hàng, mỗi lối vào", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "Monday, yellow walkway, every afternoon this week", "vietnameseEvaluated": "thứ Hai, lối đi màu vàng, mỗi buổi chiều trong tuần này", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "Do not leave empty pallets near emergency exits; If you notice...", "vietnameseEvaluated": "Không để các tấm pallet trống gần lối thoát hiểm; Nếu phát hiện...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "report to shift supervisor immediately", "vietnameseEvaluated": "báo ngay cho giám sát ca của bạn", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "6/6 sentences", "vietnameseEvaluated": "All 6 sentences faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "forklifts, pedestrians, barrier", "vietnameseEvaluated": "xe nâng, người đi bộ, rào chắn", "correction": null }
+      }
+    },
+    {
+      "id": "part4-training-registration",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "customer communication workshop, each department", "vietnameseEvaluated": "buổi hội thảo giao tiếp khách hàng, mỗi phòng ban", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "October 8, half-day, four employees, September 25, two business days", "vietnameseEvaluated": "ngày 8 tháng 10, nửa ngày, bốn nhân viên, ngày 25 tháng 9, hai ngày làm việc", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "no registration fee, but no more than four employees", "vietnameseEvaluated": "Không thu phí đăng ký, nhưng... tối đa bốn nhân viên", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "complete online form by September 25; confirmation emails within two business days", "vietnameseEvaluated": "hoàn tất biểu mẫu trực tuyến trước ngày 25 tháng 9; email xác nhận sẽ được gửi trong vòng hai ngày làm việc", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "6/6 sentences", "vietnameseEvaluated": "All 6 sentences faithfully translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "complaints, service options", "vietnameseEvaluated": "khiếu nại, lựa chọn dịch vụ", "correction": null }
+      }
+    },
+    {
+      "id": "part4-travel-service-update",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "airport, terminal, north entrance, main lobby, travel portal", "vietnameseEvaluated": "sân bay, nhà ga, cổng phía Bắc, sảnh chính, cổng thông tin đi lại", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "tomorrow, 5:45 a.m., hourly schedule, ten minutes early", "vietnameseEvaluated": "ngày mai, 5 giờ 45 sáng, lịch trình hằng giờ, sớm ít nhất mười phút", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "rather than the main lobby", "vietnameseEvaluated": "thay vì sảnh chính", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "arrive at least ten minutes early and show employee identification", "vietnameseEvaluated": "có mặt sớm ít nhất mười phút và xuất trình thẻ nhân viên", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "5/5 sentences", "vietnameseEvaluated": "All 5 sentences completely translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "company shuttle", "vietnameseEvaluated": "xe trung chuyển của công ty", "correction": null }
+      }
+    },
+    {
+      "id": "part4-quarterly-inventory-report",
+      "part": "Part 4",
+      "segments": 1,
+      "result": "PASS",
+      "correctionApplied": false,
+      "dimensions": {
+        "D1_namesLocations": { "status": "PASS", "sourceEvidence": "each branch, central operations team", "vietnameseEvaluated": "mỗi chi nhánh, bộ phận vận hành trung tâm", "correction": null },
+        "D2_numbersDatesTimes": { "status": "PASS", "sourceEvidence": "November 3, November 6, monthly management meeting", "vietnameseEvaluated": "ngày 3 tháng 11, ngày 6 tháng 11, cuộc họp quản lý hằng tháng", "correction": null },
+        "D3_negationConditions": { "status": "PASS", "sourceEvidence": "If product code does not appear, do not create a new code; instead...", "vietnameseEvaluated": "Nếu một mã sản phẩm không xuất hiện, không tự tạo mã mới; thay vào đó...", "correction": null },
+        "D4_requestsIntent": { "status": "PASS", "sourceEvidence": "record damaged goods separately / add note in comments column", "vietnameseEvaluated": "ghi nhận hàng hóa bị hư hỏng riêng biệt / thêm ghi chú vào cột nhận xét", "correction": null },
+        "D5_completeness": { "status": "PASS", "sourceEvidence": "5/5 sentences", "vietnameseEvaluated": "All 5 sentences completely translated", "correction": null },
+        "D6_consistency": { "status": "PASS", "sourceEvidence": "count sheet, discrepancies", "vietnameseEvaluated": "bảng kiểm kê, sự sai lệch", "correction": null }
+      }
+    }
+  ]
+}

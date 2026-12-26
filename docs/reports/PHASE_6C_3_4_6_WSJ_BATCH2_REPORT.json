@@ -1,0 +1,239 @@
+{
+  "phase": "PHASE_6C_3_4_6_WSJ_BATCH2",
+  "title": "Workstream J: Batch 1 Semantic QA (Stage A) & Batch 2 Implementation (Stage B)",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_CONTENT_REMEDIATION",
+  "statuses": {
+    "stageABatch1AiAssistedSemanticQa": "PASS",
+    "stageADec09IndependentReview": "PENDING",
+    "stageBBatch2TranslationAndAlignment": "PASS",
+    "regressionTestStatus": "PASS",
+    "workspaceAllowlistVerification": "PASS",
+    "editorialPromotionOrLearnerRelease": "NOT_AUTHORIZED",
+    "gitRemoteStatus": "LOCAL_GIT_UNAVAILABLE"
+  },
+  "overallStatus": "PASS",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or branch verification is claimed.",
+  "preEditBaselineVerification": {
+    "workspace": {
+      "fileCount": 396,
+      "totalBytes": 39466012,
+      "singleSpaceSha256": "0c5f6f31ac80c484723158ede87e7ce70cc1dddf3943baf3fe19cfc6109f757c",
+      "doubleSpaceSha256": "e599ed2f6b38401adfbc13f15265def83d01738de1a6501ca9ef2a343e417628"
+    },
+    "listeningLibrarySha1": "71ebcfd87275ff072c360c3d3e4b1238e7259634",
+    "listeningLibrarySha256": "f67828e361661da83572ab28dfe9a660648a2f886f9a11191472eaf97ec45cc8",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "sha256": "6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityOk": "88/88",
+    "matchedExpected": true
+  },
+  "stageABatch1SemanticQa": {
+    "classification": "AI_ASSISTED_SEMANTIC_QA",
+    "independentSecondPersonReviewCompleted": false,
+    "dec09ReleaseGatePending": true,
+    "historicalBatch1ReportModified": false,
+    "passagesReviewed": 23,
+    "part3": 13,
+    "part4": 10,
+    "segments": 65,
+    "questions": 82,
+    "passCount": 23,
+    "issueCount": 0,
+    "correctionsApplied": 0,
+    "reportFiles": [
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH1_SEMANTIC_REVIEW.md",
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH1_SEMANTIC_REVIEW.json"
+    ]
+  },
+  "stageBBatch2Scope": {
+    "targetPassagesCount": 17,
+    "partBreakdown": {
+      "Part 3": 5,
+      "Part 4": 12
+    },
+    "targetSegmentsTotal": 30,
+    "targetSegmentsPaired": 30,
+    "targetQuestionsTotal": 51,
+    "targetMockFalsePreserved": 0,
+    "totalEngChars": 5414,
+    "totalViChars": 6525,
+    "viToEnLengthRatioRange": {
+      "min": 0.98,
+      "max": 1.44
+    },
+    "nonBatch1Or2PassagesByteIdentical": 297,
+    "nonBatch1Or2DigestSha256": "2e332e5494ffa7353c83304b6d19e1cdea9abb8cb985532c67bbf3747af8f3cf",
+    "targets": [
+      { "id": "mega-part3-04", "idx": 155, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 330, "viLen": 333, "ratio": 1.01, "restSha256": "0378d23c4f890511f5c25764870a66eba02fd73275a3eaff1823d2ea54c15152", "ttSha256": "61f9dcbed8c9eb051c24968d959a1b8c5c59f75353e056b9ae88672320cbf158" },
+      { "id": "lr-part3-05", "idx": 165, "part": "Part 3", "segs": 3, "qs": 3, "engLen": 257, "viLen": 288, "ratio": 1.12, "restSha256": "7a882c1ad1917fd2d5314c43a1ec2b689e43bab0500fad62436692459d81a5de", "ttSha256": "fbfe29157c4c60d71ed696100ccfdd9c72301ef05211cfa177af7c34ca0dee4f" },
+      { "id": "lr-part3-06", "idx": 166, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 282, "viLen": 309, "ratio": 1.10, "restSha256": "490dae77f4a77f04e33b7ffa83271a1c4d41b1411d2064c0db79a6ded7222d17", "ttSha256": "0ce87f3d32c169afb73ce666b648d07f6fedc4ebc6fa7e340ad6e32d27c554a0" },
+      { "id": "lr-part3-07", "idx": 167, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 358, "viLen": 411, "ratio": 1.15, "restSha256": "f57cf195f2adc8482407fca248e35cc9d66ee28827c4a2d6dcd6ade7c30bd4ff", "ttSha256": "283d65412d2e38f13300dbf32167f2410e07b078a3116ad612a89bc7235dc2ad" },
+      { "id": "lr-part4-05", "idx": 168, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 299, "viLen": 366, "ratio": 1.22, "restSha256": "ea890224de4baaae38cc7d4742b1f5cb1161110792307d901e5a503ef5db0179", "ttSha256": "d0ae77fb04b481760ac9ea63b79efd003e5438df140ca32310b61ce44af449bf" },
+      { "id": "lr-part4-06", "idx": 169, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 402, "viLen": 452, "ratio": 1.12, "restSha256": "f7460617a0fb2bbb18b1fbf3199a39ea30e5e6e3f8083d59269a2c324dfb9e4d", "ttSha256": "f7a07526eaea4a39a9b81e1fbec985ec4a60207469b3849b347e6e24aea794c7" },
+      { "id": "lr-part3-08", "idx": 173, "part": "Part 3", "segs": 3, "qs": 3, "engLen": 342, "viLen": 450, "ratio": 1.32, "restSha256": "6b7cc1c562fb3f4c4f3c6f4f70f6847d49abee23e846d36b4100d97bd08b283d", "ttSha256": "78b21e929a698d699e962582eba40dfb159e74bf52500a92b204fd397fef6d24" },
+      { "id": "lr-part4-07", "idx": 175, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 291, "viLen": 352, "ratio": 1.21, "restSha256": "77a4947fdd49584f922a624fabca82dea3d487b378614f1892ad5ec9c0435e50", "ttSha256": "8bbb6382656085795d5a1b5d6873d8dd23f95f8863ccf713493e4a11a6eb8800" },
+      { "id": "lr-part4-08", "idx": 176, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 320, "viLen": 417, "ratio": 1.30, "restSha256": "d7453992c26c770ae8aac63fc97a434b12aa909c4c8a1e3ee3584902d5b5cc44", "ttSha256": "cfd45324c7ec51cf104ee5317418a009ed60ab812ae459404b881f1a5688f1bb" },
+      { "id": "lr-part4-09", "idx": 192, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 326, "viLen": 423, "ratio": 1.30, "restSha256": "628bfb0cf5a13de227e3697e185cdb4d04ea28cf6b744db70aebe5c14b70753f", "ttSha256": "373874fe6372b60812b04b89fec6de7789b3e53a0741d5592fa708eeca81fdb6" },
+      { "id": "lr-part4-10", "idx": 193, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 339, "viLen": 394, "ratio": 1.16, "restSha256": "f6e7255f40a465fea4433ebe6d39b0c921da40c01a3a93b4a42472b3d43cd867", "ttSha256": "98f65a262ea3e54f1c26a7e5ede5428aa408974969ac20312d5d05576f8ea9d0" },
+      { "id": "lr-part4-11", "idx": 194, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 327, "viLen": 471, "ratio": 1.44, "restSha256": "0de902ceda4a245fd4732e78cbe67c29996a69e30936f4e0ff85edbd879caede", "ttSha256": "f47e33ff60b475f678e8076f6833375345067860b79fe5a1859c11d82fd1fef9" },
+      { "id": "lr-part4-12", "idx": 195, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 344, "viLen": 430, "ratio": 1.25, "restSha256": "cbcf185751b32924672d881d72f6330824e72e22b75edae4c614a48d5b15f307", "ttSha256": "f42c5057f90fa1ce62e92fff9c1e9e00132946aa8e2a4e494d2ef56d52ee05b1" },
+      { "id": "lr-part4-13", "idx": 196, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 300, "viLen": 294, "ratio": 0.98, "restSha256": "58485d7bcd234d5bfaec0d6e6b087f42f0819b9fb951dad6dfe408d599253108", "ttSha256": "660d243cc26bfe6f5f466c50994906a010e2e630e7c2b2bacfa2e7a133fd9a38" },
+      { "id": "lr-part4-14", "idx": 197, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 287, "viLen": 370, "ratio": 1.29, "restSha256": "b3830aff689764de72bfc268cb8ff38cbea324afea4db18f6172d222f2dba75c", "ttSha256": "0e009ed82e548ee32b72c2fe7e7f94a302fdaf95a7411a0bb8a6c50a5bd2bd23" },
+      { "id": "lr-part4-15", "idx": 198, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 289, "viLen": 329, "ratio": 1.14, "restSha256": "68ee76758f2dde5ff9c9452c98d636f2d87756048188de1a89f959b3f0f03026", "ttSha256": "b5066d227a5dfe69a8c73b437da9ca48832d4d977b9ddeb202cd15c643681cdd" },
+      { "id": "lr-part4-42", "idx": 225, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 321, "viLen": 436, "ratio": 1.36, "restSha256": "6c56389b36c9d308a7f525e13255d26add2959e4542644a331d3642a153f46b9", "ttSha256": "ab3db942790cdf51aab7ae452175205611e07f9277884756f74da153c1d263ec" }
+    ]
+  },
+  "inventoryAfter": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "totalSegments": 647,
+    "questionFieldInventory": {
+      "questionOnly": 705,
+      "remainingPromptOnly": 5,
+      "bothQuestionAndPrompt": 0,
+      "neitherQuestionNorPrompt": 0,
+      "activeHoldPromptOnly": 0,
+      "archivedPromptOnly": 5
+    },
+    "editorialStatusInventory": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0
+    },
+    "questionIdInventory": {
+      "existingQId": 46,
+      "missingQId": 664
+    },
+    "learnerReleasedListeningPassages": 0
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "71ebcfd87275ff072c360c3d3e4b1238e7259634",
+    "listeningLibrarySha1After": "b84197103c93cc66993e5c9c88ee85ab807f8a26",
+    "listeningLibrarySha256Before": "f67828e361661da83572ab28dfe9a660648a2f886f9a11191472eaf97ec45cc8",
+    "listeningLibrarySha256After": "d937b06368dfad3fb1f3830ea81c6b37e40f25ca1517dcf1c075f85fd984df01",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5",
+      "after": "f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "regressionCommands": [
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=17, part3=5, part4=12, targetSegmentsAligned=30, targetQuestionsUnchanged=51, totalEngChars=5414, totalViChars=6525, nonBatch1Or2Verified=297, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=23, part3=13, part4=10, targetSegmentsAligned=65, targetQuestionsUnchanged=82, targetMockFalsePreserved=13, nonTargetsVerified=314, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, normalizedQuestions=275, normalizedPassages=125, archivedPromptOnlyPreserved=5, unrelatedPassagesVerified=173, manifestSha1=b84197103c93cc66993e5c9c88ee85ab807f8a26, manifestEntriesOk=88, runtimeFallbackOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=20, nonTargetsVerified=173, protectedVerified=11, manifestSha1=b84197103c93cc66993e5c9c88ee85ab807f8a26, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=19, nonTargetsVerified=173, protectedVerified=11, d1aVerified=20, remainingActivePart2EnOnly=0, manifestSha1=b84197103c93cc66993e5c9c88ee85ab807f8a26, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "PHASE_6C_2A_LISTENING_P0_PASS (5/5 checks PASS, data/** updated to f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf)"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, quarantinedCount=6, manifestSha1=b84197103c93cc66993e5c9c88ee85ab807f8a26, rbCheckOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, 337/710/647, part1Updated=4, part3Split=31, ttsOk=31/31, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, manifestEntriesOk=88, reviewBankOk=true"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:36, coreJsonChecked:5, warnings:0, errors:0}"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  ],
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json",
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "qa/test_phase6c3_wsJ_batch1_translation.mjs"
+    ],
+    "added": [
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH1_SEMANTIC_REVIEW.md",
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH1_SEMANTIC_REVIEW.json",
+      "qa/test_phase6c3_wsJ_batch2_translation.mjs",
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH2_REPORT.md",
+      "docs/reports/PHASE_6C_3_4_6_WSJ_BATCH2_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "outsideAllowlist": [],
+    "unchangedNonAllowlistedFiles": 389
+  },
+  "postBatch2BaselineExcludingTwoSelfReports": {
+    "fileCount": 399,
+    "totalBytes": 39548734,
+    "singleSpaceSha256": "272e4c48583c98ac41689809c245847a0b0d9b4f815afe998d759ba0f7c3adc1",
+    "doubleSpaceSha256": "ee226d1f8490f5268e2f5af1d3ac3033a93b77ca2e96da70b20ca8bf0d706e0c"
+  },
+  "stopBoundary": "Workstream J Batch 1 AI-assisted semantic QA and Batch 2 (17 passages) implementation complete. Stopped before Batch 3, Batch 4, Workstream F/G/H, Part 2 cleanup, reserve remediation, editorial promotion, or learner release."
+}
