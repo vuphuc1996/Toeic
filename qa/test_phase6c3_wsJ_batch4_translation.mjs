@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '6dd0412b06fb321cde440a282f808a256c403dbd';
-const EXPECTED_MANIFEST_SHA256 = '40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed';
+const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
+const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34';
+const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -36,14 +36,18 @@ const WS_J_BATCH3_TARGET_IDS = new Set([
   'lr-part4-50', 'lr-part4-51', 'lr-part4-52', 'lr-part4-53', 'lr-part4-54', 'lr-part4-55'
 ]);
 
-const EXPECTED_NON_BATCH1234_COUNT = 264;
-const EXPECTED_NON_BATCH1234_DIGEST = '07813a4cfeb46dcf0351e0423e14ea5f16387467ed654ef43edf1b3cd53b1584';
+const WS_F_BATCH1_TARGET_IDS = new Set([
+  "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
+  "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
+]);
+const EXPECTED_NON_BATCH1234_COUNT = 257;
+const EXPECTED_NON_BATCH1234_DIGEST = '25f4b0987c9e723b2f124e0346f1652a33a7cb1daaf7b12d7efffb0399bf8ade';
 
 const EXPECTED_TARGETS = {
   'lr-part3-53': {
     idx: 219, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Man', 'Woman', 'Man', 'Woman'],
-    restSha256: 'ccfe0e127a896e3cf6532b487e302ac6f7c09f7c330c151bfb9cc511b42760e4',
+    restSha256: 'af52628067fd8e5466519993ddf28b2023f81b15ee984adeb161fd358a4e01d7',
     ttSha256: '86f53b267c05faf91dcb13304f2afd3ccb55258428a56579c3142d1319c67b8f',
     expectedText: "Nam: Priya ơi, bản kê khai ghi có mười hai kiện pallet gạch men đã đến, nhưng tôi chỉ đếm được mười một kiện ở Bến số 3.\nNữ: Để tôi kiểm tra nhật ký máy quét xem — ồ, kiện Pallet số 12 đã bị đánh dấu do sứt góc và được chuyển sang khu vực kiểm tra rồi.\nNam: Phát hiện kịp đấy; vậy tôi có nên giữ lại phần còn lại của đơn hàng không?\nNữ: Không cần đâu, anh hãy xếp mười một kiện pallet đạt chuẩn lên Xe số 7 và gửi email ảnh chụp kiện thứ mười hai cho nhà cung cấp.",
     mustInclude: ['Priya', 'mười hai', 'mười một', 'Bến số 3', 'nhật ký máy quét', 'Pallet số 12', 'Phát hiện kịp đấy', 'Xe số 7'],
@@ -52,7 +56,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-54': {
     idx: 220, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman', 'Man'],
-    restSha256: '02e89b38141694b7a33329a60174f4253b0715626934c2e7668ca7a637955f64',
+    restSha256: '3bcf82f32d61807eea53ebdbe97d61ace9b281b31c661bbc39a6ae0a93981227',
     ttSha256: '7cb6c102914681e18f2142ddb6844eca8b3410d2571c06d87f483189faf7b09c',
     expectedText: "Nữ: Nhà in đã xác nhận đơn hàng 2.000 cuốn tờ rơi cho hội chợ thương mại của chúng ta chưa?\nNam: Rồi chị ạ, sáng nay họ đã gửi bản in thử kỹ thuật số, và mọi thứ đều trông rất sắc nét ngoại trừ số gian hàng ở trang 4 — nó vẫn ghi là B12 thay vì B18.\nNữ: Thật may vì anh đã phát hiện ra lỗi đó; hãy gọi cho họ ngay lập tức để cập nhật lại trước khi họ cho chạy máy in.\nNam: Tôi sẽ gọi ngay; họ đã hứa giao hàng trước 3 giờ chiều thứ Năm.",
     mustInclude: ['2.000', 'hội chợ thương mại', 'bản in thử kỹ thuật số', 'trang 4', 'B12', 'B18', 'chạy máy in', '3 giờ chiều thứ Năm'],
@@ -61,7 +65,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-58': {
     idx: 240, part: 'Part 3', segCount: 3, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman'],
-    restSha256: '6b1e62918f2e0ba648f5d59f32d05703689b2e70b5d39ac56fa6a92de685215c',
+    restSha256: '6229727086dbaab5acd7309a94c8c307ae9a6b485d58857d80c07c486fb1ce82',
     ttSha256: 'b51be9e3127ec0ebbdd2167b7b8c42e1db5f03b839677cadf584270ea89ce744',
     expectedText: "Nữ: Mark ơi, đáng lẽ năm phút nữa chúng ta phải tham gia cuộc gọi với văn phòng London, nhưng loa hội nghị ở Phòng 3B lại không thu được âm thanh.\nNam: Để tôi kiểm tra xem — ồ, nút tắt tiếng bị kẹt rồi, và dây cáp cũng có vẻ bị lỏng nữa; chúng ta hãy chuyển sang Phòng 3A ở phía đối diện hành lang vì chưa có ai đặt phòng đó cho đến tận 11 giờ.\nNữ: Ý kiến hay đấy; anh có thể gửi email đường liên kết phòng họp mới cho nhóm ở London trong lúc tôi đi lấy máy tính xách tay của mình không?",
     mustInclude: ['Mark', 'London', 'Phòng 3B', 'nút tắt tiếng', 'Phòng 3A', 'đối diện hành lang', '11 giờ', 'máy tính xách tay'],
@@ -392,7 +396,7 @@ async function main() {
   assert.equal(missingQId, 664);
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
-  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id));
+  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1234.length, EXPECTED_NON_BATCH1234_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1234.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '6dd0412b06fb321cde440a282f808a256c403dbd';
-const EXPECTED_MANIFEST_SHA256 = '40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed';
+const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
+const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34';
+const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -24,8 +24,12 @@ const WS_J_BATCH1_TARGET_IDS = new Set([
   'part4-training-registration', 'part4-travel-service-update', 'part4-quarterly-inventory-report'
 ]);
 
-const EXPECTED_NON_BATCH1_OR_2_COUNT = 297;
-const EXPECTED_NON_BATCH1_OR_2_DIGEST = '56af6307b05eca9df43c1ace7a213b241e4adc3bb35cb9c14959a7400d313688';
+const WS_F_BATCH1_TARGET_IDS = new Set([
+  "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
+  "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
+]);
+const EXPECTED_NON_BATCH1_OR_2_COUNT = 283;
+const EXPECTED_NON_BATCH1_OR_2_DIGEST = '90839e3b46416515ebd7c52e59629d4c6067536987783597427a509f9debb0a0';
 
 const EXPECTED_TARGETS = {
   'mega-part3-04': {
@@ -159,7 +163,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-42': {
     idx: 225, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '6c56389b36c9d308a7f525e13255d26add2959e4542644a331d3642a153f46b9',
+    restSha256: '0c637815f8ec5693e1c5accb568eaec11c964cd69c4cb05990aa980f0a35c71c',
     ttSha256: 'ab3db942790cdf51aab7ae452175205611e07f9277884756f74da153c1d263ec',
     mustInclude: ['BrightSmile', '8 giờ sáng', '6 giờ chiều', '1 giờ chiều', 'phím 1', 'phím 2', '555-0192'],
     forbidden: ['BrightSmile Dental Clinic', 'press 1']
@@ -348,7 +352,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch1Or2 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id));
+  const nonBatch1Or2 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1Or2.length, EXPECTED_NON_BATCH1_OR_2_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1Or2.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

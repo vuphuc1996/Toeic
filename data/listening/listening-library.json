@@ -17119,7 +17119,7 @@
             "His Wi-Fi won't connect"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay đầu hội thoại, người đàn ông báo “my laptop battery dies after twenty minutes even when fully charged” (pin máy tính xách tay hết chỉ sau 20 phút dù đã sạc đầy). Cách nói “drains quickly” (nhanh tụt pin) diễn đạt lại chính xác triệu chứng này; màn hình nứt, quên mật khẩu hay lỗi Wi-Fi đều không được nhắc tới."
         },
         {
           "question": "Why does the man need a quick solution?",
@@ -17130,7 +17130,7 @@
             "He is starting a new job"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Anh ấy cần cách xử lý ngay vì đã có lịch trình bày với khách hàng lúc 2 giờ chiều: “I have a client demo at 2:00 p.m., so I can't wait days for a repair”. Thông tin này cho thấy thời gian rất gấp nên anh không thể chờ sửa nhiều ngày; không có chuyện bay tối nay hay kiểm toán."
         },
         {
           "question": "What will the woman do right now?",
@@ -17141,7 +17141,7 @@
             "Send the laptop overseas"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Để giải quyết trước buổi demo, người phụ nữ đề nghị “I'll issue you a loaner laptop right now” (cấp ngay một máy tính mượn tạm). Việc thay pin (“swap the battery by tomorrow morning”) sẽ hoàn tất vào sáng mai chứ không làm ngay lập tức."
         }
       ],
       "transcriptTranslation": "Nam: Pin laptop tôi hết sau 20 phút dù đã sạc đầy.\nNữ: Nghe như pin bị chai. Mã thiết bị của anh là gì?\nNam: IT-4490. Tôi có buổi demo khách lúc 2h chiều nên không chờ sửa nhiều ngày được.\nNữ: Không sao. Tôi sẽ cấp máy mượn ngay và thay pin xong trước sáng mai.",
@@ -17205,7 +17205,7 @@
             "Harbor Suite"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi lễ tân hỏi nhầm tên “Clara Lin”, người đàn ông đính chính ngay: “Actually, my reservation is under Carlos Mendez.” Vì vậy tên đặt phòng đúng là Carlos Mendez; “Clara Lin” là bẫy do người lễ tân đoán nhầm, còn “Grand Harbor” chỉ là tên khách sạn."
         },
         {
           "question": "What does the man request?",
@@ -17216,7 +17216,7 @@
             "An extra bed"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sau khi xác nhận tên đặt phòng, người đàn ông đặt câu hỏi yêu cầu trực tiếp: “Is a quiet room available?” (có phòng yên tĩnh nào không?). Các tiện ích khác như xe đưa đón sân bay, trả phòng muộn hay giường phụ không được yêu cầu."
         },
         {
           "question": "Where will the man's room be located?",
@@ -17227,7 +17227,7 @@
             "Next to the elevator"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Lễ tân cho biết sẽ chuyển anh từ phòng sát mặt đường sang “a courtyard suite on the eighth floor” (phòng hướng sân trong ở tầng tám). Phương án sát mặt đường ở tầng trệt trái ngược hoàn toàn với phòng mới yên tĩnh hơn."
         }
       ],
       "transcriptTranslation": "Nữ: Chào mừng tới khách sạn Grand Harbor. Nhận phòng tên Clara Lin ạ?\nNam: Thực ra đặt phòng tên Carlos Mendez. Có phòng yên tĩnh không?\nNữ: Chúng tôi có thể chuyển anh từ phía đường sang phòng suite hướng sân vườn tầng 8 miễn phí.\nNam: Tuyệt quá. À, bữa sáng mấy giờ bắt đầu?",
@@ -17291,7 +17291,7 @@
             "A warehouse fire drill"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông mở đầu bằng sự chênh lệch số lượng kiện hàng: “the manifest says twelve pallets of ceramic tiles arrived, but I only count eleven on Dock 3.” Cả cuộc trao đổi xoay quanh kiện pallet thứ mười hai tưởng như bị thiếu trong lô hàng giao tới."
         },
         {
           "question": "Where is the twelfth pallet?",
@@ -17302,7 +17302,7 @@
             "Lost in transit"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sau khi kiểm tra nhật ký máy quét, Priya giải thích “Pallet 12 was flagged for a damaged corner and moved to the inspection bay.” Nghĩa là kiện hàng không bị thất lạc hay còn trên tàu, mà đã được đưa vào khu vực kiểm tra do sứt góc."
         },
         {
           "question": "What does the woman instruct the man to do?",
@@ -17313,7 +17313,7 @@
             "Repair the tiles himself"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi được hỏi có giữ lại cả đơn hàng không, Priya trả lời rõ: “No, load the eleven good pallets onto Truck 7 and email the supplier photos of the twelfth.” Hai việc cô giao chính là xếp 11 kiện đạt chuẩn lên xe và gửi ảnh chụp kiện thứ 12 cho nhà cung cấp."
         }
       ],
       "transcriptTranslation": "Nam: Priya ơi, bản kê khai ghi có mười hai kiện pallet gạch men đã đến, nhưng tôi chỉ đếm được mười một kiện ở Bến số 3.\nNữ: Để tôi kiểm tra nhật ký máy quét xem — ồ, kiện Pallet số 12 đã bị đánh dấu do sứt góc và được chuyển sang khu vực kiểm tra rồi.\nNam: Phát hiện kịp đấy; vậy tôi có nên giữ lại phần còn lại của đơn hàng không?\nNữ: Không cần đâu, anh hãy xếp mười một kiện pallet đạt chuẩn lên Xe số 7 và gửi email ảnh chụp kiện thứ mười hai cho nhà cung cấp.",
@@ -17377,7 +17377,7 @@
             "Missing contact phone"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi xem bản in thử kỹ thuật số, người đàn ông phát hiện một lỗi cụ thể: “except the booth number on page 4—it still says B12 instead of B18.” Vấn đề nằm ở số gian hàng bị in sai, không phải logo mờ hay thiếu số điện thoại."
         },
         {
           "question": "What should the booth number be?",
@@ -17388,7 +17388,7 @@
             "B4"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Câu “it still says B12 instead of B18” cho thấy B12 là số cũ/sai cần sửa, còn số đúng phải là B18. Các số như B4 hay B20 không liên quan (4 là số trang, còn “2,000” là số lượng tờ rơi)."
         },
         {
           "question": "When are the brochures expected to arrive?",
@@ -17399,7 +17399,7 @@
             "Next Monday"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ở lượt nói cuối, người đàn ông xác nhận lịch giao hàng của nhà in: “They promised delivery by Thursday at 3:00 p.m.” Còn mốc “this morning” chỉ là lúc nhà in gửi bản in thử kỹ thuật số để kiểm tra."
         }
       ],
       "transcriptTranslation": "Nữ: Nhà in đã xác nhận đơn hàng 2.000 cuốn tờ rơi cho hội chợ thương mại của chúng ta chưa?\nNam: Rồi chị ạ, sáng nay họ đã gửi bản in thử kỹ thuật số, và mọi thứ đều trông rất sắc nét ngoại trừ số gian hàng ở trang 4 — nó vẫn ghi là B12 thay vì B18.\nNữ: Thật may vì anh đã phát hiện ra lỗi đó; hãy gọi cho họ ngay lập tức để cập nhật lại trước khi họ cho chạy máy in.\nNam: Tôi sẽ gọi ngay; họ đã hứa giao hàng trước 3 giờ chiều thứ Năm.",
@@ -17463,7 +17463,7 @@
             "Ten"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông nêu rõ số lượng nhân sự mới ngay câu mở đầu: “we have four new sales reps starting Monday.” Vì “sales reps” (đại diện bán hàng) là nhân viên mới nên đáp án đúng là bốn người."
         },
         {
           "question": "What did IT finish doing?",
@@ -17474,7 +17474,7 @@
             "Ordering lunch"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi được hỏi phòng đào tạo đã sẵn sàng chưa, Sofia đáp: “IT finished setting up their monitors, and I'm placing welcome packets on each desk.” Bộ phận IT phụ trách lắp đặt màn hình, còn việc xếp tài liệu chào mừng là do Sofia làm (bẫy trộn người thực hiện)."
         },
         {
           "question": "What will Sofia cover at 1:30 p.m.?",
@@ -17485,7 +17485,7 @@
             "Sales quotas"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sofia nhận phụ trách phần “benefits enrollment after lunch” và chốt khung giờ “I've blocked off 1:30 to 2:30 p.m. for that.” Phần “product overview” là do người đàn ông trình bày lúc 9 giờ 30 sáng."
         }
       ],
       "transcriptTranslation": "Nam: Chào Sofia, thứ Hai có 4 nhân viên kinh doanh mới. Phòng đào tạo xong chưa?\nNữ: Gần xong. IT lắp màn hình rồi, tôi đang đặt bộ tài liệu chào mừng lên từng bàn.\nNam: Tuyệt. Tôi sẽ nói về sản phẩm lúc 9:30 sáng. Cô phụ trách đăng ký phúc lợi sau bữa trưa nhé?\nNữ: Được, tôi đã giữ lịch 1:30 đến 2:30 chiều.",
@@ -17549,7 +17549,7 @@
             "It stops between floors"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ đặt câu hỏi trực tiếp nêu rõ triệu chứng của thang máy phía bắc: “Have you noticed the north elevator making a grinding noise?” (tiếng kêu ken két/cọt kẹt). Cửa không mở, mất đèn hay kẹt giữa tầng đều không được đề cập."
         },
         {
           "question": "When will the repair crew arrive?",
@@ -17560,7 +17560,7 @@
             "In two hours"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông cho biết anh đã gọi nhà thầu bảo trì và “They're sending a crew tomorrow at 7:00 a.m.” Cụm “this morning” chỉ thời điểm anh gọi điện báo sự cố, không phải lúc đội sửa chữa tới."
         },
         {
           "question": "What has the man already done?",
@@ -17571,7 +17571,7 @@
             "Moved offices to floor 1"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi người phụ nữ hỏi có nên đặt biển chỉ dẫn sang thang máy phía nam không, anh xác nhận: “Already done—and I emailed everyone on floors four through eight.” Tức là anh đã vừa dán biển chỉ dẫn vừa gửi email cho các tầng bị ảnh hưởng."
         }
       ],
       "transcriptTranslation": "Nữ: Anh có thấy thang máy phía bắc phát ra tiếng kêu lạch cạch không?\nNam: Có, tôi gọi nhà thầu bảo trì sáng nay rồi. Họ cử thợ tới lúc 7:00 sáng mai.\nNữ: Có nên dán biển chỉ nhân viên sang thang máy phía nam không?\nNam: Tôi dán rồi — và đã gửi email cho mọi người từ tầng 4 đến tầng 8.",
@@ -17635,7 +17635,7 @@
             "The trip wasn't approved"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi tra cứu hồ sơ hoàn phí bị trả lại, người phụ nữ nêu rõ lý do: “the itemized meal receipts are missing—only the credit card slip is here.” Hóa đơn khách sạn và vé tàu đã được đính kèm đầy đủ; phần thiếu duy nhất là hóa đơn ăn uống có kê chi tiết."
         },
         {
           "question": "Where are the missing receipts?",
@@ -17646,7 +17646,7 @@
             "Lost at the airport"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay sau khi biết lý do thiếu chứng từ, người đàn ông đáp: “I have the itemized receipts in my briefcase.” Vậy hóa đơn không bị mất ở sân bay hay để quên tại khách sạn ở Berlin mà đang ở trong cặp tài liệu của anh."
         },
         {
           "question": "When will the payout be processed once updated?",
@@ -17657,7 +17657,7 @@
             "In two weeks"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ xác nhận tiến độ giải ngân sau khi bổ sung hồ sơ: “once uploaded, finance will approve payout for Friday's cycle.” Điều này nghĩa là khoản hoàn phí sẽ được duyệt chi theo đợt thứ Sáu, không phải trả tiền mặt ngay."
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, hồ sơ thanh toán công tác Berlin của tôi bị trả lại vì thiếu.\nNữ: Anh đã đính kèm hóa đơn khách sạn và vé tàu, nhưng thiếu hóa đơn ăn uống chi tiết — chỉ có biên lai thẻ.\nNam: Tôi có bản chi tiết trong cặp. Hôm nay tôi tải lên được không?\nNữ: Được, tải lên xong tài chính sẽ duyệt chi vào kỳ thứ Sáu.",
@@ -17705,7 +17705,7 @@
             "Bangkok"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu chào đầu tiên xác định trực tiếp điểm đến của chuyến bay: “passengers on Flight 412 to Seoul.” Tokyo, Singapore và Bangkok đều là các thành phố nhiễu không có trong thông báo."
         },
         {
           "question": "Who is invited to board first?",
@@ -17716,7 +17716,7 @@
             "Crew members only"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thứ tự lên máy bay đầu tiên được nêu rõ: “First, we invite families with small children and travelers needing extra time.” Nhóm hành khách “Group 1 and Gold Card members” lên máy bay ở lượt tiếp theo (“Next”), không phải đầu tiên."
         },
         {
           "question": "What should passengers have open?",
@@ -17727,7 +17727,7 @@
             "Customs receipts"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Cuối thông báo, nhân viên nhắc hành khách chuẩn bị sẵn giấy tờ: “Please have your passport open to the photo page along with your boarding pass.” Các loại giấy tờ như thẻ hành lý hay hóa đơn hải quan không được yêu cầu."
         }
       ],
       "transcriptTranslation": "Chào buổi chiều quý khách trên chuyến bay 412 đi Seoul. Chúng tôi sẽ bắt đầu lên máy bay sau khoảng 10 phút tại Cổng B14. Đầu tiên mời gia đình có trẻ nhỏ và khách cần thêm thời gian, sau đó Nhóm 1 và thẻ Vàng đi làn ưu tiên. Vui lòng mở sẵn hộ chiếu trang có ảnh cùng thẻ lên máy bay.",
@@ -17775,7 +17775,7 @@
             "5:00 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Giờ mở cửa thứ Bảy được thông báo rõ là “and Saturdays until 1:00 p.m.” Mốc “6:00 p.m.” là giờ đóng cửa từ thứ Hai đến thứ Sáu, còn “8:00 a.m.” là giờ mở cửa ngày thường — đây là bẫy giờ dễ nhầm."
         },
         {
           "question": "What should callers press to reschedule a cleaning?",
@@ -17786,7 +17786,7 @@
             "9"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Trong hướng dẫn tổng đài tự động, người gọi được chỉ dẫn: “To schedule or reschedule a cleaning, press 1.” Phím 2 là bẫy vì dùng cho câu hỏi về hóa đơn thanh toán (“For billing questions, press 2”)."
         },
         {
           "question": "Who should call 555-0192?",
@@ -17797,7 +17797,7 @@
             "Job applicants"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Cuối lời nhắn nêu rõ đối tượng cần gọi đường dây nóng: “If you have an urgent dental emergency after hours, please call our on-call line at 555-0192.” Số này dành riêng cho bệnh nhân cấp cứu nha khoa ngoài giờ hành chính, không dành cho giao hàng hay ứng tuyển."
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi đến Phòng khám Nha khoa BrightSmile. Văn phòng chúng tôi mở cửa từ thứ Hai đến thứ Sáu, từ 8 giờ sáng đến 6 giờ chiều, và thứ Bảy đến 1 giờ chiều. Để đặt lịch hoặc đổi lịch lấy cao răng, vui lòng nhấn phím 1. Đối với các câu hỏi về hóa đơn thanh toán, vui lòng nhấn phím 2. Nếu quý khách gặp tình huống cấp cứu nha khoa khẩn cấp ngoài giờ làm việc, xin vui lòng gọi đường dây trực của chúng tôi theo số 555-0192.",
@@ -17845,7 +17845,7 @@
             "They launched a new website"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Người nói mở đầu bằng lý do chúc mừng khu vực Midwest: “congratulate the Midwest region on exceeding their Q3 target by 18%.” Con số 18% là mức vượt chỉ tiêu doanh số quý 3, không phải mở 18 văn phòng mới."
         },
         {
           "question": "How many retail chains were signed?",
@@ -17856,7 +17856,7 @@
             "Five"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Bài nói ghi rõ kết quả tiếp cận khách hàng mới: “we signed twelve mid-sized retail chains.” Con số 12 tương ứng với số chuỗi bán lẻ đã ký kết; số 18 là phần trăm vượt mục tiêu (bẫy lẫn con số trong cùng bài)."
         },
         {
           "question": "What will the team receive this Friday?",
@@ -17867,7 +17867,7 @@
             "A trip to Chicago"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Phần thưởng gắn đúng với mốc “this Friday” là “a catered lunch this Friday.” Ngày nghỉ có lương thêm (“an extra paid day off”) sẽ được hưởng vào tháng sau (“next month”), không phải thứ Sáu tuần này."
         }
       ],
       "transcriptTranslation": "Trước khi kết thúc họp kinh doanh, tôi xin chúc mừng khu vực Midwest đã vượt chỉ tiêu Q3 tới 18%. Nhờ tiếp cận khách hàng mới, chúng ta đã ký 12 chuỗi bán lẻ vừa. Cả đội Midwest sẽ nhận thêm 1 ngày nghỉ có lương tháng tới và bữa trưa đãi tiệc thứ Sáu này.",
@@ -17915,7 +17915,7 @@
             "2 hours"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hướng dẫn viên nêu trực tiếp thời lượng tham quan ngay đầu bài: “Our guided walking tour lasts 90 minutes.” Các mốc 60 phút, 45 phút hay 2 giờ đều sai so với thông tin công bố."
         },
         {
           "question": "What is NOT allowed inside the glass conservatory?",
@@ -17926,7 +17926,7 @@
             "Guided groups"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Bài nói đặt ra sự phân biệt rõ ràng: “Flash photography is permitted outdoors, though tripods are not allowed inside the glass conservatory.” Do đó thứ bị cấm mang vào nhà kính là chân máy ảnh (“tripods”); câu hỏi nhấn mạnh từ phủ định NOT."
         },
         {
           "question": "Where will the tour end?",
@@ -17937,7 +17937,7 @@
             "Inside the herb terrace"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu cuối xác định địa điểm kết thúc chuyến đi: “next to the gift shop where our tour will conclude.” Cụm “near the gift shop” diễn đạt lại đúng ý “next to the gift shop”; hồ cá koi và khu thảo dược chỉ là điểm dừng giữa hành trình."
         }
       ],
       "transcriptTranslation": "Chào mừng mọi người đến với Vườn Bách thảo Riverfront. Chuyến tham quan đi bộ có hướng dẫn viên của chúng tôi kéo dài 90 phút và đi qua nhà kính trồng lan, hồ cá koi Nhật Bản và khu vườn bậc thang trồng thảo dược. Việc chụp ảnh có đèn flash được phép ở khu vực ngoài trời, mặc dù chân máy ảnh không được phép mang vào bên trong nhà kính. Nhà vệ sinh và quán cà phê nằm ngay cạnh cửa hàng quà tặng, nơi chuyến tham quan của chúng ta sẽ kết thúc.",
@@ -17985,7 +17985,7 @@
             "9:00 a.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Điều kiện nhận hàng trong ngày được nêu rõ: “same-day pickup on all orders placed online before 11:00 a.m.” Vậy 11 giờ sáng là hạn chót đặt hàng (“cutoff time”), không phải lúc đến lấy hàng."
         },
         {
           "question": "When can customers pick up same-day orders?",
@@ -17996,7 +17996,7 @@
             "At midnight"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thời điểm khách có thể ghé nhận đơn hàng cùng ngày là “pick up at any of our six city locations after 4:00 p.m.” Cần phân biệt rõ giữa giờ chốt đặt đơn (trước 11 giờ sáng) và giờ nhận hàng (sau 4 giờ chiều)."
         },
         {
           "question": "Who qualifies for the 25% discount?",
@@ -18007,7 +18007,7 @@
             "Weekend shoppers"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu cuối nêu rõ đối tượng đủ điều kiện giảm giá 25%: “First-time business accounts get 25% off with promo code SWIFT25.” Các nhóm khách sinh viên, đơn trên 500 đô la hay khách cuối tuần đều không được nêu."
         }
       ],
       "transcriptTranslation": "Bạn đang cần in nhanh bìa kẹp tài liệu thuyết trình hay băng rôn? SwiftPrint hiện đảm bảo nhận hàng trong ngày đối với mọi đơn hàng đặt trực tuyến trước 11 giờ sáng. Hãy tải lên tệp PDF của bạn, chọn định lượng giấy và đến nhận hàng tại bất kỳ cửa hàng nào trong sáu địa điểm của chúng tôi trong thành phố sau 4 giờ chiều. Các tài khoản doanh nghiệp lần đầu sử dụng dịch vụ được giảm 25% khi nhập mã khuyến mãi SWIFT25 từ nay đến hết tháng này.",
@@ -18055,7 +18055,7 @@
             "At the loading dock"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thông báo an toàn quy định rõ nơi cất dung môi sau mỗi ca: “all cleaning solvents must be returned to the yellow ventilated cabinets in Bay 4 immediately after each shift.” Không được để bình chứa trên bàn làm việc (“Never leave unlabeled containers on workbenches”)."
         },
         {
           "question": "How often will supervisors perform spot checks?",
@@ -18066,7 +18066,7 @@
             "Once a year"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Tần suất kiểm tra đột xuất của giám sát viên được nêu trực tiếp: “Supervisors will conduct spot checks twice a week.” Các mốc mỗi tháng một lần, mỗi giờ hay mỗi năm đều không đúng."
         },
         {
           "question": "What should workers do if a label is missing?",
@@ -18077,7 +18077,7 @@
             "Wait until next month"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Quy trình khi phát hiện bình thiếu nhãn là: “any missing labels should be reported to the Safety Office on extension 310.” Việc tự vứt bỏ hoặc tự viết nhãn bằng bút chì đều trái với hướng dẫn an toàn."
         }
       ],
       "transcriptTranslation": "Xin lưu ý tất cả nhân viên vận hành tại Nhà máy 2: Bắt đầu từ thứ Hai, tất cả các dung môi tẩy rửa phải được cất trả lại vào các tủ thông gió màu vàng tại Khoang số 4 ngay sau mỗi ca làm việc. Tuyệt đối không để các bình chứa không có nhãn mác trên bàn làm việc. Các giám sát viên sẽ tiến hành kiểm tra đột xuất hai lần mỗi tuần, và bất kỳ trường hợp thiếu nhãn mác nào phải được báo cáo ngay cho Văn phòng An toàn theo số máy lẻ 310.",
@@ -18558,7 +18558,7 @@
             "The internet is down"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ báo sự cố ngay trước cuộc gọi: “the speakerphone in Room 3B isn't picking up sound.” Sau đó người đàn ông xác nhận thêm nút tắt tiếng bị kẹt và dây lỏng, chứng tỏ loa hội nghị ở Phòng 3B không hoạt động bình thường."
         },
         {
           "question": "Why do they choose Room 3A?",
@@ -18569,7 +18569,7 @@
             "IT is already inside"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông đề xuất chuyển sang Phòng 3A với lý do cụ thể: “nobody booked it until 11:00.” Cụm này đồng nghĩa phòng đang trống và sẵn sàng sử dụng cho đến 11 giờ; không có thông tin nào về bảng trắng lớn hơn hay IT ở sẵn trong phòng."
         },
         {
           "question": "What will the man do next?",
@@ -18580,7 +18580,7 @@
             "Call building security"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Cuối hội thoại, người phụ nữ nhờ: “Can you email the London team the new room link while I grab my laptop?” Cô ấy tự đi lấy máy tính xách tay của mình, còn hành động tiếp theo của người đàn ông là gửi email đường liên kết phòng họp mới cho nhóm London."
         }
       ],
       "transcriptTranslation": "Nữ: Mark ơi, đáng lẽ năm phút nữa chúng ta phải tham gia cuộc gọi với văn phòng London, nhưng loa hội nghị ở Phòng 3B lại không thu được âm thanh.\nNam: Để tôi kiểm tra xem — ồ, nút tắt tiếng bị kẹt rồi, và dây cáp cũng có vẻ bị lỏng nữa; chúng ta hãy chuyển sang Phòng 3A ở phía đối diện hành lang vì chưa có ai đặt phòng đó cho đến tận 11 giờ.\nNữ: Ý kiến hay đấy; anh có thể gửi email đường liên kết phòng họp mới cho nhóm ở London trong lúc tôi đi lấy máy tính xách tay của mình không?",
@@ -19210,7 +19210,7 @@
             "Terminal 1"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thông báo tàu nêu rõ điểm dừng cuối cùng: “before terminating at Terminal 2.” Chợ Trung tâm và Nhà ga số 1 chỉ là các điểm dừng trung gian (“stops only at”), còn Sân ga số 2 (“Platform 2”) là nơi tàu đang cập bến đón khách."
         },
         {
           "question": "Where are passengers told to stand?",
@@ -19221,7 +19221,7 @@
             "On the luggage carts"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hướng dẫn vị trí chờ tàu được nói trực tiếp: “Please stand behind the yellow safety line until the doors open completely.” Quán cà phê, máy bán vé hay xe đẩy hành lý đều không xuất hiện trong bài nói."
         },
         {
           "question": "What should passengers keep out of the aisles?",
@@ -19232,7 +19232,7 @@
             "Bicycles"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Ở vế cuối, hành khách được yêu cầu “keep aisles clear of large suitcases.” Cụm “keep aisles clear of” đồng nghĩa với việc không để vali cỡ lớn cản trở lối đi."
         }
       ],
       "transcriptTranslation": "Xin lưu ý hành khách tại Sân ga số 2. Chuyến tàu Airport Express lúc 9 giờ 15 sáng hiện đang tiến vào ga. Chuyến tàu này chỉ dừng tại Chợ Trung tâm và Nhà ga số 1 trước khi kết thúc hành trình tại Nhà ga số 2. Quý khách vui lòng đứng phía sau vạch an toàn màu vàng cho đến khi cửa tàu mở hoàn toàn, và giữ cho lối đi thông thoáng, không để vali cỡ lớn cản trở.",

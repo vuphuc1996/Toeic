@@ -8,12 +8,16 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '6dd0412b06fb321cde440a282f808a256c403dbd';
-const EXPECTED_MANIFEST_SHA256 = '40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed';
-const EXPECTED_NON_TARGET_COUNT = 314;
-const EXPECTED_NON_TARGET_DIGEST = '52eeb5d3c6d60499e98323006f1abadf19473fe48efc386f7b777e0167bcaa45';
+const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
+const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
+const WS_F_BATCH1_TARGET_IDS = new Set([
+  "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
+  "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
+]);
+const EXPECTED_NON_TARGET_COUNT = 299;
+const EXPECTED_NON_TARGET_DIGEST = '8588f12a3b58c59d507696c62cee952f47a5052f7cdf1367c7048d87a1720f6a';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34';
+const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
 
 const EXPECTED_TARGETS = {
   'part3-budget-review': {
@@ -379,7 +383,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonTargets = lis.filter(p => !targetSet.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(
     sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

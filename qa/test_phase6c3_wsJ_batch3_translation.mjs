@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '6dd0412b06fb321cde440a282f808a256c403dbd';
-const EXPECTED_MANIFEST_SHA256 = '40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed';
+const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
+const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34';
+const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -30,8 +30,12 @@ const WS_J_BATCH2_TARGET_IDS = new Set([
   'lr-part4-11', 'lr-part4-12', 'lr-part4-13', 'lr-part4-14', 'lr-part4-15', 'lr-part4-42'
 ]);
 
-const EXPECTED_NON_BATCH123_COUNT = 280;
-const EXPECTED_NON_BATCH123_DIGEST = '38b36293776ef4a6e12461f2e073f66619b47294daf123c181263336e1477bca';
+const WS_F_BATCH1_TARGET_IDS = new Set([
+  "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
+  "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
+]);
+const EXPECTED_NON_BATCH123_COUNT = 270;
+const EXPECTED_NON_BATCH123_DIGEST = '19597b536c4a6c604df3026c6d2df3a218b80953608f449d611766345dac352c';
 
 const EXPECTED_TARGETS = {
   'lr-part3-09': {
@@ -82,7 +86,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-44': {
     idx: 227, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '53774040395883d0f0150ae0d86d4cf81dc4c5b3ed5bd6653a1a89fd3d18beec',
+    restSha256: '03d535407aff7c5051d42e606279633aeb8f73e7a37081ab7a874bda57138bb2',
     ttSha256: 'c68bd9c8d06a9e52c4d1a12bb154122452f48f39accf987be6c8c096152516d9',
     expectedText: "Chào mừng mọi người đến với Vườn Bách thảo Riverfront. Chuyến tham quan đi bộ có hướng dẫn viên của chúng tôi kéo dài 90 phút và đi qua nhà kính trồng lan, hồ cá koi Nhật Bản và khu vườn bậc thang trồng thảo dược. Việc chụp ảnh có đèn flash được phép ở khu vực ngoài trời, mặc dù chân máy ảnh không được phép mang vào bên trong nhà kính. Nhà vệ sinh và quán cà phê nằm ngay cạnh cửa hàng quà tặng, nơi chuyến tham quan của chúng ta sẽ kết thúc.",
     mustInclude: ['Riverfront', '90 phút', 'hồ cá koi', 'đèn flash', 'ngoài trời', 'chân máy ảnh', 'nhà kính', 'cửa hàng quà tặng'],
@@ -91,7 +95,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-45': {
     idx: 228, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '6f116e4afb65113d53e2395daf7c7229148cfd1688eb57d266fe6ddea97de78b',
+    restSha256: 'da0611b6a8486103706c3e27a8aa98068876abc4b1d8f4c05c7f079df9546896',
     ttSha256: '99c4d203aeabc49fcf7df0ed7ca99695151fc8cb89c59bd48d39471fd3135ecb',
     expectedText: "Bạn đang cần in nhanh bìa kẹp tài liệu thuyết trình hay băng rôn? SwiftPrint hiện đảm bảo nhận hàng trong ngày đối với mọi đơn hàng đặt trực tuyến trước 11 giờ sáng. Hãy tải lên tệp PDF của bạn, chọn định lượng giấy và đến nhận hàng tại bất kỳ cửa hàng nào trong sáu địa điểm của chúng tôi trong thành phố sau 4 giờ chiều. Các tài khoản doanh nghiệp lần đầu sử dụng dịch vụ được giảm 25% khi nhập mã khuyến mãi SWIFT25 từ nay đến hết tháng này.",
     mustInclude: ['SwiftPrint', '11 giờ sáng', 'PDF', 'định lượng giấy', 'sáu địa điểm', '4 giờ chiều', '25%', 'SWIFT25'],
@@ -100,7 +104,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-46': {
     idx: 229, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '1713d972328120be27b8a817a0e5e22e15029987d3e75d09eeb6998f6d3e3e82',
+    restSha256: '4bccb205635ff4b32c2e75dd11104d0b8d1a85018ed235415a63219fda1ac098',
     ttSha256: 'd0155f7477edc8985533bfb75bb4a4ef5f61d6545c0ea85d0481384076ee5b65',
     expectedText: "Xin lưu ý tất cả nhân viên vận hành tại Nhà máy 2: Bắt đầu từ thứ Hai, tất cả các dung môi tẩy rửa phải được cất trả lại vào các tủ thông gió màu vàng tại Khoang số 4 ngay sau mỗi ca làm việc. Tuyệt đối không để các bình chứa không có nhãn mác trên bàn làm việc. Các giám sát viên sẽ tiến hành kiểm tra đột xuất hai lần mỗi tuần, và bất kỳ trường hợp thiếu nhãn mác nào phải được báo cáo ngay cho Văn phòng An toàn theo số máy lẻ 310.",
     mustInclude: ['Nhà máy 2', 'thứ Hai', 'màu vàng', 'Khoang số 4', 'không có nhãn mác', 'hai lần mỗi tuần', 'Văn phòng An toàn', '310'],
@@ -109,7 +113,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-47': {
     idx: 248, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '54c9a5ed78d640ebe17df87a6c75429b62d3d19e772855cf9c8d23be559d2463',
+    restSha256: 'f3b39f464b463f424357ec6894476e3e21981ecbb74fd687e16ab7c9b171ce7d',
     ttSha256: '100c486b1ee76edb09a77e996f6cdaf9f212ab014f77c923f0c3891ffdaf981d',
     expectedText: "Xin lưu ý hành khách tại Sân ga số 2. Chuyến tàu Airport Express lúc 9 giờ 15 sáng hiện đang tiến vào ga. Chuyến tàu này chỉ dừng tại Chợ Trung tâm và Nhà ga số 1 trước khi kết thúc hành trình tại Nhà ga số 2. Quý khách vui lòng đứng phía sau vạch an toàn màu vàng cho đến khi cửa tàu mở hoàn toàn, và giữ cho lối đi thông thoáng, không để vali cỡ lớn cản trở.",
     mustInclude: ['Sân ga số 2', 'Airport Express', '9 giờ 15 sáng', 'Chợ Trung tâm', 'Nhà ga số 1', 'Nhà ga số 2', 'vạch an toàn màu vàng', 'mở hoàn toàn', 'vali cỡ lớn'],
@@ -368,7 +372,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id));
+  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
   assert.equal(nonBatch123.length, EXPECTED_NON_BATCH123_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch123.map(p => JSON.stringify(p)).join('\n'), 'utf8')),
