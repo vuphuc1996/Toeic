@@ -1,0 +1,1304 @@
+{
+  "phase": "6C.3.5.3",
+  "workstream": "Workstream F / Wave E — Batch 3 (Core DF-01 Answer Explanation Enrichment)",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "remoteVerification": "NOT_PERFORMED",
+  "status": "PASS",
+  "stopBoundary": "Workstream F Batch 3 only (15 passages / 45 questions). Batch 4, supplementary t69, Workstream G/H, reserve/archived remediation, editorial promotion, and learner release are NOT started.",
+  "governanceStatus": {
+    "explanationAuthoring": "COMPLETE_45_OF_45",
+    "sourceGroundedSemanticQa": "PASS_45_OF_45_ZERO_MISMATCHES_52_OF_52_QUOTES",
+    "regressionAndBuildVerification": "PASS_16_OF_16",
+    "answerKeyVerificationWorkstreamG": "PENDING",
+    "dec09IndependentSecondPersonReview": "PENDING",
+    "editorialApproval": "NOT_AUTHORIZED",
+    "learnerRelease": "NOT_RELEASED",
+    "releaseEligibleCount": 0,
+    "releaseAllowlist": [
+      "approved",
+      "verified"
+    ]
+  },
+  "scope": {
+    "targetPassageCount": 15,
+    "partBreakdown": {
+      "part3": 8,
+      "part4": 7
+    },
+    "targetQuestionCount": 45,
+    "authorizedFieldOnly": "questions[i].explanation",
+    "postWsJNote": "lr-part3-74 evaluated against its final post-Workstream-J-Batch-4 transcriptTranslation and pairing behavior",
+    "forbiddenFieldsAdded": 0,
+    "hardcodedOptionLetterReferences": 0,
+    "literalProperNounLocationNote": "lr-part4-60 Q3 preserves source airport exit name Exit B",
+    "answerIndexChanges": 0,
+    "suspectedAnswerKeyMismatches": 0,
+    "cumulativeCoreDf01Completed": {
+      "passages": 45,
+      "questions": 135
+    },
+    "remainingDf01BoilerplateAfterBatch3": {
+      "part3": 21,
+      "part4": 18,
+      "totalActive": 39
+    }
+  },
+  "baselineChecksums": {
+    "listeningSha1": "4c1172c27f22d6969e6c0f7c0ecc274cac514b2d",
+    "listeningSha256": "bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c",
+    "dataAggregateFiles": 89,
+    "dataAggregateDoubleSpaceSha256": "f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2",
+    "protectedMediaFiles": 13,
+    "protectedMediaDoubleSpaceSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "manifestVersion": "2.96.6",
+    "manifestValidEntries": 88,
+    "preEditWorkspaceFiles": 415,
+    "preEditWorkspaceBytes": 39985344,
+    "preEditWorkspaceSingleSpaceSha256": "b56d2f18586c6beb4cdc09cf92c7a138ab43851dc05318239e6f21050bc1575e",
+    "preEditWorkspaceDoubleSpaceSha256": "bd6d839b46005a9b5ab67154a7cbbdeaf7becb695b6c992f67ab7543595d8b41"
+  },
+  "postBatch3Checksums": {
+    "listeningSha1": "ca5a085db6d92f445765125eccd1d184f319e269",
+    "listeningSha256": "ddb2d5cd3cfdbd9390506c57da54ff50e65db22d09c2b0b1d557a2698fd6c536",
+    "dataAggregateFiles": 89,
+    "dataAggregateDoubleSpaceSha256": "296ac7c0ef476a298fb81a070b1b679614e756163a2f8adb7da6bcfc39becf3f",
+    "protectedMediaFiles": 13,
+    "protectedMediaDoubleSpaceSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "manifestVersion": "2.96.6",
+    "manifestValidEntries": 88,
+    "manifestListeningEntryMatchesSha1": true,
+    "nonTargetPassagesVerified": 322,
+    "nonTargetPassagesDigest": "bef7c856e92d8c660daddcafb72f758a057f3af75acadf8248b20c9a8a28e345",
+    "preReportWorkspaceFiles": 416,
+    "preReportWorkspaceBytes": 40031805,
+    "preReportWorkspaceSingleSpaceSha256": "7b5c75ea81a42159199db5a1fc1f32015d502da4c21771e2abf0701b9acfddfb",
+    "preReportWorkspaceDoubleSpaceSha256": "5e7de013098bb9420994b21e06fa79e2fbd2a84865e581bf2fe1349402d7f2c0"
+  },
+  "globalInventory": {
+    "passages": 337,
+    "questions": 710,
+    "segments": 647,
+    "questionFieldCounts": {
+      "qOnly": 705,
+      "pOnly": 5
+    },
+    "qIds": {
+      "hasQId": 46,
+      "missingQId": 664
+    },
+    "editorialStatus": {
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "quarantined": 6,
+      "other": 0
+    }
+  },
+  "allowlistProof": {
+    "modifiedDataAndManifest": [
+      "data/listening/listening-library.json",
+      "data/manifest.json"
+    ],
+    "reconciledStaleQaTests": [
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "qa/test_phase6c3_wsF_batch1_explanation_enrichment.mjs",
+      "qa/test_phase6c3_wsF_batch2_explanation_enrichment.mjs",
+      "qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "qa/test_phase6c3_wsJ_batch2_translation.mjs",
+      "qa/test_phase6c3_wsJ_batch3_translation.mjs",
+      "qa/test_phase6c3_wsJ_batch4_translation.mjs"
+    ],
+    "unmodifiedPassingQaTests": [
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "qa/test_phase6c3_waveA_quarantine.mjs",
+      "qa/test_phase6c3_waveB_part1_part3.mjs",
+      "qa/test_phase6c3_waveC_part2_stem_spoiler.mjs"
+    ],
+    "newRegressionTest": [
+      "qa/test_phase6c3_wsF_batch3_explanation_enrichment.mjs"
+    ],
+    "newReports": [
+      "docs/reports/PHASE_6C_3_5_3_WSF_BATCH3_REPORT.md",
+      "docs/reports/PHASE_6C_3_5_3_WSF_BATCH3_REPORT.json"
+    ],
+    "outsideAllowlistChanges": 0,
+    "overlapsReconciled": {
+      "wsJ3": [
+        "lr-part4-55"
+      ],
+      "wsJ4": [
+        "lr-part3-74",
+        "lr-part4-56",
+        "lr-part4-57",
+        "lr-part4-59",
+        "lr-part4-61"
+      ],
+      "waveD2": [
+        "lr-part3-67",
+        "lr-part3-68",
+        "lr-part3-69",
+        "lr-part3-70",
+        "lr-part3-71",
+        "lr-part3-72",
+        "lr-part3-73",
+        "lr-part3-74",
+        "lr-part4-55",
+        "lr-part4-56",
+        "lr-part4-57",
+        "lr-part4-58",
+        "lr-part4-59",
+        "lr-part4-60",
+        "lr-part4-61"
+      ]
+    }
+  },
+  "commandResults": [
+    {
+      "index": 1,
+      "command": "node qa/test_phase6c3_wsF_batch3_explanation_enrichment.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 2,
+      "command": "node qa/test_phase6c3_wsF_batch2_explanation_enrichment.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 3,
+      "command": "node qa/test_phase6c3_wsF_batch1_explanation_enrichment.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 4,
+      "command": "node qa/test_phase6c3_wsJ_batch4_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 5,
+      "command": "node qa/test_phase6c3_wsJ_batch3_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 6,
+      "command": "node qa/test_phase6c3_wsJ_batch2_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 7,
+      "command": "node qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 8,
+      "command": "node qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 9,
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 10,
+      "command": "node qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 11,
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 12,
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 13,
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 14,
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 15,
+      "command": "npm run lint",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "index": 16,
+      "command": "npm run build",
+      "exitCode": 0,
+      "status": "PASS"
+    }
+  ],
+  "passages": [
+    {
+      "id": "lr-part3-67",
+      "passageIndex": 266,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-68",
+      "passageIndex": 267,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-69",
+      "passageIndex": 268,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 3,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-70",
+      "passageIndex": 269,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-71",
+      "passageIndex": 270,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-72",
+      "passageIndex": 271,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-73",
+      "passageIndex": 272,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part3-74",
+      "passageIndex": 290,
+      "part": "Part 3",
+      "editorialStatus": null,
+      "segmentCount": 4,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung hội thoại."
+    },
+    {
+      "id": "lr-part4-55",
+      "passageIndex": 274,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-56",
+      "passageIndex": 275,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-57",
+      "passageIndex": 276,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-58",
+      "passageIndex": 277,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-59",
+      "passageIndex": 278,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-60",
+      "passageIndex": 279,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    },
+    {
+      "id": "lr-part4-61",
+      "passageIndex": 298,
+      "part": "Part 4",
+      "editorialStatus": null,
+      "segmentCount": 1,
+      "questionCount": 3,
+      "origBoilerplate": "Theo nội dung bài nói."
+    }
+  ],
+  "questions": [
+    {
+      "passageId": "lr-part3-67",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "How many standing desks were approved?",
+      "answerIndex": 0,
+      "correctChoice": "Six",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Ngay câu mở đầu, người phụ nữ báo tin: “HR approved our request for six adjustable standing desks for the design pod.” Số lượng bàn đứng được duyệt là đúng 6 chiếc, không phải 4, 8 hay 10.",
+      "newExplLen": 188,
+      "newExplSha256": "3ef5e24c481dc58b654b4f7b7d28be61ee31250c825085210ccc4b5fcc470cbd",
+      "decisiveEvidenceQuotes": [
+        "HR approved our request for six adjustable standing desks for the design pod."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-67",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "What must the team do on Tuesday before leaving?",
+      "answerIndex": 0,
+      "correctChoice": "Clear everything off their current desks",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Yêu cầu chuẩn bị trước ngày giao hàng nằm ở câu thứ ba: “Facilities asked us to clear everything off our current desks Tuesday before we leave.” Nhóm cần dọn sạch đồ trên bàn hiện tại vào thứ Ba trước khi ra về, còn bàn mới sẽ tới sáng thứ Tư.",
+      "newExplLen": 243,
+      "newExplSha256": "5893caefe6f5d4e83a8eacffaca6e351362c1ca189c17fe9ff65cf6cc9b0439d",
+      "decisiveEvidenceQuotes": [
+        "Facilities asked us to clear everything off our current desks Tuesday before we leave."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-67",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "What will Leo do next?",
+      "answerIndex": 0,
+      "correctChoice": "Send a calendar reminder to the team",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Lời đáp cuối của Leo cho biết hành động tiếp theo: “I’ll send a calendar reminder to the whole design team right now.” Anh sẽ gửi lịch nhắc cho cả nhóm thiết kế ngay lập tức, không phải gọi nhà cung cấp nội thất hay đặt đèn bàn.",
+      "newExplLen": 228,
+      "newExplSha256": "5d532c7d8ddc6c872c39652dcece3db9f11c28f26bcc4960a8f1c20e46effd2d",
+      "decisiveEvidenceQuotes": [
+        "I’ll send a calendar reminder to the whole design team right now."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-68",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "What is wrong with the man's order?",
+      "answerIndex": 0,
+      "correctChoice": "The glass carafe arrived cracked",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người đàn ông mô tả ngay lỗi của đơn hàng #8841: “The glass carafe arrived cracked.” Bình đựng bằng thủy tinh bị nứt khi giao đến; không có chi tiết nào về thiếu dây nguồn, giao nhầm màu hay thất lạc kiện hàng.",
+      "newExplLen": 210,
+      "newExplSha256": "1c0ae78123eac4dcf54bd8a063de3790c79ad72038de67502746c485d7079595",
+      "decisiveEvidenceQuotes": [
+        "The glass carafe arrived cracked."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-68",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "How did the man share a photo of the damage?",
+      "answerIndex": 0,
+      "correctChoice": "Through the app chat",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Khi nhân viên đề nghị gửi ảnh qua email, người đàn ông phản hồi: “I actually attached a photo in the app chat five minutes ago.” Anh đã gửi ảnh qua khung trò chuyện trên ứng dụng chứ không phải bưu điện, fax hay đến trực tiếp.",
+      "newExplLen": 226,
+      "newExplSha256": "00f9656526e5eb682ef0d554defa38b001627d7769e139ad96d0d5c8f64d300c",
+      "decisiveEvidenceQuotes": [
+        "I actually attached a photo in the app chat five minutes ago."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-68",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "What will the woman do?",
+      "answerIndex": 0,
+      "correctChoice": "Ship a free replacement overnight",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Sau khi xác nhận đã thấy ảnh, nhân viên cam kết cách xử lý: “I’m shipping a free replacement carafe today via overnight courier—you don’t need to return the broken one.” Cô sẽ gửi bình thay thế miễn phí qua chuyển phát nhanh qua đêm và không yêu cầu gửi trả bình vỡ.",
+      "newExplLen": 266,
+      "newExplSha256": "82311c7aaba94f3503c73dbab9e4c9343d46e687d51571e0c171c6c8bc982fc8",
+      "decisiveEvidenceQuotes": [
+        "I’m shipping a free replacement carafe today via overnight courier—you don’t need to return the broken one."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-69",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "Why did the woman receive an alert?",
+      "answerIndex": 0,
+      "correctChoice": "Cold Room 2's temperature rose to 6 degrees",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người phụ nữ nêu nguyên nhân cảnh báo trên máy tính bảng ngay câu đầu: “the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.” Sự cố là nhiệt độ Kho Lạnh 2 tăng lên 6 độ, không phải Kho Lạnh 1 mất điện.",
+      "newExplLen": 250,
+      "newExplSha256": "89df5af605d9b48cf8b0b0c34dcc2ec9b5744e07ddf4c6ff57ad84f05edf1c44",
+      "decisiveEvidenceQuotes": [
+        "the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-69",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "What caused the temperature rise?",
+      "answerIndex": 0,
+      "correctChoice": "A damaged rubber door strip prevented proper latching",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Sau khi kiểm tra, Raj xác định nguyên nhân gốc: “a pallet jack bumped the rubber strip so the door isn’t latching flush.” Dải cao su gioăng cửa bị hỏng làm cửa đóng không khít, khiến hơi lạnh thất thoát; máy nén không hề bị hỏng.",
+      "newExplLen": 229,
+      "newExplSha256": "821b493f6bdee01fa96e8b61bd03257bd000e6a9885ccb84d5b345212d476710",
+      "decisiveEvidenceQuotes": [
+        "a pallet jack bumped the rubber strip so the door isn’t latching flush."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-69",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "Where will they move the dairy crates?",
+      "answerIndex": 0,
+      "correctChoice": "Cold Room 1",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Phương án xử lý khẩn cấp nằm ở câu cuối: “Let’s move the dairy crates into Cold Room 1 right away.” Hai người sẽ chuyển các thùng sữa sang Kho Lạnh 1 để bảo quản, không đưa ra bến bốc hàng hay kho khô.",
+      "newExplLen": 201,
+      "newExplSha256": "58c5a31ecb8ac7ca3b8271b371eba6b0da1c510885a04680e6f3d5e1742c5e9c",
+      "decisiveEvidenceQuotes": [
+        "Let’s move the dairy crates into Cold Room 1 right away."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-70",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "What event are the speakers preparing for?",
+      "answerIndex": 0,
+      "correctChoice": "A university career fair",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Ngay câu mở đầu, người đàn ông nhắc tới sự kiện sắp tới: “the university career fair starts at 10:00 a.m. Thursday.” Cả hai đang chuẩn bị cho hội chợ việc làm đại học, không phải cuộc thi lập trình hay buổi diễn tập an toàn.",
+      "newExplLen": 224,
+      "newExplSha256": "2f98df308518d0638b604a88c3ada0c7ef59c71010d6df40078b294ebea3b53d",
+      "decisiveEvidenceQuotes": [
+        "the university career fair starts at 10:00 a.m. Thursday."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-70",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "Why are they bringing two tablets?",
+      "answerIndex": 0,
+      "correctChoice": "So students can apply on the spot",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người phụ nữ giải thích mục đích bố trí hai máy tính bảng tại gian hàng: “plus two tablets set up at the booth so students can apply on the spot.” Thiết bị này giúp sinh viên nộp đơn ứng tuyển trực tiếp ngay tại chỗ, không phải để điểm danh hay phát video quảng cáo.",
+      "newExplLen": 266,
+      "newExplSha256": "d9f6210c8903ee45d44cfb6cf43d5fd039e58b0ab10db73eaf5074703797f179",
+      "decisiveEvidenceQuotes": [
+        "plus two tablets set up at the booth so students can apply on the spot."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-70",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "When will David Tran work at the booth?",
+      "answerIndex": 0,
+      "correctChoice": "From 10:00 a.m. to 1:00 p.m.",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Lịch trực gian hàng được nêu rõ ở câu cuối: “David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift.” Vì sự kiện bắt đầu lúc 10 giờ sáng, ca của David Tran là từ 10:00 sáng đến 1:00 chiều; Mei Lin mới phụ trách ca chiều.",
+      "newExplLen": 248,
+      "newExplSha256": "e0eaf57a163e0309c606dc0031a4d055f46422057c677fbc745fe9e522713529",
+      "decisiveEvidenceQuotes": [
+        "David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-71",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "By how much did the renewal quote increase?",
+      "answerIndex": 0,
+      "correctChoice": "18%",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Câu mở đầu nêu thẳng tỷ lệ tăng phí gia hạn phần mềm: “Our analytics software renewal went up 18% this year, from $10,000 to $11,800.” Mức tăng chính xác là 18%, tránh nhầm với số lượng 40 chỗ ngồi (“40 active seats”).",
+      "newExplLen": 218,
+      "newExplSha256": "16ae6b97ec9830d54d5689e096f6fc36f46ba74ebd0f384a655a935cc9a9ebd3",
+      "decisiveEvidenceQuotes": [
+        "Our analytics software renewal went up 18% this year, from $10,000 to $11,800.",
+        "40 active seats"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-71",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "How can the company keep the $10,000 annual rate?",
+      "answerIndex": 0,
+      "correctChoice": "By signing a two-year agreement by Friday",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người phụ nữ trích dẫn điều kiện giữ giá cũ từ đại diện tài khoản: “he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.” Công ty giữ được mức 10.000 đô la mỗi năm nếu ký hợp đồng 2 năm trước thứ Sáu, không phải cắt giảm số người dùng.",
+      "newExplLen": 261,
+      "newExplSha256": "6eac804ca61d3d9a51c188fdce4bef7b0917371b80a2189490644c0516ca01e2",
+      "decisiveEvidenceQuotes": [
+        "he offered to keep the $10,000 rate if we sign a two-year agreement by Friday."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-71",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "What is the next step?",
+      "answerIndex": 0,
+      "correctChoice": "Send the agreement to Legal for review",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Bước hành động ngay lập tức được chốt ở câu cuối: “Let’s send it to Legal for review today.” Hợp đồng sẽ được gửi sang bộ phận Pháp chế rà soát ngay hôm nay, chứ không hủy gói đăng ký hay đợi sang tháng sau.",
+      "newExplLen": 207,
+      "newExplSha256": "00524889275b5866be75d9f53ab631b036b6177a8e8ba864a4e49af7d37d2534",
+      "decisiveEvidenceQuotes": [
+        "Let’s send it to Legal for review today."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-72",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "Why did the man miss his 2:15 p.m. train?",
+      "answerIndex": 0,
+      "correctChoice": "His incoming train arrived ten minutes late",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người đàn ông giải thích lý do lỡ chuyến tốc hành 2:15 chiều đi Lyon ngay câu đầu: “my regional train arrived ten minutes late.” Tàu kết nối đến trễ 10 phút là nguyên nhân chính, không phải do mất vé hay thời tiết hủy chuyến.",
+      "newExplLen": 225,
+      "newExplSha256": "b897495a200ac0ed9f772b9127c2552a8b9735f5d538e12c6a4319818153b9a4",
+      "decisiveEvidenceQuotes": [
+        "my regional train arrived ten minutes late."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-72",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "How much does the rebooking cost?",
+      "answerIndex": 0,
+      "correctChoice": "Nothing",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Nhân viên bán vé nêu rõ chi phí đổi vé: “I can rebook you onto the 2:45 p.m. express at no charge.” Cụm “at no charge” đồng nghĩa với “Nothing” (hoàn toàn miễn phí), vì lỗi trễ thuộc về hệ thống đường sắt.",
+      "newExplLen": 205,
+      "newExplSha256": "364b8cd186ec538cdab435bcaa2841a2b073faa58c90d888cd7e6c0ca5a43256",
+      "decisiveEvidenceQuotes": [
+        "I can rebook you onto the 2:45 p.m. express at no charge.",
+        "at no charge",
+        "Nothing"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-72",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "Where does the 2:45 p.m. train depart from?",
+      "answerIndex": 0,
+      "correctChoice": "Platform 6",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Câu cuối xác nhận vị trí khởi hành mới: “the 2:45 departs from Platform 6, one track over.” Hành khách cần ra Sân ga 6 ở đường ray kế bên, không đi cùng sân ga cũ của chuyến 2:15.",
+      "newExplLen": 179,
+      "newExplSha256": "2bff380fec119c5870a10f047b3977c12b5eca5c97d794aa7ec6bb98a2954f2c",
+      "decisiveEvidenceQuotes": [
+        "the 2:45 departs from Platform 6, one track over."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-73",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "What problem is the main lobby experiencing?",
+      "answerIndex": 0,
+      "correctChoice": "Echoing noise during morning check-in",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người phụ nữ mở đầu bằng phản ánh từ khách hàng: “clients keep mentioning that the main lobby echoes during morning check-in.” Vấn đề của sảnh chính là âm thanh bị vọng lại vào giờ làm thủ tục buổi sáng, chứ không phải thiếu ánh sáng hay sàn trơn.",
+      "newExplLen": 247,
+      "newExplSha256": "ea9759949b1c2df1121f869a0d09a46847458f233a5fbd308574b10a29a45d75",
+      "decisiveEvidenceQuotes": [
+        "clients keep mentioning that the main lobby echoes during morning check-in."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-73",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "What solution did the consultant recommend?",
+      "answerIndex": 0,
+      "correctChoice": "Installing fabric-wrapped sound panels",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Giải pháp do chuyên gia âm học đưa ra nằm ở câu thứ hai: “An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.” Giải pháp là lắp đặt các tấm tiêu âm bọc vải, không phải trải thảm dày hơn hay thay cửa kính.",
+      "newExplLen": 251,
+      "newExplSha256": "f50979a7793b32ea63cd91064706aea8e43cf037e0ea73cd069b86cc916e34ac",
+      "decisiveEvidenceQuotes": [
+        "An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-73",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "When will the panels be installed?",
+      "answerIndex": 0,
+      "correctChoice": "Overnight this Thursday",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Lịch thi công được chốt ở câu cuối để khỏi đóng cửa sảnh: “installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday.” Thời gian lắp đặt là xuyên đêm thứ Năm này, không phải chiều thứ Hai hay giờ khách nhận phòng buổi sáng.",
+      "newExplLen": 247,
+      "newExplSha256": "572bc5139e35515f1b0fab082ae9ec96994521eb8e4341d8ad3374f3738c5c52",
+      "decisiveEvidenceQuotes": [
+        "installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-74",
+      "part": "Part 3",
+      "qi": 1,
+      "question": "What problem does the man report?",
+      "answerIndex": 0,
+      "correctChoice": "An order was listed with an old address",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Ngay câu đầu, người đàn ông báo sự cố trên đơn hàng #5109: “Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.” Sai sót là đơn hàng bị ghi địa chỉ cũ trên đường Oak Street, không phải ghế bị gãy hay hóa đơn nhân đôi.",
+      "newExplLen": 253,
+      "newExplSha256": "0cdbcd0872aa6bec4b14055b74f4a7dde7cbe99a51339a3c348205cf50be3012",
+      "decisiveEvidenceQuotes": [
+        "Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-74",
+      "part": "Part 3",
+      "qi": 2,
+      "question": "Why can the woman still change the destination?",
+      "answerIndex": 0,
+      "correctChoice": "The truck hasn't left the regional hub yet",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Người phụ nữ giải thích vì sao vẫn đổi nơi nhận kịp thời: “the truck hasn’t left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.” Xe tải chưa rời trung tâm trung chuyển khu vực nên có thể chuyển hướng ngay, không phải vì ghế chưa sản xuất xong.",
+      "newExplLen": 280,
+      "newExplSha256": "146c301397c7a7cf69b483f5f41f7c34e32391a8305cdebf7ab740f1c9855c5f",
+      "decisiveEvidenceQuotes": [
+        "the truck hasn’t left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part3-74",
+      "part": "Part 3",
+      "qi": 3,
+      "question": "When will the chairs arrive at Maple Avenue?",
+      "answerIndex": 0,
+      "correctChoice": "Tomorrow afternoon",
+      "origExplanation": "Theo nội dung hội thoại.",
+      "newExplanation": "Câu trả lời cuối xác nhận thời gian giao hàng tới kho mới ở Maple Avenue không đổi: “Not at all, it will still arrive tomorrow afternoon.” Hàng vẫn đến vào chiều mai như dự kiến, không phải trưa nay hay thứ Hai tuần sau.",
+      "newExplLen": 220,
+      "newExplSha256": "0a6f5f54c0c01559cd5f9e8296400e22c0ba15b5cc8a4ab3b5aef87390f4964f",
+      "decisiveEvidenceQuotes": [
+        "Not at all, it will still arrive tomorrow afternoon."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-55",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "When is Ms. Taylor's appointment?",
+      "answerIndex": 0,
+      "correctChoice": "Wednesday at 2:30 p.m.",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Lời nhắc từ Nha khoa Oakwood nêu rõ lịch hẹn: “You are scheduled for a routine checkup tomorrow, Wednesday at 2:30 p.m. with Dr. Nguyen.” Mốc 5:00 chiều hôm nay là hạn chót gọi đổi lịch, không phải giờ khám.",
+      "newExplLen": 207,
+      "newExplSha256": "f455f8fcdf9f91990985fe9b08b947f50fcba054188f06baaada89c32575fad3",
+      "decisiveEvidenceQuotes": [
+        "You are scheduled for a routine checkup tomorrow, Wednesday at 2:30 p.m. with Dr. Nguyen."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-55",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Why should she arrive ten minutes early?",
+      "answerIndex": 0,
+      "correctChoice": "To update her insurance form",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Lý do cần có mặt sớm 10 phút được nói trực tiếp: “Please arrive ten minutes early to update your insurance form.” Cô Taylor cần cập nhật biểu mẫu bảo hiểm, không phải chụp X-quang hay đặt cọc.",
+      "newExplLen": 192,
+      "newExplSha256": "2fb8e19d248c7ea8dddc64663b028edb4eebece5ee28ebc8808bc08bb6bf4e99",
+      "decisiveEvidenceQuotes": [
+        "Please arrive ten minutes early to update your insurance form."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-55",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "What should she bring with her?",
+      "answerIndex": 0,
+      "correctChoice": "A photo ID",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Vật dụng được dặn mang theo nằm ở cuối câu thứ ba: “remember to bring your photo ID.” Cô ấy cần mang giấy tờ tùy thân có ảnh, không đề cập đến hồ sơ nha khoa cũ hay thư giới thiệu.",
+      "newExplLen": 180,
+      "newExplSha256": "8f07d1a131552e1f38b5013d09b87d7a3eb59bf233edbdc5ecae0a3a66f1eb04",
+      "decisiveEvidenceQuotes": [
+        "remember to bring your photo ID."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-56",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "Where were the new recycling stations placed?",
+      "answerIndex": 0,
+      "correctChoice": "In every break room",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Vị trí bố trí trạm phân loại rác được nêu rõ ngay câu thứ hai: “we’ve placed three-color recycling stations in every break room.” Các trạm nằm ở mọi phòng nghỉ của văn phòng, không phải bãi đỗ xe hay sân thượng.",
+      "newExplLen": 211,
+      "newExplSha256": "4b0ac503200b986cbc02ef2b1a521c1793d944098e6912797597b10c11f1747c",
+      "decisiveEvidenceQuotes": [
+        "we’ve placed three-color recycling stations in every break room."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-56",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Which bin is for paper?",
+      "answerIndex": 0,
+      "correctChoice": "The blue bin",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Quy ước màu sắc cho từng loại rác được liệt kê cụ thể: “blue for paper, green for glass and cans, and gray for general waste.” Thùng màu xanh dương dùng cho giấy; xanh lá dành cho thủy tinh và lon, còn xám dành cho rác thông thường.",
+      "newExplLen": 232,
+      "newExplSha256": "f2885e7b3aef55588361ae0baded5c1565bbe72ad1c7c2c1e35b49a7938b383e",
+      "decisiveEvidenceQuotes": [
+        "blue for paper, green for glass and cans, and gray for general waste."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-56",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "What are staff asked to do before recycling food containers?",
+      "answerIndex": 0,
+      "correctChoice": "Rinse them",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Yêu cầu trước khi vứt hộp đựng thực phẩm và cốc cà phê nằm ở câu cuối: “Please rinse coffee cups and food containers before dropping them into the green bin.” Nhân viên cần tráng sạch chúng để tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế, chứ không phải ép dẹp hay gỡ nhãn.",
+      "newExplLen": 271,
+      "newExplSha256": "0709f30f081e5fd5b6955ec87557e6a543d06f623317b0868fa73b53f82c852b",
+      "decisiveEvidenceQuotes": [
+        "Please rinse coffee cups and food containers before dropping them into the green bin."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-57",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "What product is being advertised?",
+      "answerIndex": 0,
+      "correctChoice": "Accounting software",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Câu thứ hai giới thiệu tên và loại sản phẩm quảng cáo: “Try CloudBooks Accounting!” kèm tính năng quét hóa đơn trên điện thoại và đồng bộ ngân hàng. Đây là phần mềm kế toán (“accounting software”), không phải máy hủy giấy hay khoản vay ngân hàng.",
+      "newExplLen": 246,
+      "newExplSha256": "3bfb0a5bb46da88c3aaa77cb1fa338f0d8135e7ab39bfe5b6d61f71d1b15e352",
+      "decisiveEvidenceQuotes": [
+        "Try CloudBooks Accounting!",
+        "accounting software"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-57",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "How does the app record receipt details?",
+      "answerIndex": 0,
+      "correctChoice": "By scanning a photo taken on a phone",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Cách ứng dụng lưu thông tin hóa đơn được mô tả rõ: “Snap a photo of any receipt on your phone and our smart scanner logs the date, vendor, and tax automatically.” Cụm “Snap a photo… smart scanner logs” khớp chính xác với việc quét ảnh chụp trên điện thoại.",
+      "newExplLen": 256,
+      "newExplSha256": "133cef375d2477b4afd57fd8b2249465fb7caa38c6078784cb1c139f52eb3b90",
+      "decisiveEvidenceQuotes": [
+        "Snap a photo of any receipt on your phone and our smart scanner logs the date, vendor, and tax automatically.",
+        "Snap a photo… smart scanner logs"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-57",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "What is NOT required for the 30-day free trial?",
+      "answerIndex": 0,
+      "correctChoice": "A credit card",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Điều kiện dùng thử miễn phí 30 ngày nhấn mạnh yếu tố không bắt buộc: “no credit card required.” Vì vậy thẻ tín dụng là thứ KHÔNG cần cung cấp khi đăng ký dùng thử, khác với điện thoại thông minh dùng để chụp hóa đơn.",
+      "newExplLen": 216,
+      "newExplSha256": "fd6981617b2eb28b8b0dd2661002c09883a3ffd4d8bc682d9d220c14775bded9",
+      "decisiveEvidenceQuotes": [
+        "no credit card required."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-58",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "When does the opening keynote start?",
+      "answerIndex": 0,
+      "correctChoice": "9:30 a.m.",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Thời điểm mở màn sự kiện nằm ở câu thứ hai: “Before our opening keynote begins at 9:30 a.m., please silence all mobile phones.” Bài phát biểu khai mạc bắt đầu lúc 9:30 sáng; 12:00 trưa đến 2:00 chiều là khung giờ ăn trưa.",
+      "newExplLen": 221,
+      "newExplSha256": "bff6d36d05323bf48ee114beb979010400f476920d289b5a6629a03e93848b2f",
+      "decisiveEvidenceQuotes": [
+        "Before our opening keynote begins at 9:30 a.m., please silence all mobile phones."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-58",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Where can attendees use their lunch vouchers?",
+      "answerIndex": 0,
+      "correctChoice": "At food trucks in the East Courtyard",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Địa điểm sử dụng phiếu ăn trưa được chỉ dẫn trực tiếp: “Lunch vouchers in your welcome folder are valid at any food truck in the East Courtyard.” Người tham dự dùng phiếu tại các xe đồ ăn ở Sân Đông, không phải Gian 105 hay khách sạn lân cận.",
+      "newExplLen": 242,
+      "newExplSha256": "500cbbd1af010f62a17e93374128eb60b4b044312099cb4c9efee7b606e027dd",
+      "decisiveEvidenceQuotes": [
+        "Lunch vouchers in your welcome folder are valid at any food truck in the East Courtyard."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-58",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "What happens at Booth 105 after lunch?",
+      "answerIndex": 0,
+      "correctChoice": "A live 3D-printing demonstration",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Hoạt động diễn ra ngay sau bữa trưa được nêu ở câu cuối: “don’t miss the live 3D-printing demo at Booth 105 right after lunch.” Gian 105 sẽ có buổi trình diễn in 3D trực tiếp, không phải phát thẻ đeo hay bốc thăm trúng thưởng.",
+      "newExplLen": 226,
+      "newExplSha256": "61cf08a40085953a4153d0468bf232aa8406fcfd641eb93d17c7ff44037e99a8",
+      "decisiveEvidenceQuotes": [
+        "don’t miss the live 3D-printing demo at Booth 105 right after lunch."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-59",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "Which items are 20% off today?",
+      "answerIndex": 0,
+      "correctChoice": "Wireless headphones and Bluetooth speakers",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Chương trình giảm giá 20% chỉ áp dụng cho đúng hai nhóm sản phẩm: “all wireless headphones and Bluetooth speakers are 20% off in Aisle 4.” Cần phân biệt rõ: máy tính xách tay không giảm 20% mà tặng túi chống sốc khi mua trên 700 đô la.",
+      "newExplLen": 235,
+      "newExplSha256": "667f17f14aa9fd05ba2ae4f44e7376a67d648d659441966033801f18c350d6d2",
+      "decisiveEvidenceQuotes": [
+        "all wireless headphones and Bluetooth speakers are 20% off in Aisle 4."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-59",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Where are the discounted items located?",
+      "answerIndex": 0,
+      "correctChoice": "In Aisle 4",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Vị trí bày bán các mặt hàng giảm 20% được nêu ngay cuối câu thứ hai: “in Aisle 4.” Quầy Xanh (“Green Desk”) là nơi chuyên viên kỹ thuật hỗ trợ so sánh mẫu và chuyển dữ liệu, không phải kệ hàng giảm giá.",
+      "newExplLen": 202,
+      "newExplSha256": "24321362ebdc2c579b4f24f28529becef2f6ba94a6dfd2bcfb63dcdbf9e51087",
+      "decisiveEvidenceQuotes": [
+        "in Aisle 4.",
+        "Green Desk"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-59",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "What do buyers of laptops over $700 receive?",
+      "answerIndex": 0,
+      "correctChoice": "A free protective sleeve",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Ưu đãi đi kèm khi mua máy tính xách tay trên 700 đô la nằm ở câu thứ ba: “receive a free protective sleeve at checkout.” Khách hàng sẽ nhận miễn phí một túi chống sốc bảo vệ, không phải hoàn tiền 20% hay bảo hành 3 năm.",
+      "newExplLen": 219,
+      "newExplSha256": "43855ed617596f2bf7312d2bdf1a3796fbc4a878cf8c0b7c3126689cf5ba1f1b",
+      "decisiveEvidenceQuotes": [
+        "receive a free protective sleeve at checkout."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-60",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "Why was baggage claim moved to Carousel 7?",
+      "answerIndex": 0,
+      "correctChoice": "Because of a belt inspection on Carousel 3",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Thông báo cho hành khách chuyến bay 809 giải thích trực tiếp nguyên nhân đổi băng chuyền: “baggage claim for this flight has moved from Carousel 3 to Carousel 7 due to a belt inspection.” Lý do chuyển sang Băng 7 là để kiểm tra băng tải, không phải thời tiết xấu hay đóng cửa lối ra.",
+      "newExplLen": 283,
+      "newExplSha256": "92ecd0d264f32a5dbe509cc3aa66c1845865b3724a44ffb7ea0fb6c13e213488",
+      "decisiveEvidenceQuotes": [
+        "baggage claim for this flight has moved from Carousel 3 to Carousel 7 due to a belt inspection."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-60",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Which bags will come out first?",
+      "answerIndex": 0,
+      "correctChoice": "Priority-tagged luggage",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Thứ tự hành lý ra trước được nêu ngắn gọn ở câu thứ ba: “Priority-tagged luggage will appear first.” Hành lý gắn thẻ ưu tiên sẽ xuất hiện đầu tiên, không phải kiện hàng quá khổ hay vali của phi hành đoàn.",
+      "newExplLen": 204,
+      "newExplSha256": "5645ffe53308f76cfdfb6402f64ebe18253c3e391e84717897762e1d386eb88d",
+      "decisiveEvidenceQuotes": [
+        "Priority-tagged luggage will appear first."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-60",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "Where should passengers report damaged luggage?",
+      "answerIndex": 0,
+      "correctChoice": "At the Baggage Service Office near Exit B",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Hướng dẫn báo cáo hành lý thất lạc hoặc hư hại nằm ở câu cuối: “please visit our Baggage Service Office right next to Exit B.” Hành khách cần đến Văn phòng Dịch vụ Hành lý sát cạnh lối ra “Exit B”, không quay lại Băng 3 hay quầy bán vé.",
+      "newExplLen": 236,
+      "newExplSha256": "bf0250567559c55dd796456efa52d0eb59cec30fb8c3710849949eec3ec097f8",
+      "decisiveEvidenceQuotes": [
+        "please visit our Baggage Service Office right next to Exit B.",
+        "Exit B"
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue mapped to choice/stem paraphrase",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": "Contains source airport location name Exit B (not an option-position reference)",
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-61",
+      "part": "Part 4",
+      "qi": 1,
+      "question": "Where is the coach heading?",
+      "answerIndex": 0,
+      "correctChoice": "Da Lat",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Câu mở đầu nêu rõ điểm đến của tuyến xe khách liên tỉnh lúc 1:15 chiều: “Intercity Coach to Da Lat.” Chuyến xe đi Đà Lạt; không phải Nha Trang, Vũng Tàu hay Cần Thơ.",
+      "newExplLen": 165,
+      "newExplSha256": "95d1f76cc03647ed5fa9bc12feab56f18da604a0efe2c4c91d6b27644a4e09e8",
+      "decisiveEvidenceQuotes": [
+        "Intercity Coach to Da Lat."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-61",
+      "part": "Part 4",
+      "qi": 2,
+      "question": "Which gate should passengers go to now?",
+      "answerIndex": 0,
+      "correctChoice": "Gate 8",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Sự thay đổi cổng đón khách được thông báo trực tiếp: “your departure has been reassigned from Gate 3 to Gate 8.” Hành khách phải di chuyển sang Cổng 8 hiện tại; Cổng 3 là cổng cũ trước khi điều chỉnh, còn số 12 là số hiệu xe.",
+      "newExplLen": 225,
+      "newExplSha256": "e67a21459674261594b41741bacbc2b351a5a0223f4c789edc3a948f4b6251c1",
+      "decisiveEvidenceQuotes": [
+        "your departure has been reassigned from Gate 3 to Gate 8."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    },
+    {
+      "passageId": "lr-part4-61",
+      "part": "Part 4",
+      "qi": 3,
+      "question": "Why was the gate changed?",
+      "answerIndex": 0,
+      "correctChoice": "Because Coach 12 is undergoing brake servicing",
+      "origExplanation": "Theo nội dung bài nói.",
+      "newExplanation": "Nguyên nhân đổi cổng xuất phát nằm ở đầu câu thứ hai: “Due to routine brake servicing on Coach 12.” Xe số 12 đang được bảo dưỡng phanh định kỳ nên đổi sang Cổng 8, không phải do mưa lớn hay ngập cổng.",
+      "newExplLen": 200,
+      "newExplSha256": "b8b71d0bc3c9c111ecf8ce9de2305b1e562fb6761c70be182d604a4c782bac13",
+      "decisiveEvidenceQuotes": [
+        "Due to routine brake servicing on Coach 12."
+      ],
+      "paraphraseOrInferenceNote": "Direct transcript cue and distractor distinction",
+      "hardcodedOptionLetterRef": false,
+      "literalProperNounNote": null,
+      "aiSemanticQaStatus": "PASS",
+      "workstreamGFlag": null
+    }
+  ]
+}

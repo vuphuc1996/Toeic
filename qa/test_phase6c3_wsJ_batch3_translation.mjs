@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '4c1172c27f22d6969e6c0f7c0ecc274cac514b2d';
-const EXPECTED_MANIFEST_SHA256 = 'bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c';
+const EXPECTED_MANIFEST_SHA1 = 'ca5a085db6d92f445765125eccd1d184f319e269';
+const EXPECTED_MANIFEST_SHA256 = 'ddb2d5cd3cfdbd9390506c57da54ff50e65db22d09c2b0b1d557a2698fd6c536';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = 'f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2';
+const EXPECTED_DATA_AGG_SHA256 = '296ac7c0ef476a298fb81a070b1b679614e756163a2f8adb7da6bcfc39becf3f';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -38,8 +38,12 @@ const WS_F_BATCH2_TARGET_IDS = new Set([
   "lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part3-66",
   "lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54"
 ]);
-const EXPECTED_NON_BATCH123_COUNT = 262;
-const EXPECTED_NON_BATCH123_DIGEST = 'dab6a6e22ee827d8656871caf3d267d4ccb32a60aee17a14dfa38b03f74f809a';
+const WS_F_BATCH3_TARGET_IDS = new Set([
+  "lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part3-74",
+  "lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part4-61"
+]);
+const EXPECTED_NON_BATCH123_COUNT = 248;
+const EXPECTED_NON_BATCH123_DIGEST = 'c83548c42f118a7e3319806d55136b0f767aac8a15ecd11b9be2e32532a79711';
 
 const EXPECTED_TARGETS = {
   'lr-part3-09': {
@@ -189,7 +193,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-55': {
     idx: 274, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '1444eb6303e30e779344ebb99d978050d77529647740a37f4b787643dbc7c229',
+    restSha256: '4b74acde7a709f1cbaee899e16a300c84b83366eeb6f1113a36562a4ce3fca97',
     ttSha256: '07ada4d36326717277648e9396ea3812a01a9805022fc5cbc4340f99c5308faa',
     expectedText: "Xin chào, đây là lời nhắc lịch hẹn từ Phòng khám Nha khoa Oakwood gửi tới cô Taylor. Cô có lịch khám kiểm tra định kỳ vào ngày mai, thứ Tư lúc 2 giờ 30 chiều với bác sĩ Nguyễn. Vui lòng đến sớm mười phút để cập nhật biểu mẫu bảo hiểm của cô, và nhớ mang theo giấy tờ tùy thân có ảnh. Nếu cô cần đổi lịch hẹn, vui lòng gọi số 555-0166 trước 5 giờ chiều hôm nay.",
     mustInclude: ['Oakwood', 'Taylor', 'thứ Tư', '2 giờ 30 chiều', 'bác sĩ Nguyễn', 'mười phút', 'giấy tờ tùy thân có ảnh', '555-0166', '5 giờ chiều hôm nay'],
@@ -376,7 +380,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id));
+  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id));
   assert.equal(nonBatch123.length, EXPECTED_NON_BATCH123_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch123.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

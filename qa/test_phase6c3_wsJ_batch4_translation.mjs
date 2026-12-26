@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '4c1172c27f22d6969e6c0f7c0ecc274cac514b2d';
-const EXPECTED_MANIFEST_SHA256 = 'bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c';
+const EXPECTED_MANIFEST_SHA1 = 'ca5a085db6d92f445765125eccd1d184f319e269';
+const EXPECTED_MANIFEST_SHA256 = 'ddb2d5cd3cfdbd9390506c57da54ff50e65db22d09c2b0b1d557a2698fd6c536';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = 'f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2';
+const EXPECTED_DATA_AGG_SHA256 = '296ac7c0ef476a298fb81a070b1b679614e756163a2f8adb7da6bcfc39becf3f';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -44,8 +44,12 @@ const WS_F_BATCH2_TARGET_IDS = new Set([
   "lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part3-66",
   "lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54"
 ]);
-const EXPECTED_NON_BATCH1234_COUNT = 249;
-const EXPECTED_NON_BATCH1234_DIGEST = '3db463f22659c444bff601e91ea935f6c63aa69927d85f1b3551d9d13fb8192b';
+const WS_F_BATCH3_TARGET_IDS = new Set([
+  "lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part3-74",
+  "lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part4-61"
+]);
+const EXPECTED_NON_BATCH1234_COUNT = 240;
+const EXPECTED_NON_BATCH1234_DIGEST = 'cfb41493096b67e5b9e643e44492628e5026e5ee28605fd508595e12783bf129';
 
 const EXPECTED_TARGETS = {
   'lr-part3-53': {
@@ -78,7 +82,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-74': {
     idx: 290, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Man', 'Woman', 'Man', 'Woman'],
-    restSha256: '8d07b21e86c5afc99778c146a6ed9eb90e62a6e5649e99731541e488492a5486',
+    restSha256: '4ebfcf5d0d7d98dc5039c53cd055c056af5dbcb63aff8f06d0e620a6a27dc930',
     ttSha256: '4cf6792389e08852f8185591041a044c87ffa1bd24f00d85a7a74304161afa89',
     expectedText: "Nam: Xin chào, chúng tôi vừa nhận thấy rằng Đơn hàng #5109 gồm 30 chiếc ghế văn phòng đã vô tình bị xuất hóa đơn tới địa chỉ cũ của chúng tôi trên đường Oak Street.\nNữ: Để tôi mở hệ thống theo dõi vận đơn lên kiểm tra; tin vui là xe tải vẫn chưa rời khỏi trung tâm trung chuyển khu vực, nên hôm nay tôi có thể chuyển hướng đơn hàng sang kho hàng mới trên đại lộ Maple Avenue của anh được.\nNam: Thật nhẹ nhõm quá — việc đó có làm chậm trễ tiến độ giao hàng không?\nNữ: Hoàn toàn không đâu ạ, hàng vẫn sẽ được giao đến vào chiều mai.",
     mustInclude: ['Xin chào', '#5109', '30 chiếc ghế văn phòng', 'bị xuất hóa đơn tới', 'Oak Street', 'hệ thống theo dõi vận đơn', 'trung tâm trung chuyển khu vực', 'kho hàng mới trên đại lộ Maple Avenue', 'chiều mai'],
@@ -96,7 +100,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-56': {
     idx: 275, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'de9edb3415de2ce0942d5d5d100cbb7493339a992bcbd4c7280043cc74798658',
+    restSha256: '1c4088fada0059fb0bd6553169c4bc88f6453a1478ddacccbf847a3343f3033a',
     ttSha256: '304e71f8c8224448870dc24487c4db6ebfc670d5bd9cdc9d498d4d26a710ed83',
     expectedText: "Chào mọi người, tôi có một thông báo nhanh về sáng kiến văn phòng xanh của chúng ta. Bắt đầu từ hôm nay, chúng tôi đã bố trí các trạm phân loại rác tái chế ba màu tại mọi phòng nghỉ: màu xanh dương cho giấy, màu xanh lá cho thủy tinh và lon, và màu xám cho rác thải thông thường. Xin vui lòng tráng sạch cốc cà phê và hộp đựng thực phẩm trước khi bỏ vào thùng màu xanh lá để chúng ta tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế.",
     mustInclude: ['xanh dương', 'xanh lá', 'màu xám', 'tráng sạch', 'tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế'],
@@ -105,7 +109,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-57': {
     idx: 276, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '4379f606afb5403c985a00df57d33f48cf61a9eed953b911e568cfe4c72bfb30',
+    restSha256: '3f9a2ef11205f793f98fb8310fbb19d6bd8697a6d9c69b2915afcfb994d87f1d',
     ttSha256: '442d7ae3d9b0ba6c69dd52e955a25f99af09b801fafbbfd7387cf1d63a243550',
     expectedText: "Bạn đã mệt mỏi vì phải tìm kiếm các hóa đơn giấy mỗi mùa kê khai thuế? Hãy dùng thử phần mềm CloudBooks Accounting! Chỉ cần chụp ảnh bất kỳ hóa đơn nào bằng điện thoại của bạn và máy quét thông minh của chúng tôi sẽ tự động ghi lại ngày tháng, nhà cung cấp và tiền thuế. Phần mềm đồng bộ trực tiếp với hơn 300 ngân hàng. Hãy đăng ký ngay tuần này để dùng thử miễn phí 30 ngày — không yêu cầu thẻ tín dụng — tại địa chỉ cloudbooks.example.",
     mustInclude: ['CloudBooks Accounting', '300 ngân hàng', '30 ngày', 'không yêu cầu thẻ tín dụng', 'cloudbooks.example'],
@@ -114,7 +118,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-59': {
     idx: 278, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'e76d6bc56ec90b6c1f013d20a59dcc2c43fe21907794f43367a30657c237d483',
+    restSha256: '4825ed0dcdcbc30f969c7cb90d198045b14994acf2960629d1f1649d2d2b742c',
     ttSha256: '99298c526fb09387035c27f10f1b84a5a278a13f1b06d27b0fcde1e8bb26f2c0',
     expectedText: "Xin lưu ý quý khách đang mua sắm tại TechZone! Chỉ duy nhất trong hôm nay, tất cả tai nghe không dây và loa Bluetooth đều được giảm giá 20% tại Lối đi số 4. Ngoài ra, khách hàng mua bất kỳ máy tính xách tay nào có giá trên 700 đô la sẽ được tặng kèm miễn phí một túi chống sốc bảo vệ tại quầy thanh toán. Các chuyên viên kỹ thuật của chúng tôi tại Quầy Xanh (Green Desk) luôn sẵn lòng hỗ trợ quý khách so sánh các mẫu máy hoặc chuyển dữ liệu từ thiết bị cũ sang.",
     mustInclude: ['TechZone', '20%', 'Lối đi số 4', '700 đô la', 'túi chống sốc', 'Quầy Xanh', 'Green Desk', 'chuyên viên kỹ thuật'],
@@ -123,7 +127,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-61': {
     idx: 298, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '2c8defe8bdb84e577368f1fe301d2ba2df3cc4e7e412987b4c0d9d54bd7a83a8',
+    restSha256: 'e3df9dfb40c85ff8ace58f489e60adf07fc09333ffdf3ba3042531b1ac302039',
     ttSha256: 'daf35ebad0dde6841012e53b75eb22f0c7b4200f745484b6abe855b5c5156b05',
     expectedText: "Xin lưu ý quý hành khách đang chờ chuyến xe khách liên tỉnh lúc 1 giờ 15 chiều đi Đà Lạt. Do công tác bảo dưỡng phanh định kỳ trên Xe số 12, chuyến khởi hành của quý khách đã được chuyển từ Cổng số 3 sang Cổng số 8. Việc lên xe sẽ bắt đầu sau năm phút nữa. Xin vui lòng chuẩn bị sẵn vé mã QR trên điện thoại di động của quý khách để phục vụ việc quét mã.",
     mustInclude: ['1 giờ 15 chiều', 'Đà Lạt', 'Xe số 12', 'Cổng số 3', 'Cổng số 8', 'năm phút', 'vé mã QR', 'quét mã'],
@@ -400,7 +404,7 @@ async function main() {
   assert.equal(missingQId, 664);
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
-  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id));
+  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1234.length, EXPECTED_NON_BATCH1234_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1234.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

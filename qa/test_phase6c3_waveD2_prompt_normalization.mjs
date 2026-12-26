@@ -8,7 +8,7 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = "4c1172c27f22d6969e6c0f7c0ecc274cac514b2d";
+const EXPECTED_MANIFEST_SHA1 = "ca5a085db6d92f445765125eccd1d184f319e269";
 const WS_J_BATCH1_TARGET_IDS = new Set([
   "part3-budget-review","part3-interview-arrangement","part3-software-upgrade","part4-safety-announcement","part4-product-launch",
   "part3-shipping-delay","part3-business-trip","part3-interview-schedule","part3-invoice-error","part3-facility-repair",
@@ -1315,7 +1315,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How many standing desks were approved?",
     "promptSha256": "d69e17556bee2127f90f825681e1ae56397a0a7142ccd1a205a249d60a36f910",
     "qid": null,
-    "restQSha256": "1bd6408962ebebeb5ed99595a4e496a5970f83a59a546041d834202afec815dd"
+    "restQSha256": "75f3ccf5ac332092bfaa8451a5d3935d64c33b60fc86f285b11d6232b738b955"
   },
   {
     "passageId": "lr-part3-67",
@@ -1326,7 +1326,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What must the team do on Tuesday before leaving?",
     "promptSha256": "f8de1d8b5a3323ed30b859cf866ae5e5b488efbf13cd43c3fd5cf9dd7f33b0d8",
     "qid": null,
-    "restQSha256": "fcfd703c7b9975f0c1a209a61e81a8a6123c139d3c7a7f3b69db4010c80b2d3c"
+    "restQSha256": "387205dac36e8158961daf239c460ead1ffd56126c04198156271b444d700bdc"
   },
   {
     "passageId": "lr-part3-67",
@@ -1337,7 +1337,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What will Leo do next?",
     "promptSha256": "8d0fa4a1f2e1304cfdfb1a46179e75268f819dd87c7536ed807c4c947d4c47ed",
     "qid": null,
-    "restQSha256": "f379fb7746d3e6d3545b13523f3720d0b5a535c9fbdfaa969926c497487b672f"
+    "restQSha256": "1e7566952b36bb7e74c96d9b64678bd48802a883992d2eaf2563631e53178ec3"
   },
   {
     "passageId": "lr-part3-68",
@@ -1348,7 +1348,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is wrong with the man's order?",
     "promptSha256": "733f5d1918f2319fb8a372c48a28155076180cea5fa75792e6fef0b2f84bc76c",
     "qid": null,
-    "restQSha256": "d1eecad7cb91d901420cfec85f497bb3774fb562911bf677ab0bb6f3e3528e38"
+    "restQSha256": "c32bc8ee94305681d915c9a0952acf7f4eeb944cdff887270d009d8fd5d2996a"
   },
   {
     "passageId": "lr-part3-68",
@@ -1359,7 +1359,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How did the man share a photo of the damage?",
     "promptSha256": "82635feb9ed0b3570f50fd5b309ac4304cc6309a5f258795a444bd7317e111c1",
     "qid": null,
-    "restQSha256": "1e4a6a9b1164f3a0e8ef9a5c31de8dfba13e62f4245038b93e9060575f45692f"
+    "restQSha256": "7b1bbad5b59793c7be33b08c4fdee9f89499ffb0282ff9f92ae0c77ed4b8e07e"
   },
   {
     "passageId": "lr-part3-68",
@@ -1370,7 +1370,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What will the woman do?",
     "promptSha256": "d885eee3b66a2a6786bf8db0c2e2e75098aafc866c495d352659de5fb88fbd95",
     "qid": null,
-    "restQSha256": "20b8721b886944347fa5f3c2aff7256cb9b5ccd6240dc03b44bad8d3c9237e2c"
+    "restQSha256": "66e44b815b78b564025136960210a8626bc9124f514b7f274db43d7ace51f911"
   },
   {
     "passageId": "lr-part3-69",
@@ -1381,7 +1381,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why did the woman receive an alert?",
     "promptSha256": "0665a04f1c54c994f3a54d0076c485e67b671693d8b5df95d6f3f694dada6223",
     "qid": null,
-    "restQSha256": "896357cce2d72c6595a486db59f944db787ad28957cdb73d44db0c671f1a05cc"
+    "restQSha256": "105b61041afd3fe50229e10efec924deb47aa98385d6c16d40e88adb705d73ae"
   },
   {
     "passageId": "lr-part3-69",
@@ -1392,7 +1392,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What caused the temperature rise?",
     "promptSha256": "487356cee6b44b2e0fdef01555fce22dd7773a88f79ff6494ad2a9d65fd48fce",
     "qid": null,
-    "restQSha256": "86bdd018f428d776203e46dba9de817eab1de03a8ce093e4d87694c317129326"
+    "restQSha256": "6658d6e72a7c3f199d80b7ebc918f06d1f38cfcb16b0471825edea731229f6bb"
   },
   {
     "passageId": "lr-part3-69",
@@ -1403,7 +1403,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where will they move the dairy crates?",
     "promptSha256": "d2a701d907f1603f6c86790e761f53ffe2b9f2ca18f1cb5831d8f1069e966315",
     "qid": null,
-    "restQSha256": "e369297ea21ba1cf7bc3fcb7c9e43368047eb74ae5e19230578c56369854fe06"
+    "restQSha256": "dc21cf15c39bfc0328a23f0a35eb46d450876234944cf204ec62e4c10baa85a7"
   },
   {
     "passageId": "lr-part3-70",
@@ -1414,7 +1414,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What event are the speakers preparing for?",
     "promptSha256": "c13e30c475baaee87e7dca3975dfe64ae429befdcf46817b45bdff262a5b8c23",
     "qid": null,
-    "restQSha256": "5a18b4b1034478a5a023034cebfbd7d11e1607a2fef0c56e492e6c48c631113d"
+    "restQSha256": "247847845bbddf102710b2947e29626b872badd4c3882924abc6c61daede1e7f"
   },
   {
     "passageId": "lr-part3-70",
@@ -1425,7 +1425,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why are they bringing two tablets?",
     "promptSha256": "d53f7bf03ef0af925744bdaec9eb11857b568b83dbc7613bd886628e58d62d3f",
     "qid": null,
-    "restQSha256": "c51ec63504125de057a629a20921eeb3042ec081a6b603fef8c2b64ee283c579"
+    "restQSha256": "c5d8961ed1bb49572413fecd2abd87424badae304ec3db673d2f882d5f105af5"
   },
   {
     "passageId": "lr-part3-70",
@@ -1436,7 +1436,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When will David Tran work at the booth?",
     "promptSha256": "f1ac73d65ee03095e95fea46da3ed1ebae029bd52f2946fd29f47163e07abf44",
     "qid": null,
-    "restQSha256": "40e2921609ca0b372a7500d6a2b9b28e21bd6dd6a0999d0824433452e4647805"
+    "restQSha256": "87d72ebce9f2fcb2cf1432595d65fce64cfce84d2fcbe6ec276b4a6eddf304db"
   },
   {
     "passageId": "lr-part3-71",
@@ -1447,7 +1447,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "By how much did the renewal quote increase?",
     "promptSha256": "9ce4afac9b29d2a02f14af95fd686ae304596984a07248d6757f7ef7d64726d1",
     "qid": null,
-    "restQSha256": "efcf620e1f1666626f7fa4a7b1fa63e1bf4764e067aa818468f0859f21557c3a"
+    "restQSha256": "730ff9029fd4678e4ef792b4120104f35dd93f3e1828499912b6fbc16651eadc"
   },
   {
     "passageId": "lr-part3-71",
@@ -1458,7 +1458,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How can the company keep the $10,000 annual rate?",
     "promptSha256": "bf3237921fa667ac2bad672174091cb66eca4acd8699fccb88add940be52ffea",
     "qid": null,
-    "restQSha256": "7baf83ad025ec0fa9704d2c6901364f16b50b8e308ab9b251b64ba83b6b99c8a"
+    "restQSha256": "b72623bea23ff48fdeff5b366d021b954d83879d58aa99283310e13bd01ca84f"
   },
   {
     "passageId": "lr-part3-71",
@@ -1469,7 +1469,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is the next step?",
     "promptSha256": "62ee1de5dbaf1825662b15318cf5b6e2b9a364f811448a9ce7b656f68d3e4a10",
     "qid": null,
-    "restQSha256": "f1a5c942a611c7cd93f7b81ab32956e3c3ed68f656b6afd09a9704cea8fcdcb5"
+    "restQSha256": "ee26cd204e28161a0496929814108c6d02e2fea09986a14f70a09efb0c95305e"
   },
   {
     "passageId": "lr-part3-72",
@@ -1480,7 +1480,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why did the man miss his 2:15 p.m. train?",
     "promptSha256": "e8ebb24d6eea01a8e5db0d86c283b5120254924f7afcd3edcf77d6250bad1e5f",
     "qid": null,
-    "restQSha256": "09eeb59f8bf44c434ef0a3283401a90395a09bb55de0a40f8851bd36a6958f96"
+    "restQSha256": "5aa1d4082d35fe8c2bdc6822cf03e5dffe5edecf64885bc5fc510f05d3ec8d8d"
   },
   {
     "passageId": "lr-part3-72",
@@ -1491,7 +1491,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How much does the rebooking cost?",
     "promptSha256": "74ae1702d204189fdc115eaf75ea65e1dd0c66676d03b4ebf190323286348f7c",
     "qid": null,
-    "restQSha256": "b6457de84c6790b1742922e3974146c53e932d2a224ad7d864f57b4cc854dd1f"
+    "restQSha256": "0f30cc668e419c3fb3b8e4f9217a44a00e5b072fa55a0253b34d52fb49099ffa"
   },
   {
     "passageId": "lr-part3-72",
@@ -1502,7 +1502,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where does the 2:45 p.m. train depart from?",
     "promptSha256": "8c7b2c8173950aa7dcb014831101c4fb3aee855ba837db0362b19a30afb1a23a",
     "qid": null,
-    "restQSha256": "acb5d0916f575761e96c1192550b174268a739cd5f6d952841c7566a8474b82e"
+    "restQSha256": "afe3fa8a57418fddcf26cadd140917af21aa98740d4a5121933461e03bb26763"
   },
   {
     "passageId": "lr-part3-73",
@@ -1513,7 +1513,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What problem is the main lobby experiencing?",
     "promptSha256": "2d5ffa943f7d661285892bebd665bb79489bd4253ece891645f58a6cdf31f7cd",
     "qid": null,
-    "restQSha256": "556f82c85feb74d32ad7fea9e19f336890edd191b8fc53a6c16f9d0e5f69cc92"
+    "restQSha256": "22b4187fbe2c7e00bec70fa950c3cff7a9d188d0ddef9239a6b8d8b649148836"
   },
   {
     "passageId": "lr-part3-73",
@@ -1524,7 +1524,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What solution did the consultant recommend?",
     "promptSha256": "2079b34d2bb3dc855337cf507290881d3a94c10fd0209332a756ef457ddc86c5",
     "qid": null,
-    "restQSha256": "d6f13b9189a699af9cca225a2fc545b17a01d1ae19087c68ba781b38d3b51728"
+    "restQSha256": "8e77043d1bf3a13db33890e952b7921c305d6873fd2394c74687fd8e39917ba8"
   },
   {
     "passageId": "lr-part3-73",
@@ -1535,7 +1535,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When will the panels be installed?",
     "promptSha256": "f94685f5a73c0102468aac9b85be27c6d9857a23de81d35930a27764fed76566",
     "qid": null,
-    "restQSha256": "49ccb542617085ad4f7f2a401a129187f44fc7aa3c4f543a1f33d37d548e0783"
+    "restQSha256": "d69883a819069487fefb0fbcc7570fcd585496298cd43af9a5164ed5c976edf0"
   },
   {
     "passageId": "lr-part4-54",
@@ -1579,7 +1579,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When is Ms. Taylor's appointment?",
     "promptSha256": "48ef7efb346471ae2f9230fca54d6d72be7f9f49dc78c8a42dd9776f8e08cc5e",
     "qid": null,
-    "restQSha256": "ff9ba180335598e50a50b85433490134b2d361b416f8fd97e99634244dd15cff"
+    "restQSha256": "6fb0eee8df5f8de4fd3e5c07e8ec105d288f69d2567607cc28691c994a8265e1"
   },
   {
     "passageId": "lr-part4-55",
@@ -1590,7 +1590,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why should she arrive ten minutes early?",
     "promptSha256": "accdb943359eab12f0968d0f02a23dd8c42144a5503ce0408db9c10eab7c2c5d",
     "qid": null,
-    "restQSha256": "8c1eb7c8af281bb046023477119aa22ab18b7c0938019ded5be8d30aa90a1873"
+    "restQSha256": "4ef1da9b673e9917bc068f7d516b407d86a0be92bad3f3f95f911d5f9bc6544a"
   },
   {
     "passageId": "lr-part4-55",
@@ -1601,7 +1601,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What should she bring with her?",
     "promptSha256": "fd26e7842e9b51953e959e73a4bb20fa07f746b2731e9ce55bd929a5fdf34b2d",
     "qid": null,
-    "restQSha256": "5e865dda7dd80a00173f4fb23cc4acdf451f2701dc7f20bea9ca1c3c28aa6c19"
+    "restQSha256": "a862705b9b3761796e74e0d540e384ea4532027190f84ae16b9f22b1fdfa31a2"
   },
   {
     "passageId": "lr-part4-56",
@@ -1612,7 +1612,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where were the new recycling stations placed?",
     "promptSha256": "52269a892c86f2ba12e77df3c1fb4f78e45c8ef19fc5a4d38d85d162e3ffb2a0",
     "qid": null,
-    "restQSha256": "91e3299874b4b589461fe27e21f07aba06a29e6edfc826602718f7b65f0828a7"
+    "restQSha256": "56471a87427020e7cdc79e93944594628cb822cb193d9f24857a89c0836d717a"
   },
   {
     "passageId": "lr-part4-56",
@@ -1623,7 +1623,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Which bin is for paper?",
     "promptSha256": "54f321222c0f6830d830c2d2c15699ac82fd815604754d60ce00934463b236af",
     "qid": null,
-    "restQSha256": "0ab0a416fc69abf95d8f37f413840cab1543f1bfb73eb3756784d69909bde586"
+    "restQSha256": "5cab137e6fccf162de7b1017dded07a43d76ced8084033776cddf61689b9cfcf"
   },
   {
     "passageId": "lr-part4-56",
@@ -1634,7 +1634,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What are staff asked to do before recycling food containers?",
     "promptSha256": "8247e50f3334a3283ed5bd7f3403b5a3593ed378a829fad2b85b069384b67cbe",
     "qid": null,
-    "restQSha256": "9847addd92f771ccb3a559c59e1e02322935d7ba0e8a09d5781058f9f649bb11"
+    "restQSha256": "83aacd19e8bf33e857a69fe968819d36d4cd18ab8733a8744148635b74967842"
   },
   {
     "passageId": "lr-part4-57",
@@ -1645,7 +1645,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What product is being advertised?",
     "promptSha256": "462d144aa01e35942323846dd0f1a5568fefdf034b5ce531a91ae87f9057dd1e",
     "qid": null,
-    "restQSha256": "9f76fd186bcaf17a6f4a5ef91c324e85ab559c39ed81f30f3f921739cab624a2"
+    "restQSha256": "de9055f15530cfcef0fcf1a2caf81e0bf23948ff749605ce6af8e2b454019484"
   },
   {
     "passageId": "lr-part4-57",
@@ -1656,7 +1656,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How does the app record receipt details?",
     "promptSha256": "af3fbc67fb197818742ae1f0132d517702a047d9ad57e090b99c08aabc6648c7",
     "qid": null,
-    "restQSha256": "907bc0e2b1c39fa4a2b3bfa31ed8612966fb010c623f25dba0fcad089c2d5546"
+    "restQSha256": "962be11179fb1b2042eb41c025ba1b4303372ef6eac46c5b4c61663e926fe4c4"
   },
   {
     "passageId": "lr-part4-57",
@@ -1667,7 +1667,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is NOT required for the 30-day free trial?",
     "promptSha256": "aee513d26a3f43e63bb7efa9fb609da9eeeaf6c4fb5e9a46e88d6f89ba17e5be",
     "qid": null,
-    "restQSha256": "89e7e2cb94ac923377edb7e1396b5d803dbf9978d566a534e5e2506b45ac2fc4"
+    "restQSha256": "6e7773ea4e1eb2575f7bb6b9c89086c248991c70260710e114fd3a7ff68286b0"
   },
   {
     "passageId": "lr-part4-58",
@@ -1678,7 +1678,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When does the opening keynote start?",
     "promptSha256": "f33d4f7bbc6a76e426cbee4d478f102fe86991b2fa5bb6d5f77e7f496c1cc25d",
     "qid": null,
-    "restQSha256": "94d3f060b6f8c9466530297d81d5743795626c840b02d04c6792717adde0ae91"
+    "restQSha256": "c380edc9ab3c20b335ea6bd7ae92ccae65c661260b09b433b597a2d6ae070915"
   },
   {
     "passageId": "lr-part4-58",
@@ -1689,7 +1689,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where can attendees use their lunch vouchers?",
     "promptSha256": "caefea8bf143a6717780244cc81ef3a24bf9938f08c80bb99da2e4790d6fdea2",
     "qid": null,
-    "restQSha256": "a0ab63e439bc225cde0b81ed3656ae29777cfed2bd7a2728f5b0aeceb45fe8db"
+    "restQSha256": "86457d42f4c10b58e34e4084bdfdd0528ec8a08ae7371448d49e36ae07bf1306"
   },
   {
     "passageId": "lr-part4-58",
@@ -1700,7 +1700,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What happens at Booth 105 after lunch?",
     "promptSha256": "223a875d5a09b872ef9cba1fe68287bf259f4ba6c5ca36003af5d3491d548e39",
     "qid": null,
-    "restQSha256": "327a3bd399105235ddabe010dceddb3c45be9b93afa80ea61ef029b5dd06a556"
+    "restQSha256": "c473c115cf9581856603496c4c7d0436ac5498df5e4b3d2647a259900e227776"
   },
   {
     "passageId": "lr-part4-59",
@@ -1711,7 +1711,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Which items are 20% off today?",
     "promptSha256": "196956d56e72866cc936d79ebd6746fe567c6265b06de34f64abd9bee4ac5afd",
     "qid": null,
-    "restQSha256": "d556e876f48f06e539f57457b5b94e13225aa7cd9970a6c1e27d691e1f7af28d"
+    "restQSha256": "a2b85de03930dedc6880a1770469cacd411955fecd1a82e7752644c4d172a66d"
   },
   {
     "passageId": "lr-part4-59",
@@ -1722,7 +1722,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where are the discounted items located?",
     "promptSha256": "1041581f09eb6aed0a15bc28fb84ec815eff4855cec4d00a3434c96cb07f9e89",
     "qid": null,
-    "restQSha256": "514ac106ead5474b60b05b918d079d28c6aa036db663052faeeaafb70f9aa050"
+    "restQSha256": "e0a722e64885842681efd1a871e55555d059133110fe1f912bdcdc01354b807c"
   },
   {
     "passageId": "lr-part4-59",
@@ -1733,7 +1733,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What do buyers of laptops over $700 receive?",
     "promptSha256": "862813181f379f33af10490a167aa255d8e79986f4b2863e08f067d9c11eaa58",
     "qid": null,
-    "restQSha256": "d228da3b66b8fe35a9005c7edb2016e34174d902b658053077315d7c21101944"
+    "restQSha256": "67788c2b5946459bcc3fa996c9f1d06a0eb6cf1da7038ff4c454e18587714e3c"
   },
   {
     "passageId": "lr-part4-60",
@@ -1744,7 +1744,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why was baggage claim moved to Carousel 7?",
     "promptSha256": "7e40bb86b8cd1e8ee7141855027ac3c8d7e24f19a02d4b4f1e10165c89303c2f",
     "qid": null,
-    "restQSha256": "b41c18eca79d242f1c029f00c9c43f3b178862e69a1904dce311a9a3b2a8e33b"
+    "restQSha256": "ed86604b5b27750a378da687a4b5fe52ef84b75921ce251fbdf537bd2dee8ab4"
   },
   {
     "passageId": "lr-part4-60",
@@ -1755,7 +1755,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Which bags will come out first?",
     "promptSha256": "bd55a1fe6424405096c3ca1f49465f20723f00eb0bb191dee57507e92175b814",
     "qid": null,
-    "restQSha256": "8f3fc8ca69f045cd031a655149c7d08a5fba1b0c592f7d885420bbf5ece9cf46"
+    "restQSha256": "365cb8f0ef2928c1a7a6ab69284844b3aee0eaa0b2fbbdcec7007d9cb620e89f"
   },
   {
     "passageId": "lr-part4-60",
@@ -1766,7 +1766,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where should passengers report damaged luggage?",
     "promptSha256": "293ca2225324f4a48d80a1a5ce2f4183019c3716dcc72808fafc6e1697280dfb",
     "qid": null,
-    "restQSha256": "57d50475da0fa9cc00eee38f81c6ac3942869d812f7e1c8bd77bd888adc8c071"
+    "restQSha256": "efaaf26db503a81eddb683b20014f567cf86ba4c69ea8e1b646d066863638725"
   },
   {
     "passageId": "lr-part2-61",
@@ -1887,7 +1887,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What problem does the man report?",
     "promptSha256": "671ec889b7e9060dd5b744bc83cca90cbd57086c6b638ab3c0c8da3790c70680",
     "qid": null,
-    "restQSha256": "e833e81b5bd44fff418cd12325a394b67f0f1993ff8659170ec1d7a9f5765209"
+    "restQSha256": "c9d8f2fdec809808ef9cb2672e6b67e2732c068588835104f89348823ac020dd"
   },
   {
     "passageId": "lr-part3-74",
@@ -1898,7 +1898,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why can the woman still change the destination?",
     "promptSha256": "cd1e84e56f6adf43d4cc1243beeb395130e68bb4b43fc4ae8fa0937bef5b0be3",
     "qid": null,
-    "restQSha256": "993b327ff40a1ab223dbb3bdf63734be6fe91b01857ae46a673a44d4dd21bf85"
+    "restQSha256": "1f9167aa7460f5fe0fea34a04947acb66223d6b688191e5dee76d87df0682a6d"
   },
   {
     "passageId": "lr-part3-74",
@@ -1909,7 +1909,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When will the chairs arrive at Maple Avenue?",
     "promptSha256": "0c6eb5e82c82ed8127402a95aeed055f248b92ee0903dc81cf2e3e52d0439a3c",
     "qid": null,
-    "restQSha256": "8d5ec438cb95e061c344991eddf052a809eefd2509166f85647f992157c4bd6a"
+    "restQSha256": "892b07f9182e08b44eac28a0bda51f1ac12c0ab0e0783ead86dec5376b996b73"
   },
   {
     "passageId": "lr-part3-75",
@@ -2151,7 +2151,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where is the coach heading?",
     "promptSha256": "bdf26d0bceb9cec0b438ea1936f56680539992bf0e5b18381bfd673ad3b3f148",
     "qid": null,
-    "restQSha256": "7b13488acaac3c3299aa409aa59130f17740384c088ea8ea49ce612349621df5"
+    "restQSha256": "0de6b47de1b66ea218b2a49d5fab119062c4fba7a7f0f3d09f6c23da56693cf1"
   },
   {
     "passageId": "lr-part4-61",
@@ -2162,7 +2162,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Which gate should passengers go to now?",
     "promptSha256": "e2c7cfd37708d3048dd6b48bb2492b30fe9fe0dd12bc44aac1e06c9577780f10",
     "qid": null,
-    "restQSha256": "d554a55e5dece50486716694195352d2cc6c6d7625e41e01b2d15554709f4d93"
+    "restQSha256": "d85ef57301720856dca5acc40bf83316c7232ba59b163f642a66b6e11248c993"
   },
   {
     "passageId": "lr-part4-61",
@@ -2173,7 +2173,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why was the gate changed?",
     "promptSha256": "f432879f74f696d0fc0cb08bde9d4cba108e61a71716c05b918ccf1706f89593",
     "qid": null,
-    "restQSha256": "eb125b479234b46b2e2aed8764cf4600b5659ee1f8944d9c3f51d735c3bc4aa9"
+    "restQSha256": "3856c6e3d0d9a813af2c05cf07bfd361c1c56036f201e13bdeb4cac7dbf3fded"
   },
   {
     "passageId": "lr-part4-62",

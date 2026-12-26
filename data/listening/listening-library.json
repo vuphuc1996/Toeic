@@ -20225,7 +20225,7 @@
             "Ten"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay câu mở đầu, người phụ nữ báo tin: “HR approved our request for six adjustable standing desks for the design pod.” Số lượng bàn đứng được duyệt là đúng 6 chiếc, không phải 4, 8 hay 10."
         },
         {
           "question": "What must the team do on Tuesday before leaving?",
@@ -20236,7 +20236,7 @@
             "Meet with HR"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Yêu cầu chuẩn bị trước ngày giao hàng nằm ở câu thứ ba: “Facilities asked us to clear everything off our current desks Tuesday before we leave.” Nhóm cần dọn sạch đồ trên bàn hiện tại vào thứ Ba trước khi ra về, còn bàn mới sẽ tới sáng thứ Tư."
         },
         {
           "question": "What will Leo do next?",
@@ -20247,7 +20247,7 @@
             "Order desk lamps"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Lời đáp cuối của Leo cho biết hành động tiếp theo: “I’ll send a calendar reminder to the whole design team right now.” Anh sẽ gửi lịch nhắc cho cả nhóm thiết kế ngay lập tức, không phải gọi nhà cung cấp nội thất hay đặt đèn bàn."
         }
       ],
       "transcriptTranslation": "Nữ: Leo, Nhân sự duyệt đề xuất 6 bàn đứng điều chỉnh độ cao cho nhóm thiết kế rồi.\nNam: Tuyệt! Khi nào giao?\nNữ: Sáng thứ Tư tới. Bộ phận cơ sở vật chất dặn dọn sạch bàn hiện tại trước khi về vào thứ Ba.\nNam: Rõ rồi, tôi gửi lịch nhắc cho cả nhóm thiết kế ngay.",
@@ -20311,7 +20311,7 @@
             "The package never arrived"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông mô tả ngay lỗi của đơn hàng #8841: “The glass carafe arrived cracked.” Bình đựng bằng thủy tinh bị nứt khi giao đến; không có chi tiết nào về thiếu dây nguồn, giao nhầm màu hay thất lạc kiện hàng."
         },
         {
           "question": "How did the man share a photo of the damage?",
@@ -20322,7 +20322,7 @@
             "Via fax"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi nhân viên đề nghị gửi ảnh qua email, người đàn ông phản hồi: “I actually attached a photo in the app chat five minutes ago.” Anh đã gửi ảnh qua khung trò chuyện trên ứng dụng chứ không phải bưu điện, fax hay đến trực tiếp."
         },
         {
           "question": "What will the woman do?",
@@ -20333,7 +20333,7 @@
             "Schedule a repair visit"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sau khi xác nhận đã thấy ảnh, nhân viên cam kết cách xử lý: “I’m shipping a free replacement carafe today via overnight courier—you don’t need to return the broken one.” Cô sẽ gửi bình thay thế miễn phí qua chuyển phát nhanh qua đêm và không yêu cầu gửi trả bình vỡ."
         }
       ],
       "transcriptTranslation": "Nam: Xin chào, tôi gọi về Đơn #8841 — máy pha cà phê đặt online. Bình thủy tinh bị nứt khi giao.\nNữ: Rất xin lỗi anh! Anh gửi ảnh qua email được không?\nNam: Tôi vừa đính kèm ảnh trong khung chat app cách đây 5 phút rồi.\nNữ: À tôi thấy rồi! Tôi gửi bình thay thế miễn phí hôm nay qua chuyển phát nhanh qua đêm, anh không cần gửi trả bình vỡ.",
@@ -20392,7 +20392,7 @@
             "Dairy shipments were delayed"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ nêu nguyên nhân cảnh báo trên máy tính bảng ngay câu đầu: “the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.” Sự cố là nhiệt độ Kho Lạnh 2 tăng lên 6 độ, không phải Kho Lạnh 1 mất điện."
         },
         {
           "question": "What caused the temperature rise?",
@@ -20403,7 +20403,7 @@
             "An unplugged sensor"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sau khi kiểm tra, Raj xác định nguyên nhân gốc: “a pallet jack bumped the rubber strip so the door isn’t latching flush.” Dải cao su gioăng cửa bị hỏng làm cửa đóng không khít, khiến hơi lạnh thất thoát; máy nén không hề bị hỏng."
         },
         {
           "question": "Where will they move the dairy crates?",
@@ -20414,7 +20414,7 @@
             "Delivery Truck 4"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Phương án xử lý khẩn cấp nằm ở câu cuối: “Let’s move the dairy crates into Cold Room 1 right away.” Hai người sẽ chuyển các thùng sữa sang Kho Lạnh 1 để bảo quản, không đưa ra bến bốc hàng hay kho khô."
         }
       ],
       "transcriptTranslation": "Nữ: Raj, cảm biến Kho Lạnh 2 vừa báo lên máy tính bảng — nhiệt độ tăng từ 2 độ lên 6 độ.\nNam: Để tôi xem gioăng cửa. À, xe nâng tay va vào dải cao su nên cửa đóng không khít.\nNữ: Chuyển ngay các thùng sữa sang Kho Lạnh 1 và gọi bảo trì thay gioăng cao su đó đi.",
@@ -20478,7 +20478,7 @@
             "A shareholder meeting"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay câu mở đầu, người đàn ông nhắc tới sự kiện sắp tới: “the university career fair starts at 10:00 a.m. Thursday.” Cả hai đang chuẩn bị cho hội chợ việc làm đại học, không phải cuộc thi lập trình hay buổi diễn tập an toàn."
         },
         {
           "question": "Why are they bringing two tablets?",
@@ -20489,7 +20489,7 @@
             "To order catering"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ giải thích mục đích bố trí hai máy tính bảng tại gian hàng: “plus two tablets set up at the booth so students can apply on the spot.” Thiết bị này giúp sinh viên nộp đơn ứng tuyển trực tiếp ngay tại chỗ, không phải để điểm danh hay phát video quảng cáo."
         },
         {
           "question": "When will David Tran work at the booth?",
@@ -20500,7 +20500,7 @@
             "On Friday morning"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Lịch trực gian hàng được nêu rõ ở câu cuối: “David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift.” Vì sự kiện bắt đầu lúc 10 giờ sáng, ca của David Tran là từ 10:00 sáng đến 1:00 chiều; Mei Lin mới phụ trách ca chiều."
         }
       ],
       "transcriptTranslation": "Nam: Clara, hội chợ việc làm đại học bắt đầu 10h sáng thứ Năm. Mình có đủ tờ rơi mã QR cho thực tập sinh không?\nNữ: Có 300 tờ rơi, cộng 2 máy tính bảng tại gian hàng để sinh viên nộp đơn tại chỗ.\nNam: Hay đấy! Ai bên Kỹ thuật đi cùng trả lời câu hỏi chuyên môn?\nNữ: David Tran trực từ 10h đến 1h, còn Mei Lin trực ca chiều.",
@@ -20564,7 +20564,7 @@
             "40%"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Câu mở đầu nêu thẳng tỷ lệ tăng phí gia hạn phần mềm: “Our analytics software renewal went up 18% this year, from $10,000 to $11,800.” Mức tăng chính xác là 18%, tránh nhầm với số lượng 40 chỗ ngồi (“40 active seats”)."
         },
         {
           "question": "How can the company keep the $10,000 annual rate?",
@@ -20575,7 +20575,7 @@
             "By switching to a basic plan"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ trích dẫn điều kiện giữ giá cũ từ đại diện tài khoản: “he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.” Công ty giữ được mức 10.000 đô la mỗi năm nếu ký hợp đồng 2 năm trước thứ Sáu, không phải cắt giảm số người dùng."
         },
         {
           "question": "What is the next step?",
@@ -20586,7 +20586,7 @@
             "Wait until next month"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Bước hành động ngay lập tức được chốt ở câu cuối: “Let’s send it to Legal for review today.” Hợp đồng sẽ được gửi sang bộ phận Pháp chế rà soát ngay hôm nay, chứ không hủy gói đăng ký hay đợi sang tháng sau."
         }
       ],
       "transcriptTranslation": "Nữ: Phí gia hạn phần mềm phân tích năm nay tăng 18%, từ $10.000 lên $11.800.\nNam: Đã hỏi đại diện tài khoản về gói khóa giá nhiều năm chưa?\nNữ: Tôi vừa email — họ đồng ý giữ giá $10.000 nếu mình ký hợp đồng 2 năm trước thứ Sáu.\nNam: Tiết kiệm được $3.600 trong hai năm. Gửi Pháp chế duyệt ngay hôm nay.",
@@ -20650,7 +20650,7 @@
             "Weather canceled the route"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông giải thích lý do lỡ chuyến tốc hành 2:15 chiều đi Lyon ngay câu đầu: “my regional train arrived ten minutes late.” Tàu kết nối đến trễ 10 phút là nguyên nhân chính, không phải do mất vé hay thời tiết hủy chuyến."
         },
         {
           "question": "How much does the rebooking cost?",
@@ -20661,7 +20661,7 @@
             "$30"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Nhân viên bán vé nêu rõ chi phí đổi vé: “I can rebook you onto the 2:45 p.m. express at no charge.” Cụm “at no charge” đồng nghĩa với “Nothing” (hoàn toàn miễn phí), vì lỗi trễ thuộc về hệ thống đường sắt."
         },
         {
           "question": "Where does the 2:45 p.m. train depart from?",
@@ -20672,7 +20672,7 @@
             "Platform 10"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Câu cuối xác nhận vị trí khởi hành mới: “the 2:45 departs from Platform 6, one track over.” Hành khách cần ra Sân ga 6 ở đường ray kế bên, không đi cùng sân ga cũ của chuyến 2:15."
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, tàu vùng của tôi đến trễ 10 phút nên tôi lỡ chuyến tốc hành 2:15 đi Lyon.\nNữ: Để tôi quét vé. Vì tàu đến trễ do hệ thống chúng tôi, tôi đổi miễn phí cho anh sang chuyến 2:45.\nNam: Cảm ơn! Có đi cùng sân ga không?\nNữ: Chuyến 2:45 khởi hành ở Sân ga 6, ngay đường ray bên cạnh.",
@@ -20736,7 +20736,7 @@
             "Broken air conditioning"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ mở đầu bằng phản ánh từ khách hàng: “clients keep mentioning that the main lobby echoes during morning check-in.” Vấn đề của sảnh chính là âm thanh bị vọng lại vào giờ làm thủ tục buổi sáng, chứ không phải thiếu ánh sáng hay sàn trơn."
         },
         {
           "question": "What solution did the consultant recommend?",
@@ -20747,7 +20747,7 @@
             "Replacing glass doors"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Giải pháp do chuyên gia âm học đưa ra nằm ở câu thứ hai: “An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.” Giải pháp là lắp đặt các tấm tiêu âm bọc vải, không phải trải thảm dày hơn hay thay cửa kính."
         },
         {
           "question": "When will the panels be installed?",
@@ -20758,7 +20758,7 @@
             "During morning check-in"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Lịch thi công được chốt ở câu cuối để khỏi đóng cửa sảnh: “installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday.” Thời gian lắp đặt là xuyên đêm thứ Năm này, không phải chiều thứ Hai hay giờ khách nhận phòng buổi sáng."
         }
       ],
       "transcriptTranslation": "Nữ: Chào Tom, khách hàng cứ phàn nàn sảnh chính bị vang tiếng vào buổi sáng.\nNam: Chuyên gia âm học gợi ý lắp tấm tiêu âm bọc vải dọc bức tường phía tây trên cao.\nNữ: Có cần đóng cửa sảnh không?\nNam: Không hề — thợ lắp đặt ban đêm từ 8h tối đến 4h sáng thứ Năm này.",
@@ -20876,7 +20876,7 @@
             "Friday at 2:30 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Lời nhắc từ Nha khoa Oakwood nêu rõ lịch hẹn: “You are scheduled for a routine checkup tomorrow, Wednesday at 2:30 p.m. with Dr. Nguyen.” Mốc 5:00 chiều hôm nay là hạn chót gọi đổi lịch, không phải giờ khám."
         },
         {
           "question": "Why should she arrive ten minutes early?",
@@ -20887,7 +20887,7 @@
             "To meet a new receptionist"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Lý do cần có mặt sớm 10 phút được nói trực tiếp: “Please arrive ten minutes early to update your insurance form.” Cô Taylor cần cập nhật biểu mẫu bảo hiểm, không phải chụp X-quang hay đặt cọc."
         },
         {
           "question": "What should she bring with her?",
@@ -20898,7 +20898,7 @@
             "A referral letter"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Vật dụng được dặn mang theo nằm ở cuối câu thứ ba: “remember to bring your photo ID.” Cô ấy cần mang giấy tờ tùy thân có ảnh, không đề cập đến hồ sơ nha khoa cũ hay thư giới thiệu."
         }
       ],
       "transcriptTranslation": "Xin chào, đây là lời nhắc lịch hẹn từ Phòng khám Nha khoa Oakwood gửi tới cô Taylor. Cô có lịch khám kiểm tra định kỳ vào ngày mai, thứ Tư lúc 2 giờ 30 chiều với bác sĩ Nguyễn. Vui lòng đến sớm mười phút để cập nhật biểu mẫu bảo hiểm của cô, và nhớ mang theo giấy tờ tùy thân có ảnh. Nếu cô cần đổi lịch hẹn, vui lòng gọi số 555-0166 trước 5 giờ chiều hôm nay.",
@@ -20946,7 +20946,7 @@
             "On the rooftop"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Vị trí bố trí trạm phân loại rác được nêu rõ ngay câu thứ hai: “we’ve placed three-color recycling stations in every break room.” Các trạm nằm ở mọi phòng nghỉ của văn phòng, không phải bãi đỗ xe hay sân thượng."
         },
         {
           "question": "Which bin is for paper?",
@@ -20957,7 +20957,7 @@
             "The yellow bin"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Quy ước màu sắc cho từng loại rác được liệt kê cụ thể: “blue for paper, green for glass and cans, and gray for general waste.” Thùng màu xanh dương dùng cho giấy; xanh lá dành cho thủy tinh và lon, còn xám dành cho rác thông thường."
         },
         {
           "question": "What are staff asked to do before recycling food containers?",
@@ -20968,7 +20968,7 @@
             "Leave them on desks"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Yêu cầu trước khi vứt hộp đựng thực phẩm và cốc cà phê nằm ở câu cuối: “Please rinse coffee cups and food containers before dropping them into the green bin.” Nhân viên cần tráng sạch chúng để tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế, chứ không phải ép dẹp hay gỡ nhãn."
         }
       ],
       "transcriptTranslation": "Chào mọi người, tôi có một thông báo nhanh về sáng kiến văn phòng xanh của chúng ta. Bắt đầu từ hôm nay, chúng tôi đã bố trí các trạm phân loại rác tái chế ba màu tại mọi phòng nghỉ: màu xanh dương cho giấy, màu xanh lá cho thủy tinh và lon, và màu xám cho rác thải thông thường. Xin vui lòng tráng sạch cốc cà phê và hộp đựng thực phẩm trước khi bỏ vào thùng màu xanh lá để chúng ta tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế.",
@@ -21016,7 +21016,7 @@
             "Tax consulting"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu thứ hai giới thiệu tên và loại sản phẩm quảng cáo: “Try CloudBooks Accounting!” kèm tính năng quét hóa đơn trên điện thoại và đồng bộ ngân hàng. Đây là phần mềm kế toán (“accounting software”), không phải máy hủy giấy hay khoản vay ngân hàng."
         },
         {
           "question": "How does the app record receipt details?",
@@ -21027,7 +21027,7 @@
             "Through fax machines"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Cách ứng dụng lưu thông tin hóa đơn được mô tả rõ: “Snap a photo of any receipt on your phone and our smart scanner logs the date, vendor, and tax automatically.” Cụm “Snap a photo… smart scanner logs” khớp chính xác với việc quét ảnh chụp trên điện thoại."
         },
         {
           "question": "What is NOT required for the 30-day free trial?",
@@ -21038,7 +21038,7 @@
             "Internet access"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Điều kiện dùng thử miễn phí 30 ngày nhấn mạnh yếu tố không bắt buộc: “no credit card required.” Vì vậy thẻ tín dụng là thứ KHÔNG cần cung cấp khi đăng ký dùng thử, khác với điện thoại thông minh dùng để chụp hóa đơn."
         }
       ],
       "transcriptTranslation": "Bạn đã mệt mỏi vì phải tìm kiếm các hóa đơn giấy mỗi mùa kê khai thuế? Hãy dùng thử phần mềm CloudBooks Accounting! Chỉ cần chụp ảnh bất kỳ hóa đơn nào bằng điện thoại của bạn và máy quét thông minh của chúng tôi sẽ tự động ghi lại ngày tháng, nhà cung cấp và tiền thuế. Phần mềm đồng bộ trực tiếp với hơn 300 ngân hàng. Hãy đăng ký ngay tuần này để dùng thử miễn phí 30 ngày — không yêu cầu thẻ tín dụng — tại địa chỉ cloudbooks.example.",
@@ -21086,7 +21086,7 @@
             "2:00 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thời điểm mở màn sự kiện nằm ở câu thứ hai: “Before our opening keynote begins at 9:30 a.m., please silence all mobile phones.” Bài phát biểu khai mạc bắt đầu lúc 9:30 sáng; 12:00 trưa đến 2:00 chiều là khung giờ ăn trưa."
         },
         {
           "question": "Where can attendees use their lunch vouchers?",
@@ -21097,7 +21097,7 @@
             "At nearby hotels"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Địa điểm sử dụng phiếu ăn trưa được chỉ dẫn trực tiếp: “Lunch vouchers in your welcome folder are valid at any food truck in the East Courtyard.” Người tham dự dùng phiếu tại các xe đồ ăn ở Sân Đông, không phải Gian 105 hay khách sạn lân cận."
         },
         {
           "question": "What happens at Booth 105 after lunch?",
@@ -21108,7 +21108,7 @@
             "A raffle drawing"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hoạt động diễn ra ngay sau bữa trưa được nêu ở câu cuối: “don’t miss the live 3D-printing demo at Booth 105 right after lunch.” Gian 105 sẽ có buổi trình diễn in 3D trực tiếp, không phải phát thẻ đeo hay bốc thăm trúng thưởng."
         }
       ],
       "transcriptTranslation": "Chào buổi sáng và chào mừng tới Triển lãm Đổi mới Thiết kế! Trước bài phát biểu khai mạc lúc 9:30 sáng, vui lòng tắt chuông điện thoại. Phiếu ăn trưa dùng được tại mọi xe đồ ăn ở Sân Đông từ 12h đến 2h chiều. Đừng bỏ lỡ trình diễn in 3D tại Gian 105 ngay sau bữa trưa.",
@@ -21156,7 +21156,7 @@
             "Desktop monitors"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Chương trình giảm giá 20% chỉ áp dụng cho đúng hai nhóm sản phẩm: “all wireless headphones and Bluetooth speakers are 20% off in Aisle 4.” Cần phân biệt rõ: máy tính xách tay không giảm 20% mà tặng túi chống sốc khi mua trên 700 đô la."
         },
         {
           "question": "Where are the discounted items located?",
@@ -21167,7 +21167,7 @@
             "In Aisle 1"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Vị trí bày bán các mặt hàng giảm 20% được nêu ngay cuối câu thứ hai: “in Aisle 4.” Quầy Xanh (“Green Desk”) là nơi chuyên viên kỹ thuật hỗ trợ so sánh mẫu và chuyển dữ liệu, không phải kệ hàng giảm giá."
         },
         {
           "question": "What do buyers of laptops over $700 receive?",
@@ -21178,7 +21178,7 @@
             "A 3-year warranty"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Ưu đãi đi kèm khi mua máy tính xách tay trên 700 đô la nằm ở câu thứ ba: “receive a free protective sleeve at checkout.” Khách hàng sẽ nhận miễn phí một túi chống sốc bảo vệ, không phải hoàn tiền 20% hay bảo hành 3 năm."
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý khách đang mua sắm tại TechZone! Chỉ duy nhất trong hôm nay, tất cả tai nghe không dây và loa Bluetooth đều được giảm giá 20% tại Lối đi số 4. Ngoài ra, khách hàng mua bất kỳ máy tính xách tay nào có giá trên 700 đô la sẽ được tặng kèm miễn phí một túi chống sốc bảo vệ tại quầy thanh toán. Các chuyên viên kỹ thuật của chúng tôi tại Quầy Xanh (Green Desk) luôn sẵn lòng hỗ trợ quý khách so sánh các mẫu máy hoặc chuyển dữ liệu từ thiết bị cũ sang.",
@@ -21226,7 +21226,7 @@
             "Because Exit B is closed"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thông báo cho hành khách chuyến bay 809 giải thích trực tiếp nguyên nhân đổi băng chuyền: “baggage claim for this flight has moved from Carousel 3 to Carousel 7 due to a belt inspection.” Lý do chuyển sang Băng 7 là để kiểm tra băng tải, không phải thời tiết xấu hay đóng cửa lối ra."
         },
         {
           "question": "Which bags will come out first?",
@@ -21237,7 +21237,7 @@
             "Duty-free bags"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thứ tự hành lý ra trước được nêu ngắn gọn ở câu thứ ba: “Priority-tagged luggage will appear first.” Hành lý gắn thẻ ưu tiên sẽ xuất hiện đầu tiên, không phải kiện hàng quá khổ hay vali của phi hành đoàn."
         },
         {
           "question": "Where should passengers report damaged luggage?",
@@ -21248,7 +21248,7 @@
             "At Gate 809"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hướng dẫn báo cáo hành lý thất lạc hoặc hư hại nằm ở câu cuối: “please visit our Baggage Service Office right next to Exit B.” Hành khách cần đến Văn phòng Dịch vụ Hành lý sát cạnh lối ra “Exit B”, không quay lại Băng 3 hay quầy bán vé."
         }
       ],
       "transcriptTranslation": "Thông báo hành khách chuyến bay 809 từ Seoul. Băng chuyền nhận hành lý đã chuyển từ Băng 3 sang Băng 7 do kiểm tra băng tải. Hành lý gắn thẻ ưu tiên sẽ ra trước. Nếu thất lạc hoặc hư hại, vui lòng tới Văn phòng Hành lý cạnh Cổng ra B.",
@@ -21722,7 +21722,7 @@
             "The invoice amount was doubled"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay câu đầu, người đàn ông báo sự cố trên đơn hàng #5109: “Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.” Sai sót là đơn hàng bị ghi địa chỉ cũ trên đường Oak Street, không phải ghế bị gãy hay hóa đơn nhân đôi."
         },
         {
           "question": "Why can the woman still change the destination?",
@@ -21733,7 +21733,7 @@
             "The driver is waiting for payment"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ giải thích vì sao vẫn đổi nơi nhận kịp thời: “the truck hasn’t left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.” Xe tải chưa rời trung tâm trung chuyển khu vực nên có thể chuyển hướng ngay, không phải vì ghế chưa sản xuất xong."
         },
         {
           "question": "When will the chairs arrive at Maple Avenue?",
@@ -21744,7 +21744,7 @@
             "In three days"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Câu trả lời cuối xác nhận thời gian giao hàng tới kho mới ở Maple Avenue không đổi: “Not at all, it will still arrive tomorrow afternoon.” Hàng vẫn đến vào chiều mai như dự kiến, không phải trưa nay hay thứ Hai tuần sau."
         }
       ],
       "transcriptTranslation": "Nam: Xin chào, chúng tôi vừa nhận thấy rằng Đơn hàng #5109 gồm 30 chiếc ghế văn phòng đã vô tình bị xuất hóa đơn tới địa chỉ cũ của chúng tôi trên đường Oak Street.\nNữ: Để tôi mở hệ thống theo dõi vận đơn lên kiểm tra; tin vui là xe tải vẫn chưa rời khỏi trung tâm trung chuyển khu vực, nên hôm nay tôi có thể chuyển hướng đơn hàng sang kho hàng mới trên đại lộ Maple Avenue của anh được.\nNam: Thật nhẹ nhõm quá — việc đó có làm chậm trễ tiến độ giao hàng không?\nNữ: Hoàn toàn không đâu ạ, hàng vẫn sẽ được giao đến vào chiều mai.",
@@ -22384,7 +22384,7 @@
             "Can Tho"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu mở đầu nêu rõ điểm đến của tuyến xe khách liên tỉnh lúc 1:15 chiều: “Intercity Coach to Da Lat.” Chuyến xe đi Đà Lạt; không phải Nha Trang, Vũng Tàu hay Cần Thơ."
         },
         {
           "question": "Which gate should passengers go to now?",
@@ -22395,7 +22395,7 @@
             "Gate 5"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Sự thay đổi cổng đón khách được thông báo trực tiếp: “your departure has been reassigned from Gate 3 to Gate 8.” Hành khách phải di chuyển sang Cổng 8 hiện tại; Cổng 3 là cổng cũ trước khi điều chỉnh, còn số 12 là số hiệu xe."
         },
         {
           "question": "Why was the gate changed?",
@@ -22406,7 +22406,7 @@
             "To board a larger double-decker"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Nguyên nhân đổi cổng xuất phát nằm ở đầu câu thứ hai: “Due to routine brake servicing on Coach 12.” Xe số 12 đang được bảo dưỡng phanh định kỳ nên đổi sang Cổng 8, không phải do mưa lớn hay ngập cổng."
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý hành khách đang chờ chuyến xe khách liên tỉnh lúc 1 giờ 15 chiều đi Đà Lạt. Do công tác bảo dưỡng phanh định kỳ trên Xe số 12, chuyến khởi hành của quý khách đã được chuyển từ Cổng số 3 sang Cổng số 8. Việc lên xe sẽ bắt đầu sau năm phút nữa. Xin vui lòng chuẩn bị sẵn vé mã QR trên điện thoại di động của quý khách để phục vụ việc quét mã.",
