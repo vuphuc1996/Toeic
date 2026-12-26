@@ -1,0 +1,426 @@
+{
+  "phase": "PHASE_6C_3_4_1A_WAVE_D1A",
+  "title": "Wave D Batch 1: Part 2 English-to-Vietnamese Translation Report",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_CONTENT_REMEDIATION",
+  "executionStatus": "PASS",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch state is claimed.",
+  "preWaveD1ABaselineVerification": {
+    "completeWorkspace": {
+      "fileCount": 384,
+      "totalBytes": 39155256,
+      "singleSpaceSha256": "f2c060fc6198a51aa0e621918dbd7bbc78524eb15199daa9844aa3eea4f865a9",
+      "doubleSpaceSha256": "b941488fecf3ed4024041cd031e1bf8cd6f9b1457d89212a8966d4db3f662a9a",
+      "matchedExpected": true
+    },
+    "note": "Matched reconciled Phase 6C.3.3.1 / 6C.3.4.0 baseline exactly prior to first write."
+  },
+  "scopeAndGovernance": {
+    "targetCount": 20,
+    "targetRange": "lr-part2-31 through lr-part2-50",
+    "onlyFieldChanged": "transcriptTranslation",
+    "lrPart250Decision": "Explicitly included per DEC-03 (retained in missing/HOLD status; title/answerIndex/explanation fixes deferred).",
+    "spoilerFreeVerified": true,
+    "nonTargetPassagesByteIdentical": 317,
+    "nonTargetDigestSha256": "c0cde22decbd8ba0cdc3df465b85498c0d80aee54678c16fe6219ea37789686e"
+  },
+  "editorialStatements": {
+    "targetsRemainMissingHold": true,
+    "passagesApproved": 0,
+    "passagesVerified": 0,
+    "learnerReleaseOccurred": false,
+    "promptNormalizedToQuestion": false,
+    "qIdsBackfilled": 0,
+    "reviewBankMigrationExecuted": false,
+    "waveD1BStarted": false,
+    "waveD2Started": false
+  },
+  "explicitExclusions": {
+    "quarantinedEnglishOnly": [
+      "lr-part2-56"
+    ],
+    "emDashPart2Deferred10": [
+      "part2-monitor-delivery-arrival",
+      "part2-revised-budget-approval",
+      "part2-training-session-reschedule",
+      "part2-customer-survey-sent",
+      "part2-vendor-credit-note",
+      "part2-warehouse-shipment-hold",
+      "part2-purchase-order-return",
+      "part2-orientation-leader",
+      "part2-inventory-report-frequency",
+      "part2-visitor-parking"
+    ],
+    "remaining19ActivePart2EnglishOnly": [
+      "lr-part2-51",
+      "lr-part2-52",
+      "lr-part2-53",
+      "lr-part2-54",
+      "lr-part2-55",
+      "lr-part2-57",
+      "lr-part2-58",
+      "lr-part2-59",
+      "lr-part2-60",
+      "lr-part2-61",
+      "lr-part2-62",
+      "lr-part2-63",
+      "lr-part2-64",
+      "lr-part2-65",
+      "lr-part2-66",
+      "lr-part2-67",
+      "lr-part2-68",
+      "lr-part2-69",
+      "lr-part2-70"
+    ],
+    "p34TranslationBacklogExcluded": "5 P3/P4 placeholders + 18 candidate summaries + 52 HOLD short-ratio translations untouched",
+    "promptNormalizationExcluded": "280 prompt-only questions untouched"
+  },
+  "translatedRecords": [
+    {
+      "id": "lr-part2-31",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "When is the quarterly budget review scheduled?",
+      "beforeTranslation": "When is the quarterly budget review scheduled?",
+      "afterTranslation": "Cuộc họp rà soát ngân sách quý được lên lịch vào khi nào?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-32",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Where should I store the extra printer toner?",
+      "beforeTranslation": "Where should I store the extra printer toner?",
+      "afterTranslation": "Tôi nên cất hộp mực máy in dự phòng ở đâu?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-33",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Who is leading the morning safety briefing?",
+      "beforeTranslation": "Who is leading the morning safety briefing?",
+      "afterTranslation": "Ai sẽ chủ trì buổi phổ biến an toàn buổi sáng?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-34",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Would you like me to print copies of the agenda?",
+      "beforeTranslation": "Would you like me to print copies of the agenda?",
+      "afterTranslation": "Bạn có muốn tôi in các bản sao chương trình cuộc họp không?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-35",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Why was the cargo shipment delayed?",
+      "beforeTranslation": "Why was the cargo shipment delayed?",
+      "afterTranslation": "Tại sao lô hàng vận chuyển bị chậm trễ?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-36",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "How long does the express train take to reach downtown?",
+      "beforeTranslation": "How long does the express train take to reach downtown?",
+      "afterTranslation": "Tàu tốc hành mất bao lâu để đến khu trung tâm?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-37",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Didn't Mr. Kim already sign the lease renewal?",
+      "beforeTranslation": "Didn't Mr. Kim already sign the lease renewal?",
+      "afterTranslation": "Chẳng phải ông Kim đã ký gia hạn hợp đồng thuê rồi sao?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-38",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Should we book the large auditorium or the seminar room?",
+      "beforeTranslation": "Should we book the large auditorium or the seminar room?",
+      "afterTranslation": "Chúng ta nên đặt hội trường lớn hay phòng hội thảo?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-39",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Have the new security badges arrived yet?",
+      "beforeTranslation": "Have the new security badges arrived yet?",
+      "afterTranslation": "Các thẻ an ninh mới đã được chuyển đến chưa?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-40",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Could you check if the projector is working?",
+      "beforeTranslation": "Could you check if the projector is working?",
+      "afterTranslation": "Bạn có thể kiểm tra xem máy chiếu có đang hoạt động không?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-41",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Who is in charge of ordering office supplies?",
+      "beforeTranslation": "Who is in charge of ordering office supplies?",
+      "afterTranslation": "Ai phụ trách việc đặt mua văn phòng phẩm?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-42",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "How much did the new barcode scanners cost?",
+      "beforeTranslation": "How much did the new barcode scanners cost?",
+      "afterTranslation": "Các máy quét mã vạch mới có giá bao nhiêu?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-43",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Which gate does the flight to Tokyo leave from?",
+      "beforeTranslation": "Which gate does the flight to Tokyo leave from?",
+      "afterTranslation": "Chuyến bay đi Tokyo khởi hành từ cổng nào?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-44",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Would you prefer coffee or green tea?",
+      "beforeTranslation": "Would you prefer coffee or green tea?",
+      "afterTranslation": "Bạn thích cà phê hay trà xanh hơn?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-45",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "When will the revised budget be ready?",
+      "beforeTranslation": "When will the revised budget be ready?",
+      "afterTranslation": "Khi nào bản ngân sách sửa đổi sẽ sẵn sàng?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-46",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Why is the north parking lot closed today?",
+      "beforeTranslation": "Why is the north parking lot closed today?",
+      "afterTranslation": "Tại sao bãi đỗ xe phía bắc hôm nay đóng cửa?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-47",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Hasn't the client signed the contract yet?",
+      "beforeTranslation": "Hasn't the client signed the contract yet?",
+      "afterTranslation": "Khách hàng vẫn chưa ký hợp đồng sao?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-48",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Could you send me the link to the shared folder?",
+      "beforeTranslation": "Could you send me the link to the shared folder?",
+      "afterTranslation": "Bạn có thể gửi cho tôi đường liên kết đến thư mục dùng chung được không?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-49",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "How often do we back up the customer database?",
+      "beforeTranslation": "How often do we back up the customer database?",
+      "afterTranslation": "Chúng ta sao lưu cơ sở dữ liệu khách hàng bao lâu một lần?",
+      "spoilerFree": true
+    },
+    {
+      "id": "lr-part2-50",
+      "part": "Part 2",
+      "editorialStatus": "missing",
+      "questionIndex": 0,
+      "questionField": "prompt",
+      "sourceSegmentText": "Where can I validate my parking ticket?",
+      "beforeTranslation": "Where can I validate my parking ticket?",
+      "afterTranslation": "Tôi có thể đóng dấu xác nhận vé đỗ xe của mình ở đâu?",
+      "spoilerFree": true,
+      "dec03RetainedNote": "Explicitly retained and translated under DEC-03 (title/answerIndex/explanation deferred)."
+    }
+  ],
+  "inventory": {
+    "before": {
+      "passages": 337,
+      "questions": 710,
+      "segments": 647,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    },
+    "after": {
+      "passages": 337,
+      "questions": 710,
+      "segments": 647,
+      "approved": 0,
+      "verified": 0,
+      "reserve": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "hasQId": 46,
+      "missingQId": 664
+    }
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "f1050d289618e52b47d7732f0ce883eb93ef20d8",
+    "listeningLibrarySha1After": "87e67dde89a7673a1c6b0eb2bada9bea8029eeb0",
+    "listeningLibrarySha256Before": "4f060ad0713340cfea040191d723271c4e2de81aff67b035366daa1d49cd5aee",
+    "listeningLibrarySha256After": "54819c13dd8173f159b81ea6e516fa9ecd12cd8fc1e0e8762f7dbcbbdef9c0ad",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a",
+      "after": "d0109d11c606ff7995682d3eaeff64d8414f066a5f8986fc612e896a02374f11"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "qaCompanionChange": {
+    "file": "qa/test_phase6c2a_listening_p0.mjs",
+    "line": 146,
+    "before": "2a184e98efa0d6b6672b0ff379ba245476a5f7ecc26f6617e5415220cd4b737a",
+    "after": "d0109d11c606ff7995682d3eaeff64d8414f066a5f8986fc612e896a02374f11",
+    "promptOnlyFixturePreserved": true
+  },
+  "regressionCommands": [
+    {
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=20, nonTargetsVerified=317, protectedVerified=30, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "PHASE_6C_2A_LISTENING_P0_PASS (statusCounts 0/0/91/240/6/0, all 5 checks PASS)"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, quarantinedCount=6, manifestSha1=87e67dde89a7673a1c6b0eb2bada9bea8029eeb0, rbCheckOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, 337/710/647, ttsOk=31/31, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, manifestEntriesOk=88, reviewBankOk=true"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:32, coreJsonChecked:5, warnings:0, errors:0}"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "node --check server.mjs && find assets/js sw.js -name \"*.js\" -print0 | xargs -0 -n1 node --check"
+    }
+  ],
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json",
+      "qa/test_phase6c2a_listening_p0.mjs"
+    ],
+    "added": [
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "docs/reports/PHASE_6C_3_4_1A_WAVE_D1A_REPORT.md",
+      "docs/reports/PHASE_6C_3_4_1A_WAVE_D1A_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "unexpected": [],
+    "unchangedNonAllowlistedFiles": 381
+  },
+  "postWaveD1ABaselineExcludingTwoSelfReports": {
+    "fileCount": 385,
+    "totalBytes": 39186145,
+    "singleSpaceSha256": "ff5154588351f9907e1595a9be0bab40397baf8429f1f0065dda9195431e182b",
+    "doubleSpaceSha256": "9a613397bcece5be9be5d492095e6cb7b213d562676b0b70862116ba29fcb517"
+  },
+  "stopBoundary": "Wave D.1A only. Wave D.1B (19 records) and Wave D.2 (prompt->question) remain NOT_STARTED."
+}
