@@ -1,0 +1,156 @@
+{
+  "phase": "PHASE_6C_3_4_8_WSJ_COMPLETION_RECONCILIATION",
+  "title": "Workstream J Completion Reconciliation — Part 3 & Part 4 Translation Remediation (Batches 1–4)",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_CONTENT_REMEDIATION",
+  "overallStatus": "PASS",
+  "gitRemoteStatus": "LOCAL_GIT_UNAVAILABLE",
+  "governanceDistinctions": {
+    "workstreamJTranslationCompletion": {
+      "status": "COMPLETE_PASS",
+      "description": "All 73 planned active missing Part 3 & Part 4 placeholder/defective translation passages across Batches 1–4 now contain complete, faithful Vietnamese transcriptTranslation values with 0 overlap between batches."
+    },
+    "aiAssistedSemanticQa": {
+      "status": "COMPLETE_PASS",
+      "classification": "AI_ASSISTED_SEMANTIC_QA",
+      "coverage": "73/73 passages verified across D1–D6 (Batch 1 QA'd & remediated in 6C.3.4.6; Batch 2 in 6C.3.4.6; Batch 3 in 6C.3.4.7; Batch 4 in 6C.3.4.8).",
+      "notIndependentReview": true
+    },
+    "productionPairingAndRegression": {
+      "status": "PASS",
+      "pairing": "156/156 segments exact 1:1 pairing via production pairTranscriptTranslations() in assets/js/modules/content.js.",
+      "regressionSuite": "13/13 commands passed (11 QA scripts + npm run lint + npm run build)."
+    },
+    "dec09IndependentSecondPersonReview": {
+      "status": "PENDING",
+      "description": "Required independent second-person editorial review has not yet occurred; zero passages have been upgraded to verified or approved."
+    },
+    "editorialPromotionAndLearnerRelease": {
+      "status": "NOT_AUTHORIZED",
+      "approved": 0,
+      "verified": 0,
+      "eligibleCount": 0,
+      "description": "Runtime learner release remains blocked by design (LISTENING_RELEASE_STATUSES = ['approved', 'verified']; eligibleCount = 0)."
+    }
+  },
+  "workstreamJBatchRollup": {
+    "overlapCheck": {
+      "totalIds": 73,
+      "uniqueIds": 73,
+      "overlapCount": 0
+    },
+    "batches": [
+      {
+        "batch": "Batch 1",
+        "phases": ["PHASE_6C_3_4_4", "PHASE_6C_3_4_6"],
+        "passages": 23,
+        "part3": 13,
+        "part4": 10,
+        "segmentsPaired": 65,
+        "questions": 82,
+        "mockEligibleFalsePreserved": 13,
+        "engChars": 10802,
+        "viChars": 11365,
+        "status": "PASS",
+        "testScript": "qa/test_phase6c3_wsJ_batch1_translation.mjs"
+      },
+      {
+        "batch": "Batch 2",
+        "phases": ["PHASE_6C_3_4_6"],
+        "passages": 17,
+        "part3": 5,
+        "part4": 12,
+        "segmentsPaired": 30,
+        "questions": 51,
+        "mockEligibleFalsePreserved": 0,
+        "engChars": 5414,
+        "viChars": 6525,
+        "status": "PASS",
+        "testScript": "qa/test_phase6c3_wsJ_batch2_translation.mjs"
+      },
+      {
+        "batch": "Batch 3",
+        "phases": ["PHASE_6C_3_4_7"],
+        "passages": 17,
+        "part3": 5,
+        "part4": 12,
+        "segmentsPaired": 31,
+        "questions": 51,
+        "mockEligibleFalsePreserved": 0,
+        "engChars": 5597,
+        "viChars": 7028,
+        "status": "PASS",
+        "testScript": "qa/test_phase6c3_wsJ_batch3_translation.mjs"
+      },
+      {
+        "batch": "Batch 4",
+        "phases": ["PHASE_6C_3_4_8"],
+        "passages": 16,
+        "part3": 5,
+        "part4": 11,
+        "segmentsPaired": 30,
+        "questions": 48,
+        "mockEligibleFalsePreserved": 0,
+        "engChars": 5305,
+        "viChars": 7324,
+        "status": "PASS",
+        "testScript": "qa/test_phase6c3_wsJ_batch4_translation.mjs"
+      }
+    ],
+    "totals": {
+      "passages": 73,
+      "part3": 28,
+      "part4": 45,
+      "segmentsPaired": 156,
+      "questions": 232,
+      "mockEligibleFalsePreserved": 13,
+      "engChars": 27118,
+      "viChars": 32242
+    }
+  },
+  "fullListeningLibraryReconciliation": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "totalSegments": 647,
+    "byPartAndEditorialStatus": {
+      "Part 1": { "missing": 8, "reservePendingIndependentReview": 4, "archivedDuplicate": 0, "total": 12 },
+      "Part 2": { "missing": 105, "reservePendingIndependentReview": 35, "archivedDuplicate": 5, "total": 145 },
+      "Part 3": { "missing": 68, "reservePendingIndependentReview": 28, "archivedDuplicate": 0, "total": 96 },
+      "Part 4": { "missing": 59, "reservePendingIndependentReview": 24, "archivedDuplicate": 1, "total": 84 }
+    },
+    "part3AndPart4Breakdown": {
+      "activeMissingWorkstreamJCompleted": 73,
+      "activeMissingOutsideWorkstreamJAlreadyTranslated": 54,
+      "reservePendingIndependentReviewUntouched": 52,
+      "archivedDuplicateFrozen": 1,
+      "totalPart3AndPart4Passages": 180
+    },
+    "nonListeningReleaseTotals": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0,
+      "eligibleCount": 0
+    },
+    "nonWorkstreamJScopeNote": "Workstream J covers only the 73 targeted active missing Part 3/Part 4 passages. The 52 reserve Part 3/4 passages, 39 reserve Part 1/2 passages, 113 active missing Part 1/2 passages, and 6 archived-duplicate passages remain governed separately."
+  },
+  "finalManifestAndChecksums": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityOk": "88/88",
+    "listeningLibrarySha1": "6dd0412b06fb321cde440a282f808a256c403dbd",
+    "listeningLibrarySha256": "40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "sha256": "522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "stopBoundary": "Workstream J is reconciled as translation-complete across all 73 authorized passages (Batches 1–4). Stopped strictly before Workstream F/G/H, Part 2 cleanup, reserve remediation, editorial promotion, or learner release."
+}

@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '2530825249068d9f9f727217e8fbb55fd294af7a';
-const EXPECTED_MANIFEST_SHA256 = 'cd436fefd74ac722569d65a6464dccdc72d4c6e3a08a7664e2efdc317fb5ad8d';
+const EXPECTED_MANIFEST_SHA1 = '6dd0412b06fb321cde440a282f808a256c403dbd';
+const EXPECTED_MANIFEST_SHA256 = '40546cd34186fb7e5275fa9c72fabdf749450b8fdda80a002b5b8070468063ed';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '901654e654077697c073a4c8a3dd86ed3f42bdf870a72278120938339d08657c';
+const EXPECTED_DATA_AGG_SHA256 = '522b36e021c201bfc108939b402f9bd414e424a8a566e9d796db337b5b7c5e34';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -25,7 +25,7 @@ const WS_J_BATCH1_TARGET_IDS = new Set([
 ]);
 
 const EXPECTED_NON_BATCH1_OR_2_COUNT = 297;
-const EXPECTED_NON_BATCH1_OR_2_DIGEST = 'a5222287d2d59369451bdbbf963d18bacc0985a687df95024a2925ad7df716ec';
+const EXPECTED_NON_BATCH1_OR_2_DIGEST = '56af6307b05eca9df43c1ace7a213b241e4adc3bb35cb9c14959a7400d313688';
 
 const EXPECTED_TARGETS = {
   'mega-part3-04': {
