@@ -41,8 +41,9 @@ const WS_F_SUPP_B1_TARGET_IDS = new Set([
 const WS_F_SUPP_B2_TARGET_IDS = new Set([
   "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
 ]);
-const NON_TARGET_COUNT = 162;
-const EXPECTED_NON_TARGET_DIGEST = "c722efaab2ed14eba42d05406ff52f94d6bb726bed13e45e4182e9a84f1c3cf6";
+const WS_F_SUPP_B4_TARGET_IDS = new Set(["mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","lr-part4-12","lr-part4-13","lr-part4-14","lr-part4-15"]);
+const NON_TARGET_COUNT = 158;
+const EXPECTED_NON_TARGET_DIGEST = "265cefb4dbd6268b843adf61d2d1da9dbd60613429666cfc288ef50542b75cb6";
 
 const EXPECTED_TARGETS = {
   "lr-part2-31": {
@@ -505,7 +506,7 @@ async function main() {
   assert(byId.get('lr-part2-50').transcriptTranslation.includes('đỗ xe'), 'lr-part2-50 (DEC-03) must preserve parking ticket meaning');
 
   // === NON-TARGET DIGITS & EXPLICIT EXCLUSIONS (14, 15, 16) ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D1B_TARGET_IDS.has(p.id) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D1B_TARGET_IDS.has(p.id) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id) && !WS_F_SUPP_B4_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');

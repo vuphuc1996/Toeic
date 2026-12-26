@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = 'ebdb1d326002ddda6f2245aebb4759d2f6d0a360';
-const EXPECTED_MANIFEST_SHA256 = '19d1f6efc26f34a5bdafd061e2902e0bb8311ae26ef40df82c993307aa9b349d';
+const EXPECTED_MANIFEST_SHA1 = 'e3b42f26261adc67a82d1952427cdba712d603f4';
+const EXPECTED_MANIFEST_SHA256 = 'fefd313cfb42a7269518129c59c25f1b5fffae33c364b26ea435562506831c75';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '3600c1c9bd1330e63f7b07b7d95a873afad6cf351e40c8725aa70f7cea202da5';
+const EXPECTED_DATA_AGG_SHA256 = '89f19d8c7acd78e5b75b62a4bf154ece0d72d8326eb37ba37723978bef92c59f';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -49,8 +49,9 @@ const WS_F_SUPP_B2_TARGET_IDS = new Set([
   "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
 ]);
 const WS_F_SUPP_B3_TARGET_IDS = new Set(["lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10"]);
-const EXPECTED_NON_BATCH1_OR_2_COUNT = 198;
-const EXPECTED_NON_BATCH1_OR_2_DIGEST = 'c785af481b6ced216cee338b73fa2dd16e5604f2ee896cac2c3767057a57fde5';
+const WS_F_SUPP_B4_TARGET_IDS = new Set(["mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","lr-part4-12","lr-part4-13","lr-part4-14","lr-part4-15"]);
+const EXPECTED_NON_BATCH1_OR_2_COUNT = 194;
+const EXPECTED_NON_BATCH1_OR_2_DIGEST = 'c1093e523dc1c99b9e58f5d2b00c5fc0434a0da4a2d47e812389e55849263e89';
 
 const EXPECTED_TARGETS = {
   'mega-part3-04': {
@@ -96,7 +97,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-05': {
     idx: 168, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'ea890224de4baaae38cc7d4742b1f5cb1161110792307d901e5a503ef5db0179',
+    restSha256: 'fd8cf111ebd75014b2c746b6cdb7f9bb160c3f9c9a2518b58fdaec203109d1e1',
     ttSha256: 'd0ae77fb04b481760ac9ea63b79efd003e5438df140ca32310b61ce44af449bf',
     mustInclude: ['Westside', '8 giờ sáng', '6 giờ chiều', '9 giờ sáng', '1 giờ chiều', '911'],
     forbidden: ['Westside Health Clinic', 'prescription refills']
@@ -112,7 +113,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-07': {
     idx: 175, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '77a4947fdd49584f922a624fabca82dea3d487b378614f1892ad5ec9c0435e50',
+    restSha256: '32bf320da84dccb771cb4bcd02e53c0a91d9f074067f0eb17cff6a6250b5e01b',
     ttSha256: '8bbb6382656085795d5a1b5d6873d8dd23f95f8863ccf713493e4a11a6eb8800',
     mustInclude: ['5 giờ 15', 'Harbor City', 'Sân ga số 3', 'Sân ga số 6', 'Toa A', 'Toa B', 'phía Bắc'],
     forbidden: ['Track 3', 'Track 6']
@@ -120,7 +121,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-08': {
     idx: 176, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Speaker'],
-    restSha256: 'd7453992c26c770ae8aac63fc97a434b12aa909c4c8a1e3ee3584902d5b5cc44',
+    restSha256: '1aa1b8ae0a802c2e71d72204db6b08c2fa1cb975f6338220a5308ac03f4f3201',
     ttSha256: 'cfd45324c7ec51cf104ee5317418a009ed60ab812ae459404b881f1a5688f1bb',
     mustInclude: ['50 đô la', 'toàn thời gian', 'ngày mùng 5', 'hộp thư đến'],
     forbidden: ['reimburse', 'fitness classes']
@@ -128,7 +129,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-09': {
     idx: 192, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Guide'],
-    restSha256: '628bfb0cf5a13de227e3697e185cdb4d04ea28cf6b744db70aebe5c14b70753f',
+    restSha256: '97999e42e087740c680633dfbb8b2c967b17b4f74ee416064a50b25e51d22b78',
     ttSha256: '373874fe6372b60812b04b89fec6de7789b3e53a0741d5592fa708eeca81fdb6',
     mustInclude: ['Thái Bình Dương', 'không được phép', 'đèn flash', 'Phòng trưng bày số 2', '3 giờ chiều'],
     forbidden: ['Maritime History', 'flash photography']
@@ -136,7 +137,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-10': {
     idx: 193, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Caller'],
-    restSha256: 'f6e7255f40a465fea4433ebe6d39b0c921da40c01a3a93b4a42472b3d43cd867',
+    restSha256: '5503d466d59591f98fa12a0832d233e7417e17517c21b9ff19aa8b99232dcfbf',
     ttSha256: '98f65a262ea3e54f1c26a7e5ede5428aa408974969ac20312d5d05576f8ea9d0',
     mustInclude: ['Sam', 'FreshBite Catering', 'Gomez', 'Summit Corp', '35 phần', '555-0148', '4 giờ chiều'],
     forbidden: ['boxed lunches', 'sparkling iced tea']
@@ -144,7 +145,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-11': {
     idx: 194, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '0de902ceda4a245fd4732e78cbe67c29996a69e30936f4e0ff85edbd879caede',
+    restSha256: '26cd6c4c8974e2f6942e01cd394fd6e955c53bce2748667063fba7db8c4b30b7',
     ttSha256: 'f47e33ff60b475f678e8076f6833375345067860b79fe5a1859c11d82fd1fef9',
     mustInclude: ['WorkSpace Outlet', '30 phần trăm', 'thứ Hai', '300 đô la', 'Route 9', 'workspaceoutlet.com'],
     forbidden: ['Memorial Day', 'standing desks']
@@ -152,7 +153,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-12': {
     idx: 195, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['CEO'],
-    restSha256: 'cbcf185751b32924672d881d72f6330824e72e22b75edae4c614a48d5b15f307',
+    restSha256: 'cc819c5d739482766b47f1821cae2fa0db572b4fcaf609817816d446350316a1',
     ttSha256: 'f42c5057f90fa1ce62e92fff9c1e9e00132946aa8e2a4e494d2ef56d52ee05b1',
     mustInclude: ['18,4 triệu', '14 phần trăm', '90.000', 'thứ Sáu tuần tới'],
     forbidden: ['third-quarter revenue', 'performance bonus']
@@ -160,7 +161,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-13': {
     idx: 196, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '58485d7bcd234d5bfaec0d6e6b087f42f0819b9fb951dad6dfe408d599253108',
+    restSha256: 'e170aa76325bbd8cfd07064b21a6ae813a192ae69810ad5aa49e114cd602144a',
     ttSha256: '660d243cc26bfe6f5f466c50994906a010e2e630e7c2b2bacfa2e7a133fd9a38',
     mustInclude: ['Harbor Ferry', '1 giờ chiều', 'Đảo Xanh', '2 giờ 30 chiều', 'Quầy vé số 2', '9 giờ sáng mai', 'không mất thêm chi phí'],
     forbidden: ['Green Island', 'Ticket Window']
@@ -168,7 +169,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-14': {
     idx: 197, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Speaker'],
-    restSha256: 'b3830aff689764de72bfc268cb8ff38cbea324afea4db18f6172d222f2dba75c',
+    restSha256: 'a9b599f1a7d25d3e85cef4bf42ccbde9f6753d16adb552a4b1e5a16381e4c9b1',
     ttSha256: '0e009ed82e548ee32b72c2fe7e7f94a302fdaf95a7411a0bb8a6c50a5bd2bd23',
     mustInclude: ['BrightStar Logistics', 'Hannah', 'Nhân sự', 'sân trong', 'bảng điểm danh'],
     forbidden: ['Human Resources', 'courtyard']
@@ -176,7 +177,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-15': {
     idx: 198, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Caller'],
-    restSha256: '68ee76758f2dde5ff9c9452c98d636f2d87756048188de1a89f959b3f0f03026',
+    restSha256: '1033201a9603193c07dab48422d728f2c137efaf8723937dc04c189b33079c6f',
     ttSha256: 'b5066d227a5dfe69a8c73b437da9ca48832d4d977b9ddeb202cd15c643681cdd',
     mustInclude: ['Chen', 'Alex', '#4419', 'gigabit', 'chứng chỉ bảo mật mới'],
     forbidden: ['ticket #4419', 'network port']
@@ -373,7 +374,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch1Or2 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id));
+  const nonBatch1Or2 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B4_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1Or2.length, EXPECTED_NON_BATCH1_OR_2_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1Or2.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

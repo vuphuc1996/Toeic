@@ -13357,7 +13357,7 @@
             "C",
             "D"
           ],
-          "explanation": "Chuyến bay đi Vancouver."
+          "explanation": "Câu hỏi hỏi điểm đến của chuyến bay 412. Ngay câu mở đầu, nhân viên thông báo sân bay gọi rõ 'Attention passengers on BlueSky Flight 412 to Vancouver', xác nhận điểm đến trực tiếp là thành phố Vancouver ('Vancouver'). Các thành phố Canada/Mỹ khác như Toronto, Seattle hay Montreal không được nhắc tới trong thông báo."
         },
         {
           "question": "Why is boarding delayed?",
@@ -13374,7 +13374,7 @@
             "C",
             "D"
           ],
-          "explanation": "Do dọn dẹp khoang máy bay ('cabin cleaning delay')."
+          "explanation": "Câu hỏi tìm nguyên nhân khiến giờ lên máy bay bị lùi lại. Thông báo nêu rõ 'Due to a brief cabin cleaning delay, boarding will begin 15 minutes later than scheduled, at 3:45 P.M.' — lý do trực tiếp là công tác vệ sinh khoang máy bay bị chậm nhẹ ('Cabin cleaning'). Thời tiết xấu, đổi phi hành đoàn hay chất hành lý không được đề cập."
         },
         {
           "question": "Who will board first?",
@@ -13391,7 +13391,7 @@
             "C",
             "D"
           ],
-          "explanation": "Hành khách hạng thương gia và gia đình có trẻ nhỏ lên trước."
+          "explanation": "Câu hỏi hỏi nhóm hành khách nào sẽ lên máy bay trước tiên. Người thông báo công bố thứ tự ưu tiên rõ ràng: 'We will board business-class passengers and families with young children first, followed by Groups A through D.' Như vậy, hành khách hạng thương gia và gia đình có trẻ nhỏ lên trước ('Business-class passengers and families with young children'), còn Nhóm A đến D phải chờ sau đó và khách chờ chỗ (standby) không được nhắc tới."
         }
       ],
       "transcriptTranslation": "Xin thông báo hành khách chuyến bay BlueSky 412 đi Vancouver. Do chậm trễ nhẹ khi vệ sinh khoang máy bay, việc lên máy bay sẽ bắt đầu muộn 15 phút so với lịch, lúc 3:45 chiều. Chúng tôi sẽ mời hành khách hạng thương gia và gia đình có trẻ nhỏ lên trước, sau đó đến Nhóm A đến D. Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay tại Cổng 9.",
@@ -13441,7 +13441,7 @@
             "C",
             "D"
           ],
-          "explanation": "Siêu thị đóng cửa lúc 9:00 P.M."
+          "explanation": "Câu hỏi hỏi giờ đóng cửa của Central Market. Thông báo mở đầu nêu rõ 'Central Market will be closing in 15 minutes at 9:00 P.M.', khẳng định giờ đóng cửa chính thức là 9:00 tối ('At 9:00 P.M.'). Mốc 8:45 P.M. chỉ là thời điểm hiện tại suy ra từ 'closing in 15 minutes', không phải giờ đóng cửa."
         },
         {
           "question": "Which items are discounted by 30 percent?",
@@ -13458,7 +13458,7 @@
             "C",
             "D"
           ],
-          "explanation": "Các món bánh nướng (bakery items) giảm giá 30%."
+          "explanation": "Câu hỏi hỏi mặt hàng nào đang được giảm giá 30%. Thông báo nhắc khách hàng: 'all bakery items are 30 percent off during our final hour', cho thấy toàn bộ sản phẩm bánh nướng/bánh mì được giảm 30% trong giờ cuối ('Bakery items'). Các nhóm sữa, rau củ tươi hay đồ uống không được đề cập."
         },
         {
           "question": "When will the store reopen tomorrow?",
@@ -13475,7 +13475,7 @@
             "C",
             "D"
           ],
-          "explanation": "Mở cửa lại vào 7 giờ sáng mai."
+          "explanation": "Câu hỏi hỏi thời điểm siêu thị mở cửa trở lại vào ngày mai. Ở câu kết, người thông báo nói 'we look forward to seeing you tomorrow at 7:00 A.M.', ngụ ý trực tiếp rằng siêu thị sẽ đón khách lại lúc 7:00 sáng mai ('At 7:00 A.M.'). Các mốc 6:00, 8:00 hay 9:00 sáng đều không đúng với thông báo."
         }
       ],
       "transcriptTranslation": "Chào buổi tối quý khách. Central Market sẽ đóng cửa sau 15 phút nữa lúc 9 giờ tối. Vui lòng mang sản phẩm ra quầy thanh toán phía trước. Xin nhắc thêm, mọi sản phẩm bánh mì đều giảm 30% trong giờ cuối cùng. Cảm ơn quý khách và hẹn gặp lại vào 7 giờ sáng mai.",
@@ -13525,7 +13525,7 @@
             "C",
             "D"
           ],
-          "explanation": "Nhắc lịch hẹn cạo vôi răng ngày mai."
+          "explanation": "Câu hỏi hỏi mục đích cuộc gọi của Maya từ Nha khoa BrightSmile. Cô ấy nói rõ 'This is a reminder about your teeth cleaning appointment tomorrow, Wednesday, at 11:30 A.M.' — mục đích là nhắc lịch hẹn vệ sinh răng miệng cho bệnh nhân ('To remind a patient of an appointment'). Cô ấy không gọi để hủy lịch, xác nhận thanh toán hay chào khuyến mãi mới."
         },
         {
           "question": "Why should Mr. Nguyen arrive 10 minutes early?",
@@ -13542,7 +13542,7 @@
             "C",
             "D"
           ],
-          "explanation": "Đến sớm 10 phút để cập nhật mẫu bảo hiểm."
+          "explanation": "Câu hỏi hỏi lý do anh Nguyễn được yêu cầu đến sớm 10 phút. Maya dặn trực tiếp 'Please arrive 10 minutes early to update your insurance form', nghĩa là cần thời gian trước giờ hẹn để cập nhật phiếu thông tin bảo hiểm ('To update his insurance form'). Việc chụp X-quang, đặt cọc hay gặp bác sĩ mới không được nhắc tới."
         },
         {
           "question": "What should he do if he needs to reschedule?",
@@ -13559,7 +13559,7 @@
             "C",
             "D"
           ],
-          "explanation": "Gọi lại trước 5 giờ chiều nay nếu cần đổi lịch."
+          "explanation": "Câu hỏi hỏi anh ấy phải làm gì nếu muốn đổi lịch hẹn. Cuối lời nhắn thoại nêu rõ điều kiện: 'If you need to reschedule, call us at 555-0194 before 5:00 P.M. today.' Vì vậy, hành động cần làm là gọi điện trước 5:00 chiều hôm nay ('Call before 5:00 P.M. today'). Gửi email, truy cập trang web hay ghé vào thứ Sáu đều không đúng với hướng dẫn."
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Maya từ Nha khoa BrightSmile gọi cho anh Nguyễn. Đây là lời nhắc về lịch hẹn làm sạch răng ngày mai, thứ Tư, lúc 11:30 sáng. Vui lòng đến sớm 10 phút để cập nhật phiếu bảo hiểm. Nếu cần đổi lịch, hãy gọi 555-0194 trước 5 giờ chiều nay.",
@@ -13609,7 +13609,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tại nhà máy lắp ráp Precision Robotics."
+          "explanation": "Câu hỏi hỏi bài phát biểu diễn ra ở đâu. Hướng dẫn viên chào mừng ngay câu đầu: 'Welcome everyone to our Precision Robotics assembly plant.' Điều này xác định địa điểm là nhà máy lắp ráp ('At an assembly plant'), không phải hội chợ robot, phòng thí nghiệm trường đại học hay phòng khiêu vũ khách sạn."
         },
         {
           "question": "What is prohibited inside the testing lab?",
@@ -13626,7 +13626,7 @@
             "C",
             "D"
           ],
-          "explanation": "Không được phép chụp ảnh vì lý do bảo mật."
+          "explanation": "Câu hỏi hỏi hành vi nào bị cấm trong phòng thử nghiệm. Người dẫn đoàn nêu rõ quy định bảo mật: 'For security reasons, photography is not permitted inside the testing lab.' Cụm 'photography is not permitted' tương đương với việc chụp ảnh bị cấm ('Taking photographs'). Ngược lại, đeo tai nghe lại là yêu cầu an toàn bắt buộc trước khi vào khu sản xuất."
         },
         {
           "question": "What will happen after the 45-minute tour?",
@@ -13643,7 +13643,7 @@
             "C",
             "D"
           ],
-          "explanation": "Sau tour sẽ có buổi hỏi đáp (Q&A) với kỹ sư trưởng."
+          "explanation": "Câu hỏi hỏi hoạt động tiếp theo ngay sau chuyến tham quan kéo dài 45 phút. Thông tin trình tự được nêu rõ: 'Our tour will take about 45 minutes, followed by a Q&A session with our lead engineer in the cafeteria.' Vậy sau tour sẽ là buổi hỏi đáp với kỹ sư trưởng tại căng tin ('A Q&A session with the lead engineer'), chứ không phải tiệc buffet trưa hay chương trình giảm giá."
         }
       ],
       "transcriptTranslation": "Chào mừng mọi người đến với nhà máy lắp ráp Precision Robotics. Trước khi vào khu sản xuất, vui lòng đeo kính bảo hộ và tai nghe có trong túi chào mừng. Vì lý do bảo mật, không được phép chụp ảnh trong phòng thử nghiệm. Chuyến tham quan kéo dài khoảng 45 phút, tiếp theo là buổi hỏi đáp với kỹ sư trưởng tại căng tin.",
@@ -14213,7 +14213,7 @@
             "C",
             "D"
           ],
-          "explanation": "Thứ Bảy mở cửa từ 9:00 sáng đến 1:00 chiều."
+          "explanation": "Câu hỏi hỏi giờ mở cửa vào thứ Bảy của Phòng khám Westside. Lời nhắn ghi âm phân tách rõ hai khung giờ: 'Monday through Friday, 8:00 A.M. to 6:00 P.M., and Saturdays from 9:00 A.M. to 1:00 P.M.' Do đó, giờ thứ Bảy là 9:00 sáng đến 1:00 chiều ('9:00 A.M. to 1:00 P.M.'). Cần tránh nhầm với khung 8:00 A.M. to 6:00 P.M. vì đó là lịch làm việc từ thứ Hai đến thứ Sáu."
         },
         {
           "question": "Which number should callers press for prescription refills?",
@@ -14230,7 +14230,7 @@
             "C",
             "D"
           ],
-          "explanation": "Nhấn phím 2 để cấp lại đơn thuốc."
+          "explanation": "Câu hỏi hỏi phím bấm dành cho yêu cầu cấp lại đơn thuốc. Hệ thống tổng đài hướng dẫn 'To schedule or cancel an appointment, press 1. For prescription refills, press 2.' Như vậy, người gọi phải nhấn phím 2 ('2'). Phím 1 dùng cho đặt hoặc hủy lịch hẹn, còn 911 chỉ dành cho trường hợp cấp cứu y tế."
         },
         {
           "question": "What should callers with an emergency do?",
@@ -14247,7 +14247,7 @@
             "C",
             "D"
           ],
-          "explanation": "Cúp máy và gọi 911."
+          "explanation": "Câu hỏi hỏi người gặp trường hợp cấp cứu y tế nên làm gì. Câu cuối lời nhắn đưa ra chỉ dẫn trực tiếp: 'If this is a medical emergency, please hang up and dial 911.' Do đó hành động đúng là gác máy và gọi 911 ('Hang up and dial 911'), không phải nhấn phím 1, chờ máy hay để lại tin nhắn thoại."
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi đến Phòng khám Sức khỏe Westside. Giờ làm việc thông thường của chúng tôi là từ thứ Hai đến thứ Sáu, từ 8 giờ sáng đến 6 giờ chiều, và thứ Bảy từ 9 giờ sáng đến 1 giờ chiều. Để đặt lịch hoặc hủy lịch hẹn, vui lòng nhấn phím 1. Để cấp lại đơn thuốc, vui lòng nhấn phím 2. Nếu đây là trường hợp cấp cứu y tế, xin vui lòng gác máy và gọi số 911.",
@@ -14699,7 +14699,7 @@
             "C",
             "D"
           ],
-          "explanation": "Do bảo trì đường ray ('track maintenance')."
+          "explanation": "Câu hỏi tìm nguyên nhân chuyến tàu tốc hành 5:15 bị đổi sân ga. Thông báo giải thích trực tiếp 'The 5:15 P.M. express train to Harbor City has been moved from Platform 3 to Platform 6 due to track maintenance.' Lý do là công tác bảo trì đường ray ('Track maintenance'), không phải thời tiết xấu, tàu hỏng hay quá đông khách."
         },
         {
           "question": "Which platform will the 5:15 train depart from?",
@@ -14716,7 +14716,7 @@
             "C",
             "D"
           ],
-          "explanation": "Chuyển sang Sân ga số 6."
+          "explanation": "Câu hỏi hỏi sân ga mới mà chuyến tàu 5:15 sẽ khởi hành. Thông báo nhấn mạnh hai lần việc chuyển đổi: 'moved from Platform 3 to Platform 6' và 'now departs from Platform 6.' Vì thế sân ga đúng là Sân ga số 6 ('Platform 6'). Cần tránh nhầm với Sân ga số 3 ('Platform 3'), vì đó là sân ga cũ trước khi thay đổi."
         },
         {
           "question": "Where should passengers in Cars A and B board?",
@@ -14733,7 +14733,7 @@
             "C",
             "D"
           ],
-          "explanation": "Lên tàu gần thang cuốn phía bắc."
+          "explanation": "Câu hỏi hỏi vị trí lên tàu dành cho hành khách có vé đặt chỗ ở Toa A và Toa B. Người thông báo hướng dẫn cụ thể: 'Passengers holding reserved seats in Cars A and B should board near the north escalator.' Do đó, đáp án đúng là khu vực gần thang cuốn phía Bắc ('Near the north escalator'), không phải thang máy phía Nam hay phòng vé."
         }
       ],
       "transcriptTranslation": "Xin lưu ý hành khách đi tàu hằng ngày. Chuyến tàu tốc hành lúc 5 giờ 15 chiều đi Harbor City đã được chuyển từ Sân ga số 3 sang Sân ga số 6 do bảo trì đường ray. Hành khách có vé đặt chỗ trước tại Toa A và Toa B vui lòng lên tàu ở khu vực gần thang cuốn phía Bắc. Xin nhắc lại, chuyến tàu tốc hành 5 giờ 15 đi Harbor City hiện khởi hành từ Sân ga số 6.",
@@ -14779,7 +14779,7 @@
             "C",
             "D"
           ],
-          "explanation": "Hoàn trả tối đa $50/tháng cho phí tập gym/thể dục."
+          "explanation": "Câu hỏi hỏi phúc lợi mới nào được bộ phận Nhân sự công bố. Người nói cho biết 'the company will reimburse up to $50 per month toward gym memberships or fitness classes', tức là hoàn trả tối đa 50 đô la mỗi tháng cho thẻ tập gym hoặc lớp thể dục ('A $50 monthly fitness reimbursement'). Các phúc lợi như bữa trưa miễn phí, ngày nghỉ thêm hay thẻ giao thông không được đề cập."
         },
         {
           "question": "Who is eligible for this benefit?",
@@ -14796,7 +14796,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tất cả nhân viên toàn thời gian."
+          "explanation": "Câu hỏi hỏi nhóm đối tượng đủ điều kiện hưởng phúc lợi. Cuối câu về chính sách nêu rõ phạm vi áp dụng: 'for all full-time employees.' Vì vậy, toàn bộ nhân viên toàn thời gian đều được hưởng ('Full-time employees'), không phải chỉ quản lý, thực tập sinh bán thời gian hay riêng nhân viên kinh doanh."
         },
         {
           "question": "When must receipts be uploaded?",
@@ -14813,7 +14813,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tải hóa đơn lên cổng HR trước ngày mùng 5 tháng sau."
+          "explanation": "Câu hỏi hỏi hạn chót phải nộp hóa đơn hằng tháng. Hướng dẫn nêu cụ thể: 'Just upload your monthly receipt to the HR portal by the fifth of the following month.' Cụm 'by the fifth of the following month' đồng nghĩa với trước ngày mùng 5 tháng kế tiếp ('By the 5th of the next month'), không phải hằng thứ Sáu, trước ngày mùng 1 hay cuối năm."
         }
       ],
       "transcriptTranslation": "Trước khi kết thúc cuộc họp nhân viên hôm nay, tôi có một tin vui từ bộ phận Nhân sự. Bắt đầu từ tháng tới, công ty sẽ hoàn trả tối đa 50 đô la mỗi tháng cho chi phí thẻ phòng tập gym hoặc các lớp rèn luyện thể chất dành cho toàn bộ nhân viên toàn thời gian. Quý vị chỉ cần tải hóa đơn hằng tháng lên cổng thông tin Nhân sự trước ngày mùng 5 của tháng tiếp theo. Thông tin chi tiết đã có trong hộp thư đến của quý vị.",
@@ -15777,7 +15777,7 @@
             "C",
             "D"
           ],
-          "explanation": "Triển lãm về tàu thương mại Thái Bình Dương."
+          "explanation": "Câu hỏi hỏi chủ đề của triển lãm đặc biệt tại bảo tàng. Người hướng dẫn giới thiệu ngay câu đầu: 'Welcome to the Maritime History Museum's special exhibition on Pacific trade ships.' Như vậy, triển lãm tập trung vào tàu thương mại Thái Bình Dương ('Pacific trade ships'), không phải tàu ngầm hiện đại, động vật ven biển hay các cây cầu thế giới."
         },
         {
           "question": "Why is flash photography banned in Gallery 2?",
@@ -15794,7 +15794,7 @@
             "C",
             "D"
           ],
-          "explanation": "Để bảo vệ các bản đồ cổ."
+          "explanation": "Câu hỏi hỏi lý do cấm chụp ảnh có đèn flash tại Phòng trưng bày số 2. Thông báo nêu rõ mục đích bảo quản hiện vật: 'flash photography is not permitted in Gallery 2 to protect the antique maps.' Vì thế lý do chính là để bảo vệ những tấm bản đồ cổ ('To protect antique maps'), không phải tránh làm phiền khách hay tránh lóa màn hình."
         },
         {
           "question": "What happens at 3:00 P.M.?",
@@ -15811,7 +15811,7 @@
             "C",
             "D"
           ],
-          "explanation": "Chiếu phim tài liệu ngắn ở rạp tầng dưới."
+          "explanation": "Câu hỏi hỏi sự kiện nào diễn ra vào lúc 3:00 chiều. Câu cuối bài thuyết minh thông báo lịch chiếu: 'At 3:00 P.M., a short documentary film will screen in the downstairs theater.' Do đó, lúc 3:00 chiều sẽ có buổi chiếu phim tài liệu ngắn ('A documentary film screens'), không phải giờ đóng cửa bảo tàng, bắt đầu tour dẫn đoàn hay giảm giá sách."
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách đến với triển lãm đặc biệt về tàu thương mại Thái Bình Dương của Bảo tàng Lịch sử Hàng hải. Thiết bị thuyết minh tự động của quý khách sẽ được kích hoạt ngay khi quý khách bước vào mỗi phòng trưng bày. Xin lưu ý rằng không được phép chụp ảnh có đèn flash tại Phòng trưng bày số 2 nhằm bảo vệ các tấm bản đồ cổ. Vào lúc 3 giờ chiều, một bộ phim tài liệu ngắn sẽ được chiếu tại rạp chiếu phim ở tầng dưới.",
@@ -15857,7 +15857,7 @@
             "C",
             "D"
           ],
-          "explanation": "35 phần ăn trưa đóng hộp."
+          "explanation": "Câu hỏi hỏi số lượng suất cơm trưa đóng hộp đã được đặt. Trong lời nhắn thoại, Sam xác nhận 'We're preparing your 35 boxed lunches for tomorrow's noon meeting', khớp trực tiếp với con số 35 ('35'). Các số lượng 25, 30 hay 40 không xuất hiện trong lời nhắn."
         },
         {
           "question": "Why is Sam calling?",
@@ -15874,7 +15874,7 @@
             "C",
             "D"
           ],
-          "explanation": "Đơn đặt hàng chưa ghi rõ lựa chọn đồ uống."
+          "explanation": "Câu hỏi tìm lý do Sam gọi cho bà Gomez. Anh ấy nói rõ thiếu sót trên đơn hàng: 'I noticed your order form didn't specify a beverage choice—would you like bottled water or sparkling iced tea?' Nghĩa là anh ấy gọi để hỏi lựa chọn đồ uống còn thiếu ('To ask about a missing beverage choice'), không phải xác nhận địa chỉ, đòi trả trước hay đổi giờ họp."
         },
         {
           "question": "When should Ms. Gomez call back?",
@@ -15891,7 +15891,7 @@
             "C",
             "D"
           ],
-          "explanation": "Gọi lại trước 4 giờ chiều nay."
+          "explanation": "Câu hỏi hỏi thời hạn bà Gomez cần gọi lại cho Sam. Anh ấy đề nghị cụ thể: 'Please call me back at 555-0148 before 4:00 P.M. today so we can pack them tonight.' Vì vậy hạn chót là trước 4:00 chiều hôm nay ('Before 4:00 P.M. today'). Cần tránh nhầm với 'At noon tomorrow' vì đó là thời điểm diễn ra cuộc họp trưa ngày mai chứ không phải hạn gọi lại."
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Sam từ FreshBite Catering gọi cho bà Gomez tại Summit Corp. Chúng tôi đang chuẩn bị 35 phần cơm trưa đóng hộp của bà cho cuộc họp buổi trưa ngày mai. Tôi nhận thấy phiếu đặt hàng của bà chưa ghi rõ lựa chọn đồ uống — bà muốn chọn nước suối đóng chai hay trà đá có ga? Vui lòng gọi lại cho tôi theo số 555-0148 trước 4 giờ chiều hôm nay để chúng tôi có thể đóng gói vào tối nay.",
@@ -15937,7 +15937,7 @@
             "C",
             "D"
           ],
-          "explanation": "Giảm 30% cho ghế công thái học và bàn đứng."
+          "explanation": "Câu hỏi hỏi mức giảm giá trong chương trình xả kho Ngày Tưởng niệm. Quảng cáo radio công bố rõ 'All ergonomic mesh chairs and adjustable standing desks are 30 percent off through Monday.' Mức ưu đãi là 30 phần trăm ('30 percent'), không phải 15%, 20% hay 50%."
         },
         {
           "question": "How can customers qualify for free next-day delivery?",
@@ -15954,7 +15954,7 @@
             "C",
             "D"
           ],
-          "explanation": "Đơn hàng nội vùng trên $300."
+          "explanation": "Câu hỏi hỏi điều kiện để khách hàng được giao hàng miễn phí vào ngày hôm sau. Quảng cáo nêu điều kiện về giá trị đơn hàng: 'local customers enjoy free next-day delivery on orders over $300.' Như vậy, khách cần mua sắm trên 300 đô la ('Spend over $300'), không có điều kiện bắt buộc mua hai chiếc bàn, tự đến lấy hay đăng ký bản tin."
         },
         {
           "question": "Where is the showroom located?",
@@ -15971,7 +15971,7 @@
             "C",
             "D"
           ],
-          "explanation": "Trên đường Route 9."
+          "explanation": "Câu hỏi hỏi địa điểm của phòng trưng bày WorkSpace Outlet. Cuối đoạn quảng cáo chỉ rõ: 'Visit our showroom on Route 9 or shop online at workspaceoutlet.com.' Do đó showroom nằm trên đường Route 9 ('On Route 9'), không phải phố Main ở trung tâm, gần sân bay hay Oak Plaza."
         }
       ],
       "transcriptTranslation": "Quý khách đang nâng cấp góc làm việc tại nhà? Hãy ghé WorkSpace Outlet vào cuối tuần này nhân dịp chương trình Xả kho Ngày Tưởng niệm của chúng tôi! Tất cả ghế lưới công thái học và bàn đứng điều chỉnh độ cao được giảm giá 30 phần trăm đến hết thứ Hai. Ngoài ra, khách hàng địa phương còn được giao hàng miễn phí vào ngày hôm sau đối với các đơn hàng trên 300 đô la. Hãy ghé thăm phòng trưng bày của chúng tôi trên Route 9 hoặc mua sắm trực tuyến tại workspaceoutlet.com.",
@@ -16017,7 +16017,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tăng 14% so với năm ngoái."
+          "explanation": "Câu hỏi hỏi mức tăng trưởng doanh thu quý ba so với năm ngoái. Giám đốc điều hành công bố 'our third-quarter revenue reached $18.4 million, a 14 percent jump over last year.' Như vậy, tỷ lệ tăng trưởng là 14% ('14 percent'). Cần đặc biệt tránh nhầm với con số '18.4 percent' vì 18.4 là doanh thu theo triệu đô la ($18.4 million), không phải phần trăm tăng trưởng."
         },
         {
           "question": "What drove most of the growth?",
@@ -16034,7 +16034,7 @@
             "C",
             "D"
           ],
-          "explanation": "Nhờ dịch vụ đăng ký di động mới (90,000 người dùng)."
+          "explanation": "Câu hỏi hỏi yếu tố chính thúc đẩy sự tăng trưởng doanh thu. Người phát biểu khẳng định rõ 'Much of this growth came from our new mobile subscription service, which now has 90,000 active users.' Vì thế động lực chính là dịch vụ thuê bao di động mới ('The new mobile subscription service'), chứ không phải mở thêm cửa hàng, giảm phí vận chuyển hay tăng giá bán."
         },
         {
           "question": "What will full-time employees receive next Friday?",
@@ -16051,7 +16051,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tiền thưởng hiệu suất vào kỳ lương thứ Sáu tới."
+          "explanation": "Câu hỏi hỏi nhân viên toàn thời gian sẽ nhận được gì vào thứ Sáu tuần tới. CEO cam kết 'every full-time employee will receive a performance bonus on next Friday's paycheck.' Tức là họ sẽ nhận tiền thưởng hiệu suất ('A performance bonus') trong kỳ lương sắp tới, không phải cổ phiếu thưởng thêm, hai ngày nghỉ hay laptop mới."
         }
       ],
       "transcriptTranslation": "Chào buổi chiều cả đội ngũ. Tôi rất vui được chia sẻ rằng doanh thu quý ba của chúng ta đã đạt 18,4 triệu đô la, tăng vọt 14 phần trăm so với năm ngoái. Phần lớn sự tăng trưởng này đến từ dịch vụ thuê bao di động mới của chúng ta, hiện đang có 90.000 người dùng đang hoạt động. Nhờ vào sự nỗ lực làm việc của mọi người, mỗi nhân viên toàn thời gian sẽ nhận được một khoản tiền thưởng hiệu suất trong kỳ lương vào thứ Sáu tuần tới.",
@@ -16097,7 +16097,7 @@
             "C",
             "D"
           ],
-          "explanation": "Do gió biển mạnh ('strong coastal winds')."
+          "explanation": "Câu hỏi tìm nguyên nhân chuyến phà lúc 1:00 chiều đi Đảo Xanh bị hoãn. Thông báo nêu rõ yếu tố thời tiết: 'Due to strong coastal winds, the 1:00 P.M. crossing to Green Island has been postponed until 2:30 P.M.' Nguyên nhân là gió biển mạnh ('Strong coastal winds'), không phải sửa động cơ, sương mù dày hay thủy triều thấp."
         },
         {
           "question": "When is the ferry now scheduled to depart?",
@@ -16114,7 +16114,7 @@
             "C",
             "D"
           ],
-          "explanation": "Hoãn tới 2:30 chiều."
+          "explanation": "Câu hỏi hỏi giờ khởi hành mới dự kiến của chuyến phà. Thông báo nêu trực tiếp mốc giờ bị dời tới: 'has been postponed until 2:30 P.M.' Do đó lịch khởi hành mới là 2:30 chiều ('2:30 P.M.'). Cần tránh nhầm với các mốc 1:30 hay 2:00 chiều, cũng không nhầm với 9:00 sáng mai (chuyến thay thế khác nếu khách không muốn đợi)."
         },
         {
           "question": "Where can passengers get a full refund?",
@@ -16131,7 +16131,7 @@
             "C",
             "D"
           ],
-          "explanation": "Tại Quầy vé số 2."
+          "explanation": "Câu hỏi hỏi địa điểm hành khách có thể nhận hoàn tiền toàn bộ. Người thông báo hướng dẫn: 'may exchange their tickets for a full refund at Ticket Window 2.' Vì thế nơi hoàn tiền là Quầy vé số 2 ('At Ticket Window 2'), không phải chỉ trực tuyến, ngay tại cổng lên phà hay trên phà."
         }
       ],
       "transcriptTranslation": "Xin lưu ý hành khách của Harbor Ferry. Do gió biển mạnh, chuyến phà lúc 1 giờ chiều đi Đảo Xanh đã bị hoãn đến 2 giờ 30 chiều. Hành khách không muốn chờ đợi có thể đổi vé để được hoàn tiền toàn bộ tại Quầy vé số 2, hoặc chuyển sang chuyến khởi hành lúc 9 giờ sáng mai mà không mất thêm chi phí.",
@@ -16177,7 +16177,7 @@
             "C",
             "D"
           ],
-          "explanation": "Hannah làm ở phòng Nhân sự (HR)."
+          "explanation": "Câu hỏi hỏi Hannah làm việc ở phòng ban nào. Khi tự giới thiệu, cô ấy nói rõ 'I'm Hannah from Human Resources.' Điều này xác nhận bộ phận của cô là Nhân sự ('Human Resources'), không phải Vận hành, Tài chính hay Hỗ trợ IT."
         },
         {
           "question": "Where will lunch be served?",
@@ -16194,7 +16194,7 @@
             "C",
             "D"
           ],
-          "explanation": "Ăn trưa tại sân trong ('in the courtyard')."
+          "explanation": "Câu hỏi hỏi bữa trưa buổi định hướng sẽ được phục vụ ở đâu. Lịch trình trưa được nêu cụ thể: 'At noon, we'll break for a catered lunch in the courtyard.' Vì thế bữa trưa diễn ra tại sân trong ('In the courtyard'), không phải căng tin, Phòng 102 hay quán cà phê gần đó."
         },
         {
           "question": "What should attendees do before starting?",
@@ -16211,7 +16211,7 @@
             "C",
             "D"
           ],
-          "explanation": "Ký tên vào danh sách điểm danh ở bàn đầu."
+          "explanation": "Câu hỏi hỏi người tham dự phải làm gì trước khi buổi định hướng bắt đầu. Hannah dặn rõ: 'Please make sure you sign the attendance sheet at the front table before we start.' Hành động bắt buộc là ký vào bảng điểm danh ở bàn phía trước ('Sign the attendance sheet'), không phải bật laptop, nhận đồng phục hay kiểm tra thẻ nhân viên."
         }
       ],
       "transcriptTranslation": "Chào mừng đến với BrightStar Logistics! Tôi là Hannah từ bộ phận Nhân sự. Sáng nay chúng ta sẽ tìm hiểu các quy định an toàn, thiết lập bảng lương và các quyền lợi bảo hiểm sức khỏe của các bạn. Vào buổi trưa, chúng ta sẽ nghỉ giải lao để dùng bữa trưa đặt tiệc tại sân trong. Vui lòng đảm bảo các bạn ký vào bảng điểm danh tại bàn phía trước trước khi chúng ta bắt đầu.",
@@ -16257,7 +16257,7 @@
             "C",
             "D"
           ],
-          "explanation": "Thay cổng mạng bị lỗi tại bàn làm việc."
+          "explanation": "Câu hỏi hỏi bộ phận Hỗ trợ IT đã sửa thiết bị gì cho anh Chen. Trong lời nhắn về phiếu yêu cầu #4419, Alex báo rõ 'We replaced the faulty network port at your desk this morning', nên hạng mục được sửa là cổng mạng bị lỗi ('A faulty network port'), không phải màn hình hỏng, máy in kẹt giấy hay hết pin."
         },
         {
           "question": "When was the repair completed?",
@@ -16274,7 +16274,7 @@
             "C",
             "D"
           ],
-          "explanation": "Hoàn thành sáng nay ('this morning')."
+          "explanation": "Câu hỏi hỏi việc sửa chữa được hoàn thành khi nào. Câu báo cáo nêu mốc thời gian trực tiếp: 'We replaced the faulty network port at your desk this morning', khớp chính xác với sáng nay ('This morning'). Các mốc hôm qua, buổi trưa hay thứ Sáu tuần trước đều sai."
         },
         {
           "question": "What should Mr. Chen do when he returns?",
@@ -16291,7 +16291,7 @@
             "C",
             "D"
           ],
-          "explanation": "Khởi động lại máy tính một lần."
+          "explanation": "Câu hỏi hỏi anh Chen nên làm gì khi quay lại bàn làm việc. Alex hướng dẫn bước cuối cùng: 'Please restart your PC once when you return so the new security certificate takes effect.' Vì vậy, anh ấy cần khởi động lại máy tính để bàn ('Restart his PC'), không phải gọi lại cho Alex, đổi mật khẩu hay chuyển bàn."
         }
       ],
       "transcriptTranslation": "Xin chào anh Chen, tôi là Alex từ bộ phận Hỗ trợ IT gọi về phiếu yêu cầu số #4419. Sáng nay chúng tôi đã thay thế cổng mạng bị lỗi tại bàn làm việc của anh, và máy tính để bàn của anh hiện đang kết nối ở tốc độ gigabit tối đa. Vui lòng khởi động lại máy tính của anh một lần khi anh quay lại để chứng chỉ bảo mật mới có hiệu lực.",

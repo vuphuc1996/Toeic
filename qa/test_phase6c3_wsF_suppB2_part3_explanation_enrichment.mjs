@@ -26,12 +26,12 @@ function dirTreeDouble(dir) {
 }
 
 const EXPECTED_MANIFEST_VERSION = '2.96.6';
-const EXPECTED_MANIFEST_SHA1 = 'ebdb1d326002ddda6f2245aebb4759d2f6d0a360';
-const EXPECTED_MANIFEST_SHA256 = '19d1f6efc26f34a5bdafd061e2902e0bb8311ae26ef40df82c993307aa9b349d';
-const EXPECTED_DATA_AGG_SHA256 = '3600c1c9bd1330e63f7b07b7d95a873afad6cf351e40c8725aa70f7cea202da5';
+const EXPECTED_MANIFEST_SHA1 = 'e3b42f26261adc67a82d1952427cdba712d603f4';
+const EXPECTED_MANIFEST_SHA256 = 'fefd313cfb42a7269518129c59c25f1b5fffae33c364b26ea435562506831c75';
+const EXPECTED_DATA_AGG_SHA256 = '89f19d8c7acd78e5b75b62a4bf154ece0d72d8326eb37ba37723978bef92c59f';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_NON_TARGET_COUNT = 314;
-const EXPECTED_NON_TARGET_DIGEST = 'dab8b2747ad7720339320ebec664a0dab8b1577832dbb2e04658a61d01930874';
+const EXPECTED_NON_TARGET_COUNT = 300;
+const EXPECTED_NON_TARGET_DIGEST = '3f2f04e66dd1de78a2c0701a91610536572bc0bafb599e4eaa6f29bbf41d3d9d';
 
 const EXPECTED_LR_PART2_18_SHA256 = '757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed';
 const EXPECTED_LR_PART2_56_SHA256 = 'fc78696d8136319185199619cb7f7a69236157da9c95043d3f57f5e5c58f1cae';
@@ -46,6 +46,7 @@ const WS_F_SUPP_B1_T69_IDS = new Set([
 ]);
 
 const WS_F_SUPP_B3_TARGET_IDS = new Set(["lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10"]);
+const WS_F_SUPP_B4_TARGET_IDS = new Set(["mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","lr-part4-12","lr-part4-13","lr-part4-14","lr-part4-15"]);
 
 const EXPECTED_TARGETS = {
   "mega-part3-02": {
@@ -664,7 +665,7 @@ function run() {
   }
   assert.equal(totalQ, 39);
 
-  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B4_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')), EXPECTED_NON_TARGET_DIGEST);
 
