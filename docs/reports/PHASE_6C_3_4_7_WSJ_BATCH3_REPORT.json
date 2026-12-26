@@ -1,0 +1,436 @@
+{
+  "phase": "PHASE_6C_3_4_7_WSJ_BATCH3",
+  "title": "Workstream J — Batch 3 Implementation: Part 3 & Part 4 Translation Remediation",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_CONTENT_REMEDIATION",
+  "statuses": {
+    "batch3TranslationAndAlignment": "PASS",
+    "aiAssistedSemanticQa": "PASS",
+    "dec09IndependentReview": "PENDING",
+    "regressionTestStatus": "PASS",
+    "workspaceAllowlistVerification": "PASS",
+    "editorialPromotionOrLearnerRelease": "NOT_AUTHORIZED",
+    "gitRemoteStatus": "LOCAL_GIT_UNAVAILABLE"
+  },
+  "overallStatus": "PASS",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or branch verification is claimed.",
+  "preEditBaselineVerification": {
+    "workspace": {
+      "fileCount": 401,
+      "totalBytes": 39571495,
+      "singleSpaceSha256": "92e8e02d138de960b7426936fd3d83769dda7d8c55088d8c9916b119288e3767",
+      "doubleSpaceSha256": "9f79afb915b86b015d243c3864fa973a91be30da1b593d6aa15817edf44488c7"
+    },
+    "listeningLibrarySha1": "b84197103c93cc66993e5c9c88ee85ab807f8a26",
+    "listeningLibrarySha256": "d937b06368dfad3fb1f3830ea81c6b37e40f25ca1517dcf1c075f85fd984df01",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "sha256": "f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityOk": "88/88",
+    "matchedExpected": true
+  },
+  "batch3Scope": {
+    "targetPassagesCount": 17,
+    "partBreakdown": {
+      "Part 3": 5,
+      "Part 4": 12
+    },
+    "targetSegmentsTotal": 31,
+    "targetSegmentsPaired": 31,
+    "targetQuestionsTotal": 51,
+    "targetMockFalsePreserved": 0,
+    "totalEngChars": 5597,
+    "totalViChars": 7028,
+    "nonBatch123PassagesByteIdentical": 280,
+    "nonBatch123DigestSha256": "7a07c1b8ac60146d0938a2b7adeb89658b61c84410ad174a67305e0a67dd55a3",
+    "targets": [
+      { "id": "lr-part3-09", "idx": 174, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 350, "viLen": 409, "ratio": 1.17, "restSha256": "4f17b6473a02ee407d16d2027f31f85568ba9d7efad231dcf6d5e75655eab079", "ttSha256": "350d043593ce1a09dad12a41cab8850a325bf462b1c30e78627a4dc66a96c299" },
+      { "id": "lr-part3-10", "idx": 187, "part": "Part 3", "segs": 3, "qs": 3, "engLen": 267, "viLen": 339, "ratio": 1.27, "restSha256": "1cbbe44287b93e736adbff6a31734bf4d21fb3d3e5f6ad4659b4d0bf76c6b7bf", "ttSha256": "50fd51c4ee85fc2674d7a75f8f0142fad20d01d922f2d4e5f659e002773c954f" },
+      { "id": "lr-part3-11", "idx": 188, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 304, "viLen": 367, "ratio": 1.21, "restSha256": "adc70a15174f85be3693f2062760cf0ec6076e8f1ce9e50fde638540733fe339", "ttSha256": "711019687ee851bc4c1dbe80c217601b5618a5fb1872ff881bc66f608fb4de75" },
+      { "id": "lr-part3-13", "idx": 190, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 321, "viLen": 380, "ratio": 1.18, "restSha256": "e5ff19512978f833598c835091450f46ccefc95fef568497abf54585f29e7107", "ttSha256": "c85368da45449ee6f910c2573c3344374117214b6588a5f2e18fa9011e30f7f0" },
+      { "id": "lr-part3-14", "idx": 191, "part": "Part 3", "segs": 4, "qs": 3, "engLen": 318, "viLen": 466, "ratio": 1.47, "restSha256": "f2799b2664b9ac08e3d6b7ad2ea9c6aa2e6267b57a261d32500907736ad9d606", "ttSha256": "46e5650b1e2040869d6fc82af2243d454c006336a84dfcd728535effc1c5397b" },
+      { "id": "lr-part4-44", "idx": 227, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 378, "viLen": 444, "ratio": 1.17, "restSha256": "53774040395883d0f0150ae0d86d4cf81dc4c5b3ed5bd6653a1a89fd3d18beec", "ttSha256": "c68bd9c8d06a9e52c4d1a12bb154122452f48f39accf987be6c8c096152516d9" },
+      { "id": "lr-part4-45", "idx": 228, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 333, "viLen": 444, "ratio": 1.33, "restSha256": "6f116e4afb65113d53e2395daf7c7229148cfd1688eb57d266fe6ddea97de78b", "ttSha256": "99c4d203aeabc49fcf7df0ed7ca99695151fc8cb89c59bd48d39471fd3135ecb" },
+      { "id": "lr-part4-46", "idx": 229, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 342, "viLen": 434, "ratio": 1.27, "restSha256": "1713d972328120be27b8a817a0e5e22e15029987d3e75d09eeb6998f6d3e3e82", "ttSha256": "d0155f7477edc8985533bfb75bb4a4ef5f61d6545c0ea85d0481384076ee5b65" },
+      { "id": "lr-part4-47", "idx": 248, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 295, "viLen": 360, "ratio": 1.22, "restSha256": "54c9a5ed78d640ebe17df87a6c75429b62d3d19e772855cf9c8d23be559d2463", "ttSha256": "100c486b1ee76edb09a77e996f6cdaf9f212ab014f77c923f0c3891ffdaf981d" },
+      { "id": "lr-part4-48", "idx": 249, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 339, "viLen": 396, "ratio": 1.17, "restSha256": "2bfbc2804aa5619151a4ab73d530abd6788934075d77c9259e7b70bb907f87c6", "ttSha256": "606063875a96e83ba4c51c6c13ac08d15894beeb4eec9817d4d0ce15b5723a92" },
+      { "id": "lr-part4-49", "idx": 250, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 316, "viLen": 397, "ratio": 1.26, "restSha256": "0da6fccbc2669d16219c427eacc27df563e1e35bdbf0c77aaf8f43c93632bac4", "ttSha256": "f539e9fa505efde6f2a1bf2898359cbc19765c5df67b8bafab63e72e3318068a" },
+      { "id": "lr-part4-50", "idx": 251, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 371, "viLen": 499, "ratio": 1.35, "restSha256": "03586a3a9476c8cb927c3c21cf40c396e2beb93b75afc2b042047ed1e5772918", "ttSha256": "b8174252f721fd20190654ecfac4664f68ac1cce42f4f099e14d5de5ad572d8b" },
+      { "id": "lr-part4-51", "idx": 252, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 345, "viLen": 462, "ratio": 1.34, "restSha256": "20636c85047f6f6f098f80f5050d3a953186dfeb0b6c410642812f575cd41a1a", "ttSha256": "207eaf2f7f0f867fb8137128fca687cce83f187e219a47262c116321e323e88f" },
+      { "id": "lr-part4-52", "idx": 253, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 356, "viLen": 429, "ratio": 1.21, "restSha256": "a83b06bf117794924a6556f3fff4133fe1ad08f2451818b6647267530e304c2c", "ttSha256": "c162ffd14ed8a10c97430ec2e324267e9ff095598a34022e5e1e778d7704a661" },
+      { "id": "lr-part4-53", "idx": 254, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 371, "viLen": 474, "ratio": 1.28, "restSha256": "a9d8069f2647e9a9aa86c9f992337a657e9b3fbf9ca5986052c9dd42039c8d3e", "ttSha256": "8703830c18e8735892c15155f1f7edbaa5cc27ec6deeb6b4ff807790fe3b0909" },
+      { "id": "lr-part4-54", "idx": 273, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 279, "viLen": 368, "ratio": 1.32, "restSha256": "ad26d8dbe0d2629bd9a7f2f31ce1506cd1c1f72f4cceba02a022bd70f0f91eae", "ttSha256": "e6fc50c7fe969c5a9cc516323fcf881ec16c4a7a3572a355dcafa0b6de8aa47f" },
+      { "id": "lr-part4-55", "idx": 274, "part": "Part 4", "segs": 1, "qs": 3, "engLen": 312, "viLen": 360, "ratio": 1.15, "restSha256": "1444eb6303e30e779344ebb99d978050d77529647740a37f4b787643dbc7c229", "ttSha256": "07ada4d36326717277648e9396ea3812a01a9805022fc5cbc4340f99c5308faa" }
+    ]
+  },
+  "semanticQa": {
+    "classification": "AI_ASSISTED_SEMANTIC_QA",
+    "independentSecondPersonReviewCompleted": false,
+    "dec09ReleaseGatePending": true,
+    "passCount": 17,
+    "issueCount": 0,
+    "ambiguousCount": 0,
+    "passages": [
+      {
+        "id": "lr-part3-09",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Mark, handheld barcode scanners, inventory app", "vietnameseReviewed": "Mark ơi, hai máy quét mã vạch cầm tay, ứng dụng quản lý tồn kho", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "two, last month's, in 20 minutes, five minutes", "vietnameseReviewed": "hai máy, từ tháng trước, sau 20 phút nữa, khoảng năm phút", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "aren't syncing, before the truck pulls in", "vietnameseReviewed": "không đồng bộ được, rất sớm trước khi xe tải vào bến", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "I'll connect... push the update; How long will that take?", "vietnameseReviewed": "tôi sẽ cắm chúng vào đế sạc và đẩy bản cập nhật lên; Việc đó sẽ mất bao lâu vậy", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseReviewed": "All 4 turns faithfully translated with duration question and pre-truck timing", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "barcode scanners, firmware, charging dock", "vietnameseReviewed": "máy quét mã vạch cầm tay, phần mềm hệ thống, đế sạc", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part3-10",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "accounting team, BrightStaff Agency, QuickBooks", "vietnameseReviewed": "nhóm kế toán, công ty BrightStaff Agency, QuickBooks", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "year-end, next Monday, for two weeks", "vietnameseReviewed": "cuối năm, thứ Hai tới, trong hai tuần", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "really short-staffed, so they can start immediately", "vietnameseReviewed": "thực sự đang thiếu nhân lực, để họ có thể bắt đầu làm việc ngay lập tức", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "I agree. Should we request...; Good idea. Ask for...", "vietnameseReviewed": "Tôi đồng ý; chúng ta có nên yêu cầu...; Ý kiến hay đấy; hãy yêu cầu...", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "3/3 turns", "vietnameseReviewed": "All 3 turns complete including agreement and immediate-start meaning", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "year-end audit, temporary assistant", "vietnameseReviewed": "đợt kiểm toán cuối năm, trợ lý thời vụ", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part3-11",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Elena, conference room on the fifth floor", "vietnameseReviewed": "Elena, phòng họp ở tầng năm", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "fifth floor, 22 degrees, 2:00 P.M., ten minutes", "vietnameseReviewed": "tầng năm, 22 độ, 2 giờ chiều, mười phút nữa", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "fan-only mode instead of cooling", "vietnameseReviewed": "chế độ chỉ chạy quạt thay vì làm lạnh", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Hi Elena / Really? / That explains it / Can we lower / Done!", "vietnameseReviewed": "Chào Elena / Vậy sao / Thảo nào / chúng ta có thể hạ / Xong ngay", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseReviewed": "All greetings, reactions, and 2:00 P.M. client meeting preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "thermostat settings, fan-only mode", "vietnameseReviewed": "cài đặt bộ điều nhiệt, chế độ chỉ chạy quạt", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part3-13",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Maya, Harbor Convention Center, Fleet Portal, Security, Gate 1", "vietnameseReviewed": "Maya, Trung tâm Hội nghị Harbor, cổng Fleet Portal, bộ phận Bảo vệ, Cổng 1", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "four display booths, tomorrow morning, Gate 1", "vietnameseReviewed": "bốn gian hàng trưng bày, sáng mai, Cổng 1", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "in the shop for tire service, so you'll need", "vietnameseReviewed": "đang ở xưởng để bảo dưỡng lốp, nên anh sẽ cần", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Okay, where do I pick up the keys?; Log the booking... hand you the keys", "vietnameseReviewed": "Được rồi, tôi đến đâu để lấy chìa khóa vậy?; ghi nhận lượt đặt xe... giao chìa khóa", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseReviewed": "Harbor and key-collection question fully preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "small delivery van, larger cargo van", "vietnameseReviewed": "xe tải giao hàng nhỏ, xe tải chở hàng lớn hơn", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part3-14",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "SPRING20, admin console, banner", "vietnameseReviewed": "SPRING20, bảng điều khiển quản trị, biểu ngữ", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "SPRING20", "vietnameseReviewed": "SPRING20", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "isn't applying, set to exclude sale items, but...", "vietnameseReviewed": "không áp dụng được, loại trừ các mặt hàng giảm giá, trong khi...", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Let me check the admin console / Can you update the rule right away? / Refresh the page", "vietnameseReviewed": "Để tôi kiểm tra bảng điều khiển quản trị xem / cập nhật lại quy tắc đó ngay lập tức không? / tải lại trang", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "4/4 turns", "vietnameseReviewed": "Admin-console check and immediate rule-update request fully preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "promo code, sitewide", "vietnameseReviewed": "mã khuyến mãi, áp dụng toàn trang", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-44",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Riverfront Botanical Garden, orchid conservatory, Japanese koi pond, medicinal herb terrace, gift shop", "vietnameseReviewed": "Vườn Bách thảo Riverfront, nhà kính trồng lan, hồ cá koi Nhật Bản, khu vườn bậc thang trồng thảo dược, cửa hàng quà tặng", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "90 minutes", "vietnameseReviewed": "90 phút", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "Flash photography is permitted outdoors, though tripods are not allowed inside the glass conservatory", "vietnameseReviewed": "Việc chụp ảnh có đèn flash được phép ở khu vực ngoài trời, mặc dù chân máy ảnh không được phép mang vào bên trong nhà kính", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Welcome... guided tour orientation", "vietnameseReviewed": "Chào mừng... giới thiệu lộ trình tham quan, tiện ích và điểm kết thúc", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "All 4 sentences including flash photography distinction and restrooms/cafe", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "guided walking tour, glass conservatory", "vietnameseReviewed": "chuyến tham quan đi bộ có hướng dẫn viên, nhà kính", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-45",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "SwiftPrint, SWIFT25, city locations", "vietnameseReviewed": "SwiftPrint, SWIFT25, địa điểm trong thành phố", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "before 11:00 a.m., six city locations, after 4:00 p.m., 25%, end of this month", "vietnameseReviewed": "trước 11 giờ sáng, sáu địa điểm, sau 4 giờ chiều, giảm 25%, hết tháng này", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "only first-time business accounts with promo code", "vietnameseReviewed": "các tài khoản doanh nghiệp lần đầu sử dụng dịch vụ khi nhập mã khuyến mãi", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Upload your PDF, choose paper weight, pick up...", "vietnameseReviewed": "Hãy tải lên tệp PDF của bạn, chọn định lượng giấy và đến nhận hàng...", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Complete translation replacing condensed summary", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "presentation folders, paper weight, same-day pickup", "vietnameseReviewed": "bìa kẹp tài liệu thuyết trình, định lượng giấy, nhận hàng trong ngày", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-46",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Plant 2 operators, Bay 4, Safety Office", "vietnameseReviewed": "nhân viên vận hành tại Nhà máy 2, Khoang số 4, Văn phòng An toàn", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "Monday, Bay 4, twice a week, extension 310", "vietnameseReviewed": "thứ Hai, Khoang số 4, hai lần mỗi tuần, số máy lẻ 310", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "must be returned... immediately, Never leave unlabeled containers", "vietnameseReviewed": "phải được cất trả lại... ngay sau mỗi ca, Tuyệt đối không để các bình chứa không có nhãn mác", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "any missing labels should be reported to the Safety Office on extension 310", "vietnameseReviewed": "bất kỳ trường hợp thiếu nhãn mác nào phải được báo cáo ngay cho Văn phòng An toàn theo số máy lẻ 310", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Complete safety instruction including ext. 310 reporting", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "cleaning solvents, ventilated cabinets, spot checks", "vietnameseReviewed": "dung môi tẩy rửa, tủ thông gió, kiểm tra đột xuất", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-47",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Platform 2, Airport Express, Central Market, Terminal 1, Terminal 2", "vietnameseReviewed": "Sân ga số 2, Airport Express, Chợ Trung tâm, Nhà ga số 1, Nhà ga số 2", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "Platform 2, 9:15 a.m., Terminal 1, Terminal 2", "vietnameseReviewed": "Sân ga số 2, 9 giờ 15 sáng, Nhà ga số 1, Nhà ga số 2", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "stops only at..., until the doors open completely, keep aisles clear of large suitcases", "vietnameseReviewed": "chỉ dừng tại..., cho đến khi cửa tàu mở hoàn toàn, giữ cho lối đi thông thoáng, không để vali cỡ lớn cản trở", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Please stand behind... and keep aisles clear...", "vietnameseReviewed": "Quý khách vui lòng đứng phía sau... và giữ cho lối đi thông thoáng...", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Complete door and aisle safety instructions preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "yellow safety line, terminating", "vietnameseReviewed": "vạch an toàn màu vàng, kết thúc hành trình", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-48",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Nadia, FreshBite Catering, Mr. Brooks", "vietnameseReviewed": "Nadia, FreshBite Catering, ông Brooks", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "50 boxed lunches, Friday, twelve salmon boxes, 555-0184, before 3:00 p.m. today", "vietnameseReviewed": "50 hộp cơm trưa, thứ Sáu, 12 hộp cá hồi, 555-0184, trước 3 giờ chiều hôm nay", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "but our supplier is out of smoked salmon this week", "vietnameseReviewed": "nhưng nhà cung cấp của chúng tôi tuần này đã hết cá hồi xông khói", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Could we substitute... Please call me back at 555-0184", "vietnameseReviewed": "Chúng tôi có thể thay thế... Vui lòng gọi lại cho tôi theo số 555-0184", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Phone number 555-0184 and all details preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "grilled herb chicken, roasted vegetable wraps", "vietnameseReviewed": "gà nướng thảo mộc, món cuốn rau củ nướng", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-49",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Horizon Department Store, cash registers on the main floor", "vietnameseReviewed": "Cửa hàng Bách hóa Horizon, quầy thu ngân ở tầng trệt", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "9:45 p.m., fifteen minutes, 10:00 p.m., 9:00 a.m.", "vietnameseReviewed": "9 giờ 45 tối, 15 phút nữa, 10 giờ tối, 9 giờ sáng", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "closing in fifteen minutes", "vietnameseReviewed": "sẽ đóng cửa sau 15 phút nữa", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Please bring your selections... Thank you for shopping with us.", "vietnameseReviewed": "Xin vui lòng mang các sản phẩm quý khách đã chọn... Cảm ơn quý khách đã mua sắm cùng chúng tôi.", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Complete closing thanks preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "weekend clearance event, home appliances", "vietnameseReviewed": "sự kiện xả hàng cuối tuần, thiết bị gia dụng", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-50",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Benefits tab, WorkPortal", "vietnameseReviewed": "thẻ Phúc lợi (Benefits), WorkPortal", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "next month, $50 monthly, 25th of each month", "vietnameseReviewed": "tháng tới, 50 đô la mỗi tháng, ngày 25 hằng tháng", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "every full-time employee, by the 25th of each month", "vietnameseReviewed": "mỗi nhân viên toàn thời gian, trước ngày 25 hằng tháng", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Simply upload your receipt... for automatic payroll reimbursement", "vietnameseReviewed": "Chỉ cần tải hóa đơn của bạn lên... để được hoàn trả tự động qua bảng lương", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Annual benefits upgrade and automatic payroll reimbursement preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "wellness allowance, ergonomic home-office gear", "vietnameseReviewed": "trợ cấp chăm sóc sức khỏe, thiết bị làm việc tại nhà chuẩn công thái học", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-51",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Gallery 4: Maritime Trade History, left wall, shipyard exhibit", "vietnameseReviewed": "Phòng trưng bày số 4: Lịch sử Thương mại Hàng hải, bức tường bên trái, khu triển lãm tương tác về xưởng đóng tàu", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "Gallery 4, 19th-century", "vietnameseReviewed": "Phòng trưng bày số 4, thế kỷ 19", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "flash photography is prohibited to protect...", "vietnameseReviewed": "việc chụp ảnh có đèn flash bị nghiêm cấm nhằm bảo vệ...", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "take the stairs on your right down to the interactive shipyard exhibit", "vietnameseReviewed": "đi theo cầu thang bên tay phải xuống khu triển lãm tương tác về xưởng đóng tàu", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Merchant vessel recovery detail and interactive shipyard exhibit preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "brass compass, merchant vessel, silk maps", "vietnameseReviewed": "la bàn bằng đồng, tàu buôn, bản đồ bằng lụa", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-52",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Corporate IT, IT helpdesk", "vietnameseReviewed": "bộ phận Công nghệ Thông tin Tập đoàn (Corporate IT), bàn hỗ trợ IT", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "Saturday at 11:00 p.m., Monday morning, 12-character, at least one symbol, past year, extension 100", "vietnameseReviewed": "11 giờ tối thứ Bảy tuần này, sáng thứ Hai, 12 ký tự, ít nhất một ký hiệu đặc biệt, một năm qua, số máy lẻ 100", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "cannot be reused, If you get locked out", "vietnameseReviewed": "sẽ không thể dùng lại, Nếu tài khoản bị khóa", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "prompted to create..., call the IT helpdesk on extension 100", "vietnameseReviewed": "nhắc tạo..., hãy gọi đến bàn hỗ trợ IT theo số máy lẻ 100", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 5 sentences", "vietnameseReviewed": "Corporate identity and IT helpdesk extension 100 preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "single sign-on portal, automated notice", "vietnameseReviewed": "cổng đăng nhập một lần, thông báo tự động", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-53",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Zenith Motors' Assembly Plant, Innovation Showroom", "vietnameseReviewed": "Nhà máy Lắp ráp của Zenith Motors, Phòng trưng bày Đổi mới", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "40 minutes", "vietnameseReviewed": "40 phút", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "at all times, keep hands clear of moving conveyor belts", "vietnameseReviewed": "Luôn đi bên trong, giữ tay tránh xa các băng chuyền đang chuyển động", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "please put on... provided at the rack; Stay inside... where you can test our latest electric model", "vietnameseReviewed": "xin vui lòng đeo... được cung cấp sẵn tại giá treo; Luôn đi bên trong... nơi quý khách có thể trải nghiệm thử mẫu xe điện mới nhất của chúng tôi", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Rack instructions, conveyor belt safety, and electric-model test location preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "safety glasses, high-visibility vests, green pedestrian lanes", "vietnameseReviewed": "kính bảo hộ, áo gi-lê phản quang, làn đường màu xanh lá dành cho người đi bộ", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-54",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Harbor Express Ferry, North Island, North Pier", "vietnameseReviewed": "phà tốc hành Harbor Express, Đảo Bắc, Bến Bắc (North Pier)", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "10:30 a.m., 25 minutes", "vietnameseReviewed": "10 giờ 30 sáng, 25 phút", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "remain seated until the crew secures the gangway", "vietnameseReviewed": "tiếp tục ngồi yên tại chỗ cho đến khi thủy thủ đoàn cố định xong cầu dẫn hành khách", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Please remain seated until...", "vietnameseReviewed": "Xin vui lòng tiếp tục ngồi yên tại chỗ cho đến khi...", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "North Pier and complete ferry safety announcement preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "life jackets, upper-deck kiosk, gangway", "vietnameseReviewed": "áo phao, quầy ở boong trên, cầu dẫn hành khách", "correction": null }
+        }
+      },
+      {
+        "id": "lr-part4-55",
+        "result": "PASS",
+        "dimensions": {
+          "D1": { "status": "PASS", "sourceEvidence": "Oakwood Dental, Ms. Taylor, Dr. Nguyen", "vietnameseReviewed": "Phòng khám Nha khoa Oakwood, cô Taylor, bác sĩ Nguyễn", "correction": null },
+          "D2": { "status": "PASS", "sourceEvidence": "tomorrow, Wednesday at 2:30 p.m., ten minutes early, 555-0166, by 5:00 p.m. today", "vietnameseReviewed": "ngày mai, thứ Tư lúc 2 giờ 30 chiều, sớm mười phút, 555-0166, trước 5 giờ chiều hôm nay", "correction": null },
+          "D3": { "status": "PASS", "sourceEvidence": "If you need to reschedule", "vietnameseReviewed": "Nếu cô cần đổi lịch hẹn", "correction": null },
+          "D4": { "status": "PASS", "sourceEvidence": "Please arrive ten minutes early... remember to bring your photo ID... call 555-0166 by 5:00 p.m. today", "vietnameseReviewed": "Vui lòng đến sớm mười phút... nhớ mang theo giấy tờ tùy thân có ảnh... gọi số 555-0166 trước 5 giờ chiều hôm nay", "correction": null },
+          "D5": { "status": "PASS", "sourceEvidence": "All 4 sentences", "vietnameseReviewed": "Entire rescheduling instruction, 555-0166, and 5:00 p.m. deadline preserved", "correction": null },
+          "D6": { "status": "PASS", "sourceEvidence": "routine checkup, insurance form, photo ID", "vietnameseReviewed": "lịch khám kiểm tra định kỳ, biểu mẫu bảo hiểm, giấy tờ tùy thân có ảnh", "correction": null }
+        }
+      }
+    ]
+  },
+  "inventoryAfter": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "totalSegments": 647,
+    "questionFieldInventory": {
+      "questionOnly": 705,
+      "remainingPromptOnly": 5,
+      "bothQuestionAndPrompt": 0,
+      "neitherQuestionNorPrompt": 0,
+      "activeHoldPromptOnly": 0,
+      "archivedPromptOnly": 5
+    },
+    "editorialStatusInventory": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0
+    },
+    "questionIdInventory": {
+      "existingQId": 46,
+      "missingQId": 664
+    },
+    "learnerReleasedListeningPassages": 0
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "b84197103c93cc66993e5c9c88ee85ab807f8a26",
+    "listeningLibrarySha1After": "2530825249068d9f9f727217e8fbb55fd294af7a",
+    "listeningLibrarySha256Before": "d937b06368dfad3fb1f3830ea81c6b37e40f25ca1517dcf1c075f85fd984df01",
+    "listeningLibrarySha256After": "cd436fefd74ac722569d65a6464dccdc72d4c6e3a08a7664e2efdc317fb5ad8d",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "f5d4bf98eee1f4e13b1221b96a65b278c324aaa4d5a06dfd25166c2a267ba5cf",
+      "after": "901654e654077697c073a4c8a3dd86ed3f42bdf870a72278120938339d08657c"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "regressionCommands": [
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch3_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=17, part3=5, part4=12, targetSegmentsAligned=31, targetQuestionsUnchanged=51, totalEngChars=5597, totalViChars=7028, nonBatch123Verified=280, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=17, part3=5, part4=12, targetSegmentsAligned=30, targetQuestionsUnchanged=51, nonBatch1Or2Verified=297, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=23, part3=13, part4=10, targetSegmentsAligned=65, targetQuestionsUnchanged=82, targetMockFalsePreserved=13, nonTargetsVerified=314, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, normalizedQuestions=275, normalizedPassages=125, archivedPromptOnlyPreserved=5, unrelatedPassagesVerified=168, manifestSha1=2530825249068d9f9f727217e8fbb55fd294af7a, manifestEntriesOk=88, runtimeFallbackOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=20, nonTargetsVerified=168, protectedVerified=11, manifestSha1=2530825249068d9f9f727217e8fbb55fd294af7a, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=19, nonTargetsVerified=168, protectedVerified=11, d1aVerified=20, remainingActivePart2EnOnly=0, manifestSha1=2530825249068d9f9f727217e8fbb55fd294af7a, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "PHASE_6C_2A_LISTENING_P0_PASS (5/5 checks PASS, data/** updated to 901654e654077697c073a4c8a3dd86ed3f42bdf870a72278120938339d08657c)"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, quarantinedCount=6, manifestSha1=2530825249068d9f9f727217e8fbb55fd294af7a, rbCheckOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, 337/710/647, part1Updated=4, part3Split=31, ttsOk=31/31, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, manifestEntriesOk=88, reviewBankOk=true"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:37, coreJsonChecked:5, warnings:0, errors:0}"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  ],
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json",
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "qa/test_phase6c3_wsJ_batch2_translation.mjs"
+    ],
+    "added": [
+      "qa/test_phase6c3_wsJ_batch3_translation.mjs",
+      "docs/reports/PHASE_6C_3_4_7_WSJ_BATCH3_REPORT.md",
+      "docs/reports/PHASE_6C_3_4_7_WSJ_BATCH3_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "outsideAllowlist": [],
+    "unchangedNonAllowlistedFiles": 393
+  },
+  "postBatch3BaselineExcludingTwoSelfReports": {
+    "fileCount": 402,
+    "totalBytes": 39608280,
+    "singleSpaceSha256": "b1d6b57080fdc74964c9cebc0d7d16a5a95051cbad3b93de46d078a3a9a68cac",
+    "doubleSpaceSha256": "2c38596a134f1a779c73965c4757d374562a7c14091a10a7c81e1b03802cd831"
+  },
+  "stopBoundary": "Workstream J Batch 3 (17 passages) complete. Stopped strictly before Batch 4, Workstream F/G/H, Part 2 cleanup, reserve remediation, editorial promotion, or learner release."
+}
