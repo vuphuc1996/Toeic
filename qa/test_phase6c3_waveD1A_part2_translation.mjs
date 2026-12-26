@@ -33,8 +33,13 @@ const WS_J_BATCH3_TARGET_IDS = new Set([
   "lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47","lr-part4-48","lr-part4-49",
   "lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54","lr-part4-55"
 ]);
-const NON_TARGET_COUNT = 168;
-const EXPECTED_NON_TARGET_DIGEST = "7ce53433f9b47a3a7bec35d9a46c1fdb04e71903d07edc0676400517ce8d8d08";
+const WS_F_SUPP_B1_TARGET_IDS = new Set([
+  "lr-part2-20","lr-part2-26","lr-part2-28","lr-part2-31","lr-part2-32","lr-part2-35","lr-part2-41","lr-part2-42","lr-part2-43","lr-part2-45","lr-part2-46","lr-part2-51","lr-part2-52","lr-part2-53","lr-part2-55","lr-part2-59","lr-part2-62","lr-part2-63","lr-part2-550-02","lr-part2-550-03","lr-part2-550-04","lr-part2-550-09","lr-part2-550-12",
+  // Standalone DEC-03 (not a t69 member)
+  "lr-part2-50"
+]);
+const NON_TARGET_COUNT = 165;
+const EXPECTED_NON_TARGET_DIGEST = "43ac87acb147e711fe59d13e449844a460efed345b4367f9fbd868ee9b39496f";
 
 const EXPECTED_TARGETS = {
   "lr-part2-31": {
@@ -49,7 +54,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: When is the quarterly budget review sche",
-    "restSha256": "08e2d82cb41c6c7265c7a814d8b2e31219a47871e106e12edfe77433fbf808d6"
+    "restSha256": "2e55ed8ae49e9fa5768619e51b980e0721e47201dc86487ebac4ed961ed59c28"
   },
   "lr-part2-32": {
     "sourceSegmentText": "Where should I store the extra printer toner?",
@@ -63,7 +68,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where should I store the extra printer t",
-    "restSha256": "0214d404a0b0b146d21b3b6673082344301cacca0b5fc4eff5f986b6be375dad"
+    "restSha256": "d8b94f2716f166b3bf55c741c36c2bc5df741387646d06dc3e570016ddb1a1b5"
   },
   "lr-part2-33": {
     "sourceSegmentText": "Who is leading the morning safety briefing?",
@@ -105,7 +110,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Why was the cargo shipment delayed?",
-    "restSha256": "0f167ad5460a2011c4740b10b7946fd81e4e13e1aab9c2be6d2bbfd9bd642097"
+    "restSha256": "ce564e019593df6508d333b03a98b74beec2ac0c0e1495f45f29fa81364cdf7f"
   },
   "lr-part2-36": {
     "sourceSegmentText": "How long does the express train take to reach downtown?",
@@ -189,7 +194,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Who is in charge of ordering office supp",
-    "restSha256": "22ebbf110710567d14dbcaa450c40501c76a1e8752cef84090bc78e91a9188dd"
+    "restSha256": "4efca8f82968d4798b87d0a08d2cb96cbaa6a22d4fcde450e520938c8c0e0034"
   },
   "lr-part2-42": {
     "sourceSegmentText": "How much did the new barcode scanners cost?",
@@ -203,7 +208,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: How much did the new barcode scanners co",
-    "restSha256": "2f146ef03b60c28bef01edd191dff097876c62cb137d7f0d59a22cbf5e74c648"
+    "restSha256": "66d9fce3828315afe579c12f47d363f8a83464d1424a03a8754ce00139918cae"
   },
   "lr-part2-43": {
     "sourceSegmentText": "Which gate does the flight to Tokyo leave from?",
@@ -217,7 +222,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Which gate does the flight to Tokyo leav",
-    "restSha256": "b60164081602b831ce9fd46722143d2e1ed328209a16e62c46239651a56742d1"
+    "restSha256": "435617c199d3879c886c88f3741a664bccd50d2254cefbc8f6b8bedf3ee3a67f"
   },
   "lr-part2-44": {
     "sourceSegmentText": "Would you prefer coffee or green tea?",
@@ -245,7 +250,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: When will the revised budget be ready?",
-    "restSha256": "534a582814a9360c9e97e2a6f9918111405b278d3115d47874df9ba523f62f30"
+    "restSha256": "406a855412a16919160f7c63d9639b6b1333f4ad452ce14697ea9a4fd2f62eca"
   },
   "lr-part2-46": {
     "sourceSegmentText": "Why is the north parking lot closed today?",
@@ -259,7 +264,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Why is the north parking lot closed toda",
-    "restSha256": "0e50fabdf249f836cc28db0751b9ff1e7ba45fdbc5fd7110ea827dd3b39e97c5"
+    "restSha256": "01bba0783e949e096849b827731a092158f00d1dfc61b5bf784c34c9cb3330d2"
   },
   "lr-part2-47": {
     "sourceSegmentText": "Hasn't the client signed the contract yet?",
@@ -315,7 +320,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where can I validate my parking ticket?",
-    "restSha256": "ed1c38a704f08b5c5e70cbfea8307a7aa0857a1b1a2c0270dd5da6c3372f065a"
+    "restSha256": "eb5e01b54ebf5118e1cd17fb49bc548285d40ab3459893a5442e28bd0f0ded10"
   }
 };
 
@@ -497,7 +502,7 @@ async function main() {
   assert(byId.get('lr-part2-50').transcriptTranslation.includes('đỗ xe'), 'lr-part2-50 (DEC-03) must preserve parking ticket meaning');
 
   // === NON-TARGET DIGITS & EXPLICIT EXCLUSIONS (14, 15, 16) ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D1B_TARGET_IDS.has(p.id) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D1B_TARGET_IDS.has(p.id) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');

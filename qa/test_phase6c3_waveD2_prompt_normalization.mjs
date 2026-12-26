@@ -8,7 +8,7 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = "23d1b5a904c7ca46805b8f4ea37e59561181b82a";
+const EXPECTED_MANIFEST_SHA1 = "1a11a72566c33708990ee53bc651704dc5b362c3";
 const WS_J_BATCH1_TARGET_IDS = new Set([
   "part3-budget-review","part3-interview-arrangement","part3-software-upgrade","part4-safety-announcement","part4-product-launch",
   "part3-shipping-delay","part3-business-trip","part3-interview-schedule","part3-invoice-error","part3-facility-repair",
@@ -26,8 +26,13 @@ const WS_J_BATCH3_TARGET_IDS = new Set([
   "lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47","lr-part4-48","lr-part4-49",
   "lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54","lr-part4-55"
 ]);
-const EXPECTED_UNRELATED_COUNT = 168;
-const EXPECTED_UNRELATED_DIGEST = "7ce53433f9b47a3a7bec35d9a46c1fdb04e71903d07edc0676400517ce8d8d08";
+const WS_F_SUPP_B1_TARGET_IDS = new Set([
+  "lr-part2-20","lr-part2-26","lr-part2-28","lr-part2-31","lr-part2-32","lr-part2-35","lr-part2-41","lr-part2-42","lr-part2-43","lr-part2-45","lr-part2-46","lr-part2-51","lr-part2-52","lr-part2-53","lr-part2-55","lr-part2-59","lr-part2-62","lr-part2-63","lr-part2-550-02","lr-part2-550-03","lr-part2-550-04","lr-part2-550-09","lr-part2-550-12",
+  // Standalone DEC-03 (not a t69 member)
+  "lr-part2-50"
+]);
+const EXPECTED_UNRELATED_COUNT = 165;
+const EXPECTED_UNRELATED_DIGEST = "43ac87acb147e711fe59d13e449844a460efed345b4367f9fbd868ee9b39496f";
 const EXPECTED_TARGET_PASSAGES = ["lr-part2-31","lr-part2-32","lr-part2-33","lr-part2-34","lr-part2-35","lr-part2-36","lr-part2-37","lr-part2-38","lr-part2-39","lr-part2-40","lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part2-41","lr-part2-42","lr-part2-43","lr-part2-44","lr-part2-45","lr-part2-46","lr-part2-47","lr-part2-48","lr-part2-49","lr-part2-50","lr-part3-58","lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part4-47","lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part2-51","lr-part2-52","lr-part2-53","lr-part2-54","lr-part2-55","lr-part2-57","lr-part2-58","lr-part2-59","lr-part2-60","lr-part3-66","lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part4-54","lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part2-61","lr-part2-62","lr-part2-63","lr-part2-64","lr-part2-65","lr-part2-66","lr-part2-67","lr-part2-68","lr-part2-69","lr-part2-70","lr-part3-74","lr-part3-75","lr-part3-76","lr-part3-77","lr-part3-78","lr-part3-79","lr-part3-80","lr-part3-81","lr-part4-61","lr-part4-62","lr-part4-63","lr-part4-64","lr-part4-65","lr-part4-66","lr-part4-67","lr-part2-550-02","lr-part2-550-03","lr-part2-550-04","lr-part2-550-05","lr-part2-550-06","lr-part2-550-07","lr-part2-550-08","lr-part2-550-09","lr-part2-550-10","lr-part2-550-11","lr-part2-550-12","lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10","lr-part4-550-01","lr-part4-550-02","lr-part4-550-03","lr-part4-550-05","lr-part4-550-06","lr-part4-550-07","lr-part4-550-08"];
 const EXPECTED_TARGETS = [
   {
@@ -39,7 +44,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "f07ca28414b37fe109532db15ee03ed5b1108195fac9793d5a53f8c230a1de51"
+    "restQSha256": "a05d245621d67b3ccc5d640cdcd200765109d2f72677cad92c76090464bdad7c"
   },
   {
     "passageId": "lr-part2-32",
@@ -50,7 +55,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "81bdd28c083dbc0ba25040cbebaa4f05b796f755e2ae65818ba62b56ef3ae68e"
+    "restQSha256": "a5cf304c89ac338ffb9720b392ab746d3e960845505c444148a3c643fabd299d"
   },
   {
     "passageId": "lr-part2-33",
@@ -83,7 +88,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "cd965ef5466129fe2ada8713ad55fab1f62a6929c6bbf20c96ce288d46d1670e"
+    "restQSha256": "21fa5d79d362cabf0e2a8684dfc7be67e39bf29258f11a67880a5f2056a0c40d"
   },
   {
     "passageId": "lr-part2-36",
@@ -578,7 +583,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "81143eb26dc90570ce62b688a2b10adb5f6ac0630723f4e5268f0fcef8c0dc7b"
+    "restQSha256": "4b5a1088eb1c9500ffe9413e9250a7ed38463240a6248b62f0933c59309ed998"
   },
   {
     "passageId": "lr-part2-42",
@@ -589,7 +594,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "6713c59a22bb1470d45149eb7a7b9feaab68d091688bbeca37e693302396dcae"
+    "restQSha256": "a4d8cb1c48ebfb1e2be6094563b338f2c5db89f9859ef314085cc275eb79b293"
   },
   {
     "passageId": "lr-part2-43",
@@ -600,7 +605,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "42d67ff0a7f891d7a8f62ffdddaa7f4c4c177e7bac31d2de5f91cfc3297ab737"
+    "restQSha256": "f573c009c529df31ee2594dee3772ddc76bc82d88b618e699278cb5cd103f8ea"
   },
   {
     "passageId": "lr-part2-44",
@@ -622,7 +627,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "044db7b478f6e47a991406b75545fb75db282517266cdf5e29737d053377685c"
+    "restQSha256": "c83ecd82b5e54f2a7a3c723ef26321c23f12ffa718cc4253dd2c34041914e476"
   },
   {
     "passageId": "lr-part2-46",
@@ -633,7 +638,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "9a044fc6739390752bb8122adf7321e0a1acbe8f4103394bc84a0bb7e4efb912"
+    "restQSha256": "c382e818055c6af29259d2771fcd3862b81f0d2130820f4bce430cd005bf8f9c"
   },
   {
     "passageId": "lr-part2-47",
@@ -677,7 +682,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "4f8f6953a5ef86a5484dcb04b7973ae13203a7d53d62b62324f5646774c42432"
+    "restQSha256": "08e7120ccc1692d2d44f40c81f6d731e928c390ad1cf6457e0eb43f7816b7aaa"
   },
   {
     "passageId": "lr-part3-58",
@@ -1183,7 +1188,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "6438f11fbb4aaf696207fa98f893a4aabfce3cd73f06b86608b054b0c5b55eed"
+    "restQSha256": "6e3c0de9218ac317e146fb7daaa799c02f0533f38ea0eafb2d7d14041866c685"
   },
   {
     "passageId": "lr-part2-52",
@@ -1194,7 +1199,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "90c38c7a55171d21020e02ad1b89502438b4f2dbe65036ee7366f4a57bc05442"
+    "restQSha256": "61147e998bc36c40065e96b796656de52eeb17e93ab9d0d97be4d0c7bc9c9982"
   },
   {
     "passageId": "lr-part2-53",
@@ -1205,7 +1210,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "fd9c7d3b4ae8b016bd0667f88d035aca28865c543e29ebf0ac8d6ae65066b848"
+    "restQSha256": "6d5933ab9253351722cc5427d9f39926c489dd891f17a23d84b295201d51ac12"
   },
   {
     "passageId": "lr-part2-54",
@@ -1227,7 +1232,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "bdba1cf7cc8f3b77ed8490f99b720a8d0b87d8ba7fd1faf041cf82ef1c6d74b3"
+    "restQSha256": "4d696ee53c87139407f7cc2adb1d34d7c0de48d52e236da4de5e60d80e8e7359"
   },
   {
     "passageId": "lr-part2-57",
@@ -1260,7 +1265,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "cce0f287163384f4a55ee4659147814e2282c98928600df5fd593aa3ea65aa5d"
+    "restQSha256": "63824b4070dc57004415609d282a5c0334f9ec376c74eb0e43f0c17885757d4d"
   },
   {
     "passageId": "lr-part2-60",
@@ -1788,7 +1793,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "04014856c23c2e7238f76e7f8d37a6f63aabea879ecddda2b5ceb7539bdd64c9"
+    "restQSha256": "419a9f5beca7ccafea2fc1d389672c61686c33a4327d743291fa948c6a7abcef"
   },
   {
     "passageId": "lr-part2-63",
@@ -1799,7 +1804,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Choose the best response:",
     "promptSha256": "51751773780b44986c68463ab50fff8db11ee2bfa640bd89b2e8992b8c594caa",
     "qid": null,
-    "restQSha256": "c3906650c267c77e8b5948906f3e683d245acf748008376d23664bdee2d4110d"
+    "restQSha256": "199d7134ef1ec7ae4aeefb931070f887e9965832811aa1bef5a44ad0c5263400"
   },
   {
     "passageId": "lr-part2-64",
@@ -2382,7 +2387,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Listen to the question and choose the best response.",
     "promptSha256": "d763f24c23b2cd82a1aa068798ef4eb033aab8818a9118f0fa73a93ba2d12783",
     "qid": null,
-    "restQSha256": "b65543f63e7cb74e93df5a9f129873d46c6374287ac8d44764aff001f5c5bf19"
+    "restQSha256": "5dcc72e8dbf02bc4ea43514398092d8fad98e14079b5c650481581c376305a70"
   },
   {
     "passageId": "lr-part2-550-03",
@@ -2393,7 +2398,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Listen to the question and choose the best response.",
     "promptSha256": "d763f24c23b2cd82a1aa068798ef4eb033aab8818a9118f0fa73a93ba2d12783",
     "qid": null,
-    "restQSha256": "ed532de71b47faea9483b90bee7e494b4c52a9730fe9e3f324ff48771d621193"
+    "restQSha256": "559c3d2ee3ea0efb6e7f03afced0e4261e5e5aa1995db90f3aa58dc5d2b09d66"
   },
   {
     "passageId": "lr-part2-550-04",
@@ -2404,7 +2409,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Listen to the question and choose the best response.",
     "promptSha256": "d763f24c23b2cd82a1aa068798ef4eb033aab8818a9118f0fa73a93ba2d12783",
     "qid": null,
-    "restQSha256": "932056cca50fe75acab07a5f5c6c8fb72848f831cdec874d02ada0eb5dbe4c6d"
+    "restQSha256": "dcbaf458455c68e985249c474568e2253249c8a4fc0fc1f208ea37d42f343613"
   },
   {
     "passageId": "lr-part2-550-05",
@@ -2459,7 +2464,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Listen to the question and choose the best response.",
     "promptSha256": "d763f24c23b2cd82a1aa068798ef4eb033aab8818a9118f0fa73a93ba2d12783",
     "qid": null,
-    "restQSha256": "e80c6e683a39c2561f476c6d7cfe51e38697e9dbf037764c37994c58e7890553"
+    "restQSha256": "d5ec3f424e69c0b431777fcd4112d3422724dfb0ee5beb443206b1982bc8a8cf"
   },
   {
     "passageId": "lr-part2-550-10",
@@ -2492,7 +2497,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Listen to the question and choose the best response.",
     "promptSha256": "d763f24c23b2cd82a1aa068798ef4eb033aab8818a9118f0fa73a93ba2d12783",
     "qid": null,
-    "restQSha256": "4c9cf14c1a53976dcca9b0c878f8fdc5c6bc14120cd3dea49d5f74d9070fd169"
+    "restQSha256": "b2bc8ade3dfceed2235e2c44fb82979d4da87963e4627c7300de233674960821"
   },
   {
     "passageId": "lr-part3-550-01",
@@ -3249,7 +3254,7 @@ async function main() {
 
   // === 17. ALL UNRELATED PASSAGES BYTE-IDENTICAL ===
   const targetPassageSet = new Set(EXPECTED_TARGET_PASSAGES);
-  const unrelated = lis.filter(p => !targetPassageSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id));
+  const unrelated = lis.filter(p => !targetPassageSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id));
   assert.equal(unrelated.length, EXPECTED_UNRELATED_COUNT);
   const actualUnrelatedDigest = sha256(Buffer.from(unrelated.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualUnrelatedDigest, EXPECTED_UNRELATED_DIGEST, 'Unrelated Listening records mutated');

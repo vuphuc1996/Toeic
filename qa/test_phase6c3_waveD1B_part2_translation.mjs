@@ -27,9 +27,14 @@ const WS_J_BATCH3_TARGET_IDS = new Set([
   "lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47","lr-part4-48","lr-part4-49",
   "lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54","lr-part4-55"
 ]);
-const NON_TARGET_COUNT = 168;
-const EXPECTED_NON_TARGET_DIGEST = "7ce53433f9b47a3a7bec35d9a46c1fdb04e71903d07edc0676400517ce8d8d08";
-const EXPECTED_MANIFEST_SHA1 = "23d1b5a904c7ca46805b8f4ea37e59561181b82a";
+const WS_F_SUPP_B1_TARGET_IDS = new Set([
+  "lr-part2-20","lr-part2-26","lr-part2-28","lr-part2-31","lr-part2-32","lr-part2-35","lr-part2-41","lr-part2-42","lr-part2-43","lr-part2-45","lr-part2-46","lr-part2-51","lr-part2-52","lr-part2-53","lr-part2-55","lr-part2-59","lr-part2-62","lr-part2-63","lr-part2-550-02","lr-part2-550-03","lr-part2-550-04","lr-part2-550-09","lr-part2-550-12",
+  // Standalone DEC-03 (not a t69 member)
+  "lr-part2-50"
+]);
+const NON_TARGET_COUNT = 165;
+const EXPECTED_NON_TARGET_DIGEST = "43ac87acb147e711fe59d13e449844a460efed345b4367f9fbd868ee9b39496f";
+const EXPECTED_MANIFEST_SHA1 = "1a11a72566c33708990ee53bc651704dc5b362c3";
 
 const EXPECTED_TARGETS = {
   "lr-part2-51": {
@@ -44,7 +49,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: When does the morning shuttle to the air",
-    "restSha256": "f9d3ef8bcd4a5a38ce36e97fee1fa95c85775aa68877f89938e3be94e7151430"
+    "restSha256": "ea6579720b54caf15a8e11c50f58b9d33543ee49aebca7684f354d6c0e4872e1"
   },
   "lr-part2-52": {
     "sourceSegmentText": "Where should I put the signed purchase orders?",
@@ -58,7 +63,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where should I put the signed purchase o",
-    "restSha256": "b38faf4ad9ae0b0115db63e4e7c37f63b91afab87e9284f6d50052d07e3bce64"
+    "restSha256": "f023a6ce990691bf29cc86c9c64358947ce870341aca54e7dfa4425078a012ac"
   },
   "lr-part2-53": {
     "sourceSegmentText": "Who approved the new travel reimbursement policy?",
@@ -72,7 +77,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Who approved the new travel reimbursemen",
-    "restSha256": "9439e79a65f7a331d0baee2e408d2528a5ed3c6041750c2ea6c611ec16814e2c"
+    "restSha256": "ad58cf98f4693b09792765d4c4587dd4d1916f7787fff4786dd123849f24cdcd"
   },
   "lr-part2-54": {
     "sourceSegmentText": "Would you like me to reserve a larger conference room?",
@@ -100,7 +105,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Why was the product launch pushed back t",
-    "restSha256": "0d7ca9848604fb9683cd87604a8033701ede5c78ce7ffc5dc5d1c62b32a0c571"
+    "restSha256": "0ab088218e96920a39a4f416dac1c11885565737d65375dfef9653af043bc806"
   },
   "lr-part2-57": {
     "sourceSegmentText": "Didn't the technician already inspect the elevator?",
@@ -142,7 +147,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Have you heard whether our booth locatio",
-    "restSha256": "a3d588fca70aa683b61137546ba92bd0065fd748f2afc8374fc8cf14b52d9b45"
+    "restSha256": "61897bee0e251c1b787b1672c921c51866871cb84bb37025fe7423ece0d57f41"
   },
   "lr-part2-60": {
     "sourceSegmentText": "Could you double-check the totals on Page 3?",
@@ -184,7 +189,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where is the nearest pharmacy to the hot",
-    "restSha256": "f247b6543f74fe819d394af5887b887306c408c900a18a646a2b196713780b4a"
+    "restSha256": "0f19f9c68d2082ea1824349e9b64c44b4c80284a30d02695bc658a3f96ff7467"
   },
   "lr-part2-63": {
     "sourceSegmentText": "Who will chair tomorrow's budget committee?",
@@ -198,7 +203,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Who will chair tomorrow's budget committ",
-    "restSha256": "036320d2ba7553040ab417e1a4de9ab31260939c8e93e2b164d759c65c10b810"
+    "restSha256": "ab08335a07de8de0a71c40f48dd6f7d4810f314fecdd2068703e9b72d6f9e2e7"
   },
   "lr-part2-64": {
     "sourceSegmentText": "Would you like me to forward the revised floor plan?",
@@ -362,12 +367,12 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-31": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Cuộc họp rà soát ngân sách quý được lên lịch vào khi nào?",
-    "sha256": "446138e383946679c6e7ead009e7228efcae9da8ae7de84a6ded922c10112e7f"
+    "sha256": "b6d18b3c453468ab62ba0469c2acd640811be98e0260e289b310fe1064ff1f4d"
   },
   "lr-part2-32": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tôi nên cất hộp mực máy in dự phòng ở đâu?",
-    "sha256": "7e13047ce9bd623d0b099599a80f745bd4d51f7adac0f1e2e229ce58c8b1f467"
+    "sha256": "37aa618c764d054bfb40839ddfb1ccc36f4ce0a4f2b9d07c6a1350ec3b6e5f78"
   },
   "lr-part2-33": {
     "editorialStatus": "missing",
@@ -382,7 +387,7 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-35": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tại sao lô hàng vận chuyển bị chậm trễ?",
-    "sha256": "33c4c36c6841017516108a97a426fa4c5f4b2d396429feb72f137a24cc0d0d0d"
+    "sha256": "f385ab2fd9285ec7df50e878e0d0770d0a9628973f58f40deeb2f86f0aedabf1"
   },
   "lr-part2-36": {
     "editorialStatus": "missing",
@@ -412,17 +417,17 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-41": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Ai phụ trách việc đặt mua văn phòng phẩm?",
-    "sha256": "4ba4c356dbabb06d1dc70f5310e53261abf6fc3ed53781675ee1263cb1edd5d1"
+    "sha256": "c4c90cab3fe3de717a158b455d896c37272983b509bdc1d382295bc24fccd899"
   },
   "lr-part2-42": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Các máy quét mã vạch mới có giá bao nhiêu?",
-    "sha256": "db3d668c02027b5fe0fdf2fe3ec2beca8ab478ca47de6bd74b37b39b285531c7"
+    "sha256": "abfba1d8d23e5c767540ce2b4dca367bd77c278d3bc1aaea09a82e52aaeb2466"
   },
   "lr-part2-43": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Chuyến bay đi Tokyo khởi hành từ cổng nào?",
-    "sha256": "253937a7ea60b5b25784f5091d6219568b66af1100e40e28c554dc5c8aae3e9c"
+    "sha256": "b031416ad300478cbfb47b45313006dfa2b2804779399a43aaed97154ac306c3"
   },
   "lr-part2-44": {
     "editorialStatus": "missing",
@@ -432,12 +437,12 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-45": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Khi nào bản ngân sách sửa đổi sẽ sẵn sàng?",
-    "sha256": "9ac3f6a9e6d9993e62e2b316d02245e299b2e4382f31ce4872c01d35a8acbe0f"
+    "sha256": "ddb2b7e9e0884fdcdd6bcb6dbe9f5495a174b6989a9d79bc9f62afab70f6fa7b"
   },
   "lr-part2-46": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tại sao bãi đỗ xe phía bắc hôm nay đóng cửa?",
-    "sha256": "9900044e151fee4debbba215c1fa397016e35b70713687a40a5f743ad0f03baa"
+    "sha256": "700b06e50b4c179ab857dd249a37bb1744a027e8d2caadbd7a84759e5303e59f"
   },
   "lr-part2-47": {
     "editorialStatus": "missing",
@@ -457,7 +462,7 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-50": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tôi có thể đóng dấu xác nhận vé đỗ xe của mình ở đâu?",
-    "sha256": "86550feeea7033d5a39fac82b07a253fb98e0f2b12147a479078d4b4dbfb095d"
+    "sha256": "de182ce9aaa20b57b3f50204c984c0ef06cd0b8c0e184b2cf2fe18244fa85ff5"
   }
 };
 
@@ -592,7 +597,7 @@ async function main() {
   assert.equal(remainingActivePart2EnOnly.length, 0, 'Active missing Part 2 English-only backlog must now be 0');
 
   // === NON-TARGET IMMUTABLE DIGEST & EXPLICIT EXCLUSIONS ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');

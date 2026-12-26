@@ -15165,7 +15165,7 @@
             "B",
             "C"
           ],
-          "explanation": "'How long' hỏi khoảng thời gian → 'Roughly forty-five minutes.'"
+          "explanation": "Câu hỏi \"How long will the software maintenance take?\" hỏi về khoảng thời gian (duration) kéo dài bao lâu. Phản hồi \"Roughly forty-five minutes.\" trả lời trực tiếp bằng độ dài thời gian ước tính (~45 phút). Ngược lại, \"At 6:00 A.M. Sunday.\" nêu thời điểm bắt đầu (phù hợp với câu hỏi \"When\"), còn \"In the server room.\" chỉ địa điểm (\"Where\"), nên đều không khớp ý định câu hỏi."
         }
       ],
       "transcriptTranslation": "Việc bảo trì phần mềm mất bao lâu?",
@@ -16467,7 +16467,7 @@
             "B",
             "C"
           ],
-          "explanation": "'How long' → khoảng thời gian 'for two years'."
+          "explanation": "Câu hỏi \"How long is the warranty on this laser printer?\" hỏi về thời hạn bảo hành (khoảng thời gian). Phản hồi \"It covers parts for two years.\" nêu đúng độ dài thời hạn hai năm và mở rộng tự nhiên về phạm vi bảo hành linh kiện (parts). Hai lựa chọn nhiễu bị loại vì \"At the customer service desk.\" chỉ địa điểm (\"Where\"), còn \"Yes, keep your receipt.\" là bẫy trả lời Yes/No cho câu hỏi Wh-."
         }
       ],
       "transcriptTranslation": "Máy in laser này bảo hành bao lâu?",
@@ -16555,7 +16555,7 @@
             "B",
             "C"
           ],
-          "explanation": "'When' → thời điểm 'Right after the keynote speech.'"
+          "explanation": "Câu hỏi \"When is our morning coffee break?\" hỏi về thời điểm nghỉ giải lao buổi sáng. Phản hồi \"Right after the keynote speech.\" xác định rõ mốc thời gian tương đối (ngay sau bài phát biểu chính), là cách trả lời rất tự nhiên trong ngữ cảnh hội nghị. Hai phương án nhiễu sai ý định: \"In the main lobby.\" chỉ địa điểm (\"Where\"), còn \"Black coffee, please.\" lặp từ khóa \"coffee\" từ câu hỏi nhưng lại trả lời như đang gọi đồ uống."
         }
       ],
       "transcriptTranslation": "Khi nào chúng ta nghỉ giải lao uống cà phê buổi sáng?",
@@ -16680,7 +16680,7 @@
             "Yes, I reviewed it."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'When' -> đáp án chỉ thời gian."
+          "explanation": "Câu hỏi \"When is the quarterly budget review scheduled?\" hỏi về thời gian diễn ra cuộc họp rà soát ngân sách quý. Phản hồi \"Next Tuesday at 10:00 a.m.\" cung cấp chính xác cả ngày và giờ họp nên đáp ứng trọn vẹn ý định hỏi lịch trình. Hai lựa chọn nhiễu không phù hợp: \"In the main conference room.\" trả lời cho địa điểm (\"Where\"), còn \"Yes, I reviewed it.\" dùng bẫy Yes/No và lặp động từ \"reviewed\" mà không nêu thời điểm."
         }
       ],
       "transcriptTranslation": "Cuộc họp rà soát ngân sách quý được lên lịch vào khi nào?",
@@ -16727,7 +16727,7 @@
             "They were delivered Monday."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Where' -> đáp án chỉ vị trí."
+          "explanation": "Câu hỏi \"Where should I store the extra printer toner?\" hỏi nơi cất giữ hộp mực in dự phòng. Phản hồi \"On the top shelf in Room 204.\" chỉ rõ vị trí cụ thể (kệ trên cùng trong phòng 204). Các phương án nhiễu lệch loại thông tin: \"About twenty cartridges.\" trả lời số lượng (\"How many\") dù gợi liên tưởng đến \"toner\", còn \"They were delivered Monday.\" nêu thời gian giao hàng (\"When\")."
         }
       ],
       "transcriptTranslation": "Tôi nên cất hộp mực máy in dự phòng ở đâu?",
@@ -16848,7 +16848,7 @@
             "Around four hundred boxes."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Why' -> 'Because of...'"
+          "explanation": "Câu hỏi \"Why was the cargo shipment delayed?\" hỏi nguyên nhân lô hàng bị chậm trễ. Phản hồi \"Because of fog at the port.\" đưa ra lý do trực tiếp và hợp logic trong vận tải (sương mù tại cảng biển). Hai phương án nhiễu trả lời sai từ để hỏi: \"To the Osaka warehouse.\" chỉ nơi đến (\"Where\"), còn \"Around four hundred boxes.\" nêu số lượng hàng (\"How many\")."
         }
       ],
       "transcriptTranslation": "Tại sao lô hàng vận chuyển bị chậm trễ?",
@@ -18124,7 +18124,7 @@
             "Yes, we ordered paper."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Who' -> tên người và bộ phận."
+          "explanation": "Câu hỏi \"Who is in charge of ordering office supplies?\" hỏi người phụ trách việc đặt mua văn phòng phẩm. Phản hồi \"That would be Kevin in Admin.\" giới thiệu rõ cả tên người (Kevin) lẫn bộ phận (Admin), đúng kiểu diễn đạt công sở tự nhiên. Hai phương án nhiễu sai trọng tâm: \"Every Monday morning.\" nêu tần suất thời gian (\"When/How often\"), còn \"Yes, we ordered paper.\" là bẫy Yes/No và lặp từ \"ordered\" mà không nêu ai phụ trách."
         }
       ],
       "transcriptTranslation": "Ai phụ trách việc đặt mua văn phòng phẩm?",
@@ -18171,7 +18171,7 @@
             "They arrived yesterday."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'How much' -> đáp án giá tiền."
+          "explanation": "Câu hỏi \"How much did the new barcode scanners cost?\" hỏi về chi phí/giá tiền của máy quét mã vạch mới. Phản hồi \"About four hundred dollars each.\" cung cấp đúng mức giá ước tính cho mỗi chiếc. Hai phương án nhiễu không khớp mục đích câu hỏi: \"On the second floor.\" chỉ vị trí (\"Where\"), còn \"They arrived yesterday.\" nêu thời gian đến (\"When\")."
         }
       ],
       "transcriptTranslation": "Các máy quét mã vạch mới có giá bao nhiêu?",
@@ -18210,7 +18210,7 @@
             "Yes, it's a direct flight."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Which gate' -> số cổng 'Gate 22B'."
+          "explanation": "Câu hỏi \"Which gate does the flight to Tokyo leave from?\" hỏi chính xác cổng khởi hành cụ thể. Phản hồi \"Gate 22B, down the hall.\" nêu đúng số cổng kèm chỉ dẫn ngắn gọn nên phù hợp tự nhiên. Hai phương án nhiễu sai ý định: \"At 11:45 a.m.\" trả lời giờ khởi hành (\"When\") thay vì số cổng, còn \"Yes, it's a direct flight.\" dùng bẫy Yes/No cho câu hỏi lựa chọn \"Which\"."
         }
       ],
       "transcriptTranslation": "Chuyến bay đi Tokyo khởi hành từ cổng nào?",
@@ -18288,7 +18288,7 @@
             "For the marketing team."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'When' -> mốc thời gian."
+          "explanation": "Câu hỏi \"When will the revised budget be ready?\" hỏi thời điểm bản ngân sách sửa đổi sẽ hoàn tất. Phản hồi \"By five o'clock this afternoon.\" nêu rõ mốc hạn chót (\"By...\" = trước/chậm nhất là 5 giờ chiều nay). Hai phương án nhiễu sai từ để hỏi: \"Mr. Sato prepared it.\" chỉ người thực hiện (\"Who\"), còn \"For the marketing team.\" chỉ đối tượng nhận (\"For whom\")."
         }
       ],
       "transcriptTranslation": "Khi nào bản ngân sách sửa đổi sẽ sẵn sàng?",
@@ -18335,7 +18335,7 @@
             "Only for staff members."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Why' -> nêu lý do."
+          "explanation": "Câu hỏi \"Why is the north parking lot closed today?\" hỏi lý do bãi đỗ xe phía bắc đóng cửa hôm nay. Phản hồi \"They're repaving the surface.\" là lý do gián tiếp tự nhiên (không cần mở đầu bằng \"Because\"): vì đang trải lại mặt đường nên bãi xe phải đóng. Hai phương án nhiễu trả lời lệch ý: \"Near the main entrance.\" chỉ vị trí (\"Where\"), còn \"Only for staff members.\" nêu đối tượng được phép dùng (\"Who\")."
         }
       ],
       "transcriptTranslation": "Tại sao bãi đỗ xe phía bắc hôm nay đóng cửa?",
@@ -18503,7 +18503,7 @@
             "Yes, parking is free."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Where' -> vị trí 'At the reception desk'."
+          "explanation": "Câu hỏi \"Where can I validate my parking ticket?\" hỏi địa điểm để đóng dấu xác nhận vé đỗ xe. Phản hồi \"At the reception desk in the lobby.\" chỉ rõ nơi cần đến (quầy lễ tân ở sảnh). Hai phương án nhiễu trả lời sai loại thông tin: \"For three hours.\" nêu khoảng thời gian đỗ xe (phù hợp với câu hỏi \"How long\", không phải \"Where\"), còn \"Yes, parking is free.\" là bẫy Yes/No kèm lặp từ \"parking\" nhưng không chỉ nơi xác nhận vé."
         }
       ],
       "transcriptTranslation": "Tôi có thể đóng dấu xác nhận vé đỗ xe của mình ở đâu?",
@@ -19699,7 +19699,7 @@
             "Yes, it's complimentary."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'When' -> giờ khởi hành."
+          "explanation": "Câu hỏi \"When does the morning shuttle to the airport depart?\" hỏi giờ khởi hành của xe trung chuyển ra sân bay. Phản hồi \"At six-thirty from the main lobby.\" nêu rõ thời điểm khởi hành (6:30) kèm điểm đón hữu ích. Hai phương án nhiễu rất dễ nhầm: \"About forty minutes.\" nêu thời lượng di chuyển (\"How long\") chứ không phải giờ xuất phát (\"When\"), còn \"Yes, it's complimentary.\" là bẫy trả lời Yes/No."
         }
       ],
       "transcriptTranslation": "Xe trung chuyển buổi sáng ra sân bay khởi hành khi nào?",
@@ -19746,7 +19746,7 @@
             "We ordered fifty units."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Where' -> vị trí cụ thể."
+          "explanation": "Câu hỏi \"Where should I put the signed purchase orders?\" hỏi vị trí để đặt các đơn đặt hàng đã ký. Phản hồi \"In the blue tray on my desk.\" chỉ dẫn chính xác chỗ đặt tài liệu (trong khay xanh trên bàn). Hai phương án nhiễu trả lời sai loại thông tin: \"Before five o'clock.\" chỉ thời hạn (\"When\"), còn \"We ordered fifty units.\" lặp lại gốc từ \"order\" nhưng lại nói về số lượng đặt mua."
         }
       ],
       "transcriptTranslation": "Tôi nên đặt các đơn đặt hàng đã ký ở đâu?",
@@ -19785,7 +19785,7 @@
             "Yes, all receipts are needed."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Who' -> chức danh/người."
+          "explanation": "Câu hỏi \"Who approved the new travel reimbursement policy?\" hỏi ai là người đã phê duyệt chính sách hoàn chi phí công tác mới. Phản hồi \"The Chief Financial Officer did.\" trả lời đúng người phê duyệt bằng chức danh (Giám đốc Tài chính) kèm trợ động từ thay thế tự nhiên \"did\". Hai phương án nhiễu sai ý định: \"Effective next month.\" chỉ thời điểm có hiệu lực (\"When\"), còn \"Yes, all receipts are needed.\" là bẫy trả lời Yes/No."
         }
       ],
       "transcriptTranslation": "Ai đã phê duyệt chính sách hoàn trả chi phí công tác mới?",
@@ -19879,7 +19879,7 @@
             "Around two thousand units."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Why' -> nêu nguyên nhân."
+          "explanation": "Câu hỏi \"Why was the product launch pushed back to May?\" hỏi nguyên nhân lễ ra mắt sản phẩm bị lùi sang tháng Năm. Phản hồi \"Packaging tests took longer than expected.\" nêu lý do gián tiếp hợp lý (khâu kiểm thử bao bì kéo dài hơn dự kiến). Hai phương án nhiễu lệch trọng tâm: \"In Singapore and Tokyo.\" chỉ địa điểm (\"Where\"), còn \"Around two thousand units.\" nêu số lượng (\"How many\")."
         }
       ],
       "transcriptTranslation": "Tại sao lễ ra mắt sản phẩm bị lùi sang tháng Năm?",
@@ -20044,7 +20044,7 @@
             "It's an annual expo."
           ],
           "answerIndex": 0,
-          "explanation": "Câu hỏi Yes/No về thông tin thay đổi."
+          "explanation": "Câu hỏi \"Have you heard whether our booth location changed?\" là câu hỏi Yes/No gián tiếp để xác nhận thông tin vị trí gian hàng có thay đổi hay không. Phản hồi \"Yes, we moved to Hall B.\" trả lời trực tiếp xác nhận có thay đổi và cung cấp luôn thông tin mới (chuyển sang Hall B). Hai phương án nhiễu không giải đáp việc thay đổi: \"For three days.\" nêu thời lượng (\"How long\"), còn \"It's an annual expo.\" chỉ mô tả loại sự kiện."
         }
       ],
       "transcriptTranslation": "Bạn đã nghe tin vị trí gian hàng của chúng ta có thay đổi không?",
@@ -21342,7 +21342,7 @@
             "I picked up medicine."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Where' -> chỉ đường/vị trí."
+          "explanation": "Câu hỏi \"Where is the nearest pharmacy to the hotel?\" hỏi vị trí hiệu thuốc gần khách sạn nhất. Phản hồi \"Just two blocks down on Oak Street.\" đưa ra chỉ dẫn đường và vị trí cụ thể rất tự nhiên. Hai phương án nhiễu không trả lời địa điểm: \"Open until nine.\" nói về giờ đóng cửa (\"When/What time\"), còn \"I picked up medicine.\" liên quan đến hiệu thuốc nhưng chỉ kể lại hành động đã làm."
         }
       ],
       "transcriptTranslation": "Hiệu thuốc gần khách sạn nhất nằm ở đâu?",
@@ -21377,7 +21377,7 @@
             "In Conference Room A."
           ],
           "answerIndex": 0,
-          "explanation": "Hỏi 'Who' -> tên người."
+          "explanation": "Câu hỏi \"Who will chair tomorrow's budget committee?\" hỏi người sẽ chủ trì ủy ban ngân sách ngày mai. Phản hồi \"Ms. Alvarez is leading it.\" trả lời đúng tên người phụ trách và diễn đạt lại động từ \"chair\" thành \"is leading\" (paraphrase tự nhiên). Hai phương án nhiễu sai từ để hỏi: \"At ten o'clock.\" chỉ giờ (\"When\"), còn \"In Conference Room A.\" chỉ địa điểm (\"Where\")."
         }
       ],
       "transcriptTranslation": "Ai sẽ chủ trì ủy ban ngân sách ngày mai?",
@@ -22921,7 +22921,7 @@
             "From our supplier in Busan."
           ],
           "answerIndex": 1,
-          "explanation": "Trả lời đúng mốc thời gian."
+          "explanation": "Câu hỏi \"When will the new shipment of laptops arrive?\" hỏi thời điểm lô laptop mới sẽ tới. Phản hồi \"By Thursday morning at the latest.\" nêu rõ mốc thời gian dự kiến chậm nhất (sáng thứ Năm). Hai phương án nhiễu trả lời sai loại thông tin: \"They cost $900 each.\" nêu giá tiền (\"How much\"), còn \"From our supplier in Busan.\" chỉ nguồn gửi/nơi xuất phát (\"Where from\")."
         }
       ],
       "transcriptTranslation": "Khi nào lô laptop mới sẽ tới?",
@@ -22968,7 +22968,7 @@
             "About two hours long."
           ],
           "answerIndex": 0,
-          "explanation": "Trả lời đúng người phụ trách."
+          "explanation": "Câu hỏi \"Who is leading the training session for new hires?\" hỏi người phụ trách buổi đào tạo cho nhân viên mới. Phản hồi \"Ms. Lin from Human Resources.\" chỉ rõ cả tên người lẫn bộ phận công tác, đáp ứng đúng câu hỏi \"Who\". Hai phương án nhiễu không phù hợp: \"In the main auditorium.\" chỉ nơi tổ chức (\"Where\"), còn \"About two hours long.\" nêu thời lượng buổi học (\"How long\")."
         }
       ],
       "transcriptTranslation": "Ai đang chủ trì buổi đào tạo cho nhân viên mới?",
@@ -23015,7 +23015,7 @@
             "In the third-floor lounge."
           ],
           "answerIndex": 0,
-          "explanation": "Nêu đúng lý do gián tiếp."
+          "explanation": "Câu hỏi \"Why was the client presentation postponed?\" hỏi lý do buổi thuyết trình với khách hàng bị hoãn. Phản hồi \"The director had to catch an early flight.\" là lý do gián tiếp đúng ngữ cảnh công việc (giám đốc phải đi chuyến bay sớm nên phải dời lịch). Hai phương án nhiễu bị loại vì \"Yes, we presented the slides.\" dùng bẫy Yes/No kèm lặp từ \"present/presented\" sai thì và sai ý, còn \"In the third-floor lounge.\" chỉ địa điểm (\"Where\")."
         }
       ],
       "transcriptTranslation": "Tại sao buổi thuyết trình cho khách hàng bị hoãn?",
@@ -23238,7 +23238,7 @@
             "Yesterday afternoon."
           ],
           "answerIndex": 0,
-          "explanation": "Đồng ý giúp đỡ tự nhiên."
+          "explanation": "Câu hỏi \"Could you help me carry these boxes to the storage room?\" là lời nhờ giúp đỡ lịch sự. Phản hồi \"Sure, let me grab the cart first.\" chấp nhận lời nhờ một cách tự nhiên và hợp ngữ cảnh (đi lấy xe đẩy để chở thùng). Hai phương án nhiễu không đáp lại yêu cầu giúp đỡ: \"They are made of cardboard.\" mô tả chất liệu thùng (gợi liên tưởng \"boxes\"), còn \"Yesterday afternoon.\" nêu mốc thời gian trong quá khứ."
         }
       ],
       "transcriptTranslation": "Bạn có thể giúp tôi mang mấy thùng này vào kho không?",
@@ -23359,7 +23359,7 @@
             "At the Italian restaurant."
           ],
           "answerIndex": 1,
-          "explanation": "Phản hồi đồng ý với lời đề nghị."
+          "explanation": "Câu hỏi \"Why don't we review the sales figures after lunch?\" dùng cấu trúc \"Why don't we...\" để đưa ra lời rủ/đề nghị, KHÔNG phải hỏi nguyên nhân \"tại sao\". Phản hồi \"That sounds like a good idea.\" đồng tình tự nhiên với lời gợi ý này. Phương án \"Because the figures are wrong.\" là bẫy kinh điển: bắt chước câu trả lời \"Because...\" cho câu hỏi bắt đầu bằng \"Why\" và lặp lại từ \"figures\", còn \"At the Italian restaurant.\" chỉ địa điểm (\"Where\")."
         }
       ],
       "transcriptTranslation": "Tại sao chúng ta không xem lại số liệu bán hàng sau bữa trưa nhỉ?",
