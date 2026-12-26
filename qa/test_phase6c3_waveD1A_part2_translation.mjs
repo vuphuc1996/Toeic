@@ -9,8 +9,14 @@ const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
-const NON_TARGET_COUNT = 317;
-const EXPECTED_NON_TARGET_DIGEST = "c0cde22decbd8ba0cdc3df465b85498c0d80aee54678c16fe6219ea37789686e";
+const D1B_TARGET_IDS = new Set([
+  "lr-part2-51", "lr-part2-52", "lr-part2-53", "lr-part2-54", "lr-part2-55",
+  "lr-part2-57", "lr-part2-58", "lr-part2-59", "lr-part2-60", "lr-part2-61",
+  "lr-part2-62", "lr-part2-63", "lr-part2-64", "lr-part2-65", "lr-part2-66",
+  "lr-part2-67", "lr-part2-68", "lr-part2-69", "lr-part2-70"
+]);
+const NON_TARGET_COUNT = 298;
+const EXPECTED_NON_TARGET_DIGEST = "d14010bf9606e66bb8370e20f49944994b8aa4c9ba03c98aa9c3dafea393c9d5";
 
 const EXPECTED_TARGETS = {
   "lr-part2-31": {
@@ -346,101 +352,6 @@ const EXPECTED_PROTECTED_SUBSET = {
     "transcriptTranslation": "Khách nên đỗ xe ở đâu trong thời gian sửa chữa? — Trong nhà để xe đối diện lối vào chính.",
     "sha256": "59dacc1a3e50ce8776c794581c3b38337ee4cfc8309c97d2b8c532e3893087c7"
   },
-  "lr-part2-51": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "When does the morning shuttle to the airport depart?",
-    "sha256": "168cd744e931b021aaf08ca090bbd9f837c336bc1d8201c700f2fa8f7cb1b4f8"
-  },
-  "lr-part2-52": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Where should I put the signed purchase orders?",
-    "sha256": "363c84320ac1226daf8951d3dd85b101b0c2967d414109e4f6ae01f131822eaa"
-  },
-  "lr-part2-53": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Who approved the new travel reimbursement policy?",
-    "sha256": "10ffbdd6744e101b832b244641f3cf7edd1fde4ee4b0f07ce72d62c9581498be"
-  },
-  "lr-part2-54": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Would you like me to reserve a larger conference room?",
-    "sha256": "a74a5e431c06a26079354659ef8373d967b217d5d5af483eeca437f3206a6d77"
-  },
-  "lr-part2-55": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Why was the product launch pushed back to May?",
-    "sha256": "89baf1450bb056e427b502f3f3b4f0788a19cccb6fde6c55803d8bdbfeed2674"
-  },
-  "lr-part2-57": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Didn't the technician already inspect the elevator?",
-    "sha256": "aa2ddd8db7f66a0e4381acf9f35f86b82fedddeb66116f93404c5356aac5bc58"
-  },
-  "lr-part2-58": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Should we ship the samples by sea or by air?",
-    "sha256": "4f1287749058ed5892c3618317add15f47652cf5460503c1bcba4bdbf012ef4a"
-  },
-  "lr-part2-59": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Have you heard whether our booth location changed?",
-    "sha256": "b475f32fd8ea5f49963f416e6a3b0789f44e21a0f6980442671d26bfe3b4c3ea"
-  },
-  "lr-part2-60": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Could you double-check the totals on Page 3?",
-    "sha256": "b520a61b052c714d8e9eb17a8d04be74adb25367e12ffe9674b8fbb8285fe7a4"
-  },
-  "lr-part2-61": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "When did the new quality inspector start?",
-    "sha256": "621eab7e9054b2f05293725882fac2acaabaf572f63ac7ac00d82a9e5e206c5a"
-  },
-  "lr-part2-62": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Where is the nearest pharmacy to the hotel?",
-    "sha256": "4fe2d741b0eced57c7cc564cd171d9dcc93250707f5d0ac84425a12263b4d42c"
-  },
-  "lr-part2-63": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Who will chair tomorrow's budget committee?",
-    "sha256": "c04558715b61158cd4d118921cabb715bc71a9fefe895262e67747367add1f29"
-  },
-  "lr-part2-64": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Would you like me to forward the revised floor plan?",
-    "sha256": "5180e9b75383a6d44bf0847ebf4094540062486872ab3e894bb4fbc5217958a4"
-  },
-  "lr-part2-65": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Why didn't the printer receive my document?",
-    "sha256": "62c9a5673b6880f34def20ed363c1d1d9b9f380a4c4cd8208fa2f1698e37e0c0"
-  },
-  "lr-part2-66": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "How soon can the lab deliver the test report?",
-    "sha256": "7406cd154e093cc883bf15b0d9b253b39d553ea0c89dcfbb4e7f673394d038dd"
-  },
-  "lr-part2-67": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Aren't you flying to Singapore this Thursday?",
-    "sha256": "5d1fbd5d4c78dae51e1b916d1cb2735967af7c54fddb44ded16b8bc32ff43de2"
-  },
-  "lr-part2-68": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Should we order boxed lunches or a buffet?",
-    "sha256": "a4cdeccd3a7d490f9c4f3522d54699836fbb6a18c604d3ae94128bd617f52aee"
-  },
-  "lr-part2-69": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Have all forty badges been printed yet?",
-    "sha256": "4371857c09146fad1d257ba403e803850b92a1eae8aa60ad1c0091e0a980faa4"
-  },
-  "lr-part2-70": {
-    "editorialStatus": "missing",
-    "transcriptTranslation": "Could you lock the supply closet before leaving?",
-    "sha256": "705977f80b98ff3882bd5d37e2da600c4be791a8d40b328efa8ee0a6c3e7021c"
-  },
   "lr-part2-56": {
     "editorialStatus": "archived-duplicate",
     "transcriptTranslation": "How many copies of the handout should I print?",
@@ -568,7 +479,7 @@ async function main() {
   assert(byId.get('lr-part2-50').transcriptTranslation.includes('đỗ xe'), 'lr-part2-50 (DEC-03) must preserve parking ticket meaning');
 
   // === NON-TARGET DIGITS & EXPLICIT EXCLUSIONS (14, 15, 16) ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D1B_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');
