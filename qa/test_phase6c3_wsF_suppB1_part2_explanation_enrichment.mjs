@@ -31,16 +31,17 @@ function dirTreeDouble(dir) {
 }
 
 const EXPECTED_MANIFEST_VERSION = '2.96.6';
-const EXPECTED_MANIFEST_SHA1 = 'ce0009dba00595bf278ede7595b9f7eb64b447c7';
-const EXPECTED_MANIFEST_SHA256 = 'ec74c671ca082cacf1872584521eb530aafcd4b7ec25b5d2eee5c986e8d1d94f';
-const EXPECTED_DATA_AGG_SHA256 = '93a913dad8c8ea6cbc7fa6f1efbc98337d6b47b10eb5931ac8b4d37eb01fa68f';
+const EXPECTED_MANIFEST_SHA1 = 'ebdb1d326002ddda6f2245aebb4759d2f6d0a360';
+const EXPECTED_MANIFEST_SHA256 = '19d1f6efc26f34a5bdafd061e2902e0bb8311ae26ef40df82c993307aa9b349d';
+const EXPECTED_DATA_AGG_SHA256 = '3600c1c9bd1330e63f7b07b7d95a873afad6cf351e40c8725aa70f7cea202da5';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
 
 const WS_F_SUPP_B2_TARGET_IDS = new Set([
   "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
 ]);
-const EXPECTED_NON_TARGET_COUNT = 300;
-const EXPECTED_NON_TARGET_DIGEST = '36780d5d5f3447679363ca21a8da029a1c16d804de125062788dac861f092d49';
+const WS_F_SUPP_B3_TARGET_IDS = new Set(["lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10"]);
+const EXPECTED_NON_TARGET_COUNT = 290;
+const EXPECTED_NON_TARGET_DIGEST = 'cb4f67e5f204fecd92f5b1aa3e0501633844c166f86bc1139b0ca3eb7f22721d';
 
 // Strictly excluded records (must remain byte-identical)
 const EXPECTED_LR_PART2_18_SHA256 = '757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed';
@@ -393,7 +394,7 @@ function run() {
   }
 
   // 28-29: Non-target byte-identical verification (includes 58 Core b58, 91 reserve, 6 archived, Part 3/4 supp, lr-part2-18, lr-part2-56)
-  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(
     sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

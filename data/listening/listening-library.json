@@ -23411,7 +23411,7 @@
             "The weather is bad"
           ],
           "answerIndex": 1,
-          "explanation": "Chuyến bay của ông Sato bị trễ 2 tiếng."
+          "explanation": "Câu hỏi tìm nguyên nhân buổi ăn trưa bị dời lịch. Người nữ báo 'Mr. Sato from Tokyo just texted that his flight is delayed by two hours', và người nam xác nhận họ hẹn gặp ông ấy ăn trưa lúc 12:30 ở Harbor Grill. Như vậy, chuyến bay của ông Sato (một khách hàng) bị trễ 2 tiếng là lý do khiến cuộc hẹn phải lùi giờ ('flight is delayed' tương ứng với 'A client's flight is delayed'). Các lựa chọn nhà hàng đóng cửa, David bị ốm hay thời tiết xấu đều không được nhắc tới trong đoạn hội thoại."
         },
         {
           "question": "What time was the original reservation?",
@@ -23422,7 +23422,7 @@
             "2:00 P.M."
           ],
           "answerIndex": 1,
-          "explanation": "Nam nói 'lunch at 12:30'."
+          "explanation": "Câu hỏi hỏi giờ đặt bàn ban đầu trước khi dời lịch. Người nam nói rõ 'we were supposed to meet him for lunch at 12:30 at Harbor Grill', cho thấy lịch hẹn gốc là 12:30 chiều ('12:30 P.M.'). Cần tránh nhầm với mốc 2:00 P.M. vì đó là giờ mới mà người nữ đề nghị dời sang ('move our reservation to 2:00 P.M.'), còn 11:30 A.M. và 1:30 P.M. không có trong hội thoại."
         },
         {
           "question": "What will the man do next?",
@@ -23433,7 +23433,7 @@
             "Cancel the flight"
           ],
           "answerIndex": 1,
-          "explanation": "Nữ nhờ 'Could you call the restaurant and move our reservation to 2:00 P.M.?'"
+          "explanation": "Câu hỏi hỏi hành động tiếp theo của người nam (David). Người nữ phân công rõ ràng: 'Could you call the restaurant and move our reservation to 2:00 P.M.? I'll update the calendar invite.' Như vậy, người nam sẽ gọi điện cho nhà hàng ('Call the restaurant') để dời lịch. Đừng nhầm với 'Update the calendar' vì đó là việc người nữ tự nhận làm ('I'll update the calendar invite'), còn đón ông Sato hay hủy chuyến bay không hề được nhắc tới."
         }
       ],
       "transcriptTranslation": "Nữ: Chào David, ông Sato từ Tokyo vừa nhắn chuyến bay bị trễ 2 tiếng. Nam: Ôi, chúng ta hẹn ăn trưa lúc 12:30 ở Harbor Grill. Nữ: Đúng rồi. Bạn gọi nhà hàng dời bàn sang 2 giờ chiều nhé? Mình sẽ cập nhật lịch mời.",
@@ -23489,7 +23489,7 @@
             "The delivery was late"
           ],
           "answerIndex": 1,
-          "explanation": "Họ giao nhầm khổ legal thay vì khổ letter."
+          "explanation": "Câu hỏi tìm vấn đề mà người nữ nêu ra về lô giấy. Cô ấy cho biết 'they sent legal-size paper instead of standard letter size', tức là nhà cung cấp đã giao nhầm khổ legal thay vì khổ letter tiêu chuẩn ('The wrong paper size was delivered'). Không phải chỉ nhận được hai thùng vì thực tế đã tới 5 thùng ('five boxes arrived'), và đoạn hội thoại cũng không nói máy in hỏng hay giao hàng trễ."
         },
         {
           "question": "How many boxes were delivered?",
@@ -23500,7 +23500,7 @@
             "Ten"
           ],
           "answerIndex": 2,
-          "explanation": "Nữ nói 'five boxes arrived'."
+          "explanation": "Câu hỏi hỏi số lượng thùng giấy đã được giao. Người nữ trả lời trực tiếp 'five boxes arrived this morning', khớp chính xác với đáp án 'Five'. Các con số hai, ba hay mười thùng không xuất hiện trong lời thoại."
         },
         {
           "question": "Why do they need the issue fixed before Friday?",
@@ -23511,7 +23511,7 @@
             "An inventory audit"
           ],
           "answerIndex": 1,
-          "explanation": "Nam nhắc 'before Friday's report printing'."
+          "explanation": "Câu hỏi hỏi lý do cần xử lý sai sót trước thứ Sáu. Người nam nói rõ mục đích liên hệ nhà cung cấp: 'so they can swap them before Friday's report printing', nghĩa là phải đổi đúng khổ giấy trước buổi in báo cáo vào thứ Sáu ('Report printing'). Việc chuyển văn phòng, khách hàng đến thăm hay kiểm kê hàng tồn kho đều không được đề cập."
         }
       ],
       "transcriptTranslation": "Nam: Lô giấy cho phòng photo đã tới chưa? Nữ: Tới 5 thùng sáng nay rồi, nhưng họ giao nhầm khổ legal thay vì khổ letter chuẩn. Nam: Liên hệ nhà cung cấp ngay để họ đổi lại trước buổi in báo cáo thứ Sáu nhé.",
@@ -23567,7 +23567,7 @@
             "One week"
           ],
           "answerIndex": 1,
-          "explanation": "Nam nói 'for three nights'."
+          "explanation": "Câu hỏi hỏi thời gian lưu trú của người nam tại khách sạn. Khi làm thủ tục nhận phòng, người nam xác nhận 'I booked a standard queen room for three nights', nên thời gian ở là 3 đêm ('Three nights'). Các mốc hai đêm, bốn đêm hay một tuần không đúng với thông tin đặt phòng."
         },
         {
           "question": "Why did the man receive an upgrade?",
@@ -23578,7 +23578,7 @@
             "It is his birthday"
           ],
           "answerIndex": 1,
-          "explanation": "Nữ nói 'Because you're a Gold member'."
+          "explanation": "Câu hỏi hỏi lý do người nam được nâng hạng phòng miễn phí. Người nữ giải thích trực tiếp 'Because you're a Gold member, we've upgraded you to a river-view suite at no extra charge.' Vì vậy, lý do là anh ấy là thành viên hạng Gold ('He is a Gold member'). Không phải do phòng cũ chưa sạch, không phải anh ấy trả thêm tiền ('at no extra charge'), và sinh nhật cũng không được nhắc tới."
         },
         {
           "question": "Where is breakfast served?",
@@ -23589,7 +23589,7 @@
             "In the room only"
           ],
           "answerIndex": 1,
-          "explanation": "Nữ nói 'on the second floor'."
+          "explanation": "Câu hỏi hỏi địa điểm phục vụ bữa sáng. Ở cuối lời thoại, người nữ cung cấp thông tin 'Breakfast is served from 6:30 to 10:00 A.M. on the second floor.' (6:30–10:00 sáng tại tầng hai), khớp trực tiếp với 'On the second floor'. Không phải tầng một, cạnh hồ bơi hay chỉ phục vụ trong phòng."
         }
       ],
       "transcriptTranslation": "Nữ: Chào mừng tới Riverside Hotel, nhận phòng tên Chen ạ? Nam: Đúng rồi, tôi đặt phòng tiêu chuẩn 3 đêm. Nữ: Vì anh là thành viên Gold, chúng tôi nâng hạng miễn phí lên suite hướng sông. Bữa sáng phục vụ 6:30–10:00 ở tầng 2.",
@@ -23645,7 +23645,7 @@
             "The internet is down"
           ],
           "answerIndex": 1,
-          "explanation": "Máy chiếu không hiển thị hình ảnh."
+          "explanation": "Câu hỏi hỏi sự cố đang xảy ra trong phòng 302. Người nam nói với Sarah: 'the projector in Room 302 isn't displaying anything when I plug in my laptop', nghĩa là máy chiếu không hiển thị hình ảnh khi cắm máy tính xách tay ('isn't displaying anything' tương đương 'not displaying an image'). Đoạn hội thoại không nói hết pin laptop, phòng bị khóa hay mất mạng Internet."
         },
         {
           "question": "What caused the issue?",
@@ -23656,7 +23656,7 @@
             "No power outlet"
           ],
           "answerIndex": 0,
-          "explanation": "Nữ phát hiện 'the HDMI cable is loose'."
+          "explanation": "Câu hỏi hỏi nguyên nhân gây ra sự cố máy chiếu. Sau khi kiểm tra, người nữ phát hiện 'Oh, the HDMI cable is loose' và đề nghị lấy dây dự phòng từ tủ IT. Điều này khẳng định nguyên nhân là dây cáp HDMI bị lỏng ('A loose HDMI cable'), chứ không phải cháy bóng đèn chiếu, sai phần mềm hay không có ổ cắm điện."
         },
         {
           "question": "When does the client call start?",
@@ -23667,7 +23667,7 @@
             "In an hour"
           ],
           "answerIndex": 1,
-          "explanation": "Nam nói 'starts in ten minutes'."
+          "explanation": "Câu hỏi hỏi khi nào cuộc gọi với khách hàng bắt đầu. Người nam nói rõ 'our client call starts in ten minutes, so I appreciate the quick fix', cho thấy còn 10 phút nữa là đến giờ họp ('In 10 minutes'). Các mốc 5 phút, 30 phút hay một giờ đều không khớp với lời thoại."
         }
       ],
       "transcriptTranslation": "Nam: Sarah ơi, máy chiếu phòng 302 không lên hình khi mình cắm laptop. Nữ: Để mình xem. Ồ, dây HDMI bị lỏng. Thử lấy dây dự phòng trong tủ IT nhé. Nam: Tuyệt, 10 phút nữa họp khách hàng rồi.",
@@ -23723,7 +23723,7 @@
             "It is too small"
           ],
           "answerIndex": 1,
-          "explanation": "'the zipper broke'."
+          "explanation": "Câu hỏi hỏi lỗi của chiếc áo khoác mà người nữ mua. Cô ấy trình bày 'the zipper broke the first time I wore it', tức là khóa kéo bị hỏng ngay lần đầu mặc ('The zipper is broken'). Hội thoại không nhắc tới sai màu, mất nút áo hay áo quá chật."
         },
         {
           "question": "When did the woman buy it?",
@@ -23734,7 +23734,7 @@
             "Last month"
           ],
           "answerIndex": 1,
-          "explanation": "'last Saturday'."
+          "explanation": "Câu hỏi hỏi thời điểm người nữ mua chiếc áo khoác. Trong câu mở đầu, cô ấy nêu rõ 'I bought this winter jacket here last Saturday', khớp chính xác với 'Last Saturday' (thứ Bảy tuần trước). Các mốc hôm qua, hai tuần trước hay tháng trước đều sai."
         },
         {
           "question": "What does the woman want to do?",
@@ -23745,7 +23745,7 @@
             "Have it repaired"
           ],
           "answerIndex": 2,
-          "explanation": "Cô ấy chọn 'exchange' sang size M màu navy blue."
+          "explanation": "Câu hỏi hỏi mong muốn xử lý đơn hàng của người nữ. Người nam đưa ra hai phương án là đổi cái mới hoặc hoàn tiền đủ ('exchange it for a new one or issue a full refund'), và người nữ trả lời 'I'd prefer an exchange if you have a medium in navy blue.' Như vậy, cô ấy chọn đổi sang áo size M màu xanh navy ('Exchange it for a medium navy blue'), chứ không chọn hoàn tiền đầy đủ, phiếu mua hàng hay sửa áo."
         }
       ],
       "transcriptTranslation": "Nữ: Chào bạn, tôi mua áo khoác này thứ Bảy tuần trước nhưng khóa kéo bị hỏng ngay lần đầu mặc. Nam: Xin lỗi chị. Chị có hóa đơn không? Chúng tôi có thể đổi cái mới hoặc hoàn tiền đủ. Nữ: Đây ạ, tôi muốn đổi size M màu xanh navy.",
@@ -23801,7 +23801,7 @@
             "Eight"
           ],
           "answerIndex": 2,
-          "explanation": "Nữ nói 'interviewed six people'."
+          "explanation": "Câu hỏi hỏi tổng số ứng viên đã được phỏng vấn cho vị trí thiết kế đồ họa. Người nữ cho biết 'we interviewed six people and selected two finalists', nghĩa là đã phỏng vấn 6 người ('Six'). Cần tránh nhầm với con số 2 ('two finalists') vì đó là số người được chọn vào vòng cuối chứ không phải số người đã phỏng vấn."
         },
         {
           "question": "Why is Maya preferred?",
@@ -23812,7 +23812,7 @@
             "She knows video editing"
           ],
           "answerIndex": 1,
-          "explanation": "'Maya has more packaging experience'."
+          "explanation": "Câu hỏi hỏi lý do Maya được ưu tiên chọn vào vòng trao đổi cuối. Người nữ nhận xét cả hai ứng viên đều có hồ sơ năng lực tốt 'though Maya has more packaging experience', và người nam nối tiếp rằng đợt ra mắt đồ uống mùa hè cần nhãn chai mới ('needs new bottle labels'). Vì thế lợi thế của Maya là kinh nghiệm thiết kế bao bì nhiều hơn ('She has more packaging experience'), không phải đòi lương thấp hơn, đi làm ngay hay biết dựng video."
         },
         {
           "question": "When will they meet Maya?",
@@ -23823,7 +23823,7 @@
             "Friday"
           ],
           "answerIndex": 2,
-          "explanation": "'invite Maya for a final chat on Thursday'."
+          "explanation": "Câu hỏi hỏi thời điểm họ dự định gặp lại Maya. Người nam chốt kế hoạch: 'let's invite Maya for a final chat on Thursday', tức là cuộc trò chuyện cuối diễn ra vào thứ Năm ('Thursday'). Các ngày thứ Ba, thứ Tư hay thứ Sáu không được đề cập."
         }
       ],
       "transcriptTranslation": "Nam: Chúng ta đã thu hẹp danh sách ứng viên thiết kế đồ họa chưa? Nữ: Rồi, phỏng vấn 6 người và chọn 2 người vào vòng cuối. Cả hai đều có portfolio tốt, nhưng Maya có nhiều kinh nghiệm thiết kế bao bì hơn. Nam: Vì đợt ra mắt đồ uống mùa hè cần nhãn chai mới, mời Maya trao đổi lần cuối vào thứ Năm nhé.",
@@ -23875,7 +23875,7 @@
             "Track flooding"
           ],
           "answerIndex": 1,
-          "explanation": "'due to signal maintenance'."
+          "explanation": "Câu hỏi hỏi nguyên nhân chuyến tàu nhanh lúc 3:15 đi Bristol bị hủy. Người nữ nói rõ 'my 3:15 express train to Bristol was just canceled due to signal maintenance', tức là do công tác bảo trì tín hiệu ('Signal maintenance'). Thời tiết xấu, thiếu nhân viên hay ngập đường ray đều không có trong hội thoại."
         },
         {
           "question": "What time is the next train she can take?",
@@ -23886,7 +23886,7 @@
             "4:15"
           ],
           "answerIndex": 1,
-          "explanation": "'take the 3:45 train'."
+          "explanation": "Câu hỏi hỏi giờ khởi hành của chuyến tàu thay thế mà người nữ có thể đi. Người nam hướng dẫn 'You can take the 3:45 train using the same ticket', cho biết cô ấy có thể dùng vé cũ để đi chuyến 3:45 ('3:45'). Các mốc 3:30, 4:00 và 4:15 không được nhắc tới."
         },
         {
           "question": "Where can she get a refund?",
@@ -23897,7 +23897,7 @@
             "At Bristol Station"
           ],
           "answerIndex": 1,
-          "explanation": "'here at Counter 2'."
+          "explanation": "Câu hỏi hỏi nơi người nữ có thể làm thủ tục hoàn tiền vé. Người nam nói 'or I can process a full refund here at Counter 2', xác định rõ địa điểm hoàn tiền là Quầy 2 ('At Counter 2'). Không phải chỉ hoàn trực tuyến, ở Sân ga 5 hay tại Ga Bristol."
         }
       ],
       "transcriptTranslation": "Nữ: Xin lỗi, chuyến tàu nhanh lúc 3:15 đi Bristol của tôi vừa bị hủy do bảo trì tín hiệu. Nam: Xin lỗi quý khách. Chị có thể đi chuyến 3:45 bằng vé cũ, hoặc tôi hoàn tiền đủ tại Quầy 2.",
@@ -23949,7 +23949,7 @@
             "45"
           ],
           "answerIndex": 2,
-          "explanation": "Nữ nói 'Forty-two so far'."
+          "explanation": "Câu hỏi hỏi tổng số người đã đăng ký tham gia hội thảo. Người nữ trả lời 'Forty-two so far, including three vegetarians', tức là hiện có 42 người đã đăng ký ('42'). Cần lưu ý tránh nhầm với số 3 (chỉ người ăn chay nằm trong nhóm 42) hay 39 (lấy 42 trừ đi 3, không phải tổng số người đăng ký) hoặc 45 (cộng nhầm thêm 3)."
         },
         {
           "question": "What time will lunch be delivered?",
@@ -23960,7 +23960,7 @@
             "3:00 P.M."
           ],
           "answerIndex": 1,
-          "explanation": "'deliver at 11:45 A.M.'."
+          "explanation": "Câu hỏi hỏi giờ nhà hàng FreshBite Cafe sẽ giao bữa trưa. Người nữ nói 'they can deliver at 11:45 A.M. if we confirm by 3:00 P.M. today', nên giờ giao hàng là 11:45 sáng ('11:45 A.M.'). Đừng nhầm với mốc 3:00 P.M. vì đó là hạn chót phải xác nhận đơn hàng, còn 11:15 A.M. và 12:00 P.M. không có trong hội thoại."
         },
         {
           "question": "By when must they confirm the order?",
@@ -23971,7 +23971,7 @@
             "11:45 A.M."
           ],
           "answerIndex": 0,
-          "explanation": "'confirm by 3:00 P.M. today'."
+          "explanation": "Câu hỏi hỏi hạn chót phải chốt đơn ăn trưa. Theo lời người nữ, FreshBite Cafe giao được lúc 11:45 sáng 'if we confirm by 3:00 P.M. today', nghĩa là phải xác nhận trước 3:00 chiều hôm nay ('3:00 P.M. today'). Cần phân biệt rõ với mốc 11:45 A.M. (giờ giao đồ ăn); sáng thứ Sáu hay trưa thứ Năm không đúng."
         }
       ],
       "transcriptTranslation": "Nam: Cần chốt đơn ăn trưa cho hội thảo thứ Sáu. Bao nhiêu người đăng ký rồi? Nữ: 42 người tính tới giờ, gồm 3 người ăn chay. FreshBite Cafe bảo có thể giao lúc 11:45 sáng nếu mình chốt trước 3 giờ chiều nay.",
@@ -24027,7 +24027,7 @@
             "Shuttle bus hours"
           ],
           "answerIndex": 1,
-          "explanation": "Quy định mới dùng tem QR để vào nhà xe."
+          "explanation": "Câu hỏi tìm chủ đề chính của cuộc trò chuyện. Người nữ mở đầu bằng thông báo về nhà xe nhân viên ('memo about the employee parking garage') và giải thích thay đổi: cần tem QR điện tử ('digital QR sticker') để mở cổng thay vì thẻ giấy treo gương ('paper hangtags won't open the gate anymore'). Như vậy, chủ đề chính là quy định mới để ra vào nhà xe ('New parking access rules'), không phải mở rộng bãi đỗ, tăng phí gửi xe hay giờ xe buýt đưa đón."
         },
         {
           "question": "When does the change begin?",
@@ -24038,7 +24038,7 @@
             "Next month"
           ],
           "answerIndex": 2,
-          "explanation": "'Starting Monday'."
+          "explanation": "Câu hỏi hỏi thời điểm quy định mới bắt đầu áp dụng. Người nữ nói rõ 'Starting Monday, everyone needs a digital QR sticker from security', cho thấy thay đổi có hiệu lực từ thứ Hai ('Monday'). Các mốc hôm nay, thứ Sáu hay tháng sau đều không đúng."
         },
         {
           "question": "Where can employees get the new sticker?",
@@ -24049,7 +24049,7 @@
             "At the front desk"
           ],
           "answerIndex": 1,
-          "explanation": "'from security'."
+          "explanation": "Câu hỏi hỏi nơi nhân viên có thể nhận tem QR mới. Trong câu giải thích, người nữ nói trực tiếp 'digital QR sticker from security', nghĩa là nhận từ bộ phận bảo vệ ('From security'). Hội thoại không nhắc tới phòng nhân sự (HR), nhận trực tuyến hay tại quầy lễ tân."
         }
       ],
       "transcriptTranslation": "Nữ: Bạn xem thông báo về nhà xe nhân viên chưa? Nam: Chưa, có gì thay đổi à? Nữ: Từ thứ Hai, mọi người cần tem QR điện tử từ bảo vệ. Thẻ giấy treo gương sẽ không mở được cổng nữa.",
@@ -24105,7 +24105,7 @@
             "The video banner"
           ],
           "answerIndex": 1,
-          "explanation": "'The product photos look much sharper'."
+          "explanation": "Câu hỏi hỏi điểm người nam khen ngợi ở bản thiết kế trang chủ mới. Ngay câu mở đầu, anh ấy nhận xét 'The product photos look much sharper' (ảnh sản phẩm trông sắc nét hơn hẳn), khớp trực tiếp với 'The product photos'. Màu phông chữ, trang thanh toán hay banner video đều không được nhắc tới."
         },
         {
           "question": "What change does the man suggest?",
@@ -24116,7 +24116,7 @@
             "Changing the logo"
           ],
           "answerIndex": 1,
-          "explanation": "'make it larger' cho nút Contact Us."
+          "explanation": "Câu hỏi hỏi điều chỉnh mà người nam đề xuất. Anh ấy góp ý: \"the 'Contact Us' button at the top is a bit small on mobile screens. Let's make it larger.\", tức là đề nghị làm nút 'Contact Us' lớn hơn cho dễ nhìn trên màn hình điện thoại ('Making the 'Contact Us' button larger'). Các ý thêm blog, bỏ giao diện di động hay đổi logo đều trái với nội dung hội thoại."
         },
         {
           "question": "When is the website scheduled to launch?",
@@ -24127,7 +24127,7 @@
             "Wednesday"
           ],
           "answerIndex": 2,
-          "explanation": "'before Monday's launch'."
+          "explanation": "Câu hỏi hỏi thời điểm trang web dự kiến ra mắt. Người nữ hỏi 'Anything we should adjust before Monday's launch?', cho biết lịch ra mắt là thứ Hai ('Monday'). Các ngày thứ Sáu, thứ Bảy hay thứ Tư không xuất hiện trong lời thoại."
         }
       ],
       "transcriptTranslation": "Nam: Mình đã xem bản thiết kế trang chủ mới. Ảnh sản phẩm sắc nét hơn hẳn. Nữ: Cảm ơn! Cần chỉnh gì trước khi ra mắt thứ Hai không? Nam: Một điểm thôi—nút 'Contact Us' trên cùng hơi nhỏ trên màn hình điện thoại, làm to hơn chút nhé.",

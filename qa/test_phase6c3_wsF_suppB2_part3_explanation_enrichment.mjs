@@ -26,12 +26,12 @@ function dirTreeDouble(dir) {
 }
 
 const EXPECTED_MANIFEST_VERSION = '2.96.6';
-const EXPECTED_MANIFEST_SHA1 = 'ce0009dba00595bf278ede7595b9f7eb64b447c7';
-const EXPECTED_MANIFEST_SHA256 = 'ec74c671ca082cacf1872584521eb530aafcd4b7ec25b5d2eee5c986e8d1d94f';
-const EXPECTED_DATA_AGG_SHA256 = '93a913dad8c8ea6cbc7fa6f1efbc98337d6b47b10eb5931ac8b4d37eb01fa68f';
+const EXPECTED_MANIFEST_SHA1 = 'ebdb1d326002ddda6f2245aebb4759d2f6d0a360';
+const EXPECTED_MANIFEST_SHA256 = '19d1f6efc26f34a5bdafd061e2902e0bb8311ae26ef40df82c993307aa9b349d';
+const EXPECTED_DATA_AGG_SHA256 = '3600c1c9bd1330e63f7b07b7d95a873afad6cf351e40c8725aa70f7cea202da5';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_NON_TARGET_COUNT = 324;
-const EXPECTED_NON_TARGET_DIGEST = '4d37ea275767887dda4c69ac4b92c99cc87b6273f047bb4e0add626c2744b21f';
+const EXPECTED_NON_TARGET_COUNT = 314;
+const EXPECTED_NON_TARGET_DIGEST = 'dab8b2747ad7720339320ebec664a0dab8b1577832dbb2e04658a61d01930874';
 
 const EXPECTED_LR_PART2_18_SHA256 = '757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed';
 const EXPECTED_LR_PART2_56_SHA256 = 'fc78696d8136319185199619cb7f7a69236157da9c95043d3f57f5e5c58f1cae';
@@ -44,6 +44,8 @@ const WS_F_SUPP_B1_T69_IDS = new Set([
   'lr-part2-59','lr-part2-62','lr-part2-63','lr-part2-550-02','lr-part2-550-03',
   'lr-part2-550-04','lr-part2-550-09','lr-part2-550-12'
 ]);
+
+const WS_F_SUPP_B3_TARGET_IDS = new Set(["lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10"]);
 
 const EXPECTED_TARGETS = {
   "mega-part3-02": {
@@ -662,7 +664,7 @@ function run() {
   }
   assert.equal(totalQ, 39);
 
-  const nonTargets = lis.filter(p => !targetSet.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B3_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')), EXPECTED_NON_TARGET_DIGEST);
 
