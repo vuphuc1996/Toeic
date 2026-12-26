@@ -1,0 +1,480 @@
+{
+  "phase": "6C.3.5.10",
+  "workstream": "WS-F-SUPP-B5",
+  "title": "Workstream F — Supplementary Batch 5: Final Part 4 Raw-Quote Explanation Enrichment (F3)",
+  "status": "PASS",
+  "repo": "vuphuc1996/Toeic",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "scopeLock": {
+    "authorizedPassages": 7,
+    "authorizedQuestions": 21,
+    "passageIds": [
+      "lr-part4-550-01",
+      "lr-part4-550-02",
+      "lr-part4-550-03",
+      "lr-part4-550-05",
+      "lr-part4-550-06",
+      "lr-part4-550-07",
+      "lr-part4-550-08"
+    ],
+    "authorizedFieldOnly": "questions[i].explanation",
+    "origDefectClasses": {
+      "F3": 21,
+      "F5": 0
+    },
+    "coreDf01Overlap": 0,
+    "suppB1ToB4Overlap": 0,
+    "dec03SeparateItem": {
+      "id": "lr-part2-50",
+      "sha256": "de182ce9aaa20b57b3f50204c984c0ef06cd0b8c0e184b2cf2fe18244fa85ff5",
+      "note": "Completed in WS-F-SUPP-B1, NOT a member of t69"
+    },
+    "strictExclusionsPreserved": {
+      "lr-part2-18": "757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed",
+      "lr-part2-56": "fc78696d8136319185199619cb7f7a69236157da9c95043d3f57f5e5c58f1cae"
+    }
+  },
+  "baseline": {
+    "libSha1": "e3b42f26261adc67a82d1952427cdba712d603f4",
+    "libSha256": "fefd313cfb42a7269518129c59c25f1b5fffae33c364b26ea435562506831c75",
+    "dataAggregateSha256": "89f19d8c7acd78e5b75b62a4bf154ece0d72d8326eb37ba37723978bef92c59f",
+    "assetsAggregateSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+  },
+  "postChange": {
+    "libSha1": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+    "libSha256": "23f2ec69f7fdc2dbbb0c22ff9b25849328f5c7e21cf2b13b04f9db3f23283359",
+    "libBytes": 1084424,
+    "dataAggregateCount": 89,
+    "dataAggregateSha256": "1bdbc9252c7c48c24f64e4832c73ec474df9491bc5d5f24770ba35d7e148776a",
+    "assetsAggregateCount": 13,
+    "assetsAggregateSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "manifestVersion": "2.96.6",
+    "manifestValid": 88,
+    "manifestTotal": 88,
+    "nonTargetCount": 330,
+    "nonTargetDigest": "03bc28fa144ce9750cc8442078aa397587404536bb743c7fbda1dfa220d2ffbe",
+    "answerIndexDistributionBatch": {
+      "0": 0,
+      "1": 12,
+      "2": 8,
+      "3": 1
+    }
+  },
+  "globalInvariants": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "statusCounts": {
+      "missing": 240,
+      "reserve": 91,
+      "archived": 6,
+      "other": 0
+    },
+    "qIdPresent": 46,
+    "qIdMissing": 664,
+    "df01BoilerplateResidual": 0,
+    "learnerReleaseEligibleCount": 0,
+    "editorialApprovalStatus": "NOT_AUTHORIZED",
+    "independentReviewDec09": "PENDING_NOT_REPLACED_BY_AI_QA"
+  },
+  "verification": {
+    "totalCommands": 22,
+    "passed": 22,
+    "failed": 0,
+    "commands": [
+      "wsF_suppB5",
+      "wsF_suppB4",
+      "wsF_suppB3",
+      "wsF_suppB2",
+      "wsF_suppB1",
+      "wsF_batch4",
+      "wsF_batch3",
+      "wsF_batch2",
+      "wsF_batch1",
+      "wsJ_batch4",
+      "wsJ_batch3",
+      "wsJ_batch2",
+      "wsJ_batch1",
+      "waveD2",
+      "waveD1A",
+      "waveD1B",
+      "listening_p0",
+      "waveA",
+      "waveB",
+      "waveC",
+      "npm run lint",
+      "npm run build"
+    ]
+  },
+  "targets": [
+    {
+      "id": "lr-part4-550-01",
+      "passageIndex": 327,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "338f33b98a4fc1b4fdda86deb7921fc74987dfe62209ce4025bc53fbf61d3ee2",
+          "explSha256": "21e049b1162163d0e5f87c41519e06097aa713b403a14b655afd4095968b9742",
+          "restQSha256": "0b927bd91aee1bedac1bb096208150eff98cde0670ef187edd61357d7da6a0a9",
+          "correctChoiceSha256": "c96dd81db196cca5f57bd4270bbb9d9e9d1b242d67f9364005ee1dfdc2632523",
+          "requiredCues": [
+            "Flight 214 to Singapore",
+            "Singapore"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "5893dbb8a122f7a1a83d5c98e85138a494732ab697348f8e798e0ebf7efc65b2",
+          "explSha256": "10701f79721400cbf5ba27c83d42e7e7cd4ab710a682a4b6c1b2a0eca3e3a6f0",
+          "restQSha256": "a6179196444203164162b644df3e6a8fbd62c2051d072977fdcfb4dcf9ab1f70",
+          "correctChoiceSha256": "0ab6e9f7b95691b46267a0537c8cf7976ccf17811fbbe4ba14a17e45b57bf038",
+          "requiredCues": [
+            "Boarding will begin in 15 minutes at Gate 12",
+            "Gate 12"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "f72503337253cdaf7b7d530b0af15a8d9f39c0a19b345e016050cd323f25c6b5",
+          "explSha256": "11278f83c9f91e3a531327e5cd0934246dccf3d650b517f5a7471279ff18bc99",
+          "restQSha256": "922b319761c9612014e1b12c6f33eaa494983d0a7e8b5036038d8fae562e545e",
+          "correctChoiceSha256": "a18388abbde0e8fdbe70edcff9c28d52773164a3eee685956c3b69feb4d848b2",
+          "requiredCues": [
+            "passport and boarding pass ready",
+            "for inspection"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-02",
+      "passageIndex": 328,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "d28c153b640589b1686d9b014829e73acfaa08823fb1a290413c283324f882d9",
+          "explSha256": "dd5fda8d93a87be1edc5de255d15e5ca3af633aab60c6dff544b379e389d4476",
+          "restQSha256": "dec31e511b6d91786f2d9f6a983a2c13fd17645e271c7b0cfec9d23676868cc4",
+          "correctChoiceSha256": "a2420e973c5db7d693a4664702ed53fd44958192d3eb34ea24c7969ec8f8bfe6",
+          "requiredCues": [
+            "Monday through Saturday",
+            "8:00 A.M. to 6:00 P.M."
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "9fccd40e540879313137b24cf5ea90518a32e13cca2a641980ff1edee6c79ac4",
+          "explSha256": "d236145de486b1c3aa1a2a1dc57b02730acda875ae3dd0dc4a9fa881653847ca",
+          "restQSha256": "0b51298ff6e2e75958b231790b54472bc451dcb9ce2d7e173a57f7adacb378e2",
+          "correctChoiceSha256": "103ec7f899578483171306160a0aa21ed6bb3c2c7f3ec6e3a291e00a34954152",
+          "requiredCues": [
+            "For billing and insurance questions, press 2",
+            "press 2"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "e0ad91aba2b47ee6410123671bae662d76e2a566c8e578d1260732b04d55c659",
+          "explSha256": "822d3580b809c4244d755c363948745b3fa4c5ce0dad8d8c7fe49d0c2292e270",
+          "restQSha256": "5cb9893f3b09cdfcbef95f1ccd154991f5c90573ef7ecff7dd807f0ebd4e7995",
+          "correctChoiceSha256": "180e02816272a480bd6a0e6c5539260c3cd4f3fe5f2f7b38765c92c280aa7c89",
+          "requiredCues": [
+            "stay on the line",
+            "speak with an on-call nurse"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-03",
+      "passageIndex": 329,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "ed0168de90744ef24719aa07cf0d7b8b418eeac329ea0051383d50d3133ae153",
+          "explSha256": "e80fe4d852a7d3ed6d7daf5b1269cca5069ba573ecf5cc63e1bebe618d016b21",
+          "restQSha256": "8692c8ddbe17cdde8c1a57d2d99fea1e8e8505f75577df6dd0b227c9a93dcbf0",
+          "correctChoiceSha256": "74f1b746cdef24f20260118f6bf6b653eb9ea7286f00c0d42df25d5702447dbb",
+          "requiredCues": [
+            "10:20 A.M.",
+            "the reception desk was closed"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "f1557bca198959208e523e4dcd7cd87171b788f0bd1f9801a6fc7cad9b20250d",
+          "explSha256": "610fb2707c3ebf3ee7062f3fac2bb3ec71ab2c8f8ed2acd0b620ceaa77281fbf",
+          "restQSha256": "2e24241eafe9cec8089b97daa86478ea254e83078e2847b1bb54069cd9c70339",
+          "correctChoiceSha256": "c39ba0f35502af0b4bbbe5f94b603bb9ac6d526d1182bdadadcc88179bb8c548",
+          "requiredCues": [
+            "try again tomorrow between 9:00 and 11:00 A.M.",
+            "Tomorrow between 9:00 and 11:00 A.M."
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "848b6371362ec76995dc6d83da2d6dbce55f59be2c39bda938567d8f6786c46d",
+          "explSha256": "8cbfc4f25ad794b8cda232d5430846a14409c66125483bacaf4be24065f4707c",
+          "restQSha256": "7aaddb3f8f37c09f0d79fbad4146c78ede12ef4d093321b43e9edcd24bc7cc2b",
+          "correctChoiceSha256": "63db3bb291cea24e3e7b1855ece563069f33ab9ecce4c9e0a1b80cb2bff9447d",
+          "requiredCues": [
+            "downtown depot",
+            "call us back at 555-0194 before 5:00 P.M."
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-05",
+      "passageIndex": 331,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "6c982d82393bdbd1521beea3d0dca081c63a5300ee6c7ce64ed554a4b2ae3ac9",
+          "explSha256": "cd31b664ebea2b7b5b25ad08e33441d9ccfacc001794775894ea944f0546021a",
+          "restQSha256": "e59f068a4c6e4a6f70f5f26989fb530612354484dd282de78b45d8f8b970159c",
+          "correctChoiceSha256": "2f54cf0de58024be0d25b4cc0b5b9404410da13d83ab0f0b7fea294b8fe9795b",
+          "requiredCues": [
+            "I'm pleased to introduce our keynote speaker, Dr. Elena Gomez",
+            "Small Business Summit"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "b18b171939882ad0f32bbfc377aa38b0752705e874fa534978533f72c54c1bbc",
+          "explSha256": "16921e7dbc14f6ca4de1b34453f9fcd439956196be522e079efbd0a42f06ce8b",
+          "restQSha256": "9bfeb821bd84990f549641afbe425df34f380d818fc45e7c98dd8885ef3ccf8b",
+          "correctChoiceSha256": "7332b38d133c2a8d4e2f0485a9e1c711be77b8803079f99f8bb2e0ed604221ab",
+          "requiredCues": [
+            "spent twelve years advising retail startups",
+            "12 years"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "c0d12e4359caafcac03ac604f83c98d29ac31e71d6346b30c97da262dbc070bf",
+          "explSha256": "55357ebf6e5547fdd9c3bbec071509ea7cbf7d7a47e46f9395cebdbde2ef3cc1",
+          "restQSha256": "c315c04ba8259dac09f1cdff067e46e6527ffc34ece5778504928ee0b546e089",
+          "correctChoiceSha256": "fd2c3f5f3dad56a7b5c68b061d278b1aaef93e1366256794a58529e5c8e40b6f",
+          "requiredCues": [
+            "After her talk",
+            "sign copies of her book in the lobby"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-06",
+      "passageIndex": 332,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "c5b7d140721b02468e89d3b9e92e89dbccb46418f1bb6eedc69fe1fd7d02f811",
+          "explSha256": "5a994bdde4a97e0739edc799f47077f187620adee23384db7c01bef9ad617e93",
+          "restQSha256": "6479ac0cad093608fbc22b372dda0976c6777d54b378a4a92f1bc662e822678e",
+          "correctChoiceSha256": "9c2183eb9e140443bc2d82239e420d47f61ab5c1ca22b001b142507d0549fa54",
+          "requiredCues": [
+            "switching from paper expense forms to the SpendTrack mobile app",
+            "SpendTrack"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "fed07b7cb66df901dca5d34a2c8954d17c2725c5bfc00f47b08a2f0b694cfcfa",
+          "explSha256": "796a5c27da31298d24546568321cff0616b05222794ce2e4c77d07784293b982",
+          "restQSha256": "067a18c8fa4f579a3d07bdfbda38658c6dedec852784b0d0624ad26f416a26df",
+          "correctChoiceSha256": "6b9d8b44be83965e2bb8a1958e1d158dd00e977b2e69df3e3c91ab8838feebc4",
+          "requiredCues": [
+            "take a photo of your receipt and select the project code"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "06930a1cf827a25327ae7449e0d5af9a0959c2c9a58903870fee315ceb440877",
+          "explSha256": "72628dde35800b09ac258ff13c6c431a502f4a72378b02d6921bc779b83a2d2c",
+          "restQSha256": "881e73f52248d67e7a810e2cef1351a4b848ea55f45ed08023e01dcdd8ae8aa1",
+          "correctChoiceSha256": "e21f3f372a46d4be7b49f6809fc91baefeadae004af06485518e124a142c0271",
+          "requiredCues": [
+            "All receipts for this month",
+            "old paper form by Friday"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-07",
+      "passageIndex": 333,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "46fbe1959c1d49eacee993b50e1d433a9a27df1901f490874520f460ea8c4f0c",
+          "explSha256": "cc19c7808c9c7c00451678504d8b623308ccf01f45cd7ec6c731803ec36d5c26",
+          "restQSha256": "686313d254ddf56f5493da161184b34d3cdd27b1cfb6934c3603644186b8a38a",
+          "correctChoiceSha256": "bc54807d7df55abaf214d21aef97ce35c150ce5c072cf6f287d6c790c72ab265",
+          "requiredCues": [
+            "45-minute guided tour",
+            "Harbor History Gallery"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "b9177e61889ffb6cd22be8a70782806a2e4e228bb037a925e58abe9059426444",
+          "explSha256": "838708edbae5742213dff96f2af3de4ae1a736179635ffa96e792ba2680a7ba0",
+          "restQSha256": "45c81e10c4d61e233c23b5f176816c92fcd3fd6c9e7a3fec9f5e3833f4490197",
+          "correctChoiceSha256": "590e6d23f86d0744874bade4be19960eb25f368c1e22572181ee96e65eabcd18",
+          "requiredCues": [
+            "Flash photography is not permitted",
+            "non-flash photos are welcome"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 3,
+          "origExplSha256": "a25227e73f5ffa3750e611a3bef329eda121b558940e39c038343c1a722e97d1",
+          "explSha256": "8f88140e2c3c158e2818ce43e8d1a82d7c1d6a6aa61680f0a9019efbfeddd8d3",
+          "restQSha256": "e0f376cd5732fe6ebaa92e7c2122e2cf5969b5c5a042b9a22d2cb4e8fd40e0f8",
+          "correctChoiceSha256": "7b5e13139f08bd6195431df76b7b20b8e5f893618165066c622176668107318b",
+          "requiredCues": [
+            "rooftop cafe on Floor 4",
+            "Floor 4"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    },
+    {
+      "id": "lr-part4-550-08",
+      "passageIndex": 334,
+      "part": "Part 4",
+      "editorialStatus": "missing",
+      "questions": [
+        {
+          "qi": 1,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "f760cdcdb0fd8a5ec68470b035ba014fe7b2617e769b31f0c47de44a606c48e6",
+          "explSha256": "ed1ffb26b04c0bea8ead282e39de28f0a5696dfb40046eae2468dc3fe5f62186",
+          "restQSha256": "3eb839f8e3952037f7debe28cadfbdf3bd479a21efff41290aa5a366fbc3e458",
+          "correctChoiceSha256": "7a8edac7f7f1b2ed78209c9d448d5cb61b6147c32675815eb4cc073bfd78edb2",
+          "requiredCues": [
+            "Heavy rain has caused minor flooding",
+            "Highway 9 near Exit 14"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 2,
+          "origClass": "F3",
+          "answerIndex": 1,
+          "origExplSha256": "1f4543b4c5288795ca48ccee42e51d7c17df24a1d9cbf77529d791e5434624a5",
+          "explSha256": "86dc433e057c482219e4af2aa033991cde953a0354250c3b71a8da03d640cfeb",
+          "restQSha256": "4910abf5f1c8a6e2bfe0724d61dff3419e295090cda7f2375c9e0dff4a0564ce",
+          "correctChoiceSha256": "87fe24aa4c97fe8033e087873204d5440f958ae80832dd19e386c5a0451e00f3",
+          "requiredCues": [
+            "Drivers heading downtown",
+            "advised to take Oak Avenue instead"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        },
+        {
+          "qi": 3,
+          "origClass": "F3",
+          "answerIndex": 2,
+          "origExplSha256": "9aa4c7c38bea168f34be698f6a9f6e0a3ee663dbbfbaf980f6cecff8fd53a7c0",
+          "explSha256": "03854e3ca26b20237a401f86a1b823f7080f41edcfdd946f1f59ff4fbcf07c88",
+          "restQSha256": "5ea7c6d206cf520098d4cdbb971c85a40ff00712a74c54e8a6dcbaed59d412d7",
+          "correctChoiceSha256": "8828d82e5db8762b1be72e44e468ddd95064f2a3af09fb23ea179bb66a134780",
+          "requiredCues": [
+            "City rail lines are operating on schedule",
+            "On schedule"
+          ],
+          "qaResult": "PASS",
+          "workstreamGFlag": null
+        }
+      ]
+    }
+  ]
+}

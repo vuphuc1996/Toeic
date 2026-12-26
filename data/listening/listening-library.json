@@ -24175,7 +24175,7 @@
             "Seoul"
           ],
           "answerIndex": 1,
-          "explanation": "'Flight 214 to Singapore'."
+          "explanation": "Câu hỏi hỏi điểm đến của chuyến bay 214. Ngay câu mở đầu, thông báo sân bay nêu rõ 'Attention passengers on Flight 214 to Singapore', xác định điểm đến trực tiếp là Singapore ('Singapore'). Các thành phố Tokyo, Bangkok hay Seoul không được nhắc tới trong lời thông báo."
         },
         {
           "question": "At which gate will boarding take place?",
@@ -24186,7 +24186,7 @@
             "Gate 21"
           ],
           "answerIndex": 1,
-          "explanation": "'at Gate 12'."
+          "explanation": "Câu hỏi hỏi cổng khởi hành nơi hành khách sẽ làm thủ tục lên máy bay. Thông báo cho biết 'Boarding will begin in 15 minutes at Gate 12', khẳng định đúng vị trí là Cổng 12 ('Gate 12'). Cần tránh nhầm với con số 15 ('in 15 minutes') vì đó là thời gian chờ trước khi lên máy bay, không phải số cổng."
         },
         {
           "question": "What should passengers have ready?",
@@ -24197,7 +24197,7 @@
             "Credit card"
           ],
           "answerIndex": 1,
-          "explanation": "'passport and boarding pass'."
+          "explanation": "Câu hỏi hỏi giấy tờ hành khách cần chuẩn bị sẵn. Ở câu cuối, nhân viên hướng dẫn 'Please have your passport and boarding pass ready for inspection.' Điều này khớp trực tiếp với hộ chiếu và thẻ lên máy bay ('Passport and boarding pass'), chứ không phải thẻ hành lý, tờ khai y tế hay thẻ tín dụng."
         }
       ],
       "transcriptTranslation": "Thông báo tới hành khách chuyến bay 214 đi Singapore. Việc lên máy bay sẽ bắt đầu sau 15 phút tại Cổng 12. Gia đình có trẻ nhỏ và khách hạng Thương gia lên trước. Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay.",
@@ -24245,7 +24245,7 @@
             "Weekends only"
           ],
           "answerIndex": 2,
-          "explanation": "'Monday through Saturday'."
+          "explanation": "Câu hỏi hỏi lịch ngày mở cửa của Phòng khám Nha khoa Metro. Lời nhắn tự động nêu rõ 'Our office is open Monday through Saturday from 8:00 A.M. to 6:00 P.M.' — mở cửa từ thứ Hai đến thứ Bảy ('Monday through Saturday'). Không phải cả tuần (vì không có Chủ Nhật), cũng không phải chỉ thứ Hai đến thứ Sáu hay chỉ cuối tuần."
         },
         {
           "question": "Why should a caller press 2?",
@@ -24256,7 +24256,7 @@
             "For emergency care"
           ],
           "answerIndex": 1,
-          "explanation": "'For billing and insurance questions, press 2'."
+          "explanation": "Câu hỏi hỏi lý do người gọi nên nhấn phím 2. Hệ thống menu phân nhánh cụ thể: 'To schedule or change an appointment, press 1. For billing and insurance questions, press 2.' Do đó phím 2 dành cho các thắc mắc về hóa đơn và bảo hiểm ('For billing and insurance questions'). Phím 1 mới dành cho đặt hoặc đổi lịch hẹn, còn cấp cứu nha khoa được hướng dẫn giữ máy."
         },
         {
           "question": "Who will answer if a caller stays on the line?",
@@ -24267,7 +24267,7 @@
             "A billing clerk"
           ],
           "answerIndex": 2,
-          "explanation": "'speak with an on-call nurse'."
+          "explanation": "Câu hỏi hỏi ai sẽ nghe máy nếu người gọi giữ máy khi cần cấp cứu. Cuối thông báo nêu rõ: 'If you are experiencing a dental emergency, please stay on the line to speak with an on-call nurse.' Vì vậy, y tá trực sẽ tiếp nhận cuộc gọi ('An on-call nurse'), không phải nha sĩ, lễ tân hay nhân viên tính tiền."
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi Phòng khám Nha khoa Metro. Chúng tôi mở cửa Thứ Hai đến Thứ Bảy từ 8:00 sáng đến 6:00 tối. Để đặt hoặc đổi lịch hẹn, nhấn phím 1. Về hóa đơn và bảo hiểm, nhấn phím 2. Nếu cần cấp cứu nha khoa, vui lòng giữ máy để gặp y tá trực.",
@@ -24315,7 +24315,7 @@
             "Missing phone number"
           ],
           "answerIndex": 1,
-          "explanation": "'the reception desk was closed'."
+          "explanation": "Câu hỏi hỏi nguyên nhân kiện hàng cần ký nhận chưa được giao thành công. Marcus từ RapidCourier báo rõ: 'We attempted to deliver a signed package to your office at 10:20 A.M., but the reception desk was closed.' Lý do trực tiếp là quầy lễ tân đang đóng cửa ('The reception desk was closed'), không phải sai địa chỉ, thời tiết xấu hay thiếu số điện thoại."
         },
         {
           "question": "When will the courier try again?",
@@ -24326,7 +24326,7 @@
             "In two days"
           ],
           "answerIndex": 1,
-          "explanation": "'tomorrow between 9:00 and 11:00 A.M.'."
+          "explanation": "Câu hỏi hỏi thời điểm công ty chuyển phát sẽ giao lại kiện hàng. Marcus nêu rõ kế hoạch: 'We will try again tomorrow between 9:00 and 11:00 A.M.' — giao lại vào ngày mai trong khung 9:00–11:00 sáng ('Tomorrow between 9:00 and 11:00 A.M.'). Các mốc chiều nay, thứ Hai tới hay hai ngày nữa đều sai."
         },
         {
           "question": "What can Ms. Linh do if she wants to pick it up?",
@@ -24337,7 +24337,7 @@
             "Wait until next week"
           ],
           "answerIndex": 1,
-          "explanation": "'call us back at 555-0194 before 5:00 P.M.'."
+          "explanation": "Câu hỏi hỏi cô Linh cần làm gì nếu muốn tự đến kho trung tâm lấy hàng. Lời nhắn hướng dẫn rõ điều kiện: 'If you prefer to pick it up at our downtown depot, call us back at 555-0194 before 5:00 P.M.' Vì thế cô ấy cần gọi số 555-0194 trước 5:00 chiều ('Call 555-0194 before 5:00 P.M.'), không phải gửi email hay chờ đến tuần sau."
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Marcus từ công ty chuyển phát RapidCourier gọi cho cô Linh. Chúng tôi đã cố gắng giao một kiện hàng cần ký nhận đến văn phòng của cô vào lúc 10 giờ 20 sáng, nhưng quầy lễ tân lúc đó đang đóng cửa. Chúng tôi sẽ thử giao lại vào ngày mai trong khung giờ từ 9 giờ đến 11 giờ sáng. Nếu cô muốn đến nhận hàng trực tiếp tại kho hàng khu trung tâm thành phố của chúng tôi, vui lòng gọi lại cho chúng tôi theo số 555-0194 trước 5 giờ chiều.",
@@ -24456,7 +24456,7 @@
             "To present an award"
           ],
           "answerIndex": 1,
-          "explanation": "'introduce our keynote speaker, Dr. Elena Gomez'."
+          "explanation": "Câu hỏi hỏi mục đích chính của người dẫn chương trình. Ngay sau lời chào mừng Hội nghị Doanh nghiệp nhỏ thường niên (Small Business Summit), người nói chuyển ngay sang mục tiêu chính: 'Before our first panel begins, I'm pleased to introduce our keynote speaker, Dr. Elena Gomez.' Mục đích là giới thiệu diễn giả chính ('To introduce a keynote speaker'), không phải bế mạc hội nghị, báo đổi phòng hay trao giải."
         },
         {
           "question": "How long did Dr. Gomez advise retail startups?",
@@ -24467,7 +24467,7 @@
             "20 years"
           ],
           "answerIndex": 2,
-          "explanation": "'spent twelve years advising retail startups'."
+          "explanation": "Câu hỏi hỏi thời gian Tiến sĩ Gomez đã tư vấn cho các startup bán lẻ. Phần giới thiệu tiểu sử nêu trực tiếp 'Dr. Gomez spent twelve years advising retail startups', khớp chính xác với 12 năm ('12 years'). Các mốc 5, 10 hay 20 năm không xuất hiện trong lời thoại."
         },
         {
           "question": "What will Dr. Gomez do after her talk?",
@@ -24478,7 +24478,7 @@
             "Host a dinner"
           ],
           "answerIndex": 2,
-          "explanation": "'sign copies of her book in the lobby'."
+          "explanation": "Câu hỏi hỏi việc Tiến sĩ Gomez sẽ làm sau bài phát biểu. Câu kết nêu lịch trình rõ ràng: 'After her talk, she will sign copies of her book in the lobby.' Bà sẽ ký tặng sách tại sảnh ('Sign books in the lobby'), không phải ra sân bay, chủ trì hội thảo hay tổ chức tiệc tối."
         }
       ],
       "transcriptTranslation": "Chào buổi sáng mọi người, chào mừng tới Hội nghị Doanh nghiệp nhỏ thường niên. Tôi hân hạnh giới thiệu diễn giả chính, Tiến sĩ Elena Gomez. Bà có 12 năm tư vấn cho các startup bán lẻ và mới xuất bản sách bán chạy về marketing số. Sau bài nói, bà sẽ ký tặng sách tại sảnh.",
@@ -24526,7 +24526,7 @@
             "New office hours"
           ],
           "answerIndex": 1,
-          "explanation": "'switching from paper expense forms to the SpendTrack mobile app'."
+          "explanation": "Câu hỏi hỏi thông báo chính của người quản lý trong cuộc họp. Mở đầu thông tin cập nhật, người nói cho biết 'starting next Monday, we are switching from paper expense forms to the SpendTrack mobile app.' Nội dung thông báo là chuyển sang ứng dụng di động mới để nộp chi phí ('A new mobile app for expenses'), không phải tăng lương, cấm đi công tác hay đổi giờ làm."
         },
         {
           "question": "How do employees submit receipts in the new app?",
@@ -24537,7 +24537,7 @@
             "Scan at the front desk"
           ],
           "answerIndex": 1,
-          "explanation": "'take a photo of your receipt and select the project code'."
+          "explanation": "Câu hỏi hỏi cách nhân viên nộp hóa đơn trên ứng dụng mới. Người quản lý hướng dẫn hai bước: 'Simply take a photo of your receipt and select the project code.' Như vậy, thao tác đúng là chụp ảnh hóa đơn và chọn mã dự án ('Take a photo and select a project code'), không phải gửi thư qua tài chính, gọi trợ lý hay quét ở lễ tân."
         },
         {
           "question": "When is the deadline for this month's paper forms?",
@@ -24548,7 +24548,7 @@
             "Next Monday"
           ],
           "answerIndex": 2,
-          "explanation": "'by Friday'."
+          "explanation": "Câu hỏi hỏi hạn chót nộp hóa đơn tháng này bằng mẫu giấy cũ. Cuối thông báo nêu rõ quy định chuyển tiếp: 'All receipts for this month must still be submitted using the old paper form by Friday.' Do đó hạn nộp mẫu giấy là thứ Sáu ('Friday'). Cần phân biệt rõ với 'Next Monday' vì thứ Hai tuần tới là ngày bắt đầu chuyển sang dùng ứng dụng SpendTrack, không phải hạn nộp mẫu giấy cũ."
         }
       ],
       "transcriptTranslation": "Cập nhật nhanh trước khi kết thúc: từ thứ Hai tới, chúng ta chuyển từ mẫu chi phí giấy sang ứng dụng SpendTrack. Chỉ cần chụp ảnh hóa đơn và chọn mã dự án. Mọi hóa đơn tháng này vẫn phải nộp bằng mẫu giấy cũ trước thứ Sáu.",
@@ -24596,7 +24596,7 @@
             "60 minutes"
           ],
           "answerIndex": 2,
-          "explanation": "'45-minute guided tour'."
+          "explanation": "Câu hỏi hỏi thời lượng chuyến tham quan có hướng dẫn tại bảo tàng. Hướng dẫn viên thông báo rõ 'Our 45-minute guided tour of the Harbor History Gallery will begin right here in two minutes.' Thời lượng đúng là 45 phút ('45 minutes'). Cần tránh nhầm với con số 2 phút (thời gian chờ trước khi tour bắt đầu) hay các mốc 15, 30, 60 phút."
         },
         {
           "question": "What is prohibited inside the exhibit rooms?",
@@ -24607,7 +24607,7 @@
             "Speaking loudly"
           ],
           "answerIndex": 1,
-          "explanation": "'Flash photography is not permitted'."
+          "explanation": "Câu hỏi hỏi hành vi nào bị cấm trong các phòng trưng bày. Thông báo phân biệt rất rõ: 'Flash photography is not permitted inside the exhibit rooms, though non-flash photos are welcome.' Như vậy chỉ cấm chụp ảnh có đèn flash ('Flash photography'), KHÔNG cấm mọi loại ảnh ('Taking any photos' là sai vì chụp không flash vẫn được phép)."
         },
         {
           "question": "Where is the rooftop cafe located?",
@@ -24618,7 +24618,7 @@
             "Floor 4"
           ],
           "answerIndex": 3,
-          "explanation": "'on Floor 4'."
+          "explanation": "Câu hỏi hỏi vị trí của quán cà phê tầng thượng. Ở câu cuối, hướng dẫn viên chỉ đường: 'After the tour, feel free to visit the rooftop cafe on Floor 4 for a great view of the bay.' Vị trí chính xác là Tầng 4 ('Floor 4'), không phải Tầng 1, 2 hay 3."
         }
       ],
       "transcriptTranslation": "Chào mừng tới Bảo tàng Hàng hải Thành phố. Chuyến tham quan có hướng dẫn dài 45 phút tại Phòng Lịch sử Cảng sẽ bắt đầu sau 2 phút. Không được chụp ảnh có đèn flash trong phòng trưng bày. Sau tour, mời quý khách ghé quán cà phê tầng thượng ở Tầng 4.",
@@ -24666,7 +24666,7 @@
             "A parade"
           ],
           "answerIndex": 2,
-          "explanation": "'Heavy rain has caused minor flooding'."
+          "explanation": "Câu hỏi tìm nguyên nhân gây kẹt xe trên Cao tốc 9. Phóng viên Lisa Chen tường thuật: 'Heavy rain has caused minor flooding along Highway 9 near Exit 14, slowing southbound traffic by about 20 minutes.' Nguyên nhân là ngập nhẹ do mưa lớn ('Minor flooding from heavy rain'), không phải tai nạn, thi công đường hay diễu hành."
         },
         {
           "question": "Which route is recommended for drivers going downtown?",
@@ -24677,7 +24677,7 @@
             "Harbor Bridge"
           ],
           "answerIndex": 1,
-          "explanation": "'advised to take Oak Avenue instead'."
+          "explanation": "Câu hỏi hỏi tuyến đường được khuyến nghị cho tài xế đi vào trung tâm thành phố. Bản tin đưa ra gợi ý rõ ràng: 'Drivers heading downtown are advised to take Oak Avenue instead.' Do đó tuyến thay thế nên đi là đường Oak Avenue ('Oak Avenue'), không phải đi vào Exit 14 (đoạn bị ngập) hay Harbor Bridge."
         },
         {
           "question": "How are city rail lines running?",
@@ -24688,7 +24688,7 @@
             "Half-hourly"
           ],
           "answerIndex": 2,
-          "explanation": "'operating on schedule'."
+          "explanation": "Câu hỏi hỏi tình trạng vận hành hiện tại của các tuyến tàu điện thành phố. Câu cuối bản tin xác nhận: 'City rail lines are operating on schedule.' Tức là tàu điện vẫn chạy đúng giờ ('On schedule'). Cần tránh nhầm với việc chậm 20 phút ('Delayed by 20 minutes') vì đó là ảnh hưởng đối với giao thông đường bộ hướng nam trên Cao tốc 9, không phải tàu điện."
         }
       ],
       "transcriptTranslation": "Chào buổi sáng, Lisa Chen xin gửi bản tin giao thông 7:30 sáng. Mưa lớn gây ngập nhẹ trên Cao tốc 9 gần Lối ra 14, làm chậm hướng nam khoảng 20 phút. Tài xế vào trung tâm nên đi đường Oak Avenue thay thế. Tàu điện thành phố vẫn chạy đúng giờ.",

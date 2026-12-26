@@ -26,12 +26,12 @@ function dirTreeDouble(dir) {
 }
 
 const EXPECTED_MANIFEST_VERSION = '2.96.6';
-const EXPECTED_MANIFEST_SHA1 = 'e3b42f26261adc67a82d1952427cdba712d603f4';
-const EXPECTED_MANIFEST_SHA256 = 'fefd313cfb42a7269518129c59c25f1b5fffae33c364b26ea435562506831c75';
-const EXPECTED_DATA_AGG_SHA256 = '89f19d8c7acd78e5b75b62a4bf154ece0d72d8326eb37ba37723978bef92c59f';
+const EXPECTED_MANIFEST_SHA1 = '4cae3f84a52b658cce25d2c8868cea9659c1dda3';
+const EXPECTED_MANIFEST_SHA256 = '23f2ec69f7fdc2dbbb0c22ff9b25849328f5c7e21cf2b13b04f9db3f23283359';
+const EXPECTED_DATA_AGG_SHA256 = '1bdbc9252c7c48c24f64e4832c73ec474df9491bc5d5f24770ba35d7e148776a';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_NON_TARGET_COUNT = 313;
-const EXPECTED_NON_TARGET_DIGEST = '5de3a71f4b7490045a0c9892d81560b6bdaf544aa4c495743cc26cfd6e50d4b4';
+const EXPECTED_NON_TARGET_COUNT = 306;
+const EXPECTED_NON_TARGET_DIGEST = '55ebd798db75f3611ad73854c486005cdcc4036e0369e990ef229777673cc8c6';
 
 const EXPECTED_LR_PART2_18_SHA256 = '757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed';
 const EXPECTED_LR_PART2_56_SHA256 = 'fc78696d8136319185199619cb7f7a69236157da9c95043d3f57f5e5c58f1cae';
@@ -51,6 +51,7 @@ const WS_F_SUPP_B2_T69_IDS = new Set([
   'lr-part3-10','lr-part3-11','lr-part3-12','lr-part3-13','lr-part3-14'
 ]);
 const WS_F_SUPP_B4_TARGET_IDS = new Set(["mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","lr-part4-12","lr-part4-13","lr-part4-14","lr-part4-15"]);
+const WS_F_SUPP_B5_TARGET_IDS = new Set(["lr-part4-550-01","lr-part4-550-02","lr-part4-550-03","lr-part4-550-05","lr-part4-550-06","lr-part4-550-07","lr-part4-550-08"]);
 
 const EXPECTED_TARGETS = {
   "lr-part3-550-01": {
@@ -818,7 +819,7 @@ function run() {
   assert.equal(origF2, 5);
   assert.equal(origF3, 25);
 
-  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B4_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B4_TARGET_IDS.has(p.id) && !WS_F_SUPP_B5_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')), EXPECTED_NON_TARGET_DIGEST);
 

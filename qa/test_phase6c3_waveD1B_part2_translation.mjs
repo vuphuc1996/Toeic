@@ -38,7 +38,7 @@ const WS_F_SUPP_B2_TARGET_IDS = new Set([
 const WS_F_SUPP_B4_TARGET_IDS = new Set(["mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","lr-part4-12","lr-part4-13","lr-part4-14","lr-part4-15"]);
 const NON_TARGET_COUNT = 158;
 const EXPECTED_NON_TARGET_DIGEST = "265cefb4dbd6268b843adf61d2d1da9dbd60613429666cfc288ef50542b75cb6";
-const EXPECTED_MANIFEST_SHA1 = "e3b42f26261adc67a82d1952427cdba712d603f4";
+const EXPECTED_MANIFEST_SHA1 = "4cae3f84a52b658cce25d2c8868cea9659c1dda3";
 
 const EXPECTED_TARGETS = {
   "lr-part2-51": {

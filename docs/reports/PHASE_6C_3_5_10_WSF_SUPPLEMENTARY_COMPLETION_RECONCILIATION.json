@@ -1,0 +1,283 @@
+{
+  "phase": "6C.3.5.10",
+  "title": "Workstream F — Supplementary t69 Completion Reconciliation",
+  "status": "PASS",
+  "repo": "vuphuc1996/Toeic",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "authoritativeSource": "docs/reports/PHASE_6C_2C_OWNER_DECISION_AND_SCOPE_LOCK.json",
+  "originalT69": {
+    "uniqueIds": 69,
+    "duplicates": 0,
+    "overlapWithCoreDf01B58": 0,
+    "exclusions": [
+      {
+        "id": "lr-part2-56",
+        "reason": "archived-duplicate (DEC-02)",
+        "questions": 1,
+        "sha256": "fc78696d8136319185199619cb7f7a69236157da9c95043d3f57f5e5c58f1cae"
+      },
+      {
+        "id": "lr-part2-18",
+        "reason": "F4 accurate/sufficient, retained unchanged",
+        "questions": 1,
+        "sha256": "757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed"
+      }
+    ],
+    "eligiblePassages": 67,
+    "eligibleQuestions": 155
+  },
+  "completedBatches": {
+    "B1_Part2": {
+      "phase": "6C.3.5.6",
+      "passages": 23,
+      "questions": 23,
+      "ids": [
+        "lr-part2-20",
+        "lr-part2-26",
+        "lr-part2-28",
+        "lr-part2-31",
+        "lr-part2-32",
+        "lr-part2-35",
+        "lr-part2-41",
+        "lr-part2-42",
+        "lr-part2-43",
+        "lr-part2-45",
+        "lr-part2-46",
+        "lr-part2-51",
+        "lr-part2-52",
+        "lr-part2-53",
+        "lr-part2-55",
+        "lr-part2-59",
+        "lr-part2-62",
+        "lr-part2-63",
+        "lr-part2-550-02",
+        "lr-part2-550-03",
+        "lr-part2-550-04",
+        "lr-part2-550-09",
+        "lr-part2-550-12"
+      ]
+    },
+    "B2_Part3_F2": {
+      "phase": "6C.3.5.7",
+      "passages": 13,
+      "questions": 39,
+      "ids": [
+        "mega-part3-02",
+        "mega-part3-03",
+        "mega-part3-04",
+        "lr-part3-05",
+        "lr-part3-06",
+        "lr-part3-07",
+        "lr-part3-08",
+        "lr-part3-09",
+        "lr-part3-10",
+        "lr-part3-11",
+        "lr-part3-12",
+        "lr-part3-13",
+        "lr-part3-14"
+      ]
+    },
+    "B3_Part3_F3_F2": {
+      "phase": "6C.3.5.8",
+      "passages": 10,
+      "questions": 30,
+      "ids": [
+        "lr-part3-550-01",
+        "lr-part3-550-02",
+        "lr-part3-550-03",
+        "lr-part3-550-04",
+        "lr-part3-550-05",
+        "lr-part3-550-06",
+        "lr-part3-550-07",
+        "lr-part3-550-08",
+        "lr-part3-550-09",
+        "lr-part3-550-10"
+      ]
+    },
+    "B4_Part4_F2": {
+      "phase": "6C.3.5.9",
+      "passages": 14,
+      "questions": 42,
+      "ids": [
+        "mega-part4-01",
+        "mega-part4-02",
+        "mega-part4-03",
+        "mega-part4-04",
+        "lr-part4-05",
+        "lr-part4-07",
+        "lr-part4-08",
+        "lr-part4-09",
+        "lr-part4-10",
+        "lr-part4-11",
+        "lr-part4-12",
+        "lr-part4-13",
+        "lr-part4-14",
+        "lr-part4-15"
+      ]
+    },
+    "B5_Part4_F3": {
+      "phase": "6C.3.5.10",
+      "passages": 7,
+      "questions": 21,
+      "ids": [
+        "lr-part4-550-01",
+        "lr-part4-550-02",
+        "lr-part4-550-03",
+        "lr-part4-550-05",
+        "lr-part4-550-06",
+        "lr-part4-550-07",
+        "lr-part4-550-08"
+      ]
+    }
+  },
+  "totals": {
+    "completedPassages": 67,
+    "completedQuestions": 155,
+    "remainingEligiblePassages": 0,
+    "remainingEligibleQuestions": 0,
+    "batchOverlaps": 0,
+    "missingEligibleIds": 0,
+    "remainingF2OrF3InAuthorizedT69": 0
+  },
+  "standaloneDec03": {
+    "id": "lr-part2-50",
+    "completedInPhase": "6C.3.5.6",
+    "inT69": false,
+    "sha256": "de182ce9aaa20b57b3f50204c984c0ef06cd0b8c0e184b2cf2fe18244fa85ff5"
+  },
+  "coreDf01Reference": {
+    "passages": 58,
+    "questions": 174,
+    "status": "COMPLETED_IN_PHASES_6C_3_5_1_TO_6C_3_5_4"
+  },
+  "deferredOutsideAuthorizedScope": {
+    "note": "Other active passages outside Core DF-01 b58, supplementary t69, and DEC-03 that still have terse (<60 chars) explanations remain separately deferred and are NOT claimed complete here.",
+    "activeShortPassageCount": 40,
+    "sampleIds": [
+      {
+        "id": "part3-interview-schedule",
+        "part": "Part 3",
+        "shortQuestionCount": 2
+      },
+      {
+        "id": "part3-invoice-error",
+        "part": "Part 3",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part3-facility-repair",
+        "part": "Part 3",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part4-office-announcement",
+        "part": "Part 4",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part4-conference-update",
+        "part": "Part 4",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part2-first-shuttle",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part4-warehouse-safety-briefing",
+        "part": "Part 4",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "part4-travel-service-update",
+        "part": "Part 4",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "mega-part3-01",
+        "part": "Part 3",
+        "shortQuestionCount": 3
+      },
+      {
+        "id": "lr-part2-09",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part4-06",
+        "part": "Part 4",
+        "shortQuestionCount": 3
+      },
+      {
+        "id": "lr-part2-10",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-11",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-14",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-16",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-23",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-25",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-27",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-29",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      },
+      {
+        "id": "lr-part2-33",
+        "part": "Part 2",
+        "shortQuestionCount": 1
+      }
+    ]
+  },
+  "finalState": {
+    "libSha1": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+    "libSha256": "23f2ec69f7fdc2dbbb0c22ff9b25849328f5c7e21cf2b13b04f9db3f23283359",
+    "libBytes": 1084424,
+    "dataAggregateSha256": "1bdbc9252c7c48c24f64e4832c73ec474df9491bc5d5f24770ba35d7e148776a",
+    "assetsAggregateSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "manifestVersion": "2.96.6",
+    "manifestValid": 88,
+    "manifestTotal": 88,
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "statusCounts": {
+      "missing": 240,
+      "reserve": 91,
+      "archived": 6,
+      "other": 0
+    },
+    "qIdPresent": 46,
+    "qIdMissing": 664,
+    "df01BoilerplateResidual": 0,
+    "editorialApprovalStatus": "NOT_AUTHORIZED",
+    "independentReviewDec09": "PENDING_NOT_REPLACED_BY_AI_QA",
+    "learnerReleaseEligibleCount": 0
+  }
+}
