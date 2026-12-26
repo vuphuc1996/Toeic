@@ -1,0 +1,166 @@
+{
+  "phase": "6C.3.5.4",
+  "title": "Workstream F / Wave E — Core DF-01 Completion Reconciliation",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "status": "PASS",
+  "authoritativeSource": "docs/reports/PHASE_6C_2C_OWNER_DECISION_AND_SCOPE_LOCK.json (holdReview.defectFamilies[DF-01])",
+  "authoritativeDf01Count": 58,
+  "reconciledUnionCount": 58,
+  "totalBatchedEntries": 58,
+  "overlapCount": 0,
+  "missingAuthorizedIds": [],
+  "extraIds": [],
+  "exactIdMatch": true,
+  "partBreakdown": {
+    "part3": 31,
+    "part4": 27
+  },
+  "totalQuestions": 174,
+  "answerIndexZeroPreserved": 174,
+  "vietnameseDiacriticsPresent": 174,
+  "remainingGenericBoilerplateInDf01": 0,
+  "hardcodedOptionLetterIssues": 0,
+  "explanationLengthStats": {
+    "min": 152,
+    "max": 315,
+    "avg": 228,
+    "totalChars": 39605
+  },
+  "supplementaryT69Status": "NOT_STARTED (69 passages / 157 Qs = 68 active + 1 archived lr-part2-56; separate from Core DF-01)",
+  "broaderWorkstreamFStatus": "INCOMPLETE_BY_DESIGN (Core DF-01 58/58 complete; supplementary t69 unstarted)",
+  "distinctions": {
+    "coreDf01ExplanationCompletion": "COMPLETE_58_OF_58_PASSAGES_174_OF_174_QUESTIONS",
+    "aiAssistedSemanticQa": "COMPLETE_174_OF_174_ZERO_SUSPECTED_MISMATCHES",
+    "regressionBuildVerification": "PASS_17_OF_17",
+    "answerKeyVerificationWorkstreamG": "PENDING (all 174/174 remain at answerIndex 0 awaiting choice reordering/verification)",
+    "dec09IndependentSecondPersonReview": "PENDING",
+    "editorialApproval": "NOT_AUTHORIZED",
+    "learnerRelease": "NOT_RELEASED (eligibleCount = 0; allowlist approved/verified)"
+  },
+  "literalLocationProperNounNote": "lr-part4-60 Q3 quotes source airport exit name Exit B (not an option-position letter reference)",
+  "postWsJNote": "All 174 explanations authored and verified against final post-Workstream-J transcripts and translations (including lr-part3-74 from WS-J Batch 4)",
+  "batches": [
+    {
+      "batch": "batch1",
+      "passages": 15,
+      "part3": 8,
+      "part4": 7,
+      "questions": 45,
+      "explanationLen": {
+        "min": 158,
+        "max": 315,
+        "avg": 221
+      },
+      "ids": [
+        "lr-part3-51",
+        "lr-part3-52",
+        "lr-part3-53",
+        "lr-part3-54",
+        "lr-part3-55",
+        "lr-part3-56",
+        "lr-part3-57",
+        "lr-part3-58",
+        "lr-part4-41",
+        "lr-part4-42",
+        "lr-part4-43",
+        "lr-part4-44",
+        "lr-part4-45",
+        "lr-part4-46",
+        "lr-part4-47"
+      ]
+    },
+    {
+      "batch": "batch2",
+      "passages": 15,
+      "part3": 8,
+      "part4": 7,
+      "questions": 45,
+      "explanationLen": {
+        "min": 152,
+        "max": 289,
+        "avg": 237
+      },
+      "ids": [
+        "lr-part3-59",
+        "lr-part3-60",
+        "lr-part3-61",
+        "lr-part3-62",
+        "lr-part3-63",
+        "lr-part3-64",
+        "lr-part3-65",
+        "lr-part3-66",
+        "lr-part4-48",
+        "lr-part4-49",
+        "lr-part4-50",
+        "lr-part4-51",
+        "lr-part4-52",
+        "lr-part4-53",
+        "lr-part4-54"
+      ]
+    },
+    {
+      "batch": "batch3",
+      "passages": 15,
+      "part3": 8,
+      "part4": 7,
+      "questions": 45,
+      "explanationLen": {
+        "min": 165,
+        "max": 283,
+        "avg": 228
+      },
+      "ids": [
+        "lr-part3-67",
+        "lr-part3-68",
+        "lr-part3-69",
+        "lr-part3-70",
+        "lr-part3-71",
+        "lr-part3-72",
+        "lr-part3-73",
+        "lr-part3-74",
+        "lr-part4-55",
+        "lr-part4-56",
+        "lr-part4-57",
+        "lr-part4-58",
+        "lr-part4-59",
+        "lr-part4-60",
+        "lr-part4-61"
+      ]
+    },
+    {
+      "batch": "batch4",
+      "passages": 13,
+      "part3": 7,
+      "part4": 6,
+      "questions": 39,
+      "explanationLen": {
+        "min": 181,
+        "max": 290,
+        "avg": 225
+      },
+      "ids": [
+        "lr-part3-75",
+        "lr-part3-76",
+        "lr-part3-77",
+        "lr-part3-78",
+        "lr-part3-79",
+        "lr-part3-80",
+        "lr-part3-81",
+        "lr-part4-62",
+        "lr-part4-63",
+        "lr-part4-64",
+        "lr-part4-65",
+        "lr-part4-66",
+        "lr-part4-67"
+      ]
+    }
+  ],
+  "finalListeningSha1": "23d1b5a904c7ca46805b8f4ea37e59561181b82a",
+  "finalListeningSha256": "af632934de7a1e9630ecedd0a9b4fe6210056e8c7b38162e3bd63c3d05231c61",
+  "finalDataAggregateSha256": "fdbe18401d8868021f7e34e7b2606fa6b4fa578b71d7455701229535da97810b",
+  "finalProtectedMediaSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+  "manifestVersion": "2.96.6",
+  "manifestEntriesValid": 88
+}

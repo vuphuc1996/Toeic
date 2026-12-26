@@ -8,7 +8,7 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = "ca5a085db6d92f445765125eccd1d184f319e269";
+const EXPECTED_MANIFEST_SHA1 = "23d1b5a904c7ca46805b8f4ea37e59561181b82a";
 const WS_J_BATCH1_TARGET_IDS = new Set([
   "part3-budget-review","part3-interview-arrangement","part3-software-upgrade","part4-safety-announcement","part4-product-launch",
   "part3-shipping-delay","part3-business-trip","part3-interview-schedule","part3-invoice-error","part3-facility-repair",
@@ -1920,7 +1920,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is wrong on the third floor?",
     "promptSha256": "2dcaba2bd9631e47662b5150e0179bd528a4145d9bc60ea62cb1379033a5a5f3",
     "qid": null,
-    "restQSha256": "5a7239027bf72a9c022530b05deb9fcd728a91c609a5607c73598feddb9c77db"
+    "restQSha256": "ec1eeefccd2ddaa5193799b6c887218d427b0af5cfaef9b3c2a29292e25f301c"
   },
   {
     "passageId": "lr-part3-75",
@@ -1931,7 +1931,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where is the technician right now?",
     "promptSha256": "751c26bfa14364dec7acd2d2f4ad933badb84e602bc19aa386d4a981a8b6d8ca",
     "qid": null,
-    "restQSha256": "8c57b38592a6bb57a43735791f806e5e82f2ba16467f5a835f1c02b44dcddee1"
+    "restQSha256": "f16ad012b681b0dde5aaed41f3e68e63f2143ada99a7cd7f38610d17c471f9d7"
   },
   {
     "passageId": "lr-part3-75",
@@ -1942,7 +1942,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why shouldn't they open the windows?",
     "promptSha256": "12ba6f4fd563da528a41c4d6ea9c716b0f616ef645ce6680a73de0551f4ce13a",
     "qid": null,
-    "restQSha256": "c9385b944802f5fd4b889cc2eaf189c1854ef833d6974faca806bb8d63c82ba6"
+    "restQSha256": "98e3b314df5f3ca9b71aa6fec3a6cc23b72d894ebc18964a18e2daa4a7fcd3a4"
   },
   {
     "passageId": "lr-part3-76",
@@ -1953,7 +1953,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How much does the wireless keyboard cost?",
     "promptSha256": "f76e58831bbf8c30ccb7a6563ad4e60fac48b8ddcb98e32740fd6fd01a940d46",
     "qid": null,
-    "restQSha256": "15b156fe0638c92f614e43b20343a400cb36f6abbb1666eaa5edd4d6c9f13443"
+    "restQSha256": "e7826a0735a09372c8f3d68676101df8cce905debfcd36b5177641f39b54ef81"
   },
   {
     "passageId": "lr-part3-76",
@@ -1964,7 +1964,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How much is left on the second gift card?",
     "promptSha256": "50978ade09f9a7ec246e9865ab647f5618ea1f195426d3cf95143af4aac86f4f",
     "qid": null,
-    "restQSha256": "7ef8a775e478c3c8c9b5fc35dbfc3dd79704996131a3549992fd1084831dcb99"
+    "restQSha256": "46ea012262746a186e7e1240874470a677692f11175d948a3ff1a055e33fb699"
   },
   {
     "passageId": "lr-part3-76",
@@ -1975,7 +1975,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How will the man pay the remaining $17?",
     "promptSha256": "2e3764b868654f97dba74ba1bfd7bf5f053b71060c56362ec12975ec4120b229",
     "qid": null,
-    "restQSha256": "c83d610d67193da9876fa7e17fe207e1f001e0d0425e4bc7b5de19be24bbff75"
+    "restQSha256": "f9d947c8913c94296f35a6047a2d08fe8a88d77cd7e101fba79c449ae5e89d94"
   },
   {
     "passageId": "lr-part3-77",
@@ -1986,7 +1986,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What did the man forget to do after passing the quiz?",
     "promptSha256": "4752c6f194a7157c0a75f71da11d024c06c2695acaa687dd5dd831ef577a2e44",
     "qid": null,
-    "restQSha256": "043cd8dfba06db28e9178278d2c42968db93a676ffe71b660fb686822c15646d"
+    "restQSha256": "9efcdf4382181ff3ea2be3ad1a05f0422a8807f8c4f268c55f4f036eef52ef05"
   },
   {
     "passageId": "lr-part3-77",
@@ -1997,7 +1997,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When is HR's deadline?",
     "promptSha256": "e93ae38ced1c7cbc50a077ca3335b3b85270571288825639b5491b1e09cd81bb",
     "qid": null,
-    "restQSha256": "1550b15b1616a81352cce8c44edfbc5db987eacb5219aecce67300183a7abb5c"
+    "restQSha256": "6d1dd6b3ee49b0037656d45a1db19f043725fd665398361f99e7df975e2fc3a6"
   },
   {
     "passageId": "lr-part3-77",
@@ -2008,7 +2008,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where can the man find his certificate now?",
     "promptSha256": "2edd8d0ce31f95e626770e05ff88b32c66aa57f9e8f0145e8fec4ba95541cf6a",
     "qid": null,
-    "restQSha256": "f9f22b3ff8a4c864db083957548f6e47677550dff016ff5190603f3caee3cfd7"
+    "restQSha256": "d599dd99a3058b5ac5876c05edb153c06a437753b4ff5c98e1d6a0f0a39101ce"
   },
   {
     "passageId": "lr-part3-78",
@@ -2019,7 +2019,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where is the man calling from?",
     "promptSha256": "4503c85db7d4e7b68cbb718934e6776f96ed8b46bf12e2cfc7d3259fb75d4afd",
     "qid": null,
-    "restQSha256": "06366029a6f6a172052ca64d93311514766a241fa3ab04aae527379b145b6383"
+    "restQSha256": "a3fc8b3c36bbcff95dba399a6a0c6031f65bb31f9dfe4539fabd602ce3e14c64"
   },
   {
     "passageId": "lr-part3-78",
@@ -2030,7 +2030,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What color is the PineHotel shuttle van?",
     "promptSha256": "90aecd745b7c809e8c782bb1abe31e40464d70aedbaa8a259695d6b228165ceb",
     "qid": null,
-    "restQSha256": "a64a2baf0af90d1ba56a10a3e5e6b51ba2c1a824184e7572b130074e1b7e1a6d"
+    "restQSha256": "b357c08ecbaffba756a618f6f1686d3d448e3e656e8e22a5df2a4ba4819a20ed"
   },
   {
     "passageId": "lr-part3-78",
@@ -2041,7 +2041,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When will the next shuttle arrive?",
     "promptSha256": "dd6967ede510c688d9a9c284f9f15db11a56dd6ca669ffed654206707061af86",
     "qid": null,
-    "restQSha256": "10b6954b377c9bdea0f66854aaababd63fc934eb89538ee4e94eef3f9c654dc4"
+    "restQSha256": "b9f89b91294c3c521f429262ff44ddce2fe9cbcdedd45e30dc64ee09b4eec5fd"
   },
   {
     "passageId": "lr-part3-79",
@@ -2052,7 +2052,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Which giveaway item performed best last month?",
     "promptSha256": "c8953f4fc2554abcc318989dc9ad2f21a122794175c896460051e08570e0f41c",
     "qid": null,
-    "restQSha256": "e1d74816732364d7abfdbd3cb669d9bc868d82f190ef39160032e7cdd8a19c67"
+    "restQSha256": "3caa9bbcc832d13e9a08cd53d65aac3bb96c3b45a70d0a099cd3569a543a569a"
   },
   {
     "passageId": "lr-part3-79",
@@ -2063,7 +2063,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How many units will they order for the Tokyo expo?",
     "promptSha256": "8999e28a0d85ced7be4c56a128a0c508656112f6a9fe58b505df90b9db9e2238",
     "qid": null,
-    "restQSha256": "0afb9a4b91992f958a1af0ccd46b320cf645077671bfb2e0990f40756f61cd35"
+    "restQSha256": "f7d5e49273f8a462220b26f863c2480654e523372ee273eb2b542d9b1a5c05fe"
   },
   {
     "passageId": "lr-part3-79",
@@ -2074,7 +2074,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What will the man request from the supplier today?",
     "promptSha256": "31c9a411c2816b61b46cf9d8b4d800fabf6432257bfe542538fb8f8bb40f5f49",
     "qid": null,
-    "restQSha256": "2d2da9af359b0142b3ea10675e9c8c0c344ccdbf4404065e22ed44be596882a3"
+    "restQSha256": "9f1fd711646dfe9edc1f124c8b76561a218bbab681258b4e5af18df35cb8ec41"
   },
   {
     "passageId": "lr-part3-80",
@@ -2085,7 +2085,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is the standard economy seat-selection reimbursement cap?",
     "promptSha256": "26c0d06398fd468493542d7087c410e372d45f6b0f6914cf8f6c73a291240565",
     "qid": null,
-    "restQSha256": "86368379f4272fbb4a331aebee4de7aa1038a27895273ee5b6b1bef83b51e7ed"
+    "restQSha256": "a3327dc3d876f6c64629faa023431833327f50e1636277cabaaf5bc917cad10a"
   },
   {
     "passageId": "lr-part3-80",
@@ -2096,7 +2096,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why does the man qualify for an extra-legroom upgrade?",
     "promptSha256": "fd7522b1d19b3fb444e48ca65aef8d1101496195ef37c36122bd251089f91161",
     "qid": null,
-    "restQSha256": "0845efad14408ddcf1027b448b32405ba3e1db5b4fbee42324067c4840201977"
+    "restQSha256": "99a562549b68084af48e503ac6589ad9f4a5bd30a5fb83749468f0c4a0b793fd"
   },
   {
     "passageId": "lr-part3-80",
@@ -2107,7 +2107,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What must he attach to his expense claim?",
     "promptSha256": "258e3d5e20b401fc3cd405287cf0998d31709cc0af08da3e60bc326212307eb2",
     "qid": null,
-    "restQSha256": "148d63d06d33c93068dd43abb170e7df4a318cc3cfcd87a694f2878045d9da76"
+    "restQSha256": "e986a40a60e79caddbe6c2a68e501bd34779af1ae5debd16eb06a2454a238284"
   },
   {
     "passageId": "lr-part3-81",
@@ -2118,7 +2118,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why did the woman's print job fail?",
     "promptSha256": "4076bfd27ff5f0be755c85ca6d6eb008abeadff42c4f442c92236715ccc78305",
     "qid": null,
-    "restQSha256": "0f390e67e0ac047cc69324bf3ce2799d0d438fa636144f7a05ca0a3d6ffc7eb5"
+    "restQSha256": "078b8f22b13a4290225a6affe61b344ab5285029686215d5e5721e62ee8f73e7"
   },
   {
     "passageId": "lr-part3-81",
@@ -2129,7 +2129,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What printer name should she select?",
     "promptSha256": "bf157b2a390c4543cce9391453d983c1ac8c4e4d6ba85991eaf4a10b313d8a14",
     "qid": null,
-    "restQSha256": "bf2513b07e20f0fafc7ae135bba821a1087e6cadf32af2dc2435b8bc70e70286"
+    "restQSha256": "2790439c2284ae39d0ad1d8dd5fb5ab6cdf34f3d59e916146069395245de6ca8"
   },
   {
     "passageId": "lr-part3-81",
@@ -2140,7 +2140,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Does she need an admin password?",
     "promptSha256": "42f8989b37c35215071ebcc1f4d69cb74ad3b1ee08952eda0af55261d5756edf",
     "qid": null,
-    "restQSha256": "c1fe1695f301e745b1efd76a058c5d88ca40229f41e372e15e07220793f61350"
+    "restQSha256": "3eb5b9174a0607959baf65e271f620a763856272d1fa500115ec1e2ff76d3a23"
   },
   {
     "passageId": "lr-part4-61",
@@ -2184,7 +2184,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why is ClearView Optical calling?",
     "promptSha256": "910a37c92b27593f12a9a08bcd4371cdd01f9af0e4dc2032eddacfb1d6dc3c73",
     "qid": null,
-    "restQSha256": "4dc4e513619be897f27042fd9eb516aeaa8a555bf0561423ce7e307a22f174d4"
+    "restQSha256": "c8cb681328f41f498b521efa594835d2d442e123c254d71d59e2288b6b8fef41"
   },
   {
     "passageId": "lr-part4-62",
@@ -2195,7 +2195,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When does the store close today?",
     "promptSha256": "93445d69e8511b6a14217259a0e5f09e651b0430a895ab8b046ad8d1cdeb4877",
     "qid": null,
-    "restQSha256": "2addb83d6d2beede0c5fdae6aacaaff35e50f70636c3a2ee79a44316dde3ae49"
+    "restQSha256": "602587baffe8ff46fb29c006ad5ea209852a306a46a901b18f6718f62357263a"
   },
   {
     "passageId": "lr-part4-62",
@@ -2206,7 +2206,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What complimentary service is offered at pickup?",
     "promptSha256": "9def79e576606e67e2011ac816c7c602c3adf8d3c1d2d6ec1f41138606ec87d6",
     "qid": null,
-    "restQSha256": "1f4317541686797d1eb132edf1c2cae348605a766f5c2ef36c56d31fe4c92f9a"
+    "restQSha256": "a750fc66880c56e4d974f9f6b52d1b0c5ff740006478429bb90fa90f4d8c5c8e"
   },
   {
     "passageId": "lr-part4-63",
@@ -2217,7 +2217,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Why is the cafeteria expanding its hours?",
     "promptSha256": "bf9a84f48bb27985656e6b7fb2d895610225f2e48021e978e835e3685023a153",
     "qid": null,
-    "restQSha256": "e08e89308cbad9b0474fe33b6ca72b520f2ebf1bfd4419831efeaba63dbb5fb6"
+    "restQSha256": "c561af3bb1f1a3598c8fdc17753fbf9e94eaca2693100a75dd4197ee25775d8c"
   },
   {
     "passageId": "lr-part4-63",
@@ -2228,7 +2228,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What time will breakfast service open?",
     "promptSha256": "fadb84e02d59f75a9f0d31f8113b7ae41b015193a1c0d6cb8a0a8175b1042b49",
     "qid": null,
-    "restQSha256": "7a4b8cf1a581c9f61b982e64128771476af1607a8d155c5015d6fe35bcae8c9f"
+    "restQSha256": "7b7d5b573cb96b7b3543114afa060cba4ef3788eecfe955d192a70684f0bfc11"
   },
   {
     "passageId": "lr-part4-63",
@@ -2239,7 +2239,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "By when must evening shift crews pre-order dinner boxes?",
     "promptSha256": "8ce02e09a7b1f1d67339acdbee4550a3c90804a92de6a217153eddfdee9b3ae8",
     "qid": null,
-    "restQSha256": "a11d38c69ef143a338df73211a0514b5db9df0c3a24c5523919270154a9536dd"
+    "restQSha256": "845d9e8d51be1541ec0eb7c0e06a01645f895f0c5e47af358408a5de00b73731"
   },
   {
     "passageId": "lr-part4-64",
@@ -2250,7 +2250,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How long do most 20-point safety checks take?",
     "promptSha256": "7a29b23e03e5fc4c9b099198e860f6d603095a2e2c2f27191c29cdddad4efb79",
     "qid": null,
-    "restQSha256": "8b8978ac7b9e191d0b7ccc7651b5349719dc9ad4a104559ca6d75d04c8c27ed2"
+    "restQSha256": "70e9fb221581a65a27acbd4da6a2a16e0f022687a85291c5812f342ee90bf694"
   },
   {
     "passageId": "lr-part4-64",
@@ -2261,7 +2261,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Is an appointment required?",
     "promptSha256": "402816b4bc9d75fccfb9267b4e5bfb55a54c95d09c7a439162328e19b748c706",
     "qid": null,
-    "restQSha256": "1240e8c88940925b5af8e3db18debccc35e67cb4793c55c08ad10ebec7363632"
+    "restQSha256": "3573ea3b6c2120a2f816cabed83ffe87c411e2fa891e0c029848c7850b010923"
   },
   {
     "passageId": "lr-part4-64",
@@ -2272,7 +2272,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How can listeners get $15 off?",
     "promptSha256": "ad591a0e8bbda6d3ab9c79448a8ba9e93b34277e32c7ef98b041d032dea53932",
     "qid": null,
-    "restQSha256": "670988c16a5bdbdc92198231adde08a10a2c5c580b0190f708f3f39e135445a3"
+    "restQSha256": "42191cf11d8ccf5cc990167eba68f936e1086d6aa4adc78b46671f289b20b535"
   },
   {
     "passageId": "lr-part4-65",
@@ -2283,7 +2283,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What is the topic of the afternoon session?",
     "promptSha256": "db7a655571a787e969735c03cded34fe44c40b91e754a3b35056a954be104afd",
     "qid": null,
-    "restQSha256": "b701e2e6edb11555633f9ef846ea9dfeca377f4c4eea97f2c53b98e83c81530b"
+    "restQSha256": "f3e147f8f998ad0a9bca53ca3d6f74f881ece828e6e85a26bf935eac065a6fee"
   },
   {
     "passageId": "lr-part4-65",
@@ -2294,7 +2294,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How many patents does Dr. Sato hold?",
     "promptSha256": "8da8e5708e7cade8e758a6078f3aa993ece9933d17e477df60362da95cb20bc6",
     "qid": null,
-    "restQSha256": "38113ef8a9a220cbcff0fcabbf48d1e74932801cb1b98a9a53b5a649162ef078"
+    "restQSha256": "f1baa9b9c45e9e364b41cc3b9a03e200eb25e3f03f11885b210e1cb3beae5b8c"
   },
   {
     "passageId": "lr-part4-65",
@@ -2305,7 +2305,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What material will Dr. Sato discuss as a replacement for polystyrene?",
     "promptSha256": "0034e40eccd2d2af3f151b937692e8f03de4d2c75245ad2ca201552ecb28feaf",
     "qid": null,
-    "restQSha256": "51784304b1222e81796eafd99d90c5f1636d438fc01e17686a8bf51f7c8d5a9c"
+    "restQSha256": "f1ed96ad2dfd3d0f950e31d1edb8dce50df07f008226ed597a5475d1e7133d8f"
   },
   {
     "passageId": "lr-part4-66",
@@ -2316,7 +2316,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What time does the library close tonight?",
     "promptSha256": "7c13b0f6f0cfe8c126ed6cb2e3b2d9158c305b87e33f76f65cb6befa03f50db1",
     "qid": null,
-    "restQSha256": "e695081fb0633f0bba504675d6d2ff9bc05bdc9c501e948219d094208817f11e"
+    "restQSha256": "f744b65f117672a1a536e8066104bed1983596b9ea204194b96754b7eef4cd9c"
   },
   {
     "passageId": "lr-part4-66",
@@ -2327,7 +2327,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "Where are the self-checkout kiosks located?",
     "promptSha256": "833ce7d7ad771218ea8d3d73fad98d1a739cf4a3afcd3ea92246d0765469a435",
     "qid": null,
-    "restQSha256": "58a3897f6e4616139cc142a31dfe56b12ac47cf461aa37b47e44027b535ba667"
+    "restQSha256": "ab5da7d5a2f6ed90bad21aecf01a909104621f5ac904b09eac5c55c3841347ce"
   },
   {
     "passageId": "lr-part4-66",
@@ -2338,7 +2338,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What happens at 7:55 p.m.?",
     "promptSha256": "97376ecc81dbda9ddbd7fe2be50c5ba32be59fe9110552c6e26ac536d7c39db5",
     "qid": null,
-    "restQSha256": "0cb46fc3ad1b4e75eee1735309a3753415c8c6277531b5b8353d3cd66e3242f9"
+    "restQSha256": "69a32fafda4eb5a2acbff7065498d78fedb5b438d6c9bc067671233bb120b846"
   },
   {
     "passageId": "lr-part4-67",
@@ -2349,7 +2349,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "What should callers press if a locker door won't open?",
     "promptSha256": "fe65ee4ab93bc807a6c45f827a5293fcbce0005b6cb837728fe19808647e937a",
     "qid": null,
-    "restQSha256": "81c1ec56efacffc7b8d58ede32ea7687cccfdb40b7ad9cd1b23eb31092f59739"
+    "restQSha256": "e562eed2bcb4574b89101f0a3a3e9a0a5afe4f5d6d6edc8a2a97d7c66604509a"
   },
   {
     "passageId": "lr-part4-67",
@@ -2360,7 +2360,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "When do pickup codes expire?",
     "promptSha256": "d1d8342ee3b9a028bf65e7065431717be39892000413b2b2717f14f1a8dce55d",
     "qid": null,
-    "restQSha256": "2c4e4ba9ee6bee3f93adc08a1beada0ba552112e09eac4801c86d0c68a6dbe5c"
+    "restQSha256": "4028131c148ee6166416941e78e79dfea37eec96fad237f77cf3eb5a4f4e3457"
   },
   {
     "passageId": "lr-part4-67",
@@ -2371,7 +2371,7 @@ const EXPECTED_TARGETS = [
     "originalPrompt": "How long is the free extension offered?",
     "promptSha256": "91f9b86206e1364244629cf0db18578b4e01343a8383c8ce0c92099f702f9bce",
     "qid": null,
-    "restQSha256": "031d2a5537ea13253f078d2b4ea515e8b7be1e3062ca886fda1814b79268738b"
+    "restQSha256": "2b6eb0e04416a665c3528d682de6c9830922c4d1cb3e89519d3660fa647a7da8"
   },
   {
     "passageId": "lr-part2-550-02",

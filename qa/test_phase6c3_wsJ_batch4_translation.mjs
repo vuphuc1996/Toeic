@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = 'ca5a085db6d92f445765125eccd1d184f319e269';
-const EXPECTED_MANIFEST_SHA256 = 'ddb2d5cd3cfdbd9390506c57da54ff50e65db22d09c2b0b1d557a2698fd6c536';
+const EXPECTED_MANIFEST_SHA1 = '23d1b5a904c7ca46805b8f4ea37e59561181b82a';
+const EXPECTED_MANIFEST_SHA256 = 'af632934de7a1e9630ecedd0a9b4fe6210056e8c7b38162e3bd63c3d05231c61';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '296ac7c0ef476a298fb81a070b1b679614e756163a2f8adb7da6bcfc39becf3f';
+const EXPECTED_DATA_AGG_SHA256 = 'fdbe18401d8868021f7e34e7b2606fa6b4fa578b71d7455701229535da97810b';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -48,8 +48,12 @@ const WS_F_BATCH3_TARGET_IDS = new Set([
   "lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part3-74",
   "lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part4-61"
 ]);
-const EXPECTED_NON_BATCH1234_COUNT = 240;
-const EXPECTED_NON_BATCH1234_DIGEST = 'cfb41493096b67e5b9e643e44492628e5026e5ee28605fd508595e12783bf129';
+const WS_F_BATCH4_TARGET_IDS = new Set([
+  "lr-part3-75","lr-part3-76","lr-part3-77","lr-part3-78","lr-part3-79","lr-part3-80","lr-part3-81",
+  "lr-part4-62","lr-part4-63","lr-part4-64","lr-part4-65","lr-part4-66","lr-part4-67"
+]);
+const EXPECTED_NON_BATCH1234_COUNT = 234;
+const EXPECTED_NON_BATCH1234_DIGEST = '1094501d6356c95aa2575a1a19ef67cf42ce971b2f269daf274b30df05977de0';
 
 const EXPECTED_TARGETS = {
   'lr-part3-53': {
@@ -91,7 +95,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-75': {
     idx: 291, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman', 'Man'],
-    restSha256: '859dd60c9c018c893e34d3a60e8c4418dd81d48865aa377459516aaff395271f',
+    restSha256: '81c84e46604ae72e075c505cab49546e62887c59078f30612a5a9c787ce8849e',
     ttSha256: '4f166c90894fb487a243f8f0d995209bad261b2993e12ce74337a0581657caa7',
     expectedText: "Nữ: Kevin ơi, máy điều hòa ở khu văn phòng mở trên tầng ba đã thổi ra hơi nóng từ 9 giờ sáng đến giờ rồi.\nNam: Tôi đã gửi phiếu yêu cầu ưu tiên cho bộ phận Bảo trì Tòa nhà rồi; kỹ thuật viên của họ vừa nhắn tin báo rằng anh ấy đang làm nốt một việc ở Tầng 5 và sẽ xuống đây trong mười lăm phút nữa.\nNữ: Tuyệt quá, trong thời gian chờ đợi chúng ta có nên mở các cửa sổ hướng ra sân trong không?\nNam: Thực ra là bộ phận Cơ sở vật chất đã yêu cầu chúng ta đóng kín các cửa sổ trong khi họ kiểm tra luồng không khí.",
     mustInclude: ['Kevin', 'khu văn phòng mở', 'tầng ba', '9 giờ sáng', 'Tầng 5', 'mười lăm phút', 'Tuyệt quá', 'Thực ra là', 'luồng không khí'],
@@ -136,7 +140,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-62': {
     idx: 299, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '1e5e81fd89b6c7aadc1bddb70825c185e57b909038799749845131d1df56ae1f',
+    restSha256: '06cdbb551b1a6680f012edc60b10d7a92cc82c67912d06165e75f1aa54c4ff2a',
     ttSha256: 'b3487c2cfa9fd7684fcea648b3bb855e4575bc3be24dca704703dd42f5c96587',
     expectedText: "Xin chào, tôi là nhân viên từ Cửa hàng Kính mắt ClearView Optical gọi cho anh Chen. Cặp kính cận theo đơn mới của anh đã sẵn sàng để nhận tại cửa hàng của chúng tôi trên phố Main Street. Hôm nay chúng tôi mở cửa đến 7 giờ tối, và ngày mai mở cửa từ 9 giờ sáng đến 6 giờ chiều. Vui lòng mang theo phiếu đặt hàng khi anh ghé qua, và chúng tôi sẽ điều chỉnh độ vừa vặn của gọng kính hoàn toàn miễn phí.",
     mustInclude: ['ClearView Optical', 'Chen', 'Main Street', 'đến 7 giờ tối', 'từ 9 giờ sáng đến 6 giờ chiều', 'miễn phí'],
@@ -145,7 +149,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-63': {
     idx: 300, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '7ee998a0be5aaf4c3365d0a24a210633925359c9ddd209c37d8bd3072d976c77',
+    restSha256: '1c42dfcc1aa2655616b139d728bb3d753c5bd4ff36ff819fa327a44857a1df79',
     ttSha256: '9c05863d9edf181144a44c4eef9a58df31b24a1e39d757e5f888a238bb23f7b0',
     expectedText: "Chào buổi sáng toàn thể nhân viên. Dựa trên phản hồi từ cuộc khảo sát tháng trước, căng-tin ở tầng hai của chúng ta sẽ mở rộng khung giờ phục vụ bắt đầu từ thứ Hai. Quầy phục vụ bữa sáng giờ sẽ mở cửa sớm hơn vào lúc 7 giờ sáng, và quầy salad cùng bánh mì mang đi nhanh của chúng ta sẽ mở cửa đến 3 giờ 30 chiều để phục vụ những người ăn trưa muộn. Các phần cơm tối nóng hổi dành cho nhóm nhân viên làm ca chiều tối vẫn có thể được đặt trước muộn nhất vào lúc 2 giờ chiều.",
     mustInclude: ['tháng trước', 'tầng hai', '7 giờ sáng', '3 giờ 30 chiều', 'ăn trưa muộn', 'cơm tối nóng hổi', 'ca chiều tối', '2 giờ chiều'],
@@ -154,7 +158,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-64': {
     idx: 301, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'a7dfb1c6ceaca463c9772810e53318c1d01c13984a7f27711387db86964ce59e',
+    restSha256: '3b1bbe835123d8c0fdb82eb3d97d237f838799e5e29064d3b9b1063a5bfbb0fb',
     ttSha256: 'b673418526a0ec73b36551d3ee22c57b92792ab21a17a120fcfc214661bc4af1',
     expectedText: "Bạn đang cần thay dầu nhớt hay đảo lốp xe trước chuyến đi đường dài vào cuối tuần? Hãy ghé ngay Trung tâm Bảo dưỡng Ô tô QuickFix Auto Service trên đường River Road! Không cần đặt lịch hẹn trước — hầu hết các quy trình kiểm tra an toàn 20 hạng mục chỉ mất chưa đến 30 phút trong lúc bạn thư giãn tại phòng chờ có Wi-Fi của chúng tôi. Hãy nhắc đến quảng cáo trên đài phát thanh này trước Chủ nhật để được giảm giá 15 đô la cho bất kỳ gói thay dầu tổng hợp nào.",
     mustInclude: ['QuickFix Auto Service', 'River Road', '20 hạng mục', '30 phút', 'thư giãn tại phòng chờ có Wi-Fi', 'Chủ nhật', '15 đô la'],
@@ -163,7 +167,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-65': {
     idx: 302, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'fe2b2670ab49ae7a796ea167d0bda801bb2cd154b5c70edabfec2d6d18757343',
+    restSha256: '2115271dd38f33cf4b8103bc307d9dfd539896469edee142e37f39432474461a',
     ttSha256: 'fd8241c46822341dce5f4dc20e75534a8e345433da6304bc527767aac4866551',
     expectedText: "Chào mừng quý vị đến với phiên thảo luận buổi chiều của chúng ta về chủ đề Bao bì Bền vững. Tôi rất hân hạnh được giới thiệu Tiến sĩ Kenji Sato, Nhà khoa học Vật liệu trưởng tại EcoPack Labs. Tiến sĩ Sato đang nắm giữ 14 bằng sáng chế về polymer có nguồn gốc thực vật và trước đây từng dẫn dắt các dự án thiết kế lại bao bì cho ba thương hiệu đồ uống nằm trong danh sách Fortune 500. Hôm nay ông sẽ chia sẻ cách thức xốp sợi nấm có thể thay thế nhựa xốp polystyrene với mức chi phí cạnh tranh. Xin mời quý vị cùng tôi nồng nhiệt chào đón Tiến sĩ Sato.",
     mustInclude: ['Kenji Sato', 'EcoPack Labs', '14 bằng sáng chế', 'thiết kế lại bao bì', 'ba thương hiệu đồ uống', 'Fortune 500', 'xốp sợi nấm', 'polystyrene', 'nồng nhiệt chào đón Tiến sĩ Sato'],
@@ -172,7 +176,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-66': {
     idx: 303, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'a3612b8c96e9dad6f55c0bb57e6af64084aab126970c450de9041e075ec4f23e',
+    restSha256: '0893658fdf277bd3297b42b89f7a7c97df5f113989d9dad3fcab465dafb8a0fe',
     ttSha256: '954078717c212000a2466712ff27dd2d7ad29bb8c6ada9f9d2a0c4fe7e321291',
     expectedText: "Xin lưu ý quý bạn đọc đang có mặt tại Thư viện Trung tâm: tòa nhà của chúng tôi sẽ đóng cửa sau hai mươi phút nữa vào lúc 8 giờ tối. Xin vui lòng hoàn tất việc mượn bất kỳ cuốn sách nào còn lại tại các ki-ốt tự làm thủ tục mượn sách ở Tầng 1. Các máy tính sẽ tự động đăng xuất vào lúc 7 giờ 55 tối, vì vậy hãy lưu dữ liệu làm việc của bạn vào ổ USB hoặc bộ nhớ đám mây ngay bây giờ. Ngày mai chúng tôi sẽ mở cửa đón khách vào lúc 9 giờ sáng.",
     mustInclude: ['Thư viện Trung tâm', '8 giờ tối', 'Tầng 1', '7 giờ 55 tối', 'ổ USB', 'bộ nhớ đám mây', 'Ngày mai chúng tôi sẽ mở cửa đón khách vào lúc 9 giờ sáng'],
@@ -181,7 +185,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-67': {
     idx: 304, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'ece87441d95983cd954be5aa9c28ccbe36db4cf9f135acf20c08c874788537be',
+    restSha256: 'fad73b9295bc1289947c850ed552c5fe642003a4f880b9d9ffd5953ae4c81222',
     ttSha256: '47cfc9facad492dfbb68b72c6109ab63bf864069727822f390a77b3da62cd51a',
     expectedText: "Cảm ơn quý khách đã gọi đến Bộ phận Hỗ trợ SmartLocker. Nếu cửa tủ khóa của quý khách không mở sau khi đã quét mã QR nhận hàng, vui lòng nhấn phím 1 và nhập mã số tủ gồm 4 chữ số được in ở phía trên màn hình. Đối với các mã nhận hàng đã hết hạn — xảy ra sau 72 giờ kể từ thời điểm giao hàng — hãy nhấn phím 2 để yêu cầu gia hạn miễn phí thêm 24 giờ. Đối với tất cả các thắc mắc khác, xin vui lòng giữ máy để được kết nối với nhân viên tổng đài.",
     mustInclude: ['SmartLocker', 'phím 1', '4 chữ số', 'phía trên màn hình', '72 giờ', 'phím 2', '24 giờ', 'nhân viên tổng đài'],
@@ -404,7 +408,7 @@ async function main() {
   assert.equal(missingQId, 664);
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
-  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id));
+  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1234.length, EXPECTED_NON_BATCH1234_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1234.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

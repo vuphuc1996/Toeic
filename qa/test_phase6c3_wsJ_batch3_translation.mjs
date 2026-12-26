@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = 'ca5a085db6d92f445765125eccd1d184f319e269';
-const EXPECTED_MANIFEST_SHA256 = 'ddb2d5cd3cfdbd9390506c57da54ff50e65db22d09c2b0b1d557a2698fd6c536';
+const EXPECTED_MANIFEST_SHA1 = '23d1b5a904c7ca46805b8f4ea37e59561181b82a';
+const EXPECTED_MANIFEST_SHA256 = 'af632934de7a1e9630ecedd0a9b4fe6210056e8c7b38162e3bd63c3d05231c61';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '296ac7c0ef476a298fb81a070b1b679614e756163a2f8adb7da6bcfc39becf3f';
+const EXPECTED_DATA_AGG_SHA256 = 'fdbe18401d8868021f7e34e7b2606fa6b4fa578b71d7455701229535da97810b';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -42,8 +42,12 @@ const WS_F_BATCH3_TARGET_IDS = new Set([
   "lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part3-74",
   "lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part4-61"
 ]);
-const EXPECTED_NON_BATCH123_COUNT = 248;
-const EXPECTED_NON_BATCH123_DIGEST = 'c83548c42f118a7e3319806d55136b0f767aac8a15ecd11b9be2e32532a79711';
+const WS_F_BATCH4_TARGET_IDS = new Set([
+  "lr-part3-75","lr-part3-76","lr-part3-77","lr-part3-78","lr-part3-79","lr-part3-80","lr-part3-81",
+  "lr-part4-62","lr-part4-63","lr-part4-64","lr-part4-65","lr-part4-66","lr-part4-67"
+]);
+const EXPECTED_NON_BATCH123_COUNT = 235;
+const EXPECTED_NON_BATCH123_DIGEST = '8d2b28e9fe512270c1186ef32f20101f1825782f7a5881ed3af7fd26c572f2b1';
 
 const EXPECTED_TARGETS = {
   'lr-part3-09': {
@@ -380,7 +384,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id));
+  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id));
   assert.equal(nonBatch123.length, EXPECTED_NON_BATCH123_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch123.map(p => JSON.stringify(p)).join('\n'), 'utf8')),
