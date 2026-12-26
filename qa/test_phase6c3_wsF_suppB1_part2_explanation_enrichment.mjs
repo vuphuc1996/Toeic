@@ -31,13 +31,16 @@ function dirTreeDouble(dir) {
 }
 
 const EXPECTED_MANIFEST_VERSION = '2.96.6';
-const EXPECTED_MANIFEST_SHA1 = '1a11a72566c33708990ee53bc651704dc5b362c3';
-const EXPECTED_MANIFEST_SHA256 = 'ed82f7d5de5c9da821fbf07dccaee0e3bccaaad64a559f6cda6be33a05f69035';
-const EXPECTED_DATA_AGG_SHA256 = '4cf1d08b7bfce246e11871ca3de199898849a0b9b80a2bae507fbdbaeac2c938';
+const EXPECTED_MANIFEST_SHA1 = 'ce0009dba00595bf278ede7595b9f7eb64b447c7';
+const EXPECTED_MANIFEST_SHA256 = 'ec74c671ca082cacf1872584521eb530aafcd4b7ec25b5d2eee5c986e8d1d94f';
+const EXPECTED_DATA_AGG_SHA256 = '93a913dad8c8ea6cbc7fa6f1efbc98337d6b47b10eb5931ac8b4d37eb01fa68f';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
 
-const EXPECTED_NON_TARGET_COUNT = 313;
-const EXPECTED_NON_TARGET_DIGEST = '639699c7c77ede3bd33c1c6ec19ae976c80688d689313fc4d05581557e93d146';
+const WS_F_SUPP_B2_TARGET_IDS = new Set([
+  "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
+]);
+const EXPECTED_NON_TARGET_COUNT = 300;
+const EXPECTED_NON_TARGET_DIGEST = '36780d5d5f3447679363ca21a8da029a1c16d804de125062788dac861f092d49';
 
 // Strictly excluded records (must remain byte-identical)
 const EXPECTED_LR_PART2_18_SHA256 = '757d7de5d3df67a4eb2f7f70edee7121cb30a611dc6324c913cb4e53199785ed';
@@ -390,7 +393,7 @@ function run() {
   }
 
   // 28-29: Non-target byte-identical verification (includes 58 Core b58, 91 reserve, 6 archived, Part 3/4 supp, lr-part2-18, lr-part2-56)
-  const nonTargets = lis.filter(p => !targetSet.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(
     sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

@@ -32,9 +32,12 @@ const WS_F_SUPP_B1_TARGET_IDS = new Set([
   // Standalone DEC-03 (not a t69 member)
   "lr-part2-50"
 ]);
-const NON_TARGET_COUNT = 165;
-const EXPECTED_NON_TARGET_DIGEST = "43ac87acb147e711fe59d13e449844a460efed345b4367f9fbd868ee9b39496f";
-const EXPECTED_MANIFEST_SHA1 = "1a11a72566c33708990ee53bc651704dc5b362c3";
+const WS_F_SUPP_B2_TARGET_IDS = new Set([
+  "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
+]);
+const NON_TARGET_COUNT = 162;
+const EXPECTED_NON_TARGET_DIGEST = "c722efaab2ed14eba42d05406ff52f94d6bb726bed13e45e4182e9a84f1c3cf6";
+const EXPECTED_MANIFEST_SHA1 = "ce0009dba00595bf278ede7595b9f7eb64b447c7";
 
 const EXPECTED_TARGETS = {
   "lr-part2-51": {
@@ -597,7 +600,7 @@ async function main() {
   assert.equal(remainingActivePart2EnOnly.length, 0, 'Active missing Part 2 English-only backlog must now be 0');
 
   // === NON-TARGET IMMUTABLE DIGEST & EXPLICIT EXCLUSIONS ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D2_TARGET_PASSAGE_IDS.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_J_BATCH3_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');

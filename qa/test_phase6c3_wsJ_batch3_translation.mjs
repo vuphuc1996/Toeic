@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '1a11a72566c33708990ee53bc651704dc5b362c3';
-const EXPECTED_MANIFEST_SHA256 = 'ed82f7d5de5c9da821fbf07dccaee0e3bccaaad64a559f6cda6be33a05f69035';
+const EXPECTED_MANIFEST_SHA1 = 'ce0009dba00595bf278ede7595b9f7eb64b447c7';
+const EXPECTED_MANIFEST_SHA256 = 'ec74c671ca082cacf1872584521eb530aafcd4b7ec25b5d2eee5c986e8d1d94f';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '4cf1d08b7bfce246e11871ca3de199898849a0b9b80a2bae507fbdbaeac2c938';
+const EXPECTED_DATA_AGG_SHA256 = '93a913dad8c8ea6cbc7fa6f1efbc98337d6b47b10eb5931ac8b4d37eb01fa68f';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -51,14 +51,17 @@ const WS_F_SUPP_B1_TARGET_IDS = new Set([
   // Standalone DEC-03 (not a t69 member)
   "lr-part2-50"
 ]);
-const EXPECTED_NON_BATCH123_COUNT = 211;
-const EXPECTED_NON_BATCH123_DIGEST = '1dbb9bca3a23cd5dd5f0fcf5e1faa0a73614f41ba9eaa7f90cdbd34699b0bd7b';
+const WS_F_SUPP_B2_TARGET_IDS = new Set([
+  "mega-part3-02","mega-part3-03","mega-part3-04","lr-part3-05","lr-part3-06","lr-part3-07","lr-part3-08","lr-part3-09","lr-part3-10","lr-part3-11","lr-part3-12","lr-part3-13","lr-part3-14"
+]);
+const EXPECTED_NON_BATCH123_COUNT = 208;
+const EXPECTED_NON_BATCH123_DIGEST = '0e80f829d824d1cbd67a89db63a2f0345a389d7ec0dcd64e2ce9af77ca915162';
 
 const EXPECTED_TARGETS = {
   'lr-part3-09': {
     idx: 174, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman', 'Man'],
-    restSha256: '4f17b6473a02ee407d16d2027f31f85568ba9d7efad231dcf6d5e75655eab079',
+    restSha256: 'e7b25703978211a4d93ad2251d17ab601ea2514d7adfe2785e986a0324241ea4',
     ttSha256: '350d043593ce1a09dad12a41cab8850a325bf462b1c30e78627a4dc66a96c299',
     expectedText: "Nữ: Mark ơi, hai máy quét mã vạch cầm tay của chúng ta không đồng bộ được với ứng dụng quản lý tồn kho.\nNam: Để tôi kiểm tra — ồ, chúng vẫn đang chạy phần mềm hệ thống từ tháng trước; tôi sẽ cắm chúng vào đế sạc và đẩy bản cập nhật lên.\nNữ: Việc đó sẽ mất bao lâu vậy; 20 phút nữa xe tải buổi chiều của chúng ta sẽ tới rồi?\nNam: Chỉ khoảng năm phút thôi; chị sẽ có lại máy từ rất sớm trước khi xe tải vào bến.",
     mustInclude: ['Mark', 'mã vạch cầm tay', 'tháng trước', 'đế sạc', 'năm phút', '20 phút'],
@@ -67,7 +70,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-10': {
     idx: 187, part: 'Part 3', segCount: 3, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman'],
-    restSha256: '1cbbe44287b93e736adbff6a31734bf4d21fb3d3e5f6ad4659b4d0bf76c6b7bf',
+    restSha256: '384eff4404804d7d7e86f958cba649a67a90ed223a1f2a9be8f9e4b92856069e',
     ttSha256: '50fd51c4ee85fc2674d7a75f8f0142fad20d01d922f2d4e5f659e002773c954f',
     expectedText: "Nữ: Với đợt kiểm toán cuối năm bắt đầu vào thứ Hai tới, nhóm kế toán của chúng ta thực sự đang thiếu nhân lực.\nNam: Tôi đồng ý; chúng ta có nên yêu cầu một trợ lý thời vụ qua công ty BrightStaff Agency trong hai tuần không?\nNữ: Ý kiến hay đấy; hãy yêu cầu người có kinh nghiệm sử dụng QuickBooks để họ có thể bắt đầu làm việc ngay lập tức.",
     mustInclude: ['thứ Hai tới', 'Tôi đồng ý', 'BrightStaff Agency', 'hai tuần', 'QuickBooks', 'ngay lập tức'],
@@ -76,7 +79,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-11': {
     idx: 188, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Man', 'Woman', 'Man', 'Woman'],
-    restSha256: 'adc70a15174f85be3693f2062760cf0ec6076e8f1ce9e50fde638540733fe339',
+    restSha256: 'ae809c21e24be24e0083f8ed66147627a814fba7367a3f276626939bfa1d79a4',
     ttSha256: '711019687ee851bc4c1dbe80c217601b5618a5fb1872ff881bc66f608fb4de75',
     expectedText: "Nam: Chào Elena, phòng họp ở tầng năm hôm nay cảm thấy rất nóng.\nNữ: Vậy sao, để tôi kiểm tra cài đặt bộ điều nhiệt xem — ồ, có ai đó đã chuyển nó sang chế độ chỉ chạy quạt thay vì làm lạnh rồi.\nNam: Thảo nào; chúng ta có thể hạ nhiệt độ xuống 22 độ trước cuộc họp với khách hàng lúc 2 giờ chiều được không?\nNữ: Xong ngay; phòng sẽ mát xuống trong vòng mười phút nữa.",
     mustInclude: ['Elena', 'tầng năm', 'Vậy sao', 'bộ điều nhiệt', 'chỉ chạy quạt', '22 độ', '2 giờ chiều', 'mười phút'],
@@ -85,7 +88,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-13': {
     idx: 190, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Man', 'Woman', 'Man', 'Woman'],
-    restSha256: 'e5ff19512978f833598c835091450f46ccefc95fef568497abf54585f29e7107',
+    restSha256: '7ef3b5446b676490d09770484018ceeb822ee0b03f87c4cf0ae91c1f8bc09ffe',
     ttSha256: 'c85368da45449ee6f910c2573c3344374117214b6588a5f2e18fa9011e30f7f0',
     expectedText: "Nam: Chào Maya, sáng mai tôi cần vận chuyển bốn gian hàng trưng bày đến Trung tâm Hội nghị Harbor.\nNữ: Xe tải giao hàng nhỏ của chúng ta đang ở xưởng để bảo dưỡng lốp, nên anh sẽ cần đặt chiếc xe tải chở hàng lớn hơn.\nNam: Được rồi, tôi đến đâu để lấy chìa khóa vậy?\nNữ: Anh hãy ghi nhận lượt đặt xe trên cổng Fleet Portal, rồi bộ phận Bảo vệ sẽ giao chìa khóa cho anh tại Cổng 1.",
     mustInclude: ['Maya', 'bốn gian hàng', 'Trung tâm Hội nghị Harbor', 'bảo dưỡng lốp', 'chìa khóa', 'Fleet Portal', 'Cổng 1'],
@@ -94,7 +97,7 @@ const EXPECTED_TARGETS = {
   'lr-part3-14': {
     idx: 191, part: 'Part 3', segCount: 4, qCount: 3, mockFalse: 0,
     speakers: ['Woman', 'Man', 'Woman', 'Man'],
-    restSha256: 'f2799b2664b9ac08e3d6b7ad2ea9c6aa2e6267b57a261d32500907736ad9d606',
+    restSha256: '934ba3476ec34c3d78979644318270f39986f753c5ac71240a7d56b56597ea3f',
     ttSha256: '46e5650b1e2040869d6fc82af2243d454c006336a84dfcd728535effc1c5397b',
     expectedText: "Nữ: Khách hàng đang gọi đến báo rằng mã khuyến mãi 'SPRING20' của chúng ta không áp dụng được ở bước thanh toán.\nNam: Để tôi kiểm tra bảng điều khiển quản trị xem — à, quy tắc giảm giá đã vô tình bị cài đặt loại trừ các mặt hàng giảm giá, trong khi biểu ngữ của chúng ta lại ghi áp dụng toàn trang.\nNữ: Anh có thể cập nhật lại quy tắc đó ngay lập tức không?\nNam: Được rồi, tôi vừa kích hoạt áp dụng toàn trang xong; chị tải lại trang là mã sẽ hoạt động ngay bây giờ.",
     mustInclude: ['SPRING20', 'bảng điều khiển quản trị', 'loại trừ các mặt hàng giảm giá', 'toàn trang', 'ngay lập tức', 'tải lại trang'],
@@ -389,7 +392,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id));
+  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH3_TARGET_IDS.has(p.id) && !WS_F_BATCH4_TARGET_IDS.has(p.id) && !WS_F_SUPP_B1_TARGET_IDS.has(p.id) && !WS_F_SUPP_B2_TARGET_IDS.has(p.id));
   assert.equal(nonBatch123.length, EXPECTED_NON_BATCH123_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch123.map(p => JSON.stringify(p)).join('\n'), 'utf8')),
