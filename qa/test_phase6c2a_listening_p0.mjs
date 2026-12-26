@@ -60,8 +60,8 @@ function installTtsStubCode() {
   };
 }
 
-async function openOnboardedContext(browser, name = 'Phase6C2A') {
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+async function openOnboardedContext(browser, name = 'Phase6C2A', extraOpts = {}) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, ...extraOpts });
   await ctx.addInitScript((n) => {
     if (!sessionStorage.getItem('onb_6c2a')) {
       localStorage.setItem('tw.prefs.v1', JSON.stringify({
@@ -135,15 +135,15 @@ async function main() {
   assert.equal(items.length, 337);
   assert.equal(questionsTotal, 710);
   assert.equal(segmentsTotal, 647);
-  assert.equal(hasQuestion, 430);
-  assert.equal(promptOnly, 280);
+  assert.equal(hasQuestion, 705);
+  assert.equal(promptOnly, 5);
   assert.equal(missingStem, 0);
   assert.deepEqual(statusCounts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const dataHash = dirTreeSha256('data');
   const audioHash = dirTreeSha256('assets/listening');
   assert.equal(dataHash.count, 89);
-  assert.equal(dataHash.sha256, 'db57e659221ab4d4523d1634a2ac21523fb96261213fbf83afa127849ac8bbab');
+  assert.equal(dataHash.sha256, '8484f685ee8dc3949f14e894759aa7b4cbcb01433b6f117af66c4ce90bcaa318');
   assert.equal(audioHash.count, 13);
   assert.equal(audioHash.sha256, 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1');
   results['1_real_baseline_and_checksums'] = { status: 'PASS', partBreakdown, statusCounts };
@@ -506,26 +506,47 @@ async function main() {
       results['4_controlled_editorial_matrix_and_mock_preflight'] = 'PASS';
     }
 
-    // 5. E2E LIS-01 on real prompt-only items marked 'approved' in-route (Practice + TTS + AI + Review + Mock)
+    // 5. E2E LIS-01 on synthetic prompt-only fixture built from active items (Practice + TTS + AI + Review + Mock)
     {
       const targetIds = new Set(['lr-part2-31', 'lr-part3-61', 'lr-part4-47', 'lr-part4-550-01']);
+      for (const id of targetIds) {
+        const realItem = items.find(x => x.id === id);
+        assert(realItem, `Missing active passage ${id}`);
+        assert(
+          (realItem.questions || []).every(q => typeof q.question === 'string' && q.question.trim() && !Object.prototype.hasOwnProperty.call(q, 'prompt')),
+          `Expected production ${id} to be normalized to question-only`
+        );
+      }
       const extraApproved = items
         .filter(it =>
-          it.editorialStatus !== 'reserve-pending-independent-review' &&
+          !it.editorialStatus &&
           !targetIds.has(it.id) &&
           (it.part === 'Part 3' || it.part === 'Part 4') &&
-          (it.questions || []).some(q => !String(q?.question || '').trim() && String(q?.prompt || '').trim())
+          (it.questions || []).some(q => typeof q?.question === 'string' && q.question.trim())
         )
         .slice(0, 10);
       const selectedApprovedIds = new Set([...targetIds, ...extraApproved.map(x => x.id)]);
+      const toSyntheticPromptOnly = (q) => {
+        if (Object.prototype.hasOwnProperty.call(q, 'question')) {
+          const { question, ...rest } = q;
+          return { prompt: question, ...rest };
+        }
+        return q;
+      };
       const fixturePayload = JSON.stringify({
         ...rawJson,
         listening: items.map(it =>
-          selectedApprovedIds.has(it.id) ? { ...it, editorialStatus: 'approved' } : it
+          selectedApprovedIds.has(it.id)
+            ? {
+                ...it,
+                editorialStatus: 'approved',
+                questions: (it.questions || []).map(toSyntheticPromptOnly)
+              }
+            : it
         )
       });
 
-      const ctx = await openOnboardedContext(browser, 'PromptOnlyE2E');
+      const ctx = await openOnboardedContext(browser, 'PromptOnlyE2E', { serviceWorkers: 'block' });
       await ctx.route('**/data/listening/listening-library.json*', route =>
         route.fulfill({ status: 200, contentType: 'application/json', body: fixturePayload })
       );

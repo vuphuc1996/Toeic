@@ -9,16 +9,17 @@ const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
-const NON_TARGET_COUNT = 318;
-const EXPECTED_NON_TARGET_DIGEST = "5588343bb9cb03d92c29061918768523b53d1cfc1d1b3d2e5b8121bd170ad07b";
-const EXPECTED_MANIFEST_SHA1 = "899f0c13291a6a0717af34e11e8ddcefce68d3fe";
+const D2_TARGET_PASSAGE_IDS = new Set(["lr-part2-31","lr-part2-32","lr-part2-33","lr-part2-34","lr-part2-35","lr-part2-36","lr-part2-37","lr-part2-38","lr-part2-39","lr-part2-40","lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part2-41","lr-part2-42","lr-part2-43","lr-part2-44","lr-part2-45","lr-part2-46","lr-part2-47","lr-part2-48","lr-part2-49","lr-part2-50","lr-part3-58","lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part4-47","lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part2-51","lr-part2-52","lr-part2-53","lr-part2-54","lr-part2-55","lr-part2-57","lr-part2-58","lr-part2-59","lr-part2-60","lr-part3-66","lr-part3-67","lr-part3-68","lr-part3-69","lr-part3-70","lr-part3-71","lr-part3-72","lr-part3-73","lr-part4-54","lr-part4-55","lr-part4-56","lr-part4-57","lr-part4-58","lr-part4-59","lr-part4-60","lr-part2-61","lr-part2-62","lr-part2-63","lr-part2-64","lr-part2-65","lr-part2-66","lr-part2-67","lr-part2-68","lr-part2-69","lr-part2-70","lr-part3-74","lr-part3-75","lr-part3-76","lr-part3-77","lr-part3-78","lr-part3-79","lr-part3-80","lr-part3-81","lr-part4-61","lr-part4-62","lr-part4-63","lr-part4-64","lr-part4-65","lr-part4-66","lr-part4-67","lr-part2-550-02","lr-part2-550-03","lr-part2-550-04","lr-part2-550-05","lr-part2-550-06","lr-part2-550-07","lr-part2-550-08","lr-part2-550-09","lr-part2-550-10","lr-part2-550-11","lr-part2-550-12","lr-part3-550-01","lr-part3-550-02","lr-part3-550-03","lr-part3-550-04","lr-part3-550-05","lr-part3-550-06","lr-part3-550-07","lr-part3-550-08","lr-part3-550-09","lr-part3-550-10","lr-part4-550-01","lr-part4-550-02","lr-part4-550-03","lr-part4-550-05","lr-part4-550-06","lr-part4-550-07","lr-part4-550-08"]);
+const NON_TARGET_COUNT = 212;
+const EXPECTED_NON_TARGET_DIGEST = "ed1ed73dc62b7dba4718561084ded6abb406105dc4bc0aba8ed212822ed8bef5";
+const EXPECTED_MANIFEST_SHA1 = "2d14ac8aec91acf1244f13a1f57f31a6b06ca75e";
 
 const EXPECTED_TARGETS = {
   "lr-part2-51": {
     "sourceSegmentText": "When does the morning shuttle to the airport depart?",
     "beforeTranslation": "When does the morning shuttle to the airport depart?",
     "afterTranslation": "Xe trung chuyển buổi sáng ra sân bay khởi hành khi nào?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "At six-thirty from the main lobby.",
       "About forty minutes.",
@@ -26,13 +27,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: When does the morning shuttle to the air",
-    "restSha256": "2bed22217a83698ee26b002370034bd274c4f49fe85ff58a935a3a93281fcb95"
+    "restSha256": "f9d3ef8bcd4a5a38ce36e97fee1fa95c85775aa68877f89938e3be94e7151430"
   },
   "lr-part2-52": {
     "sourceSegmentText": "Where should I put the signed purchase orders?",
     "beforeTranslation": "Where should I put the signed purchase orders?",
     "afterTranslation": "Tôi nên đặt các đơn đặt hàng đã ký ở đâu?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "In the blue tray on my desk.",
       "Before five o'clock.",
@@ -40,13 +41,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where should I put the signed purchase o",
-    "restSha256": "ece1e92ded266999c9ac06e4ffd1ec5a4571f6ebbc2e2a514d8ed71a8a97b7d1"
+    "restSha256": "b38faf4ad9ae0b0115db63e4e7c37f63b91afab87e9284f6d50052d07e3bce64"
   },
   "lr-part2-53": {
     "sourceSegmentText": "Who approved the new travel reimbursement policy?",
     "beforeTranslation": "Who approved the new travel reimbursement policy?",
     "afterTranslation": "Ai đã phê duyệt chính sách hoàn trả chi phí công tác mới?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "The Chief Financial Officer did.",
       "Effective next month.",
@@ -54,13 +55,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Who approved the new travel reimbursemen",
-    "restSha256": "321125cb02d09655a8db0766ce33243e77d7acc232ca3f762bb44eaa7bf29826"
+    "restSha256": "9439e79a65f7a331d0baee2e408d2528a5ed3c6041750c2ea6c611ec16814e2c"
   },
   "lr-part2-54": {
     "sourceSegmentText": "Would you like me to reserve a larger conference room?",
     "beforeTranslation": "Would you like me to reserve a larger conference room?",
     "afterTranslation": "Bạn có muốn tôi đặt một phòng hội nghị lớn hơn không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Yes, please—we have twenty guests.",
       "The agenda was emailed.",
@@ -68,13 +69,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Would you like me to reserve a larger co",
-    "restSha256": "41c89534525dd80e5b8048fa2ea4f6aaf3d94e5b0ad3498bf50e9e5985ff6075"
+    "restSha256": "8a396cdd6e514020b7f5a7005f6a5f7624c0066d7fce1bf66d32718247d60fa6"
   },
   "lr-part2-55": {
     "sourceSegmentText": "Why was the product launch pushed back to May?",
     "beforeTranslation": "Why was the product launch pushed back to May?",
     "afterTranslation": "Tại sao lễ ra mắt sản phẩm bị lùi sang tháng Năm?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Packaging tests took longer than expected.",
       "In Singapore and Tokyo.",
@@ -82,13 +83,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Why was the product launch pushed back t",
-    "restSha256": "8465e0f9bae6ab548c7dd64cae50f711348c255aae529aac07e8b1a533a450b6"
+    "restSha256": "0d7ca9848604fb9683cd87604a8033701ede5c78ce7ffc5dc5d1c62b32a0c571"
   },
   "lr-part2-57": {
     "sourceSegmentText": "Didn't the technician already inspect the elevator?",
     "beforeTranslation": "Didn't the technician already inspect the elevator?",
     "afterTranslation": "Chẳng phải kỹ thuật viên đã kiểm tra thang máy rồi sao?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Actually, he's coming tomorrow morning.",
       "On the fourth floor.",
@@ -96,13 +97,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Didn't the technician already inspect th",
-    "restSha256": "81be619c443c3d85d2ebb696e3db1d847f398377d128cc4a86e15a45dcb952f5"
+    "restSha256": "083d6a1938074b1861c084068f34bcc149f68156e810b61e6ccd274b156c5e1e"
   },
   "lr-part2-58": {
     "sourceSegmentText": "Should we ship the samples by sea or by air?",
     "beforeTranslation": "Should we ship the samples by sea or by air?",
     "afterTranslation": "Chúng ta nên gửi hàng mẫu bằng đường biển hay đường hàng không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Send them by air so they arrive Friday.",
       "Yes, we shipped them.",
@@ -110,13 +111,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Should we ship the samples by sea or by ",
-    "restSha256": "55c212c76027bc3648fbec8982df93369bd8474c91b12d5679e48b05de268500"
+    "restSha256": "5279299d0fc0098fe25b3f5bd7ad54772cf0a394a6a94e9b14a89dbaa41180fc"
   },
   "lr-part2-59": {
     "sourceSegmentText": "Have you heard whether our booth location changed?",
     "beforeTranslation": "Have you heard whether our booth location changed?",
     "afterTranslation": "Bạn đã nghe tin vị trí gian hàng của chúng ta có thay đổi không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Yes, we moved to Hall B.",
       "For three days.",
@@ -124,13 +125,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Have you heard whether our booth locatio",
-    "restSha256": "6463b428f1a9d9ad3568fc75a0e82df8431deedd2ffafe4a77efda12e9f27330"
+    "restSha256": "a3d588fca70aa683b61137546ba92bd0065fd748f2afc8374fc8cf14b52d9b45"
   },
   "lr-part2-60": {
     "sourceSegmentText": "Could you double-check the totals on Page 3?",
     "beforeTranslation": "Could you double-check the totals on Page 3?",
     "afterTranslation": "Bạn có thể kiểm tra lại các số tổng ở Trang 3 được không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Sure, I'll look at them right after lunch.",
       "I printed three pages.",
@@ -138,13 +139,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Could you double-check the totals on Pag",
-    "restSha256": "dab2e2e476e83149f4ae5fab832d4a4a3d437e579f80127235ad72c86cf69efa"
+    "restSha256": "878eb9d5ebbeffb47cfa595ff3da0a3100983dbb9b9766f93c7e9cd755f4795d"
   },
   "lr-part2-61": {
     "sourceSegmentText": "When did the new quality inspector start?",
     "beforeTranslation": "When did the new quality inspector start?",
     "afterTranslation": "Nhân viên kiểm tra chất lượng mới bắt đầu làm việc từ khi nào?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Last Monday morning.",
       "In Building 3.",
@@ -152,13 +153,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: When did the new quality inspector start",
-    "restSha256": "70187a04e8209bb76cb47c99ff4712fe811ce29afee8d6d7b628dd798a2be219"
+    "restSha256": "d8d478af97473ce0c9092863b1d8e83abf5dc8cd6216552648e8ffed6c6cdc93"
   },
   "lr-part2-62": {
     "sourceSegmentText": "Where is the nearest pharmacy to the hotel?",
     "beforeTranslation": "Where is the nearest pharmacy to the hotel?",
     "afterTranslation": "Hiệu thuốc gần khách sạn nhất nằm ở đâu?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Just two blocks down on Oak Street.",
       "Open until nine.",
@@ -166,13 +167,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Where is the nearest pharmacy to the hot",
-    "restSha256": "82ac5a931535dc5c703879551b3ce5bb06ff509d8ba6562d6c4b861ffffce424"
+    "restSha256": "f247b6543f74fe819d394af5887b887306c408c900a18a646a2b196713780b4a"
   },
   "lr-part2-63": {
     "sourceSegmentText": "Who will chair tomorrow's budget committee?",
     "beforeTranslation": "Who will chair tomorrow's budget committee?",
     "afterTranslation": "Ai sẽ chủ trì ủy ban ngân sách ngày mai?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Ms. Alvarez is leading it.",
       "At ten o'clock.",
@@ -180,13 +181,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Who will chair tomorrow's budget committ",
-    "restSha256": "09e0558e2d6deed66d5dfcb8c0c446770cc02a38eed4524e1157f19855ba80f5"
+    "restSha256": "036320d2ba7553040ab417e1a4de9ab31260939c8e93e2b164d759c65c10b810"
   },
   "lr-part2-64": {
     "sourceSegmentText": "Would you like me to forward the revised floor plan?",
     "beforeTranslation": "Would you like me to forward the revised floor plan?",
     "afterTranslation": "Bạn có muốn tôi chuyển tiếp sơ đồ mặt bằng đã chỉnh sửa không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Yes, please send it to my inbox.",
       "The office is on Floor 4.",
@@ -194,13 +195,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Would you like me to forward the revised",
-    "restSha256": "ebe4f099cc9d58e133d64a961caa1892883f0953a32d11fd4887db9eb2a748e6"
+    "restSha256": "d4be545cf253cd656cc24a315e468f46698854a15c3bae22f05cdfbbe8dfbae8"
   },
   "lr-part2-65": {
     "sourceSegmentText": "Why didn't the printer receive my document?",
     "beforeTranslation": "Why didn't the printer receive my document?",
     "afterTranslation": "Tại sao máy in không nhận được tài liệu của tôi?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Check if you're on the guest Wi-Fi.",
       "Twenty pages.",
@@ -208,13 +209,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Why didn't the printer receive my docume",
-    "restSha256": "8d013f417a465e408366e5144ea87c8058b437c7001f016c7629217c4587d3ad"
+    "restSha256": "8daeb128d27b8aff0ff417fb902c32840c87004c321c0df4a2e6ebbf7b27b57b"
   },
   "lr-part2-66": {
     "sourceSegmentText": "How soon can the lab deliver the test report?",
     "beforeTranslation": "How soon can the lab deliver the test report?",
     "afterTranslation": "Phòng thí nghiệm có thể giao báo cáo kiểm nghiệm sớm nhất khi nào?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "By three o'clock this afternoon.",
       "About fifty dollars.",
@@ -222,13 +223,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: How soon can the lab deliver the test re",
-    "restSha256": "0858e55a8100814aa344c97134c5bb9baafd13513792d9c9a613aa676db40047"
+    "restSha256": "25054f4e00baf2da0721f6fc348c49607cf4b9c6e828636049d8a0b391260f86"
   },
   "lr-part2-67": {
     "sourceSegmentText": "Aren't you flying to Singapore this Thursday?",
     "beforeTranslation": "Aren't you flying to Singapore this Thursday?",
     "afterTranslation": "Chẳng phải thứ Năm này bạn sẽ bay sang Singapore sao?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Actually, my trip was moved to Friday.",
       "Yes, Seat 12A.",
@@ -236,13 +237,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Aren't you flying to Singapore this Thur",
-    "restSha256": "d2259f5aae3caa8310669aa04973677896e59161d3a6eb2a1ba7de13a058f3e0"
+    "restSha256": "9ba6080edb318dd9d68662875e431e5a483e1fff10421d8707f2dd52b6a347ea"
   },
   "lr-part2-68": {
     "sourceSegmentText": "Should we order boxed lunches or a buffet?",
     "beforeTranslation": "Should we order boxed lunches or a buffet?",
     "afterTranslation": "Chúng ta nên đặt cơm hộp hay tiệc buffet?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Boxed lunches are easier to distribute.",
       "Yes, for thirty people.",
@@ -250,13 +251,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Should we order boxed lunches or a buffe",
-    "restSha256": "0b5818643d19f11538ac13f2766cb541aa113f78815fa5a17fbcc652c7f121d7"
+    "restSha256": "357b56c371545e58a1e379a10a1c8b8d777fb934fa5757a3c7e39945ba72d718"
   },
   "lr-part2-69": {
     "sourceSegmentText": "Have all forty badges been printed yet?",
     "beforeTranslation": "Have all forty badges been printed yet?",
     "afterTranslation": "Tất cả bốn mươi thẻ tên đã được in xong chưa?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Only five left to go.",
       "On thick cardstock.",
@@ -264,13 +265,13 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Have all forty badges been printed yet?",
-    "restSha256": "f7157c0df5cc9e1cd2cd7b14bb19cad7497a786ef6c439fec4504a0c978d3e53"
+    "restSha256": "d4e4620257109ff0a050e18b9a1bf506ccdb04182e59cd291dbb71754dfb415f"
   },
   "lr-part2-70": {
     "sourceSegmentText": "Could you lock the supply closet before leaving?",
     "beforeTranslation": "Could you lock the supply closet before leaving?",
     "afterTranslation": "Bạn có thể khóa tủ vật tư trước khi rời đi không?",
-    "prompt": "Choose the best response:",
+    "question": "Choose the best response:",
     "choices": [
       "Sure, I have the spare key right here.",
       "Every Friday afternoon.",
@@ -278,7 +279,7 @@ const EXPECTED_TARGETS = {
     ],
     "answerIndex": 0,
     "title": "Part 2 Q&A: Could you lock the supply closet before ",
-    "restSha256": "f4c70601dca1e469b56ea984df8961fffc205d3b1c0fca7db62013a7b91cb9d6"
+    "restSha256": "177c507366eb51d9bedac4905b68a80a556223a435c087f041b566c6af8f7cdd"
   }
 };
 
@@ -344,102 +345,102 @@ const EXPECTED_D1A_SUBSET = {
   "lr-part2-31": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Cuộc họp rà soát ngân sách quý được lên lịch vào khi nào?",
-    "sha256": "c58b1cfa84b4bac3341256627904268b91fc6290e29a3f397240a3cceb369d00"
+    "sha256": "446138e383946679c6e7ead009e7228efcae9da8ae7de84a6ded922c10112e7f"
   },
   "lr-part2-32": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tôi nên cất hộp mực máy in dự phòng ở đâu?",
-    "sha256": "f65b10e2af5740a1cc45518e33fb109711693815423a1dde488104466d485f6c"
+    "sha256": "7e13047ce9bd623d0b099599a80f745bd4d51f7adac0f1e2e229ce58c8b1f467"
   },
   "lr-part2-33": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Ai sẽ chủ trì buổi phổ biến an toàn buổi sáng?",
-    "sha256": "30a15bef1c9fb35f1d1b0a2000df4bb074e404e04ffc08eb89c151d71b4a4278"
+    "sha256": "cc0626aad8e88936a42fc97dfcce4193579f5b334fcd1691a9faa9800668112a"
   },
   "lr-part2-34": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Bạn có muốn tôi in các bản sao chương trình cuộc họp không?",
-    "sha256": "5594bc6a5328723643105f7a0bdb4c32a75e1660b8de397910ffcafc12a155c8"
+    "sha256": "8469ae53b8239ca405d5abc474ed580762a5eb1f2422a09b8e6615aa0e06ddc6"
   },
   "lr-part2-35": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tại sao lô hàng vận chuyển bị chậm trễ?",
-    "sha256": "cf124159db35afc5640555179993ef04f1edfb805d5d5558db863ff705619aaa"
+    "sha256": "33c4c36c6841017516108a97a426fa4c5f4b2d396429feb72f137a24cc0d0d0d"
   },
   "lr-part2-36": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tàu tốc hành mất bao lâu để đến khu trung tâm?",
-    "sha256": "e1f116fa6e75d6018d81eaefe222a8b2532c183c978e65b9eb4cea36ecb1982a"
+    "sha256": "6e645afd3c72900b312d6ad082b5acef1a8ac78e827fee1726b4a82cfc9a307f"
   },
   "lr-part2-37": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Chẳng phải ông Kim đã ký gia hạn hợp đồng thuê rồi sao?",
-    "sha256": "800e9ade87cb415f3afa1b9300bbbb0ccd6bd8db0fcb9b1f0defab72f1178c2c"
+    "sha256": "178b803a70da3f94a5f75d9810f72731735662987d8992a71d9bfbb426daee20"
   },
   "lr-part2-38": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Chúng ta nên đặt hội trường lớn hay phòng hội thảo?",
-    "sha256": "e8372e0539bcf2b4eb53028ef6263ab15ad6682dd83da2b9490a25b41a69b7c5"
+    "sha256": "fcf01ddbde51a5e924898842f774864af2153966c4cb87172661cc77ba952b99"
   },
   "lr-part2-39": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Các thẻ an ninh mới đã được chuyển đến chưa?",
-    "sha256": "5f89f9c3a07f7b9c3ff775d4a7c28b6db8c1b51d2cde32bf07c665a5d548ecc0"
+    "sha256": "c252e46a6571881d5a8eb7e0affe40df2ce932aea967d0696a94cab9a75b1304"
   },
   "lr-part2-40": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Bạn có thể kiểm tra xem máy chiếu có đang hoạt động không?",
-    "sha256": "6feb51f66f3e814ab7c42696809fc1a15799266a0c559e62b3ab0b068142d0af"
+    "sha256": "3841deaf28d6d04799a61806acbb742f78f79f567a9a7a45bcd52f9020326645"
   },
   "lr-part2-41": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Ai phụ trách việc đặt mua văn phòng phẩm?",
-    "sha256": "1a4b5f7b9d4bd7984e3706f68b3a62eb4307bf7318880d6ca8f1191b2f528cd9"
+    "sha256": "4ba4c356dbabb06d1dc70f5310e53261abf6fc3ed53781675ee1263cb1edd5d1"
   },
   "lr-part2-42": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Các máy quét mã vạch mới có giá bao nhiêu?",
-    "sha256": "b25695a74acc35e0c491e04fd7176da6044a2c0008ebdd0be3c38279f61dcb04"
+    "sha256": "db3d668c02027b5fe0fdf2fe3ec2beca8ab478ca47de6bd74b37b39b285531c7"
   },
   "lr-part2-43": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Chuyến bay đi Tokyo khởi hành từ cổng nào?",
-    "sha256": "ec6084447baea61075874e33e9163db7005090ede027aa37fd1b23e0d9e08c64"
+    "sha256": "253937a7ea60b5b25784f5091d6219568b66af1100e40e28c554dc5c8aae3e9c"
   },
   "lr-part2-44": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Bạn thích cà phê hay trà xanh hơn?",
-    "sha256": "f74086b7b89213bfc7e2181c1ba4e40f1225b3207c071653723d300f0970abff"
+    "sha256": "33c518c0bf3338ade0cce05eac0b6d12aacfa6fc53379857f70ad142bca5dc95"
   },
   "lr-part2-45": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Khi nào bản ngân sách sửa đổi sẽ sẵn sàng?",
-    "sha256": "617dff5f49e25ef1d4f98a55961aaab7ea04b7312058ecc6c59272d74a5a3bd0"
+    "sha256": "9ac3f6a9e6d9993e62e2b316d02245e299b2e4382f31ce4872c01d35a8acbe0f"
   },
   "lr-part2-46": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tại sao bãi đỗ xe phía bắc hôm nay đóng cửa?",
-    "sha256": "c8e8a4eb20462e70c72c444dd4165672c73cc21ce4e23dc2dfa3fab59d474d31"
+    "sha256": "9900044e151fee4debbba215c1fa397016e35b70713687a40a5f743ad0f03baa"
   },
   "lr-part2-47": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Khách hàng vẫn chưa ký hợp đồng sao?",
-    "sha256": "d373c67bc03d69acb05afc943d512587ab410ad3f0717bd4903af8547383dd0b"
+    "sha256": "c1685de16636d9a1c91f599f6864ed7c748a693db4671c5bf7e7737b1413fbbc"
   },
   "lr-part2-48": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Bạn có thể gửi cho tôi đường liên kết đến thư mục dùng chung được không?",
-    "sha256": "16afc62a7e2fd3ed444ecb392414fd66636cdb357df6b3af3496447680c22c70"
+    "sha256": "81f608f824797ca8b0d8900ee769ad7f688ab55812e70ec80e6231e67e77aeb0"
   },
   "lr-part2-49": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Chúng ta sao lưu cơ sở dữ liệu khách hàng bao lâu một lần?",
-    "sha256": "f22ea842c82a7336a97e06f96b2820fbeed9711d928cafa50681f4ad52918bd5"
+    "sha256": "4594b1fef8ef72b131b5028a9f5c59830659b4db5f16b481f384e3f12e952d8a"
   },
   "lr-part2-50": {
     "editorialStatus": "missing",
     "transcriptTranslation": "Tôi có thể đóng dấu xác nhận vé đỗ xe của mình ở đâu?",
-    "sha256": "8d43149b4265129afbbf755d6353f594fb46e1c153ad9bfba0bececa5a1a8e8e"
+    "sha256": "86550feeea7033d5a39fac82b07a253fb98e0f2b12147a479078d4b4dbfb095d"
   }
 };
 
@@ -530,8 +531,8 @@ async function main() {
 
     const q = r.questions[0];
     assert.equal(r.segments[0].text, exp.sourceSegmentText, `${id} segments[0].text mutated`);
-    assert.equal(q.prompt, exp.prompt, `${id} q.prompt mutated`);
-    assert.equal(q.question, undefined, `${id} must not add q.question`);
+    assert.equal(q.question, exp.question, `${id} q.question mutated after Wave D.2 normalization`);
+    assert.equal(q.prompt, undefined, `${id} must not retain legacy q.prompt`);
     assert.deepEqual(q.choices, exp.choices, `${id} choices mutated`);
     assert.equal(q.answerIndex, exp.answerIndex, `${id} answerIndex mutated`);
     assert.equal(q.id, undefined, `${id} must not backfill q.id`);
@@ -574,7 +575,7 @@ async function main() {
   assert.equal(remainingActivePart2EnOnly.length, 0, 'Active missing Part 2 English-only backlog must now be 0');
 
   // === NON-TARGET IMMUTABLE DIGEST & EXPLICIT EXCLUSIONS ===
-  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS));
+  const nonTargets = lis.filter(p => !(p.id in EXPECTED_TARGETS) && !D2_TARGET_PASSAGE_IDS.has(p.id));
   assert.equal(nonTargets.length, NON_TARGET_COUNT);
   const actualNonTargetDigest = sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8'));
   assert.equal(actualNonTargetDigest, EXPECTED_NON_TARGET_DIGEST, 'Non-target passages were not byte-identical');

@@ -1,0 +1,221 @@
+{
+  "phase": "PHASE_6C_3_4_2_WAVE_D2",
+  "title": "Wave D.2: Active Listening Question Schema Normalization (prompt -> question)",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_SCHEMA_NORMALIZATION",
+  "statuses": {
+    "dataNormalizationCorrectness": "PASS",
+    "regressionTestStatus": "PASS",
+    "workspaceAllowlistVerification": "PASS",
+    "gitRemoteStatus": "LOCAL_GIT_UNAVAILABLE"
+  },
+  "overallStatus": "PASS",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or candidate branch verification is claimed.",
+  "preWaveD2BaselineVerification": {
+    "workspace": {
+      "fileCount": 390,
+      "totalBytes": 39265328,
+      "singleSpaceSha256": "b50256b9b2ee6461e94581e88b56df84910adb58fddb14cc17a02febec06109b",
+      "doubleSpaceSha256": "30713eb78cae2e474d55f024eb0b34f4faccd2c2c19d34765f4f9be9fb205cfd"
+    },
+    "listeningLibrarySha1": "899f0c13291a6a0717af34e11e8ddcefce68d3fe",
+    "listeningLibrarySha256": "3d82eaec048daef5686a21ee864d902a2b41fcdb8fac0711ddabe9f40be0b973",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "sha256": "db57e659221ab4d4523d1634a2ac21523fb96261213fbf83afa127849ac8bbab"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityOk": "88/88",
+    "matchedExpected": true
+  },
+  "normalizationScope": {
+    "normalizedQuestions": 275,
+    "distinctTargetPassages": 125,
+    "byPart": {
+      "Part 2": 50,
+      "Part 3": 123,
+      "Part 4": 102
+    },
+    "byStatus": {
+      "missing": 275,
+      "reserve": 0,
+      "approved": 0,
+      "verified": 0
+    },
+    "transformation": "Copied exact existing prompt string into question and deleted prompt property; preserved key positions, order, text, IDs, choices, answers, explanations, translations, segments, and statuses.",
+    "archivedExclusionsCount": 5,
+    "archivedExclusions": [
+      {
+        "passageId": "lr-part2-56",
+        "questionIndex1": 1,
+        "part": "Part 2",
+        "editorialStatus": "archived-duplicate",
+        "prompt": "Choose the best response:"
+      },
+      {
+        "passageId": "lr-part2-550-01",
+        "questionIndex1": 1,
+        "part": "Part 2",
+        "editorialStatus": "archived-duplicate",
+        "prompt": "Listen to the question and choose the best response."
+      },
+      {
+        "passageId": "lr-part4-550-04",
+        "questionIndex1": 1,
+        "part": "Part 4",
+        "editorialStatus": "archived-duplicate",
+        "prompt": "In how many minutes will the store close?"
+      },
+      {
+        "passageId": "lr-part4-550-04",
+        "questionIndex1": 2,
+        "part": "Part 4",
+        "editorialStatus": "archived-duplicate",
+        "prompt": "Which items are discounted by 40%?"
+      },
+      {
+        "passageId": "lr-part4-550-04",
+        "questionIndex1": 3,
+        "part": "Part 4",
+        "editorialStatus": "archived-duplicate",
+        "prompt": "When does the store reopen tomorrow?"
+      }
+    ],
+    "unrelatedPassagesByteIdentical": 212,
+    "unrelatedPassagesDigestSha256": "ed1ed73dc62b7dba4718561084ded6abb406105dc4bc0aba8ed212822ed8bef5"
+  },
+  "inventoryAfter": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "totalSegments": 647,
+    "questionFieldInventory": {
+      "questionOnly": 705,
+      "remainingPromptOnly": 5,
+      "bothQuestionAndPrompt": 0,
+      "neitherQuestionNorPrompt": 0,
+      "conflictingValues": 0,
+      "activeHoldPromptOnly": 0,
+      "archivedPromptOnly": 5
+    },
+    "editorialStatusInventory": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0
+    },
+    "questionIdInventory": {
+      "existingQId": 46,
+      "missingQId": 664
+    },
+    "learnerReleasedListeningPassages": 0
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "899f0c13291a6a0717af34e11e8ddcefce68d3fe",
+    "listeningLibrarySha1After": "2d14ac8aec91acf1244f13a1f57f31a6b06ca75e",
+    "listeningLibrarySha256Before": "3d82eaec048daef5686a21ee864d902a2b41fcdb8fac0711ddabe9f40be0b973",
+    "listeningLibrarySha256After": "d3b9f0bf9df29cc933b20f00eec0d457c35b55edcf91917d8423e89a215c9f0d",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "db57e659221ab4d4523d1634a2ac21523fb96261213fbf83afa127849ac8bbab",
+      "after": "8484f685ee8dc3949f14e894759aa7b4cbcb01433b6f117af66c4ce90bcaa318"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "regressionCommands": [
+    {
+      "command": "node qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, normalizedQuestions=275, normalizedPassages=125, archivedPromptOnlyPreserved=5, unrelatedPassagesVerified=212, qOnly=705, pOnly=5, activePromptOnly=0, manifestEntriesOk=88, runtimeFallbackOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=20, nonTargetsVerified=212, protectedVerified=11, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=19, nonTargetsVerified=212, protectedVerified=11, d1aVerified=20, remainingActivePart2EnOnly=0, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "PHASE_6C_2A_LISTENING_P0_PASS (hasQuestion=705, promptOnly=5, missingStem=0, 5/5 checks PASS incl synthetic prompt-only E2E)"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, quarantinedCount=6, manifestSha1=2d14ac8aec91acf1244f13a1f57f31a6b06ca75e, rbCheckOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, 337/710/647, part1Updated=4, part3Split=31, ttsOk=31/31, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, manifestEntriesOk=88, reviewBankOk=true"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:34, coreJsonChecked:5, warnings:0, errors:0}"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  ],
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json",
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "qa/test_phase6c3_waveD1B_part2_translation.mjs"
+    ],
+    "added": [
+      "qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "docs/reports/PHASE_6C_3_4_2_WAVE_D2_REPORT.md",
+      "docs/reports/PHASE_6C_3_4_2_WAVE_D2_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "outsideAllowlist": [],
+    "unchangedNonAllowlistedFiles": 385
+  },
+  "postWaveD2BaselineExcludingTwoSelfReports": {
+    "fileCount": 391,
+    "totalBytes": 39396349,
+    "singleSpaceSha256": "837cf97a52416892021d4096b5ce2772a8f2b68229296cad449faaf1078053bf",
+    "doubleSpaceSha256": "09b0cc856efd202ab5aa7b885fa426c043d0d469f7bd2052ee3d499d315bbb3e"
+  },
+  "stopBoundary": "Wave D.2 complete. Stopped before Wave D.3, Wave E, Wave F, Wave G, em-dash records, P3/P4 translations, lr-part2-50 fixes, q.id migration, mock eligibility changes, or editorial promotion."
+}

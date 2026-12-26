@@ -16673,7 +16673,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Next Tuesday at 10:00 a.m.",
             "In the main conference room.",
@@ -16720,7 +16720,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "On the top shelf in Room 204.",
             "About twenty cartridges.",
@@ -16759,7 +16759,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Ms. Patel from Operations.",
             "At eight-thirty sharp.",
@@ -16806,7 +16806,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Yes, fifteen copies please.",
             "The meeting was moved.",
@@ -16841,7 +16841,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Because of fog at the port.",
             "To the Osaka warehouse.",
@@ -16888,7 +16888,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Roughly twenty-five minutes.",
             "Every fifteen minutes.",
@@ -16927,7 +16927,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "No, he's reviewing it today.",
             "On the third floor.",
@@ -16970,7 +16970,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Let's reserve the seminar room.",
             "Yes, we booked it.",
@@ -17017,7 +17017,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "They're still at reception.",
             "In the parking garage.",
@@ -17060,7 +17060,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Sure, I'll test it right now.",
             "The presentation is at two.",
@@ -17111,7 +17111,7 @@
       ],
       "questions": [
         {
-          "prompt": "What problem does the man have?",
+          "question": "What problem does the man have?",
           "choices": [
             "His laptop battery drains quickly",
             "His screen is cracked",
@@ -17122,7 +17122,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why does the man need a quick solution?",
+          "question": "Why does the man need a quick solution?",
           "choices": [
             "He has a client demo at 2:00 p.m.",
             "He is flying out tonight",
@@ -17133,7 +17133,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will the woman do right now?",
+          "question": "What will the woman do right now?",
           "choices": [
             "Give him a loaner laptop",
             "Order a brand-new charger",
@@ -17197,7 +17197,7 @@
       ],
       "questions": [
         {
-          "prompt": "Under what name is the reservation?",
+          "question": "Under what name is the reservation?",
           "choices": [
             "Carlos Mendez",
             "Clara Lin",
@@ -17208,7 +17208,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What does the man request?",
+          "question": "What does the man request?",
           "choices": [
             "A quiet room",
             "An airport shuttle",
@@ -17219,7 +17219,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where will the man's room be located?",
+          "question": "Where will the man's room be located?",
           "choices": [
             "On the eighth floor facing the courtyard",
             "On the ground floor by the street",
@@ -17283,7 +17283,7 @@
       ],
       "questions": [
         {
-          "prompt": "What are the speakers discussing?",
+          "question": "What are the speakers discussing?",
           "choices": [
             "A missing pallet from a shipment",
             "A delayed truck driver",
@@ -17294,7 +17294,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where is the twelfth pallet?",
+          "question": "Where is the twelfth pallet?",
           "choices": [
             "In the inspection bay",
             "Still on the ship",
@@ -17305,7 +17305,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What does the woman instruct the man to do?",
+          "question": "What does the woman instruct the man to do?",
           "choices": [
             "Load the eleven pallets and email supplier photos",
             "Cancel the entire order",
@@ -17369,7 +17369,7 @@
       ],
       "questions": [
         {
-          "prompt": "What error did the man find on the proof?",
+          "question": "What error did the man find on the proof?",
           "choices": [
             "An incorrect booth number",
             "A blurry company logo",
@@ -17380,7 +17380,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What should the booth number be?",
+          "question": "What should the booth number be?",
           "choices": [
             "B18",
             "B12",
@@ -17391,7 +17391,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When are the brochures expected to arrive?",
+          "question": "When are the brochures expected to arrive?",
           "choices": [
             "Thursday at 3:00 p.m.",
             "This morning",
@@ -17455,7 +17455,7 @@
       ],
       "questions": [
         {
-          "prompt": "How many new employees are starting Monday?",
+          "question": "How many new employees are starting Monday?",
           "choices": [
             "Four",
             "Two",
@@ -17466,7 +17466,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What did IT finish doing?",
+          "question": "What did IT finish doing?",
           "choices": [
             "Setting up monitors",
             "Printing welcome packets",
@@ -17477,7 +17477,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will Sofia cover at 1:30 p.m.?",
+          "question": "What will Sofia cover at 1:30 p.m.?",
           "choices": [
             "Benefits enrollment",
             "Product overview",
@@ -17541,7 +17541,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is wrong with the north elevator?",
+          "question": "What is wrong with the north elevator?",
           "choices": [
             "It is making a grinding noise",
             "Its doors won't open",
@@ -17552,7 +17552,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will the repair crew arrive?",
+          "question": "When will the repair crew arrive?",
           "choices": [
             "Tomorrow at 7:00 a.m.",
             "This afternoon",
@@ -17563,7 +17563,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What has the man already done?",
+          "question": "What has the man already done?",
           "choices": [
             "Posted signs and emailed affected floors",
             "Closed the whole building",
@@ -17627,7 +17627,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why was the man's claim returned?",
+          "question": "Why was the man's claim returned?",
           "choices": [
             "Itemized meal receipts were missing",
             "The hotel bill was over budget",
@@ -17638,7 +17638,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where are the missing receipts?",
+          "question": "Where are the missing receipts?",
           "choices": [
             "In the man's briefcase",
             "At the Berlin hotel",
@@ -17649,7 +17649,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will the payout be processed once updated?",
+          "question": "When will the payout be processed once updated?",
           "choices": [
             "Friday's cycle",
             "Next month",
@@ -17697,7 +17697,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where is Flight 412 heading?",
+          "question": "Where is Flight 412 heading?",
           "choices": [
             "Seoul",
             "Tokyo",
@@ -17708,7 +17708,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Who is invited to board first?",
+          "question": "Who is invited to board first?",
           "choices": [
             "Families with small children and those needing extra time",
             "Group 3 passengers",
@@ -17719,7 +17719,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should passengers have open?",
+          "question": "What should passengers have open?",
           "choices": [
             "Passport photo page and boarding pass",
             "Luggage claim tags",
@@ -17767,7 +17767,7 @@
       ],
       "questions": [
         {
-          "prompt": "When does the clinic close on Saturdays?",
+          "question": "When does the clinic close on Saturdays?",
           "choices": [
             "1:00 p.m.",
             "6:00 p.m.",
@@ -17778,7 +17778,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should callers press to reschedule a cleaning?",
+          "question": "What should callers press to reschedule a cleaning?",
           "choices": [
             "1",
             "2",
@@ -17789,7 +17789,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Who should call 555-0192?",
+          "question": "Who should call 555-0192?",
           "choices": [
             "Patients with an after-hours dental emergency",
             "New insurance agents",
@@ -17837,7 +17837,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is the Midwest region being congratulated?",
+          "question": "Why is the Midwest region being congratulated?",
           "choices": [
             "They exceeded their Q3 sales target by 18%",
             "They opened 18 new offices",
@@ -17848,7 +17848,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How many retail chains were signed?",
+          "question": "How many retail chains were signed?",
           "choices": [
             "Twelve",
             "Eighteen",
@@ -17859,7 +17859,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What will the team receive this Friday?",
+          "question": "What will the team receive this Friday?",
           "choices": [
             "A catered lunch",
             "Cash bonuses",
@@ -17907,7 +17907,7 @@
       ],
       "questions": [
         {
-          "prompt": "How long is the guided tour?",
+          "question": "How long is the guided tour?",
           "choices": [
             "90 minutes",
             "60 minutes",
@@ -17918,7 +17918,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What is NOT allowed inside the glass conservatory?",
+          "question": "What is NOT allowed inside the glass conservatory?",
           "choices": [
             "Tripods",
             "Water bottles",
@@ -17929,7 +17929,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where will the tour end?",
+          "question": "Where will the tour end?",
           "choices": [
             "Near the gift shop",
             "At the parking gate",
@@ -17977,7 +17977,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the cutoff time for same-day pickup?",
+          "question": "What is the cutoff time for same-day pickup?",
           "choices": [
             "11:00 a.m.",
             "4:00 p.m.",
@@ -17988,7 +17988,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "When can customers pick up same-day orders?",
+          "question": "When can customers pick up same-day orders?",
           "choices": [
             "After 4:00 p.m.",
             "Before 11:00 a.m.",
@@ -17999,7 +17999,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Who qualifies for the 25% discount?",
+          "question": "Who qualifies for the 25% discount?",
           "choices": [
             "First-time business accounts",
             "Walk-in students only",
@@ -18047,7 +18047,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where must cleaning solvents be stored after each shift?",
+          "question": "Where must cleaning solvents be stored after each shift?",
           "choices": [
             "Yellow ventilated cabinets in Bay 4",
             "Under workbenches",
@@ -18058,7 +18058,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How often will supervisors perform spot checks?",
+          "question": "How often will supervisors perform spot checks?",
           "choices": [
             "Twice a week",
             "Once a month",
@@ -18069,7 +18069,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should workers do if a label is missing?",
+          "question": "What should workers do if a label is missing?",
           "choices": [
             "Report it to the Safety Office on ext. 310",
             "Throw the container away",
@@ -18117,7 +18117,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "That would be Kevin in Admin.",
             "Every Monday morning.",
@@ -18164,7 +18164,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "About four hundred dollars each.",
             "On the second floor.",
@@ -18203,7 +18203,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Gate 22B, down the hall.",
             "At 11:45 a.m.",
@@ -18242,7 +18242,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Green tea sounds great, thanks.",
             "In the break room.",
@@ -18281,7 +18281,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "By five o'clock this afternoon.",
             "Mr. Sato prepared it.",
@@ -18328,7 +18328,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "They're repaving the surface.",
             "Near the main entrance.",
@@ -18367,7 +18367,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "No, their legal team is still reviewing it.",
             "Yes, on the top shelf.",
@@ -18414,7 +18414,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Sure, I'll message it to you now.",
             "The folder is blue.",
@@ -18457,7 +18457,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Automatically every night at midnight.",
             "In the cloud server.",
@@ -18496,7 +18496,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "At the reception desk in the lobby.",
             "For three hours.",
@@ -18550,7 +18550,7 @@
       ],
       "questions": [
         {
-          "prompt": "What problem do the speakers encounter?",
+          "question": "What problem do the speakers encounter?",
           "choices": [
             "The speakerphone in Room 3B is not working",
             "The London team canceled the call",
@@ -18561,7 +18561,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why do they choose Room 3A?",
+          "question": "Why do they choose Room 3A?",
           "choices": [
             "It is available until 11:00",
             "It has a bigger whiteboard",
@@ -18572,7 +18572,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will the man do next?",
+          "question": "What will the man do next?",
           "choices": [
             "Email the London team",
             "Fix the broken cable",
@@ -18636,7 +18636,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why can't the man use his phone coupon?",
+          "question": "Why can't the man use his phone coupon?",
           "choices": [
             "It expired yesterday",
             "It is for shoes only",
@@ -18647,7 +18647,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What does the woman suggest?",
+          "question": "What does the woman suggest?",
           "choices": [
             "Signing up for the email newsletter for 15% off",
             "Returning next weekend",
@@ -18658,7 +18658,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How much is the welcome discount?",
+          "question": "How much is the welcome discount?",
           "choices": [
             "15%",
             "10%",
@@ -18717,7 +18717,7 @@
       ],
       "questions": [
         {
-          "prompt": "What does the Munich client need by Wednesday?",
+          "question": "What does the Munich client need by Wednesday?",
           "choices": [
             "200 spare valves",
             "300 steel pipes",
@@ -18728,7 +18728,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why are they using air cargo?",
+          "question": "Why are they using air cargo?",
           "choices": [
             "Sea freight takes too long",
             "Air cargo is cheaper",
@@ -18739,7 +18739,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "By what time must the crates be packed?",
+          "question": "By what time must the crates be packed?",
           "choices": [
             "4:30 p.m.",
             "8:00 p.m.",
@@ -18803,7 +18803,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the Summer Fridays benefit?",
+          "question": "What is the Summer Fridays benefit?",
           "choices": [
             "Leaving at 1:00 p.m. on Fridays",
             "Working from home all week",
@@ -18814,7 +18814,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What must staff do Monday through Thursday to qualify?",
+          "question": "What must staff do Monday through Thursday to qualify?",
           "choices": [
             "Work an extra 30 minutes each day",
             "Skip lunch breaks",
@@ -18825,7 +18825,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How do employees sign up?",
+          "question": "How do employees sign up?",
           "choices": [
             "Log their schedule in the HR portal by May 25",
             "Email the CEO",
@@ -18884,7 +18884,7 @@
       ],
       "questions": [
         {
-          "prompt": "What did the client just request?",
+          "question": "What did the client just request?",
           "choices": [
             "A podium and two wireless microphones",
             "Extra tables for 50 guests",
@@ -18895,7 +18895,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "By what time will the AV setup be tested?",
+          "question": "By what time will the AV setup be tested?",
           "choices": [
             "5:30 p.m.",
             "7:00 p.m.",
@@ -18906,7 +18906,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How many vegetarian meals are needed?",
+          "question": "How many vegetarian meals are needed?",
           "choices": [
             "18",
             "102",
@@ -18965,7 +18965,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why couldn't the man complete the transfer on the app?",
+          "question": "Why couldn't the man complete the transfer on the app?",
           "choices": [
             "It exceeded the $20,000 daily mobile limit",
             "His account was frozen",
@@ -18976,7 +18976,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How high can the woman raise the temporary limit today?",
+          "question": "How high can the woman raise the temporary limit today?",
           "choices": [
             "$50,000",
             "$35,000",
@@ -18987,7 +18987,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What must the woman verify first?",
+          "question": "What must the woman verify first?",
           "choices": [
             "Business ID and two-factor code",
             "Passport and utility bill",
@@ -19046,7 +19046,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is the city inspector visiting Thursday?",
+          "question": "Why is the city inspector visiting Thursday?",
           "choices": [
             "To approve the new rooftop solar panels",
             "To check fire extinguishers",
@@ -19057,7 +19057,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What still needs to be cleared near the roof hatch?",
+          "question": "What still needs to be cleared near the roof hatch?",
           "choices": [
             "Two pallets of empty cardboard",
             "Broken solar panels",
@@ -19068,7 +19068,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Who will clear the boxes?",
+          "question": "Who will clear the boxes?",
           "choices": [
             "The janitorial crew",
             "The city inspector",
@@ -19132,7 +19132,7 @@
       ],
       "questions": [
         {
-          "prompt": "What marketing channel is being proposed?",
+          "question": "What marketing channel is being proposed?",
           "choices": [
             "Sponsoring a weekly tech podcast",
             "Printing newspaper flyers",
@@ -19143,7 +19143,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Who mainly listens to the podcast?",
+          "question": "Who mainly listens to the podcast?",
           "choices": [
             "Software managers",
             "College freshmen",
@@ -19154,7 +19154,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How will the team measure success during the trial?",
+          "question": "How will the team measure success during the trial?",
           "choices": [
             "By tracking sign-ups using the discount code",
             "By counting magazine coupons",
@@ -19202,7 +19202,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where does the train terminate?",
+          "question": "Where does the train terminate?",
           "choices": [
             "Terminal 2",
             "Central Market",
@@ -19213,7 +19213,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where are passengers told to stand?",
+          "question": "Where are passengers told to stand?",
           "choices": [
             "Behind the yellow safety line",
             "Inside the café",
@@ -19224,7 +19224,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should passengers keep out of the aisles?",
+          "question": "What should passengers keep out of the aisles?",
           "choices": [
             "Large suitcases",
             "Tickets",
@@ -19272,7 +19272,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is Nadia calling?",
+          "question": "Why is Nadia calling?",
           "choices": [
             "To offer a menu substitution due to an out-of-stock item",
             "To cancel Friday's catering",
@@ -19283,7 +19283,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How many salmon boxes are affected?",
+          "question": "How many salmon boxes are affected?",
           "choices": [
             "Twelve",
             "Fifty",
@@ -19294,7 +19294,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "By what time should Mr. Brooks call back?",
+          "question": "By what time should Mr. Brooks call back?",
           "choices": [
             "3:00 p.m. today",
             "Friday noon",
@@ -19342,7 +19342,7 @@
       ],
       "questions": [
         {
-          "prompt": "When will the store close tonight?",
+          "question": "When will the store close tonight?",
           "choices": [
             "10:00 p.m.",
             "9:45 p.m.",
@@ -19353,7 +19353,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where should shoppers pay for their items?",
+          "question": "Where should shoppers pay for their items?",
           "choices": [
             "At the main-floor cash registers",
             "On the third floor",
@@ -19364,7 +19364,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What event starts tomorrow at 9:00 a.m.?",
+          "question": "What event starts tomorrow at 9:00 a.m.?",
           "choices": [
             "A weekend clearance event on home appliances",
             "A fashion show",
@@ -19412,7 +19412,7 @@
       ],
       "questions": [
         {
-          "prompt": "What new benefit is being announced?",
+          "question": "What new benefit is being announced?",
           "choices": [
             "A $50 monthly wellness allowance",
             "Free cafeteria lunches",
@@ -19423,7 +19423,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Which expense is eligible under this benefit?",
+          "question": "Which expense is eligible under this benefit?",
           "choices": [
             "Gym memberships",
             "Restaurant dinners",
@@ -19434,7 +19434,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What is the monthly deadline to upload receipts?",
+          "question": "What is the monthly deadline to upload receipts?",
           "choices": [
             "The 25th of each month",
             "The 1st of each month",
@@ -19482,7 +19482,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is displayed in the center case?",
+          "question": "What is displayed in the center case?",
           "choices": [
             "A 19th-century brass compass",
             "Silk maps",
@@ -19493,7 +19493,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Why is flash photography prohibited?",
+          "question": "Why is flash photography prohibited?",
           "choices": [
             "To protect delicate silk maps",
             "To avoid disturbing staff",
@@ -19504,7 +19504,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How do visitors reach the interactive shipyard exhibit?",
+          "question": "How do visitors reach the interactive shipyard exhibit?",
           "choices": [
             "Take the stairs on the right",
             "Exit through the left wall",
@@ -19552,7 +19552,7 @@
       ],
       "questions": [
         {
-          "prompt": "When will the portal upgrade take place?",
+          "question": "When will the portal upgrade take place?",
           "choices": [
             "Saturday at 11:00 p.m.",
             "Monday morning",
@@ -19563,7 +19563,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What is required for the new password?",
+          "question": "What is required for the new password?",
           "choices": [
             "12 characters including at least one symbol",
             "8 digits only",
@@ -19574,7 +19574,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should employees do if they get locked out?",
+          "question": "What should employees do if they get locked out?",
           "choices": [
             "Call extension 100",
             "Email the CEO",
@@ -19622,7 +19622,7 @@
       ],
       "questions": [
         {
-          "prompt": "What must visitors put on before entering the floor?",
+          "question": "What must visitors put on before entering the floor?",
           "choices": [
             "Safety glasses and high-visibility vests",
             "Hard hats and steel boots",
@@ -19633,7 +19633,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How long is the factory tour?",
+          "question": "How long is the factory tour?",
           "choices": [
             "40 minutes",
             "30 minutes",
@@ -19644,7 +19644,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where does the tour conclude?",
+          "question": "Where does the tour conclude?",
           "choices": [
             "In the Innovation Showroom",
             "At the loading dock",
@@ -19692,7 +19692,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "At six-thirty from the main lobby.",
             "About forty minutes.",
@@ -19739,7 +19739,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "In the blue tray on my desk.",
             "Before five o'clock.",
@@ -19778,7 +19778,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "The Chief Financial Officer did.",
             "Effective next month.",
@@ -19825,7 +19825,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Yes, please—we have twenty guests.",
             "The agenda was emailed.",
@@ -19872,7 +19872,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Packaging tests took longer than expected.",
             "In Singapore and Tokyo.",
@@ -19955,7 +19955,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Actually, he's coming tomorrow morning.",
             "On the fourth floor.",
@@ -19998,7 +19998,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Send them by air so they arrive Friday.",
             "Yes, we shipped them.",
@@ -20037,7 +20037,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Yes, we moved to Hall B.",
             "For three days.",
@@ -20080,7 +20080,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Sure, I'll look at them right after lunch.",
             "I printed three pages.",
@@ -20131,7 +20131,7 @@
       ],
       "questions": [
         {
-          "prompt": "What time is the man's flight?",
+          "question": "What time is the man's flight?",
           "choices": [
             "6:30 p.m.",
             "2:00 p.m.",
@@ -20142,7 +20142,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why does the man get 2:00 p.m. checkout for free?",
+          "question": "Why does the man get 2:00 p.m. checkout for free?",
           "choices": [
             "He is a loyalty program member",
             "He pays a $30 fee",
@@ -20153,7 +20153,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will the man do between 2:00 p.m. and 4:30 p.m.?",
+          "question": "What will the man do between 2:00 p.m. and 4:30 p.m.?",
           "choices": [
             "Leave his suitcase at the bell desk",
             "Stay in Room 612",
@@ -20217,7 +20217,7 @@
       ],
       "questions": [
         {
-          "prompt": "How many standing desks were approved?",
+          "question": "How many standing desks were approved?",
           "choices": [
             "Six",
             "Four",
@@ -20228,7 +20228,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What must the team do on Tuesday before leaving?",
+          "question": "What must the team do on Tuesday before leaving?",
           "choices": [
             "Clear everything off their current desks",
             "Assemble the new desks",
@@ -20239,7 +20239,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will Leo do next?",
+          "question": "What will Leo do next?",
           "choices": [
             "Send a calendar reminder to the team",
             "Call the furniture vendor",
@@ -20303,7 +20303,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is wrong with the man's order?",
+          "question": "What is wrong with the man's order?",
           "choices": [
             "The glass carafe arrived cracked",
             "The power cord is missing",
@@ -20314,7 +20314,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How did the man share a photo of the damage?",
+          "question": "How did the man share a photo of the damage?",
           "choices": [
             "Through the app chat",
             "By postal mail",
@@ -20325,7 +20325,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will the woman do?",
+          "question": "What will the woman do?",
           "choices": [
             "Ship a free replacement overnight",
             "Issue a 50% store credit",
@@ -20384,7 +20384,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why did the woman receive an alert?",
+          "question": "Why did the woman receive an alert?",
           "choices": [
             "Cold Room 2's temperature rose to 6 degrees",
             "Cold Room 1 lost power",
@@ -20395,7 +20395,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What caused the temperature rise?",
+          "question": "What caused the temperature rise?",
           "choices": [
             "A damaged rubber door strip prevented proper latching",
             "A broken compressor",
@@ -20406,7 +20406,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where will they move the dairy crates?",
+          "question": "Where will they move the dairy crates?",
           "choices": [
             "Cold Room 1",
             "Loading Dock 3",
@@ -20470,7 +20470,7 @@
       ],
       "questions": [
         {
-          "prompt": "What event are the speakers preparing for?",
+          "question": "What event are the speakers preparing for?",
           "choices": [
             "A university career fair",
             "A software hackathon",
@@ -20481,7 +20481,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why are they bringing two tablets?",
+          "question": "Why are they bringing two tablets?",
           "choices": [
             "So students can apply on the spot",
             "To play promotional videos",
@@ -20492,7 +20492,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will David Tran work at the booth?",
+          "question": "When will David Tran work at the booth?",
           "choices": [
             "From 10:00 a.m. to 1:00 p.m.",
             "All day",
@@ -20556,7 +20556,7 @@
       ],
       "questions": [
         {
-          "prompt": "By how much did the renewal quote increase?",
+          "question": "By how much did the renewal quote increase?",
           "choices": [
             "18%",
             "10%",
@@ -20567,7 +20567,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How can the company keep the $10,000 annual rate?",
+          "question": "How can the company keep the $10,000 annual rate?",
           "choices": [
             "By signing a two-year agreement by Friday",
             "By cutting 10 user seats",
@@ -20578,7 +20578,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What is the next step?",
+          "question": "What is the next step?",
           "choices": [
             "Send the agreement to Legal for review",
             "Cancel the software subscription",
@@ -20642,7 +20642,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why did the man miss his 2:15 p.m. train?",
+          "question": "Why did the man miss his 2:15 p.m. train?",
           "choices": [
             "His incoming train arrived ten minutes late",
             "He went to the wrong station",
@@ -20653,7 +20653,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How much does the rebooking cost?",
+          "question": "How much does the rebooking cost?",
           "choices": [
             "Nothing",
             "$10",
@@ -20664,7 +20664,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where does the 2:45 p.m. train depart from?",
+          "question": "Where does the 2:45 p.m. train depart from?",
           "choices": [
             "Platform 6",
             "Platform 2",
@@ -20728,7 +20728,7 @@
       ],
       "questions": [
         {
-          "prompt": "What problem is the main lobby experiencing?",
+          "question": "What problem is the main lobby experiencing?",
           "choices": [
             "Echoing noise during morning check-in",
             "Dim lighting",
@@ -20739,7 +20739,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What solution did the consultant recommend?",
+          "question": "What solution did the consultant recommend?",
           "choices": [
             "Installing fabric-wrapped sound panels",
             "Laying thicker carpet",
@@ -20750,7 +20750,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will the panels be installed?",
+          "question": "When will the panels be installed?",
           "choices": [
             "Overnight this Thursday",
             "Monday afternoon",
@@ -20798,7 +20798,7 @@
       ],
       "questions": [
         {
-          "prompt": "How long is the ferry crossing?",
+          "question": "How long is the ferry crossing?",
           "choices": [
             "25 minutes",
             "10 minutes",
@@ -20809,7 +20809,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where can passengers buy coffee?",
+          "question": "Where can passengers buy coffee?",
           "choices": [
             "At the upper-deck kiosk",
             "At North Pier",
@@ -20820,7 +20820,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "When may passengers stand up to exit?",
+          "question": "When may passengers stand up to exit?",
           "choices": [
             "After the crew secures the gangway",
             "Five minutes before arrival",
@@ -20868,7 +20868,7 @@
       ],
       "questions": [
         {
-          "prompt": "When is Ms. Taylor's appointment?",
+          "question": "When is Ms. Taylor's appointment?",
           "choices": [
             "Wednesday at 2:30 p.m.",
             "Today at 5:00 p.m.",
@@ -20879,7 +20879,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Why should she arrive ten minutes early?",
+          "question": "Why should she arrive ten minutes early?",
           "choices": [
             "To update her insurance form",
             "To take X-rays",
@@ -20890,7 +20890,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What should she bring with her?",
+          "question": "What should she bring with her?",
           "choices": [
             "A photo ID",
             "Old dental records",
@@ -20938,7 +20938,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where were the new recycling stations placed?",
+          "question": "Where were the new recycling stations placed?",
           "choices": [
             "In every break room",
             "In the parking garage",
@@ -20949,7 +20949,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Which bin is for paper?",
+          "question": "Which bin is for paper?",
           "choices": [
             "The blue bin",
             "The green bin",
@@ -20960,7 +20960,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What are staff asked to do before recycling food containers?",
+          "question": "What are staff asked to do before recycling food containers?",
           "choices": [
             "Rinse them",
             "Crush them flat",
@@ -21008,7 +21008,7 @@
       ],
       "questions": [
         {
-          "prompt": "What product is being advertised?",
+          "question": "What product is being advertised?",
           "choices": [
             "Accounting software",
             "A physical paper shredder",
@@ -21019,7 +21019,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How does the app record receipt details?",
+          "question": "How does the app record receipt details?",
           "choices": [
             "By scanning a photo taken on a phone",
             "By mailing paper envelopes",
@@ -21030,7 +21030,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What is NOT required for the 30-day free trial?",
+          "question": "What is NOT required for the 30-day free trial?",
           "choices": [
             "A credit card",
             "A smartphone",
@@ -21078,7 +21078,7 @@
       ],
       "questions": [
         {
-          "prompt": "When does the opening keynote start?",
+          "question": "When does the opening keynote start?",
           "choices": [
             "9:30 a.m.",
             "9:00 a.m.",
@@ -21089,7 +21089,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where can attendees use their lunch vouchers?",
+          "question": "Where can attendees use their lunch vouchers?",
           "choices": [
             "At food trucks in the East Courtyard",
             "At Booth 105",
@@ -21100,7 +21100,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What happens at Booth 105 after lunch?",
+          "question": "What happens at Booth 105 after lunch?",
           "choices": [
             "A live 3D-printing demonstration",
             "Badge pickup",
@@ -21148,7 +21148,7 @@
       ],
       "questions": [
         {
-          "prompt": "Which items are 20% off today?",
+          "question": "Which items are 20% off today?",
           "choices": [
             "Wireless headphones and Bluetooth speakers",
             "All laptops",
@@ -21159,7 +21159,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where are the discounted items located?",
+          "question": "Where are the discounted items located?",
           "choices": [
             "In Aisle 4",
             "At the Green Desk",
@@ -21170,7 +21170,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What do buyers of laptops over $700 receive?",
+          "question": "What do buyers of laptops over $700 receive?",
           "choices": [
             "A free protective sleeve",
             "A 20% cash rebate",
@@ -21218,7 +21218,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why was baggage claim moved to Carousel 7?",
+          "question": "Why was baggage claim moved to Carousel 7?",
           "choices": [
             "Because of a belt inspection on Carousel 3",
             "Due to bad weather",
@@ -21229,7 +21229,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Which bags will come out first?",
+          "question": "Which bags will come out first?",
           "choices": [
             "Priority-tagged luggage",
             "Oversized boxes",
@@ -21240,7 +21240,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where should passengers report damaged luggage?",
+          "question": "Where should passengers report damaged luggage?",
           "choices": [
             "At the Baggage Service Office near Exit B",
             "At Carousel 3",
@@ -21288,7 +21288,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Last Monday morning.",
             "In Building 3.",
@@ -21335,7 +21335,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Just two blocks down on Oak Street.",
             "Open until nine.",
@@ -21370,7 +21370,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Ms. Alvarez is leading it.",
             "At ten o'clock.",
@@ -21413,7 +21413,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Yes, please send it to my inbox.",
             "The office is on Floor 4.",
@@ -21452,7 +21452,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Check if you're on the guest Wi-Fi.",
             "Twenty pages.",
@@ -21495,7 +21495,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "By three o'clock this afternoon.",
             "About fifty dollars.",
@@ -21534,7 +21534,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Actually, my trip was moved to Friday.",
             "Yes, Seat 12A.",
@@ -21577,7 +21577,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Boxed lunches are easier to distribute.",
             "Yes, for thirty people.",
@@ -21616,7 +21616,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Only five left to go.",
             "On thick cardstock.",
@@ -21655,7 +21655,7 @@
       ],
       "questions": [
         {
-          "prompt": "Choose the best response:",
+          "question": "Choose the best response:",
           "choices": [
             "Sure, I have the spare key right here.",
             "Every Friday afternoon.",
@@ -21714,7 +21714,7 @@
       ],
       "questions": [
         {
-          "prompt": "What problem does the man report?",
+          "question": "What problem does the man report?",
           "choices": [
             "An order was listed with an old address",
             "Thirty chairs arrived broken",
@@ -21725,7 +21725,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why can the woman still change the destination?",
+          "question": "Why can the woman still change the destination?",
           "choices": [
             "The truck hasn't left the regional hub yet",
             "The chairs haven't been built",
@@ -21736,7 +21736,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will the chairs arrive at Maple Avenue?",
+          "question": "When will the chairs arrive at Maple Avenue?",
           "choices": [
             "Tomorrow afternoon",
             "Today at noon",
@@ -21800,7 +21800,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is wrong on the third floor?",
+          "question": "What is wrong on the third floor?",
           "choices": [
             "The air conditioner is blowing warm air",
             "A window won't close",
@@ -21811,7 +21811,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where is the technician right now?",
+          "question": "Where is the technician right now?",
           "choices": [
             "On Floor 5",
             "At lunch",
@@ -21822,7 +21822,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why shouldn't they open the windows?",
+          "question": "Why shouldn't they open the windows?",
           "choices": [
             "Facilities is testing airflow",
             "It is raining outside",
@@ -21886,7 +21886,7 @@
       ],
       "questions": [
         {
-          "prompt": "How much does the wireless keyboard cost?",
+          "question": "How much does the wireless keyboard cost?",
           "choices": [
             "$60",
             "$43",
@@ -21897,7 +21897,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How much is left on the second gift card?",
+          "question": "How much is left on the second gift card?",
           "choices": [
             "$18",
             "$25",
@@ -21908,7 +21908,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How will the man pay the remaining $17?",
+          "question": "How will the man pay the remaining $17?",
           "choices": [
             "By debit card",
             "In cash",
@@ -21967,7 +21967,7 @@
       ],
       "questions": [
         {
-          "prompt": "What did the man forget to do after passing the quiz?",
+          "question": "What did the man forget to do after passing the quiz?",
           "choices": [
             "Download the completion PDF",
             "Check his quiz score",
@@ -21978,7 +21978,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When is HR's deadline?",
+          "question": "When is HR's deadline?",
           "choices": [
             "This Friday",
             "Last night",
@@ -21989,7 +21989,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Where can the man find his certificate now?",
+          "question": "Where can the man find his certificate now?",
           "choices": [
             "Under 'My Transcript' in LearnHub",
             "In his spam folder",
@@ -22048,7 +22048,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where is the man calling from?",
+          "question": "Where is the man calling from?",
           "choices": [
             "Terminal 2",
             "The hotel lobby",
@@ -22059,7 +22059,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What color is the PineHotel shuttle van?",
+          "question": "What color is the PineHotel shuttle van?",
           "choices": [
             "White with a blue logo",
             "Green with a white logo",
@@ -22070,7 +22070,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "When will the next shuttle arrive?",
+          "question": "When will the next shuttle arrive?",
           "choices": [
             "At 3:40 p.m.",
             "In 20 minutes",
@@ -22134,7 +22134,7 @@
       ],
       "questions": [
         {
-          "prompt": "Which giveaway item performed best last month?",
+          "question": "Which giveaway item performed best last month?",
           "choices": [
             "Insulated water bottles",
             "Tote bags",
@@ -22145,7 +22145,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "How many units will they order for the Tokyo expo?",
+          "question": "How many units will they order for the Tokyo expo?",
           "choices": [
             "500",
             "300",
@@ -22156,7 +22156,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What will the man request from the supplier today?",
+          "question": "What will the man request from the supplier today?",
           "choices": [
             "A mockup with the new tagline",
             "A lower shipping rate",
@@ -22220,7 +22220,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the standard economy seat-selection reimbursement cap?",
+          "question": "What is the standard economy seat-selection reimbursement cap?",
           "choices": [
             "$35 per leg",
             "$60 per trip",
@@ -22231,7 +22231,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Why does the man qualify for an extra-legroom upgrade?",
+          "question": "Why does the man qualify for an extra-legroom upgrade?",
           "choices": [
             "His flight is longer than six hours",
             "He is a Gold loyalty member",
@@ -22242,7 +22242,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What must he attach to his expense claim?",
+          "question": "What must he attach to his expense claim?",
           "choices": [
             "A receipt showing flight duration",
             "A hotel confirmation",
@@ -22306,7 +22306,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why did the woman's print job fail?",
+          "question": "Why did the woman's print job fail?",
           "choices": [
             "The printers moved to a new print server",
             "The printer ran out of paper",
@@ -22317,7 +22317,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "What printer name should she select?",
+          "question": "What printer name should she select?",
           "choices": [
             "SecurePrint-F4",
             "ColorPrinter-4",
@@ -22328,7 +22328,7 @@
           "explanation": "Theo nội dung hội thoại."
         },
         {
-          "prompt": "Does she need an admin password?",
+          "question": "Does she need an admin password?",
           "choices": [
             "No, any staff account can add it",
             "Yes, IT must enter it",
@@ -22376,7 +22376,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where is the coach heading?",
+          "question": "Where is the coach heading?",
           "choices": [
             "Da Lat",
             "Nha Trang",
@@ -22387,7 +22387,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Which gate should passengers go to now?",
+          "question": "Which gate should passengers go to now?",
           "choices": [
             "Gate 8",
             "Gate 3",
@@ -22398,7 +22398,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Why was the gate changed?",
+          "question": "Why was the gate changed?",
           "choices": [
             "Because Coach 12 is undergoing brake servicing",
             "Due to heavy rain",
@@ -22446,7 +22446,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is ClearView Optical calling?",
+          "question": "Why is ClearView Optical calling?",
           "choices": [
             "Mr. Chen's glasses are ready for pickup",
             "His eye exam was rescheduled",
@@ -22457,7 +22457,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "When does the store close today?",
+          "question": "When does the store close today?",
           "choices": [
             "7:00 p.m.",
             "6:00 p.m.",
@@ -22468,7 +22468,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What complimentary service is offered at pickup?",
+          "question": "What complimentary service is offered at pickup?",
           "choices": [
             "Frame fit adjustment",
             "A spare case",
@@ -22516,7 +22516,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is the cafeteria expanding its hours?",
+          "question": "Why is the cafeteria expanding its hours?",
           "choices": [
             "Based on feedback from last month's survey",
             "Because a new chef was hired",
@@ -22527,7 +22527,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What time will breakfast service open?",
+          "question": "What time will breakfast service open?",
           "choices": [
             "7:00 a.m.",
             "7:30 a.m.",
@@ -22538,7 +22538,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "By when must evening shift crews pre-order dinner boxes?",
+          "question": "By when must evening shift crews pre-order dinner boxes?",
           "choices": [
             "2:00 p.m.",
             "3:30 p.m.",
@@ -22586,7 +22586,7 @@
       ],
       "questions": [
         {
-          "prompt": "How long do most 20-point safety checks take?",
+          "question": "How long do most 20-point safety checks take?",
           "choices": [
             "Under 30 minutes",
             "One hour",
@@ -22597,7 +22597,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Is an appointment required?",
+          "question": "Is an appointment required?",
           "choices": [
             "No, walk-ins are welcome",
             "Yes, 24 hours ahead",
@@ -22608,7 +22608,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How can listeners get $15 off?",
+          "question": "How can listeners get $15 off?",
           "choices": [
             "By mentioning the radio ad before Sunday",
             "By bringing a printed flyer",
@@ -22656,7 +22656,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the topic of the afternoon session?",
+          "question": "What is the topic of the afternoon session?",
           "choices": [
             "Sustainable packaging",
             "Beverage marketing",
@@ -22667,7 +22667,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How many patents does Dr. Sato hold?",
+          "question": "How many patents does Dr. Sato hold?",
           "choices": [
             "14",
             "3",
@@ -22678,7 +22678,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What material will Dr. Sato discuss as a replacement for polystyrene?",
+          "question": "What material will Dr. Sato discuss as a replacement for polystyrene?",
           "choices": [
             "Mycelium foam",
             "Recycled aluminum",
@@ -22726,7 +22726,7 @@
       ],
       "questions": [
         {
-          "prompt": "What time does the library close tonight?",
+          "question": "What time does the library close tonight?",
           "choices": [
             "8:00 p.m.",
             "7:40 p.m.",
@@ -22737,7 +22737,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "Where are the self-checkout kiosks located?",
+          "question": "Where are the self-checkout kiosks located?",
           "choices": [
             "On Floor 1",
             "On Floor 2",
@@ -22748,7 +22748,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "What happens at 7:55 p.m.?",
+          "question": "What happens at 7:55 p.m.?",
           "choices": [
             "Computers automatically log off",
             "Lights turn off",
@@ -22796,7 +22796,7 @@
       ],
       "questions": [
         {
-          "prompt": "What should callers press if a locker door won't open?",
+          "question": "What should callers press if a locker door won't open?",
           "choices": [
             "1",
             "2",
@@ -22807,7 +22807,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "When do pickup codes expire?",
+          "question": "When do pickup codes expire?",
           "choices": [
             "72 hours after delivery",
             "24 hours after delivery",
@@ -22818,7 +22818,7 @@
           "explanation": "Theo nội dung bài nói."
         },
         {
-          "prompt": "How long is the free extension offered?",
+          "question": "How long is the free extension offered?",
           "choices": [
             "24 hours",
             "72 hours",
@@ -22914,7 +22914,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "They cost $900 each.",
             "By Thursday morning at the latest.",
@@ -22961,7 +22961,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Ms. Lin from Human Resources.",
             "In the main auditorium.",
@@ -23008,7 +23008,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "The director had to catch an early flight.",
             "Yes, we presented the slides.",
@@ -23051,7 +23051,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Not yet, I'm waiting for Mr. Kim's signature.",
             "The invoice is $450.",
@@ -23098,7 +23098,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Yes, I would.",
             "Just a glass of water, please.",
@@ -23141,7 +23141,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "About forty minutes by taxi.",
             "Terminal 2, Gate 8.",
@@ -23188,7 +23188,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Yes, I already ordered a replacement cartridge.",
             "On the second shelf.",
@@ -23231,7 +23231,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Sure, let me grab the cart first.",
             "They are made of cardboard.",
@@ -23270,7 +23270,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "At least two hundred.",
             "In full color.",
@@ -23309,7 +23309,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Let me check the schedule at the front desk.",
             "Room 512, please.",
@@ -23352,7 +23352,7 @@
       ],
       "questions": [
         {
-          "prompt": "Listen to the question and choose the best response.",
+          "question": "Listen to the question and choose the best response.",
           "choices": [
             "Because the figures are wrong.",
             "That sounds like a good idea.",
@@ -23403,7 +23403,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why is the lunch being moved?",
+          "question": "Why is the lunch being moved?",
           "choices": [
             "The restaurant is closed",
             "A client's flight is delayed",
@@ -23414,7 +23414,7 @@
           "explanation": "Chuyến bay của ông Sato bị trễ 2 tiếng."
         },
         {
-          "prompt": "What time was the original reservation?",
+          "question": "What time was the original reservation?",
           "choices": [
             "11:30 A.M.",
             "12:30 P.M.",
@@ -23425,7 +23425,7 @@
           "explanation": "Nam nói 'lunch at 12:30'."
         },
         {
-          "prompt": "What will the man do next?",
+          "question": "What will the man do next?",
           "choices": [
             "Pick up Mr. Sato",
             "Call the restaurant",
@@ -23481,7 +23481,7 @@
       ],
       "questions": [
         {
-          "prompt": "What problem does the woman mention?",
+          "question": "What problem does the woman mention?",
           "choices": [
             "Only two boxes arrived",
             "The wrong paper size was delivered",
@@ -23492,7 +23492,7 @@
           "explanation": "Họ giao nhầm khổ legal thay vì khổ letter."
         },
         {
-          "prompt": "How many boxes were delivered?",
+          "question": "How many boxes were delivered?",
           "choices": [
             "Two",
             "Three",
@@ -23503,7 +23503,7 @@
           "explanation": "Nữ nói 'five boxes arrived'."
         },
         {
-          "prompt": "Why do they need the issue fixed before Friday?",
+          "question": "Why do they need the issue fixed before Friday?",
           "choices": [
             "An office move",
             "Report printing",
@@ -23559,7 +23559,7 @@
       ],
       "questions": [
         {
-          "prompt": "How long is the man staying?",
+          "question": "How long is the man staying?",
           "choices": [
             "Two nights",
             "Three nights",
@@ -23570,7 +23570,7 @@
           "explanation": "Nam nói 'for three nights'."
         },
         {
-          "prompt": "Why did the man receive an upgrade?",
+          "question": "Why did the man receive an upgrade?",
           "choices": [
             "His room wasn't clean",
             "He is a Gold member",
@@ -23581,7 +23581,7 @@
           "explanation": "Nữ nói 'Because you're a Gold member'."
         },
         {
-          "prompt": "Where is breakfast served?",
+          "question": "Where is breakfast served?",
           "choices": [
             "On the first floor",
             "On the second floor",
@@ -23637,7 +23637,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the problem?",
+          "question": "What is the problem?",
           "choices": [
             "The laptop battery is dead",
             "The projector is not displaying an image",
@@ -23648,7 +23648,7 @@
           "explanation": "Máy chiếu không hiển thị hình ảnh."
         },
         {
-          "prompt": "What caused the issue?",
+          "question": "What caused the issue?",
           "choices": [
             "A loose HDMI cable",
             "A blown bulb",
@@ -23659,7 +23659,7 @@
           "explanation": "Nữ phát hiện 'the HDMI cable is loose'."
         },
         {
-          "prompt": "When does the client call start?",
+          "question": "When does the client call start?",
           "choices": [
             "In 5 minutes",
             "In 10 minutes",
@@ -23715,7 +23715,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is wrong with the jacket?",
+          "question": "What is wrong with the jacket?",
           "choices": [
             "It is the wrong color",
             "The zipper is broken",
@@ -23726,7 +23726,7 @@
           "explanation": "'the zipper broke'."
         },
         {
-          "prompt": "When did the woman buy it?",
+          "question": "When did the woman buy it?",
           "choices": [
             "Yesterday",
             "Last Saturday",
@@ -23737,7 +23737,7 @@
           "explanation": "'last Saturday'."
         },
         {
-          "prompt": "What does the woman want to do?",
+          "question": "What does the woman want to do?",
           "choices": [
             "Get a full refund",
             "Get a store credit",
@@ -23793,7 +23793,7 @@
       ],
       "questions": [
         {
-          "prompt": "How many candidates were interviewed?",
+          "question": "How many candidates were interviewed?",
           "choices": [
             "Two",
             "Four",
@@ -23804,7 +23804,7 @@
           "explanation": "Nữ nói 'interviewed six people'."
         },
         {
-          "prompt": "Why is Maya preferred?",
+          "question": "Why is Maya preferred?",
           "choices": [
             "She asks for a lower salary",
             "She has more packaging experience",
@@ -23815,7 +23815,7 @@
           "explanation": "'Maya has more packaging experience'."
         },
         {
-          "prompt": "When will they meet Maya?",
+          "question": "When will they meet Maya?",
           "choices": [
             "Tuesday",
             "Wednesday",
@@ -23867,7 +23867,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why was the 3:15 train canceled?",
+          "question": "Why was the 3:15 train canceled?",
           "choices": [
             "Bad weather",
             "Signal maintenance",
@@ -23878,7 +23878,7 @@
           "explanation": "'due to signal maintenance'."
         },
         {
-          "prompt": "What time is the next train she can take?",
+          "question": "What time is the next train she can take?",
           "choices": [
             "3:30",
             "3:45",
@@ -23889,7 +23889,7 @@
           "explanation": "'take the 3:45 train'."
         },
         {
-          "prompt": "Where can she get a refund?",
+          "question": "Where can she get a refund?",
           "choices": [
             "Online only",
             "At Counter 2",
@@ -23941,7 +23941,7 @@
       ],
       "questions": [
         {
-          "prompt": "How many people have registered?",
+          "question": "How many people have registered?",
           "choices": [
             "3",
             "39",
@@ -23952,7 +23952,7 @@
           "explanation": "Nữ nói 'Forty-two so far'."
         },
         {
-          "prompt": "What time will lunch be delivered?",
+          "question": "What time will lunch be delivered?",
           "choices": [
             "11:15 A.M.",
             "11:45 A.M.",
@@ -23963,7 +23963,7 @@
           "explanation": "'deliver at 11:45 A.M.'."
         },
         {
-          "prompt": "By when must they confirm the order?",
+          "question": "By when must they confirm the order?",
           "choices": [
             "3:00 P.M. today",
             "Friday morning",
@@ -24019,7 +24019,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the conversation mainly about?",
+          "question": "What is the conversation mainly about?",
           "choices": [
             "A garage expansion",
             "New parking access rules",
@@ -24030,7 +24030,7 @@
           "explanation": "Quy định mới dùng tem QR để vào nhà xe."
         },
         {
-          "prompt": "When does the change begin?",
+          "question": "When does the change begin?",
           "choices": [
             "Today",
             "Friday",
@@ -24041,7 +24041,7 @@
           "explanation": "'Starting Monday'."
         },
         {
-          "prompt": "Where can employees get the new sticker?",
+          "question": "Where can employees get the new sticker?",
           "choices": [
             "From HR",
             "From security",
@@ -24097,7 +24097,7 @@
       ],
       "questions": [
         {
-          "prompt": "What does the man like about the mockup?",
+          "question": "What does the man like about the mockup?",
           "choices": [
             "The font color",
             "The product photos",
@@ -24108,7 +24108,7 @@
           "explanation": "'The product photos look much sharper'."
         },
         {
-          "prompt": "What change does the man suggest?",
+          "question": "What change does the man suggest?",
           "choices": [
             "Adding a blog",
             "Making the 'Contact Us' button larger",
@@ -24119,7 +24119,7 @@
           "explanation": "'make it larger' cho nút Contact Us."
         },
         {
-          "prompt": "When is the website scheduled to launch?",
+          "question": "When is the website scheduled to launch?",
           "choices": [
             "Friday",
             "Saturday",
@@ -24167,7 +24167,7 @@
       ],
       "questions": [
         {
-          "prompt": "Where is Flight 214 going?",
+          "question": "Where is Flight 214 going?",
           "choices": [
             "Tokyo",
             "Singapore",
@@ -24178,7 +24178,7 @@
           "explanation": "'Flight 214 to Singapore'."
         },
         {
-          "prompt": "At which gate will boarding take place?",
+          "question": "At which gate will boarding take place?",
           "choices": [
             "Gate 2",
             "Gate 12",
@@ -24189,7 +24189,7 @@
           "explanation": "'at Gate 12'."
         },
         {
-          "prompt": "What should passengers have ready?",
+          "question": "What should passengers have ready?",
           "choices": [
             "Luggage tags",
             "Passport and boarding pass",
@@ -24237,7 +24237,7 @@
       ],
       "questions": [
         {
-          "prompt": "When is the clinic open?",
+          "question": "When is the clinic open?",
           "choices": [
             "Daily",
             "Monday through Friday",
@@ -24248,7 +24248,7 @@
           "explanation": "'Monday through Saturday'."
         },
         {
-          "prompt": "Why should a caller press 2?",
+          "question": "Why should a caller press 2?",
           "choices": [
             "To book an appointment",
             "For billing and insurance questions",
@@ -24259,7 +24259,7 @@
           "explanation": "'For billing and insurance questions, press 2'."
         },
         {
-          "prompt": "Who will answer if a caller stays on the line?",
+          "question": "Who will answer if a caller stays on the line?",
           "choices": [
             "A dentist",
             "A receptionist",
@@ -24307,7 +24307,7 @@
       ],
       "questions": [
         {
-          "prompt": "Why wasn't the package delivered?",
+          "question": "Why wasn't the package delivered?",
           "choices": [
             "Wrong address",
             "The reception desk was closed",
@@ -24318,7 +24318,7 @@
           "explanation": "'the reception desk was closed'."
         },
         {
-          "prompt": "When will the courier try again?",
+          "question": "When will the courier try again?",
           "choices": [
             "This afternoon",
             "Tomorrow between 9:00 and 11:00 A.M.",
@@ -24329,7 +24329,7 @@
           "explanation": "'tomorrow between 9:00 and 11:00 A.M.'."
         },
         {
-          "prompt": "What can Ms. Linh do if she wants to pick it up?",
+          "question": "What can Ms. Linh do if she wants to pick it up?",
           "choices": [
             "Send an email",
             "Call 555-0194 before 5:00 P.M.",
@@ -24448,7 +24448,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the speaker's main purpose?",
+          "question": "What is the speaker's main purpose?",
           "choices": [
             "To close the conference",
             "To introduce a keynote speaker",
@@ -24459,7 +24459,7 @@
           "explanation": "'introduce our keynote speaker, Dr. Elena Gomez'."
         },
         {
-          "prompt": "How long did Dr. Gomez advise retail startups?",
+          "question": "How long did Dr. Gomez advise retail startups?",
           "choices": [
             "5 years",
             "10 years",
@@ -24470,7 +24470,7 @@
           "explanation": "'spent twelve years advising retail startups'."
         },
         {
-          "prompt": "What will Dr. Gomez do after her talk?",
+          "question": "What will Dr. Gomez do after her talk?",
           "choices": [
             "Leave for the airport",
             "Lead a workshop",
@@ -24518,7 +24518,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is the manager announcing?",
+          "question": "What is the manager announcing?",
           "choices": [
             "A salary increase",
             "A new mobile app for expenses",
@@ -24529,7 +24529,7 @@
           "explanation": "'switching from paper expense forms to the SpendTrack mobile app'."
         },
         {
-          "prompt": "How do employees submit receipts in the new app?",
+          "question": "How do employees submit receipts in the new app?",
           "choices": [
             "Mail them to finance",
             "Take a photo and select a project code",
@@ -24540,7 +24540,7 @@
           "explanation": "'take a photo of your receipt and select the project code'."
         },
         {
-          "prompt": "When is the deadline for this month's paper forms?",
+          "question": "When is the deadline for this month's paper forms?",
           "choices": [
             "Today",
             "Wednesday",
@@ -24588,7 +24588,7 @@
       ],
       "questions": [
         {
-          "prompt": "How long is the guided tour?",
+          "question": "How long is the guided tour?",
           "choices": [
             "15 minutes",
             "30 minutes",
@@ -24599,7 +24599,7 @@
           "explanation": "'45-minute guided tour'."
         },
         {
-          "prompt": "What is prohibited inside the exhibit rooms?",
+          "question": "What is prohibited inside the exhibit rooms?",
           "choices": [
             "Taking any photos",
             "Flash photography",
@@ -24610,7 +24610,7 @@
           "explanation": "'Flash photography is not permitted'."
         },
         {
-          "prompt": "Where is the rooftop cafe located?",
+          "question": "Where is the rooftop cafe located?",
           "choices": [
             "Floor 1",
             "Floor 2",
@@ -24658,7 +24658,7 @@
       ],
       "questions": [
         {
-          "prompt": "What is causing the delay on Highway 9?",
+          "question": "What is causing the delay on Highway 9?",
           "choices": [
             "An accident",
             "Road construction",
@@ -24669,7 +24669,7 @@
           "explanation": "'Heavy rain has caused minor flooding'."
         },
         {
-          "prompt": "Which route is recommended for drivers going downtown?",
+          "question": "Which route is recommended for drivers going downtown?",
           "choices": [
             "Exit 14",
             "Oak Avenue",
@@ -24680,7 +24680,7 @@
           "explanation": "'advised to take Oak Avenue instead'."
         },
         {
-          "prompt": "How are city rail lines running?",
+          "question": "How are city rail lines running?",
           "choices": [
             "Delayed by 20 minutes",
             "Suspended",
