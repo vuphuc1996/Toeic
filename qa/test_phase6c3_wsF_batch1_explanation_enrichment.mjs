@@ -8,12 +8,16 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
-const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
-const EXPECTED_NON_TARGET_COUNT = 322;
-const EXPECTED_NON_TARGET_DIGEST = 'f3355dd2d83d5e69ccb03bc35d7a5ff4b63216f4abeb226813cb33676ecd519d';
+const EXPECTED_MANIFEST_SHA1 = '4c1172c27f22d6969e6c0f7c0ecc274cac514b2d';
+const EXPECTED_MANIFEST_SHA256 = 'bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c';
+const WS_F_BATCH2_TARGET_IDS = new Set([
+  "lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part3-66",
+  "lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54"
+]);
+const EXPECTED_NON_TARGET_COUNT = 307;
+const EXPECTED_NON_TARGET_DIGEST = '3a91c21873d655d9edb3e7d45c81046c59158cc3a50a4692fa21309c92102291';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
+const EXPECTED_DATA_AGG_SHA256 = 'f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2';
 
 const EXPECTED_TARGETS = {
   "lr-part3-51": {
@@ -685,12 +689,12 @@ async function main() {
   assert.equal(hasQId, 46);
   assert.equal(missingQId, 664);
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
-  assert.equal(remainingP3Boiler, 69);
-  assert.equal(remainingP4Boiler, 60);
-  assert.equal(remainingActiveBoiler, 129);
+  assert.equal(remainingP3Boiler, 45);
+  assert.equal(remainingP4Boiler, 39);
+  assert.equal(remainingActiveBoiler, 84);
 
   const targetSet = new Set(targetIds);
-  const nonTargets = lis.filter(p => !targetSet.has(p.id));
+  const nonTargets = lis.filter(p => !targetSet.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id));
   assert.equal(nonTargets.length, EXPECTED_NON_TARGET_COUNT);
   assert.equal(
     sha256(Buffer.from(nonTargets.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

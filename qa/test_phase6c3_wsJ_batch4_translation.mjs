@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
-const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
+const EXPECTED_MANIFEST_SHA1 = '4c1172c27f22d6969e6c0f7c0ecc274cac514b2d';
+const EXPECTED_MANIFEST_SHA256 = 'bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
+const EXPECTED_DATA_AGG_SHA256 = 'f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -40,8 +40,12 @@ const WS_F_BATCH1_TARGET_IDS = new Set([
   "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
   "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
 ]);
-const EXPECTED_NON_BATCH1234_COUNT = 257;
-const EXPECTED_NON_BATCH1234_DIGEST = '25f4b0987c9e723b2f124e0346f1652a33a7cb1daaf7b12d7efffb0399bf8ade';
+const WS_F_BATCH2_TARGET_IDS = new Set([
+  "lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part3-66",
+  "lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54"
+]);
+const EXPECTED_NON_BATCH1234_COUNT = 249;
+const EXPECTED_NON_BATCH1234_DIGEST = '3db463f22659c444bff601e91ea935f6c63aa69927d85f1b3551d9d13fb8192b';
 
 const EXPECTED_TARGETS = {
   'lr-part3-53': {
@@ -396,7 +400,7 @@ async function main() {
   assert.equal(missingQId, 664);
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
-  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
+  const nonBatch1234 = lis.filter(p => !allWsJSet.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id));
   assert.equal(nonBatch1234.length, EXPECTED_NON_BATCH1234_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch1234.map(p => JSON.stringify(p)).join('\n'), 'utf8')),

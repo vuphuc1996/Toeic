@@ -18644,7 +18644,7 @@
             "The scanner is offline"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi quét mã trên điện thoại, nhân viên báo lý do không áp dụng được: “it looks like this coupon expired yesterday, on October 31.” Phiếu đã hết hạn từ hôm qua; lời thoại không hề nhắc tới giới hạn cho giày dép, lỗi màn hình hay máy quét ngoại tuyến."
         },
         {
           "question": "What does the woman suggest?",
@@ -18655,7 +18655,7 @@
             "Buying two jackets"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Trả lời câu hỏi về chương trình khuyến mãi khác, nhân viên gợi ý: “if you sign up for our free email newsletter at the register, I can apply a 15% welcome discount right now.” Như vậy người đàn ông được khuyên đăng ký bản tin email để nhận ưu đãi giảm giá 15% ngay tại quầy."
         },
         {
           "question": "How much is the welcome discount?",
@@ -18666,7 +18666,7 @@
             "25%"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Mức ưu đãi chào mừng được nêu trực tiếp trong câu cuối: “I can apply a 15% welcome discount right now.” Do đó con số chính xác là 15%, không phải 10%, 20% hay 25%."
         }
       ],
       "transcriptTranslation": "Nam: Tôi muốn mua áo khoác mùa đông này và có phiếu giảm giá trên điện thoại.\nNữ: Phiếu này hết hạn hôm qua 31/10 rồi ạ.\nNam: Ồ tôi không để ý ngày. Hôm nay có khuyến mãi nào khác không?\nNữ: Có ạ, nếu anh đăng ký nhận bản tin email miễn phí tại quầy, em giảm ngay 15% chào mừng.",
@@ -18725,7 +18725,7 @@
             "A shipping invoice"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay câu mở đầu, người phụ nữ nêu rõ mặt hàng và hạn giao: “the Munich client needs 200 spare valves by Wednesday morning.” Đúng 200 van dự phòng là thứ khách hàng cần; thùng đóng gói (“packing crates”) chỉ là vật dụng dùng để vận chuyển."
         },
         {
           "question": "Why are they using air cargo?",
@@ -18736,7 +18736,7 @@
             "The client paid for a charter"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Hai người chọn gửi đường hàng không hỏa tốc vì người phụ nữ cho biết “sea freight takes three weeks” (vận chuyển đường biển mất tới 3 tuần), trong khi khách cần hàng trước sáng thứ Tư. Đường biển quá chậm là nguyên nhân chính; không có thông tin nào nói hàng không rẻ hơn."
         },
         {
           "question": "By what time must the crates be packed?",
@@ -18747,7 +18747,7 @@
             "Noon"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông kiểm tra hạn chót đóng hàng: “if we pack the crates by 4:30 p.m., CourierJet can load them on the 8:00 p.m. flight.” Cần phân biệt rõ: 4:30 chiều là hạn đóng thùng xong, còn 8:00 tối là giờ máy bay cất cánh."
         }
       ],
       "transcriptTranslation": "Nữ: Omar, khách Munich cần 200 van dự phòng trước sáng thứ Tư, mà đi tàu biển mất 3 tuần.\nNam: Vậy phải gửi hàng không hỏa tốc tối nay. Nếu đóng thùng xong trước 4:30 chiều, CourierJet kịp xếp lên chuyến bay 8:00 tối.\nNữ: Tuyệt, bảo đội đóng gói ưu tiên đơn đó ngay.",
@@ -18811,7 +18811,7 @@
             "Free lunch every Friday"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ giải thích quyền lợi Thứ Sáu Mùa Hè: “Starting June 1, staff can leave at 1:00 p.m. on Fridays.” Ý chính là nhân viên được về sớm lúc 1 giờ chiều thứ Sáu, không phải làm việc từ xa cả tuần hay được thêm tuần nghỉ phép."
         },
         {
           "question": "What must staff do Monday through Thursday to qualify?",
@@ -18822,7 +18822,7 @@
             "Submit daily reports"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Điều kiện đi kèm quyền lợi được nêu ngay sau đó: “if they add 30 minutes Monday through Thursday.” Cụm “add 30 minutes” đồng nghĩa với việc làm thêm 30 phút mỗi ngày từ thứ Hai đến thứ Năm, không phải bỏ giờ nghỉ trưa."
         },
         {
           "question": "How do employees sign up?",
@@ -18833,7 +18833,7 @@
             "Call IT support"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi được hỏi có cần quản lý ký duyệt không, người phụ nữ trả lời: “Just log your preferred schedule in the HR portal by May 25.” Tức là nhân viên tự đăng ký lịch trên cổng nhân sự trước ngày 25/5, không cần gửi email cho giám đốc hay ký giấy ở quầy lễ tân."
         }
       ],
       "transcriptTranslation": "Nam: Nina, thấy thông báo của Nhân sự về Thứ Sáu Mùa Hè chưa?\nNữ: Rồi! Từ 1/6, nhân viên có thể về lúc 1h chiều thứ Sáu nếu làm thêm 30 phút từ thứ Hai đến thứ Năm.\nNam: Tránh kẹt xe cuối tuần quá tuyệt. Có cần quản lý ký duyệt không?\nNữ: Chỉ cần đăng ký lịch trên cổng nhân sự trước 25/5 thôi.",
@@ -18892,7 +18892,7 @@
             "Later dinner service"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay đầu hội thoại, người phụ nữ báo yêu cầu phát sinh: “the client just asked for a podium with two wireless microphones.” Khách hàng mới yêu cầu thêm bục phát biểu và hai micro không dây; không có chi tiết nào về thêm bàn cho 50 khách hay ban nhạc sống."
         },
         {
           "question": "By what time will the AV setup be tested?",
@@ -18903,7 +18903,7 @@
             "4:00 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông cam kết tiến độ chuẩn bị thiết bị âm thanh: “I’ll have AV deliver the podium and test both mics by 5:30 p.m.” Cần phân biệt: 5:30 chiều là hạn thử thiết bị âm thanh, còn 7:00 tối là giờ tiệc tối bắt đầu."
         },
         {
           "question": "How many vegetarian meals are needed?",
@@ -18914,7 +18914,7 @@
             "20"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Câu cuối xác nhận rõ cơ cấu suất ăn: “18 vegetarian plates and 102 standard meals.” Số lượng 18 là suất ăn chay; đừng nhầm với 102 (suất thường) hay 120 (tổng số khách mời)."
         }
       ],
       "transcriptTranslation": "Nữ: Chào Carlos, tiệc tối TechSummit 120 khách bắt đầu lúc 7h tối, khách vừa yêu cầu thêm bục phát biểu và 2 micro không dây.\nNam: Được, tôi sẽ bảo bộ phận âm thanh giao và thử micro xong trước 5:30 chiều. Họ chốt số suất chay chưa?\nNữ: Rồi, 18 suất chay và 102 suất thường.",
@@ -18973,7 +18973,7 @@
             "He entered the wrong PIN"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông báo ứng dụng chặn ở mức 20.000 đô la khi anh cần chuyển 35.000 đô la, và nhân viên giải thích: “standard business accounts have a $20,000 daily mobile limit.” Giao dịch bị chặn vì vượt hạn mức chuyển tiền di động mỗi ngày, không phải do tài khoản bị khóa hay nhập sai mã PIN."
         },
         {
           "question": "How high can the woman raise the temporary limit today?",
@@ -18984,7 +18984,7 @@
             "$100,000"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Nhân viên nêu rõ mức hạn mức tạm thời tối đa có thể mở trong ngày: “I can raise your temporary limit to $50,000 for today.” Đừng nhầm với 35.000 đô la (số tiền anh ấy muốn chuyển) hay 20.000 đô la (hạn mức mặc định ban đầu)."
         },
         {
           "question": "What must the woman verify first?",
@@ -18995,7 +18995,7 @@
             "Credit score"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Điều kiện xác minh trước khi nâng hạn mức được nêu nguyên văn: “once I verify your business ID and two-factor code.” Do đó hai thông tin cần kiểm tra trước là giấy tờ định danh doanh nghiệp và mã xác thực hai yếu tố, không phải hộ chiếu hay hóa đơn tiện ích."
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi cần chuyển khoản $35.000 cho nhà cung cấp máy ở Osaka nhưng ứng dụng chặn ở mức $20.000.\nNữ: Mặc định hạn mức di động là $20.000/ngày. Tôi có thể nâng tạm lên $50.000 hôm nay sau khi xác minh giấy phép kinh doanh và mã hai lớp.\nNam: Giấy tờ đây ạ.",
@@ -19054,7 +19054,7 @@
             "To inspect the parking garage"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ thông báo mục đích chuyến kiểm tra sáng thứ Năm: “the city inspector is coming Thursday at 9:00 a.m. to sign off on our new rooftop solar panels.” Cụm “sign off on” diễn đạt lại ý “approve” (phê duyệt/nghiệm thu hệ thống pin mặt trời trên mái nhà)."
         },
         {
           "question": "What still needs to be cleared near the roof hatch?",
@@ -19065,7 +19065,7 @@
             "Electrical cables"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Khi rà soát hiện trường, người đàn ông lưu ý phần còn sót: “we still need to clear two pallets of empty cardboard near the roof hatch.” Dây điện và nhãn đã hoàn tất, chỉ còn hai pallet thùng bìa các-tông trống cần dọn đi."
         },
         {
           "question": "Who will clear the boxes?",
@@ -19076,7 +19076,7 @@
             "External contractors"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người phụ nữ phân công người xử lý ngay câu cuối: “I’ll ask the janitorial crew to recycle those boxes this afternoon.” Vậy đội vệ sinh sẽ mang số hộp bìa đi tái chế, không phải thanh tra thành phố hay nhà thầu bên ngoài."
         }
       ],
       "transcriptTranslation": "Nữ: Chào Ken, thanh tra thành phố sẽ tới thứ Năm lúc 9h sáng để nghiệm thu pin mặt trời mái nhà.\nNam: Dây nhợ dán nhãn xong hết rồi, chỉ còn 2 pallet bìa các-tông trống gần cửa lên mái cần dọn.\nNữ: Tôi sẽ nhờ đội vệ sinh mang tái chế chiều nay để lối đi thông thoáng.",
@@ -19140,7 +19140,7 @@
             "Billboards near airports"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Ngay mở đầu, người đàn ông nêu đề xuất từ công ty quảng cáo: “sponsoring a weekly tech podcast instead of buying print magazine ads next quarter.” Kênh tiếp thị được đề xuất là tài trợ podcast công nghệ hằng tuần, thay thế cho quảng cáo tạp chí in."
         },
         {
           "question": "Who mainly listens to the podcast?",
@@ -19151,7 +19151,7 @@
             "Construction workers"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Nhóm thính giả chủ đạo được mô tả trực tiếp: “mostly software managers.” Điều này cho thấy podcast tiếp cận đúng tệp khách hàng quản lý phần mềm, không phải sinh viên năm nhất hay nhân viên thu ngân."
         },
         {
           "question": "How will the team measure success during the trial?",
@@ -19162,7 +19162,7 @@
             "By checking store foot traffic"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Cách đo lường hiệu quả trong giai đoạn chạy thử nằm ở câu cuối: “track how many sign-ups use that code.” Từ “that code” quy chiếu về mã giảm giá đọc trong đoạn quảng cáo, tức là nhóm sẽ theo dõi số lượt đăng ký có dùng mã giảm giá."
         }
       ],
       "transcriptTranslation": "Nam: Công ty quảng cáo đề xuất tài trợ podcast công nghệ hàng tuần thay vì mua quảng cáo báo in quý tới.\nNữ: Độ phủ ước tính sao?\nNam: Khoảng 80.000 người nghe mỗi tập, chủ yếu là quản lý phần mềm — kèm mã giảm giá.\nNữ: Thử 4 tập xem có bao nhiêu lượt đăng ký dùng mã đó.",
@@ -19280,7 +19280,7 @@
             "To ask for the delivery address"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Nadia báo nhà cung cấp hết cá hồi xông khói (“our supplier is out of smoked salmon this week”) và hỏi xem có thể đổi sang gà nướng thảo mộc hoặc món cuốn rau củ nướng hay không. Mục đích cuộc gọi là đề xuất đổi món thay thế do hết nguyên liệu, chứ không phải hủy đơn tiệc."
         },
         {
           "question": "How many salmon boxes are affected?",
@@ -19291,7 +19291,7 @@
             "Fifteen"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Số lượng suất bị ảnh hưởng được nêu cụ thể: “substitute grilled herb chicken or roasted vegetable wraps for those twelve salmon boxes.” Đúng 12 hộp cá hồi cần đổi món; đừng nhầm với con số 50 (tổng số hộp cơm trưa trong toàn bộ đơn hàng)."
         },
         {
           "question": "By what time should Mr. Brooks call back?",
@@ -19302,7 +19302,7 @@
             "9:00 a.m. Monday"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hạn chót gọi lại nằm ở câu kết thúc lời nhắn: “Please call me back at 555-0184 before 3:00 p.m. today.” Do đó ông Brooks cần phản hồi trước 3 giờ chiều hôm nay, không phải trưa thứ Sáu (ngày diễn ra hội thảo)."
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Nadia từ FreshBite Catering gọi cho ông Brooks. Chúng tôi đã nhận được đơn đặt hàng 50 hộp cơm trưa của ông cho buổi hội thảo vào thứ Sáu, nhưng nhà cung cấp của chúng tôi tuần này đã hết cá hồi xông khói. Chúng tôi có thể thay thế 12 hộp cá hồi đó bằng gà nướng thảo mộc hoặc món cuốn rau củ nướng được không? Vui lòng gọi lại cho tôi theo số 555-0184 trước 3 giờ chiều hôm nay.",
@@ -19350,7 +19350,7 @@
             "10:15 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thông báo phân biệt rõ giờ hiện tại và giờ đóng cửa: “the time is now 9:45 p.m., and our store will close in fifteen minutes at 10:00 p.m.” Cửa hàng sẽ đóng lúc 10 giờ tối nay; 9:45 tối là thời điểm phát loa, còn 9:00 sáng là giờ mở lại ngày mai."
         },
         {
           "question": "Where should shoppers pay for their items?",
@@ -19361,7 +19361,7 @@
             "Online only"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Khách mua sắm được hướng dẫn địa điểm thanh toán trực tiếp: “Please bring your selections to the cash registers on the main floor.” Quầy thu ngân tầng trệt (“main-floor cash registers”) là nơi thanh toán, không phải tầng ba hay quầy chăm sóc khách hàng."
         },
         {
           "question": "What event starts tomorrow at 9:00 a.m.?",
@@ -19372,7 +19372,7 @@
             "A store inventory shutdown"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thông tin về chương trình sáng hôm sau được nêu rõ: “Tomorrow we reopen at 9:00 a.m. with our weekend clearance event on home appliances.” Đúng là sự kiện xả hàng cuối tuần cho thiết bị gia dụng, không phải buổi trình diễn thời trang hay đóng cửa kiểm kê."
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý khách đang mua sắm tại Cửa hàng Bách hóa Horizon: hiện giờ là 9 giờ 45 tối, và cửa hàng chúng tôi sẽ đóng cửa sau 15 phút nữa vào lúc 10 giờ tối. Xin vui lòng mang các sản phẩm quý khách đã chọn đến quầy thu ngân ở tầng trệt. Ngày mai chúng tôi sẽ mở cửa trở lại lúc 9 giờ sáng với sự kiện xả hàng cuối tuần dành cho các thiết bị gia dụng. Cảm ơn quý khách đã mua sắm cùng chúng tôi.",
@@ -19420,7 +19420,7 @@
             "A commuter train pass"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Nội dung chính của thông báo nâng cấp phúc lợi được nêu ngay câu thứ hai: “every full-time employee will receive a $50 monthly wellness allowance.” Phúc lợi mới là khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng, không phải bữa trưa miễn phí hay vé tàu đi làm."
         },
         {
           "question": "Which expense is eligible under this benefit?",
@@ -19431,7 +19431,7 @@
             "Smartphone bills"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Trong danh sách các hạng mục được chấp nhận, người nói liệt kê: “gym memberships, yoga classes, or ergonomic home-office gear.” Do đó phí hội viên phòng tập gym thuộc diện hợp lệ; bữa tối nhà hàng, vé máy bay hay hóa đơn điện thoại không được nhắc tới."
         },
         {
           "question": "What is the monthly deadline to upload receipts?",
@@ -19442,7 +19442,7 @@
             "December 31"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hạn chót nộp chứng từ hoàn trả hằng tháng được chỉ rõ: “upload your receipt through the Benefits tab in WorkPortal by the 25th of each month.” Nhân viên cần tải hóa đơn lên trước ngày 25 hằng tháng, không phải ngày mùng 1 hay cuối năm."
         }
       ],
       "transcriptTranslation": "Chào buổi sáng tất cả mọi người. Là một phần trong chương trình nâng cấp phúc lợi thường niên của chúng ta, bắt đầu từ tháng tới, mỗi nhân viên toàn thời gian sẽ nhận được khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng. Các bạn có thể sử dụng khoản này cho thẻ hội viên phòng tập gym, các lớp học yoga hoặc thiết bị làm việc tại nhà chuẩn công thái học. Chỉ cần tải hóa đơn của bạn lên qua thẻ Phúc lợi (Benefits) trên WorkPortal trước ngày 25 hằng tháng để được hoàn trả tự động qua bảng lương.",
@@ -19490,7 +19490,7 @@
             "Gold coins"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Câu thứ hai mô tả trực tiếp hiện vật nằm giữa phòng: “In the center display case, you’ll see a 19th-century brass compass.” Chiếc la bàn bằng đồng thế kỷ 19 là hiện vật ở tủ chính giữa; các tấm bản đồ lụa nằm dọc bức tường bên trái."
         },
         {
           "question": "Why is flash photography prohibited?",
@@ -19501,7 +19501,7 @@
             "To save electricity"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Lý do cấm chụp ảnh dùng đèn flash được giải thích rõ: “flash photography is prohibited to protect the delicate silk maps along the left wall.” Quy định này nhằm bảo vệ những tấm bản đồ lụa mỏng manh, không phải để tiết kiệm điện hay tránh làm phiền nhân viên."
         },
         {
           "question": "How do visitors reach the interactive shipyard exhibit?",
@@ -19512,7 +19512,7 @@
             "Walk back to Gallery 1"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hướng dẫn di chuyển tới khu triển lãm tiếp theo nằm ở câu cuối: “take the stairs on your right down to the interactive shipyard exhibit.” Du khách cần đi cầu thang bên tay phải xuống dưới, không dùng thang máy phía nam hay quay lại Phòng 1."
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách đến với Phòng trưng bày số 4: Lịch sử Thương mại Hàng hải. Trong tủ kính trưng bày ở chính giữa, quý khách sẽ thấy một chiếc la bàn bằng đồng từ thế kỷ 19 được trục vớt từ một con tàu buôn. Xin lưu ý rằng việc chụp ảnh có đèn flash bị nghiêm cấm nhằm bảo vệ các tấm bản đồ bằng lụa mỏng manh dọc theo bức tường bên trái. Khi tham quan xong tại đây, quý khách hãy đi theo cầu thang bên tay phải xuống khu triển lãm tương tác về xưởng đóng tàu.",
@@ -19560,7 +19560,7 @@
             "Sunday noon"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thời điểm bảo trì hệ thống được ấn định ngay câu thứ hai: “This Saturday at 11:00 p.m., we will upgrade our single sign-on portal.” Cần phân biệt: 11 giờ tối thứ Bảy là lúc nâng cấp cổng đăng nhập, còn sáng thứ Hai là lúc nhân viên đăng nhập và đổi mật khẩu mới."
         },
         {
           "question": "What is required for the new password?",
@@ -19571,7 +19571,7 @@
             "No numbers allowed"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Yêu cầu mật khẩu mới được nêu chi tiết: “create a new 12-character password including at least one symbol.” Như vậy mật khẩu phải dài 12 ký tự và chứa ít nhất một ký hiệu đặc biệt, đồng thời không được trùng với mật khẩu đã dùng trong năm qua."
         },
         {
           "question": "What should employees do if they get locked out?",
@@ -19582,7 +19582,7 @@
             "Wait 24 hours"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Hướng xử lý khi tài khoản gặp sự cố khóa đăng nhập nằm ở câu kết: “If you get locked out, call the IT helpdesk on extension 100.” Nhân viên chỉ cần gọi số máy lẻ 100 để được hỗ trợ, thay vì chờ 24 giờ hay tạo tài khoản mới."
         }
       ],
       "transcriptTranslation": "Đây là thông báo tự động từ bộ phận Công nghệ Thông tin Tập đoàn (Corporate IT). Vào 11 giờ tối thứ Bảy tuần này, chúng tôi sẽ tiến hành nâng cấp cổng đăng nhập một lần. Khi đăng nhập vào sáng thứ Hai, bạn sẽ được nhắc tạo một mật khẩu mới gồm 12 ký tự có chứa ít nhất một ký hiệu đặc biệt. Các mật khẩu đã sử dụng trong vòng một năm qua sẽ không thể dùng lại. Nếu tài khoản bị khóa, hãy gọi đến bàn hỗ trợ IT theo số máy lẻ 100.",
@@ -19630,7 +19630,7 @@
             "Earplugs only"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Quy định an toàn trước khi bước vào khu sản xuất được nêu rõ: “please put on the safety glasses and high-visibility vests provided at the rack.” Khách tham quan phải đeo kính bảo hộ và mặc áo phản quang; không có yêu cầu mũ cứng hay áo khoác phòng thí nghiệm."
         },
         {
           "question": "How long is the factory tour?",
@@ -19641,7 +19641,7 @@
             "90 minutes"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thời lượng chuyến tham quan nằm ở câu cuối: “Our tour will last 40 minutes.” Thông tin trực tiếp và chính xác là 40 phút, không phải 30, 60 hay 90 phút."
         },
         {
           "question": "Where does the tour conclude?",
@@ -19652,7 +19652,7 @@
             "At the parking gate"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Điểm kết thúc chuyến đi cũng được nêu trong câu cuối: “ending in the Innovation Showroom where you can test our latest electric model.” Do đó đoàn sẽ dừng lại ở Phòng trưng bày Đổi mới, không phải bến bốc hàng hay căn-tin."
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách đến với Nhà máy Lắp ráp của Zenith Motors. Trước khi bước vào khu vực sàn nhà xưởng, xin vui lòng đeo kính bảo hộ và mặc áo gi-lê phản quang được cung cấp sẵn tại giá treo. Luôn đi bên trong các làn đường màu xanh lá dành cho người đi bộ và giữ tay tránh xa các băng chuyền đang chuyển động. Chuyến tham quan của chúng ta sẽ kéo dài 40 phút và kết thúc tại Phòng trưng bày Đổi mới, nơi quý khách có thể trải nghiệm thử mẫu xe điện mới nhất của chúng tôi.",
@@ -20139,7 +20139,7 @@
             "12:00 p.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Người đàn ông nêu giờ bay để xin trả phòng trễ: “My flight isn’t until 6:30 p.m.” Cần phân biệt các mốc giờ: 6:30 tối là giờ bay, 12:00 trưa là giờ trả phòng chuẩn, 2:00 chiều là giờ trả phòng muộn miễn phí và 4:30 chiều là lúc anh lấy lại hành lý."
         },
         {
           "question": "Why does the man get 2:00 p.m. checkout for free?",
@@ -20150,7 +20150,7 @@
             "His flight was delayed"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Nhân viên nêu chính sách: “we can offer complimentary 2:00 p.m. checkout for loyalty members,” và người đàn ông xác nhận mình là thành viên hạng Bạc (“Silver member”). Từ “complimentary” đồng nghĩa với “for free” (miễn phí); khoản phí 30 đô la chỉ áp dụng nếu trả phòng lúc 4:00 chiều."
         },
         {
           "question": "What will the man do between 2:00 p.m. and 4:30 p.m.?",
@@ -20161,7 +20161,7 @@
             "Take the 2:00 p.m. shuttle"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung hội thoại."
+          "explanation": "Sau khi chốt trả phòng lúc 2:00 chiều, người đàn ông hỏi tiếp: “Can I also leave my suitcase at the bell desk until 4:30?” và nhân viên đồng ý giữ hành lý miễn phí. Như vậy từ 2:00 đến 4:30 chiều anh ấy sẽ gửi vali tại quầy hành lý, không còn ở trong phòng 612."
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi ở Phòng 612. Chuyến bay lúc 6:30 tối nên tôi xin trả phòng muộn hôm nay được không?\nNữ: Trả phòng chuẩn là 12h trưa, thành viên thân thiết được miễn phí tới 2:00 chiều, hoặc 4:00 chiều phí $30.\nNam: Tôi là thành viên Bạc nên 2:00 chiều rất ổn. Tôi gửi vali ở quầy hành lý tới 4:30 được chứ?\nNữ: Dĩ nhiên, giữ hành lý luôn miễn phí.",
@@ -20806,7 +20806,7 @@
             "45 minutes"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Thời gian di chuyển qua biển được thông báo ngay câu thứ hai: “Our crossing takes 25 minutes.” Chuyến phà mất đúng 25 phút; cần tránh nhầm với con số 10:30 sáng (giờ phà khởi hành)."
         },
         {
           "question": "Where can passengers buy coffee?",
@@ -20817,7 +20817,7 @@
             "On the gangway"
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Vị trí quầy bán đồ uống nóng được nêu cụ thể: “hot coffee and snacks are available at the upper-deck kiosk.” Hành khách có thể mua cà phê tại quầy trên boong trên; bên dưới ghế dài là nơi cất áo phao."
         },
         {
           "question": "When may passengers stand up to exit?",
@@ -20828,7 +20828,7 @@
             "Before 10:30 a.m."
           ],
           "answerIndex": 0,
-          "explanation": "Theo nội dung bài nói."
+          "explanation": "Quy định an toàn khi cập bến nằm ở câu kết: “Please remain seated until the crew secures the gangway at North Pier.” Do đó hành khách chỉ được đứng dậy rời chỗ sau khi thủy thủ đoàn cố định xong cầu dẫn hành khách, không phải sớm hơn 5 phút."
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách lên chuyến phà tốc hành Harbor Express lúc 10 giờ 30 sáng đi Đảo Bắc. Chuyến vượt biển của chúng ta mất 25 phút. Áo phao được cất giữ bên dưới mỗi hàng ghế dài, đồng thời cà phê nóng và đồ ăn nhẹ có bán tại quầy ở boong trên. Xin vui lòng tiếp tục ngồi yên tại chỗ cho đến khi thủy thủ đoàn cố định xong cầu dẫn hành khách tại Bến Bắc (North Pier).",

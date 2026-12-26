@@ -8,10 +8,10 @@ import { chromium } from 'playwright';
 const sha1 = b => crypto.createHash('sha1').update(b).digest('hex');
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 
-const EXPECTED_MANIFEST_SHA1 = '121160af11f0237ac9bd640bd994e6b2c58ae589';
-const EXPECTED_MANIFEST_SHA256 = '9c87a56b071fe7a4f3e87b4c03138b9d8df29dbd86803b406aa929fbd003f7b9';
+const EXPECTED_MANIFEST_SHA1 = '4c1172c27f22d6969e6c0f7c0ecc274cac514b2d';
+const EXPECTED_MANIFEST_SHA256 = 'bfce7caff49cf3cac60711cfa1fcdbb1b035c335bcb35eedde4ce1c04905c16c';
 const EXPECTED_ASSETS_SHA256 = 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1';
-const EXPECTED_DATA_AGG_SHA256 = '07ab85f1f3b396de243d94f5ebf50f1d91787a66a3881222d276a405a52afecc';
+const EXPECTED_DATA_AGG_SHA256 = 'f7295f67cf8ec8fdde2d5f4f74f2cc9ae760df07064264d6bf4a440c6b4334b2';
 
 const WS_J_BATCH1_TARGET_IDS = new Set([
   'part3-budget-review', 'part3-interview-arrangement', 'part3-software-upgrade',
@@ -34,8 +34,12 @@ const WS_F_BATCH1_TARGET_IDS = new Set([
   "lr-part3-51","lr-part3-52","lr-part3-53","lr-part3-54","lr-part3-55","lr-part3-56","lr-part3-57","lr-part3-58",
   "lr-part4-41","lr-part4-42","lr-part4-43","lr-part4-44","lr-part4-45","lr-part4-46","lr-part4-47"
 ]);
-const EXPECTED_NON_BATCH123_COUNT = 270;
-const EXPECTED_NON_BATCH123_DIGEST = '19597b536c4a6c604df3026c6d2df3a218b80953608f449d611766345dac352c';
+const WS_F_BATCH2_TARGET_IDS = new Set([
+  "lr-part3-59","lr-part3-60","lr-part3-61","lr-part3-62","lr-part3-63","lr-part3-64","lr-part3-65","lr-part3-66",
+  "lr-part4-48","lr-part4-49","lr-part4-50","lr-part4-51","lr-part4-52","lr-part4-53","lr-part4-54"
+]);
+const EXPECTED_NON_BATCH123_COUNT = 262;
+const EXPECTED_NON_BATCH123_DIGEST = 'dab6a6e22ee827d8656871caf3d267d4ccb32a60aee17a14dfa38b03f74f809a';
 
 const EXPECTED_TARGETS = {
   'lr-part3-09': {
@@ -122,7 +126,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-48': {
     idx: 249, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '2bfbc2804aa5619151a4ab73d530abd6788934075d77c9259e7b70bb907f87c6',
+    restSha256: '3379ae7646fbf902faa206dbf425e89db07954c050047e7ef55e21199d886390',
     ttSha256: '606063875a96e83ba4c51c6c13ac08d15894beeb4eec9817d4d0ce15b5723a92',
     expectedText: "Xin chào, tôi là Nadia từ FreshBite Catering gọi cho ông Brooks. Chúng tôi đã nhận được đơn đặt hàng 50 hộp cơm trưa của ông cho buổi hội thảo vào thứ Sáu, nhưng nhà cung cấp của chúng tôi tuần này đã hết cá hồi xông khói. Chúng tôi có thể thay thế 12 hộp cá hồi đó bằng gà nướng thảo mộc hoặc món cuốn rau củ nướng được không? Vui lòng gọi lại cho tôi theo số 555-0184 trước 3 giờ chiều hôm nay.",
     mustInclude: ['Nadia', 'FreshBite Catering', 'Brooks', '50 hộp cơm trưa', 'thứ Sáu', 'cá hồi xông khói', '12 hộp cá hồi', '555-0184', '3 giờ chiều hôm nay'],
@@ -131,7 +135,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-49': {
     idx: 250, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '0da6fccbc2669d16219c427eacc27df563e1e35bdbf0c77aaf8f43c93632bac4',
+    restSha256: '7968a3d0660ac593cd24bca5d8c293193e902dbabfbc77787e956bbdb5deaaf3',
     ttSha256: 'f539e9fa505efde6f2a1bf2898359cbc19765c5df67b8bafab63e72e3318068a',
     expectedText: "Xin lưu ý quý khách đang mua sắm tại Cửa hàng Bách hóa Horizon: hiện giờ là 9 giờ 45 tối, và cửa hàng chúng tôi sẽ đóng cửa sau 15 phút nữa vào lúc 10 giờ tối. Xin vui lòng mang các sản phẩm quý khách đã chọn đến quầy thu ngân ở tầng trệt. Ngày mai chúng tôi sẽ mở cửa trở lại lúc 9 giờ sáng với sự kiện xả hàng cuối tuần dành cho các thiết bị gia dụng. Cảm ơn quý khách đã mua sắm cùng chúng tôi.",
     mustInclude: ['Horizon', '9 giờ 45 tối', '15 phút', '10 giờ tối', 'tầng trệt', '9 giờ sáng', 'Cảm ơn quý khách đã mua sắm cùng chúng tôi'],
@@ -140,7 +144,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-50': {
     idx: 251, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '03586a3a9476c8cb927c3c21cf40c396e2beb93b75afc2b042047ed1e5772918',
+    restSha256: '83b6027f2619b9b82a3210e1107e1b233b0819839819c51e4a63e64748b2a3d2',
     ttSha256: 'b8174252f721fd20190654ecfac4664f68ac1cce42f4f099e14d5de5ad572d8b',
     expectedText: "Chào buổi sáng tất cả mọi người. Là một phần trong chương trình nâng cấp phúc lợi thường niên của chúng ta, bắt đầu từ tháng tới, mỗi nhân viên toàn thời gian sẽ nhận được khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng. Các bạn có thể sử dụng khoản này cho thẻ hội viên phòng tập gym, các lớp học yoga hoặc thiết bị làm việc tại nhà chuẩn công thái học. Chỉ cần tải hóa đơn của bạn lên qua thẻ Phúc lợi (Benefits) trên WorkPortal trước ngày 25 hằng tháng để được hoàn trả tự động qua bảng lương.",
     mustInclude: ['nâng cấp phúc lợi thường niên', 'toàn thời gian', '50 đô la', 'gym', 'yoga', 'WorkPortal', 'ngày 25 hằng tháng', 'hoàn trả tự động qua bảng lương'],
@@ -149,7 +153,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-51': {
     idx: 252, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: '20636c85047f6f6f098f80f5050d3a953186dfeb0b6c410642812f575cd41a1a',
+    restSha256: '09405fbf2d1033cbe747944f8da188e051b3816dd55bfc42596c8b161950d04c',
     ttSha256: '207eaf2f7f0f867fb8137128fca687cce83f187e219a47262c116321e323e88f',
     expectedText: "Chào mừng quý khách đến với Phòng trưng bày số 4: Lịch sử Thương mại Hàng hải. Trong tủ kính trưng bày ở chính giữa, quý khách sẽ thấy một chiếc la bàn bằng đồng từ thế kỷ 19 được trục vớt từ một con tàu buôn. Xin lưu ý rằng việc chụp ảnh có đèn flash bị nghiêm cấm nhằm bảo vệ các tấm bản đồ bằng lụa mỏng manh dọc theo bức tường bên trái. Khi tham quan xong tại đây, quý khách hãy đi theo cầu thang bên tay phải xuống khu triển lãm tương tác về xưởng đóng tàu.",
     mustInclude: ['Phòng trưng bày số 4', 'thế kỷ 19', 'tàu buôn', 'đèn flash', 'bản đồ bằng lụa', 'bức tường bên trái', 'cầu thang bên tay phải', 'triển lãm tương tác'],
@@ -158,7 +162,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-52': {
     idx: 253, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'a83b06bf117794924a6556f3fff4133fe1ad08f2451818b6647267530e304c2c',
+    restSha256: '21f2db58e524d75d083b7937de179b85c2f412da6e5862d9b904c6725c5dceb6',
     ttSha256: 'c162ffd14ed8a10c97430ec2e324267e9ff095598a34022e5e1e778d7704a661',
     expectedText: "Đây là thông báo tự động từ bộ phận Công nghệ Thông tin Tập đoàn (Corporate IT). Vào 11 giờ tối thứ Bảy tuần này, chúng tôi sẽ tiến hành nâng cấp cổng đăng nhập một lần. Khi đăng nhập vào sáng thứ Hai, bạn sẽ được nhắc tạo một mật khẩu mới gồm 12 ký tự có chứa ít nhất một ký hiệu đặc biệt. Các mật khẩu đã sử dụng trong vòng một năm qua sẽ không thể dùng lại. Nếu tài khoản bị khóa, hãy gọi đến bàn hỗ trợ IT theo số máy lẻ 100.",
     mustInclude: ['Corporate IT', '11 giờ tối thứ Bảy', 'thứ Hai', '12 ký tự', 'ký hiệu đặc biệt', 'một năm qua', '100'],
@@ -167,7 +171,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-53': {
     idx: 254, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'a9d8069f2647e9a9aa86c9f992337a657e9b3fbf9ca5986052c9dd42039c8d3e',
+    restSha256: '93b11cc5a1e1ab4291d60230c33d7bfe8b0aa03cb96f09c62d5c994d14ea6298',
     ttSha256: '8703830c18e8735892c15155f1f7edbaa5cc27ec6deeb6b4ff807790fe3b0909',
     expectedText: "Chào mừng quý khách đến với Nhà máy Lắp ráp của Zenith Motors. Trước khi bước vào khu vực sàn nhà xưởng, xin vui lòng đeo kính bảo hộ và mặc áo gi-lê phản quang được cung cấp sẵn tại giá treo. Luôn đi bên trong các làn đường màu xanh lá dành cho người đi bộ và giữ tay tránh xa các băng chuyền đang chuyển động. Chuyến tham quan của chúng ta sẽ kéo dài 40 phút và kết thúc tại Phòng trưng bày Đổi mới, nơi quý khách có thể trải nghiệm thử mẫu xe điện mới nhất của chúng tôi.",
     mustInclude: ['Zenith Motors', 'kính bảo hộ', 'giá treo', 'làn đường màu xanh lá', 'băng chuyền đang chuyển động', '40 phút', 'Phòng trưng bày Đổi mới', 'mẫu xe điện mới nhất'],
@@ -176,7 +180,7 @@ const EXPECTED_TARGETS = {
   'lr-part4-54': {
     idx: 273, part: 'Part 4', segCount: 1, qCount: 3, mockFalse: 0,
     speakers: ['Announcer'],
-    restSha256: 'ad26d8dbe0d2629bd9a7f2f31ce1506cd1c1f72f4cceba02a022bd70f0f91eae',
+    restSha256: '0c653fc887750cb07a0c73c1d0212cab7f18d743c57530ea2ea9f5b5ef1dc8c5',
     ttSha256: 'e6fc50c7fe969c5a9cc516323fcf881ec16c4a7a3572a355dcafa0b6de8aa47f',
     expectedText: "Chào mừng quý khách lên chuyến phà tốc hành Harbor Express lúc 10 giờ 30 sáng đi Đảo Bắc. Chuyến vượt biển của chúng ta mất 25 phút. Áo phao được cất giữ bên dưới mỗi hàng ghế dài, đồng thời cà phê nóng và đồ ăn nhẹ có bán tại quầy ở boong trên. Xin vui lòng tiếp tục ngồi yên tại chỗ cho đến khi thủy thủ đoàn cố định xong cầu dẫn hành khách tại Bến Bắc (North Pier).",
     mustInclude: ['10 giờ 30 sáng', 'Harbor Express', 'Đảo Bắc', '25 phút', 'Áo phao', 'boong trên', 'cầu dẫn hành khách', 'North Pier'],
@@ -372,7 +376,7 @@ async function main() {
   assert.deepEqual(counts, { approved: 0, verified: 0, reserve: 91, missing: 240, quarantined: 6, other: 0 });
 
   const targetSet = new Set(targetIds);
-  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id));
+  const nonBatch123 = lis.filter(p => !targetSet.has(p.id) && !WS_J_BATCH1_TARGET_IDS.has(p.id) && !WS_J_BATCH2_TARGET_IDS.has(p.id) && !WS_F_BATCH1_TARGET_IDS.has(p.id) && !WS_F_BATCH2_TARGET_IDS.has(p.id));
   assert.equal(nonBatch123.length, EXPECTED_NON_BATCH123_COUNT);
   assert.equal(
     sha256(Buffer.from(nonBatch123.map(p => JSON.stringify(p)).join('\n'), 'utf8')),
