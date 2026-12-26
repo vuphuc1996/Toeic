@@ -1,0 +1,215 @@
+{
+  "phase": "PHASE_6C_3_4_4_WSJ_BATCH1",
+  "title": "Workstream J, Batch 1: Part 3 & Part 4 Vietnamese Translation Completion",
+  "repository": "vuphuc1996/Toeic",
+  "branch": "main",
+  "date": "2026-12-25",
+  "mode": "CONTROLLED_CONTENT_REMEDIATION",
+  "statuses": {
+    "translationAndAlignmentCorrectness": "PASS",
+    "regressionTestStatus": "PASS",
+    "workspaceAllowlistVerification": "PASS",
+    "gitRemoteStatus": "LOCAL_GIT_UNAVAILABLE"
+  },
+  "overallStatus": "PASS",
+  "remoteStateNote": "Local sandbox has no .git directory; no remote HEAD, commit, push, CI, deployment, or branch verification is claimed.",
+  "preBatch1BaselineVerification": {
+    "workspace": {
+      "fileCount": 393,
+      "totalBytes": 39410903,
+      "singleSpaceSha256": "b89e0c39335227a1bb8712e96b370a9a5d2a1854582006bbeafffd5d5aec5112",
+      "doubleSpaceSha256": "e56fa7c9bd940eaaada4e2efb87e680b3d1e562096e159d5cc61e17fda78c28d"
+    },
+    "listeningLibrarySha1": "2d14ac8aec91acf1244f13a1f57f31a6b06ca75e",
+    "listeningLibrarySha256": "d3b9f0bf9df29cc933b20f00eec0d457c35b55edcf91917d8423e89a215c9f0d",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "sha256": "8484f685ee8dc3949f14e894759aa7b4cbcb01433b6f117af66c4ce90bcaa318"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityOk": "88/88",
+    "matchedExpected": true
+  },
+  "translationScope": {
+    "targetPassagesCount": 23,
+    "groupACount": 5,
+    "groupBCount": 18,
+    "partBreakdown": {
+      "Part 3": 13,
+      "Part 4": 10
+    },
+    "targetSegmentsTotal": 65,
+    "targetSegmentsPaired": 65,
+    "targetQuestionsTotal": 82,
+    "targetMockFalsePreserved": 13,
+    "viToEnLengthRatioRange": {
+      "min": 0.95,
+      "max": 1.22
+    },
+    "nonTargetPassagesByteIdentical": 314,
+    "nonTargetPassagesDigestSha256": "0e71a40f29a1bfbbec6b36cf1a4942b88b79ed02f9fc14dbbb6ef3fbe7abf214",
+    "targets": [
+      { "id": "part3-budget-review", "group": "A", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 541, "viLen": 550, "ratio": 1.02 },
+      { "id": "part3-interview-arrangement", "group": "A", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 622, "viLen": 593, "ratio": 0.95 },
+      { "id": "part3-software-upgrade", "group": "A", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 604, "viLen": 647, "ratio": 1.07 },
+      { "id": "part4-safety-announcement", "group": "A", "part": "Part 4", "segs": 2, "qs": 5, "mockFalse": 2, "engLen": 451, "viLen": 445, "ratio": 0.99 },
+      { "id": "part4-product-launch", "group": "A", "part": "Part 4", "segs": 2, "qs": 5, "mockFalse": 2, "engLen": 611, "viLen": 622, "ratio": 1.02 },
+      { "id": "part3-shipping-delay", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 406, "viLen": 443, "ratio": 1.09 },
+      { "id": "part3-business-trip", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 329, "viLen": 395, "ratio": 1.2 },
+      { "id": "part3-interview-schedule", "group": "B", "part": "Part 3", "segs": 5, "qs": 3, "mockFalse": 0, "engLen": 400, "viLen": 487, "ratio": 1.22 },
+      { "id": "part3-invoice-error", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 364, "viLen": 416, "ratio": 1.14 },
+      { "id": "part3-facility-repair", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 304, "viLen": 341, "ratio": 1.12 },
+      { "id": "part3-client-presentation", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 493, "viLen": 505, "ratio": 1.02 },
+      { "id": "part3-procurement-quotation", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 493, "viLen": 522, "ratio": 1.06 },
+      { "id": "part3-hotel-reservation", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 519, "viLen": 553, "ratio": 1.07 },
+      { "id": "part3-marketing-campaign", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 495, "viLen": 544, "ratio": 1.1 },
+      { "id": "part3-elevator-maintenance", "group": "B", "part": "Part 3", "segs": 4, "qs": 3, "mockFalse": 0, "engLen": 488, "viLen": 520, "ratio": 1.07 },
+      { "id": "part4-office-announcement", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 357, "viLen": 347, "ratio": 0.97 },
+      { "id": "part4-conference-update", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 392, "viLen": 410, "ratio": 1.05 },
+      { "id": "part4-quarterly-town-hall", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 487, "viLen": 495, "ratio": 1.02 },
+      { "id": "part4-customer-voicemail", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 485, "viLen": 519, "ratio": 1.07 },
+      { "id": "part4-warehouse-safety-briefing", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 493, "viLen": 507, "ratio": 1.03 },
+      { "id": "part4-training-registration", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 505, "viLen": 525, "ratio": 1.04 },
+      { "id": "part4-travel-service-update", "group": "B", "part": "Part 4", "segs": 1, "qs": 4, "mockFalse": 1, "engLen": 481, "viLen": 470, "ratio": 0.98 },
+      { "id": "part4-quarterly-inventory-report", "group": "B", "part": "Part 4", "segs": 1, "qs": 5, "mockFalse": 2, "engLen": 482, "viLen": 509, "ratio": 1.06 }
+    ]
+  },
+  "inventoryAfter": {
+    "totalPassages": 337,
+    "totalQuestions": 710,
+    "totalSegments": 647,
+    "questionFieldInventory": {
+      "questionOnly": 705,
+      "remainingPromptOnly": 5,
+      "bothQuestionAndPrompt": 0,
+      "neitherQuestionNorPrompt": 0,
+      "activeHoldPromptOnly": 0,
+      "archivedPromptOnly": 5
+    },
+    "editorialStatusInventory": {
+      "approved": 0,
+      "verified": 0,
+      "reservePendingIndependentReview": 91,
+      "missing": 240,
+      "archivedDuplicate": 6,
+      "other": 0
+    },
+    "questionIdInventory": {
+      "existingQId": 46,
+      "missingQId": 664
+    },
+    "learnerReleasedListeningPassages": 0
+  },
+  "checksumsAndManifest": {
+    "manifestVersion": "2.96.6",
+    "manifestIntegrityEntriesChecked": 88,
+    "manifestIntegrityEntriesOk": 88,
+    "manifestIntegrityEntriesBad": 0,
+    "listeningLibrarySha1Before": "2d14ac8aec91acf1244f13a1f57f31a6b06ca75e",
+    "listeningLibrarySha1After": "71ebcfd87275ff072c360c3d3e4b1238e7259634",
+    "listeningLibrarySha256Before": "d3b9f0bf9df29cc933b20f00eec0d457c35b55edcf91917d8423e89a215c9f0d",
+    "listeningLibrarySha256After": "f67828e361661da83572ab28dfe9a660648a2f886f9a11191472eaf97ec45cc8",
+    "dataTreeDoubleSpace": {
+      "files": 89,
+      "before": "8484f685ee8dc3949f14e894759aa7b4cbcb01433b6f117af66c4ce90bcaa318",
+      "after": "6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5"
+    },
+    "assetsListeningDir": {
+      "files": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "unchanged": true
+    }
+  },
+  "regressionCommands": [
+    {
+      "command": "node qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=23, part3=13, part4=10, targetSegmentsAligned=65, targetQuestionsUnchanged=82, targetMockFalsePreserved=13, nonTargetsVerified=314, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD2_prompt_normalization.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, normalizedQuestions=275, normalizedPassages=125, archivedPromptOnlyPreserved=5, unrelatedPassagesVerified=189, manifestSha1=71ebcfd87275ff072c360c3d3e4b1238e7259634, manifestEntriesOk=88, runtimeFallbackOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=20, nonTargetsVerified=189, protectedVerified=11, manifestSha1=71ebcfd87275ff072c360c3d3e4b1238e7259634, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=19, nonTargetsVerified=189, protectedVerified=11, d1aVerified=20, remainingActivePart2EnOnly=0, manifestSha1=71ebcfd87275ff072c360c3d3e4b1238e7259634, manifestEntriesOk=88, eligibleCount=0, reviewBankOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c2a_listening_p0.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "PHASE_6C_2A_LISTENING_P0_PASS (5/5 checks PASS, data/** updated to 6a77dc9ca5d9eed01acd1705d49959d623bc5b13f9f8df056b3201c7355aaaa5)"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveA_quarantine.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, quarantinedCount=6, manifestSha1=71ebcfd87275ff072c360c3d3e4b1238e7259634, rbCheckOk=true"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveB_part1_part3.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, 337/710/647, part1Updated=4, part3Split=31, ttsOk=31/31, manifestEntriesOk=88, eligibleCount=0"
+    },
+    {
+      "command": "node qa/test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "status=PASS, targetsVerified=30, remainingPart2StemLeaks=0, manifestEntriesOk=88, reviewBankOk=true"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "LINT_PASS {runtimeFilesChecked:25, qaFilesChecked:35, coreJsonChecked:5, warnings:0, errors:0}"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "summary": "node --check server.mjs && find assets/js sw.js -name '*.js' -print0 | xargs -0 -n1 node --check"
+    }
+  ],
+  "allowlistedFileChanges": {
+    "modified": [
+      "data/listening/listening-library.json",
+      "data/manifest.json",
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_waveD1A_part2_translation.mjs",
+      "qa/test_phase6c3_waveD1B_part2_translation.mjs",
+      "qa/test_phase6c3_waveD2_prompt_normalization.mjs"
+    ],
+    "added": [
+      "qa/test_phase6c3_wsJ_batch1_translation.mjs",
+      "docs/reports/PHASE_6C_3_4_4_WSJ_BATCH1_REPORT.md",
+      "docs/reports/PHASE_6C_3_4_4_WSJ_BATCH1_REPORT.json"
+    ],
+    "deleted": [],
+    "renamed": [],
+    "outsideAllowlist": [],
+    "unchangedNonAllowlistedFiles": 387
+  },
+  "postBatch1BaselineExcludingTwoSelfReports": {
+    "fileCount": 394,
+    "totalBytes": 39445604,
+    "singleSpaceSha256": "d83b8988dfd89a42b077091d4d920931b43983d193063c85b624bb644a8a964a",
+    "doubleSpaceSha256": "826a54426ba6c42bf8268a11f65a2a795b3c46ac3a901350748d694947351d1a"
+  },
+  "stopBoundary": "Workstream J, Batch 1 complete. Stopped before Batch 2, Wave E (WS F), Wave F (WS G), Wave G (WS H), editorial promotion, mock eligibility changes, or runtime changes."
+}
