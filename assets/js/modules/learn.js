@@ -5,10 +5,10 @@ import {icon} from '../ui/icons.js';
 import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
-import {getSession,setSession,states} from './sessions.js';
+import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
@@ -797,13 +797,16 @@ export function flashFlip(){
   redraw();
 }
 
+const fcAdvancingLocks=new Set();
 export async function flashNext(targetEl=null){
   const f=fl();stopSpeak();
   if(f.state!==states.ACTIVE)return;
   if(f.flow==='progressive'){
     const slot=f.items?.[f.i];
-    if(!slot||slot.step!=='study'||slot._advancing)return;
-    slot._advancing=true;
+    if(!slot||slot.step!=='study')return;
+    const lockKey=`study:${f.i}:${slot.wordId||''}`;
+    if(fcAdvancingLocks.has(lockKey))return;
+    fcAdvancingLocks.add(lockKey);
     try{
       await withLoading({
         key:'flash:next:'+slot.wordId,
@@ -832,6 +835,7 @@ export async function flashNext(targetEl=null){
           slot.step='quiz';
           f.phase='quiz';
           f.flip=false;
+          if(slot._advancing)delete slot._advancing;
           setSession('flashcards',f);
           ctx.stats=stats(ctx.progress);
           buddyEvent('curious');
@@ -840,7 +844,7 @@ export async function flashNext(targetEl=null){
         }
       });
     }finally{
-      if(slot._advancing)delete slot._advancing;
+      fcAdvancingLocks.delete(lockKey);
     }
     return;
   }
@@ -1160,8 +1164,10 @@ export async function flashQuizContinue(targetEl=null){
   if(f.flow==='progressive'){
     const slot=f.items?.[f.i];
     const item=slot?.quiz;
-    if(!slot||slot.step!=='quiz'||!item||!item.answered||item._advancing)return;
-    item._advancing=true;
+    if(!slot||slot.step!=='quiz'||!item||!item.answered)return;
+    const lockKey=`quiz:${f.i}:${item.wordId||''}:${item.retryCount||0}`;
+    if(fcAdvancingLocks.has(lockKey))return;
+    fcAdvancingLocks.add(lockKey);
     stopSpeak();
     try{
       await withLoading({
@@ -1171,6 +1177,7 @@ export async function flashQuizContinue(targetEl=null){
         lockSelector:'[data-act=fqcont]',
         fn:async()=>{
           const prevWrong=!!(item.lastResult&&!item.lastResult.correct);
+          if(item._advancing)delete item._advancing;
           if(prevWrong){
             item.answered=false;
             item.lastResult=null;
@@ -1216,7 +1223,7 @@ export async function flashQuizContinue(targetEl=null){
         }
       });
     }finally{
-      if(item._advancing)delete item._advancing;
+      fcAdvancingLocks.delete(lockKey);
     }
     return;
   }
@@ -1904,7 +1911,10 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
     return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${badData('Không tải được ngân hàng câu hỏi.',m.err)}`;
   }
   if(!qs.length)return `${head('Thi thử TOEIC','Luyện kiểm tra với ngân hàng câu hỏi thật.')}${chips('Chế độ thi',MK_MODES.map(x=>x.label),modeLabel,'mmode')}${m.mode==='wrong'?empty('Chưa có câu từng sai nào','Bạn chưa có câu trả lời sai nào trong Part 5 cần ôn lại, hoặc đã trả lời đúng lại các câu trước đó.','<button class="btn p" data-act="mmode" data-arg="part5">Làm Part 5 Ngẫu nhiên</button>'):empty('Chưa có câu hỏi phù hợp','Hãy thử chọn chế độ khác hoặc tải lại.','<button class="btn p" data-act="mreload">Tải lại</button>')}`;
-  const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>m.ans[i]===q.answerIndex).length;
+  const ans=isPlainRec(m.ans)?m.ans:{};
+  const marked=isPlainRec(m.marked)?m.marked:{};
+  const curIdx=Math.min(Math.max(0,Number(m.cur)||0),Math.max(0,total-1));
+  const rev=m.ph==='review',slice=qs.slice(0,total),good=slice.filter((q,i)=>ans[i]===q.answerIndex).length;
   if(m.state===states.IDLE){
     mockStopTimer();
     const sugMin=Math.round((m.limitSec||meta.min*60)/60);
@@ -1925,27 +1935,27 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
     mockStopTimer();
     const isLR=String(m.mode).startsWith('lr');
     const lQs=slice.filter(q=>q._sec==='L'),rQs=slice.filter(q=>q._sec==='R');
-    const lGood=slice.filter((q,i)=>q._sec==='L'&&m.ans[i]===q.answerIndex).length;
-    const rGood=slice.filter((q,i)=>q._sec==='R'&&m.ans[i]===q.answerIndex).length;
-    const answeredCount=slice.filter((_,i)=>m.ans[i]!==undefined).length;
+    const lGood=slice.filter((q,i)=>q._sec==='L'&&ans[i]===q.answerIndex).length;
+    const rGood=slice.filter((q,i)=>q._sec==='R'&&ans[i]===q.answerIndex).length;
+    const answeredCount=slice.filter((_,i)=>ans[i]!==undefined).length;
     const blankCount=Math.max(0,total-answeredCount);
     const estTotal=isLR?(estScore(lGood,lQs.length)+estScore(rGood,rQs.length)):null;
-    const curQ=slice[m.cur]||slice[0];
-    const isBlankCur=m.ans[m.cur]===undefined;
+    const curQ=slice[curIdx]||slice[0];
+    const isBlankCur=ans[curIdx]===undefined;
     return `${head('Đáp án và giải thích',isLR?`Đúng ${good}/${total} (đã trả lời ${answeredCount}, bỏ trống ${blankCount}) · Ước lượng tham khảo: ${estTotal}/990 (L: ${estScore(lGood,lQs.length)} · R: ${estScore(rGood,rQs.length)}).`:`Đúng ${good}/${total} (đã trả lời ${answeredCount}, bỏ trống ${blankCount}) · tỷ lệ đúng không phải điểm TOEIC quy đổi.`)}
     <div class="grid split"><section class="card q">
-      <div class="row sp"><span class="sm mut">Câu ${m.cur+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</span>${isBlankCur?`<span class="badge badge-warn">Bỏ trống (Chưa trả lời)</span>`:''}</div>
+      <div class="row sp"><span class="sm mut">Câu ${curIdx+1} / ${total} ${curQ._part?`· ${esc(curQ._part)}`:''}</span>${isBlankCur?`<span class="badge badge-warn">Bỏ trống (Chưa trả lời)</span>`:''}</div>
       ${curQ._photo?`<img class="listening-image" src="${esc(curQ._photo)}" alt="${esc(curQ._imageAlt||curQ._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}
       ${(curQ._transcript||curQ._context)?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(curQ._transcript||curQ._context)}</p>`:''}
       <h3 class="wrap">${esc(curQ.sentence||getListeningQuestionText(curQ))}</h3>
-      ${permFor(curQ,m,m.cur).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===m.ans[m.cur]?'bad':''}" disabled aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===m.ans[m.cur]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
-      <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,m.cur),userChoice:m.ans[m.cur],includeTip:true,dedupeLetterLines:true})}</div>
-      <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
+      ${permFor(curQ,m,curIdx).map((oi,di)=>{const p1t=(curQ._sec==='L'&&curQ._part==='Part 1'&&curQ._rawSegs?.[oi]?.text)?curQ._rawSegs[oi].text:curQ.choices[oi];return `<button class="opt ${oi===curQ.answerIndex?'ok':oi===ans[curIdx]?'bad':''}" disabled aria-pressed="${ans[curIdx]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(p1t)}${oi===curQ.answerIndex?' ✓ Đáp án đúng':oi===ans[curIdx]?' ✕ Bạn chọn':''}</span></button>`}).join('')}
+      <div class="card tint sm"><b style="display:block;margin-bottom:6px">Giải thích chi tiết từng đáp án</b>${formatExplanationHtml(curQ,{segs:curQ._rawSegs||[],isPart1:curQ._sec==='L'&&curQ._part==='Part 1',perm:permFor(curQ,m,curIdx),userChoice:ans[curIdx],includeTip:true,dedupeLetterLines:true})}</div>
+      <div class="row"><button class="btn" data-act="mprev" ${curIdx?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${curIdx<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button></div>
     </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="row sm mut" style="gap:6px"><span class="badge badge-ok">Đúng</span><span class="badge badge-err">Sai</span><span class="badge badge-warn">Bỏ trống (${blankCount})</span></div><div class="qmap">${qMap(m,slice,total,rev)}</div><button class="btn" data-act="mreset">Làm bài mới</button></section></div>`;
   }
   if(m.ph==='summary'){
     mockStopTimer();
-    const nAns=Object.keys(m.ans).length;
+    const nAns=Object.keys(ans).length;
     return `${head('Tóm tắt bài làm','Chưa mở đáp án và giải thích.')}<div class="card stack"><h3>Đã trả lời ${nAns} / ${total} câu</h3><p class="mut">${total-nAns?`Còn ${total-nAns} câu chưa làm sẽ tính là chưa đúng.`:'Bạn đã trả lời tất cả các câu.'}</p><p class="sm mut">Sau khi xác nhận, bạn không thể sửa câu trả lời.</p><div class="row"><button class="btn" data-act="mback">← Quay lại làm bài</button><button class="btn p" data-act="mconfirm">Xác nhận &amp; xem đáp án</button></div></div>`;
   }
   const ts=timerState(m);
@@ -1954,31 +1964,34 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
     return `${head('Thi thử TOEIC','Bài thi đang tạm dừng — đồng hồ đã ngừng tính giờ.')}
     <section class="card stack">
       <div class="row sp"><h3>${esc(modeLabel)}</h3><span id="mk-timer" class="${ts.cls}">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span></div>
-      <p class="mut">Đã trả lời ${Object.keys(m.ans).length}/${total} câu. Nhấn Tiếp tục để mở lại câu hỏi và tính giờ tiếp.</p>
+      <p class="mut">Đã trả lời ${Object.keys(ans).length}/${total} câu. Nhấn Tiếp tục để mở lại câu hỏi và tính giờ tiếp.</p>
       <div class="row"><button class="btn p" data-act="mresume">▶ Tiếp tục làm bài</button><button class="btn" data-act="msubmit">Nộp bài</button></div>
     </section>`;
   }
   queueMicrotask(ensureMockTimer);
-  const q=slice[Math.min(m.cur,total-1)],nAns=Object.keys(m.ans).length;
+  const q=slice[curIdx],nAns=Object.keys(ans).length;
   return `${head('Thi thử TOEIC',`Đã trả lời ${nAns}/${total} · đáp án chỉ hiện sau khi bạn nộp và xác nhận.`)}
   <div class="stack">
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
-    <div class="sm mut">Câu ${m.cur+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${m.marked[m.cur]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
+    <div class="sm mut">Câu ${curIdx+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${marked[curIdx]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
     ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||getListeningQuestionText(q))}</h3>
-    ${permFor(q,m,m.cur).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${m.ans[m.cur]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${m.ans[m.cur]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
-    <div class="row"><button class="btn" data-act="mprev" ${m.cur?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${m.cur<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${m.marked[m.cur]?'p':''}" data-act="mmark" style="margin-left:auto">${m.marked[m.cur]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
-  </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(m.marked).length}</span></div></section></div></div>`;
+    ${permFor(q,m,curIdx).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${ans[curIdx]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${ans[curIdx]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
+    <div class="row"><button class="btn" data-act="mprev" ${curIdx?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${curIdx<total-1?'':'disabled'}>Sau →</button><button class="btn" data-act="ai" data-arg="mocktest">✨ Hỏi Google AI</button><button class="btn ${marked[curIdx]?'p':''}" data-act="mmark" style="margin-left:auto">${marked[curIdx]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
+  </section><section class="card stack"><h3>Bản đồ câu hỏi</h3><div class="qmap">${qMap(m,slice,total,false)}</div><div class="stack" style="gap:8px"><button class="btn p" data-act="msubmit">Nộp bài</button><span class="sm mut">Câu đã trả lời ${nAns} · đánh dấu ${Object.keys(marked).length}</span></div></section></div></div>`;
 }});
-const qMap=(m,qs,total,rev)=>qs.slice(0,total).map((q,i)=>{
-  const isAns=i in m.ans;
-  const isOk=isAns&&m.ans[i]===q.answerIndex;
-  const isBlank=rev&&!isAns;
-  const stCls=rev?(isOk?'ok':isBlank?'mk':'bad'):(isAns?'done':'');
-  const stLbl=rev?(isOk?', đúng':isBlank?', bỏ trống (chưa trả lời)':', sai'):(isAns?', đã trả lời':'');
-  return `<button class="chip ${stCls} ${m.marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" data-unanswered="${isBlank?1:0}" aria-pressed="${i===m.cur}" aria-label="Câu ${i+1}${stLbl}${m.marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`;
-}).join('');
+const qMap=(m,qs,total,rev)=>{
+  const ans=isPlainRec(m.ans)?m.ans:{},marked=isPlainRec(m.marked)?m.marked:{},curIdx=Number(m.cur)||0;
+  return qs.slice(0,total).map((q,i)=>{
+    const isAns=i in ans;
+    const isOk=isAns&&ans[i]===q.answerIndex;
+    const isBlank=rev&&!isAns;
+    const stCls=rev?(isOk?'ok':isBlank?'mk':'bad'):(isAns?'done':'');
+    const stLbl=rev?(isOk?', đúng':isBlank?', bỏ trống (chưa trả lời)':', sai'):(isAns?', đã trả lời':'');
+    return `<button class="chip ${stCls} ${marked[i]&&!rev?'mk':''}" data-act="goq" data-arg="${i}" data-unanswered="${isBlank?1:0}" aria-pressed="${i===curIdx}" aria-label="Câu ${i+1}${stLbl}${marked[i]?', đánh dấu xem lại':''}">${i+1}</button>`;
+  }).join('');
+};
 
 function dedupPool(list){
   const seen=new Set(),out=[];
@@ -1989,6 +2002,117 @@ function dedupPool(list){
     out.push(q);
   }
   return out;
+}
+function isPlainRec(v){return Boolean(v&&typeof v==='object'&&!Array.isArray(v))}
+function clonePlain(v){return JSON.parse(JSON.stringify(v))}
+function buildChoiceRevsBySlot(qs){
+  const out={};
+  (qs||[]).forEach((q,i)=>{
+    if(q?._sec==='L'||String(q?._key||'').startsWith('L:')){
+      const rev=getQuestionChoiceRevision(q);
+      if(rev)out[i]=rev;
+    }
+  });
+  return out;
+}
+export function resetMockRuntimeState(){
+  mockStop();
+  mockStopTimer();
+  mkRestoreErr=null;
+  mkAutoSubmitting=false;
+  mkLastAudioGroup='';
+  mkPlayedPartDirs.clear();
+  mkTtsError='';
+  ctx.p5=[];
+}
+export function migrateMockSession(rawMock, questionByKey){
+  if(!isPlainRec(rawMock)||!Array.isArray(rawMock.qids)){
+    return {ok:false,reason:'invalid_mock_session',failedKey:null,session:rawMock};
+  }
+  const m=clonePlain(rawMock);
+  const qids=m.qids;
+  const lookup=questionByKey instanceof Map?(k=>questionByKey.get(k)):(k=>questionByKey?.[k]);
+  const ans=isPlainRec(m.ans)?m.ans:{};
+  const hasPerms=Array.isArray(m.perms);
+  if(hasPerms&&m.perms.length!==qids.length){
+    return {ok:false,reason:'perms_length_mismatch',failedKey:null,session:rawMock};
+  }
+  const savedRevs=isPlainRec(m.choiceRevsBySlot)?{...m.choiceRevsBySlot}:{};
+  let changed=false;
+
+  for(let i=0;i<qids.length;i++){
+    const key=qids[i];
+    if(!String(key).startsWith('L:'))continue;
+    const q=lookup(key);
+    if(!q){
+      return {ok:false,reason:'missing_listening_question',failedKey:key,slot:i,session:rawMock};
+    }
+    const qCompat=validateChoiceRevisionCompatibility(q);
+    if(!qCompat.ok){
+      return {ok:false,reason:qCompat.reason,failedKey:key,slot:i,session:rawMock};
+    }
+    const savedRevRaw=savedRevs[i]??savedRevs[String(i)];
+    if(savedRevRaw!==undefined&&savedRevRaw!==null&&savedRevRaw!==''){
+      if(typeof savedRevRaw!=='string'||!SUPPORTED_CHOICE_ORDER_REVS.has(savedRevRaw)){
+        return {ok:false,reason:'unknown_saved_slot_revision',failedKey:key,slot:i,session:rawMock};
+      }
+    }
+    const savedRev=(savedRevRaw===undefined||savedRevRaw===null||savedRevRaw==='')?null:savedRevRaw;
+    const liveRev=qCompat.revision;
+    const nChoices=Array.isArray(q.choices)?q.choices.length:0;
+    const hasAns=Object.prototype.hasOwnProperty.call(ans,String(i))&&ans[i]!==undefined&&ans[i]!==null;
+    const hasSlotPerm=hasPerms&&m.perms[i]!==undefined&&m.perms[i]!==null;
+
+    if(isWsGMigrationTarget(q)){
+      if(savedRev===WSG_CHOICE_ORDER_REV){
+        continue; // Already at 2.96.7: never double-migrate.
+      }
+      if(savedRev===LEGACY_PRESERVED_REV){
+        return {ok:false,reason:'incompatible_2_17_0_to_2_96_7',failedKey:key,slot:i,session:rawMock};
+      }
+      const mapRes=buildWsGChoiceIndexMap(q);
+      if(!mapRes.ok){
+        return {ok:false,reason:mapRes.reason,failedKey:key,slot:i,session:rawMock};
+      }
+      if(hasAns){
+        const oldOi=ans[i];
+        if(!Number.isInteger(oldOi)||oldOi<0||oldOi>=mapRes.oldToNew.length){
+          return {ok:false,reason:'invalid_saved_answer_index',failedKey:key,slot:i,session:rawMock};
+        }
+        ans[i]=mapRes.oldToNew[oldOi];
+        changed=true;
+      }
+      if(hasSlotPerm){
+        const oldPerm=m.perms[i];
+        if(!isValidPerm(oldPerm,nChoices)){
+          return {ok:false,reason:'invalid_saved_slot_perm',failedKey:key,slot:i,session:rawMock};
+        }
+        const newPerm=oldPerm.map(oldOi=>mapRes.oldToNew[oldOi]);
+        if(!isValidPerm(newPerm,nChoices)){
+          return {ok:false,reason:'remapped_slot_perm_invalid',failedKey:key,slot:i,session:rawMock};
+        }
+        m.perms[i]=newPerm;
+        changed=true;
+      }
+      savedRevs[i]=WSG_CHOICE_ORDER_REV;
+      changed=true;
+    }else{
+      if(savedRev===WSG_CHOICE_ORDER_REV){
+        return {ok:false,reason:'saved_revision_newer_than_live_data',failedKey:key,slot:i,session:rawMock};
+      }
+      if(savedRev&&liveRev&&savedRev!==liveRev){
+        return {ok:false,reason:'slot_revision_mismatch',failedKey:key,slot:i,session:rawMock};
+      }
+      if(!savedRev&&liveRev){
+        savedRevs[i]=liveRev;
+        changed=true;
+      }
+    }
+  }
+
+  m.ans=ans;
+  if(Object.keys(savedRevs).length)m.choiceRevsBySlot=savedRevs;
+  return {ok:true,session:m,changed,slotRevs:savedRevs};
 }
 async function buildMockPool(mode){
   const p5=await practicePart5Active();
@@ -2001,6 +2125,13 @@ async function buildMockPool(mode){
     const target=mode==='lr40'?40:mode==='lr100'?100:200;
     const half=target/2;
     const [lis,rds]=await Promise.all([listeningLibrary(),readingLibraryActive()]);
+    const compat=validateListeningCorpusCompatibility(lis);
+    if(!compat.ok){
+      const err=new Error(`Dữ liệu Listening chứa phiên bản lựa chọn chưa tương thích (${compat.incompatible[0]?.revision||'unknown'}). Hãy tải lại ứng dụng để cập nhật.`);
+      err.code='LISTENING_REVISION_INCOMPATIBLE';
+      toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:err.message,action:'Tải lại',onAction:()=>location.reload()});
+      throw err;
+    }
     const lPool=[];
     for(const it of lis){
       if(!isListeningReleaseEligible(it))continue;
@@ -2064,6 +2195,8 @@ export async function mockMode(label, targetEl=null){
         m.qids=ctx.p5.map(q=>q._key);
         if(ctx.p5.length&&!hasValidKeys(m.qids))throw new Error('Khóa câu hỏi không hợp lệ hoặc bị trùng.');
         m.perms=makePerms(ctx.p5);
+        const revs=buildChoiceRevsBySlot(ctx.p5);
+        if(Object.keys(revs).length)m.choiceRevsBySlot=revs;
       }catch(e){
         if(!isLatestToken('mock',tok))return;
         ctx.p5=[];m.err=String(e?.message||e);m.errCode=e?.code||'';
@@ -2078,10 +2211,12 @@ export async function mockMode(label, targetEl=null){
 async function restoreMockPool(saved, opts={}){
   if(!hasValidKeys(saved?.qids))return null;
   const allowReserve=!!opts.allowReserve;
+  const needListening=String(saved.mode).startsWith('lr')||saved.qids.some(k=>String(k).startsWith('L:'));
+  const needReading=String(saved.mode).startsWith('lr')||saved.qids.some(k=>String(k).startsWith('R:'));
   const [p5,lis,rds]=await Promise.all([
     practicePart5Active(),
-    String(saved.mode).startsWith('lr')?listeningLibrary():Promise.resolve([]),
-    String(saved.mode).startsWith('lr')?readingLibraryActive():Promise.resolve([])
+    needListening?listeningLibrary():Promise.resolve([]),
+    needReading?readingLibraryActive():Promise.resolve([])
   ]);
   const byKey=new Map();
   for(const q of p5){
@@ -2114,7 +2249,19 @@ async function restoreMockPool(saved, opts={}){
     }
   }
   const restored=saved.qids.map(key=>byKey.get(key)).filter(Boolean);
-  return restored.length===saved.qids.length?restored:null;
+  if(restored.length!==saved.qids.length)return null;
+  for(const q of restored){
+    if(q?._sec==='L'||String(q?._key||'').startsWith('L:')){
+      const compat=validateChoiceRevisionCompatibility(q);
+      if(!compat.ok){
+        const err=new Error(`Dữ liệu Listening chứa phiên bản lựa chọn chưa tương thích (${compat.revision||'unknown'}). Hãy tải lại ứng dụng để cập nhật.`);
+        err.code='LISTENING_REVISION_INCOMPATIBLE';
+        toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:err.message,action:'Tải lại',onAction:()=>location.reload()});
+        throw err;
+      }
+    }
+  }
+  return restored;
 }
 export async function mockReload(targetEl=null){
   mkRestoreErr=null;
@@ -2140,25 +2287,49 @@ export async function mockReload(targetEl=null){
           const restored=await restoreMockPool(saved,{allowReserve:true});
           if(!isLatestToken('mock',tok))return;
           if(restored){
+            const byKey=new Map(restored.map(q=>[q._key,q]));
+            const mig=migrateMockSession(saved,byKey);
+            if(!mig.ok){
+              ctx.p5=[];
+              mkRestoreErr=`Không thể tự động khớp đáp án thi thử đã lưu (${mig.reason||'incompatible_revision'}). Dữ liệu phiên cũ vẫn được giữ nguyên.`;
+              if(ctx.cur==='mocktest')redraw();
+              return;
+            }
+            const target=mig.session;
+            if(!Number.isFinite(Number(target.cur))||Number(target.cur)<0){target.cur=0;mig.changed=true;}
+            if(!isPlainRec(target.ans)){target.ans={};mig.changed=true;}
+            if(!isPlainRec(target.marked)){target.marked={};mig.changed=true;}
             let permChanged=false;
-            if(!Array.isArray(saved.perms)){
-              saved.perms=makePerms(restored);
+            if(!Array.isArray(target.perms)){
+              target.perms=makePerms(restored);
               permChanged=true;
             }
             restored.forEach((q,i)=>{
               const id=identityPerm(q);
-              const cur=saved.perms[i];
+              const cur=target.perms[i];
               if(isPart1(q)){
                 if(!Array.isArray(cur)||cur.length!==id.length||cur.some((v,idx)=>v!==id[idx])){
-                  saved.perms[i]=id;
+                  target.perms[i]=id;
                   permChanged=true;
                 }
               }else if(!isValidPerm(cur,id.length)){
-                saved.perms[i]=shuffle(id);
+                target.perms[i]=shuffle(id);
                 permChanged=true;
               }
             });
-            if(permChanged)setSession('mocktest',saved);
+            if(mig.changed||permChanged){
+              setSession('mocktest',target);
+              try{
+                await flushSessions();
+              }catch(persistErr){
+                restoreSessionMemory('mocktest',saved);
+                ctx.p5=[];
+                mkRestoreErr=`Không thể lưu nâng cấp phiên thi thử (${persistErr?.message||persistErr}). Dữ liệu phiên cũ vẫn được giữ nguyên.`;
+                toast({type:'error',title:'Lỗi lưu phiên thi thử',msg:mkRestoreErr});
+                if(ctx.cur==='mocktest')redraw();
+                return;
+              }
+            }
             ctx.p5=restored;
             if(ctx.cur==='mocktest')redraw();
             return;
@@ -2181,12 +2352,22 @@ export async function mockReload(targetEl=null){
   await mockMode(curMode, targetEl);
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
-export function mockStart(){mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';const prev=mk(),m=mkDefault(prev.mode||'part5');m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;setSession('mocktest',m);buddyEvent('mock_start');redraw()}
-export function mockAns(a){const m=mk(),q=(ctx.p5||[])[m.cur],perm=permFor(q,m,m.cur);m.ans[m.cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
-export const mockGo=i=>{const m=mk();if(m.cur!==+i)mockStop();m.cur=+i;setSession('mocktest',m);redraw()};
-export const mockPrev=()=>{const m=mk();const next=Math.max(0,m.cur-1);if(m.cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
-export const mockNext=()=>{const m=mk();const next=Math.min((m.limit||20)-1,m.cur+1);if(m.cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
-export function mockMark(){const m=mk();m.marked[m.cur]=!m.marked[m.cur];if(!m.marked[m.cur])delete m.marked[m.cur];setSession('mocktest',m);redraw()}
+export function mockStart(){
+  mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';
+  const prev=mk(),m=mkDefault(prev.mode||'part5');
+  m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;
+  m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');
+  m.perms=prev.perms?.length?prev.perms:makePerms(ctx.p5||[]);
+  const revs=(ctx.p5||[]).length?buildChoiceRevsBySlot(ctx.p5||[]):(isPlainRec(prev.choiceRevsBySlot)?{...prev.choiceRevsBySlot}:{});
+  if(Object.keys(revs).length)m.choiceRevsBySlot=revs;
+  m.limit=(ctx.p5||[]).length;m.state=states.ACTIVE;m.startedAt=Date.now();m.elapsedMs=0;
+  setSession('mocktest',m);buddyEvent('mock_start');redraw();
+}
+export function mockAns(a){const m=mk();const cur=Number.isFinite(Number(m.cur))?Number(m.cur):0;m.cur=cur;m.ans=isPlainRec(m.ans)?m.ans:{};const q=(ctx.p5||[])[cur],perm=permFor(q,m,cur);m.ans[cur]=perm[+a];m.state=states.ACTIVE;setSession('mocktest',m);redraw()}
+export const mockGo=i=>{const m=mk();const cur=Number.isFinite(Number(m.cur))?Number(m.cur):0;if(cur!==+i)mockStop();m.cur=+i;setSession('mocktest',m);redraw()};
+export const mockPrev=()=>{const m=mk();const cur=Number.isFinite(Number(m.cur))?Number(m.cur):0;const next=Math.max(0,cur-1);if(cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
+export const mockNext=()=>{const m=mk();const cur=Number.isFinite(Number(m.cur))?Number(m.cur):0;const next=Math.min((m.limit||20)-1,cur+1);if(cur!==next)mockStop();m.cur=next;setSession('mocktest',m);redraw()};
+export function mockMark(){const m=mk();const cur=Number.isFinite(Number(m.cur))?Number(m.cur):0;m.cur=cur;m.marked=isPlainRec(m.marked)?m.marked:{};m.marked[cur]=!m.marked[cur];if(!m.marked[cur])delete m.marked[cur];setSession('mocktest',m);redraw()}
 export function mockSubmit(){mockStop();const m=mk();m.elapsedMs=curElapsedMs(m);m.startedAt=0;m.ph='summary';mockStopTimer();setSession('mocktest',m);redraw()}
 export function mockBack(){const m=mk();m.ph='answer';if(m.state===states.ACTIVE)m.startedAt=Date.now();setSession('mocktest',m);redraw()}
 async function finalizeMock(m){
@@ -2245,8 +2426,24 @@ async function finalizeMock(m){
   });
   const unanswered=Math.max(0,qs.length-answered);
   const durationSec=Math.round(curElapsedMs(m)/1000);
+  const liveSlotRevs=buildChoiceRevsBySlot(qs);
+  const histSlotRevs=Object.keys(liveSlotRevs).length?liveSlotRevs:(isPlainRec(m.choiceRevsBySlot)?{...m.choiceRevsBySlot}:null);
   nextProgress.mockHistory=nextProgress.mockHistory||[];
-  nextProgress.mockHistory.unshift({at:Date.now(),mode:m.mode,good,answered,unanswered,total:qs.length,durationSec,limitSec:m.timed!==false?(m.limitSec||0):0,qids:qs.map(q=>q._key),ans:{...m.ans},perms:(m.perms||[]).slice(0,qs.length),marked:{...m.marked}});
+  nextProgress.mockHistory.unshift({
+    at:Date.now(),
+    mode:m.mode,
+    good,
+    answered,
+    unanswered,
+    total:qs.length,
+    durationSec,
+    limitSec:m.timed!==false?(m.limitSec||0):0,
+    qids:qs.map(q=>q._key),
+    ans:{...m.ans},
+    perms:(m.perms||[]).slice(0,qs.length),
+    marked:{...m.marked},
+    ...(histSlotRevs&&Object.keys(histSlotRevs).length?{choiceRevsBySlot:histSlotRevs}:{})
+  });
   if(nextProgress.mockHistory.length>15)nextProgress.mockHistory.length=15;
   logMinutes(nextProgress,Math.max(1,Math.round((durationSec||qs.length*30)/60)));
   try{
@@ -2304,11 +2501,30 @@ export async function mockReviewHistory(idx, targetEl=null){
         const restored=await restoreMockPool({mode:h.mode,qids:h.qids},{allowReserve:true});
         if(!isLatestToken('mock',tok))return;
         if(!restored||!restored.length)return toast({type:'error',title:'Không khôi phục được câu hỏi'});
+        // Keep original mockHistory[idx] immutable; map transient view only.
+        const byKey=new Map(restored.map(q=>[q._key,q]));
+        const transient={
+          mode:h.mode,
+          qids:[...h.qids],
+          ans:{...(h.ans||{})},
+          perms:Array.isArray(h.perms)?clonePlain(h.perms):undefined,
+          marked:{...(h.marked||{})},
+          ...(isPlainRec(h.choiceRevsBySlot)?{choiceRevsBySlot:clonePlain(h.choiceRevsBySlot)}:{})
+        };
+        const mig=migrateMockSession(transient,byKey);
+        if(!mig.ok){
+          toast({type:'error',title:'Không thể mở lại bài thi cũ',msg:`Không thể quy đổi đáp án lịch sử thi (${mig.reason||'incompatible_revision'}). Lịch sử gốc vẫn được giữ nguyên.`});
+          return;
+        }
+        const resolved=mig.session;
         ctx.p5=restored;
         const m=mkDefault(h.mode);
         m.state=states.COMPLETED;m.ph='review';m.cur=0;
-        m.qids=h.qids;m.ans={...(h.ans||{})};m.marked={...(h.marked||{})};
-        m.perms=Array.isArray(h.perms)&&h.perms.length===restored.length?h.perms:makePerms(restored);
+        m.qids=[...h.qids];m.ans={...(resolved.ans||{})};m.marked={...(resolved.marked||{})};
+        m.perms=Array.isArray(resolved.perms)&&resolved.perms.length===restored.length?resolved.perms:makePerms(restored);
+        if(isPlainRec(resolved.choiceRevsBySlot)&&Object.keys(resolved.choiceRevsBySlot).length){
+          m.choiceRevsBySlot=resolved.choiceRevsBySlot;
+        }
         m.limit=restored.length;m.timed=!!h.limitSec;m.limitSec=h.limitSec||0;m.elapsedMs=(h.durationSec||0)*1000;
         setSession('mocktest',m);
         if(ctx.cur==='mocktest')redraw();

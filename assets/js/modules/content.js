@@ -6,9 +6,9 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,alphabetSounds,foundationListening,foundationReading,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
-import {getSession,setSession,states} from './sessions.js';
+import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank} from './review-bank.js';
 import {getResolvedGrammarQuestions} from './grammar-overrides.js';
 import {ctx,redraw} from './screens.js';
@@ -378,13 +378,23 @@ const GCAT={SENTENCE:'Câu',VERB:'Động từ',TENSE:'Thì',CLAUSE:'Mệnh đ�
 const GCAT_REV=Object.fromEntries(Object.entries(GCAT).map(([k,v])=>[v,k]));
 
 const LISTENING_PARTS=['Part 1','Part 2','Part 3','Part 4'];
+function clonePlain(v){return JSON.parse(JSON.stringify(v))}
+function isPlainRec(v){return Boolean(v&&typeof v==='object'&&!Array.isArray(v))}
+function sameAnswerMap(a,b){
+  if(!isPlainRec(a)||!isPlainRec(b))return false;
+  const ka=Object.keys(a).filter(k=>a[k]!==undefined&&a[k]!==null);
+  const kb=Object.keys(b).filter(k=>b[k]!==undefined&&b[k]!==null);
+  if(ka.length!==kb.length)return false;
+  return ka.every(k=>Object.prototype.hasOwnProperty.call(b,k)&&a[k]===b[k]);
+}
 function listeningSessionObj(create=false){
   let s=getSession('listening');
   if(!s&&!create)return null;
-  if(!s||typeof s!=='object')s={state:states.ACTIVE,part:L.part,todo:L.todo,idx:L.idx,qi:L.qi,rate:L.rate,directions:L.directions,viewTab:L.viewTab,p2Perms:{},answeredByItem:{},confirmedByItem:{}};
+  if(!s||typeof s!=='object')s={state:states.ACTIVE,part:L.part,todo:L.todo,idx:L.idx,qi:L.qi,rate:L.rate,directions:L.directions,viewTab:L.viewTab,p2Perms:{},answeredByItem:{},confirmedByItem:{},itemChoiceRevs:{}};
   if(!s.p2Perms||typeof s.p2Perms!=='object'||Array.isArray(s.p2Perms))s.p2Perms={};
   if(!s.answeredByItem||typeof s.answeredByItem!=='object'||Array.isArray(s.answeredByItem))s.answeredByItem={};
   if(!s.confirmedByItem||typeof s.confirmedByItem!=='object'||Array.isArray(s.confirmedByItem))s.confirmedByItem={};
+  if(!s.itemChoiceRevs||typeof s.itemChoiceRevs!=='object'||Array.isArray(s.itemChoiceRevs))s.itemChoiceRevs={};
   return s;
 }
 function syncListeningSession(extra={}){
@@ -399,8 +409,23 @@ function syncListeningSession(extra={}){
   s.viewTab=L.viewTab;
   if(curIt?.id){
     s.itemId=curIt.id;
-    if(Object.keys(L.answered||{}).length)s.answeredByItem[curIt.id]={...L.answered};
-    else delete s.answeredByItem[curIt.id];
+    const qs=curIt.questions||[];
+    if(Object.keys(L.answered||{}).length){
+      s.answeredByItem[curIt.id]={...L.answered};
+      const revs=isPlainRec(s.itemChoiceRevs[curIt.id])?{...s.itemChoiceRevs[curIt.id]}:{};
+      qs.forEach((q,qi)=>{
+        if(L.answered[qi]!==undefined&&L.answered[qi]!==null){
+          const qRev=getQuestionChoiceRevision(q);
+          if(qRev)revs[qi]=qRev;
+        }
+      });
+      if(Object.keys(revs).length)s.itemChoiceRevs[curIt.id]=revs;
+    }else{
+      delete s.answeredByItem[curIt.id];
+      if(!curIt.questions?.some((_,qi)=>Array.isArray(s.p2Perms?.['L:'+curIt.id+':'+qi]))){
+        delete s.itemChoiceRevs[curIt.id];
+      }
+    }
     if(L.confirmed)s.confirmedByItem[curIt.id]=true;
     else delete s.confirmedByItem[curIt.id];
   }
@@ -422,14 +447,248 @@ function listeningChoicePerm(it, qi){
     if(ch.length<2)return ch.map((_,i)=>i);
     const key='L:'+it.id+':'+qi;
     const s=listeningSessionObj(true);
-    if(isValidPerm(s.p2Perms[key],ch.length))return s.p2Perms[key];
+    if(isValidPerm(s.p2Perms[key],ch.length)){
+      const qRev=getQuestionChoiceRevision(it.questions[qi]);
+      if(qRev&&(!s.itemChoiceRevs[it.id]||s.itemChoiceRevs[it.id][qi]===undefined)){
+        s.itemChoiceRevs[it.id]={...(s.itemChoiceRevs[it.id]||{}),[qi]:qRev};
+        setSession('listening',s);
+      }
+      return s.p2Perms[key];
+    }
     const perm=randomPerm(ch.length);
     s.p2Perms[key]=perm;
+    const qRev=getQuestionChoiceRevision(it.questions[qi]);
+    if(qRev){
+      s.itemChoiceRevs[it.id]={...(s.itemChoiceRevs[it.id]||{}),[qi]:qRev};
+    }
     if(!s.state)s.state=states.ACTIVE;
     setSession('listening',s);
     return perm;
   }
   return displayPerm('L:'+it.id+':'+qi,ch.length);
+}
+export function migrateListeningSession(rawSession, listeningItems){
+  if(!isPlainRec(rawSession)){
+    return {ok:true,session:rawSession,changed:false,migratedPassages:[],blockedPassages:[],legacyPromoted:false,legacyConflict:false,legacyCleaned:false};
+  }
+  const s=clonePlain(rawSession);
+  if(!isPlainRec(s.p2Perms))s.p2Perms={};
+  if(!isPlainRec(s.answeredByItem))s.answeredByItem={};
+  if(!isPlainRec(s.confirmedByItem))s.confirmedByItem={};
+  if(!isPlainRec(s.itemChoiceRevs))s.itemChoiceRevs={};
+
+  const byPid=new Map();
+  if(Array.isArray(listeningItems)){
+    for(const it of listeningItems){if(it?.id)byPid.set(it.id,it)}
+  }
+
+  let changed=false;
+  let legacyPromoted=false;
+  let legacyConflict=false;
+  let canDeleteLegacyAnswered=false;
+  let canDeleteLegacyConfirmed=false;
+  let promotedPid=null;
+
+  const hasLegacyAns=Object.prototype.hasOwnProperty.call(s,'answered')&&s.answered!==undefined;
+  const hasLegacyConf=Object.prototype.hasOwnProperty.call(s,'confirmed')&&s.confirmed!==undefined;
+  const targetPid=(typeof s.itemId==='string'&&s.itemId.trim()&&byPid.has(s.itemId.trim()))?s.itemId.trim():null;
+
+  if(hasLegacyAns){
+    if(targetPid&&isPlainRec(s.answered)){
+      if(!isPlainRec(s.answeredByItem[targetPid])){
+        s.answeredByItem[targetPid]=clonePlain(s.answered);
+        legacyPromoted=true;
+        promotedPid=targetPid;
+        canDeleteLegacyAnswered=true;
+        changed=true;
+      }else if(sameAnswerMap(s.answeredByItem[targetPid],s.answered)){
+        canDeleteLegacyAnswered=true;
+      }else{
+        legacyConflict=true;
+      }
+    }else if(targetPid&&s.answered===null){
+      canDeleteLegacyAnswered=true;
+    }else{
+      legacyConflict=true;
+    }
+  }
+
+  if(hasLegacyConf){
+    if(targetPid&&typeof s.confirmed==='boolean'){
+      const curConf=s.confirmedByItem[targetPid];
+      if(curConf===undefined){
+        if(s.confirmed)s.confirmedByItem[targetPid]=true;
+        legacyPromoted=true;
+        canDeleteLegacyConfirmed=true;
+        changed=true;
+      }else if(Boolean(curConf)===s.confirmed){
+        canDeleteLegacyConfirmed=true;
+      }else{
+        legacyConflict=true;
+      }
+    }else if(targetPid&&s.confirmed===null){
+      canDeleteLegacyConfirmed=true;
+    }else{
+      legacyConflict=true;
+    }
+  }
+
+  const refPids=new Set();
+  for(const pid of Object.keys(s.answeredByItem))refPids.add(pid);
+  for(const pid of Object.keys(s.confirmedByItem))refPids.add(pid);
+  for(const pk of Object.keys(s.p2Perms)){
+    const m=pk.match(/^L:([^:]+):(\d+)$/);
+    if(m)refPids.add(m[1]);
+  }
+
+  const migratedPassages=[];
+  const blockedPassages=[];
+
+  for(const pid of refPids){
+    const it=byPid.get(pid);
+    if(!it)continue;
+    const qs=Array.isArray(it.questions)?it.questions:[];
+    const hasAnsObj=isPlainRec(s.answeredByItem[pid]);
+    const workAns=hasAnsObj?clonePlain(s.answeredByItem[pid]):null;
+    const workRevs=isPlainRec(s.itemChoiceRevs[pid])?clonePlain(s.itemChoiceRevs[pid]):{};
+    const workPerms={};
+    for(let qi=0;qi<qs.length;qi++){
+      const pKey='L:'+pid+':'+qi;
+      if(Object.prototype.hasOwnProperty.call(s.p2Perms,pKey)){
+        workPerms[pKey]=clonePlain(s.p2Perms[pKey]);
+      }
+    }
+
+    let passageFailed=false;
+    let passageFailReason='';
+    let passageModified=false;
+
+    for(let qi=0;qi<qs.length;qi++){
+      const q=qs[qi];
+      const pKey='L:'+pid+':'+qi;
+      const hasSavedAns=Boolean(workAns&&Object.prototype.hasOwnProperty.call(workAns,String(qi))&&workAns[qi]!==undefined&&workAns[qi]!==null);
+      const hasSavedPerm=Object.prototype.hasOwnProperty.call(workPerms,pKey)&&workPerms[pKey]!==undefined;
+      if(!hasSavedAns&&!hasSavedPerm)continue;
+
+      const qCompat=validateChoiceRevisionCompatibility(q);
+      if(!qCompat.ok){
+        passageFailed=true;
+        passageFailReason=qCompat.reason;
+        break;
+      }
+
+      const savedRevRaw=workRevs[qi]??workRevs[String(qi)];
+      if(savedRevRaw!==undefined&&savedRevRaw!==null){
+        if(typeof savedRevRaw!=='string'||!SUPPORTED_CHOICE_ORDER_REVS.has(savedRevRaw)){
+          passageFailed=true;
+          passageFailReason='unknown_saved_question_revision';
+          break;
+        }
+      }
+
+      const savedRev=(savedRevRaw===undefined||savedRevRaw===null||savedRevRaw==='')?null:savedRevRaw;
+      const liveRev=qCompat.revision;
+      const nChoices=Array.isArray(q?.choices)?q.choices.length:0;
+
+      if(isWsGMigrationTarget(q)){
+        if(savedRev===WSG_CHOICE_ORDER_REV){
+          continue; // Already at 2.96.7: never double-migrate.
+        }
+        if(savedRev===LEGACY_PRESERVED_REV){
+          passageFailed=true;
+          passageFailReason='incompatible_2_17_0_to_2_96_7';
+          break;
+        }
+        const mapRes=buildWsGChoiceIndexMap(q);
+        if(!mapRes.ok){
+          passageFailed=true;
+          passageFailReason=mapRes.reason;
+          break;
+        }
+        if(hasSavedAns){
+          const oldOi=workAns[qi];
+          if(!Number.isInteger(oldOi)||oldOi<0||oldOi>=mapRes.oldToNew.length){
+            passageFailed=true;
+            passageFailReason='invalid_saved_answer_index';
+            break;
+          }
+          workAns[qi]=mapRes.oldToNew[oldOi];
+          passageModified=true;
+        }
+        if(hasSavedPerm){
+          const oldPerm=workPerms[pKey];
+          if(!isValidPerm(oldPerm,nChoices)){
+            passageFailed=true;
+            passageFailReason='invalid_saved_p2_perm';
+            break;
+          }
+          const newPerm=oldPerm.map(oldOi=>mapRes.oldToNew[oldOi]);
+          if(!isValidPerm(newPerm,nChoices)){
+            passageFailed=true;
+            passageFailReason='remapped_p2_perm_invalid';
+            break;
+          }
+          workPerms[pKey]=newPerm;
+          passageModified=true;
+        }
+        workRevs[qi]=WSG_CHOICE_ORDER_REV;
+        passageModified=true;
+      }else{
+        if(savedRev===WSG_CHOICE_ORDER_REV){
+          // Saved state is newer (2.96.7) than current data (2.96.6/2.17.0): fail closed!
+          passageFailed=true;
+          passageFailReason='saved_revision_newer_than_live_data';
+          break;
+        }
+        if(!savedRev&&liveRev){
+          workRevs[qi]=liveRev;
+          passageModified=true;
+        }
+      }
+    }
+
+    if(passageFailed){
+      // All-or-nothing rollback for this passage: revert promotion if it belonged to this failed passage!
+      if(promotedPid===pid){
+        delete s.answeredByItem[pid];
+        if(hasLegacyConf&&!isPlainRec(rawSession.confirmedByItem?.[pid]))delete s.confirmedByItem[pid];
+        canDeleteLegacyAnswered=false;
+        canDeleteLegacyConfirmed=false;
+        legacyPromoted=false;
+      }
+      blockedPassages.push({pid,reason:passageFailReason});
+      continue;
+    }
+
+    if(passageModified){
+      if(workAns)s.answeredByItem[pid]=workAns;
+      for(const [pk,pv] of Object.entries(workPerms))s.p2Perms[pk]=pv;
+      if(Object.keys(workRevs).length)s.itemChoiceRevs[pid]=workRevs;
+      changed=true;
+      migratedPassages.push(pid);
+    }
+  }
+
+  let legacyCleaned=false;
+  if(!legacyConflict){
+    if(hasLegacyAns&&canDeleteLegacyAnswered){delete s.answered;legacyCleaned=true;changed=true;}
+    if(hasLegacyConf&&canDeleteLegacyConfirmed){delete s.confirmed;legacyCleaned=true;changed=true;}
+  }
+
+  return {
+    ok:blockedPassages.length===0,
+    session:s,
+    changed,
+    migratedPassages,
+    blockedPassages,
+    legacyPromoted,
+    legacyConflict,
+    legacyCleaned
+  };
+}
+export function resetListeningRuntimeState(){
+  stopListeningAudio();
+  L.idx=0;L.qi=0;L.answered={};L.confirmed=false;L.items=null;L.ready=false;L.err=null;
 }
 function displayPerm(key, n){
   const arr=Array.from({length:n},(_,i)=>i);
@@ -816,9 +1075,38 @@ export async function listeningLoad(){
   try{
     const raw=await listeningLibrary();
     if(!isLatestToken('listening',tok))return;
+    const compat=validateListeningCorpusCompatibility(raw);
+    if(!compat.ok){
+      L.items=[];
+      L.err=`Dữ liệu Listening chứa phiên bản lựa chọn chưa tương thích (${compat.incompatible[0]?.revision||'unknown'}). Hãy tải lại ứng dụng để cập nhật phiên bản mới nhất.`;
+      L.ready=false;
+      toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:L.err,action:'Tải lại',onAction:()=>location.reload()});
+      return;
+    }
     L.items=raw.filter(isListeningReleaseEligible);
-    const s=listeningSessionObj(false);
-    if(s){
+    const rawSession=getSession('listening');
+    if(rawSession&&typeof rawSession==='object'){
+      const mig=migrateListeningSession(rawSession,raw);
+      let s=rawSession;
+      if(mig.changed){
+        // Commit migrated session atomically before cleanup; restore pre-migration memory on write/CAS failure.
+        const staged=clonePlain(mig.session);
+        setSession('listening',staged);
+        try{
+          await flushSessions();
+          s=staged;
+        }catch(persistErr){
+          restoreSessionMemory('listening',rawSession);
+          s=rawSession;
+          L.items=[];
+          L.err=`Không thể lưu nâng cấp phiên nghe (${persistErr?.message||persistErr}). Dữ liệu cũ vẫn được giữ nguyên.`;
+          L.ready=false;
+          toast({type:'error',title:'Lỗi lưu phiên nghe',msg:L.err});
+          return;
+        }
+      }
+      if(!isLatestToken('listening',tok))return;
+      const blockedSet=new Set((mig.blockedPassages||[]).map(x=>x.pid));
       if(LISTENING_PARTS.includes(s.part))L.part=s.part;
       if(['Tất cả','Chưa làm'].includes(s.todo))L.todo=s.todo;
       if(typeof s.rate==='number'&&Number.isFinite(s.rate))L.rate=s.rate;
@@ -831,23 +1119,29 @@ export async function listeningLoad(){
       const curIt=items[L.idx];
       if(curIt){
         L.qi=Math.min(Math.max(0,Number(s.qi||0)),Math.max(0,(curIt.questions?.length||1)-1));
-        if(!s.answeredByItem?.[curIt.id]&&s.answered&&typeof s.answered==='object'&&(!s.itemId||s.itemId===curIt.id)){
-          s.answeredByItem[curIt.id]={...s.answered};
-        }
-        if(!s.confirmedByItem?.[curIt.id]&&s.confirmed&&(!s.itemId||s.itemId===curIt.id)){
-          s.confirmedByItem[curIt.id]=true;
-        }
-        restoreItemStateFromSession(curIt);
-        if(curIt.part==='Part 2'){
-          let changed=false;
-          (curIt.questions||[]).forEach((q,qi)=>{
-            const key='L:'+curIt.id+':'+qi,ch=q?.choices||[];
-            if(ch.length>=2&&!isValidPerm(s.p2Perms[key],ch.length)){
-              s.p2Perms[key]=randomPerm(ch.length);
-              changed=true;
-            }
-          });
-          if(changed)setSession('listening',s);
+        if(blockedSet.has(curIt.id)){
+          // Do not display unmigrated indices over mismatched choices; keep saved IDB untouched.
+          L.answered={};
+          L.confirmed=false;
+          toast({type:'warning',title:'Không thể khớp phiên bài nghe cũ',msg:'Phiên bài nghe này khác phiên bản đáp án hiện tại. Dữ liệu gốc trong máy vẫn được giữ nguyên.'});
+        }else{
+          restoreItemStateFromSession(curIt);
+          if(curIt.part==='Part 2'){
+            let permChanged=false;
+            (curIt.questions||[]).forEach((q,qi)=>{
+              const key='L:'+curIt.id+':'+qi,ch=q?.choices||[];
+              if(ch.length>=2&&!isValidPerm(s.p2Perms?.[key],ch.length)){
+                s.p2Perms[key]=randomPerm(ch.length);
+                const qRev=getQuestionChoiceRevision(q);
+                if(qRev){
+                  if(!isPlainRec(s.itemChoiceRevs[curIt.id]))s.itemChoiceRevs[curIt.id]={};
+                  s.itemChoiceRevs[curIt.id][qi]=qRev;
+                }
+                permChanged=true;
+              }
+            });
+            if(permChanged)setSession('listening',s);
+          }
         }
       }
     }
@@ -1010,8 +1304,11 @@ export function listeningRetry(){
   L.answered={};L.confirmed=false;L.qi=0;
   delete s.answeredByItem[it.id];
   delete s.confirmedByItem[it.id];
-  delete s.answered;
-  delete s.confirmed;
+  delete s.itemChoiceRevs[it.id];
+  if(!s.itemId||s.itemId===it.id){
+    delete s.answered;
+    delete s.confirmed;
+  }
   if(it.part==='Part 2'){
     (it.questions||[]).forEach((_,qi)=>{delete s.p2Perms['L:'+it.id+':'+qi]});
   }

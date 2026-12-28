@@ -609,3 +609,156 @@ export function formatExplanationHtml(q, opts={}){
   const tipHtml=tipTxt?`<div class="sm" style="margin-top:2px"><b>Mẹo nhanh:</b> ${esc(tipTxt)}</div>`:'';
   return `<div class="stack" style="gap:6px">${lines}${expHtml}${ruleHtml}${tipHtml}</div>`;
 }
+
+export const CURRENT_LISTENING_DATA_REV='2.96.6';
+export const WSG_CHOICE_ORDER_REV='2.96.7';
+export const LEGACY_PRESERVED_REV='2.17.0';
+export const SUPPORTED_CHOICE_ORDER_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]));
+export const RECOGNIZED_PRE_WSG_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV]));
+const REV_TOKEN_RE=/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/;
+const CANONICAL_CHOICE_ID_RE=/^listening:[^:\s]+:\d+:choice:([1-9]\d*)$/;
+const isPlainObj=v=>Boolean(v&&typeof v==='object'&&!Array.isArray(v));
+
+export function getQuestionChoiceRevision(q, currentDataRevision=CURRENT_LISTENING_DATA_REV){
+  if(!isPlainObj(q))return null;
+  if(Object.prototype.hasOwnProperty.call(q,'choiceOrderRevision')&&q.choiceOrderRevision!==undefined){
+    if(typeof q.choiceOrderRevision!=='string')return null;
+    const trimmed=q.choiceOrderRevision.trim();
+    return REV_TOKEN_RE.test(trimmed)?trimmed:null;
+  }
+  const fallback=typeof currentDataRevision==='string'&&currentDataRevision.trim()?currentDataRevision.trim():CURRENT_LISTENING_DATA_REV;
+  return REV_TOKEN_RE.test(fallback)?fallback:CURRENT_LISTENING_DATA_REV;
+}
+
+export function validateChoiceRevisionCompatibility(q, supportedRevisions=SUPPORTED_CHOICE_ORDER_REVS){
+  if(!isPlainObj(q))return {ok:false,reason:'invalid_question_object',revision:null};
+  const rev=getQuestionChoiceRevision(q);
+  if(!rev)return {ok:false,reason:'malformed_choice_order_revision',revision:null};
+  const allowed=supportedRevisions instanceof Set?supportedRevisions:new Set(supportedRevisions||[]);
+  if(!allowed.has(rev))return {ok:false,reason:'unknown_choice_order_revision',revision:rev};
+  return {ok:true,revision:rev};
+}
+
+export function validateListeningCorpusCompatibility(items, supportedRevisions=SUPPORTED_CHOICE_ORDER_REVS){
+  if(!Array.isArray(items))return {ok:true,incompatible:[]};
+  const incompatible=[];
+  for(const it of items){
+    if(!isPlainObj(it))continue;
+    const qs=Array.isArray(it.questions)?it.questions:[];
+    for(let qi=0;qi<qs.length;qi++){
+      const chk=validateChoiceRevisionCompatibility(qs[qi],supportedRevisions);
+      if(!chk.ok){
+        incompatible.push({id:it.id||'',qi,reason:chk.reason,revision:chk.revision});
+      }
+    }
+  }
+  return {ok:incompatible.length===0,incompatible};
+}
+
+export function isWsGMigrationTarget(q){
+  if(!isPlainObj(q))return false;
+  if(Object.prototype.hasOwnProperty.call(q,'legacyChoices'))return false;
+  if(getQuestionChoiceRevision(q)!==WSG_CHOICE_ORDER_REV)return false;
+  return Array.isArray(q.previousChoices)&&Array.isArray(q.choices)&&q.previousChoices.length===q.choices.length;
+}
+
+export function buildWsGChoiceIndexMap(q){
+  if(!isPlainObj(q))return {ok:false,reason:'invalid_question_object'};
+  if(Object.prototype.hasOwnProperty.call(q,'legacyChoices'))return {ok:false,reason:'excluded_legacy_choices'};
+  const rev=getQuestionChoiceRevision(q);
+  if(!rev)return {ok:false,reason:'malformed_choice_order_revision'};
+  if(rev===LEGACY_PRESERVED_REV)return {ok:false,reason:'excluded_revision_2_17_0'};
+  if(rev!==WSG_CHOICE_ORDER_REV)return {ok:false,reason:'not_wsg_revision'};
+  if(!Array.isArray(q.previousChoices)||!Array.isArray(q.choices))return {ok:false,reason:'missing_choice_arrays'};
+  const n=q.choices.length;
+  if(n<2||q.previousChoices.length!==n)return {ok:false,reason:'choice_length_mismatch'};
+  if(!Number.isInteger(q.previousAnswerIndex)||q.previousAnswerIndex<0||q.previousAnswerIndex>=n){
+    return {ok:false,reason:'invalid_previous_answer_index'};
+  }
+  if(!Number.isInteger(q.answerIndex)||q.answerIndex<0||q.answerIndex>=n){
+    return {ok:false,reason:'invalid_answer_index'};
+  }
+
+  const prevNfc=[];
+  const currNfc=[];
+  for(let i=0;i<n;i++){
+    const oldVal=q.previousChoices[i];
+    const newVal=q.choices[i];
+    if(typeof oldVal!=='string'||oldVal.trim().length===0)return {ok:false,reason:'invalid_previous_choice_text'};
+    if(typeof newVal!=='string'||newVal.trim().length===0)return {ok:false,reason:'invalid_current_choice_text'};
+    prevNfc.push(oldVal.normalize('NFC'));
+    currNfc.push(newVal.normalize('NFC'));
+  }
+
+  if(new Set(prevNfc).size!==n||new Set(currNfc).size!==n){
+    return {ok:false,reason:'duplicate_normalized_choices'};
+  }
+
+  const currIdxByNfc=new Map();
+  for(let i=0;i<n;i++)currIdxByNfc.set(currNfc[i],i);
+
+  const oldToNew=new Array(n);
+  const seenNew=new Set();
+  for(let oldOi=0;oldOi<n;oldOi++){
+    const newOi=currIdxByNfc.get(prevNfc[oldOi]);
+    if(!Number.isInteger(newOi)||newOi<0||newOi>=n||seenNew.has(newOi)){
+      return {ok:false,reason:'choice_bijection_failed'};
+    }
+    if(currNfc[newOi]!==prevNfc[oldOi])return {ok:false,reason:'post_lookup_text_mismatch'};
+    seenNew.add(newOi);
+    oldToNew[oldOi]=newOi;
+  }
+  if(seenNew.size!==n)return {ok:false,reason:'incomplete_bijection'};
+
+  if(currNfc[q.answerIndex]!==prevNfc[q.previousAnswerIndex]){
+    return {ok:false,reason:'answer_text_invariant_failed'};
+  }
+  if(oldToNew[q.previousAnswerIndex]!==q.answerIndex){
+    return {ok:false,reason:'answer_index_mapping_mismatch'};
+  }
+
+  if(!Array.isArray(q.choiceIds)||q.choiceIds.length!==n){
+    return {ok:false,reason:'invalid_choice_ids_array'};
+  }
+  const seenChoiceIds=new Set();
+  const seenOrigSlots=new Set();
+  for(let newOi=0;newOi<n;newOi++){
+    const cid=q.choiceIds[newOi];
+    if(typeof cid!=='string'||!cid.trim()||seenChoiceIds.has(cid)){
+      return {ok:false,reason:'invalid_or_duplicate_choice_id'};
+    }
+    seenChoiceIds.add(cid);
+    const m=cid.match(CANONICAL_CHOICE_ID_RE);
+    if(!m)return {ok:false,reason:'non_canonical_choice_id'};
+    const origSlot=Number(m[1])-1;
+    if(!Number.isInteger(origSlot)||origSlot<0||origSlot>=n||seenOrigSlots.has(origSlot)){
+      return {ok:false,reason:'invalid_canonical_choice_slot'};
+    }
+    seenOrigSlots.add(origSlot);
+    if(oldToNew[origSlot]!==newOi){
+      return {ok:false,reason:'misaligned_canonical_choice_id'};
+    }
+  }
+  if(seenOrigSlots.size!==n)return {ok:false,reason:'incomplete_canonical_choice_slots'};
+
+  if(Object.prototype.hasOwnProperty.call(q,'previousChoiceIds')&&q.previousChoiceIds!==undefined){
+    if(!Array.isArray(q.previousChoiceIds)||q.previousChoiceIds.length!==n){
+      return {ok:false,reason:'invalid_previous_choice_ids'};
+    }
+    const seenPrevIds=new Set();
+    for(let oldOi=0;oldOi<n;oldOi++){
+      const pid=q.previousChoiceIds[oldOi];
+      if(typeof pid!=='string'||!pid.trim()||seenPrevIds.has(pid)){
+        return {ok:false,reason:'invalid_or_duplicate_previous_choice_id'};
+      }
+      seenPrevIds.add(pid);
+      const pm=pid.match(CANONICAL_CHOICE_ID_RE);
+      if(pm&&(Number(pm[1])-1)!==oldOi){
+        return {ok:false,reason:'misaligned_previous_canonical_choice_id'};
+      }
+    }
+  }
+
+  return {ok:true,oldToNew};
+}
+

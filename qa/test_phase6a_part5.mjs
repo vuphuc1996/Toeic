@@ -305,7 +305,7 @@ async function runPlaywrightSrsAndUi() {
     // 2. Verify SRS preservation & persistence across page.reload()
     const readStore = async () => page.evaluate(async () => {
       const db = await new Promise((resolve, reject) => {
-        const req = indexedDB.open('toeic-vocabulary-phase1', 1);
+        const req = indexedDB.open('toeic-vocabulary-phase1');
         req.onsuccess = () => resolve(req.result);
         req.onerror = () => reject(req.error);
       });

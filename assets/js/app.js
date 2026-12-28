@@ -4,6 +4,9 @@ import {$,esc,prefs,save,applyPrefs} from './ui/util.js';
 import {toast} from './ui/toast.js';
 import {NAV,routes,start,parent} from './router.js';
 import {initApp,enterRoute,ctx,draw,openProfileModal,maybeShowStartupInstallNotice} from './modules/screens.js';
+import {onSessionConflict,flushSessions,getSessionPersistenceStatus} from './modules/sessions.js';
+import {mkDirty,mockSave} from './modules/learn.js';
+import {writingDirty,writingSaveGuard} from './modules/content.js';
 applyPrefs();
 (()=>{
   const block=e=>{if(e.cancelable!==false)e.preventDefault()};
@@ -35,6 +38,78 @@ const net=()=>{const off=!navigator.onLine;$('#off').hidden=!off;if(off)toast({t
 addEventListener('offline',net);addEventListener('online',net);if(!navigator.onLine)net();
 const vv=window.visualViewport,setVV=()=>{const h=vv?vv.height:innerHeight,r=document.documentElement;r.style.setProperty('--vvh',h+'px');r.classList.toggle('kb',innerWidth<600&&innerHeight-h>150)};
 vv?.addEventListener('resize',setVV);addEventListener('resize',setVV);setVV();
+
+function hasUnsavedSessionInput(){return Boolean(mkDirty()||writingDirty())}
+let pendingSwUpdate=false;
+async function requestSafeReload(reason='sw-update'){
+  if(hasUnsavedSessionInput()){
+    const {modal}=await import('./ui/dialog.js');
+    const st=getSessionPersistenceStatus();
+    const isConflict=reason==='session-conflict'||Boolean(st.conflict);
+    const ans=await modal({
+      title:'Bạn có nội dung đang làm dở',
+      html:`<p>${isConflict?'Phát hiện phiên bản dữ liệu mới hơn từ tab khác; lưu tự động bị tạm dừng để tránh ghi đè. Hãy sao chép hoặc lưu nháp trước khi tải lại.':'Bạn đang có bài viết hoặc bài thi thử chưa hoàn tất. Lưu nháp vào máy trước khi tải lại trang?'}</p>`,
+      actions:isConflict
+        ?[{t:'Ở lại để kiểm tra',v:'stay',k:'p'},{t:'Tải lại ngay',v:'reload',k:'d'}]
+        :[{t:'Ở lại',v:'stay'},{t:'Lưu & Tải lại',v:'save_reload',k:'p'}]
+    });
+    if(ans==='save_reload'){
+      try{writingSaveGuard()}catch{}
+      try{mockSave()}catch{}
+      await flushSessions().catch(()=>{});
+      location.reload();
+      return;
+    }
+    if(ans==='reload')location.reload();
+    return;
+  }
+  location.reload();
+}
+function showSwUpdateNotice(source='sw-update'){
+  pendingSwUpdate=true;
+  toast({
+    type:'info',
+    id:'sw-update',
+    title:'Đã sẵn sàng bản cập nhật mới',
+    msg:hasUnsavedSessionInput()
+      ?'Ứng dụng vừa cập nhật nền. Không tự động tải lại để bảo vệ bài đang làm dở của bạn.'
+      :'Đã có phiên bản ứng dụng mới. Nhấn Tải lại để áp dụng đồng bộ.',
+    action:'Tải lại ngay',
+    onAction:()=>{requestSafeReload(source)}
+  });
+}
+onSessionConflict(info=>{
+  toast({
+    type:'warning',
+    id:'session-conflict',
+    title:'Cần đồng bộ phiên làm việc',
+    msg:info?.message||'Phát hiện cập nhật từ tab khác hoặc phiên bản cơ sở dữ liệu mới.',
+    action:'Tải lại',
+    onAction:()=>{requestSafeReload('session-conflict')}
+  });
+});
+window.__twRuntimeGuard={
+  hasUnsavedSessionInput,
+  get pendingSwUpdate(){return pendingSwUpdate},
+  requestSafeReload,
+  showSwUpdateNotice
+};
+
 await initApp(main);
 start(async(to,prev)=>{await enterRoute(to,prev);$('#ttl').textContent=routes[to]?.title||'';document.title=(routes[to]?.title||'TOEIC Dictionary')+' · TOEIC Dictionary';setActive();main.focus({preventScroll:true});maybeShowStartupInstallNotice()});
-if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
+if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){
+  const hadController=Boolean(navigator.serviceWorker.controller);
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+    if(hadController)showSwUpdateNotice('controllerchange');
+  });
+  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(reg=>{
+    if(reg.waiting&&navigator.serviceWorker.controller)showSwUpdateNotice('sw-waiting');
+    reg.addEventListener('updatefound',()=>{
+      const nw=reg.installing;
+      if(!nw)return;
+      nw.addEventListener('statechange',()=>{
+        if(nw.state==='installed'&&navigator.serviceWorker.controller)showSwUpdateNotice('sw-installed');
+      });
+    });
+  }).catch(()=>{});
+}

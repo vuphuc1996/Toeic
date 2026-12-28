@@ -10,12 +10,12 @@ import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile,renderBudd
 import {initPwa,getPwaState,openMobileInstallNotice,triggerPwaInstall,openPwaGuideModal,dismissPwaBanner,renderPwaSettingsCard} from '../ui/pwa.js';
 import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
 import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
-import {SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
-import {initSessions,getSessions,flushSessions,clearSessionMirror} from './sessions.js';
+import {IDB_VERSION,SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
+import {initSessions,getSessions,flushSessions,clearSessionMirror,resetSessionRuntimeConflicts} from './sessions.js';
 import {dictTab,dictLoad,dictTopics,dictQuery,dictFilter,dictFilterToggle,dictPick,dictPage,dictReset,dictAddReview,dictState} from './dictionary.js';
-import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarReset,grammarAns,grammarExAns,grammarExReset,grammarFocusLesson,listeningLoad,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingPart,speakingNav,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingCategory,writingNav,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
+import {roadmapLoad,roadmapTab,roadmapLevel,roadmapToggle,roadmapSelect,roadmapAns,foundSub,foundNav,foundAns,placementAns,placementSubmit,placementReset,grammarLoad,grammarTab,grammarCategory,grammarSelect,grammarQuery,grammarClear,grammarDone,grammarReset,grammarAns,grammarExAns,grammarExReset,grammarFocusLesson,listeningLoad,resetListeningRuntimeState,listeningPlay,listeningPause,listeningReplay,listeningTodo,listeningPart,listeningJump,listeningNav,listeningRate,listeningTab,listeningDir,listeningAns,listeningQi,listeningConfirm,listeningRetry,listeningNextQi,listeningStop,listeningSpeakTitle,listeningSpeakSegment,listeningSpeakQuestion,listeningSpeakChoice,listeningSpeakExplanation,readingLoad,readingTodo,readingPart,readingJump,readingNav,readingAns,readingQi,readingTab,readingConfirm,readingNextQi,readingSpeakTitle,readingSpeakDocument,readingSpeakPassage,readingSpeakQuestion,readingSpeakChoice,readingSpeakExplanation,speakingLoad,speakingPart,speakingNav,speakingSelect,speakingStart,speakingStop,speakingClear,writingLoad,writingDirty,writingSaveGuard,writingCategory,writingNav,writingSelect,writingInput,writingSave,writingRestore,writingClear,contentStats,contentAiPayload} from './content.js';
 import {DATA_PATHS,dataSourceKind,manifest,letterList,loadJSON,grammarLessons,irregularVerbs,listeningLibrary,readingLibrary,practicePart5,getDataCacheInfo,verifyAllCachedSha1} from '../data/loader.js';
-import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashQuizSkip,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewSkip,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockReplayContext,mockStop,mkDirty,mockAiPayload} from './learn.js';
+import {flashTopic,flashCefr,flashStart,flashFlip,flashNext,flashQuizHint,flashFillInput,flashFillSubmit,flashQuizAns,flashQuizContinue,flashQuizSkip,flashPause,flashResume,reviewStart,reviewStartWithFocus,reviewResume,reviewToggleFill,reviewFillInput,reviewFillSubmit,reviewQuizAns,reviewContinue,reviewSkip,reviewPlayAudio,reviewReveal,reviewNext,reviewDone,reviewPause,mockMode,mockReload,resetMockRuntimeState,mockStart,mockAns,mockGo,mockPrev,mockNext,mockMark,mockSubmit,mockBack,mockConfirm,mockReset,mockReviewHistory,mockPause,mockResume,mockToggleTimer,mockStopTimer,mockPlay,mockReplayContext,mockStop,mkDirty,mockAiPayload} from './learn.js';
 import {withLoading,nextToken,isLatestToken,clearLoadingScope} from '../ui/loading.js';
 
 export const ctx={view:null,cur:'dashboard',progress:emptyProgress(),stats:null,p5:[]};
@@ -483,7 +483,7 @@ async function exportBackup(){
  await flushSessions();await persistProgress();
  const idbStore=await exportAllStore();
  const lsSess=store.get('tw.sess.v1',null);
- const payload={app:'toeic-dictionary',version:2,exportedAt:new Date().toISOString(),db:{name:'toeic-vocabulary-phase1',store:'workspace',version:1},prefs:{...prefs},progress:ctx.progress,sessions:getSessions(),store:idbStore,...(lsSess?{localStorageSessions:lsSess}:{})};
+ const payload={app:'toeic-dictionary',version:2,exportedAt:new Date().toISOString(),db:{name:'toeic-vocabulary-phase1',store:'workspace',version:IDB_VERSION},prefs:{...prefs},progress:ctx.progress,sessions:getSessions(),store:idbStore,...(lsSess?{localStorageSessions:lsSess}:{})};
  const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
  a.href=url;a.download='toeic-dictionary-backup.json';document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);
  toast({type:'success',title:'Đã xuất bản sao lưu'});
@@ -552,11 +552,17 @@ async function importBackup(file){
      idbWritten=true;
     }
     clearSessionMirror();
+    resetSessionRuntimeConflicts();
+    resetListeningRuntimeState();
+    resetMockRuntimeState();
     await initSessions();
     ctx.progress=p?p:(idbPayload?await loadProgress():ctx.progress);
     if(j.prefs){Object.assign(prefs,j.prefs);if(typeof localStorage!=='undefined')localStorage.setItem('tw.prefs.v1',JSON.stringify(prefs));applyPrefs()}
     if(detectLegacyUser(ctx.progress,getSessions())&&!prefs.onboarded){prefs.onboarded=true;if(typeof localStorage!=='undefined')localStorage.setItem('tw.prefs.v1',JSON.stringify(prefs))}
-    ctx.stats=stats(ctx.progress);syncWho();syncBuddy();redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
+    ctx.stats=stats(ctx.progress);syncWho();syncBuddy();
+    if(ctx.cur==='listening')await listeningLoad();
+    else if(ctx.cur==='mocktest')await mockReload();
+    redraw();toast({type:'success',title:'Đã khôi phục dữ liệu'});
    }catch(e){
     let rollbackFailed=false;
     if(idbWritten&&prevIdb!==null){
@@ -575,7 +581,12 @@ async function importBackup(file){
     }catch(lsErr){console.warn('session mirror rollback failed',lsErr)}
     ctx.progress=prevProgress;
     ctx.stats=stats(ctx.progress);
+    resetSessionRuntimeConflicts();
+    resetListeningRuntimeState();
+    resetMockRuntimeState();
     await initSessions().catch(()=>{});
+    if(ctx.cur==='listening')await listeningLoad().catch(()=>{});
+    else if(ctx.cur==='mocktest')await mockReload().catch(()=>{});
     syncWho();syncBuddy();redraw();
     const baseMsg=e?.message||'Lỗi ghi dữ liệu';
     toast({type:'error',title:'Không thể khôi phục',msg:rollbackFailed?`${baseMsg} (CẢNH BÁO: hoàn tác IndexedDB gặp lỗi, hãy kiểm tra lại dữ liệu.)`:baseMsg});
