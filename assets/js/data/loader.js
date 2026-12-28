@@ -274,18 +274,22 @@ export async function getDataCacheInfo(){
 
 export const CURRENT_LISTENING_DATA_REV='2.96.6';
 export const WSG_CHOICE_ORDER_REV='2.96.7';
+export const WSH_QID_DATA_REV='2.96.8';
 export const LEGACY_PRESERVED_REV='2.17.0';
 export const LEGACY_LISTENING_PATH='data/listening/listening-library.json';
 export const VERSIONED_LISTENING_PATH_2967='data/listening/listening-library-2.96.7.json';
-export const SUPPORTED_LISTENING_DATASET_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV]));
+export const VERSIONED_LISTENING_PATH_2968='data/listening/listening-library-2.96.8.json';
+export const SUPPORTED_LISTENING_DATASET_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV,WSH_QID_DATA_REV]));
 export const SUPPORTED_LISTENING_CHOICE_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]));
 export const RUNTIME_LISTENING_CAPABILITIES=Object.freeze({
   legacyRevision:CURRENT_LISTENING_DATA_REV,
   wsgRevision:WSG_CHOICE_ORDER_REV,
-  supportedDatasetRevisions:Object.freeze([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV]),
+  wshRevision:WSH_QID_DATA_REV,
+  supportedDatasetRevisions:Object.freeze([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV,WSH_QID_DATA_REV]),
   supportedChoiceOrderRevisions:Object.freeze([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]),
   legacyPath:LEGACY_LISTENING_PATH,
-  versionedPath2967:VERSIONED_LISTENING_PATH_2967
+  versionedPath2967:VERSIONED_LISTENING_PATH_2967,
+  versionedPath2968:VERSIONED_LISTENING_PATH_2968
 });
 
 const LISTENING_REV_TOKEN_RE=/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/;
@@ -344,6 +348,8 @@ export function resolveListeningDatasetDescriptor(m,opts={}){
     }else if(dsSingle&&typeof dsSingle==='object'&&!Array.isArray(dsSingle)){
       if(String(dsSingle.revision||'').trim()===requestedRev){
         selectedEntry={revision:requestedRev,path:dsSingle.path};
+      }else if(String(dsSingle.previousRevision||'').trim()===requestedRev&&dsSingle.previousPath){
+        selectedEntry={revision:requestedRev,path:dsSingle.previousPath};
       }else if(String(dsSingle.legacyRevision||'').trim()===requestedRev&&dsSingle.legacyPath){
         selectedEntry={revision:requestedRev,path:dsSingle.legacyPath};
       }

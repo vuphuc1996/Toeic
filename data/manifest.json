@@ -6183,8 +6183,10 @@
     }
   ],
   "listeningDataset": {
-    "revision": "2.96.7",
-    "path": "data/listening/listening-library-2.96.7.json",
+    "revision": "2.96.8",
+    "path": "data/listening/listening-library-2.96.8.json",
+    "previousRevision": "2.96.7",
+    "previousPath": "data/listening/listening-library-2.96.7.json",
     "legacyRevision": "2.96.6",
     "legacyPath": "data/listening/listening-library.json"
   },
@@ -6277,7 +6279,8 @@
     "data/vocabulary/batch-037.json": "1ecddd3eea299874db730f7eedd17be43f6c64da",
     "data/vocabulary/batch-038.json": "0583ee0b6eefd421bfb8743a718e7f337bd43fa8",
     "data/vocabulary/batch-039.json": "9ae25f0c2b2416630a7233bd4635ef6d2e8b3265",
-    "data/vocabulary/batch-040.json": "2e6bde9a9a9b4b859eb93915de00a08128c182e1"
+    "data/vocabulary/batch-040.json": "2e6bde9a9a9b4b859eb93915de00a08128c182e1",
+    "data/listening/listening-library-2.96.8.json": "bb321fb7ceba985f58206a242f3d1aa0d8ed2983"
   },
   "ieltsBridge": {
     "bridgeConfig": "data/ielts/ielts-bridge.json",

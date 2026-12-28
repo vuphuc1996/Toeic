@@ -9,7 +9,7 @@ import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
-import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank} from './review-bank.js';
+import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank,migrateListeningReviewBank} from './review-bank.js';
 import {getResolvedGrammarQuestions} from './grammar-overrides.js';
 import {ctx,redraw} from './screens.js';
 import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
@@ -1081,6 +1081,13 @@ export async function listeningLoad(){
       L.err=`Dữ liệu Listening chứa phiên bản lựa chọn chưa tương thích (${compat.incompatible[0]?.revision||'unknown'}). Hãy tải lại ứng dụng để cập nhật phiên bản mới nhất.`;
       L.ready=false;
       toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:L.err,action:'Tải lại',onAction:()=>location.reload()});
+      return;
+    }
+    try{migrateListeningReviewBank(raw)}catch(migErr){
+      L.items=[];
+      L.err=`Không thể nâng cấp khóa ôn tập Listening (${migErr?.message||migErr}). Dữ liệu gốc vẫn được giữ nguyên.`;
+      L.ready=false;
+      toast({type:'error',title:'Lỗi nâng cấp ngân hàng ôn tập',msg:L.err});
       return;
     }
     L.items=raw.filter(isListeningReleaseEligible);

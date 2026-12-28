@@ -9,7 +9,7 @@ import {getSession,setSession,flushSessions,restoreSessionMemory,states} from '.
 import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
-import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary} from './review-bank.js';
+import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary,migrateListeningReviewBank,isListeningMigrationPending,allQuestionReviewItems} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 import {withLoading,nextToken,currentToken,isLatestToken} from '../ui/loading.js';
@@ -1518,6 +1518,14 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
       toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
       const pool=await vocabPool();
       if(!isValid())return;
+      const needsLisMig=isListeningMigrationPending()||allQuestionReviewItems().some(it=>it&&it.kind==='listening'&&/:q\d+$/.test(String(it.id||'')));
+      if(needsLisMig){
+        try{
+          const lis=await listeningLibrary();
+          if(!isValid())return;
+          migrateListeningReviewBank(lis);
+        }catch{}
+      }
       const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
       if(!built.queue.length){
         toast({type:'info',title:'Chưa có nội dung trong ngân hàng ôn',msg:'Hãy học Flashcards, Ngữ pháp hoặc bài Nghe/Đọc để hệ thống ghi nhận dữ liệu ôn tập.'});
@@ -1651,6 +1659,16 @@ async function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverri
         }
         if(nextProgress.mockWrong){
           const mkKeys=[origKey,pid,item.sourceId&&item.questionId?`${item.kind==='listening'?'L':'R'}:${item.sourceId}:${item.questionId}`:''].filter(Boolean);
+          if(item.kind==='listening'&&item.sourceId){
+            const qidStr=String(item.questionId||'');
+            const prefix=`listening:${item.sourceId}:`;
+            if(qidStr.startsWith(prefix)){
+              const n=Number(qidStr.slice(prefix.length));
+              if(Number.isInteger(n)&&n>=1)mkKeys.push(`L:${item.sourceId}:${n-1}`);
+            }
+            const mOld=String(origKey||'').match(/:q(\d+)$/);
+            if(mOld)mkKeys.push(`L:${item.sourceId}:${Number(mOld[1])}`);
+          }
           for(const k of mkKeys){if(nextProgress.mockWrong[k]){delete nextProgress.mockWrong[k];clearedWrong=true}}
           if(item.kind==='part5'&&pid&&nextProgress.mockWrong[pid]){delete nextProgress.mockWrong[pid];clearedWrong=true}
         }
@@ -2132,6 +2150,7 @@ async function buildMockPool(mode){
       toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:err.message,action:'Tải lại',onAction:()=>location.reload()});
       throw err;
     }
+    try{migrateListeningReviewBank(lis)}catch{}
     const lPool=[];
     for(const it of lis){
       if(!isListeningReleaseEligible(it))continue;
@@ -2418,6 +2437,7 @@ async function finalizeMock(m){
           context:q._context||q._transcript||'',
           photo:q._photo||'',
           isPart1:isPart1(q),
+          questionId:q.id||'',
           rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
         },
         isRight
