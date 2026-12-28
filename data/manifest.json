@@ -6182,6 +6182,12 @@
       ]
     }
   ],
+  "listeningDataset": {
+    "revision": "2.96.7",
+    "path": "data/listening/listening-library-2.96.7.json",
+    "legacyRevision": "2.96.6",
+    "legacyPath": "data/listening/listening-library.json"
+  },
   "integrity": {
     "data/categories.json": "3b36758c9e02d641991b054e83d7efd40b553c32",
     "data/grammar/lessons.json": "c7beeb1a1a5b6f302cdfced36302159709430daf",
@@ -6201,6 +6207,7 @@
     "data/learning-path/placement-objective-map.json": "c45fcc250fabab359e4332ddc91e482e2393cfc5",
     "data/learning-path/pre-a1-a1.json": "6c02688728afaf664a940f51b0bdf12c872d82cf",
     "data/listening/listening-library.json": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+    "data/listening/listening-library-2.96.7.json": "8fe3bfff805544dfb4dfed0beaf490e8a9fcc115",
     "data/practice/part5-sentence-completion.json": "7ff9ab7cbc15327b94cff5f61a84c808fca99230",
     "data/readings/reading-library.json": "6f0049875fcbd46b99a302808c407a185fde3eb1",
     "data/related-terms.json": "943ad563c6b4df2c5333b73ac019f9b11c3da0d5",
