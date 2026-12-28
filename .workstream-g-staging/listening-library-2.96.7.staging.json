@@ -17595,33 +17595,75 @@
           "choices": [
             "His laptop battery drains quickly",
             "His screen is cracked",
+            "His Wi-Fi won't connect",
+            "He forgot his password"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay đầu hội thoại, người đàn ông báo “my laptop battery dies after twenty minutes even when fully charged” (pin máy tính xách tay hết chỉ sau 20 phút dù đã sạc đầy). Cách nói “drains quickly” (nhanh tụt pin) diễn đạt lại chính xác triệu chứng này; màn hình nứt, quên mật khẩu hay lỗi Wi-Fi đều không được nhắc tới.",
+          "previousChoices": [
+            "His laptop battery drains quickly",
+            "His screen is cracked",
             "He forgot his password",
             "His Wi-Fi won't connect"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay đầu hội thoại, người đàn ông báo “my laptop battery dies after twenty minutes even when fully charged” (pin máy tính xách tay hết chỉ sau 20 phút dù đã sạc đầy). Cách nói “drains quickly” (nhanh tụt pin) diễn đạt lại chính xác triệu chứng này; màn hình nứt, quên mật khẩu hay lỗi Wi-Fi đều không được nhắc tới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-51:1:choice:1",
+            "listening:lr-part3-51:1:choice:2",
+            "listening:lr-part3-51:1:choice:4",
+            "listening:lr-part3-51:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why does the man need a quick solution?",
           "choices": [
+            "His manager requested an audit",
+            "He is starting a new job",
+            "He has a client demo at 2:00 p.m.",
+            "He is flying out tonight"
+          ],
+          "answerIndex": 2,
+          "explanation": "Anh ấy cần cách xử lý ngay vì đã có lịch trình bày với khách hàng lúc 2 giờ chiều: “I have a client demo at 2:00 p.m., so I can't wait days for a repair”. Thông tin này cho thấy thời gian rất gấp nên anh không thể chờ sửa nhiều ngày; không có chuyện bay tối nay hay kiểm toán.",
+          "previousChoices": [
             "He has a client demo at 2:00 p.m.",
             "He is flying out tonight",
             "His manager requested an audit",
             "He is starting a new job"
           ],
-          "answerIndex": 0,
-          "explanation": "Anh ấy cần cách xử lý ngay vì đã có lịch trình bày với khách hàng lúc 2 giờ chiều: “I have a client demo at 2:00 p.m., so I can't wait days for a repair”. Thông tin này cho thấy thời gian rất gấp nên anh không thể chờ sửa nhiều ngày; không có chuyện bay tối nay hay kiểm toán."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-51:2:choice:3",
+            "listening:lr-part3-51:2:choice:4",
+            "listening:lr-part3-51:2:choice:1",
+            "listening:lr-part3-51:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the woman do right now?",
           "choices": [
+            "Send the laptop overseas",
+            "Order a brand-new charger",
+            "Cancel his 2:00 p.m. demo",
+            "Give him a loaner laptop"
+          ],
+          "answerIndex": 3,
+          "explanation": "Để giải quyết trước buổi demo, người phụ nữ đề nghị “I'll issue you a loaner laptop right now” (cấp ngay một máy tính mượn tạm). Việc thay pin (“swap the battery by tomorrow morning”) sẽ hoàn tất vào sáng mai chứ không làm ngay lập tức.",
+          "previousChoices": [
             "Give him a loaner laptop",
             "Order a brand-new charger",
             "Cancel his 2:00 p.m. demo",
             "Send the laptop overseas"
           ],
-          "answerIndex": 0,
-          "explanation": "Để giải quyết trước buổi demo, người phụ nữ đề nghị “I'll issue you a loaner laptop right now” (cấp ngay một máy tính mượn tạm). Việc thay pin (“swap the battery by tomorrow morning”) sẽ hoàn tất vào sáng mai chứ không làm ngay lập tức."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-51:3:choice:4",
+            "listening:lr-part3-51:3:choice:2",
+            "listening:lr-part3-51:3:choice:3",
+            "listening:lr-part3-51:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Pin laptop tôi hết sau 20 phút dù đã sạc đầy.\nNữ: Nghe như pin bị chai. Mã thiết bị của anh là gì?\nNam: IT-4490. Tôi có buổi demo khách lúc 2h chiều nên không chờ sửa nhiều ngày được.\nNữ: Không sao. Tôi sẽ cấp máy mượn ngay và thay pin xong trước sáng mai.",
@@ -17679,35 +17721,77 @@
         {
           "question": "Under what name is the reservation?",
           "choices": [
+            "Harbor Suite",
+            "Clara Lin",
+            "Carlos Mendez",
+            "Grand Harbor"
+          ],
+          "answerIndex": 2,
+          "explanation": "Khi lễ tân hỏi nhầm tên “Clara Lin”, người đàn ông đính chính ngay: “Actually, my reservation is under Carlos Mendez.” Vì vậy tên đặt phòng đúng là Carlos Mendez; “Clara Lin” là bẫy do người lễ tân đoán nhầm, còn “Grand Harbor” chỉ là tên khách sạn.",
+          "previousChoices": [
             "Carlos Mendez",
             "Clara Lin",
             "Grand Harbor",
             "Harbor Suite"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi lễ tân hỏi nhầm tên “Clara Lin”, người đàn ông đính chính ngay: “Actually, my reservation is under Carlos Mendez.” Vì vậy tên đặt phòng đúng là Carlos Mendez; “Clara Lin” là bẫy do người lễ tân đoán nhầm, còn “Grand Harbor” chỉ là tên khách sạn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-52:1:choice:4",
+            "listening:lr-part3-52:1:choice:2",
+            "listening:lr-part3-52:1:choice:1",
+            "listening:lr-part3-52:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What does the man request?",
           "choices": [
             "A quiet room",
+            "Late checkout",
+            "An airport shuttle",
+            "An extra bed"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau khi xác nhận tên đặt phòng, người đàn ông đặt câu hỏi yêu cầu trực tiếp: “Is a quiet room available?” (có phòng yên tĩnh nào không?). Các tiện ích khác như xe đưa đón sân bay, trả phòng muộn hay giường phụ không được yêu cầu.",
+          "previousChoices": [
+            "A quiet room",
             "An airport shuttle",
             "Late checkout",
             "An extra bed"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi xác nhận tên đặt phòng, người đàn ông đặt câu hỏi yêu cầu trực tiếp: “Is a quiet room available?” (có phòng yên tĩnh nào không?). Các tiện ích khác như xe đưa đón sân bay, trả phòng muộn hay giường phụ không được yêu cầu."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-52:2:choice:1",
+            "listening:lr-part3-52:2:choice:3",
+            "listening:lr-part3-52:2:choice:2",
+            "listening:lr-part3-52:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where will the man's room be located?",
           "choices": [
+            "Next to the elevator",
+            "In the north annex",
+            "On the ground floor by the street",
+            "On the eighth floor facing the courtyard"
+          ],
+          "answerIndex": 3,
+          "explanation": "Lễ tân cho biết sẽ chuyển anh từ phòng sát mặt đường sang “a courtyard suite on the eighth floor” (phòng hướng sân trong ở tầng tám). Phương án sát mặt đường ở tầng trệt trái ngược hoàn toàn với phòng mới yên tĩnh hơn.",
+          "previousChoices": [
             "On the eighth floor facing the courtyard",
             "On the ground floor by the street",
             "In the north annex",
             "Next to the elevator"
           ],
-          "answerIndex": 0,
-          "explanation": "Lễ tân cho biết sẽ chuyển anh từ phòng sát mặt đường sang “a courtyard suite on the eighth floor” (phòng hướng sân trong ở tầng tám). Phương án sát mặt đường ở tầng trệt trái ngược hoàn toàn với phòng mới yên tĩnh hơn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-52:3:choice:4",
+            "listening:lr-part3-52:3:choice:3",
+            "listening:lr-part3-52:3:choice:2",
+            "listening:lr-part3-52:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Chào mừng tới khách sạn Grand Harbor. Nhận phòng tên Clara Lin ạ?\nNam: Thực ra đặt phòng tên Carlos Mendez. Có phòng yên tĩnh không?\nNữ: Chúng tôi có thể chuyển anh từ phía đường sang phòng suite hướng sân vườn tầng 8 miễn phí.\nNam: Tuyệt quá. À, bữa sáng mấy giờ bắt đầu?",
@@ -17766,34 +17850,76 @@
           "question": "What are the speakers discussing?",
           "choices": [
             "A missing pallet from a shipment",
+            "A warehouse fire drill",
+            "A delayed truck driver",
+            "A broken barcode printer"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người đàn ông mở đầu bằng sự chênh lệch số lượng kiện hàng: “the manifest says twelve pallets of ceramic tiles arrived, but I only count eleven on Dock 3.” Cả cuộc trao đổi xoay quanh kiện pallet thứ mười hai tưởng như bị thiếu trong lô hàng giao tới.",
+          "previousChoices": [
+            "A missing pallet from a shipment",
             "A delayed truck driver",
             "A broken barcode printer",
             "A warehouse fire drill"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông mở đầu bằng sự chênh lệch số lượng kiện hàng: “the manifest says twelve pallets of ceramic tiles arrived, but I only count eleven on Dock 3.” Cả cuộc trao đổi xoay quanh kiện pallet thứ mười hai tưởng như bị thiếu trong lô hàng giao tới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-53:1:choice:1",
+            "listening:lr-part3-53:1:choice:4",
+            "listening:lr-part3-53:1:choice:2",
+            "listening:lr-part3-53:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where is the twelfth pallet?",
           "choices": [
+            "Still on the ship",
+            "In the inspection bay",
+            "Lost in transit",
+            "On Truck 7"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau khi kiểm tra nhật ký máy quét, Priya giải thích “Pallet 12 was flagged for a damaged corner and moved to the inspection bay.” Nghĩa là kiện hàng không bị thất lạc hay còn trên tàu, mà đã được đưa vào khu vực kiểm tra do sứt góc.",
+          "previousChoices": [
             "In the inspection bay",
             "Still on the ship",
             "On Truck 7",
             "Lost in transit"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi kiểm tra nhật ký máy quét, Priya giải thích “Pallet 12 was flagged for a damaged corner and moved to the inspection bay.” Nghĩa là kiện hàng không bị thất lạc hay còn trên tàu, mà đã được đưa vào khu vực kiểm tra do sứt góc."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-53:2:choice:2",
+            "listening:lr-part3-53:2:choice:1",
+            "listening:lr-part3-53:2:choice:4",
+            "listening:lr-part3-53:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What does the woman instruct the man to do?",
           "choices": [
+            "Cancel the entire order",
+            "Repair the tiles himself",
+            "Unload Truck 7",
+            "Load the eleven pallets and email supplier photos"
+          ],
+          "answerIndex": 3,
+          "explanation": "Khi được hỏi có giữ lại cả đơn hàng không, Priya trả lời rõ: “No, load the eleven good pallets onto Truck 7 and email the supplier photos of the twelfth.” Hai việc cô giao chính là xếp 11 kiện đạt chuẩn lên xe và gửi ảnh chụp kiện thứ 12 cho nhà cung cấp.",
+          "previousChoices": [
             "Load the eleven pallets and email supplier photos",
             "Cancel the entire order",
             "Unload Truck 7",
             "Repair the tiles himself"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi được hỏi có giữ lại cả đơn hàng không, Priya trả lời rõ: “No, load the eleven good pallets onto Truck 7 and email the supplier photos of the twelfth.” Hai việc cô giao chính là xếp 11 kiện đạt chuẩn lên xe và gửi ảnh chụp kiện thứ 12 cho nhà cung cấp."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-53:3:choice:2",
+            "listening:lr-part3-53:3:choice:4",
+            "listening:lr-part3-53:3:choice:3",
+            "listening:lr-part3-53:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Priya ơi, bản kê khai ghi có mười hai kiện pallet gạch men đã đến, nhưng tôi chỉ đếm được mười một kiện ở Bến số 3.\nNữ: Để tôi kiểm tra nhật ký máy quét xem — ồ, kiện Pallet số 12 đã bị đánh dấu do sứt góc và được chuyển sang khu vực kiểm tra rồi.\nNam: Phát hiện kịp đấy; vậy tôi có nên giữ lại phần còn lại của đơn hàng không?\nNữ: Không cần đâu, anh hãy xếp mười một kiện pallet đạt chuẩn lên Xe số 7 và gửi email ảnh chụp kiện thứ mười hai cho nhà cung cấp.",
@@ -17851,35 +17977,77 @@
         {
           "question": "What error did the man find on the proof?",
           "choices": [
+            "A blurry company logo",
+            "An incorrect booth number",
+            "Wrong event dates",
+            "Missing contact phone"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khi xem bản in thử kỹ thuật số, người đàn ông phát hiện một lỗi cụ thể: “except the booth number on page 4—it still says B12 instead of B18.” Vấn đề nằm ở số gian hàng bị in sai, không phải logo mờ hay thiếu số điện thoại.",
+          "previousChoices": [
             "An incorrect booth number",
             "A blurry company logo",
             "Wrong event dates",
             "Missing contact phone"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi xem bản in thử kỹ thuật số, người đàn ông phát hiện một lỗi cụ thể: “except the booth number on page 4—it still says B12 instead of B18.” Vấn đề nằm ở số gian hàng bị in sai, không phải logo mờ hay thiếu số điện thoại."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-54:1:choice:2",
+            "listening:lr-part3-54:1:choice:1",
+            "listening:lr-part3-54:1:choice:3",
+            "listening:lr-part3-54:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should the booth number be?",
           "choices": [
+            "B12",
+            "B4",
+            "B18",
+            "B20"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu “it still says B12 instead of B18” cho thấy B12 là số cũ/sai cần sửa, còn số đúng phải là B18. Các số như B4 hay B20 không liên quan (4 là số trang, còn “2,000” là số lượng tờ rơi).",
+          "previousChoices": [
             "B18",
             "B12",
             "B20",
             "B4"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu “it still says B12 instead of B18” cho thấy B12 là số cũ/sai cần sửa, còn số đúng phải là B18. Các số như B4 hay B20 không liên quan (4 là số trang, còn “2,000” là số lượng tờ rơi)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-54:2:choice:2",
+            "listening:lr-part3-54:2:choice:4",
+            "listening:lr-part3-54:2:choice:1",
+            "listening:lr-part3-54:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When are the brochures expected to arrive?",
           "choices": [
             "Thursday at 3:00 p.m.",
+            "Friday noon",
+            "Next Monday",
+            "This morning"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ở lượt nói cuối, người đàn ông xác nhận lịch giao hàng của nhà in: “They promised delivery by Thursday at 3:00 p.m.” Còn mốc “this morning” chỉ là lúc nhà in gửi bản in thử kỹ thuật số để kiểm tra.",
+          "previousChoices": [
+            "Thursday at 3:00 p.m.",
             "This morning",
             "Friday noon",
             "Next Monday"
           ],
-          "answerIndex": 0,
-          "explanation": "Ở lượt nói cuối, người đàn ông xác nhận lịch giao hàng của nhà in: “They promised delivery by Thursday at 3:00 p.m.” Còn mốc “this morning” chỉ là lúc nhà in gửi bản in thử kỹ thuật số để kiểm tra."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-54:3:choice:1",
+            "listening:lr-part3-54:3:choice:3",
+            "listening:lr-part3-54:3:choice:4",
+            "listening:lr-part3-54:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Nhà in đã xác nhận đơn hàng 2.000 cuốn tờ rơi cho hội chợ thương mại của chúng ta chưa?\nNam: Rồi chị ạ, sáng nay họ đã gửi bản in thử kỹ thuật số, và mọi thứ đều trông rất sắc nét ngoại trừ số gian hàng ở trang 4 — nó vẫn ghi là B12 thay vì B18.\nNữ: Thật may vì anh đã phát hiện ra lỗi đó; hãy gọi cho họ ngay lập tức để cập nhật lại trước khi họ cho chạy máy in.\nNam: Tôi sẽ gọi ngay; họ đã hứa giao hàng trước 3 giờ chiều thứ Năm.",
@@ -17937,35 +18105,77 @@
         {
           "question": "How many new employees are starting Monday?",
           "choices": [
+            "Two",
+            "Ten",
+            "Six",
+            "Four"
+          ],
+          "answerIndex": 3,
+          "explanation": "Người đàn ông nêu rõ số lượng nhân sự mới ngay câu mở đầu: “we have four new sales reps starting Monday.” Vì “sales reps” (đại diện bán hàng) là nhân viên mới nên đáp án đúng là bốn người.",
+          "previousChoices": [
             "Four",
             "Two",
             "Six",
             "Ten"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông nêu rõ số lượng nhân sự mới ngay câu mở đầu: “we have four new sales reps starting Monday.” Vì “sales reps” (đại diện bán hàng) là nhân viên mới nên đáp án đúng là bốn người."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-55:1:choice:2",
+            "listening:lr-part3-55:1:choice:4",
+            "listening:lr-part3-55:1:choice:3",
+            "listening:lr-part3-55:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What did IT finish doing?",
           "choices": [
+            "Printing welcome packets",
+            "Setting up monitors",
+            "Assigning parking spots",
+            "Ordering lunch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khi được hỏi phòng đào tạo đã sẵn sàng chưa, Sofia đáp: “IT finished setting up their monitors, and I'm placing welcome packets on each desk.” Bộ phận IT phụ trách lắp đặt màn hình, còn việc xếp tài liệu chào mừng là do Sofia làm (bẫy trộn người thực hiện).",
+          "previousChoices": [
             "Setting up monitors",
             "Printing welcome packets",
             "Assigning parking spots",
             "Ordering lunch"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi được hỏi phòng đào tạo đã sẵn sàng chưa, Sofia đáp: “IT finished setting up their monitors, and I'm placing welcome packets on each desk.” Bộ phận IT phụ trách lắp đặt màn hình, còn việc xếp tài liệu chào mừng là do Sofia làm (bẫy trộn người thực hiện)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-55:2:choice:2",
+            "listening:lr-part3-55:2:choice:1",
+            "listening:lr-part3-55:2:choice:3",
+            "listening:lr-part3-55:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will Sofia cover at 1:30 p.m.?",
           "choices": [
+            "Software coding",
+            "Product overview",
+            "Benefits enrollment",
+            "Sales quotas"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sofia nhận phụ trách phần “benefits enrollment after lunch” và chốt khung giờ “I've blocked off 1:30 to 2:30 p.m. for that.” Phần “product overview” là do người đàn ông trình bày lúc 9 giờ 30 sáng.",
+          "previousChoices": [
             "Benefits enrollment",
             "Product overview",
             "Software coding",
             "Sales quotas"
           ],
-          "answerIndex": 0,
-          "explanation": "Sofia nhận phụ trách phần “benefits enrollment after lunch” và chốt khung giờ “I've blocked off 1:30 to 2:30 p.m. for that.” Phần “product overview” là do người đàn ông trình bày lúc 9 giờ 30 sáng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-55:3:choice:3",
+            "listening:lr-part3-55:3:choice:2",
+            "listening:lr-part3-55:3:choice:1",
+            "listening:lr-part3-55:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Chào Sofia, thứ Hai có 4 nhân viên kinh doanh mới. Phòng đào tạo xong chưa?\nNữ: Gần xong. IT lắp màn hình rồi, tôi đang đặt bộ tài liệu chào mừng lên từng bàn.\nNam: Tuyệt. Tôi sẽ nói về sản phẩm lúc 9:30 sáng. Cô phụ trách đăng ký phúc lợi sau bữa trưa nhé?\nNữ: Được, tôi đã giữ lịch 1:30 đến 2:30 chiều.",
@@ -18023,35 +18233,77 @@
         {
           "question": "What is wrong with the north elevator?",
           "choices": [
+            "Its light is out",
+            "It is making a grinding noise",
+            "It stops between floors",
+            "Its doors won't open"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người phụ nữ đặt câu hỏi trực tiếp nêu rõ triệu chứng của thang máy phía bắc: “Have you noticed the north elevator making a grinding noise?” (tiếng kêu ken két/cọt kẹt). Cửa không mở, mất đèn hay kẹt giữa tầng đều không được đề cập.",
+          "previousChoices": [
             "It is making a grinding noise",
             "Its doors won't open",
             "Its light is out",
             "It stops between floors"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ đặt câu hỏi trực tiếp nêu rõ triệu chứng của thang máy phía bắc: “Have you noticed the north elevator making a grinding noise?” (tiếng kêu ken két/cọt kẹt). Cửa không mở, mất đèn hay kẹt giữa tầng đều không được đề cập."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-56:1:choice:3",
+            "listening:lr-part3-56:1:choice:1",
+            "listening:lr-part3-56:1:choice:4",
+            "listening:lr-part3-56:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will the repair crew arrive?",
           "choices": [
+            "In two hours",
+            "Next Monday",
+            "Tomorrow at 7:00 a.m.",
+            "This afternoon"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người đàn ông cho biết anh đã gọi nhà thầu bảo trì và “They're sending a crew tomorrow at 7:00 a.m.” Cụm “this morning” chỉ thời điểm anh gọi điện báo sự cố, không phải lúc đội sửa chữa tới.",
+          "previousChoices": [
             "Tomorrow at 7:00 a.m.",
             "This afternoon",
             "Next Monday",
             "In two hours"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông cho biết anh đã gọi nhà thầu bảo trì và “They're sending a crew tomorrow at 7:00 a.m.” Cụm “this morning” chỉ thời điểm anh gọi điện báo sự cố, không phải lúc đội sửa chữa tới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-56:2:choice:4",
+            "listening:lr-part3-56:2:choice:3",
+            "listening:lr-part3-56:2:choice:1",
+            "listening:lr-part3-56:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What has the man already done?",
           "choices": [
             "Posted signs and emailed affected floors",
+            "Moved offices to floor 1",
+            "Closed the whole building",
+            "Hired a new contractor"
+          ],
+          "answerIndex": 0,
+          "explanation": "Khi người phụ nữ hỏi có nên đặt biển chỉ dẫn sang thang máy phía nam không, anh xác nhận: “Already done—and I emailed everyone on floors four through eight.” Tức là anh đã vừa dán biển chỉ dẫn vừa gửi email cho các tầng bị ảnh hưởng.",
+          "previousChoices": [
+            "Posted signs and emailed affected floors",
             "Closed the whole building",
             "Hired a new contractor",
             "Moved offices to floor 1"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi người phụ nữ hỏi có nên đặt biển chỉ dẫn sang thang máy phía nam không, anh xác nhận: “Already done—and I emailed everyone on floors four through eight.” Tức là anh đã vừa dán biển chỉ dẫn vừa gửi email cho các tầng bị ảnh hưởng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-56:3:choice:1",
+            "listening:lr-part3-56:3:choice:4",
+            "listening:lr-part3-56:3:choice:2",
+            "listening:lr-part3-56:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Anh có thấy thang máy phía bắc phát ra tiếng kêu lạch cạch không?\nNam: Có, tôi gọi nhà thầu bảo trì sáng nay rồi. Họ cử thợ tới lúc 7:00 sáng mai.\nNữ: Có nên dán biển chỉ nhân viên sang thang máy phía nam không?\nNam: Tôi dán rồi — và đã gửi email cho mọi người từ tầng 4 đến tầng 8.",
@@ -18109,35 +18361,77 @@
         {
           "question": "Why was the man's claim returned?",
           "choices": [
+            "He used the wrong currency",
+            "Itemized meal receipts were missing",
+            "The trip wasn't approved",
+            "The hotel bill was over budget"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khi tra cứu hồ sơ hoàn phí bị trả lại, người phụ nữ nêu rõ lý do: “the itemized meal receipts are missing—only the credit card slip is here.” Hóa đơn khách sạn và vé tàu đã được đính kèm đầy đủ; phần thiếu duy nhất là hóa đơn ăn uống có kê chi tiết.",
+          "previousChoices": [
             "Itemized meal receipts were missing",
             "The hotel bill was over budget",
             "He used the wrong currency",
             "The trip wasn't approved"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi tra cứu hồ sơ hoàn phí bị trả lại, người phụ nữ nêu rõ lý do: “the itemized meal receipts are missing—only the credit card slip is here.” Hóa đơn khách sạn và vé tàu đã được đính kèm đầy đủ; phần thiếu duy nhất là hóa đơn ăn uống có kê chi tiết."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-57:1:choice:3",
+            "listening:lr-part3-57:1:choice:1",
+            "listening:lr-part3-57:1:choice:4",
+            "listening:lr-part3-57:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where are the missing receipts?",
           "choices": [
+            "Lost at the airport",
+            "With his manager",
+            "At the Berlin hotel",
+            "In the man's briefcase"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ngay sau khi biết lý do thiếu chứng từ, người đàn ông đáp: “I have the itemized receipts in my briefcase.” Vậy hóa đơn không bị mất ở sân bay hay để quên tại khách sạn ở Berlin mà đang ở trong cặp tài liệu của anh.",
+          "previousChoices": [
             "In the man's briefcase",
             "At the Berlin hotel",
             "With his manager",
             "Lost at the airport"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay sau khi biết lý do thiếu chứng từ, người đàn ông đáp: “I have the itemized receipts in my briefcase.” Vậy hóa đơn không bị mất ở sân bay hay để quên tại khách sạn ở Berlin mà đang ở trong cặp tài liệu của anh."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-57:2:choice:4",
+            "listening:lr-part3-57:2:choice:3",
+            "listening:lr-part3-57:2:choice:2",
+            "listening:lr-part3-57:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will the payout be processed once updated?",
           "choices": [
+            "In two weeks",
+            "Immediately in cash",
+            "Friday's cycle",
+            "Next month"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người phụ nữ xác nhận tiến độ giải ngân sau khi bổ sung hồ sơ: “once uploaded, finance will approve payout for Friday's cycle.” Điều này nghĩa là khoản hoàn phí sẽ được duyệt chi theo đợt thứ Sáu, không phải trả tiền mặt ngay.",
+          "previousChoices": [
             "Friday's cycle",
             "Next month",
             "Immediately in cash",
             "In two weeks"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ xác nhận tiến độ giải ngân sau khi bổ sung hồ sơ: “once uploaded, finance will approve payout for Friday's cycle.” Điều này nghĩa là khoản hoàn phí sẽ được duyệt chi theo đợt thứ Sáu, không phải trả tiền mặt ngay."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-57:3:choice:4",
+            "listening:lr-part3-57:3:choice:3",
+            "listening:lr-part3-57:3:choice:1",
+            "listening:lr-part3-57:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, hồ sơ thanh toán công tác Berlin của tôi bị trả lại vì thiếu.\nNữ: Anh đã đính kèm hóa đơn khách sạn và vé tàu, nhưng thiếu hóa đơn ăn uống chi tiết — chỉ có biên lai thẻ.\nNam: Tôi có bản chi tiết trong cặp. Hôm nay tôi tải lên được không?\nNữ: Được, tải lên xong tài chính sẽ duyệt chi vào kỳ thứ Sáu.",
@@ -19140,35 +19434,77 @@
         {
           "question": "What problem do the speakers encounter?",
           "choices": [
+            "The internet is down",
+            "The speakerphone in Room 3B is not working",
+            "Room 3A is double-booked",
+            "The London team canceled the call"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người phụ nữ báo sự cố ngay trước cuộc gọi: “the speakerphone in Room 3B isn't picking up sound.” Sau đó người đàn ông xác nhận thêm nút tắt tiếng bị kẹt và dây lỏng, chứng tỏ loa hội nghị ở Phòng 3B không hoạt động bình thường.",
+          "previousChoices": [
             "The speakerphone in Room 3B is not working",
             "The London team canceled the call",
             "Room 3A is double-booked",
             "The internet is down"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ báo sự cố ngay trước cuộc gọi: “the speakerphone in Room 3B isn't picking up sound.” Sau đó người đàn ông xác nhận thêm nút tắt tiếng bị kẹt và dây lỏng, chứng tỏ loa hội nghị ở Phòng 3B không hoạt động bình thường."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-58:1:choice:4",
+            "listening:lr-part3-58:1:choice:1",
+            "listening:lr-part3-58:1:choice:3",
+            "listening:lr-part3-58:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why do they choose Room 3A?",
           "choices": [
             "It is available until 11:00",
+            "IT is already inside",
+            "It has a bigger whiteboard",
+            "It is closer to reception"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người đàn ông đề xuất chuyển sang Phòng 3A với lý do cụ thể: “nobody booked it until 11:00.” Cụm này đồng nghĩa phòng đang trống và sẵn sàng sử dụng cho đến 11 giờ; không có thông tin nào về bảng trắng lớn hơn hay IT ở sẵn trong phòng.",
+          "previousChoices": [
+            "It is available until 11:00",
             "It has a bigger whiteboard",
             "It is closer to reception",
             "IT is already inside"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông đề xuất chuyển sang Phòng 3A với lý do cụ thể: “nobody booked it until 11:00.” Cụm này đồng nghĩa phòng đang trống và sẵn sàng sử dụng cho đến 11 giờ; không có thông tin nào về bảng trắng lớn hơn hay IT ở sẵn trong phòng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-58:2:choice:1",
+            "listening:lr-part3-58:2:choice:4",
+            "listening:lr-part3-58:2:choice:2",
+            "listening:lr-part3-58:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the man do next?",
           "choices": [
+            "Call building security",
+            "Fetch the woman's laptop",
+            "Fix the broken cable",
+            "Email the London team"
+          ],
+          "answerIndex": 3,
+          "explanation": "Cuối hội thoại, người phụ nữ nhờ: “Can you email the London team the new room link while I grab my laptop?” Cô ấy tự đi lấy máy tính xách tay của mình, còn hành động tiếp theo của người đàn ông là gửi email đường liên kết phòng họp mới cho nhóm London.",
+          "previousChoices": [
             "Email the London team",
             "Fix the broken cable",
             "Fetch the woman's laptop",
             "Call building security"
           ],
-          "answerIndex": 0,
-          "explanation": "Cuối hội thoại, người phụ nữ nhờ: “Can you email the London team the new room link while I grab my laptop?” Cô ấy tự đi lấy máy tính xách tay của mình, còn hành động tiếp theo của người đàn ông là gửi email đường liên kết phòng họp mới cho nhóm London."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-58:3:choice:4",
+            "listening:lr-part3-58:3:choice:3",
+            "listening:lr-part3-58:3:choice:2",
+            "listening:lr-part3-58:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Mark ơi, đáng lẽ năm phút nữa chúng ta phải tham gia cuộc gọi với văn phòng London, nhưng loa hội nghị ở Phòng 3B lại không thu được âm thanh.\nNam: Để tôi kiểm tra xem — ồ, nút tắt tiếng bị kẹt rồi, và dây cáp cũng có vẻ bị lỏng nữa; chúng ta hãy chuyển sang Phòng 3A ở phía đối diện hành lang vì chưa có ai đặt phòng đó cho đến tận 11 giờ.\nNữ: Ý kiến hay đấy; anh có thể gửi email đường liên kết phòng họp mới cho nhóm ở London trong lúc tôi đi lấy máy tính xách tay của mình không?",
@@ -19226,35 +19562,77 @@
         {
           "question": "Why can't the man use his phone coupon?",
           "choices": [
+            "It is for shoes only",
+            "It expired yesterday",
+            "The scanner is offline",
+            "His phone screen is cracked"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khi quét mã trên điện thoại, nhân viên báo lý do không áp dụng được: “it looks like this coupon expired yesterday, on October 31.” Phiếu đã hết hạn từ hôm qua; lời thoại không hề nhắc tới giới hạn cho giày dép, lỗi màn hình hay máy quét ngoại tuyến.",
+          "previousChoices": [
             "It expired yesterday",
             "It is for shoes only",
             "His phone screen is cracked",
             "The scanner is offline"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi quét mã trên điện thoại, nhân viên báo lý do không áp dụng được: “it looks like this coupon expired yesterday, on October 31.” Phiếu đã hết hạn từ hôm qua; lời thoại không hề nhắc tới giới hạn cho giày dép, lỗi màn hình hay máy quét ngoại tuyến."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-59:1:choice:2",
+            "listening:lr-part3-59:1:choice:1",
+            "listening:lr-part3-59:1:choice:4",
+            "listening:lr-part3-59:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What does the woman suggest?",
           "choices": [
             "Signing up for the email newsletter for 15% off",
+            "Paying in cash",
+            "Buying two jackets",
+            "Returning next weekend"
+          ],
+          "answerIndex": 0,
+          "explanation": "Trả lời câu hỏi về chương trình khuyến mãi khác, nhân viên gợi ý: “if you sign up for our free email newsletter at the register, I can apply a 15% welcome discount right now.” Như vậy người đàn ông được khuyên đăng ký bản tin email để nhận ưu đãi giảm giá 15% ngay tại quầy.",
+          "previousChoices": [
+            "Signing up for the email newsletter for 15% off",
             "Returning next weekend",
             "Paying in cash",
             "Buying two jackets"
           ],
-          "answerIndex": 0,
-          "explanation": "Trả lời câu hỏi về chương trình khuyến mãi khác, nhân viên gợi ý: “if you sign up for our free email newsletter at the register, I can apply a 15% welcome discount right now.” Như vậy người đàn ông được khuyên đăng ký bản tin email để nhận ưu đãi giảm giá 15% ngay tại quầy."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-59:2:choice:1",
+            "listening:lr-part3-59:2:choice:3",
+            "listening:lr-part3-59:2:choice:4",
+            "listening:lr-part3-59:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How much is the welcome discount?",
           "choices": [
+            "25%",
+            "10%",
+            "15%",
+            "20%"
+          ],
+          "answerIndex": 2,
+          "explanation": "Mức ưu đãi chào mừng được nêu trực tiếp trong câu cuối: “I can apply a 15% welcome discount right now.” Do đó con số chính xác là 15%, không phải 10%, 20% hay 25%.",
+          "previousChoices": [
             "15%",
             "10%",
             "20%",
             "25%"
           ],
-          "answerIndex": 0,
-          "explanation": "Mức ưu đãi chào mừng được nêu trực tiếp trong câu cuối: “I can apply a 15% welcome discount right now.” Do đó con số chính xác là 15%, không phải 10%, 20% hay 25%."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-59:3:choice:4",
+            "listening:lr-part3-59:3:choice:2",
+            "listening:lr-part3-59:3:choice:1",
+            "listening:lr-part3-59:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Tôi muốn mua áo khoác mùa đông này và có phiếu giảm giá trên điện thoại.\nNữ: Phiếu này hết hạn hôm qua 31/10 rồi ạ.\nNam: Ồ tôi không để ý ngày. Hôm nay có khuyến mãi nào khác không?\nNữ: Có ạ, nếu anh đăng ký nhận bản tin email miễn phí tại quầy, em giảm ngay 15% chào mừng.",
@@ -19307,35 +19685,77 @@
         {
           "question": "What does the Munich client need by Wednesday?",
           "choices": [
+            "300 steel pipes",
+            "200 spare valves",
+            "A shipping invoice",
+            "Packing crates"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ngay câu mở đầu, người phụ nữ nêu rõ mặt hàng và hạn giao: “the Munich client needs 200 spare valves by Wednesday morning.” Đúng 200 van dự phòng là thứ khách hàng cần; thùng đóng gói (“packing crates”) chỉ là vật dụng dùng để vận chuyển.",
+          "previousChoices": [
             "200 spare valves",
             "300 steel pipes",
             "Packing crates",
             "A shipping invoice"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người phụ nữ nêu rõ mặt hàng và hạn giao: “the Munich client needs 200 spare valves by Wednesday morning.” Đúng 200 van dự phòng là thứ khách hàng cần; thùng đóng gói (“packing crates”) chỉ là vật dụng dùng để vận chuyển."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-60:1:choice:2",
+            "listening:lr-part3-60:1:choice:1",
+            "listening:lr-part3-60:1:choice:4",
+            "listening:lr-part3-60:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why are they using air cargo?",
           "choices": [
+            "The port is closed",
+            "Air cargo is cheaper",
+            "Sea freight takes too long",
+            "The client paid for a charter"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hai người chọn gửi đường hàng không hỏa tốc vì người phụ nữ cho biết “sea freight takes three weeks” (vận chuyển đường biển mất tới 3 tuần), trong khi khách cần hàng trước sáng thứ Tư. Đường biển quá chậm là nguyên nhân chính; không có thông tin nào nói hàng không rẻ hơn.",
+          "previousChoices": [
             "Sea freight takes too long",
             "Air cargo is cheaper",
             "The port is closed",
             "The client paid for a charter"
           ],
-          "answerIndex": 0,
-          "explanation": "Hai người chọn gửi đường hàng không hỏa tốc vì người phụ nữ cho biết “sea freight takes three weeks” (vận chuyển đường biển mất tới 3 tuần), trong khi khách cần hàng trước sáng thứ Tư. Đường biển quá chậm là nguyên nhân chính; không có thông tin nào nói hàng không rẻ hơn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-60:2:choice:3",
+            "listening:lr-part3-60:2:choice:2",
+            "listening:lr-part3-60:2:choice:1",
+            "listening:lr-part3-60:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "By what time must the crates be packed?",
           "choices": [
+            "8:00 p.m.",
+            "Wednesday morning",
+            "Noon",
+            "4:30 p.m."
+          ],
+          "answerIndex": 3,
+          "explanation": "Người đàn ông kiểm tra hạn chót đóng hàng: “if we pack the crates by 4:30 p.m., CourierJet can load them on the 8:00 p.m. flight.” Cần phân biệt rõ: 4:30 chiều là hạn đóng thùng xong, còn 8:00 tối là giờ máy bay cất cánh.",
+          "previousChoices": [
             "4:30 p.m.",
             "8:00 p.m.",
             "Wednesday morning",
             "Noon"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông kiểm tra hạn chót đóng hàng: “if we pack the crates by 4:30 p.m., CourierJet can load them on the 8:00 p.m. flight.” Cần phân biệt rõ: 4:30 chiều là hạn đóng thùng xong, còn 8:00 tối là giờ máy bay cất cánh."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-60:3:choice:2",
+            "listening:lr-part3-60:3:choice:3",
+            "listening:lr-part3-60:3:choice:4",
+            "listening:lr-part3-60:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Omar, khách Munich cần 200 van dự phòng trước sáng thứ Tư, mà đi tàu biển mất 3 tuần.\nNam: Vậy phải gửi hàng không hỏa tốc tối nay. Nếu đóng thùng xong trước 4:30 chiều, CourierJet kịp xếp lên chuyến bay 8:00 tối.\nNữ: Tuyệt, bảo đội đóng gói ưu tiên đơn đó ngay.",
@@ -19393,35 +19813,77 @@
         {
           "question": "What is the Summer Fridays benefit?",
           "choices": [
+            "Free lunch every Friday",
+            "Leaving at 1:00 p.m. on Fridays",
+            "Working from home all week",
+            "Getting an extra paid vacation week"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người phụ nữ giải thích quyền lợi Thứ Sáu Mùa Hè: “Starting June 1, staff can leave at 1:00 p.m. on Fridays.” Ý chính là nhân viên được về sớm lúc 1 giờ chiều thứ Sáu, không phải làm việc từ xa cả tuần hay được thêm tuần nghỉ phép.",
+          "previousChoices": [
             "Leaving at 1:00 p.m. on Fridays",
             "Working from home all week",
             "Getting an extra paid vacation week",
             "Free lunch every Friday"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ giải thích quyền lợi Thứ Sáu Mùa Hè: “Starting June 1, staff can leave at 1:00 p.m. on Fridays.” Ý chính là nhân viên được về sớm lúc 1 giờ chiều thứ Sáu, không phải làm việc từ xa cả tuần hay được thêm tuần nghỉ phép."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-61:1:choice:4",
+            "listening:lr-part3-61:1:choice:1",
+            "listening:lr-part3-61:1:choice:2",
+            "listening:lr-part3-61:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What must staff do Monday through Thursday to qualify?",
           "choices": [
+            "Arrive at 6:00 a.m.",
+            "Submit daily reports",
+            "Skip lunch breaks",
+            "Work an extra 30 minutes each day"
+          ],
+          "answerIndex": 3,
+          "explanation": "Điều kiện đi kèm quyền lợi được nêu ngay sau đó: “if they add 30 minutes Monday through Thursday.” Cụm “add 30 minutes” đồng nghĩa với việc làm thêm 30 phút mỗi ngày từ thứ Hai đến thứ Năm, không phải bỏ giờ nghỉ trưa.",
+          "previousChoices": [
             "Work an extra 30 minutes each day",
             "Skip lunch breaks",
             "Arrive at 6:00 a.m.",
             "Submit daily reports"
           ],
-          "answerIndex": 0,
-          "explanation": "Điều kiện đi kèm quyền lợi được nêu ngay sau đó: “if they add 30 minutes Monday through Thursday.” Cụm “add 30 minutes” đồng nghĩa với việc làm thêm 30 phút mỗi ngày từ thứ Hai đến thứ Năm, không phải bỏ giờ nghỉ trưa."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-61:2:choice:3",
+            "listening:lr-part3-61:2:choice:4",
+            "listening:lr-part3-61:2:choice:2",
+            "listening:lr-part3-61:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How do employees sign up?",
           "choices": [
+            "Sign a paper sheet at reception",
+            "Email the CEO",
+            "Log their schedule in the HR portal by May 25",
+            "Call IT support"
+          ],
+          "answerIndex": 2,
+          "explanation": "Khi được hỏi có cần quản lý ký duyệt không, người phụ nữ trả lời: “Just log your preferred schedule in the HR portal by May 25.” Tức là nhân viên tự đăng ký lịch trên cổng nhân sự trước ngày 25/5, không cần gửi email cho giám đốc hay ký giấy ở quầy lễ tân.",
+          "previousChoices": [
             "Log their schedule in the HR portal by May 25",
             "Email the CEO",
             "Sign a paper sheet at reception",
             "Call IT support"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi được hỏi có cần quản lý ký duyệt không, người phụ nữ trả lời: “Just log your preferred schedule in the HR portal by May 25.” Tức là nhân viên tự đăng ký lịch trên cổng nhân sự trước ngày 25/5, không cần gửi email cho giám đốc hay ký giấy ở quầy lễ tân."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-61:3:choice:3",
+            "listening:lr-part3-61:3:choice:2",
+            "listening:lr-part3-61:3:choice:1",
+            "listening:lr-part3-61:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Nina, thấy thông báo của Nhân sự về Thứ Sáu Mùa Hè chưa?\nNữ: Rồi! Từ 1/6, nhân viên có thể về lúc 1h chiều thứ Sáu nếu làm thêm 30 phút từ thứ Hai đến thứ Năm.\nNam: Tránh kẹt xe cuối tuần quá tuyệt. Có cần quản lý ký duyệt không?\nNữ: Chỉ cần đăng ký lịch trên cổng nhân sự trước 25/5 thôi.",
@@ -19475,34 +19937,76 @@
           "question": "What did the client just request?",
           "choices": [
             "A podium and two wireless microphones",
+            "A live band",
+            "Extra tables for 50 guests",
+            "Later dinner service"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay đầu hội thoại, người phụ nữ báo yêu cầu phát sinh: “the client just asked for a podium with two wireless microphones.” Khách hàng mới yêu cầu thêm bục phát biểu và hai micro không dây; không có chi tiết nào về thêm bàn cho 50 khách hay ban nhạc sống.",
+          "previousChoices": [
+            "A podium and two wireless microphones",
             "Extra tables for 50 guests",
             "A live band",
             "Later dinner service"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay đầu hội thoại, người phụ nữ báo yêu cầu phát sinh: “the client just asked for a podium with two wireless microphones.” Khách hàng mới yêu cầu thêm bục phát biểu và hai micro không dây; không có chi tiết nào về thêm bàn cho 50 khách hay ban nhạc sống."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-62:1:choice:1",
+            "listening:lr-part3-62:1:choice:3",
+            "listening:lr-part3-62:1:choice:2",
+            "listening:lr-part3-62:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "By what time will the AV setup be tested?",
           "choices": [
+            "6:30 p.m.",
+            "4:00 p.m.",
+            "5:30 p.m.",
+            "7:00 p.m."
+          ],
+          "answerIndex": 2,
+          "explanation": "Người đàn ông cam kết tiến độ chuẩn bị thiết bị âm thanh: “I’ll have AV deliver the podium and test both mics by 5:30 p.m.” Cần phân biệt: 5:30 chiều là hạn thử thiết bị âm thanh, còn 7:00 tối là giờ tiệc tối bắt đầu.",
+          "previousChoices": [
             "5:30 p.m.",
             "7:00 p.m.",
             "6:30 p.m.",
             "4:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông cam kết tiến độ chuẩn bị thiết bị âm thanh: “I’ll have AV deliver the podium and test both mics by 5:30 p.m.” Cần phân biệt: 5:30 chiều là hạn thử thiết bị âm thanh, còn 7:00 tối là giờ tiệc tối bắt đầu."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-62:2:choice:3",
+            "listening:lr-part3-62:2:choice:4",
+            "listening:lr-part3-62:2:choice:1",
+            "listening:lr-part3-62:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How many vegetarian meals are needed?",
           "choices": [
+            "120",
+            "102",
+            "20",
+            "18"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu cuối xác nhận rõ cơ cấu suất ăn: “18 vegetarian plates and 102 standard meals.” Số lượng 18 là suất ăn chay; đừng nhầm với 102 (suất thường) hay 120 (tổng số khách mời).",
+          "previousChoices": [
             "18",
             "102",
             "120",
             "20"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu cuối xác nhận rõ cơ cấu suất ăn: “18 vegetarian plates and 102 standard meals.” Số lượng 18 là suất ăn chay; đừng nhầm với 102 (suất thường) hay 120 (tổng số khách mời)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-62:3:choice:3",
+            "listening:lr-part3-62:3:choice:2",
+            "listening:lr-part3-62:3:choice:4",
+            "listening:lr-part3-62:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Chào Carlos, tiệc tối TechSummit 120 khách bắt đầu lúc 7h tối, khách vừa yêu cầu thêm bục phát biểu và 2 micro không dây.\nNam: Được, tôi sẽ bảo bộ phận âm thanh giao và thử micro xong trước 5:30 chiều. Họ chốt số suất chay chưa?\nNữ: Rồi, 18 suất chay và 102 suất thường.",
@@ -19557,33 +20061,75 @@
           "choices": [
             "It exceeded the $20,000 daily mobile limit",
             "His account was frozen",
+            "He entered the wrong PIN",
+            "The Osaka bank was closed"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người đàn ông báo ứng dụng chặn ở mức 20.000 đô la khi anh cần chuyển 35.000 đô la, và nhân viên giải thích: “standard business accounts have a $20,000 daily mobile limit.” Giao dịch bị chặn vì vượt hạn mức chuyển tiền di động mỗi ngày, không phải do tài khoản bị khóa hay nhập sai mã PIN.",
+          "previousChoices": [
+            "It exceeded the $20,000 daily mobile limit",
+            "His account was frozen",
             "The Osaka bank was closed",
             "He entered the wrong PIN"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông báo ứng dụng chặn ở mức 20.000 đô la khi anh cần chuyển 35.000 đô la, và nhân viên giải thích: “standard business accounts have a $20,000 daily mobile limit.” Giao dịch bị chặn vì vượt hạn mức chuyển tiền di động mỗi ngày, không phải do tài khoản bị khóa hay nhập sai mã PIN."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-63:1:choice:1",
+            "listening:lr-part3-63:1:choice:2",
+            "listening:lr-part3-63:1:choice:4",
+            "listening:lr-part3-63:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How high can the woman raise the temporary limit today?",
           "choices": [
+            "$100,000",
+            "$25,000",
+            "$35,000",
+            "$50,000"
+          ],
+          "answerIndex": 3,
+          "explanation": "Nhân viên nêu rõ mức hạn mức tạm thời tối đa có thể mở trong ngày: “I can raise your temporary limit to $50,000 for today.” Đừng nhầm với 35.000 đô la (số tiền anh ấy muốn chuyển) hay 20.000 đô la (hạn mức mặc định ban đầu).",
+          "previousChoices": [
             "$50,000",
             "$35,000",
             "$25,000",
             "$100,000"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhân viên nêu rõ mức hạn mức tạm thời tối đa có thể mở trong ngày: “I can raise your temporary limit to $50,000 for today.” Đừng nhầm với 35.000 đô la (số tiền anh ấy muốn chuyển) hay 20.000 đô la (hạn mức mặc định ban đầu)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-63:2:choice:4",
+            "listening:lr-part3-63:2:choice:3",
+            "listening:lr-part3-63:2:choice:2",
+            "listening:lr-part3-63:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What must the woman verify first?",
           "choices": [
+            "Credit score",
+            "Vendor contract",
+            "Business ID and two-factor code",
+            "Passport and utility bill"
+          ],
+          "answerIndex": 2,
+          "explanation": "Điều kiện xác minh trước khi nâng hạn mức được nêu nguyên văn: “once I verify your business ID and two-factor code.” Do đó hai thông tin cần kiểm tra trước là giấy tờ định danh doanh nghiệp và mã xác thực hai yếu tố, không phải hộ chiếu hay hóa đơn tiện ích.",
+          "previousChoices": [
             "Business ID and two-factor code",
             "Passport and utility bill",
             "Vendor contract",
             "Credit score"
           ],
-          "answerIndex": 0,
-          "explanation": "Điều kiện xác minh trước khi nâng hạn mức được nêu nguyên văn: “once I verify your business ID and two-factor code.” Do đó hai thông tin cần kiểm tra trước là giấy tờ định danh doanh nghiệp và mã xác thực hai yếu tố, không phải hộ chiếu hay hóa đơn tiện ích."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-63:3:choice:4",
+            "listening:lr-part3-63:3:choice:3",
+            "listening:lr-part3-63:3:choice:1",
+            "listening:lr-part3-63:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi cần chuyển khoản $35.000 cho nhà cung cấp máy ở Osaka nhưng ứng dụng chặn ở mức $20.000.\nNữ: Mặc định hạn mức di động là $20.000/ngày. Tôi có thể nâng tạm lên $50.000 hôm nay sau khi xác minh giấy phép kinh doanh và mã hai lớp.\nNam: Giấy tờ đây ạ.",
@@ -19636,35 +20182,77 @@
         {
           "question": "Why is the city inspector visiting Thursday?",
           "choices": [
+            "To measure noise levels",
+            "To inspect the parking garage",
+            "To approve the new rooftop solar panels",
+            "To check fire extinguishers"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người phụ nữ thông báo mục đích chuyến kiểm tra sáng thứ Năm: “the city inspector is coming Thursday at 9:00 a.m. to sign off on our new rooftop solar panels.” Cụm “sign off on” diễn đạt lại ý “approve” (phê duyệt/nghiệm thu hệ thống pin mặt trời trên mái nhà).",
+          "previousChoices": [
             "To approve the new rooftop solar panels",
             "To check fire extinguishers",
             "To measure noise levels",
             "To inspect the parking garage"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ thông báo mục đích chuyến kiểm tra sáng thứ Năm: “the city inspector is coming Thursday at 9:00 a.m. to sign off on our new rooftop solar panels.” Cụm “sign off on” diễn đạt lại ý “approve” (phê duyệt/nghiệm thu hệ thống pin mặt trời trên mái nhà)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-64:1:choice:3",
+            "listening:lr-part3-64:1:choice:4",
+            "listening:lr-part3-64:1:choice:1",
+            "listening:lr-part3-64:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What still needs to be cleared near the roof hatch?",
           "choices": [
             "Two pallets of empty cardboard",
+            "Snow and ice",
+            "Electrical cables",
+            "Broken solar panels"
+          ],
+          "answerIndex": 0,
+          "explanation": "Khi rà soát hiện trường, người đàn ông lưu ý phần còn sót: “we still need to clear two pallets of empty cardboard near the roof hatch.” Dây điện và nhãn đã hoàn tất, chỉ còn hai pallet thùng bìa các-tông trống cần dọn đi.",
+          "previousChoices": [
+            "Two pallets of empty cardboard",
             "Broken solar panels",
             "Snow and ice",
             "Electrical cables"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi rà soát hiện trường, người đàn ông lưu ý phần còn sót: “we still need to clear two pallets of empty cardboard near the roof hatch.” Dây điện và nhãn đã hoàn tất, chỉ còn hai pallet thùng bìa các-tông trống cần dọn đi."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-64:2:choice:1",
+            "listening:lr-part3-64:2:choice:3",
+            "listening:lr-part3-64:2:choice:4",
+            "listening:lr-part3-64:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Who will clear the boxes?",
           "choices": [
+            "Ken",
+            "The janitorial crew",
+            "The city inspector",
+            "External contractors"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người phụ nữ phân công người xử lý ngay câu cuối: “I’ll ask the janitorial crew to recycle those boxes this afternoon.” Vậy đội vệ sinh sẽ mang số hộp bìa đi tái chế, không phải thanh tra thành phố hay nhà thầu bên ngoài.",
+          "previousChoices": [
             "The janitorial crew",
             "The city inspector",
             "Ken",
             "External contractors"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ phân công người xử lý ngay câu cuối: “I’ll ask the janitorial crew to recycle those boxes this afternoon.” Vậy đội vệ sinh sẽ mang số hộp bìa đi tái chế, không phải thanh tra thành phố hay nhà thầu bên ngoài."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-64:3:choice:3",
+            "listening:lr-part3-64:3:choice:1",
+            "listening:lr-part3-64:3:choice:2",
+            "listening:lr-part3-64:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Chào Ken, thanh tra thành phố sẽ tới thứ Năm lúc 9h sáng để nghiệm thu pin mặt trời mái nhà.\nNam: Dây nhợ dán nhãn xong hết rồi, chỉ còn 2 pallet bìa các-tông trống gần cửa lên mái cần dọn.\nNữ: Tôi sẽ nhờ đội vệ sinh mang tái chế chiều nay để lối đi thông thoáng.",
@@ -19722,35 +20310,77 @@
         {
           "question": "What marketing channel is being proposed?",
           "choices": [
+            "Buying radio jingles",
+            "Billboards near airports",
+            "Printing newspaper flyers",
+            "Sponsoring a weekly tech podcast"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ngay mở đầu, người đàn ông nêu đề xuất từ công ty quảng cáo: “sponsoring a weekly tech podcast instead of buying print magazine ads next quarter.” Kênh tiếp thị được đề xuất là tài trợ podcast công nghệ hằng tuần, thay thế cho quảng cáo tạp chí in.",
+          "previousChoices": [
             "Sponsoring a weekly tech podcast",
             "Printing newspaper flyers",
             "Buying radio jingles",
             "Billboards near airports"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay mở đầu, người đàn ông nêu đề xuất từ công ty quảng cáo: “sponsoring a weekly tech podcast instead of buying print magazine ads next quarter.” Kênh tiếp thị được đề xuất là tài trợ podcast công nghệ hằng tuần, thay thế cho quảng cáo tạp chí in."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-65:1:choice:3",
+            "listening:lr-part3-65:1:choice:4",
+            "listening:lr-part3-65:1:choice:2",
+            "listening:lr-part3-65:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Who mainly listens to the podcast?",
           "choices": [
+            "College freshmen",
+            "Software managers",
+            "Retail cashiers",
+            "Construction workers"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nhóm thính giả chủ đạo được mô tả trực tiếp: “mostly software managers.” Điều này cho thấy podcast tiếp cận đúng tệp khách hàng quản lý phần mềm, không phải sinh viên năm nhất hay nhân viên thu ngân.",
+          "previousChoices": [
             "Software managers",
             "College freshmen",
             "Retail cashiers",
             "Construction workers"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhóm thính giả chủ đạo được mô tả trực tiếp: “mostly software managers.” Điều này cho thấy podcast tiếp cận đúng tệp khách hàng quản lý phần mềm, không phải sinh viên năm nhất hay nhân viên thu ngân."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-65:2:choice:2",
+            "listening:lr-part3-65:2:choice:1",
+            "listening:lr-part3-65:2:choice:3",
+            "listening:lr-part3-65:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How will the team measure success during the trial?",
           "choices": [
             "By tracking sign-ups using the discount code",
+            "By surveying employees",
+            "By counting magazine coupons",
+            "By checking store foot traffic"
+          ],
+          "answerIndex": 0,
+          "explanation": "Cách đo lường hiệu quả trong giai đoạn chạy thử nằm ở câu cuối: “track how many sign-ups use that code.” Từ “that code” quy chiếu về mã giảm giá đọc trong đoạn quảng cáo, tức là nhóm sẽ theo dõi số lượt đăng ký có dùng mã giảm giá.",
+          "previousChoices": [
+            "By tracking sign-ups using the discount code",
             "By counting magazine coupons",
             "By surveying employees",
             "By checking store foot traffic"
           ],
-          "answerIndex": 0,
-          "explanation": "Cách đo lường hiệu quả trong giai đoạn chạy thử nằm ở câu cuối: “track how many sign-ups use that code.” Từ “that code” quy chiếu về mã giảm giá đọc trong đoạn quảng cáo, tức là nhóm sẽ theo dõi số lượt đăng ký có dùng mã giảm giá."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-65:3:choice:1",
+            "listening:lr-part3-65:3:choice:3",
+            "listening:lr-part3-65:3:choice:2",
+            "listening:lr-part3-65:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Công ty quảng cáo đề xuất tài trợ podcast công nghệ hàng tuần thay vì mua quảng cáo báo in quý tới.\nNữ: Độ phủ ước tính sao?\nNam: Khoảng 80.000 người nghe mỗi tập, chủ yếu là quản lý phần mềm — kèm mã giảm giá.\nNữ: Thử 4 tập xem có bao nhiêu lượt đăng ký dùng mã đó.",
@@ -20830,34 +21460,76 @@
           "question": "What time is the man's flight?",
           "choices": [
             "6:30 p.m.",
+            "12:00 p.m.",
+            "2:00 p.m.",
+            "4:30 p.m."
+          ],
+          "answerIndex": 0,
+          "explanation": "Người đàn ông nêu giờ bay để xin trả phòng trễ: “My flight isn’t until 6:30 p.m.” Cần phân biệt các mốc giờ: 6:30 tối là giờ bay, 12:00 trưa là giờ trả phòng chuẩn, 2:00 chiều là giờ trả phòng muộn miễn phí và 4:30 chiều là lúc anh lấy lại hành lý.",
+          "previousChoices": [
+            "6:30 p.m.",
             "2:00 p.m.",
             "4:30 p.m.",
             "12:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông nêu giờ bay để xin trả phòng trễ: “My flight isn’t until 6:30 p.m.” Cần phân biệt các mốc giờ: 6:30 tối là giờ bay, 12:00 trưa là giờ trả phòng chuẩn, 2:00 chiều là giờ trả phòng muộn miễn phí và 4:30 chiều là lúc anh lấy lại hành lý."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-66:1:choice:1",
+            "listening:lr-part3-66:1:choice:4",
+            "listening:lr-part3-66:1:choice:2",
+            "listening:lr-part3-66:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why does the man get 2:00 p.m. checkout for free?",
           "choices": [
+            "He pays a $30 fee",
+            "His room was upgraded",
+            "His flight was delayed",
+            "He is a loyalty program member"
+          ],
+          "answerIndex": 3,
+          "explanation": "Nhân viên nêu chính sách: “we can offer complimentary 2:00 p.m. checkout for loyalty members,” và người đàn ông xác nhận mình là thành viên hạng Bạc (“Silver member”). Từ “complimentary” đồng nghĩa với “for free” (miễn phí); khoản phí 30 đô la chỉ áp dụng nếu trả phòng lúc 4:00 chiều.",
+          "previousChoices": [
             "He is a loyalty program member",
             "He pays a $30 fee",
             "His room was upgraded",
             "His flight was delayed"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhân viên nêu chính sách: “we can offer complimentary 2:00 p.m. checkout for loyalty members,” và người đàn ông xác nhận mình là thành viên hạng Bạc (“Silver member”). Từ “complimentary” đồng nghĩa với “for free” (miễn phí); khoản phí 30 đô la chỉ áp dụng nếu trả phòng lúc 4:00 chiều."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-66:2:choice:2",
+            "listening:lr-part3-66:2:choice:3",
+            "listening:lr-part3-66:2:choice:4",
+            "listening:lr-part3-66:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the man do between 2:00 p.m. and 4:30 p.m.?",
           "choices": [
+            "Take the 2:00 p.m. shuttle",
+            "Leave his suitcase at the bell desk",
+            "Pay $30 for luggage storage",
+            "Stay in Room 612"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau khi chốt trả phòng lúc 2:00 chiều, người đàn ông hỏi tiếp: “Can I also leave my suitcase at the bell desk until 4:30?” và nhân viên đồng ý giữ hành lý miễn phí. Như vậy từ 2:00 đến 4:30 chiều anh ấy sẽ gửi vali tại quầy hành lý, không còn ở trong phòng 612.",
+          "previousChoices": [
             "Leave his suitcase at the bell desk",
             "Stay in Room 612",
             "Pay $30 for luggage storage",
             "Take the 2:00 p.m. shuttle"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi chốt trả phòng lúc 2:00 chiều, người đàn ông hỏi tiếp: “Can I also leave my suitcase at the bell desk until 4:30?” và nhân viên đồng ý giữ hành lý miễn phí. Như vậy từ 2:00 đến 4:30 chiều anh ấy sẽ gửi vali tại quầy hành lý, không còn ở trong phòng 612."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-66:3:choice:4",
+            "listening:lr-part3-66:3:choice:1",
+            "listening:lr-part3-66:3:choice:3",
+            "listening:lr-part3-66:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi ở Phòng 612. Chuyến bay lúc 6:30 tối nên tôi xin trả phòng muộn hôm nay được không?\nNữ: Trả phòng chuẩn là 12h trưa, thành viên thân thiết được miễn phí tới 2:00 chiều, hoặc 4:00 chiều phí $30.\nNam: Tôi là thành viên Bạc nên 2:00 chiều rất ổn. Tôi gửi vali ở quầy hành lý tới 4:30 được chứ?\nNữ: Dĩ nhiên, giữ hành lý luôn miễn phí.",
@@ -20916,34 +21588,76 @@
           "question": "How many standing desks were approved?",
           "choices": [
             "Six",
+            "Eight",
+            "Four",
+            "Ten"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay câu mở đầu, người phụ nữ báo tin: “HR approved our request for six adjustable standing desks for the design pod.” Số lượng bàn đứng được duyệt là đúng 6 chiếc, không phải 4, 8 hay 10.",
+          "previousChoices": [
+            "Six",
             "Four",
             "Eight",
             "Ten"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người phụ nữ báo tin: “HR approved our request for six adjustable standing desks for the design pod.” Số lượng bàn đứng được duyệt là đúng 6 chiếc, không phải 4, 8 hay 10."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-67:1:choice:1",
+            "listening:lr-part3-67:1:choice:3",
+            "listening:lr-part3-67:1:choice:2",
+            "listening:lr-part3-67:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What must the team do on Tuesday before leaving?",
           "choices": [
+            "Assemble the new desks",
+            "Move to another floor",
+            "Meet with HR",
+            "Clear everything off their current desks"
+          ],
+          "answerIndex": 3,
+          "explanation": "Yêu cầu chuẩn bị trước ngày giao hàng nằm ở câu thứ ba: “Facilities asked us to clear everything off our current desks Tuesday before we leave.” Nhóm cần dọn sạch đồ trên bàn hiện tại vào thứ Ba trước khi ra về, còn bàn mới sẽ tới sáng thứ Tư.",
+          "previousChoices": [
             "Clear everything off their current desks",
             "Assemble the new desks",
             "Move to another floor",
             "Meet with HR"
           ],
-          "answerIndex": 0,
-          "explanation": "Yêu cầu chuẩn bị trước ngày giao hàng nằm ở câu thứ ba: “Facilities asked us to clear everything off our current desks Tuesday before we leave.” Nhóm cần dọn sạch đồ trên bàn hiện tại vào thứ Ba trước khi ra về, còn bàn mới sẽ tới sáng thứ Tư."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-67:2:choice:2",
+            "listening:lr-part3-67:2:choice:3",
+            "listening:lr-part3-67:2:choice:4",
+            "listening:lr-part3-67:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will Leo do next?",
           "choices": [
+            "Call the furniture vendor",
+            "Unplug the monitors",
+            "Send a calendar reminder to the team",
+            "Order desk lamps"
+          ],
+          "answerIndex": 2,
+          "explanation": "Lời đáp cuối của Leo cho biết hành động tiếp theo: “I’ll send a calendar reminder to the whole design team right now.” Anh sẽ gửi lịch nhắc cho cả nhóm thiết kế ngay lập tức, không phải gọi nhà cung cấp nội thất hay đặt đèn bàn.",
+          "previousChoices": [
             "Send a calendar reminder to the team",
             "Call the furniture vendor",
             "Unplug the monitors",
             "Order desk lamps"
           ],
-          "answerIndex": 0,
-          "explanation": "Lời đáp cuối của Leo cho biết hành động tiếp theo: “I’ll send a calendar reminder to the whole design team right now.” Anh sẽ gửi lịch nhắc cho cả nhóm thiết kế ngay lập tức, không phải gọi nhà cung cấp nội thất hay đặt đèn bàn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-67:3:choice:2",
+            "listening:lr-part3-67:3:choice:3",
+            "listening:lr-part3-67:3:choice:1",
+            "listening:lr-part3-67:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Leo, Nhân sự duyệt đề xuất 6 bàn đứng điều chỉnh độ cao cho nhóm thiết kế rồi.\nNam: Tuyệt! Khi nào giao?\nNữ: Sáng thứ Tư tới. Bộ phận cơ sở vật chất dặn dọn sạch bàn hiện tại trước khi về vào thứ Ba.\nNam: Rõ rồi, tôi gửi lịch nhắc cho cả nhóm thiết kế ngay.",
@@ -21002,34 +21716,76 @@
           "question": "What is wrong with the man's order?",
           "choices": [
             "The glass carafe arrived cracked",
+            "He received the wrong color",
+            "The package never arrived",
+            "The power cord is missing"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người đàn ông mô tả ngay lỗi của đơn hàng #8841: “The glass carafe arrived cracked.” Bình đựng bằng thủy tinh bị nứt khi giao đến; không có chi tiết nào về thiếu dây nguồn, giao nhầm màu hay thất lạc kiện hàng.",
+          "previousChoices": [
+            "The glass carafe arrived cracked",
             "The power cord is missing",
             "He received the wrong color",
             "The package never arrived"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông mô tả ngay lỗi của đơn hàng #8841: “The glass carafe arrived cracked.” Bình đựng bằng thủy tinh bị nứt khi giao đến; không có chi tiết nào về thiếu dây nguồn, giao nhầm màu hay thất lạc kiện hàng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-68:1:choice:1",
+            "listening:lr-part3-68:1:choice:3",
+            "listening:lr-part3-68:1:choice:4",
+            "listening:lr-part3-68:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How did the man share a photo of the damage?",
           "choices": [
+            "In person at a store",
+            "Via fax",
+            "By postal mail",
+            "Through the app chat"
+          ],
+          "answerIndex": 3,
+          "explanation": "Khi nhân viên đề nghị gửi ảnh qua email, người đàn ông phản hồi: “I actually attached a photo in the app chat five minutes ago.” Anh đã gửi ảnh qua khung trò chuyện trên ứng dụng chứ không phải bưu điện, fax hay đến trực tiếp.",
+          "previousChoices": [
             "Through the app chat",
             "By postal mail",
             "In person at a store",
             "Via fax"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi nhân viên đề nghị gửi ảnh qua email, người đàn ông phản hồi: “I actually attached a photo in the app chat five minutes ago.” Anh đã gửi ảnh qua khung trò chuyện trên ứng dụng chứ không phải bưu điện, fax hay đến trực tiếp."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-68:2:choice:3",
+            "listening:lr-part3-68:2:choice:4",
+            "listening:lr-part3-68:2:choice:2",
+            "listening:lr-part3-68:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the woman do?",
           "choices": [
+            "Issue a 50% store credit",
+            "Ask him to mail back the broken glass",
+            "Ship a free replacement overnight",
+            "Schedule a repair visit"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sau khi xác nhận đã thấy ảnh, nhân viên cam kết cách xử lý: “I’m shipping a free replacement carafe today via overnight courier—you don’t need to return the broken one.” Cô sẽ gửi bình thay thế miễn phí qua chuyển phát nhanh qua đêm và không yêu cầu gửi trả bình vỡ.",
+          "previousChoices": [
             "Ship a free replacement overnight",
             "Issue a 50% store credit",
             "Ask him to mail back the broken glass",
             "Schedule a repair visit"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi xác nhận đã thấy ảnh, nhân viên cam kết cách xử lý: “I’m shipping a free replacement carafe today via overnight courier—you don’t need to return the broken one.” Cô sẽ gửi bình thay thế miễn phí qua chuyển phát nhanh qua đêm và không yêu cầu gửi trả bình vỡ."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-68:3:choice:2",
+            "listening:lr-part3-68:3:choice:3",
+            "listening:lr-part3-68:3:choice:1",
+            "listening:lr-part3-68:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Xin chào, tôi gọi về Đơn #8841 — máy pha cà phê đặt online. Bình thủy tinh bị nứt khi giao.\nNữ: Rất xin lỗi anh! Anh gửi ảnh qua email được không?\nNam: Tôi vừa đính kèm ảnh trong khung chat app cách đây 5 phút rồi.\nNữ: À tôi thấy rồi! Tôi gửi bình thay thế miễn phí hôm nay qua chuyển phát nhanh qua đêm, anh không cần gửi trả bình vỡ.",
@@ -21083,34 +21839,76 @@
           "question": "Why did the woman receive an alert?",
           "choices": [
             "Cold Room 2's temperature rose to 6 degrees",
+            "A pallet jack broke down",
+            "Dairy shipments were delayed",
+            "Cold Room 1 lost power"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người phụ nữ nêu nguyên nhân cảnh báo trên máy tính bảng ngay câu đầu: “the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.” Sự cố là nhiệt độ Kho Lạnh 2 tăng lên 6 độ, không phải Kho Lạnh 1 mất điện.",
+          "previousChoices": [
+            "Cold Room 2's temperature rose to 6 degrees",
             "Cold Room 1 lost power",
             "A pallet jack broke down",
             "Dairy shipments were delayed"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ nêu nguyên nhân cảnh báo trên máy tính bảng ngay câu đầu: “the sensor in Cold Room 2 just pinged my tablet—the temperature crept up from 2 degrees to 6 degrees.” Sự cố là nhiệt độ Kho Lạnh 2 tăng lên 6 độ, không phải Kho Lạnh 1 mất điện."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-69:1:choice:1",
+            "listening:lr-part3-69:1:choice:3",
+            "listening:lr-part3-69:1:choice:4",
+            "listening:lr-part3-69:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What caused the temperature rise?",
           "choices": [
+            "A broken compressor",
+            "A damaged rubber door strip prevented proper latching",
+            "Too many crates inside",
+            "An unplugged sensor"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sau khi kiểm tra, Raj xác định nguyên nhân gốc: “a pallet jack bumped the rubber strip so the door isn’t latching flush.” Dải cao su gioăng cửa bị hỏng làm cửa đóng không khít, khiến hơi lạnh thất thoát; máy nén không hề bị hỏng.",
+          "previousChoices": [
             "A damaged rubber door strip prevented proper latching",
             "A broken compressor",
             "Too many crates inside",
             "An unplugged sensor"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi kiểm tra, Raj xác định nguyên nhân gốc: “a pallet jack bumped the rubber strip so the door isn’t latching flush.” Dải cao su gioăng cửa bị hỏng làm cửa đóng không khít, khiến hơi lạnh thất thoát; máy nén không hề bị hỏng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-69:2:choice:2",
+            "listening:lr-part3-69:2:choice:1",
+            "listening:lr-part3-69:2:choice:3",
+            "listening:lr-part3-69:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where will they move the dairy crates?",
           "choices": [
+            "Delivery Truck 4",
+            "The dry storage bay",
+            "Cold Room 1",
+            "Loading Dock 3"
+          ],
+          "answerIndex": 2,
+          "explanation": "Phương án xử lý khẩn cấp nằm ở câu cuối: “Let’s move the dairy crates into Cold Room 1 right away.” Hai người sẽ chuyển các thùng sữa sang Kho Lạnh 1 để bảo quản, không đưa ra bến bốc hàng hay kho khô.",
+          "previousChoices": [
             "Cold Room 1",
             "Loading Dock 3",
             "The dry storage bay",
             "Delivery Truck 4"
           ],
-          "answerIndex": 0,
-          "explanation": "Phương án xử lý khẩn cấp nằm ở câu cuối: “Let’s move the dairy crates into Cold Room 1 right away.” Hai người sẽ chuyển các thùng sữa sang Kho Lạnh 1 để bảo quản, không đưa ra bến bốc hàng hay kho khô."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-69:3:choice:4",
+            "listening:lr-part3-69:3:choice:3",
+            "listening:lr-part3-69:3:choice:1",
+            "listening:lr-part3-69:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Raj, cảm biến Kho Lạnh 2 vừa báo lên máy tính bảng — nhiệt độ tăng từ 2 độ lên 6 độ.\nNam: Để tôi xem gioăng cửa. À, xe nâng tay va vào dải cao su nên cửa đóng không khít.\nNữ: Chuyển ngay các thùng sữa sang Kho Lạnh 1 và gọi bảo trì thay gioăng cao su đó đi.",
@@ -21168,35 +21966,77 @@
         {
           "question": "What event are the speakers preparing for?",
           "choices": [
+            "A software hackathon",
+            "A university career fair",
+            "An internal safety drill",
+            "A shareholder meeting"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ngay câu mở đầu, người đàn ông nhắc tới sự kiện sắp tới: “the university career fair starts at 10:00 a.m. Thursday.” Cả hai đang chuẩn bị cho hội chợ việc làm đại học, không phải cuộc thi lập trình hay buổi diễn tập an toàn.",
+          "previousChoices": [
             "A university career fair",
             "A software hackathon",
             "An internal safety drill",
             "A shareholder meeting"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người đàn ông nhắc tới sự kiện sắp tới: “the university career fair starts at 10:00 a.m. Thursday.” Cả hai đang chuẩn bị cho hội chợ việc làm đại học, không phải cuộc thi lập trình hay buổi diễn tập an toàn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-70:1:choice:2",
+            "listening:lr-part3-70:1:choice:1",
+            "listening:lr-part3-70:1:choice:3",
+            "listening:lr-part3-70:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why are they bringing two tablets?",
           "choices": [
+            "To order catering",
+            "To check employee attendance",
+            "To play promotional videos",
+            "So students can apply on the spot"
+          ],
+          "answerIndex": 3,
+          "explanation": "Người phụ nữ giải thích mục đích bố trí hai máy tính bảng tại gian hàng: “plus two tablets set up at the booth so students can apply on the spot.” Thiết bị này giúp sinh viên nộp đơn ứng tuyển trực tiếp ngay tại chỗ, không phải để điểm danh hay phát video quảng cáo.",
+          "previousChoices": [
             "So students can apply on the spot",
             "To play promotional videos",
             "To check employee attendance",
             "To order catering"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ giải thích mục đích bố trí hai máy tính bảng tại gian hàng: “plus two tablets set up at the booth so students can apply on the spot.” Thiết bị này giúp sinh viên nộp đơn ứng tuyển trực tiếp ngay tại chỗ, không phải để điểm danh hay phát video quảng cáo."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-70:2:choice:4",
+            "listening:lr-part3-70:2:choice:3",
+            "listening:lr-part3-70:2:choice:2",
+            "listening:lr-part3-70:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will David Tran work at the booth?",
           "choices": [
             "From 10:00 a.m. to 1:00 p.m.",
+            "On Friday morning",
+            "From 1:00 p.m. to 5:00 p.m.",
+            "All day"
+          ],
+          "answerIndex": 0,
+          "explanation": "Lịch trực gian hàng được nêu rõ ở câu cuối: “David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift.” Vì sự kiện bắt đầu lúc 10 giờ sáng, ca của David Tran là từ 10:00 sáng đến 1:00 chiều; Mei Lin mới phụ trách ca chiều.",
+          "previousChoices": [
+            "From 10:00 a.m. to 1:00 p.m.",
             "All day",
             "From 1:00 p.m. to 5:00 p.m.",
             "On Friday morning"
           ],
-          "answerIndex": 0,
-          "explanation": "Lịch trực gian hàng được nêu rõ ở câu cuối: “David Tran will be there from 10:00 to 1:00, and Mei Lin takes the afternoon shift.” Vì sự kiện bắt đầu lúc 10 giờ sáng, ca của David Tran là từ 10:00 sáng đến 1:00 chiều; Mei Lin mới phụ trách ca chiều."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-70:3:choice:1",
+            "listening:lr-part3-70:3:choice:4",
+            "listening:lr-part3-70:3:choice:3",
+            "listening:lr-part3-70:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Clara, hội chợ việc làm đại học bắt đầu 10h sáng thứ Năm. Mình có đủ tờ rơi mã QR cho thực tập sinh không?\nNữ: Có 300 tờ rơi, cộng 2 máy tính bảng tại gian hàng để sinh viên nộp đơn tại chỗ.\nNam: Hay đấy! Ai bên Kỹ thuật đi cùng trả lời câu hỏi chuyên môn?\nNữ: David Tran trực từ 10h đến 1h, còn Mei Lin trực ca chiều.",
@@ -21254,35 +22094,77 @@
         {
           "question": "By how much did the renewal quote increase?",
           "choices": [
+            "25%",
+            "10%",
+            "40%",
+            "18%"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu mở đầu nêu thẳng tỷ lệ tăng phí gia hạn phần mềm: “Our analytics software renewal went up 18% this year, from $10,000 to $11,800.” Mức tăng chính xác là 18%, tránh nhầm với số lượng 40 chỗ ngồi (“40 active seats”).",
+          "previousChoices": [
             "18%",
             "10%",
             "25%",
             "40%"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu mở đầu nêu thẳng tỷ lệ tăng phí gia hạn phần mềm: “Our analytics software renewal went up 18% this year, from $10,000 to $11,800.” Mức tăng chính xác là 18%, tránh nhầm với số lượng 40 chỗ ngồi (“40 active seats”)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-71:1:choice:3",
+            "listening:lr-part3-71:1:choice:2",
+            "listening:lr-part3-71:1:choice:4",
+            "listening:lr-part3-71:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How can the company keep the $10,000 annual rate?",
           "choices": [
+            "By cutting 10 user seats",
+            "By signing a two-year agreement by Friday",
+            "By paying in cash",
+            "By switching to a basic plan"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người phụ nữ trích dẫn điều kiện giữ giá cũ từ đại diện tài khoản: “he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.” Công ty giữ được mức 10.000 đô la mỗi năm nếu ký hợp đồng 2 năm trước thứ Sáu, không phải cắt giảm số người dùng.",
+          "previousChoices": [
             "By signing a two-year agreement by Friday",
             "By cutting 10 user seats",
             "By paying in cash",
             "By switching to a basic plan"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ trích dẫn điều kiện giữ giá cũ từ đại diện tài khoản: “he offered to keep the $10,000 rate if we sign a two-year agreement by Friday.” Công ty giữ được mức 10.000 đô la mỗi năm nếu ký hợp đồng 2 năm trước thứ Sáu, không phải cắt giảm số người dùng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-71:2:choice:2",
+            "listening:lr-part3-71:2:choice:1",
+            "listening:lr-part3-71:2:choice:3",
+            "listening:lr-part3-71:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What is the next step?",
           "choices": [
+            "Train 40 new users",
+            "Cancel the software subscription",
+            "Send the agreement to Legal for review",
+            "Wait until next month"
+          ],
+          "answerIndex": 2,
+          "explanation": "Bước hành động ngay lập tức được chốt ở câu cuối: “Let’s send it to Legal for review today.” Hợp đồng sẽ được gửi sang bộ phận Pháp chế rà soát ngay hôm nay, chứ không hủy gói đăng ký hay đợi sang tháng sau.",
+          "previousChoices": [
             "Send the agreement to Legal for review",
             "Cancel the software subscription",
             "Train 40 new users",
             "Wait until next month"
           ],
-          "answerIndex": 0,
-          "explanation": "Bước hành động ngay lập tức được chốt ở câu cuối: “Let’s send it to Legal for review today.” Hợp đồng sẽ được gửi sang bộ phận Pháp chế rà soát ngay hôm nay, chứ không hủy gói đăng ký hay đợi sang tháng sau."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-71:3:choice:3",
+            "listening:lr-part3-71:3:choice:2",
+            "listening:lr-part3-71:3:choice:1",
+            "listening:lr-part3-71:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Phí gia hạn phần mềm phân tích năm nay tăng 18%, từ $10.000 lên $11.800.\nNam: Đã hỏi đại diện tài khoản về gói khóa giá nhiều năm chưa?\nNữ: Tôi vừa email — họ đồng ý giữ giá $10.000 nếu mình ký hợp đồng 2 năm trước thứ Sáu.\nNam: Tiết kiệm được $3.600 trong hai năm. Gửi Pháp chế duyệt ngay hôm nay.",
@@ -21340,35 +22222,77 @@
         {
           "question": "Why did the man miss his 2:15 p.m. train?",
           "choices": [
+            "He lost his ticket",
+            "Weather canceled the route",
+            "He went to the wrong station",
+            "His incoming train arrived ten minutes late"
+          ],
+          "answerIndex": 3,
+          "explanation": "Người đàn ông giải thích lý do lỡ chuyến tốc hành 2:15 chiều đi Lyon ngay câu đầu: “my regional train arrived ten minutes late.” Tàu kết nối đến trễ 10 phút là nguyên nhân chính, không phải do mất vé hay thời tiết hủy chuyến.",
+          "previousChoices": [
             "His incoming train arrived ten minutes late",
             "He went to the wrong station",
             "He lost his ticket",
             "Weather canceled the route"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông giải thích lý do lỡ chuyến tốc hành 2:15 chiều đi Lyon ngay câu đầu: “my regional train arrived ten minutes late.” Tàu kết nối đến trễ 10 phút là nguyên nhân chính, không phải do mất vé hay thời tiết hủy chuyến."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-72:1:choice:3",
+            "listening:lr-part3-72:1:choice:4",
+            "listening:lr-part3-72:1:choice:2",
+            "listening:lr-part3-72:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How much does the rebooking cost?",
           "choices": [
+            "$10",
+            "Nothing",
+            "$30",
+            "$15"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nhân viên bán vé nêu rõ chi phí đổi vé: “I can rebook you onto the 2:45 p.m. express at no charge.” Cụm “at no charge” đồng nghĩa với “Nothing” (hoàn toàn miễn phí), vì lỗi trễ thuộc về hệ thống đường sắt.",
+          "previousChoices": [
             "Nothing",
             "$10",
             "$15",
             "$30"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhân viên bán vé nêu rõ chi phí đổi vé: “I can rebook you onto the 2:45 p.m. express at no charge.” Cụm “at no charge” đồng nghĩa với “Nothing” (hoàn toàn miễn phí), vì lỗi trễ thuộc về hệ thống đường sắt."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-72:2:choice:2",
+            "listening:lr-part3-72:2:choice:1",
+            "listening:lr-part3-72:2:choice:4",
+            "listening:lr-part3-72:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where does the 2:45 p.m. train depart from?",
           "choices": [
             "Platform 6",
+            "Platform 1",
+            "Platform 10",
+            "Platform 2"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu cuối xác nhận vị trí khởi hành mới: “the 2:45 departs from Platform 6, one track over.” Hành khách cần ra Sân ga 6 ở đường ray kế bên, không đi cùng sân ga cũ của chuyến 2:15.",
+          "previousChoices": [
+            "Platform 6",
             "Platform 2",
             "Platform 1",
             "Platform 10"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu cuối xác nhận vị trí khởi hành mới: “the 2:45 departs from Platform 6, one track over.” Hành khách cần ra Sân ga 6 ở đường ray kế bên, không đi cùng sân ga cũ của chuyến 2:15."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-72:3:choice:1",
+            "listening:lr-part3-72:3:choice:3",
+            "listening:lr-part3-72:3:choice:4",
+            "listening:lr-part3-72:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, tàu vùng của tôi đến trễ 10 phút nên tôi lỡ chuyến tốc hành 2:15 đi Lyon.\nNữ: Để tôi quét vé. Vì tàu đến trễ do hệ thống chúng tôi, tôi đổi miễn phí cho anh sang chuyến 2:45.\nNam: Cảm ơn! Có đi cùng sân ga không?\nNữ: Chuyến 2:45 khởi hành ở Sân ga 6, ngay đường ray bên cạnh.",
@@ -21426,35 +22350,77 @@
         {
           "question": "What problem is the main lobby experiencing?",
           "choices": [
+            "Dim lighting",
+            "Broken air conditioning",
+            "Echoing noise during morning check-in",
+            "Slippery floor tiles"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người phụ nữ mở đầu bằng phản ánh từ khách hàng: “clients keep mentioning that the main lobby echoes during morning check-in.” Vấn đề của sảnh chính là âm thanh bị vọng lại vào giờ làm thủ tục buổi sáng, chứ không phải thiếu ánh sáng hay sàn trơn.",
+          "previousChoices": [
             "Echoing noise during morning check-in",
             "Dim lighting",
             "Slippery floor tiles",
             "Broken air conditioning"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ mở đầu bằng phản ánh từ khách hàng: “clients keep mentioning that the main lobby echoes during morning check-in.” Vấn đề của sảnh chính là âm thanh bị vọng lại vào giờ làm thủ tục buổi sáng, chứ không phải thiếu ánh sáng hay sàn trơn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-73:1:choice:2",
+            "listening:lr-part3-73:1:choice:4",
+            "listening:lr-part3-73:1:choice:1",
+            "listening:lr-part3-73:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What solution did the consultant recommend?",
           "choices": [
             "Installing fabric-wrapped sound panels",
+            "Replacing glass doors",
+            "Laying thicker carpet",
+            "Moving the check-in desk"
+          ],
+          "answerIndex": 0,
+          "explanation": "Giải pháp do chuyên gia âm học đưa ra nằm ở câu thứ hai: “An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.” Giải pháp là lắp đặt các tấm tiêu âm bọc vải, không phải trải thảm dày hơn hay thay cửa kính.",
+          "previousChoices": [
+            "Installing fabric-wrapped sound panels",
             "Laying thicker carpet",
             "Moving the check-in desk",
             "Replacing glass doors"
           ],
-          "answerIndex": 0,
-          "explanation": "Giải pháp do chuyên gia âm học đưa ra nằm ở câu thứ hai: “An acoustic consultant suggested installing fabric-wrapped sound panels along the upper west wall.” Giải pháp là lắp đặt các tấm tiêu âm bọc vải, không phải trải thảm dày hơn hay thay cửa kính."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-73:2:choice:1",
+            "listening:lr-part3-73:2:choice:4",
+            "listening:lr-part3-73:2:choice:2",
+            "listening:lr-part3-73:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will the panels be installed?",
           "choices": [
+            "Monday afternoon",
+            "Overnight this Thursday",
+            "Next month",
+            "During morning check-in"
+          ],
+          "answerIndex": 1,
+          "explanation": "Lịch thi công được chốt ở câu cuối để khỏi đóng cửa sảnh: “installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday.” Thời gian lắp đặt là xuyên đêm thứ Năm này, không phải chiều thứ Hai hay giờ khách nhận phòng buổi sáng.",
+          "previousChoices": [
             "Overnight this Thursday",
             "Monday afternoon",
             "Next month",
             "During morning check-in"
           ],
-          "answerIndex": 0,
-          "explanation": "Lịch thi công được chốt ở câu cuối để khỏi đóng cửa sảnh: “installers can mount them overnight between 8:00 p.m. and 4:00 a.m. this Thursday.” Thời gian lắp đặt là xuyên đêm thứ Năm này, không phải chiều thứ Hai hay giờ khách nhận phòng buổi sáng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-73:3:choice:2",
+            "listening:lr-part3-73:3:choice:1",
+            "listening:lr-part3-73:3:choice:3",
+            "listening:lr-part3-73:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Chào Tom, khách hàng cứ phàn nàn sảnh chính bị vang tiếng vào buổi sáng.\nNam: Chuyên gia âm học gợi ý lắp tấm tiêu âm bọc vải dọc bức tường phía tây trên cao.\nNữ: Có cần đóng cửa sảnh không?\nNam: Không hề — thợ lắp đặt ban đêm từ 8h tối đến 4h sáng thứ Năm này.",
@@ -22533,34 +23499,76 @@
           "question": "What problem does the man report?",
           "choices": [
             "An order was listed with an old address",
+            "The delivery truck broke down",
+            "Thirty chairs arrived broken",
+            "The invoice amount was doubled"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay câu đầu, người đàn ông báo sự cố trên đơn hàng #5109: “Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.” Sai sót là đơn hàng bị ghi địa chỉ cũ trên đường Oak Street, không phải ghế bị gãy hay hóa đơn nhân đôi.",
+          "previousChoices": [
+            "An order was listed with an old address",
             "Thirty chairs arrived broken",
             "The delivery truck broke down",
             "The invoice amount was doubled"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu đầu, người đàn ông báo sự cố trên đơn hàng #5109: “Order #5109 for 30 office chairs was accidentally billed to our old Oak Street address.” Sai sót là đơn hàng bị ghi địa chỉ cũ trên đường Oak Street, không phải ghế bị gãy hay hóa đơn nhân đôi."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-74:1:choice:1",
+            "listening:lr-part3-74:1:choice:3",
+            "listening:lr-part3-74:1:choice:2",
+            "listening:lr-part3-74:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why can the woman still change the destination?",
           "choices": [
+            "The old address is next door",
+            "The chairs haven't been built",
+            "The driver is waiting for payment",
+            "The truck hasn't left the regional hub yet"
+          ],
+          "answerIndex": 3,
+          "explanation": "Người phụ nữ giải thích vì sao vẫn đổi nơi nhận kịp thời: “the truck hasn’t left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.” Xe tải chưa rời trung tâm trung chuyển khu vực nên có thể chuyển hướng ngay, không phải vì ghế chưa sản xuất xong.",
+          "previousChoices": [
             "The truck hasn't left the regional hub yet",
             "The chairs haven't been built",
             "The old address is next door",
             "The driver is waiting for payment"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ giải thích vì sao vẫn đổi nơi nhận kịp thời: “the truck hasn’t left the regional hub yet, so I can reroute it to your new Maple Avenue warehouse today.” Xe tải chưa rời trung tâm trung chuyển khu vực nên có thể chuyển hướng ngay, không phải vì ghế chưa sản xuất xong."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-74:2:choice:3",
+            "listening:lr-part3-74:2:choice:2",
+            "listening:lr-part3-74:2:choice:4",
+            "listening:lr-part3-74:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will the chairs arrive at Maple Avenue?",
           "choices": [
+            "Next Monday",
+            "In three days",
+            "Tomorrow afternoon",
+            "Today at noon"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu trả lời cuối xác nhận thời gian giao hàng tới kho mới ở Maple Avenue không đổi: “Not at all, it will still arrive tomorrow afternoon.” Hàng vẫn đến vào chiều mai như dự kiến, không phải trưa nay hay thứ Hai tuần sau.",
+          "previousChoices": [
             "Tomorrow afternoon",
             "Today at noon",
             "Next Monday",
             "In three days"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu trả lời cuối xác nhận thời gian giao hàng tới kho mới ở Maple Avenue không đổi: “Not at all, it will still arrive tomorrow afternoon.” Hàng vẫn đến vào chiều mai như dự kiến, không phải trưa nay hay thứ Hai tuần sau."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-74:3:choice:3",
+            "listening:lr-part3-74:3:choice:4",
+            "listening:lr-part3-74:3:choice:1",
+            "listening:lr-part3-74:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Xin chào, chúng tôi vừa nhận thấy rằng Đơn hàng #5109 gồm 30 chiếc ghế văn phòng đã vô tình bị xuất hóa đơn tới địa chỉ cũ của chúng tôi trên đường Oak Street.\nNữ: Để tôi mở hệ thống theo dõi vận đơn lên kiểm tra; tin vui là xe tải vẫn chưa rời khỏi trung tâm trung chuyển khu vực, nên hôm nay tôi có thể chuyển hướng đơn hàng sang kho hàng mới trên đại lộ Maple Avenue của anh được.\nNam: Thật nhẹ nhõm quá — việc đó có làm chậm trễ tiến độ giao hàng không?\nNữ: Hoàn toàn không đâu ạ, hàng vẫn sẽ được giao đến vào chiều mai.",
@@ -22618,35 +23626,77 @@
         {
           "question": "What is wrong on the third floor?",
           "choices": [
+            "The lights are flickering",
+            "A pipe is leaking",
+            "A window won't close",
+            "The air conditioner is blowing warm air"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ngay câu mở đầu, người phụ nữ báo sự cố ở tầng ba: “the AC in the third-floor open office has been blowing warm air since 9:00 a.m.” Vấn đề là máy điều hòa thổi khí nóng, không phải cửa sổ kẹt hay đèn nhấp nháy.",
+          "previousChoices": [
             "The air conditioner is blowing warm air",
             "A window won't close",
             "The lights are flickering",
             "A pipe is leaking"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người phụ nữ báo sự cố ở tầng ba: “the AC in the third-floor open office has been blowing warm air since 9:00 a.m.” Vấn đề là máy điều hòa thổi khí nóng, không phải cửa sổ kẹt hay đèn nhấp nháy."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-75:1:choice:3",
+            "listening:lr-part3-75:1:choice:4",
+            "listening:lr-part3-75:1:choice:2",
+            "listening:lr-part3-75:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where is the technician right now?",
           "choices": [
+            "Driving to the building",
+            "On Floor 5",
+            "At lunch",
+            "In the basement"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người đàn ông dẫn tin nhắn từ kỹ thuật viên bảo trì: “he’s finishing a job on Floor 5 and will be down here in fifteen minutes.” Hiện anh kỹ thuật viên đang ở Tầng 5 làm nốt việc, chưa xuống tới tầng ba.",
+          "previousChoices": [
             "On Floor 5",
             "At lunch",
             "In the basement",
             "Driving to the building"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông dẫn tin nhắn từ kỹ thuật viên bảo trì: “he’s finishing a job on Floor 5 and will be down here in fifteen minutes.” Hiện anh kỹ thuật viên đang ở Tầng 5 làm nốt việc, chưa xuống tới tầng ba."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-75:2:choice:4",
+            "listening:lr-part3-75:2:choice:1",
+            "listening:lr-part3-75:2:choice:2",
+            "listening:lr-part3-75:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why shouldn't they open the windows?",
           "choices": [
+            "Street noise is too loud",
+            "It is raining outside",
+            "Facilities is testing airflow",
+            "The windows are locked"
+          ],
+          "answerIndex": 2,
+          "explanation": "Khi người phụ nữ hỏi có nên mở cửa sổ sân trong hay không, người đàn ông giải thích: “Facilities asked us to keep windows closed while they test airflow.” Cần đóng kín cửa vì bộ phận Cơ sở vật chất đang kiểm tra luồng không khí, không phải do trời mưa hay tiếng ồn.",
+          "previousChoices": [
             "Facilities is testing airflow",
             "It is raining outside",
             "Street noise is too loud",
             "The windows are locked"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi người phụ nữ hỏi có nên mở cửa sổ sân trong hay không, người đàn ông giải thích: “Facilities asked us to keep windows closed while they test airflow.” Cần đóng kín cửa vì bộ phận Cơ sở vật chất đang kiểm tra luồng không khí, không phải do trời mưa hay tiếng ồn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-75:3:choice:3",
+            "listening:lr-part3-75:3:choice:2",
+            "listening:lr-part3-75:3:choice:1",
+            "listening:lr-part3-75:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Kevin ơi, máy điều hòa ở khu văn phòng mở trên tầng ba đã thổi ra hơi nóng từ 9 giờ sáng đến giờ rồi.\nNam: Tôi đã gửi phiếu yêu cầu ưu tiên cho bộ phận Bảo trì Tòa nhà rồi; kỹ thuật viên của họ vừa nhắn tin báo rằng anh ấy đang làm nốt một việc ở Tầng 5 và sẽ xuống đây trong mười lăm phút nữa.\nNữ: Tuyệt quá, trong thời gian chờ đợi chúng ta có nên mở các cửa sổ hướng ra sân trong không?\nNam: Thực ra là bộ phận Cơ sở vật chất đã yêu cầu chúng ta đóng kín các cửa sổ trong khi họ kiểm tra luồng không khí.",
@@ -22704,35 +23754,77 @@
         {
           "question": "How much does the wireless keyboard cost?",
           "choices": [
+            "$17",
+            "$43",
+            "$25",
+            "$60"
+          ],
+          "answerIndex": 3,
+          "explanation": "Nhân viên thu ngân cộng tổng hai thẻ quà tặng và đối chiếu với giá sản phẩm: “that’s $43 total toward the $60 keyboard.” Vậy giá bàn phím không dây là 60 đô la; 43 đô la là tổng số dư trong hai thẻ.",
+          "previousChoices": [
             "$60",
             "$43",
             "$25",
             "$17"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhân viên thu ngân cộng tổng hai thẻ quà tặng và đối chiếu với giá sản phẩm: “that’s $43 total toward the $60 keyboard.” Vậy giá bàn phím không dây là 60 đô la; 43 đô la là tổng số dư trong hai thẻ."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-76:1:choice:4",
+            "listening:lr-part3-76:1:choice:2",
+            "listening:lr-part3-76:1:choice:3",
+            "listening:lr-part3-76:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How much is left on the second gift card?",
           "choices": [
             "$18",
+            "$43",
+            "$17",
+            "$25"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sau khi quét hai thẻ quà tặng, nhân viên nêu rõ số dư còn lại từng thẻ: “the first card has $25, and the second card has $18 remaining.” Thẻ thứ hai còn đúng 18 đô la, tránh nhầm với 25 đô la (thẻ đầu) hoặc 17 đô la (phần chênh lệch còn thiếu).",
+          "previousChoices": [
+            "$18",
             "$25",
             "$43",
             "$17"
           ],
-          "answerIndex": 0,
-          "explanation": "Sau khi quét hai thẻ quà tặng, nhân viên nêu rõ số dư còn lại từng thẻ: “the first card has $25, and the second card has $18 remaining.” Thẻ thứ hai còn đúng 18 đô la, tránh nhầm với 25 đô la (thẻ đầu) hoặc 17 đô la (phần chênh lệch còn thiếu)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-76:2:choice:1",
+            "listening:lr-part3-76:2:choice:3",
+            "listening:lr-part3-76:2:choice:4",
+            "listening:lr-part3-76:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How will the man pay the remaining $17?",
           "choices": [
+            "By mobile check",
+            "In cash",
+            "By debit card",
+            "With a third gift card"
+          ],
+          "answerIndex": 2,
+          "explanation": "Để thanh toán phần còn thiếu 17 đô la, người đàn ông hỏi: “Can I pay the remaining $17 by debit card?” và nhân viên đồng ý bảo anh chạm thẻ vào máy. Hình thức trả là thẻ ghi nợ (“debit card”), không phải tiền mặt hay thẻ quà tặng thứ ba.",
+          "previousChoices": [
             "By debit card",
             "In cash",
             "With a third gift card",
             "By mobile check"
           ],
-          "answerIndex": 0,
-          "explanation": "Để thanh toán phần còn thiếu 17 đô la, người đàn ông hỏi: “Can I pay the remaining $17 by debit card?” và nhân viên đồng ý bảo anh chạm thẻ vào máy. Hình thức trả là thẻ ghi nợ (“debit card”), không phải tiền mặt hay thẻ quà tặng thứ ba."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-76:3:choice:4",
+            "listening:lr-part3-76:3:choice:2",
+            "listening:lr-part3-76:3:choice:1",
+            "listening:lr-part3-76:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Xin lỗi, tôi muốn mua bàn phím không dây này bằng hai thẻ quà tặng $25.\nNữ: Thẻ đầu còn $25, thẻ hai còn $18 — tổng $43 cho bàn phím giá $60 ạ.\nNam: Ồ, tôi tưởng cả hai đều còn đủ. Tôi trả $17 còn lại bằng thẻ ghi nợ được không?\nNữ: Dạ được ạ, anh chạm thẻ vào máy.",
@@ -22785,35 +23877,77 @@
         {
           "question": "What did the man forget to do after passing the quiz?",
           "choices": [
+            "Register on LearnHub",
+            "Download the completion PDF",
+            "Check his quiz score",
+            "Email his manager"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người đàn ông cho biết đã vượt qua bài kiểm tra cuối với điểm 95% nhưng quên mất thao tác lưu chứng nhận: “I forgot to download the completion PDF.” Anh chưa tải file PDF xác nhận hoàn thành, chứ không phải quên xem điểm hay chưa đăng ký học.",
+          "previousChoices": [
             "Download the completion PDF",
             "Check his quiz score",
             "Register on LearnHub",
             "Email his manager"
           ],
-          "answerIndex": 0,
-          "explanation": "Người đàn ông cho biết đã vượt qua bài kiểm tra cuối với điểm 95% nhưng quên mất thao tác lưu chứng nhận: “I forgot to download the completion PDF.” Anh chưa tải file PDF xác nhận hoàn thành, chứ không phải quên xem điểm hay chưa đăng ký học."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-77:1:choice:3",
+            "listening:lr-part3-77:1:choice:1",
+            "listening:lr-part3-77:1:choice:2",
+            "listening:lr-part3-77:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When is HR's deadline?",
           "choices": [
             "This Friday",
             "Last night",
+            "End of the month",
+            "Next Monday"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay câu đầu, người phụ nữ nhắc hạn hoàn thành từ phòng Nhân sự: “HR’s deadline is this Friday.” Hạn chót là thứ Sáu tuần này; tối qua (“last night”) chỉ là lúc anh ấy làm xong bài kiểm tra.",
+          "previousChoices": [
+            "This Friday",
+            "Last night",
             "Next Monday",
             "End of the month"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu đầu, người phụ nữ nhắc hạn hoàn thành từ phòng Nhân sự: “HR’s deadline is this Friday.” Hạn chót là thứ Sáu tuần này; tối qua (“last night”) chỉ là lúc anh ấy làm xong bài kiểm tra."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-77:2:choice:1",
+            "listening:lr-part3-77:2:choice:2",
+            "listening:lr-part3-77:2:choice:4",
+            "listening:lr-part3-77:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where can the man find his certificate now?",
           "choices": [
+            "At the HR front desk",
+            "On WorkPortal home",
+            "Under 'My Transcript' in LearnHub",
+            "In his spam folder"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người phụ nữ hướng dẫn nơi lấy lại chứng chỉ trên hệ thống học tập: “log back into LearnHub, click ‘My Transcript’, and save the certificate.” Anh có thể tìm chứng chỉ trong mục “My Transcript” của LearnHub trước khi tải lên WorkPortal.",
+          "previousChoices": [
             "Under 'My Transcript' in LearnHub",
             "In his spam folder",
             "At the HR front desk",
             "On WorkPortal home"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ hướng dẫn nơi lấy lại chứng chỉ trên hệ thống học tập: “log back into LearnHub, click ‘My Transcript’, and save the certificate.” Anh có thể tìm chứng chỉ trong mục “My Transcript” của LearnHub trước khi tải lên WorkPortal."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-77:3:choice:3",
+            "listening:lr-part3-77:3:choice:4",
+            "listening:lr-part3-77:3:choice:1",
+            "listening:lr-part3-77:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Sam, xong khóa Bảo mật Dữ liệu online chưa? Hạn chót của Nhân sự là thứ Sáu này.\nNam: Tối qua tôi qua bài thi cuối được 95%, nhưng quên tải file PDF hoàn thành.\nNữ: Vẫn lấy lại được — vào LearnHub, bấm 'My Transcript' rồi lưu chứng chỉ để tải lên WorkPortal.",
@@ -22866,35 +24000,77 @@
         {
           "question": "Where is the man calling from?",
           "choices": [
+            "The train station",
+            "The hotel lobby",
+            "Terminal 2",
+            "Door 4"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ngay câu mở đầu, người đàn ông nói rõ vị trí hiện tại của mình: “I just landed at Terminal 2 and collected my bag.” Anh đang gọi từ Nhà ga 2; Cửa số 4 (“Door 4”) là lối ra nhân viên chỉ dẫn để đón xe đưa đón.",
+          "previousChoices": [
             "Terminal 2",
             "The hotel lobby",
             "Door 4",
             "The train station"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người đàn ông nói rõ vị trí hiện tại của mình: “I just landed at Terminal 2 and collected my bag.” Anh đang gọi từ Nhà ga 2; Cửa số 4 (“Door 4”) là lối ra nhân viên chỉ dẫn để đón xe đưa đón."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-78:1:choice:4",
+            "listening:lr-part3-78:1:choice:2",
+            "listening:lr-part3-78:1:choice:1",
+            "listening:lr-part3-78:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What color is the PineHotel shuttle van?",
           "choices": [
+            "Silver",
+            "White with a blue logo",
+            "Blue with a gold stripe",
+            "Green with a white logo"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nhân viên khách sạn mô tả đặc điểm nhận diện của xe đưa đón: “Our white van with the blue PineHotel logo arrives every 20 minutes.” Xe màu trắng có logo màu xanh dương; màu xanh lá thuộc về đảo chờ xe (“green Hotel Shuttle island”).",
+          "previousChoices": [
             "White with a blue logo",
             "Green with a white logo",
             "Blue with a gold stripe",
             "Silver"
           ],
-          "answerIndex": 0,
-          "explanation": "Nhân viên khách sạn mô tả đặc điểm nhận diện của xe đưa đón: “Our white van with the blue PineHotel logo arrives every 20 minutes.” Xe màu trắng có logo màu xanh dương; màu xanh lá thuộc về đảo chờ xe (“green Hotel Shuttle island”)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-78:2:choice:4",
+            "listening:lr-part3-78:2:choice:1",
+            "listening:lr-part3-78:2:choice:3",
+            "listening:lr-part3-78:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When will the next shuttle arrive?",
           "choices": [
+            "In 20 minutes",
+            "Right now",
+            "At 4:00 p.m.",
+            "At 3:40 p.m."
+          ],
+          "answerIndex": 3,
+          "explanation": "Giờ chuyến xe kế tiếp được thông báo trực tiếp: “the next one pulls up at 3:40 p.m.” 20 phút là tần suất chạy giữa các chuyến, còn theo người đàn ông thì chuyến tiếp theo đến chỉ sau 8 phút nữa vào lúc 3:40 chiều.",
+          "previousChoices": [
             "At 3:40 p.m.",
             "In 20 minutes",
             "At 4:00 p.m.",
             "Right now"
           ],
-          "answerIndex": 0,
-          "explanation": "Giờ chuyến xe kế tiếp được thông báo trực tiếp: “the next one pulls up at 3:40 p.m.” 20 phút là tần suất chạy giữa các chuyến, còn theo người đàn ông thì chuyến tiếp theo đến chỉ sau 8 phút nữa vào lúc 3:40 chiều."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-78:3:choice:2",
+            "listening:lr-part3-78:3:choice:4",
+            "listening:lr-part3-78:3:choice:3",
+            "listening:lr-part3-78:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Chào chị, tôi vừa hạ cánh Nhà ga 2 và lấy hành lý rồi. Tôi đón xe đưa đón của PineHotel ở đâu?\nNữ: Anh ra Cửa số 4 tầng Ga đến, sang đảo xe buýt màu xanh lá. Xe van trắng có logo PineHotel xanh dương chạy mỗi 20 phút — chuyến tới đến lúc 3:40 chiều.\nNam: Rõ rồi, 8 phút nữa!",
@@ -22953,34 +24129,76 @@
           "question": "Which giveaway item performed best last month?",
           "choices": [
             "Insulated water bottles",
+            "Pens",
+            "Tote bags",
+            "Notebooks"
+          ],
+          "answerIndex": 0,
+          "explanation": "Trả lời câu hỏi về món quà tặng hiệu quả nhất hội chợ tháng trước, người đàn ông nói: “Definitely the insulated stainless water bottles.” Khách mang theo bình giữ nhiệt inox khắp nơi giúp logo hiển thị suốt ba ngày; bút và túi vải là những món nhóm quyết định không đặt lần này.",
+          "previousChoices": [
+            "Insulated water bottles",
             "Tote bags",
             "Pens",
             "Notebooks"
           ],
-          "answerIndex": 0,
-          "explanation": "Trả lời câu hỏi về món quà tặng hiệu quả nhất hội chợ tháng trước, người đàn ông nói: “Definitely the insulated stainless water bottles.” Khách mang theo bình giữ nhiệt inox khắp nơi giúp logo hiển thị suốt ba ngày; bút và túi vải là những món nhóm quyết định không đặt lần này."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-79:1:choice:1",
+            "listening:lr-part3-79:1:choice:3",
+            "listening:lr-part3-79:1:choice:2",
+            "listening:lr-part3-79:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How many units will they order for the Tokyo expo?",
           "choices": [
+            "300",
+            "200",
+            "1,000",
+            "500"
+          ],
+          "answerIndex": 3,
+          "explanation": "Quy mô đơn hàng cho triển lãm Tokyo tháng tới được người phụ nữ đề xuất rõ: “Let’s order 500 bottles for next month’s Tokyo expo.” Số lượng đặt là 500 chiếc, không phải 300, 1.000 hay 200.",
+          "previousChoices": [
             "500",
             "300",
             "1,000",
             "200"
           ],
-          "answerIndex": 0,
-          "explanation": "Quy mô đơn hàng cho triển lãm Tokyo tháng tới được người phụ nữ đề xuất rõ: “Let’s order 500 bottles for next month’s Tokyo expo.” Số lượng đặt là 500 chiếc, không phải 300, 1.000 hay 200."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-79:2:choice:2",
+            "listening:lr-part3-79:2:choice:4",
+            "listening:lr-part3-79:2:choice:3",
+            "listening:lr-part3-79:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the man request from the supplier today?",
           "choices": [
+            "Free pen samples",
+            "A mockup with the new tagline",
+            "Express air delivery",
+            "A lower shipping rate"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hành động tiếp theo của người đàn ông nằm ở câu cuối: “I’ll ask the supplier for a mockup with our new tagline today.” Hôm nay anh ấy sẽ yêu cầu nhà cung cấp gửi mẫu thiết kế kèm khẩu hiệu mới, không phải hỏi giảm phí vận chuyển hay giao hàng hỏa tốc.",
+          "previousChoices": [
             "A mockup with the new tagline",
             "A lower shipping rate",
             "Express air delivery",
             "Free pen samples"
           ],
-          "answerIndex": 0,
-          "explanation": "Hành động tiếp theo của người đàn ông nằm ở câu cuối: “I’ll ask the supplier for a mockup with our new tagline today.” Hôm nay anh ấy sẽ yêu cầu nhà cung cấp gửi mẫu thiết kế kèm khẩu hiệu mới, không phải hỏi giảm phí vận chuyển hay giao hàng hỏa tốc."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-79:3:choice:4",
+            "listening:lr-part3-79:3:choice:1",
+            "listening:lr-part3-79:3:choice:3",
+            "listening:lr-part3-79:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Quà tặng nào hiệu quả nhất ở hội chợ tháng trước?\nNam: Chắc chắn là bình giữ nhiệt inox — khách mang đi khắp nơi, logo hiện rõ cả 3 ngày.\nNữ: Vậy đặt 500 bình cho triển lãm Tokyo tháng tới thay vì bút và túi vải nhé.\nNam: Đồng ý. Hôm nay tôi sẽ bảo nhà cung cấp gửi mẫu thiết kế kèm khẩu hiệu mới.",
@@ -23038,35 +24256,77 @@
         {
           "question": "What is the standard economy seat-selection reimbursement cap?",
           "choices": [
+            "$100 total",
+            "$60 per trip",
+            "$50 per day",
+            "$35 per leg"
+          ],
+          "answerIndex": 3,
+          "explanation": "Người phụ nữ nêu rõ hạn mức thanh toán phí chọn ghế phổ thông chuẩn: “standard economy seat selection is covered up to $35 per leg.” Giới hạn hoàn trả là tối đa 35 đô la cho mỗi chặng bay, không phải 60 hay 100 đô la.",
+          "previousChoices": [
             "$35 per leg",
             "$60 per trip",
             "$50 per day",
             "$100 total"
           ],
-          "answerIndex": 0,
-          "explanation": "Người phụ nữ nêu rõ hạn mức thanh toán phí chọn ghế phổ thông chuẩn: “standard economy seat selection is covered up to $35 per leg.” Giới hạn hoàn trả là tối đa 35 đô la cho mỗi chặng bay, không phải 60 hay 100 đô la."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-80:1:choice:4",
+            "listening:lr-part3-80:1:choice:2",
+            "listening:lr-part3-80:1:choice:3",
+            "listening:lr-part3-80:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why does the man qualify for an extra-legroom upgrade?",
           "choices": [
             "His flight is longer than six hours",
+            "His manager approved a waiver",
+            "Berlin is an international hub",
+            "He is a Gold loyalty member"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chính sách nâng hạng ghế rộng chân có điều kiện: “Extra-legroom upgrades aren’t reimbursed unless the flight exceeds six hours.” Vì chuyến bay của người đàn ông kéo dài 7 tiếng rưỡi (“seven and a half hours”), dài hơn sáu tiếng (“longer than six hours”), nên anh đủ điều kiện được hoàn trả.",
+          "previousChoices": [
+            "His flight is longer than six hours",
             "He is a Gold loyalty member",
             "Berlin is an international hub",
             "His manager approved a waiver"
           ],
-          "answerIndex": 0,
-          "explanation": "Chính sách nâng hạng ghế rộng chân có điều kiện: “Extra-legroom upgrades aren’t reimbursed unless the flight exceeds six hours.” Vì chuyến bay của người đàn ông kéo dài 7 tiếng rưỡi (“seven and a half hours”), dài hơn sáu tiếng (“longer than six hours”), nên anh đủ điều kiện được hoàn trả."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-80:2:choice:1",
+            "listening:lr-part3-80:2:choice:4",
+            "listening:lr-part3-80:2:choice:3",
+            "listening:lr-part3-80:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What must he attach to his expense claim?",
           "choices": [
+            "A boarding pass from last year",
+            "A receipt showing flight duration",
+            "A hotel confirmation",
+            "A client invitation"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chứng từ bắt buộc khi làm hồ sơ hoàn phí được dặn ở câu cuối: “Just attach the flight duration receipt when you file.” Anh cần đính kèm biên lai có hiển thị thời lượng chuyến bay, không phải xác nhận khách sạn hay thư mời khách hàng.",
+          "previousChoices": [
             "A receipt showing flight duration",
             "A hotel confirmation",
             "A boarding pass from last year",
             "A client invitation"
           ],
-          "answerIndex": 0,
-          "explanation": "Chứng từ bắt buộc khi làm hồ sơ hoàn phí được dặn ở câu cuối: “Just attach the flight duration receipt when you file.” Anh cần đính kèm biên lai có hiển thị thời lượng chuyến bay, không phải xác nhận khách sạn hay thư mời khách hàng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-80:3:choice:3",
+            "listening:lr-part3-80:3:choice:1",
+            "listening:lr-part3-80:3:choice:2",
+            "listening:lr-part3-80:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nam: Maya, tôi sắp bay Berlin dự hội thảo khách hàng. Tôi có được thanh toán phí chọn chỗ ngồi máy bay không?\nNữ: Có, chọn ghế phổ thông chuẩn được chi trả tối đa $35 mỗi chặng. Ghế rộng chân chỉ được hoàn nếu chuyến bay dài hơn 6 tiếng.\nNam: Chuyến của tôi 7 tiếng rưỡi nên đủ điều kiện rồi!\nNữ: Nhớ đính kèm biên lai có thời lượng bay khi nộp nhé.",
@@ -23124,35 +24384,77 @@
         {
           "question": "Why did the woman's print job fail?",
           "choices": [
+            "The printer ran out of paper",
+            "The printers moved to a new print server",
+            "Her laptop Wi-Fi was off",
+            "The contract file was corrupted"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khi người phụ nữ báo lỗi máy in ngoại tuyến, người đàn ông giải thích nguyên nhân: “we moved all Floor 4 printers to a new secure print server this morning.” Các máy in Tầng 4 đã được chuyển sang máy chủ in bảo mật mới, chứ không phải hết giấy hay mất Wi-Fi.",
+          "previousChoices": [
             "The printers moved to a new print server",
             "The printer ran out of paper",
             "Her laptop Wi-Fi was off",
             "The contract file was corrupted"
           ],
-          "answerIndex": 0,
-          "explanation": "Khi người phụ nữ báo lỗi máy in ngoại tuyến, người đàn ông giải thích nguyên nhân: “we moved all Floor 4 printers to a new secure print server this morning.” Các máy in Tầng 4 đã được chuyển sang máy chủ in bảo mật mới, chứ không phải hết giấy hay mất Wi-Fi."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-81:1:choice:2",
+            "listening:lr-part3-81:1:choice:1",
+            "listening:lr-part3-81:1:choice:3",
+            "listening:lr-part3-81:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What printer name should she select?",
           "choices": [
+            "GuestPrint",
+            "OfficeJet-F4",
+            "SecurePrint-F4",
+            "ColorPrinter-4"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tên máy in cần chọn sau khi bấm “Add Printer” trong phần Cài đặt được nêu nguyên văn: “select ‘SecurePrint-F4’.” Cần tránh nhầm với tên cũ là máy in màu Tầng 4 (“Floor 4 Color Printer”).",
+          "previousChoices": [
             "SecurePrint-F4",
             "ColorPrinter-4",
             "OfficeJet-F4",
             "GuestPrint"
           ],
-          "answerIndex": 0,
-          "explanation": "Tên máy in cần chọn sau khi bấm “Add Printer” trong phần Cài đặt được nêu nguyên văn: “select ‘SecurePrint-F4’.” Cần tránh nhầm với tên cũ là máy in màu Tầng 4 (“Floor 4 Color Printer”)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-81:2:choice:4",
+            "listening:lr-part3-81:2:choice:3",
+            "listening:lr-part3-81:2:choice:1",
+            "listening:lr-part3-81:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Does she need an admin password?",
           "choices": [
+            "Only for color printing",
+            "Yes, IT must enter it",
+            "Yes, after 5:00 p.m.",
+            "No, any staff account can add it"
+          ],
+          "answerIndex": 3,
+          "explanation": "Trả lời câu hỏi có cần mật khẩu quản trị hay không, người đàn ông khẳng định: “Nope, any staff account can add it in ten seconds.” Không cần quyền quản trị; bất kỳ tài khoản nhân viên nào cũng tự thêm được trong 10 giây.",
+          "previousChoices": [
             "No, any staff account can add it",
             "Yes, IT must enter it",
             "Only for color printing",
             "Yes, after 5:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Trả lời câu hỏi có cần mật khẩu quản trị hay không, người đàn ông khẳng định: “Nope, any staff account can add it in ten seconds.” Không cần quyền quản trị; bất kỳ tài khoản nhân viên nào cũng tự thêm được trong 10 giây."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part3-81:3:choice:3",
+            "listening:lr-part3-81:3:choice:2",
+            "listening:lr-part3-81:3:choice:4",
+            "listening:lr-part3-81:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Nữ: Xin lỗi, tôi in hợp đồng ra máy in màu Tầng 4 mà laptop báo 'Printer Offline'.\nNam: Sáng nay tụi tôi chuyển hết máy in Tầng 4 sang máy chủ in bảo mật mới. Chị vào Settings chọn 'Add Printer' rồi chọn 'SecurePrint-F4' là được.\nNữ: Có cần mật khẩu quản trị không?\nNam: Không cần đâu, tài khoản nhân viên tự thêm trong 10 giây.",
