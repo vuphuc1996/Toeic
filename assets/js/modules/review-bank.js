@@ -304,6 +304,7 @@ export function buildUnifiedReviewQueue(progress={}, vocabList=[], opts={}){
       kind:q.kind||'question',
       sourceId:q.sourceId||'',
       sourceTitle:q.sourceTitle||'',
+      questionId:q.questionId||'',
       grammarCategory:q.grammarCategory||'',
       part:q.part||'',
       topic:q.topic||'',
