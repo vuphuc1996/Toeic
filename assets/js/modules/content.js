@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,alphabetSounds,foundationListening,foundationReading,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank} from './review-bank.js';
@@ -1148,7 +1148,11 @@ export async function listeningLoad(){
     L.ready=true;
   }catch(e){
     if(!isLatestToken('listening',tok))return;
+    L.items=[];
     L.err=String(e?.message||e);L.ready=false;
+    if(isListeningCompatError(e)){
+      toast({type:'warning',id:'sw-compat',title:'Cần cập nhật ứng dụng',msg:L.err,action:'Tải lại',onAction:()=>location.reload()});
+    }
   }
 }
 const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};

@@ -271,12 +271,273 @@ export async function getDataCacheInfo(){
     return {cacheName:DATA_CACHE_NAME,supported:false,count:0,keys:[],lastQuotaError:lastQuotaError||String(e?.message||e),quotaExceeded:lastQuotaFlag,uncachedPaths:[...uncachedPaths],sha1VerificationMode:'on_demand_diagnostic'};
   }
 }
+
+export const CURRENT_LISTENING_DATA_REV='2.96.6';
+export const WSG_CHOICE_ORDER_REV='2.96.7';
+export const LEGACY_PRESERVED_REV='2.17.0';
+export const LEGACY_LISTENING_PATH='data/listening/listening-library.json';
+export const VERSIONED_LISTENING_PATH_2967='data/listening/listening-library-2.96.7.json';
+export const SUPPORTED_LISTENING_DATASET_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV]));
+export const SUPPORTED_LISTENING_CHOICE_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]));
+export const RUNTIME_LISTENING_CAPABILITIES=Object.freeze({
+  legacyRevision:CURRENT_LISTENING_DATA_REV,
+  wsgRevision:WSG_CHOICE_ORDER_REV,
+  supportedDatasetRevisions:Object.freeze([CURRENT_LISTENING_DATA_REV,WSG_CHOICE_ORDER_REV]),
+  supportedChoiceOrderRevisions:Object.freeze([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]),
+  legacyPath:LEGACY_LISTENING_PATH,
+  versionedPath2967:VERSIONED_LISTENING_PATH_2967
+});
+
+const LISTENING_REV_TOKEN_RE=/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/;
+const SHA1_HEX_RE=/^[0-9a-f]{40}$/i;
+let activeListeningInfo={revision:CURRENT_LISTENING_DATA_REV,path:LEGACY_LISTENING_PATH,versioned:false,manifestVersion:CURRENT_LISTENING_DATA_REV,sourceKind:'unknown'};
+
+function makeLoaderError(code,msg,extra={}){
+  const err=new Error(msg);
+  err.code=code;
+  Object.assign(err,extra);
+  return err;
+}
+function isSafeListeningRelPath(p){
+  const s=String(p||'').trim();
+  if(!s||s.includes('..')||s.includes('?')||s.includes('#')||s.includes(':')||s.includes('\\'))return false;
+  return /^data\/listening\/[A-Za-z0-9._-]+\.json$/.test(s);
+}
+async function sha1HexFromBytes(bytes){
+  if(typeof crypto==='undefined'||!crypto.subtle)throw makeLoaderError('LISTENING_CRYPTO_UNAVAILABLE','Trình duyệt không hỗ trợ Web Crypto SHA-1 để kiểm tra toàn vẹn dữ liệu Listening.');
+  const buf=bytes instanceof ArrayBuffer?bytes:(ArrayBuffer.isView(bytes)?bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength):new TextEncoder().encode(String(bytes||'')));
+  const digest=await crypto.subtle.digest('SHA-1',buf);
+  return [...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+
+export function resolveListeningDatasetDescriptor(m,opts={}){
+  const requestedRev=opts&&opts.revision?String(opts.revision).trim():null;
+  if(requestedRev!==null){
+    if(!LISTENING_REV_TOKEN_RE.test(requestedRev)||!SUPPORTED_LISTENING_DATASET_REVS.has(requestedRev)){
+      throw makeLoaderError('UNKNOWN_LISTENING_DATASET_REVISION',`Phiên bản dữ liệu Listening không được hỗ trợ (${requestedRev||'unknown'}). Hãy cập nhật ứng dụng.`,{revision:requestedRev||null});
+    }
+  }
+  const hasExplicitMeta=m&&typeof m==='object'&&(Object.prototype.hasOwnProperty.call(m,'listeningDataset')||Object.prototype.hasOwnProperty.call(m,'listeningDatasets'));
+  const mVer=String(m?.version||CURRENT_LISTENING_DATA_REV).trim();
+  const integ=m&&typeof m.integrity==='object'&&!Array.isArray(m.integrity)?m.integrity:{};
+
+  if(!hasExplicitMeta){
+    if(requestedRev&&requestedRev!==CURRENT_LISTENING_DATA_REV){
+      throw makeLoaderError('REQUESTED_REVISION_UNAVAILABLE',`Manifest hiện tại không khai báo phiên bản Listening ${requestedRev}. Không thể hạ cấp âm thầm về ${CURRENT_LISTENING_DATA_REV}.`,{revision:requestedRev});
+    }
+    if(mVer&&mVer!==CURRENT_LISTENING_DATA_REV){
+      if(!SUPPORTED_LISTENING_DATASET_REVS.has(mVer)){
+        throw makeLoaderError('UNKNOWN_LISTENING_DATASET_REVISION',`Phiên bản manifest Listening chưa được hỗ trợ (${mVer}). Hãy tải lại ứng dụng.`,{revision:mVer});
+      }
+      throw makeLoaderError('MISSING_VERSIONED_LISTENING_METADATA',`Manifest phiên bản ${mVer} thiếu siêu dữ liệu đường dẫn listeningDataset riêng biệt.`,{revision:mVer});
+    }
+    const legSha=typeof integ[LEGACY_LISTENING_PATH]==='string'?integ[LEGACY_LISTENING_PATH].trim().toLowerCase():null;
+    return {revision:CURRENT_LISTENING_DATA_REV,path:LEGACY_LISTENING_PATH,versioned:false,requireSha1:false,expectedSha1:legSha,manifestVersion:mVer||CURRENT_LISTENING_DATA_REV};
+  }
+
+  let selectedEntry=null;
+  const dsSingle=m.listeningDataset;
+  const dsMap=m.listeningDatasets;
+  if(requestedRev){
+    if(dsMap&&typeof dsMap==='object'&&!Array.isArray(dsMap)&&dsMap[requestedRev]&&typeof dsMap[requestedRev]==='object'){
+      selectedEntry={revision:requestedRev,path:dsMap[requestedRev].path};
+    }else if(dsSingle&&typeof dsSingle==='object'&&!Array.isArray(dsSingle)){
+      if(String(dsSingle.revision||'').trim()===requestedRev){
+        selectedEntry={revision:requestedRev,path:dsSingle.path};
+      }else if(String(dsSingle.legacyRevision||'').trim()===requestedRev&&dsSingle.legacyPath){
+        selectedEntry={revision:requestedRev,path:dsSingle.legacyPath};
+      }
+    }
+    if(!selectedEntry){
+      throw makeLoaderError('REQUESTED_REVISION_UNAVAILABLE',`Phiên bản dữ liệu Listening yêu cầu (${requestedRev}) không có trong manifest hiện tại.`,{revision:requestedRev});
+    }
+  }else if(dsSingle&&typeof dsSingle==='object'&&!Array.isArray(dsSingle)){
+    selectedEntry={revision:String(dsSingle.revision||'').trim(),path:dsSingle.path};
+  }else{
+    throw makeLoaderError('INVALID_LISTENING_DATASET_METADATA','Siêu dữ liệu listeningDataset trong manifest không hợp lệ.');
+  }
+
+  const rev=String(selectedEntry.revision||'').trim();
+  const relPath=String(selectedEntry.path||'').trim();
+  if(!LISTENING_REV_TOKEN_RE.test(rev)||!SUPPORTED_LISTENING_DATASET_REVS.has(rev)){
+    throw makeLoaderError('UNKNOWN_LISTENING_DATASET_REVISION',`Phiên bản dữ liệu Listening (${rev||'unknown'}) chưa được phiên bản ứng dụng này hỗ trợ. Hãy tải lại để cập nhật.`,{revision:rev||null});
+  }
+  if(!isSafeListeningRelPath(relPath)){
+    throw makeLoaderError('INVALID_LISTENING_DATASET_PATH',`Đường dẫn dữ liệu Listening không hợp lệ (${relPath||'empty'}).`,{revision:rev,path:relPath});
+  }
+  if(rev!==CURRENT_LISTENING_DATA_REV&&relPath===LEGACY_LISTENING_PATH){
+    throw makeLoaderError('LEGACY_PATH_ISOLATION_VIOLATION',`Phiên bản Listening ${rev} không được phép dùng chung đường dẫn cũ ${LEGACY_LISTENING_PATH}.`,{revision:rev,path:relPath});
+  }
+  const expectedSha1Raw=typeof integ[relPath]==='string'?integ[relPath].trim():'';
+  const isVersioned=rev!==CURRENT_LISTENING_DATA_REV||relPath!==LEGACY_LISTENING_PATH;
+  if(isVersioned&&!SHA1_HEX_RE.test(expectedSha1Raw)){
+    throw makeLoaderError('MISSING_LISTENING_MANIFEST_INTEGRITY',`Thiếu mã toàn vẹn SHA-1 hợp lệ trong manifest cho tài nguyên Listening ${relPath} (${rev}).`,{revision:rev,path:relPath});
+  }
+  return {
+    revision:rev,
+    path:relPath,
+    versioned:isVersioned,
+    requireSha1:isVersioned,
+    expectedSha1:expectedSha1Raw?expectedSha1Raw.toLowerCase():null,
+    manifestVersion:mVer||rev
+  };
+}
+
+export async function validateListeningPayload(json,descriptor,rawBytes=null){
+  if(!json||typeof json!=='object'||Array.isArray(json)||!Array.isArray(json.listening)){
+    throw makeLoaderError('INVALID_LISTENING_PAYLOAD',`Cấu trúc dữ liệu Listening không hợp lệ (${descriptor?.path||''}).`,{path:descriptor?.path||''});
+  }
+  if(descriptor?.requireSha1){
+    if(!descriptor.expectedSha1||!SHA1_HEX_RE.test(descriptor.expectedSha1)){
+      throw makeLoaderError('MISSING_LISTENING_MANIFEST_INTEGRITY',`Thiếu mã SHA-1 hợp lệ để kiểm chứng ${descriptor.path}.`,{path:descriptor.path,revision:descriptor.revision});
+    }
+    if(!rawBytes){
+      throw makeLoaderError('LISTENING_INTEGRITY_BYTES_MISSING',`Không thể kiểm chứng SHA-1 cho ${descriptor.path}.`,{path:descriptor.path,revision:descriptor.revision});
+    }
+    const actualSha1=await sha1HexFromBytes(rawBytes);
+    if(actualSha1!==descriptor.expectedSha1.toLowerCase()){
+      throw makeLoaderError('LISTENING_INTEGRITY_MISMATCH',`Kiểm tra toàn vẹn SHA-1 thất bại cho ${descriptor.path}. Dữ liệu cũ vẫn được giữ nguyên.`,{path:descriptor.path,revision:descriptor.revision,expected:descriptor.expectedSha1,actual:actualSha1});
+    }
+  }
+  const declaredRaw=json.datasetRevision??json.listeningRevision??json.version;
+  if(declaredRaw!==undefined&&declaredRaw!==null){
+    const declared=String(declaredRaw).trim();
+    if(!LISTENING_REV_TOKEN_RE.test(declared)||!SUPPORTED_LISTENING_DATASET_REVS.has(declared)){
+      throw makeLoaderError('UNKNOWN_LISTENING_DATASET_REVISION',`Dữ liệu Listening mang phiên bản không được hỗ trợ (${declared||'unknown'}).`,{revision:declared||null,path:descriptor.path});
+    }
+    if(descriptor.revision===CURRENT_LISTENING_DATA_REV&&declared!==CURRENT_LISTENING_DATA_REV){
+      throw makeLoaderError('LEGACY_PATH_ISOLATION_VIOLATION',`Đường dẫn Listening cũ (${descriptor.path}) trả về dữ liệu phiên bản ${declared}; bị chặn để bảo vệ tab cũ.`,{revision:declared,path:descriptor.path});
+    }
+    if(descriptor.revision!==CURRENT_LISTENING_DATA_REV&&declared!==descriptor.revision){
+      throw makeLoaderError('VERSIONED_PATH_DOWNGRADE_REJECTED',`Đường dẫn Listening ${descriptor.revision} trả về dữ liệu phiên bản ${declared}; từ chối thay thế không khớp phiên bản.`,{revision:declared,expectedRevision:descriptor.revision,path:descriptor.path});
+    }
+  }
+  for(const it of json.listening){
+    if(!it||typeof it!=='object')continue;
+    const qs=Array.isArray(it.questions)?it.questions:[];
+    for(let qi=0;qi<qs.length;qi++){
+      const q=qs[qi];
+      if(!q||typeof q!=='object')continue;
+      if(Object.prototype.hasOwnProperty.call(q,'choiceOrderRevision')&&q.choiceOrderRevision!==undefined){
+        const qRev=typeof q.choiceOrderRevision==='string'?q.choiceOrderRevision.trim():'';
+        if(!qRev||!LISTENING_REV_TOKEN_RE.test(qRev)||!SUPPORTED_LISTENING_CHOICE_REVS.has(qRev)){
+          throw makeLoaderError('LISTENING_REVISION_INCOMPATIBLE',`Dữ liệu Listening chứa phiên bản lựa chọn chưa tương thích (${qRev||'malformed'}). Hãy tải lại ứng dụng để cập nhật.`,{revision:qRev||null,path:descriptor.path,itemId:it.id||'',qi});
+        }
+        if(descriptor.path===LEGACY_LISTENING_PATH&&descriptor.revision===CURRENT_LISTENING_DATA_REV&&qRev===WSG_CHOICE_ORDER_REV){
+          throw makeLoaderError('LEGACY_PATH_ISOLATION_VIOLATION',`Đường dẫn cũ ${LEGACY_LISTENING_PATH} chứa dữ liệu 2.96.7 chưa tách phiên bản. Dừng nạp để bảo vệ tương thích.`,{revision:qRev,path:descriptor.path,itemId:it.id||'',qi});
+        }
+      }
+    }
+  }
+  return true;
+}
+
+async function readListeningCacheVerified(descriptor,allowUncachedMem=true){
+  const bk=descriptor.path;
+  const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
+  const trackedRev=loadRevMap()[bk];
+  if(!offline&&descriptor.expectedSha1&&trackedRev&&trackedRev!==descriptor.expectedSha1){
+    delete mem[bk];
+    return null;
+  }
+  if(mem[bk]){
+    try{
+      if(descriptor.requireSha1&&hasCacheStorage()&&!uncachedPaths.has(bk)){
+        const cache=await caches.open(DATA_CACHE_NAME);
+        const res=await cache.match(cacheUrlFor(bk),{ignoreSearch:true});
+        if(!res||!res.ok){delete mem[bk];return null}
+        const buf=await res.arrayBuffer();
+        await validateListeningPayload(mem[bk],descriptor,buf);
+      }else if(!allowUncachedMem&&uncachedPaths.has(bk)){
+        return null;
+      }else{
+        await validateListeningPayload(mem[bk],{...descriptor,requireSha1:false},null);
+      }
+      if(uncachedPaths.has(bk))srcMeta[bk]=offline?'memory_only':'network_uncached';
+      else if(offline||!srcMeta[bk])srcMeta[bk]='cache';
+      return mem[bk];
+    }catch{
+      delete mem[bk];
+      return null;
+    }
+  }
+  if(!hasCacheStorage())return null;
+  try{
+    const cache=await caches.open(DATA_CACHE_NAME);
+    const res=await cache.match(cacheUrlFor(bk),{ignoreSearch:true});
+    if(!res||!res.ok)return null;
+    const buf=await res.arrayBuffer();
+    const rawText=new TextDecoder('utf-8').decode(buf);
+    const json=JSON.parse(rawText);
+    await validateListeningPayload(json,descriptor,buf);
+    mem[bk]=json;
+    uncachedPaths.delete(bk);
+    srcMeta[bk]='cache';
+    return json;
+  }catch{
+    return null;
+  }
+}
+
+async function loadListeningVersioned(descriptor,fresh=false){
+  const bk=descriptor.path;
+  const offline=typeof navigator!=='undefined'&&navigator.onLine===false;
+  const needNet=fresh||(!offline&&stalePaths.has(bk));
+  if(!needNet){
+    const hit=await readListeningCacheVerified(descriptor);
+    if(hit){
+      activeListeningInfo={revision:descriptor.revision,path:bk,versioned:descriptor.versioned,manifestVersion:descriptor.manifestVersion,sourceKind:srcMeta[bk]||'cache'};
+      return hit;
+    }
+  }
+  if(offline){
+    const hit=await readListeningCacheVerified(descriptor);
+    if(hit){
+      activeListeningInfo={revision:descriptor.revision,path:bk,versioned:descriptor.versioned,manifestVersion:descriptor.manifestVersion,sourceKind:srcMeta[bk]||'cache'};
+      return hit;
+    }
+    if(descriptor.versioned){
+      throw makeLoaderError('VERSIONED_LISTENING_UNAVAILABLE',`Bạn đang ngoại tuyến và phiên bản dữ liệu Listening ${descriptor.revision} (${bk}) chưa có trong bộ nhớ đệm. Không thể tự động lùi về phiên bản cũ.`,{revision:descriptor.revision,path:bk});
+    }
+    throw makeLoaderError('OFFLINE_LISTENING_UNAVAILABLE',`Bạn đang ngoại tuyến và dữ liệu này (${bk}) chưa được tải trước vào bộ nhớ đệm thiết bị. Hãy kết nối mạng một lần để nạp nội dung.`,{revision:descriptor.revision,path:bk});
+  }
+  const inflightKey=`listening:${descriptor.revision}:${bk}`;
+  if(!fresh&&inflight.has(inflightKey))return inflight.get(inflightKey);
+  const p=(async()=>{
+    const r=await fetch(bk,{cache:cacheModeFor(bk,fresh,false)});
+    if(!r.ok){
+      throw makeLoaderError(descriptor.versioned?'VERSIONED_LISTENING_FETCH_FAILED':'LISTENING_FETCH_FAILED',`HTTP ${r.status} — ${bk}`,{status:r.status,path:bk,revision:descriptor.revision});
+    }
+    const buf=await r.arrayBuffer();
+    const rawText=new TextDecoder('utf-8').decode(buf);
+    let j;
+    try{j=JSON.parse(rawText)}catch(parseErr){
+      throw makeLoaderError('INVALID_LISTENING_PAYLOAD',`Dữ liệu JSON không hợp lệ hoặc bị gián đoạn (${bk}): ${String(parseErr?.message||parseErr)}`,{path:bk,revision:descriptor.revision});
+    }
+    await validateListeningPayload(j,descriptor,buf);
+    stalePaths.delete(bk);
+    if(mem[DATA_PATHS.manifest]?.integrity?.[bk]){
+      saveEntryRev(bk,mem[DATA_PATHS.manifest].integrity[bk]);
+    }
+    const cacheOk=await writeDurableCache(bk,rawText);
+    mem[bk]=j;
+    srcMeta[bk]=cacheOk?'network':'network_uncached';
+    activeListeningInfo={revision:descriptor.revision,path:bk,versioned:descriptor.versioned,manifestVersion:descriptor.manifestVersion,sourceKind:srcMeta[bk]};
+    return j;
+  })();
+  if(!fresh)inflight.set(inflightKey,p);
+  try{return await p}
+  finally{if(inflight.get(inflightKey)===p)inflight.delete(inflightKey)}
+}
+
+export const getActiveListeningDatasetInfo=()=>({...activeListeningInfo});
+
 const READING_REV='2.96.18-r7';
 export const DATA_PATHS={
   manifest:'data/manifest.json',
   grammar:'data/grammar/lessons.json',
   verbs:'data/verbs/irregular-verbs.json',
-  listening:'data/listening/listening-library.json',
+  listening:LEGACY_LISTENING_PATH,
   reading:`data/readings/reading-library.json?v=${READING_REV}`,
   part5:'data/practice/part5-sentence-completion.json'
 };
@@ -287,7 +548,12 @@ export const letterList=m=>Array.isArray(m?.letters)?m.letters.map(l=>typeof l==
 export const categories=()=>loadJSON('data/categories.json',true);
 export const letterWords=async letter=>(await loadJSON(`data/vocabulary/${letter}.json`)).words;
 export const grammarLessons=async(fresh=false)=>applyGrammarRuntimeOverrides((await loadJSON(DATA_PATHS.grammar,true,fresh)).lessons);
-export const listeningLibrary=async(fresh=false)=>(await loadJSON(DATA_PATHS.listening,true,fresh)).listening;
+export const listeningLibrary=async(fresh=false,opts={})=>{
+  const m=await manifest(fresh);
+  const descriptor=resolveListeningDatasetDescriptor(m,opts);
+  const payload=await loadListeningVersioned(descriptor,fresh);
+  return payload.listening;
+};
 export const readingLibrary=async(fresh=false)=>(await loadJSON(DATA_PATHS.reading,true,fresh)).readings;
 export const readingLibraryActive=async(fresh=false)=>(await readingLibrary(fresh)).filter(r=>r?.editorialStatus!=='archived-reading-part5');
 export const practicePart5=async(fresh=false)=>(await loadJSON(DATA_PATHS.part5,true,fresh)).questions;
@@ -312,5 +578,6 @@ export function resetDataLoaderCache(){
   manifestRevalidated=false;
   revMap=null;
   uncachedPaths.clear();
+  activeListeningInfo={revision:CURRENT_LISTENING_DATA_REV,path:LEGACY_LISTENING_PATH,versioned:false,manifestVersion:CURRENT_LISTENING_DATA_REV,sourceKind:'unknown'};
   cacheResetListeners.forEach(fn=>{try{fn()}catch{}});
 }

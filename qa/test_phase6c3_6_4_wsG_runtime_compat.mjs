@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
@@ -487,18 +488,44 @@ async function run() {
       applySyntheticWsG(p2It, p2It.id);
       applySyntheticWsG(p3It, p3It.id);
 
+      const realManifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+      const synthBody = JSON.stringify({ ...synthLis, version: '2.96.7' });
+      const synthSha1 = crypto.createHash('sha1').update(synthBody).digest('hex');
+      const brokenObj = JSON.parse(JSON.stringify(synthLis));
+      brokenObj.version = '2.96.7';
+      brokenObj.listening[0].questions[0].choiceOrderRevision = '2.96.9';
+      const brokenBody = JSON.stringify(brokenObj);
+      const brokenSha1 = crypto.createHash('sha1').update(brokenBody).digest('hex');
+
       const { ctx, pg, errs } = await onboardedPage(browser, baseUrl, '#/dashboard');
       let useSynth = false;
       let forceUnknownRev = false;
-      await pg.route('**/data/listening/listening-library.json*', async route => {
+      await pg.route('**/data/manifest.json*', async route => {
+        if (!useSynth && !forceUnknownRev) {
+          await route.continue();
+          return;
+        }
+        const m = JSON.parse(JSON.stringify(realManifest));
+        m.version = '2.96.7';
+        m.listeningDataset = {
+          revision: '2.96.7',
+          path: 'data/listening/listening-library-2.96.7.json',
+          legacyRevision: '2.96.6',
+          legacyPath: 'data/listening/listening-library.json'
+        };
+        m.integrity = {
+          ...(m.integrity || {}),
+          'data/listening/listening-library-2.96.7.json': forceUnknownRev ? brokenSha1 : synthSha1
+        };
+        await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(m) });
+      });
+      await pg.route('**/data/listening/listening-library-2.96.7.json*', async route => {
         if (forceUnknownRev) {
-          const broken = JSON.parse(JSON.stringify(synthLis));
-          broken.listening[0].questions[0].choiceOrderRevision = '2.96.9';
-          await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(broken) });
+          await route.fulfill({ status: 200, contentType: 'application/json', body: brokenBody });
           return;
         }
         if (useSynth) {
-          await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(synthLis) });
+          await route.fulfill({ status: 200, contentType: 'application/json', body: synthBody });
           return;
         }
         await route.continue();
@@ -967,11 +994,14 @@ async function run() {
     {
       const { ctx, pg, errs } = await onboardedPage(browser, baseUrl, '#/dashboard');
 
-      // Seed legacy r19 cache before SW activation / wait for SW r20 ready
+      // Seed legacy r19 & r20 caches before SW activation / wait for SW r21 ready
       const swRes = await pg.evaluate(async () => {
-        const oldCache = await caches.open('toeic-workspace-shell-v2.96.18-r19');
-        await oldCache.put('./stale-marker', new Response('stale'));
+        const old19 = await caches.open('toeic-workspace-shell-v2.96.18-r19');
+        await old19.put('./stale-marker', new Response('stale'));
+        const old20 = await caches.open('toeic-workspace-shell-v2.96.18-r20');
+        await old20.put('./stale-marker-20', new Response('stale20'));
         const hadR19Before = (await caches.keys()).includes('toeic-workspace-shell-v2.96.18-r19');
+        const hadR20Before = (await caches.keys()).includes('toeic-workspace-shell-v2.96.18-r20');
         if (navigator.serviceWorker) {
           const reg = await navigator.serviceWorker.register('./sw.js', { scope: './' });
           await navigator.serviceWorker.ready;
@@ -980,14 +1010,18 @@ async function run() {
         const keysAfter = await caches.keys();
         return {
           hadR19Before,
-          hasR20: keysAfter.includes('toeic-workspace-shell-v2.96.18-r20'),
-          r19Deleted: !keysAfter.includes('toeic-workspace-shell-v2.96.18-r19')
+          hadR20Before,
+          hasR21: keysAfter.includes('toeic-workspace-shell-v2.96.18-r21'),
+          r19Deleted: !keysAfter.includes('toeic-workspace-shell-v2.96.18-r19'),
+          r20Deleted: !keysAfter.includes('toeic-workspace-shell-v2.96.18-r20')
         };
       });
       assert.equal(swRes.hadR19Before, true);
-      assert.equal(swRes.hasR20, true);
+      assert.equal(swRes.hadR20Before, true);
+      assert.equal(swRes.hasR21, true);
       assert.equal(swRes.r19Deleted, true);
-      results['GROUP_F1_sw_r20_and_r19_cleanup'] = 'PASS';
+      assert.equal(swRes.r20Deleted, true);
+      results['GROUP_F1_sw_r21_and_old_shell_cleanup'] = 'PASS';
 
       // Dirty Writing guard: unsaved text in #/writing must NOT be wiped by SW update notice
       await pg.goto(baseUrl + '#/writing');
@@ -1045,7 +1079,7 @@ async function run() {
 
       // Verify SW file content offline & /data/ bypass rules preserved
       const swSrc = fs.readFileSync('sw.js', 'utf8');
-      assert(swSrc.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r20';"));
+      assert(swSrc.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r21';"));
       assert(swSrc.includes("./data/") && swSrc.includes("caches.match('./index.html'"));
       results['GROUP_F3_sw_manifest_and_bypass'] = 'PASS';
 

@@ -4,6 +4,16 @@ import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {ctx} from './screens.js';
+import {
+  CURRENT_LISTENING_DATA_REV as LOADER_CURRENT_LISTENING_REV,
+  WSG_CHOICE_ORDER_REV as LOADER_WSG_REV,
+  LEGACY_PRESERVED_REV as LOADER_LEGACY_PRESERVED_REV,
+  LEGACY_LISTENING_PATH as LOADER_LEGACY_LISTENING_PATH,
+  VERSIONED_LISTENING_PATH_2967 as LOADER_VERSIONED_LISTENING_PATH_2967,
+  SUPPORTED_LISTENING_DATASET_REVS,
+  SUPPORTED_LISTENING_CHOICE_REVS,
+  RUNTIME_LISTENING_CAPABILITIES
+} from '../data/loader.js';
 
 export const head=(t,s,x='')=>`<div class="page-h"><div><h1>${esc(t)}</h1><p class="mut">${esc(s)}</p></div>${x}</div>`;
 export const demo=`<span class="badge">${icon('info',14)} Bản thử nghiệm</span>`;
@@ -610,11 +620,28 @@ export function formatExplanationHtml(q, opts={}){
   return `<div class="stack" style="gap:6px">${lines}${expHtml}${ruleHtml}${tipHtml}</div>`;
 }
 
-export const CURRENT_LISTENING_DATA_REV='2.96.6';
-export const WSG_CHOICE_ORDER_REV='2.96.7';
-export const LEGACY_PRESERVED_REV='2.17.0';
-export const SUPPORTED_CHOICE_ORDER_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV,LEGACY_PRESERVED_REV,WSG_CHOICE_ORDER_REV]));
+export const CURRENT_LISTENING_DATA_REV=LOADER_CURRENT_LISTENING_REV;
+export const WSG_CHOICE_ORDER_REV=LOADER_WSG_REV;
+export const LEGACY_PRESERVED_REV=LOADER_LEGACY_PRESERVED_REV;
+export const LEGACY_LISTENING_PATH=LOADER_LEGACY_LISTENING_PATH;
+export const VERSIONED_LISTENING_PATH_2967=LOADER_VERSIONED_LISTENING_PATH_2967;
+export {SUPPORTED_LISTENING_DATASET_REVS,RUNTIME_LISTENING_CAPABILITIES};
+export const SUPPORTED_CHOICE_ORDER_REVS=SUPPORTED_LISTENING_CHOICE_REVS;
 export const RECOGNIZED_PRE_WSG_REVS=Object.freeze(new Set([CURRENT_LISTENING_DATA_REV]));
+export const LISTENING_COMPAT_ERROR_CODES=Object.freeze(new Set([
+  'UNKNOWN_LISTENING_DATASET_REVISION',
+  'MISSING_VERSIONED_LISTENING_METADATA',
+  'REQUESTED_REVISION_UNAVAILABLE',
+  'INVALID_LISTENING_DATASET_METADATA',
+  'INVALID_LISTENING_DATASET_PATH',
+  'LEGACY_PATH_ISOLATION_VIOLATION',
+  'VERSIONED_PATH_DOWNGRADE_REJECTED',
+  'MISSING_LISTENING_MANIFEST_INTEGRITY',
+  'LISTENING_INTEGRITY_MISMATCH',
+  'LISTENING_REVISION_INCOMPATIBLE',
+  'VERSIONED_LISTENING_UNAVAILABLE'
+]));
+export const isListeningCompatError=err=>Boolean(err&&typeof err==='object'&&typeof err.code==='string'&&LISTENING_COMPAT_ERROR_CODES.has(err.code));
 const REV_TOKEN_RE=/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/;
 const CANONICAL_CHOICE_ID_RE=/^listening:[^:\s]+:\d+:choice:([1-9]\d*)$/;
 const isPlainObj=v=>Boolean(v&&typeof v==='object'&&!Array.isArray(v));

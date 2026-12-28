@@ -7,6 +7,8 @@ import {initApp,enterRoute,ctx,draw,openProfileModal,maybeShowStartupInstallNoti
 import {onSessionConflict,flushSessions,getSessionPersistenceStatus} from './modules/sessions.js';
 import {mkDirty,mockSave} from './modules/learn.js';
 import {writingDirty,writingSaveGuard} from './modules/content.js';
+import {getActiveListeningDatasetInfo} from './data/loader.js';
+import {RUNTIME_LISTENING_CAPABILITIES} from './modules/shared.js';
 applyPrefs();
 (()=>{
   const block=e=>{if(e.cancelable!==false)e.preventDefault()};
@@ -92,7 +94,9 @@ window.__twRuntimeGuard={
   hasUnsavedSessionInput,
   get pendingSwUpdate(){return pendingSwUpdate},
   requestSafeReload,
-  showSwUpdateNotice
+  showSwUpdateNotice,
+  get listeningCapabilities(){return RUNTIME_LISTENING_CAPABILITIES},
+  getActiveListeningDatasetInfo
 };
 
 await initApp(main);
