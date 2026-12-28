@@ -18473,35 +18473,77 @@
         {
           "question": "Where is Flight 412 heading?",
           "choices": [
+            "Singapore",
+            "Tokyo",
+            "Bangkok",
+            "Seoul"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu chào đầu tiên xác định trực tiếp điểm đến của chuyến bay: “passengers on Flight 412 to Seoul.” Tokyo, Singapore và Bangkok đều là các thành phố nhiễu không có trong thông báo.",
+          "previousChoices": [
             "Seoul",
             "Tokyo",
             "Singapore",
             "Bangkok"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu chào đầu tiên xác định trực tiếp điểm đến của chuyến bay: “passengers on Flight 412 to Seoul.” Tokyo, Singapore và Bangkok đều là các thành phố nhiễu không có trong thông báo."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-41:1:choice:3",
+            "listening:lr-part4-41:1:choice:2",
+            "listening:lr-part4-41:1:choice:4",
+            "listening:lr-part4-41:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Who is invited to board first?",
           "choices": [
+            "Crew members only",
+            "Standby travelers",
+            "Families with small children and those needing extra time",
+            "Group 3 passengers"
+          ],
+          "answerIndex": 2,
+          "explanation": "Thứ tự lên máy bay đầu tiên được nêu rõ: “First, we invite families with small children and travelers needing extra time.” Nhóm hành khách “Group 1 and Gold Card members” lên máy bay ở lượt tiếp theo (“Next”), không phải đầu tiên.",
+          "previousChoices": [
             "Families with small children and those needing extra time",
             "Group 3 passengers",
             "Standby travelers",
             "Crew members only"
           ],
-          "answerIndex": 0,
-          "explanation": "Thứ tự lên máy bay đầu tiên được nêu rõ: “First, we invite families with small children and travelers needing extra time.” Nhóm hành khách “Group 1 and Gold Card members” lên máy bay ở lượt tiếp theo (“Next”), không phải đầu tiên."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-41:2:choice:4",
+            "listening:lr-part4-41:2:choice:3",
+            "listening:lr-part4-41:2:choice:1",
+            "listening:lr-part4-41:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should passengers have open?",
           "choices": [
             "Passport photo page and boarding pass",
+            "Customs receipts",
+            "Luggage claim tags",
+            "Hotel confirmations"
+          ],
+          "answerIndex": 0,
+          "explanation": "Cuối thông báo, nhân viên nhắc hành khách chuẩn bị sẵn giấy tờ: “Please have your passport open to the photo page along with your boarding pass.” Các loại giấy tờ như thẻ hành lý hay hóa đơn hải quan không được yêu cầu.",
+          "previousChoices": [
+            "Passport photo page and boarding pass",
             "Luggage claim tags",
             "Hotel confirmations",
             "Customs receipts"
           ],
-          "answerIndex": 0,
-          "explanation": "Cuối thông báo, nhân viên nhắc hành khách chuẩn bị sẵn giấy tờ: “Please have your passport open to the photo page along with your boarding pass.” Các loại giấy tờ như thẻ hành lý hay hóa đơn hải quan không được yêu cầu."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-41:3:choice:1",
+            "listening:lr-part4-41:3:choice:4",
+            "listening:lr-part4-41:3:choice:2",
+            "listening:lr-part4-41:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào buổi chiều quý khách trên chuyến bay 412 đi Seoul. Chúng tôi sẽ bắt đầu lên máy bay sau khoảng 10 phút tại Cổng B14. Đầu tiên mời gia đình có trẻ nhỏ và khách cần thêm thời gian, sau đó Nhóm 1 và thẻ Vàng đi làn ưu tiên. Vui lòng mở sẵn hộ chiếu trang có ảnh cùng thẻ lên máy bay.",
@@ -18544,34 +18586,76 @@
           "question": "When does the clinic close on Saturdays?",
           "choices": [
             "1:00 p.m.",
+            "5:00 p.m.",
+            "6:00 p.m.",
+            "8:00 a.m."
+          ],
+          "answerIndex": 0,
+          "explanation": "Giờ mở cửa thứ Bảy được thông báo rõ là “and Saturdays until 1:00 p.m.” Mốc “6:00 p.m.” là giờ đóng cửa từ thứ Hai đến thứ Sáu, còn “8:00 a.m.” là giờ mở cửa ngày thường — đây là bẫy giờ dễ nhầm.",
+          "previousChoices": [
+            "1:00 p.m.",
             "6:00 p.m.",
             "8:00 a.m.",
             "5:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Giờ mở cửa thứ Bảy được thông báo rõ là “and Saturdays until 1:00 p.m.” Mốc “6:00 p.m.” là giờ đóng cửa từ thứ Hai đến thứ Sáu, còn “8:00 a.m.” là giờ mở cửa ngày thường — đây là bẫy giờ dễ nhầm."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-42:1:choice:1",
+            "listening:lr-part4-42:1:choice:4",
+            "listening:lr-part4-42:1:choice:2",
+            "listening:lr-part4-42:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should callers press to reschedule a cleaning?",
           "choices": [
+            "0",
+            "9",
+            "2",
+            "1"
+          ],
+          "answerIndex": 3,
+          "explanation": "Trong hướng dẫn tổng đài tự động, người gọi được chỉ dẫn: “To schedule or reschedule a cleaning, press 1.” Phím 2 là bẫy vì dùng cho câu hỏi về hóa đơn thanh toán (“For billing questions, press 2”).",
+          "previousChoices": [
             "1",
             "2",
             "0",
             "9"
           ],
-          "answerIndex": 0,
-          "explanation": "Trong hướng dẫn tổng đài tự động, người gọi được chỉ dẫn: “To schedule or reschedule a cleaning, press 1.” Phím 2 là bẫy vì dùng cho câu hỏi về hóa đơn thanh toán (“For billing questions, press 2”)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-42:2:choice:3",
+            "listening:lr-part4-42:2:choice:4",
+            "listening:lr-part4-42:2:choice:2",
+            "listening:lr-part4-42:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Who should call 555-0192?",
           "choices": [
+            "New insurance agents",
+            "Patients with an after-hours dental emergency",
+            "Delivery couriers",
+            "Job applicants"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cuối lời nhắn nêu rõ đối tượng cần gọi đường dây nóng: “If you have an urgent dental emergency after hours, please call our on-call line at 555-0192.” Số này dành riêng cho bệnh nhân cấp cứu nha khoa ngoài giờ hành chính, không dành cho giao hàng hay ứng tuyển.",
+          "previousChoices": [
             "Patients with an after-hours dental emergency",
             "New insurance agents",
             "Delivery couriers",
             "Job applicants"
           ],
-          "answerIndex": 0,
-          "explanation": "Cuối lời nhắn nêu rõ đối tượng cần gọi đường dây nóng: “If you have an urgent dental emergency after hours, please call our on-call line at 555-0192.” Số này dành riêng cho bệnh nhân cấp cứu nha khoa ngoài giờ hành chính, không dành cho giao hàng hay ứng tuyển."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-42:3:choice:2",
+            "listening:lr-part4-42:3:choice:1",
+            "listening:lr-part4-42:3:choice:3",
+            "listening:lr-part4-42:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi đến Phòng khám Nha khoa BrightSmile. Văn phòng chúng tôi mở cửa từ thứ Hai đến thứ Sáu, từ 8 giờ sáng đến 6 giờ chiều, và thứ Bảy đến 1 giờ chiều. Để đặt lịch hoặc đổi lịch lấy cao răng, vui lòng nhấn phím 1. Đối với các câu hỏi về hóa đơn thanh toán, vui lòng nhấn phím 2. Nếu quý khách gặp tình huống cấp cứu nha khoa khẩn cấp ngoài giờ làm việc, xin vui lòng gọi đường dây trực của chúng tôi theo số 555-0192.",
@@ -18613,35 +18697,77 @@
         {
           "question": "Why is the Midwest region being congratulated?",
           "choices": [
+            "They opened 18 new offices",
+            "They exceeded their Q3 sales target by 18%",
+            "They cut travel expenses by 12%",
+            "They launched a new website"
+          ],
+          "answerIndex": 1,
+          "explanation": "Người nói mở đầu bằng lý do chúc mừng khu vực Midwest: “congratulate the Midwest region on exceeding their Q3 target by 18%.” Con số 18% là mức vượt chỉ tiêu doanh số quý 3, không phải mở 18 văn phòng mới.",
+          "previousChoices": [
             "They exceeded their Q3 sales target by 18%",
             "They opened 18 new offices",
             "They cut travel expenses by 12%",
             "They launched a new website"
           ],
-          "answerIndex": 0,
-          "explanation": "Người nói mở đầu bằng lý do chúc mừng khu vực Midwest: “congratulate the Midwest region on exceeding their Q3 target by 18%.” Con số 18% là mức vượt chỉ tiêu doanh số quý 3, không phải mở 18 văn phòng mới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-43:1:choice:2",
+            "listening:lr-part4-43:1:choice:1",
+            "listening:lr-part4-43:1:choice:3",
+            "listening:lr-part4-43:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How many retail chains were signed?",
           "choices": [
             "Twelve",
+            "Three",
+            "Five",
+            "Eighteen"
+          ],
+          "answerIndex": 0,
+          "explanation": "Bài nói ghi rõ kết quả tiếp cận khách hàng mới: “we signed twelve mid-sized retail chains.” Con số 12 tương ứng với số chuỗi bán lẻ đã ký kết; số 18 là phần trăm vượt mục tiêu (bẫy lẫn con số trong cùng bài).",
+          "previousChoices": [
+            "Twelve",
             "Eighteen",
             "Three",
             "Five"
           ],
-          "answerIndex": 0,
-          "explanation": "Bài nói ghi rõ kết quả tiếp cận khách hàng mới: “we signed twelve mid-sized retail chains.” Con số 12 tương ứng với số chuỗi bán lẻ đã ký kết; số 18 là phần trăm vượt mục tiêu (bẫy lẫn con số trong cùng bài)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-43:2:choice:1",
+            "listening:lr-part4-43:2:choice:3",
+            "listening:lr-part4-43:2:choice:4",
+            "listening:lr-part4-43:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What will the team receive this Friday?",
           "choices": [
+            "Cash bonuses",
+            "New laptops",
+            "A catered lunch",
+            "A trip to Chicago"
+          ],
+          "answerIndex": 2,
+          "explanation": "Phần thưởng gắn đúng với mốc “this Friday” là “a catered lunch this Friday.” Ngày nghỉ có lương thêm (“an extra paid day off”) sẽ được hưởng vào tháng sau (“next month”), không phải thứ Sáu tuần này.",
+          "previousChoices": [
             "A catered lunch",
             "Cash bonuses",
             "New laptops",
             "A trip to Chicago"
           ],
-          "answerIndex": 0,
-          "explanation": "Phần thưởng gắn đúng với mốc “this Friday” là “a catered lunch this Friday.” Ngày nghỉ có lương thêm (“an extra paid day off”) sẽ được hưởng vào tháng sau (“next month”), không phải thứ Sáu tuần này."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-43:3:choice:2",
+            "listening:lr-part4-43:3:choice:3",
+            "listening:lr-part4-43:3:choice:1",
+            "listening:lr-part4-43:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Trước khi kết thúc họp kinh doanh, tôi xin chúc mừng khu vực Midwest đã vượt chỉ tiêu Q3 tới 18%. Nhờ tiếp cận khách hàng mới, chúng ta đã ký 12 chuỗi bán lẻ vừa. Cả đội Midwest sẽ nhận thêm 1 ngày nghỉ có lương tháng tới và bữa trưa đãi tiệc thứ Sáu này.",
@@ -18683,35 +18809,77 @@
         {
           "question": "How long is the guided tour?",
           "choices": [
+            "2 hours",
+            "45 minutes",
+            "90 minutes",
+            "60 minutes"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hướng dẫn viên nêu trực tiếp thời lượng tham quan ngay đầu bài: “Our guided walking tour lasts 90 minutes.” Các mốc 60 phút, 45 phút hay 2 giờ đều sai so với thông tin công bố.",
+          "previousChoices": [
             "90 minutes",
             "60 minutes",
             "45 minutes",
             "2 hours"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng dẫn viên nêu trực tiếp thời lượng tham quan ngay đầu bài: “Our guided walking tour lasts 90 minutes.” Các mốc 60 phút, 45 phút hay 2 giờ đều sai so với thông tin công bố."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-44:1:choice:4",
+            "listening:lr-part4-44:1:choice:3",
+            "listening:lr-part4-44:1:choice:1",
+            "listening:lr-part4-44:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What is NOT allowed inside the glass conservatory?",
           "choices": [
             "Tripods",
+            "Phones",
+            "Guided groups",
+            "Water bottles"
+          ],
+          "answerIndex": 0,
+          "explanation": "Bài nói đặt ra sự phân biệt rõ ràng: “Flash photography is permitted outdoors, though tripods are not allowed inside the glass conservatory.” Do đó thứ bị cấm mang vào nhà kính là chân máy ảnh (“tripods”); câu hỏi nhấn mạnh từ phủ định NOT.",
+          "previousChoices": [
+            "Tripods",
             "Water bottles",
             "Phones",
             "Guided groups"
           ],
-          "answerIndex": 0,
-          "explanation": "Bài nói đặt ra sự phân biệt rõ ràng: “Flash photography is permitted outdoors, though tripods are not allowed inside the glass conservatory.” Do đó thứ bị cấm mang vào nhà kính là chân máy ảnh (“tripods”); câu hỏi nhấn mạnh từ phủ định NOT."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-44:2:choice:1",
+            "listening:lr-part4-44:2:choice:3",
+            "listening:lr-part4-44:2:choice:4",
+            "listening:lr-part4-44:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where will the tour end?",
           "choices": [
+            "At the koi pond",
+            "At the parking gate",
+            "Inside the herb terrace",
+            "Near the gift shop"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu cuối xác định địa điểm kết thúc chuyến đi: “next to the gift shop where our tour will conclude.” Cụm “near the gift shop” diễn đạt lại đúng ý “next to the gift shop”; hồ cá koi và khu thảo dược chỉ là điểm dừng giữa hành trình.",
+          "previousChoices": [
             "Near the gift shop",
             "At the parking gate",
             "At the koi pond",
             "Inside the herb terrace"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu cuối xác định địa điểm kết thúc chuyến đi: “next to the gift shop where our tour will conclude.” Cụm “near the gift shop” diễn đạt lại đúng ý “next to the gift shop”; hồ cá koi và khu thảo dược chỉ là điểm dừng giữa hành trình."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-44:3:choice:3",
+            "listening:lr-part4-44:3:choice:2",
+            "listening:lr-part4-44:3:choice:4",
+            "listening:lr-part4-44:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mừng mọi người đến với Vườn Bách thảo Riverfront. Chuyến tham quan đi bộ có hướng dẫn viên của chúng tôi kéo dài 90 phút và đi qua nhà kính trồng lan, hồ cá koi Nhật Bản và khu vườn bậc thang trồng thảo dược. Việc chụp ảnh có đèn flash được phép ở khu vực ngoài trời, mặc dù chân máy ảnh không được phép mang vào bên trong nhà kính. Nhà vệ sinh và quán cà phê nằm ngay cạnh cửa hàng quà tặng, nơi chuyến tham quan của chúng ta sẽ kết thúc.",
@@ -18753,35 +18921,77 @@
         {
           "question": "What is the cutoff time for same-day pickup?",
           "choices": [
+            "4:00 p.m.",
+            "11:00 a.m.",
+            "9:00 a.m.",
+            "12:00 p.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Điều kiện nhận hàng trong ngày được nêu rõ: “same-day pickup on all orders placed online before 11:00 a.m.” Vậy 11 giờ sáng là hạn chót đặt hàng (“cutoff time”), không phải lúc đến lấy hàng.",
+          "previousChoices": [
             "11:00 a.m.",
             "4:00 p.m.",
             "12:00 p.m.",
             "9:00 a.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Điều kiện nhận hàng trong ngày được nêu rõ: “same-day pickup on all orders placed online before 11:00 a.m.” Vậy 11 giờ sáng là hạn chót đặt hàng (“cutoff time”), không phải lúc đến lấy hàng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-45:1:choice:2",
+            "listening:lr-part4-45:1:choice:1",
+            "listening:lr-part4-45:1:choice:4",
+            "listening:lr-part4-45:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When can customers pick up same-day orders?",
           "choices": [
+            "Before 11:00 a.m.",
+            "The next morning",
+            "After 4:00 p.m.",
+            "At midnight"
+          ],
+          "answerIndex": 2,
+          "explanation": "Thời điểm khách có thể ghé nhận đơn hàng cùng ngày là “pick up at any of our six city locations after 4:00 p.m.” Cần phân biệt rõ giữa giờ chốt đặt đơn (trước 11 giờ sáng) và giờ nhận hàng (sau 4 giờ chiều).",
+          "previousChoices": [
             "After 4:00 p.m.",
             "Before 11:00 a.m.",
             "The next morning",
             "At midnight"
           ],
-          "answerIndex": 0,
-          "explanation": "Thời điểm khách có thể ghé nhận đơn hàng cùng ngày là “pick up at any of our six city locations after 4:00 p.m.” Cần phân biệt rõ giữa giờ chốt đặt đơn (trước 11 giờ sáng) và giờ nhận hàng (sau 4 giờ chiều)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-45:2:choice:2",
+            "listening:lr-part4-45:2:choice:3",
+            "listening:lr-part4-45:2:choice:1",
+            "listening:lr-part4-45:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Who qualifies for the 25% discount?",
           "choices": [
+            "Weekend shoppers",
+            "Walk-in students only",
+            "Orders over $500",
+            "First-time business accounts"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu cuối nêu rõ đối tượng đủ điều kiện giảm giá 25%: “First-time business accounts get 25% off with promo code SWIFT25.” Các nhóm khách sinh viên, đơn trên 500 đô la hay khách cuối tuần đều không được nêu.",
+          "previousChoices": [
             "First-time business accounts",
             "Walk-in students only",
             "Orders over $500",
             "Weekend shoppers"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu cuối nêu rõ đối tượng đủ điều kiện giảm giá 25%: “First-time business accounts get 25% off with promo code SWIFT25.” Các nhóm khách sinh viên, đơn trên 500 đô la hay khách cuối tuần đều không được nêu."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-45:3:choice:4",
+            "listening:lr-part4-45:3:choice:2",
+            "listening:lr-part4-45:3:choice:3",
+            "listening:lr-part4-45:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Bạn đang cần in nhanh bìa kẹp tài liệu thuyết trình hay băng rôn? SwiftPrint hiện đảm bảo nhận hàng trong ngày đối với mọi đơn hàng đặt trực tuyến trước 11 giờ sáng. Hãy tải lên tệp PDF của bạn, chọn định lượng giấy và đến nhận hàng tại bất kỳ cửa hàng nào trong sáu địa điểm của chúng tôi trong thành phố sau 4 giờ chiều. Các tài khoản doanh nghiệp lần đầu sử dụng dịch vụ được giảm 25% khi nhập mã khuyến mãi SWIFT25 từ nay đến hết tháng này.",
@@ -18823,35 +19033,77 @@
         {
           "question": "Where must cleaning solvents be stored after each shift?",
           "choices": [
+            "Under workbenches",
+            "At the loading dock",
+            "Yellow ventilated cabinets in Bay 4",
+            "In the break room"
+          ],
+          "answerIndex": 2,
+          "explanation": "Thông báo an toàn quy định rõ nơi cất dung môi sau mỗi ca: “all cleaning solvents must be returned to the yellow ventilated cabinets in Bay 4 immediately after each shift.” Không được để bình chứa trên bàn làm việc (“Never leave unlabeled containers on workbenches”).",
+          "previousChoices": [
             "Yellow ventilated cabinets in Bay 4",
             "Under workbenches",
             "In the break room",
             "At the loading dock"
           ],
-          "answerIndex": 0,
-          "explanation": "Thông báo an toàn quy định rõ nơi cất dung môi sau mỗi ca: “all cleaning solvents must be returned to the yellow ventilated cabinets in Bay 4 immediately after each shift.” Không được để bình chứa trên bàn làm việc (“Never leave unlabeled containers on workbenches”)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-46:1:choice:2",
+            "listening:lr-part4-46:1:choice:4",
+            "listening:lr-part4-46:1:choice:1",
+            "listening:lr-part4-46:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How often will supervisors perform spot checks?",
           "choices": [
+            "Once a month",
+            "Twice a week",
+            "Every hour",
+            "Once a year"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tần suất kiểm tra đột xuất của giám sát viên được nêu trực tiếp: “Supervisors will conduct spot checks twice a week.” Các mốc mỗi tháng một lần, mỗi giờ hay mỗi năm đều không đúng.",
+          "previousChoices": [
             "Twice a week",
             "Once a month",
             "Every hour",
             "Once a year"
           ],
-          "answerIndex": 0,
-          "explanation": "Tần suất kiểm tra đột xuất của giám sát viên được nêu trực tiếp: “Supervisors will conduct spot checks twice a week.” Các mốc mỗi tháng một lần, mỗi giờ hay mỗi năm đều không đúng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-46:2:choice:2",
+            "listening:lr-part4-46:2:choice:1",
+            "listening:lr-part4-46:2:choice:3",
+            "listening:lr-part4-46:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should workers do if a label is missing?",
           "choices": [
+            "Wait until next month",
+            "Write on it with a pencil",
+            "Throw the container away",
+            "Report it to the Safety Office on ext. 310"
+          ],
+          "answerIndex": 3,
+          "explanation": "Quy trình khi phát hiện bình thiếu nhãn là: “any missing labels should be reported to the Safety Office on extension 310.” Việc tự vứt bỏ hoặc tự viết nhãn bằng bút chì đều trái với hướng dẫn an toàn.",
+          "previousChoices": [
             "Report it to the Safety Office on ext. 310",
             "Throw the container away",
             "Write on it with a pencil",
             "Wait until next month"
           ],
-          "answerIndex": 0,
-          "explanation": "Quy trình khi phát hiện bình thiếu nhãn là: “any missing labels should be reported to the Safety Office on extension 310.” Việc tự vứt bỏ hoặc tự viết nhãn bằng bút chì đều trái với hướng dẫn an toàn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-46:3:choice:4",
+            "listening:lr-part4-46:3:choice:3",
+            "listening:lr-part4-46:3:choice:2",
+            "listening:lr-part4-46:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý tất cả nhân viên vận hành tại Nhà máy 2: Bắt đầu từ thứ Hai, tất cả các dung môi tẩy rửa phải được cất trả lại vào các tủ thông gió màu vàng tại Khoang số 4 ngay sau mỗi ca làm việc. Tuyệt đối không để các bình chứa không có nhãn mác trên bàn làm việc. Các giám sát viên sẽ tiến hành kiểm tra đột xuất hai lần mỗi tuần, và bất kỳ trường hợp thiếu nhãn mác nào phải được báo cáo ngay cho Văn phòng An toàn theo số máy lẻ 310.",
@@ -20422,35 +20674,77 @@
         {
           "question": "Where does the train terminate?",
           "choices": [
+            "Central Market",
+            "Terminal 1",
+            "Terminal 2",
+            "Platform 2"
+          ],
+          "answerIndex": 2,
+          "explanation": "Thông báo tàu nêu rõ điểm dừng cuối cùng: “before terminating at Terminal 2.” Chợ Trung tâm và Nhà ga số 1 chỉ là các điểm dừng trung gian (“stops only at”), còn Sân ga số 2 (“Platform 2”) là nơi tàu đang cập bến đón khách.",
+          "previousChoices": [
             "Terminal 2",
             "Central Market",
             "Platform 2",
             "Terminal 1"
           ],
-          "answerIndex": 0,
-          "explanation": "Thông báo tàu nêu rõ điểm dừng cuối cùng: “before terminating at Terminal 2.” Chợ Trung tâm và Nhà ga số 1 chỉ là các điểm dừng trung gian (“stops only at”), còn Sân ga số 2 (“Platform 2”) là nơi tàu đang cập bến đón khách."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-47:1:choice:2",
+            "listening:lr-part4-47:1:choice:4",
+            "listening:lr-part4-47:1:choice:1",
+            "listening:lr-part4-47:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where are passengers told to stand?",
           "choices": [
             "Behind the yellow safety line",
+            "Next to the ticket machines",
+            "On the luggage carts",
+            "Inside the café"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hướng dẫn vị trí chờ tàu được nói trực tiếp: “Please stand behind the yellow safety line until the doors open completely.” Quán cà phê, máy bán vé hay xe đẩy hành lý đều không xuất hiện trong bài nói.",
+          "previousChoices": [
+            "Behind the yellow safety line",
             "Inside the café",
             "Next to the ticket machines",
             "On the luggage carts"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng dẫn vị trí chờ tàu được nói trực tiếp: “Please stand behind the yellow safety line until the doors open completely.” Quán cà phê, máy bán vé hay xe đẩy hành lý đều không xuất hiện trong bài nói."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-47:2:choice:1",
+            "listening:lr-part4-47:2:choice:3",
+            "listening:lr-part4-47:2:choice:4",
+            "listening:lr-part4-47:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should passengers keep out of the aisles?",
           "choices": [
+            "Strollers",
+            "Tickets",
+            "Bicycles",
+            "Large suitcases"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ở vế cuối, hành khách được yêu cầu “keep aisles clear of large suitcases.” Cụm “keep aisles clear of” đồng nghĩa với việc không để vali cỡ lớn cản trở lối đi.",
+          "previousChoices": [
             "Large suitcases",
             "Tickets",
             "Strollers",
             "Bicycles"
           ],
-          "answerIndex": 0,
-          "explanation": "Ở vế cuối, hành khách được yêu cầu “keep aisles clear of large suitcases.” Cụm “keep aisles clear of” đồng nghĩa với việc không để vali cỡ lớn cản trở lối đi."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-47:3:choice:3",
+            "listening:lr-part4-47:3:choice:2",
+            "listening:lr-part4-47:3:choice:4",
+            "listening:lr-part4-47:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý hành khách tại Sân ga số 2. Chuyến tàu Airport Express lúc 9 giờ 15 sáng hiện đang tiến vào ga. Chuyến tàu này chỉ dừng tại Chợ Trung tâm và Nhà ga số 1 trước khi kết thúc hành trình tại Nhà ga số 2. Quý khách vui lòng đứng phía sau vạch an toàn màu vàng cho đến khi cửa tàu mở hoàn toàn, và giữ cho lối đi thông thoáng, không để vali cỡ lớn cản trở.",
@@ -20494,33 +20788,75 @@
           "choices": [
             "To offer a menu substitution due to an out-of-stock item",
             "To cancel Friday's catering",
+            "To ask for the delivery address",
+            "To confirm payment receipt"
+          ],
+          "answerIndex": 0,
+          "explanation": "Nadia báo nhà cung cấp hết cá hồi xông khói (“our supplier is out of smoked salmon this week”) và hỏi xem có thể đổi sang gà nướng thảo mộc hoặc món cuốn rau củ nướng hay không. Mục đích cuộc gọi là đề xuất đổi món thay thế do hết nguyên liệu, chứ không phải hủy đơn tiệc.",
+          "previousChoices": [
+            "To offer a menu substitution due to an out-of-stock item",
+            "To cancel Friday's catering",
             "To confirm payment receipt",
             "To ask for the delivery address"
           ],
-          "answerIndex": 0,
-          "explanation": "Nadia báo nhà cung cấp hết cá hồi xông khói (“our supplier is out of smoked salmon this week”) và hỏi xem có thể đổi sang gà nướng thảo mộc hoặc món cuốn rau củ nướng hay không. Mục đích cuộc gọi là đề xuất đổi món thay thế do hết nguyên liệu, chứ không phải hủy đơn tiệc."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-48:1:choice:1",
+            "listening:lr-part4-48:1:choice:2",
+            "listening:lr-part4-48:1:choice:4",
+            "listening:lr-part4-48:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How many salmon boxes are affected?",
           "choices": [
+            "Fifteen",
+            "Twelve",
+            "Three",
+            "Fifty"
+          ],
+          "answerIndex": 1,
+          "explanation": "Số lượng suất bị ảnh hưởng được nêu cụ thể: “substitute grilled herb chicken or roasted vegetable wraps for those twelve salmon boxes.” Đúng 12 hộp cá hồi cần đổi món; đừng nhầm với con số 50 (tổng số hộp cơm trưa trong toàn bộ đơn hàng).",
+          "previousChoices": [
             "Twelve",
             "Fifty",
             "Three",
             "Fifteen"
           ],
-          "answerIndex": 0,
-          "explanation": "Số lượng suất bị ảnh hưởng được nêu cụ thể: “substitute grilled herb chicken or roasted vegetable wraps for those twelve salmon boxes.” Đúng 12 hộp cá hồi cần đổi món; đừng nhầm với con số 50 (tổng số hộp cơm trưa trong toàn bộ đơn hàng)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-48:2:choice:4",
+            "listening:lr-part4-48:2:choice:1",
+            "listening:lr-part4-48:2:choice:3",
+            "listening:lr-part4-48:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "By what time should Mr. Brooks call back?",
           "choices": [
+            "5:00 p.m. tomorrow",
+            "9:00 a.m. Monday",
+            "Friday noon",
+            "3:00 p.m. today"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hạn chót gọi lại nằm ở câu kết thúc lời nhắn: “Please call me back at 555-0184 before 3:00 p.m. today.” Do đó ông Brooks cần phản hồi trước 3 giờ chiều hôm nay, không phải trưa thứ Sáu (ngày diễn ra hội thảo).",
+          "previousChoices": [
             "3:00 p.m. today",
             "Friday noon",
             "5:00 p.m. tomorrow",
             "9:00 a.m. Monday"
           ],
-          "answerIndex": 0,
-          "explanation": "Hạn chót gọi lại nằm ở câu kết thúc lời nhắn: “Please call me back at 555-0184 before 3:00 p.m. today.” Do đó ông Brooks cần phản hồi trước 3 giờ chiều hôm nay, không phải trưa thứ Sáu (ngày diễn ra hội thảo)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-48:3:choice:3",
+            "listening:lr-part4-48:3:choice:4",
+            "listening:lr-part4-48:3:choice:2",
+            "listening:lr-part4-48:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là Nadia từ FreshBite Catering gọi cho ông Brooks. Chúng tôi đã nhận được đơn đặt hàng 50 hộp cơm trưa của ông cho buổi hội thảo vào thứ Sáu, nhưng nhà cung cấp của chúng tôi tuần này đã hết cá hồi xông khói. Chúng tôi có thể thay thế 12 hộp cá hồi đó bằng gà nướng thảo mộc hoặc món cuốn rau củ nướng được không? Vui lòng gọi lại cho tôi theo số 555-0184 trước 3 giờ chiều hôm nay.",
@@ -20562,35 +20898,77 @@
         {
           "question": "When will the store close tonight?",
           "choices": [
+            "9:00 p.m.",
+            "10:15 p.m.",
+            "9:45 p.m.",
+            "10:00 p.m."
+          ],
+          "answerIndex": 3,
+          "explanation": "Thông báo phân biệt rõ giờ hiện tại và giờ đóng cửa: “the time is now 9:45 p.m., and our store will close in fifteen minutes at 10:00 p.m.” Cửa hàng sẽ đóng lúc 10 giờ tối nay; 9:45 tối là thời điểm phát loa, còn 9:00 sáng là giờ mở lại ngày mai.",
+          "previousChoices": [
             "10:00 p.m.",
             "9:45 p.m.",
             "9:00 p.m.",
             "10:15 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Thông báo phân biệt rõ giờ hiện tại và giờ đóng cửa: “the time is now 9:45 p.m., and our store will close in fifteen minutes at 10:00 p.m.” Cửa hàng sẽ đóng lúc 10 giờ tối nay; 9:45 tối là thời điểm phát loa, còn 9:00 sáng là giờ mở lại ngày mai."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-49:1:choice:3",
+            "listening:lr-part4-49:1:choice:4",
+            "listening:lr-part4-49:1:choice:2",
+            "listening:lr-part4-49:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where should shoppers pay for their items?",
           "choices": [
+            "Online only",
+            "At the customer service desk",
+            "At the main-floor cash registers",
+            "On the third floor"
+          ],
+          "answerIndex": 2,
+          "explanation": "Khách mua sắm được hướng dẫn địa điểm thanh toán trực tiếp: “Please bring your selections to the cash registers on the main floor.” Quầy thu ngân tầng trệt (“main-floor cash registers”) là nơi thanh toán, không phải tầng ba hay quầy chăm sóc khách hàng.",
+          "previousChoices": [
             "At the main-floor cash registers",
             "On the third floor",
             "At the customer service desk",
             "Online only"
           ],
-          "answerIndex": 0,
-          "explanation": "Khách mua sắm được hướng dẫn địa điểm thanh toán trực tiếp: “Please bring your selections to the cash registers on the main floor.” Quầy thu ngân tầng trệt (“main-floor cash registers”) là nơi thanh toán, không phải tầng ba hay quầy chăm sóc khách hàng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-49:2:choice:4",
+            "listening:lr-part4-49:2:choice:3",
+            "listening:lr-part4-49:2:choice:1",
+            "listening:lr-part4-49:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What event starts tomorrow at 9:00 a.m.?",
           "choices": [
+            "A store inventory shutdown",
+            "A weekend clearance event on home appliances",
+            "A fashion show",
+            "A winter coat giveaway"
+          ],
+          "answerIndex": 1,
+          "explanation": "Thông tin về chương trình sáng hôm sau được nêu rõ: “Tomorrow we reopen at 9:00 a.m. with our weekend clearance event on home appliances.” Đúng là sự kiện xả hàng cuối tuần cho thiết bị gia dụng, không phải buổi trình diễn thời trang hay đóng cửa kiểm kê.",
+          "previousChoices": [
             "A weekend clearance event on home appliances",
             "A fashion show",
             "A winter coat giveaway",
             "A store inventory shutdown"
           ],
-          "answerIndex": 0,
-          "explanation": "Thông tin về chương trình sáng hôm sau được nêu rõ: “Tomorrow we reopen at 9:00 a.m. with our weekend clearance event on home appliances.” Đúng là sự kiện xả hàng cuối tuần cho thiết bị gia dụng, không phải buổi trình diễn thời trang hay đóng cửa kiểm kê."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-49:3:choice:4",
+            "listening:lr-part4-49:3:choice:1",
+            "listening:lr-part4-49:3:choice:2",
+            "listening:lr-part4-49:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý khách đang mua sắm tại Cửa hàng Bách hóa Horizon: hiện giờ là 9 giờ 45 tối, và cửa hàng chúng tôi sẽ đóng cửa sau 15 phút nữa vào lúc 10 giờ tối. Xin vui lòng mang các sản phẩm quý khách đã chọn đến quầy thu ngân ở tầng trệt. Ngày mai chúng tôi sẽ mở cửa trở lại lúc 9 giờ sáng với sự kiện xả hàng cuối tuần dành cho các thiết bị gia dụng. Cảm ơn quý khách đã mua sắm cùng chúng tôi.",
@@ -20632,35 +21010,77 @@
         {
           "question": "What new benefit is being announced?",
           "choices": [
+            "Free cafeteria lunches",
+            "A $50 monthly wellness allowance",
+            "Two extra weeks of leave",
+            "A commuter train pass"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nội dung chính của thông báo nâng cấp phúc lợi được nêu ngay câu thứ hai: “every full-time employee will receive a $50 monthly wellness allowance.” Phúc lợi mới là khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng, không phải bữa trưa miễn phí hay vé tàu đi làm.",
+          "previousChoices": [
             "A $50 monthly wellness allowance",
             "Free cafeteria lunches",
             "Two extra weeks of leave",
             "A commuter train pass"
           ],
-          "answerIndex": 0,
-          "explanation": "Nội dung chính của thông báo nâng cấp phúc lợi được nêu ngay câu thứ hai: “every full-time employee will receive a $50 monthly wellness allowance.” Phúc lợi mới là khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng, không phải bữa trưa miễn phí hay vé tàu đi làm."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-50:1:choice:2",
+            "listening:lr-part4-50:1:choice:1",
+            "listening:lr-part4-50:1:choice:3",
+            "listening:lr-part4-50:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Which expense is eligible under this benefit?",
           "choices": [
             "Gym memberships",
             "Restaurant dinners",
+            "Smartphone bills",
+            "Airline tickets"
+          ],
+          "answerIndex": 0,
+          "explanation": "Trong danh sách các hạng mục được chấp nhận, người nói liệt kê: “gym memberships, yoga classes, or ergonomic home-office gear.” Do đó phí hội viên phòng tập gym thuộc diện hợp lệ; bữa tối nhà hàng, vé máy bay hay hóa đơn điện thoại không được nhắc tới.",
+          "previousChoices": [
+            "Gym memberships",
+            "Restaurant dinners",
             "Airline tickets",
             "Smartphone bills"
           ],
-          "answerIndex": 0,
-          "explanation": "Trong danh sách các hạng mục được chấp nhận, người nói liệt kê: “gym memberships, yoga classes, or ergonomic home-office gear.” Do đó phí hội viên phòng tập gym thuộc diện hợp lệ; bữa tối nhà hàng, vé máy bay hay hóa đơn điện thoại không được nhắc tới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-50:2:choice:1",
+            "listening:lr-part4-50:2:choice:2",
+            "listening:lr-part4-50:2:choice:4",
+            "listening:lr-part4-50:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What is the monthly deadline to upload receipts?",
           "choices": [
+            "The 1st of each month",
+            "December 31",
+            "The 25th of each month",
+            "Every Friday"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hạn chót nộp chứng từ hoàn trả hằng tháng được chỉ rõ: “upload your receipt through the Benefits tab in WorkPortal by the 25th of each month.” Nhân viên cần tải hóa đơn lên trước ngày 25 hằng tháng, không phải ngày mùng 1 hay cuối năm.",
+          "previousChoices": [
             "The 25th of each month",
             "The 1st of each month",
             "Every Friday",
             "December 31"
           ],
-          "answerIndex": 0,
-          "explanation": "Hạn chót nộp chứng từ hoàn trả hằng tháng được chỉ rõ: “upload your receipt through the Benefits tab in WorkPortal by the 25th of each month.” Nhân viên cần tải hóa đơn lên trước ngày 25 hằng tháng, không phải ngày mùng 1 hay cuối năm."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-50:3:choice:2",
+            "listening:lr-part4-50:3:choice:4",
+            "listening:lr-part4-50:3:choice:1",
+            "listening:lr-part4-50:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào buổi sáng tất cả mọi người. Là một phần trong chương trình nâng cấp phúc lợi thường niên của chúng ta, bắt đầu từ tháng tới, mỗi nhân viên toàn thời gian sẽ nhận được khoản trợ cấp chăm sóc sức khỏe 50 đô la mỗi tháng. Các bạn có thể sử dụng khoản này cho thẻ hội viên phòng tập gym, các lớp học yoga hoặc thiết bị làm việc tại nhà chuẩn công thái học. Chỉ cần tải hóa đơn của bạn lên qua thẻ Phúc lợi (Benefits) trên WorkPortal trước ngày 25 hằng tháng để được hoàn trả tự động qua bảng lương.",
@@ -20702,35 +21122,77 @@
         {
           "question": "What is displayed in the center case?",
           "choices": [
+            "Silk maps",
+            "A 19th-century brass compass",
+            "Shipyard blueprints",
+            "Gold coins"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu thứ hai mô tả trực tiếp hiện vật nằm giữa phòng: “In the center display case, you’ll see a 19th-century brass compass.” Chiếc la bàn bằng đồng thế kỷ 19 là hiện vật ở tủ chính giữa; các tấm bản đồ lụa nằm dọc bức tường bên trái.",
+          "previousChoices": [
             "A 19th-century brass compass",
             "Silk maps",
             "Shipyard blueprints",
             "Gold coins"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu thứ hai mô tả trực tiếp hiện vật nằm giữa phòng: “In the center display case, you’ll see a 19th-century brass compass.” Chiếc la bàn bằng đồng thế kỷ 19 là hiện vật ở tủ chính giữa; các tấm bản đồ lụa nằm dọc bức tường bên trái."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-51:1:choice:2",
+            "listening:lr-part4-51:1:choice:1",
+            "listening:lr-part4-51:1:choice:3",
+            "listening:lr-part4-51:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why is flash photography prohibited?",
           "choices": [
+            "To avoid disturbing staff",
+            "To save electricity",
+            "Because of glass glare",
+            "To protect delicate silk maps"
+          ],
+          "answerIndex": 3,
+          "explanation": "Lý do cấm chụp ảnh dùng đèn flash được giải thích rõ: “flash photography is prohibited to protect the delicate silk maps along the left wall.” Quy định này nhằm bảo vệ những tấm bản đồ lụa mỏng manh, không phải để tiết kiệm điện hay tránh làm phiền nhân viên.",
+          "previousChoices": [
             "To protect delicate silk maps",
             "To avoid disturbing staff",
             "Because of glass glare",
             "To save electricity"
           ],
-          "answerIndex": 0,
-          "explanation": "Lý do cấm chụp ảnh dùng đèn flash được giải thích rõ: “flash photography is prohibited to protect the delicate silk maps along the left wall.” Quy định này nhằm bảo vệ những tấm bản đồ lụa mỏng manh, không phải để tiết kiệm điện hay tránh làm phiền nhân viên."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-51:2:choice:2",
+            "listening:lr-part4-51:2:choice:4",
+            "listening:lr-part4-51:2:choice:3",
+            "listening:lr-part4-51:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How do visitors reach the interactive shipyard exhibit?",
           "choices": [
             "Take the stairs on the right",
+            "Use the south elevator",
+            "Exit through the left wall",
+            "Walk back to Gallery 1"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hướng dẫn di chuyển tới khu triển lãm tiếp theo nằm ở câu cuối: “take the stairs on your right down to the interactive shipyard exhibit.” Du khách cần đi cầu thang bên tay phải xuống dưới, không dùng thang máy phía nam hay quay lại Phòng 1.",
+          "previousChoices": [
+            "Take the stairs on the right",
             "Exit through the left wall",
             "Use the south elevator",
             "Walk back to Gallery 1"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng dẫn di chuyển tới khu triển lãm tiếp theo nằm ở câu cuối: “take the stairs on your right down to the interactive shipyard exhibit.” Du khách cần đi cầu thang bên tay phải xuống dưới, không dùng thang máy phía nam hay quay lại Phòng 1."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-51:3:choice:1",
+            "listening:lr-part4-51:3:choice:3",
+            "listening:lr-part4-51:3:choice:2",
+            "listening:lr-part4-51:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách đến với Phòng trưng bày số 4: Lịch sử Thương mại Hàng hải. Trong tủ kính trưng bày ở chính giữa, quý khách sẽ thấy một chiếc la bàn bằng đồng từ thế kỷ 19 được trục vớt từ một con tàu buôn. Xin lưu ý rằng việc chụp ảnh có đèn flash bị nghiêm cấm nhằm bảo vệ các tấm bản đồ bằng lụa mỏng manh dọc theo bức tường bên trái. Khi tham quan xong tại đây, quý khách hãy đi theo cầu thang bên tay phải xuống khu triển lãm tương tác về xưởng đóng tàu.",
@@ -20772,35 +21234,77 @@
         {
           "question": "When will the portal upgrade take place?",
           "choices": [
+            "Sunday noon",
+            "Friday at 5:00 p.m.",
+            "Monday morning",
+            "Saturday at 11:00 p.m."
+          ],
+          "answerIndex": 3,
+          "explanation": "Thời điểm bảo trì hệ thống được ấn định ngay câu thứ hai: “This Saturday at 11:00 p.m., we will upgrade our single sign-on portal.” Cần phân biệt: 11 giờ tối thứ Bảy là lúc nâng cấp cổng đăng nhập, còn sáng thứ Hai là lúc nhân viên đăng nhập và đổi mật khẩu mới.",
+          "previousChoices": [
             "Saturday at 11:00 p.m.",
             "Monday morning",
             "Friday at 5:00 p.m.",
             "Sunday noon"
           ],
-          "answerIndex": 0,
-          "explanation": "Thời điểm bảo trì hệ thống được ấn định ngay câu thứ hai: “This Saturday at 11:00 p.m., we will upgrade our single sign-on portal.” Cần phân biệt: 11 giờ tối thứ Bảy là lúc nâng cấp cổng đăng nhập, còn sáng thứ Hai là lúc nhân viên đăng nhập và đổi mật khẩu mới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-52:1:choice:4",
+            "listening:lr-part4-52:1:choice:3",
+            "listening:lr-part4-52:1:choice:2",
+            "listening:lr-part4-52:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What is required for the new password?",
           "choices": [
             "12 characters including at least one symbol",
             "8 digits only",
+            "No numbers allowed",
+            "Your employee ID"
+          ],
+          "answerIndex": 0,
+          "explanation": "Yêu cầu mật khẩu mới được nêu chi tiết: “create a new 12-character password including at least one symbol.” Như vậy mật khẩu phải dài 12 ký tự và chứa ít nhất một ký hiệu đặc biệt, đồng thời không được trùng với mật khẩu đã dùng trong năm qua.",
+          "previousChoices": [
+            "12 characters including at least one symbol",
+            "8 digits only",
             "Your employee ID",
             "No numbers allowed"
           ],
-          "answerIndex": 0,
-          "explanation": "Yêu cầu mật khẩu mới được nêu chi tiết: “create a new 12-character password including at least one symbol.” Như vậy mật khẩu phải dài 12 ký tự và chứa ít nhất một ký hiệu đặc biệt, đồng thời không được trùng với mật khẩu đã dùng trong năm qua."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-52:2:choice:1",
+            "listening:lr-part4-52:2:choice:2",
+            "listening:lr-part4-52:2:choice:4",
+            "listening:lr-part4-52:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should employees do if they get locked out?",
           "choices": [
+            "Create a new account",
+            "Call extension 100",
+            "Email the CEO",
+            "Wait 24 hours"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hướng xử lý khi tài khoản gặp sự cố khóa đăng nhập nằm ở câu kết: “If you get locked out, call the IT helpdesk on extension 100.” Nhân viên chỉ cần gọi số máy lẻ 100 để được hỗ trợ, thay vì chờ 24 giờ hay tạo tài khoản mới.",
+          "previousChoices": [
             "Call extension 100",
             "Email the CEO",
             "Create a new account",
             "Wait 24 hours"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng xử lý khi tài khoản gặp sự cố khóa đăng nhập nằm ở câu kết: “If you get locked out, call the IT helpdesk on extension 100.” Nhân viên chỉ cần gọi số máy lẻ 100 để được hỗ trợ, thay vì chờ 24 giờ hay tạo tài khoản mới."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-52:3:choice:3",
+            "listening:lr-part4-52:3:choice:1",
+            "listening:lr-part4-52:3:choice:2",
+            "listening:lr-part4-52:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Đây là thông báo tự động từ bộ phận Công nghệ Thông tin Tập đoàn (Corporate IT). Vào 11 giờ tối thứ Bảy tuần này, chúng tôi sẽ tiến hành nâng cấp cổng đăng nhập một lần. Khi đăng nhập vào sáng thứ Hai, bạn sẽ được nhắc tạo một mật khẩu mới gồm 12 ký tự có chứa ít nhất một ký hiệu đặc biệt. Các mật khẩu đã sử dụng trong vòng một năm qua sẽ không thể dùng lại. Nếu tài khoản bị khóa, hãy gọi đến bàn hỗ trợ IT theo số máy lẻ 100.",
@@ -20842,35 +21346,77 @@
         {
           "question": "What must visitors put on before entering the floor?",
           "choices": [
+            "Earplugs only",
+            "Hard hats and steel boots",
+            "Safety glasses and high-visibility vests",
+            "Lab coats and gloves"
+          ],
+          "answerIndex": 2,
+          "explanation": "Quy định an toàn trước khi bước vào khu sản xuất được nêu rõ: “please put on the safety glasses and high-visibility vests provided at the rack.” Khách tham quan phải đeo kính bảo hộ và mặc áo phản quang; không có yêu cầu mũ cứng hay áo khoác phòng thí nghiệm.",
+          "previousChoices": [
             "Safety glasses and high-visibility vests",
             "Hard hats and steel boots",
             "Lab coats and gloves",
             "Earplugs only"
           ],
-          "answerIndex": 0,
-          "explanation": "Quy định an toàn trước khi bước vào khu sản xuất được nêu rõ: “please put on the safety glasses and high-visibility vests provided at the rack.” Khách tham quan phải đeo kính bảo hộ và mặc áo phản quang; không có yêu cầu mũ cứng hay áo khoác phòng thí nghiệm."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-53:1:choice:4",
+            "listening:lr-part4-53:1:choice:2",
+            "listening:lr-part4-53:1:choice:1",
+            "listening:lr-part4-53:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How long is the factory tour?",
           "choices": [
+            "90 minutes",
+            "60 minutes",
+            "30 minutes",
+            "40 minutes"
+          ],
+          "answerIndex": 3,
+          "explanation": "Thời lượng chuyến tham quan nằm ở câu cuối: “Our tour will last 40 minutes.” Thông tin trực tiếp và chính xác là 40 phút, không phải 30, 60 hay 90 phút.",
+          "previousChoices": [
             "40 minutes",
             "30 minutes",
             "60 minutes",
             "90 minutes"
           ],
-          "answerIndex": 0,
-          "explanation": "Thời lượng chuyến tham quan nằm ở câu cuối: “Our tour will last 40 minutes.” Thông tin trực tiếp và chính xác là 40 phút, không phải 30, 60 hay 90 phút."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-53:2:choice:4",
+            "listening:lr-part4-53:2:choice:3",
+            "listening:lr-part4-53:2:choice:2",
+            "listening:lr-part4-53:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where does the tour conclude?",
           "choices": [
             "In the Innovation Showroom",
+            "In the cafeteria",
+            "At the parking gate",
+            "At the loading dock"
+          ],
+          "answerIndex": 0,
+          "explanation": "Điểm kết thúc chuyến đi cũng được nêu trong câu cuối: “ending in the Innovation Showroom where you can test our latest electric model.” Do đó đoàn sẽ dừng lại ở Phòng trưng bày Đổi mới, không phải bến bốc hàng hay căn-tin.",
+          "previousChoices": [
+            "In the Innovation Showroom",
             "At the loading dock",
             "In the cafeteria",
             "At the parking gate"
           ],
-          "answerIndex": 0,
-          "explanation": "Điểm kết thúc chuyến đi cũng được nêu trong câu cuối: “ending in the Innovation Showroom where you can test our latest electric model.” Do đó đoàn sẽ dừng lại ở Phòng trưng bày Đổi mới, không phải bến bốc hàng hay căn-tin."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-53:3:choice:1",
+            "listening:lr-part4-53:3:choice:3",
+            "listening:lr-part4-53:3:choice:4",
+            "listening:lr-part4-53:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách đến với Nhà máy Lắp ráp của Zenith Motors. Trước khi bước vào khu vực sàn nhà xưởng, xin vui lòng đeo kính bảo hộ và mặc áo gi-lê phản quang được cung cấp sẵn tại giá treo. Luôn đi bên trong các làn đường màu xanh lá dành cho người đi bộ và giữ tay tránh xa các băng chuyền đang chuyển động. Chuyến tham quan của chúng ta sẽ kéo dài 40 phút và kết thúc tại Phòng trưng bày Đổi mới, nơi quý khách có thể trải nghiệm thử mẫu xe điện mới nhất của chúng tôi.",
@@ -22462,35 +23008,77 @@
         {
           "question": "How long is the ferry crossing?",
           "choices": [
+            "45 minutes",
+            "25 minutes",
+            "30 minutes",
+            "10 minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "Thời gian di chuyển qua biển được thông báo ngay câu thứ hai: “Our crossing takes 25 minutes.” Chuyến phà mất đúng 25 phút; cần tránh nhầm với con số 10:30 sáng (giờ phà khởi hành).",
+          "previousChoices": [
             "25 minutes",
             "10 minutes",
             "30 minutes",
             "45 minutes"
           ],
-          "answerIndex": 0,
-          "explanation": "Thời gian di chuyển qua biển được thông báo ngay câu thứ hai: “Our crossing takes 25 minutes.” Chuyến phà mất đúng 25 phút; cần tránh nhầm với con số 10:30 sáng (giờ phà khởi hành)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-54:1:choice:4",
+            "listening:lr-part4-54:1:choice:1",
+            "listening:lr-part4-54:1:choice:3",
+            "listening:lr-part4-54:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where can passengers buy coffee?",
           "choices": [
+            "On the gangway",
+            "Below the benches",
+            "At North Pier",
+            "At the upper-deck kiosk"
+          ],
+          "answerIndex": 3,
+          "explanation": "Vị trí quầy bán đồ uống nóng được nêu cụ thể: “hot coffee and snacks are available at the upper-deck kiosk.” Hành khách có thể mua cà phê tại quầy trên boong trên; bên dưới ghế dài là nơi cất áo phao.",
+          "previousChoices": [
             "At the upper-deck kiosk",
             "At North Pier",
             "Below the benches",
             "On the gangway"
           ],
-          "answerIndex": 0,
-          "explanation": "Vị trí quầy bán đồ uống nóng được nêu cụ thể: “hot coffee and snacks are available at the upper-deck kiosk.” Hành khách có thể mua cà phê tại quầy trên boong trên; bên dưới ghế dài là nơi cất áo phao."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-54:2:choice:4",
+            "listening:lr-part4-54:2:choice:3",
+            "listening:lr-part4-54:2:choice:2",
+            "listening:lr-part4-54:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When may passengers stand up to exit?",
           "choices": [
+            "Five minutes before arrival",
+            "Before 10:30 a.m.",
+            "After the crew secures the gangway",
+            "At any time"
+          ],
+          "answerIndex": 2,
+          "explanation": "Quy định an toàn khi cập bến nằm ở câu kết: “Please remain seated until the crew secures the gangway at North Pier.” Do đó hành khách chỉ được đứng dậy rời chỗ sau khi thủy thủ đoàn cố định xong cầu dẫn hành khách, không phải sớm hơn 5 phút.",
+          "previousChoices": [
             "After the crew secures the gangway",
             "Five minutes before arrival",
             "At any time",
             "Before 10:30 a.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Quy định an toàn khi cập bến nằm ở câu kết: “Please remain seated until the crew secures the gangway at North Pier.” Do đó hành khách chỉ được đứng dậy rời chỗ sau khi thủy thủ đoàn cố định xong cầu dẫn hành khách, không phải sớm hơn 5 phút."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-54:3:choice:2",
+            "listening:lr-part4-54:3:choice:4",
+            "listening:lr-part4-54:3:choice:1",
+            "listening:lr-part4-54:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mừng quý khách lên chuyến phà tốc hành Harbor Express lúc 10 giờ 30 sáng đi Đảo Bắc. Chuyến vượt biển của chúng ta mất 25 phút. Áo phao được cất giữ bên dưới mỗi hàng ghế dài, đồng thời cà phê nóng và đồ ăn nhẹ có bán tại quầy ở boong trên. Xin vui lòng tiếp tục ngồi yên tại chỗ cho đến khi thủy thủ đoàn cố định xong cầu dẫn hành khách tại Bến Bắc (North Pier).",
@@ -22532,35 +23120,77 @@
         {
           "question": "When is Ms. Taylor's appointment?",
           "choices": [
+            "Thursday morning",
+            "Today at 5:00 p.m.",
+            "Wednesday at 2:30 p.m.",
+            "Friday at 2:30 p.m."
+          ],
+          "answerIndex": 2,
+          "explanation": "Lời nhắc từ Nha khoa Oakwood nêu rõ lịch hẹn: “You are scheduled for a routine checkup tomorrow, Wednesday at 2:30 p.m. with Dr. Nguyen.” Mốc 5:00 chiều hôm nay là hạn chót gọi đổi lịch, không phải giờ khám.",
+          "previousChoices": [
             "Wednesday at 2:30 p.m.",
             "Today at 5:00 p.m.",
             "Thursday morning",
             "Friday at 2:30 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Lời nhắc từ Nha khoa Oakwood nêu rõ lịch hẹn: “You are scheduled for a routine checkup tomorrow, Wednesday at 2:30 p.m. with Dr. Nguyen.” Mốc 5:00 chiều hôm nay là hạn chót gọi đổi lịch, không phải giờ khám."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-55:1:choice:3",
+            "listening:lr-part4-55:1:choice:2",
+            "listening:lr-part4-55:1:choice:1",
+            "listening:lr-part4-55:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why should she arrive ten minutes early?",
           "choices": [
             "To update her insurance form",
+            "To meet a new receptionist",
+            "To take X-rays",
+            "To pay a deposit"
+          ],
+          "answerIndex": 0,
+          "explanation": "Lý do cần có mặt sớm 10 phút được nói trực tiếp: “Please arrive ten minutes early to update your insurance form.” Cô Taylor cần cập nhật biểu mẫu bảo hiểm, không phải chụp X-quang hay đặt cọc.",
+          "previousChoices": [
+            "To update her insurance form",
             "To take X-rays",
             "To pay a deposit",
             "To meet a new receptionist"
           ],
-          "answerIndex": 0,
-          "explanation": "Lý do cần có mặt sớm 10 phút được nói trực tiếp: “Please arrive ten minutes early to update your insurance form.” Cô Taylor cần cập nhật biểu mẫu bảo hiểm, không phải chụp X-quang hay đặt cọc."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-55:2:choice:1",
+            "listening:lr-part4-55:2:choice:4",
+            "listening:lr-part4-55:2:choice:2",
+            "listening:lr-part4-55:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What should she bring with her?",
           "choices": [
+            "Cash only",
+            "A referral letter",
+            "Old dental records",
+            "A photo ID"
+          ],
+          "answerIndex": 3,
+          "explanation": "Vật dụng được dặn mang theo nằm ở cuối câu thứ ba: “remember to bring your photo ID.” Cô ấy cần mang giấy tờ tùy thân có ảnh, không đề cập đến hồ sơ nha khoa cũ hay thư giới thiệu.",
+          "previousChoices": [
             "A photo ID",
             "Old dental records",
             "Cash only",
             "A referral letter"
           ],
-          "answerIndex": 0,
-          "explanation": "Vật dụng được dặn mang theo nằm ở cuối câu thứ ba: “remember to bring your photo ID.” Cô ấy cần mang giấy tờ tùy thân có ảnh, không đề cập đến hồ sơ nha khoa cũ hay thư giới thiệu."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-55:3:choice:3",
+            "listening:lr-part4-55:3:choice:4",
+            "listening:lr-part4-55:3:choice:2",
+            "listening:lr-part4-55:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin chào, đây là lời nhắc lịch hẹn từ Phòng khám Nha khoa Oakwood gửi tới cô Taylor. Cô có lịch khám kiểm tra định kỳ vào ngày mai, thứ Tư lúc 2 giờ 30 chiều với bác sĩ Nguyễn. Vui lòng đến sớm mười phút để cập nhật biểu mẫu bảo hiểm của cô, và nhớ mang theo giấy tờ tùy thân có ảnh. Nếu cô cần đổi lịch hẹn, vui lòng gọi số 555-0166 trước 5 giờ chiều hôm nay.",
@@ -22602,35 +23232,77 @@
         {
           "question": "Where were the new recycling stations placed?",
           "choices": [
+            "Outside the front gate",
+            "On the rooftop",
+            "In the parking garage",
+            "In every break room"
+          ],
+          "answerIndex": 3,
+          "explanation": "Vị trí bố trí trạm phân loại rác được nêu rõ ngay câu thứ hai: “we’ve placed three-color recycling stations in every break room.” Các trạm nằm ở mọi phòng nghỉ của văn phòng, không phải bãi đỗ xe hay sân thượng.",
+          "previousChoices": [
             "In every break room",
             "In the parking garage",
             "Outside the front gate",
             "On the rooftop"
           ],
-          "answerIndex": 0,
-          "explanation": "Vị trí bố trí trạm phân loại rác được nêu rõ ngay câu thứ hai: “we’ve placed three-color recycling stations in every break room.” Các trạm nằm ở mọi phòng nghỉ của văn phòng, không phải bãi đỗ xe hay sân thượng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-56:1:choice:3",
+            "listening:lr-part4-56:1:choice:4",
+            "listening:lr-part4-56:1:choice:2",
+            "listening:lr-part4-56:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Which bin is for paper?",
           "choices": [
+            "The gray bin",
+            "The blue bin",
+            "The yellow bin",
+            "The green bin"
+          ],
+          "answerIndex": 1,
+          "explanation": "Quy ước màu sắc cho từng loại rác được liệt kê cụ thể: “blue for paper, green for glass and cans, and gray for general waste.” Thùng màu xanh dương dùng cho giấy; xanh lá dành cho thủy tinh và lon, còn xám dành cho rác thông thường.",
+          "previousChoices": [
             "The blue bin",
             "The green bin",
             "The gray bin",
             "The yellow bin"
           ],
-          "answerIndex": 0,
-          "explanation": "Quy ước màu sắc cho từng loại rác được liệt kê cụ thể: “blue for paper, green for glass and cans, and gray for general waste.” Thùng màu xanh dương dùng cho giấy; xanh lá dành cho thủy tinh và lon, còn xám dành cho rác thông thường."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-56:2:choice:3",
+            "listening:lr-part4-56:2:choice:1",
+            "listening:lr-part4-56:2:choice:4",
+            "listening:lr-part4-56:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What are staff asked to do before recycling food containers?",
           "choices": [
             "Rinse them",
+            "Leave them on desks",
+            "Remove all labels",
+            "Crush them flat"
+          ],
+          "answerIndex": 0,
+          "explanation": "Yêu cầu trước khi vứt hộp đựng thực phẩm và cốc cà phê nằm ở câu cuối: “Please rinse coffee cups and food containers before dropping them into the green bin.” Nhân viên cần tráng sạch chúng để tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế, chứ không phải ép dẹp hay gỡ nhãn.",
+          "previousChoices": [
+            "Rinse them",
             "Crush them flat",
             "Remove all labels",
             "Leave them on desks"
           ],
-          "answerIndex": 0,
-          "explanation": "Yêu cầu trước khi vứt hộp đựng thực phẩm và cốc cà phê nằm ở câu cuối: “Please rinse coffee cups and food containers before dropping them into the green bin.” Nhân viên cần tráng sạch chúng để tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế, chứ không phải ép dẹp hay gỡ nhãn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-56:3:choice:1",
+            "listening:lr-part4-56:3:choice:4",
+            "listening:lr-part4-56:3:choice:3",
+            "listening:lr-part4-56:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mọi người, tôi có một thông báo nhanh về sáng kiến văn phòng xanh của chúng ta. Bắt đầu từ hôm nay, chúng tôi đã bố trí các trạm phân loại rác tái chế ba màu tại mọi phòng nghỉ: màu xanh dương cho giấy, màu xanh lá cho thủy tinh và lon, và màu xám cho rác thải thông thường. Xin vui lòng tráng sạch cốc cà phê và hộp đựng thực phẩm trước khi bỏ vào thùng màu xanh lá để chúng ta tránh làm nhiễm bẩn toàn bộ mẻ rác tái chế.",
@@ -22672,35 +23344,77 @@
         {
           "question": "What product is being advertised?",
           "choices": [
+            "A bank loan",
+            "Tax consulting",
+            "A physical paper shredder",
+            "Accounting software"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu thứ hai giới thiệu tên và loại sản phẩm quảng cáo: “Try CloudBooks Accounting!” kèm tính năng quét hóa đơn trên điện thoại và đồng bộ ngân hàng. Đây là phần mềm kế toán (“accounting software”), không phải máy hủy giấy hay khoản vay ngân hàng.",
+          "previousChoices": [
             "Accounting software",
             "A physical paper shredder",
             "A bank loan",
             "Tax consulting"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu thứ hai giới thiệu tên và loại sản phẩm quảng cáo: “Try CloudBooks Accounting!” kèm tính năng quét hóa đơn trên điện thoại và đồng bộ ngân hàng. Đây là phần mềm kế toán (“accounting software”), không phải máy hủy giấy hay khoản vay ngân hàng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-57:1:choice:3",
+            "listening:lr-part4-57:1:choice:4",
+            "listening:lr-part4-57:1:choice:2",
+            "listening:lr-part4-57:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How does the app record receipt details?",
           "choices": [
+            "By mailing paper envelopes",
+            "By scanning a photo taken on a phone",
+            "Through fax machines",
+            "Via manual phone calls"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cách ứng dụng lưu thông tin hóa đơn được mô tả rõ: “Snap a photo of any receipt on your phone and our smart scanner logs the date, vendor, and tax automatically.” Cụm “Snap a photo… smart scanner logs” khớp chính xác với việc quét ảnh chụp trên điện thoại.",
+          "previousChoices": [
             "By scanning a photo taken on a phone",
             "By mailing paper envelopes",
             "Via manual phone calls",
             "Through fax machines"
           ],
-          "answerIndex": 0,
-          "explanation": "Cách ứng dụng lưu thông tin hóa đơn được mô tả rõ: “Snap a photo of any receipt on your phone and our smart scanner logs the date, vendor, and tax automatically.” Cụm “Snap a photo… smart scanner logs” khớp chính xác với việc quét ảnh chụp trên điện thoại."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-57:2:choice:2",
+            "listening:lr-part4-57:2:choice:1",
+            "listening:lr-part4-57:2:choice:4",
+            "listening:lr-part4-57:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What is NOT required for the 30-day free trial?",
           "choices": [
+            "Internet access",
+            "A smartphone",
+            "A credit card",
+            "An email address"
+          ],
+          "answerIndex": 2,
+          "explanation": "Điều kiện dùng thử miễn phí 30 ngày nhấn mạnh yếu tố không bắt buộc: “no credit card required.” Vì vậy thẻ tín dụng là thứ KHÔNG cần cung cấp khi đăng ký dùng thử, khác với điện thoại thông minh dùng để chụp hóa đơn.",
+          "previousChoices": [
             "A credit card",
             "A smartphone",
             "An email address",
             "Internet access"
           ],
-          "answerIndex": 0,
-          "explanation": "Điều kiện dùng thử miễn phí 30 ngày nhấn mạnh yếu tố không bắt buộc: “no credit card required.” Vì vậy thẻ tín dụng là thứ KHÔNG cần cung cấp khi đăng ký dùng thử, khác với điện thoại thông minh dùng để chụp hóa đơn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-57:3:choice:4",
+            "listening:lr-part4-57:3:choice:2",
+            "listening:lr-part4-57:3:choice:1",
+            "listening:lr-part4-57:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Bạn đã mệt mỏi vì phải tìm kiếm các hóa đơn giấy mỗi mùa kê khai thuế? Hãy dùng thử phần mềm CloudBooks Accounting! Chỉ cần chụp ảnh bất kỳ hóa đơn nào bằng điện thoại của bạn và máy quét thông minh của chúng tôi sẽ tự động ghi lại ngày tháng, nhà cung cấp và tiền thuế. Phần mềm đồng bộ trực tiếp với hơn 300 ngân hàng. Hãy đăng ký ngay tuần này để dùng thử miễn phí 30 ngày — không yêu cầu thẻ tín dụng — tại địa chỉ cloudbooks.example.",
@@ -22742,35 +23456,77 @@
         {
           "question": "When does the opening keynote start?",
           "choices": [
+            "12:00 p.m.",
+            "9:30 a.m.",
+            "9:00 a.m.",
+            "2:00 p.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Thời điểm mở màn sự kiện nằm ở câu thứ hai: “Before our opening keynote begins at 9:30 a.m., please silence all mobile phones.” Bài phát biểu khai mạc bắt đầu lúc 9:30 sáng; 12:00 trưa đến 2:00 chiều là khung giờ ăn trưa.",
+          "previousChoices": [
             "9:30 a.m.",
             "9:00 a.m.",
             "12:00 p.m.",
             "2:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Thời điểm mở màn sự kiện nằm ở câu thứ hai: “Before our opening keynote begins at 9:30 a.m., please silence all mobile phones.” Bài phát biểu khai mạc bắt đầu lúc 9:30 sáng; 12:00 trưa đến 2:00 chiều là khung giờ ăn trưa."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-58:1:choice:3",
+            "listening:lr-part4-58:1:choice:1",
+            "listening:lr-part4-58:1:choice:2",
+            "listening:lr-part4-58:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where can attendees use their lunch vouchers?",
           "choices": [
+            "At Booth 105",
+            "At nearby hotels",
+            "At food trucks in the East Courtyard",
+            "In the Main Auditorium"
+          ],
+          "answerIndex": 2,
+          "explanation": "Địa điểm sử dụng phiếu ăn trưa được chỉ dẫn trực tiếp: “Lunch vouchers in your welcome folder are valid at any food truck in the East Courtyard.” Người tham dự dùng phiếu tại các xe đồ ăn ở Sân Đông, không phải Gian 105 hay khách sạn lân cận.",
+          "previousChoices": [
             "At food trucks in the East Courtyard",
             "At Booth 105",
             "In the Main Auditorium",
             "At nearby hotels"
           ],
-          "answerIndex": 0,
-          "explanation": "Địa điểm sử dụng phiếu ăn trưa được chỉ dẫn trực tiếp: “Lunch vouchers in your welcome folder are valid at any food truck in the East Courtyard.” Người tham dự dùng phiếu tại các xe đồ ăn ở Sân Đông, không phải Gian 105 hay khách sạn lân cận."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-58:2:choice:2",
+            "listening:lr-part4-58:2:choice:4",
+            "listening:lr-part4-58:2:choice:1",
+            "listening:lr-part4-58:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What happens at Booth 105 after lunch?",
           "choices": [
+            "A raffle drawing",
+            "A keynote speech",
+            "Badge pickup",
+            "A live 3D-printing demonstration"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hoạt động diễn ra ngay sau bữa trưa được nêu ở câu cuối: “don’t miss the live 3D-printing demo at Booth 105 right after lunch.” Gian 105 sẽ có buổi trình diễn in 3D trực tiếp, không phải phát thẻ đeo hay bốc thăm trúng thưởng.",
+          "previousChoices": [
             "A live 3D-printing demonstration",
             "Badge pickup",
             "A keynote speech",
             "A raffle drawing"
           ],
-          "answerIndex": 0,
-          "explanation": "Hoạt động diễn ra ngay sau bữa trưa được nêu ở câu cuối: “don’t miss the live 3D-printing demo at Booth 105 right after lunch.” Gian 105 sẽ có buổi trình diễn in 3D trực tiếp, không phải phát thẻ đeo hay bốc thăm trúng thưởng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-58:3:choice:4",
+            "listening:lr-part4-58:3:choice:3",
+            "listening:lr-part4-58:3:choice:2",
+            "listening:lr-part4-58:3:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào buổi sáng và chào mừng tới Triển lãm Đổi mới Thiết kế! Trước bài phát biểu khai mạc lúc 9:30 sáng, vui lòng tắt chuông điện thoại. Phiếu ăn trưa dùng được tại mọi xe đồ ăn ở Sân Đông từ 12h đến 2h chiều. Đừng bỏ lỡ trình diễn in 3D tại Gian 105 ngay sau bữa trưa.",
@@ -22813,34 +23569,76 @@
           "question": "Which items are 20% off today?",
           "choices": [
             "Wireless headphones and Bluetooth speakers",
+            "Desktop monitors",
+            "All laptops",
+            "Protective sleeves"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chương trình giảm giá 20% chỉ áp dụng cho đúng hai nhóm sản phẩm: “all wireless headphones and Bluetooth speakers are 20% off in Aisle 4.” Cần phân biệt rõ: máy tính xách tay không giảm 20% mà tặng túi chống sốc khi mua trên 700 đô la.",
+          "previousChoices": [
+            "Wireless headphones and Bluetooth speakers",
             "All laptops",
             "Protective sleeves",
             "Desktop monitors"
           ],
-          "answerIndex": 0,
-          "explanation": "Chương trình giảm giá 20% chỉ áp dụng cho đúng hai nhóm sản phẩm: “all wireless headphones and Bluetooth speakers are 20% off in Aisle 4.” Cần phân biệt rõ: máy tính xách tay không giảm 20% mà tặng túi chống sốc khi mua trên 700 đô la."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-59:1:choice:1",
+            "listening:lr-part4-59:1:choice:4",
+            "listening:lr-part4-59:1:choice:2",
+            "listening:lr-part4-59:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where are the discounted items located?",
           "choices": [
+            "In Aisle 1",
+            "In Aisle 4",
+            "At the Green Desk",
+            "Near the exit"
+          ],
+          "answerIndex": 1,
+          "explanation": "Vị trí bày bán các mặt hàng giảm 20% được nêu ngay cuối câu thứ hai: “in Aisle 4.” Quầy Xanh (“Green Desk”) là nơi chuyên viên kỹ thuật hỗ trợ so sánh mẫu và chuyển dữ liệu, không phải kệ hàng giảm giá.",
+          "previousChoices": [
             "In Aisle 4",
             "At the Green Desk",
             "Near the exit",
             "In Aisle 1"
           ],
-          "answerIndex": 0,
-          "explanation": "Vị trí bày bán các mặt hàng giảm 20% được nêu ngay cuối câu thứ hai: “in Aisle 4.” Quầy Xanh (“Green Desk”) là nơi chuyên viên kỹ thuật hỗ trợ so sánh mẫu và chuyển dữ liệu, không phải kệ hàng giảm giá."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-59:2:choice:4",
+            "listening:lr-part4-59:2:choice:1",
+            "listening:lr-part4-59:2:choice:2",
+            "listening:lr-part4-59:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What do buyers of laptops over $700 receive?",
           "choices": [
+            "Free headphones",
+            "A 20% cash rebate",
+            "A free protective sleeve",
+            "A 3-year warranty"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ưu đãi đi kèm khi mua máy tính xách tay trên 700 đô la nằm ở câu thứ ba: “receive a free protective sleeve at checkout.” Khách hàng sẽ nhận miễn phí một túi chống sốc bảo vệ, không phải hoàn tiền 20% hay bảo hành 3 năm.",
+          "previousChoices": [
             "A free protective sleeve",
             "A 20% cash rebate",
             "Free headphones",
             "A 3-year warranty"
           ],
-          "answerIndex": 0,
-          "explanation": "Ưu đãi đi kèm khi mua máy tính xách tay trên 700 đô la nằm ở câu thứ ba: “receive a free protective sleeve at checkout.” Khách hàng sẽ nhận miễn phí một túi chống sốc bảo vệ, không phải hoàn tiền 20% hay bảo hành 3 năm."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-59:3:choice:3",
+            "listening:lr-part4-59:3:choice:2",
+            "listening:lr-part4-59:3:choice:1",
+            "listening:lr-part4-59:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý khách đang mua sắm tại TechZone! Chỉ duy nhất trong hôm nay, tất cả tai nghe không dây và loa Bluetooth đều được giảm giá 20% tại Lối đi số 4. Ngoài ra, khách hàng mua bất kỳ máy tính xách tay nào có giá trên 700 đô la sẽ được tặng kèm miễn phí một túi chống sốc bảo vệ tại quầy thanh toán. Các chuyên viên kỹ thuật của chúng tôi tại Quầy Xanh (Green Desk) luôn sẵn lòng hỗ trợ quý khách so sánh các mẫu máy hoặc chuyển dữ liệu từ thiết bị cũ sang.",
@@ -22883,34 +23681,76 @@
           "question": "Why was baggage claim moved to Carousel 7?",
           "choices": [
             "Because of a belt inspection on Carousel 3",
+            "Because Exit B is closed",
+            "To accommodate a larger plane",
+            "Due to bad weather"
+          ],
+          "answerIndex": 0,
+          "explanation": "Thông báo cho hành khách chuyến bay 809 giải thích trực tiếp nguyên nhân đổi băng chuyền: “baggage claim for this flight has moved from Carousel 3 to Carousel 7 due to a belt inspection.” Lý do chuyển sang Băng 7 là để kiểm tra băng tải, không phải thời tiết xấu hay đóng cửa lối ra.",
+          "previousChoices": [
+            "Because of a belt inspection on Carousel 3",
             "Due to bad weather",
             "To accommodate a larger plane",
             "Because Exit B is closed"
           ],
-          "answerIndex": 0,
-          "explanation": "Thông báo cho hành khách chuyến bay 809 giải thích trực tiếp nguyên nhân đổi băng chuyền: “baggage claim for this flight has moved from Carousel 3 to Carousel 7 due to a belt inspection.” Lý do chuyển sang Băng 7 là để kiểm tra băng tải, không phải thời tiết xấu hay đóng cửa lối ra."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-60:1:choice:1",
+            "listening:lr-part4-60:1:choice:4",
+            "listening:lr-part4-60:1:choice:3",
+            "listening:lr-part4-60:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Which bags will come out first?",
           "choices": [
+            "Duty-free bags",
+            "Crew suitcases",
+            "Oversized boxes",
+            "Priority-tagged luggage"
+          ],
+          "answerIndex": 3,
+          "explanation": "Thứ tự hành lý ra trước được nêu ngắn gọn ở câu thứ ba: “Priority-tagged luggage will appear first.” Hành lý gắn thẻ ưu tiên sẽ xuất hiện đầu tiên, không phải kiện hàng quá khổ hay vali của phi hành đoàn.",
+          "previousChoices": [
             "Priority-tagged luggage",
             "Oversized boxes",
             "Crew suitcases",
             "Duty-free bags"
           ],
-          "answerIndex": 0,
-          "explanation": "Thứ tự hành lý ra trước được nêu ngắn gọn ở câu thứ ba: “Priority-tagged luggage will appear first.” Hành lý gắn thẻ ưu tiên sẽ xuất hiện đầu tiên, không phải kiện hàng quá khổ hay vali của phi hành đoàn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-60:2:choice:4",
+            "listening:lr-part4-60:2:choice:3",
+            "listening:lr-part4-60:2:choice:2",
+            "listening:lr-part4-60:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where should passengers report damaged luggage?",
           "choices": [
+            "At the ticket counter",
+            "At Gate 809",
+            "At the Baggage Service Office near Exit B",
+            "At Carousel 3"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hướng dẫn báo cáo hành lý thất lạc hoặc hư hại nằm ở câu cuối: “please visit our Baggage Service Office right next to Exit B.” Hành khách cần đến Văn phòng Dịch vụ Hành lý sát cạnh lối ra “Exit B”, không quay lại Băng 3 hay quầy bán vé.",
+          "previousChoices": [
             "At the Baggage Service Office near Exit B",
             "At Carousel 3",
             "At the ticket counter",
             "At Gate 809"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng dẫn báo cáo hành lý thất lạc hoặc hư hại nằm ở câu cuối: “please visit our Baggage Service Office right next to Exit B.” Hành khách cần đến Văn phòng Dịch vụ Hành lý sát cạnh lối ra “Exit B”, không quay lại Băng 3 hay quầy bán vé."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-60:3:choice:3",
+            "listening:lr-part4-60:3:choice:4",
+            "listening:lr-part4-60:3:choice:1",
+            "listening:lr-part4-60:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Thông báo hành khách chuyến bay 809 từ Seoul. Băng chuyền nhận hành lý đã chuyển từ Băng 3 sang Băng 7 do kiểm tra băng tải. Hành lý gắn thẻ ưu tiên sẽ ra trước. Nếu thất lạc hoặc hư hại, vui lòng tới Văn phòng Hành lý cạnh Cổng ra B.",
@@ -24496,35 +25336,77 @@
         {
           "question": "Where is the coach heading?",
           "choices": [
+            "Nha Trang",
+            "Can Tho",
+            "Vung Tau",
+            "Da Lat"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu mở đầu nêu rõ điểm đến của tuyến xe khách liên tỉnh lúc 1:15 chiều: “Intercity Coach to Da Lat.” Chuyến xe đi Đà Lạt; không phải Nha Trang, Vũng Tàu hay Cần Thơ.",
+          "previousChoices": [
             "Da Lat",
             "Nha Trang",
             "Vung Tau",
             "Can Tho"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu mở đầu nêu rõ điểm đến của tuyến xe khách liên tỉnh lúc 1:15 chiều: “Intercity Coach to Da Lat.” Chuyến xe đi Đà Lạt; không phải Nha Trang, Vũng Tàu hay Cần Thơ."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-61:1:choice:2",
+            "listening:lr-part4-61:1:choice:4",
+            "listening:lr-part4-61:1:choice:3",
+            "listening:lr-part4-61:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Which gate should passengers go to now?",
           "choices": [
+            "Gate 3",
+            "Gate 8",
+            "Gate 12",
+            "Gate 5"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sự thay đổi cổng đón khách được thông báo trực tiếp: “your departure has been reassigned from Gate 3 to Gate 8.” Hành khách phải di chuyển sang Cổng 8 hiện tại; Cổng 3 là cổng cũ trước khi điều chỉnh, còn số 12 là số hiệu xe.",
+          "previousChoices": [
             "Gate 8",
             "Gate 3",
             "Gate 12",
             "Gate 5"
           ],
-          "answerIndex": 0,
-          "explanation": "Sự thay đổi cổng đón khách được thông báo trực tiếp: “your departure has been reassigned from Gate 3 to Gate 8.” Hành khách phải di chuyển sang Cổng 8 hiện tại; Cổng 3 là cổng cũ trước khi điều chỉnh, còn số 12 là số hiệu xe."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-61:2:choice:2",
+            "listening:lr-part4-61:2:choice:1",
+            "listening:lr-part4-61:2:choice:3",
+            "listening:lr-part4-61:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Why was the gate changed?",
           "choices": [
             "Because Coach 12 is undergoing brake servicing",
+            "To board a larger double-decker",
+            "Because Gate 3 is flooded",
+            "Due to heavy rain"
+          ],
+          "answerIndex": 0,
+          "explanation": "Nguyên nhân đổi cổng xuất phát nằm ở đầu câu thứ hai: “Due to routine brake servicing on Coach 12.” Xe số 12 đang được bảo dưỡng phanh định kỳ nên đổi sang Cổng 8, không phải do mưa lớn hay ngập cổng.",
+          "previousChoices": [
+            "Because Coach 12 is undergoing brake servicing",
             "Due to heavy rain",
             "Because Gate 3 is flooded",
             "To board a larger double-decker"
           ],
-          "answerIndex": 0,
-          "explanation": "Nguyên nhân đổi cổng xuất phát nằm ở đầu câu thứ hai: “Due to routine brake servicing on Coach 12.” Xe số 12 đang được bảo dưỡng phanh định kỳ nên đổi sang Cổng 8, không phải do mưa lớn hay ngập cổng."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-61:3:choice:1",
+            "listening:lr-part4-61:3:choice:4",
+            "listening:lr-part4-61:3:choice:3",
+            "listening:lr-part4-61:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý hành khách đang chờ chuyến xe khách liên tỉnh lúc 1 giờ 15 chiều đi Đà Lạt. Do công tác bảo dưỡng phanh định kỳ trên Xe số 12, chuyến khởi hành của quý khách đã được chuyển từ Cổng số 3 sang Cổng số 8. Việc lên xe sẽ bắt đầu sau năm phút nữa. Xin vui lòng chuẩn bị sẵn vé mã QR trên điện thoại di động của quý khách để phục vụ việc quét mã.",
@@ -24566,35 +25448,77 @@
         {
           "question": "Why is ClearView Optical calling?",
           "choices": [
+            "His eye exam was rescheduled",
+            "His frame style is out of stock",
+            "Mr. Chen's glasses are ready for pickup",
+            "A payment was declined"
+          ],
+          "answerIndex": 2,
+          "explanation": "Lời nhắn từ cửa hàng kính mắt báo thẳng mục đích cuộc gọi: “Your new prescription glasses are ready for pickup at our Main Street store.” Cặp kính theo đơn mới của anh Chen đã sẵn sàng để tới nhận, không phải đổi lịch khám mắt hay thanh toán bị từ chối.",
+          "previousChoices": [
             "Mr. Chen's glasses are ready for pickup",
             "His eye exam was rescheduled",
             "His frame style is out of stock",
             "A payment was declined"
           ],
-          "answerIndex": 0,
-          "explanation": "Lời nhắn từ cửa hàng kính mắt báo thẳng mục đích cuộc gọi: “Your new prescription glasses are ready for pickup at our Main Street store.” Cặp kính theo đơn mới của anh Chen đã sẵn sàng để tới nhận, không phải đổi lịch khám mắt hay thanh toán bị từ chối."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-62:1:choice:2",
+            "listening:lr-part4-62:1:choice:3",
+            "listening:lr-part4-62:1:choice:1",
+            "listening:lr-part4-62:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When does the store close today?",
           "choices": [
+            "9:00 p.m.",
+            "7:00 p.m.",
+            "5:00 p.m.",
+            "6:00 p.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Lịch mở cửa phân biệt rõ hôm nay và ngày mai: “We are open today until 7:00 p.m., and tomorrow from 9:00 a.m. to 6:00 p.m.” Hôm nay cửa hàng đóng cửa lúc 7:00 tối; 6:00 tối là giờ đóng cửa ngày mai.",
+          "previousChoices": [
             "7:00 p.m.",
             "6:00 p.m.",
             "9:00 p.m.",
             "5:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Lịch mở cửa phân biệt rõ hôm nay và ngày mai: “We are open today until 7:00 p.m., and tomorrow from 9:00 a.m. to 6:00 p.m.” Hôm nay cửa hàng đóng cửa lúc 7:00 tối; 6:00 tối là giờ đóng cửa ngày mai."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-62:2:choice:3",
+            "listening:lr-part4-62:2:choice:1",
+            "listening:lr-part4-62:2:choice:4",
+            "listening:lr-part4-62:2:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What complimentary service is offered at pickup?",
           "choices": [
             "Frame fit adjustment",
+            "Lens tinting",
+            "Home delivery",
+            "A spare case"
+          ],
+          "answerIndex": 0,
+          "explanation": "Dịch vụ miễn phí khi đến nhận kính nằm ở câu cuối: “we’ll adjust the frame fit at no charge.” Cụm “at no charge” diễn đạt lại đúng ý “complimentary” (miễn phí) cho dịch vụ chỉnh độ vừa vặn gọng kính.",
+          "previousChoices": [
+            "Frame fit adjustment",
             "A spare case",
             "Lens tinting",
             "Home delivery"
           ],
-          "answerIndex": 0,
-          "explanation": "Dịch vụ miễn phí khi đến nhận kính nằm ở câu cuối: “we’ll adjust the frame fit at no charge.” Cụm “at no charge” diễn đạt lại đúng ý “complimentary” (miễn phí) cho dịch vụ chỉnh độ vừa vặn gọng kính."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-62:3:choice:1",
+            "listening:lr-part4-62:3:choice:3",
+            "listening:lr-part4-62:3:choice:4",
+            "listening:lr-part4-62:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin chào, tôi là nhân viên từ Cửa hàng Kính mắt ClearView Optical gọi cho anh Chen. Cặp kính cận theo đơn mới của anh đã sẵn sàng để nhận tại cửa hàng của chúng tôi trên phố Main Street. Hôm nay chúng tôi mở cửa đến 7 giờ tối, và ngày mai mở cửa từ 9 giờ sáng đến 6 giờ chiều. Vui lòng mang theo phiếu đặt hàng khi anh ghé qua, và chúng tôi sẽ điều chỉnh độ vừa vặn của gọng kính hoàn toàn miễn phí.",
@@ -24636,35 +25560,77 @@
         {
           "question": "Why is the cafeteria expanding its hours?",
           "choices": [
+            "Due to nearby restaurant closures",
+            "To host evening client dinners",
+            "Because a new chef was hired",
+            "Based on feedback from last month's survey"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu thứ hai nêu rõ cơ sở quyết định mở rộng giờ phục vụ của căng-tin: “Based on feedback from last month’s survey, our second-floor cafeteria is expanding its hours.” Nguyên nhân là phản hồi từ khảo sát nhân viên tháng trước, không phải thuê đầu bếp mới hay quán xung quanh đóng cửa.",
+          "previousChoices": [
             "Based on feedback from last month's survey",
             "Because a new chef was hired",
             "Due to nearby restaurant closures",
             "To host evening client dinners"
           ],
-          "answerIndex": 0,
-          "explanation": "Câu thứ hai nêu rõ cơ sở quyết định mở rộng giờ phục vụ của căng-tin: “Based on feedback from last month’s survey, our second-floor cafeteria is expanding its hours.” Nguyên nhân là phản hồi từ khảo sát nhân viên tháng trước, không phải thuê đầu bếp mới hay quán xung quanh đóng cửa."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-63:1:choice:3",
+            "listening:lr-part4-63:1:choice:4",
+            "listening:lr-part4-63:1:choice:2",
+            "listening:lr-part4-63:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What time will breakfast service open?",
           "choices": [
+            "7:30 a.m.",
+            "8:00 a.m.",
+            "7:00 a.m.",
+            "6:30 a.m."
+          ],
+          "answerIndex": 2,
+          "explanation": "Giờ mở cửa sớm hơn cho bữa sáng được thông báo trực tiếp: “Breakfast service will now open earlier at 7:00 a.m.” Tránh nhầm với 3:30 chiều (giờ đóng quầy salad và bánh mì) hay 2:00 chiều (hạn đặt cơm tối).",
+          "previousChoices": [
             "7:00 a.m.",
             "7:30 a.m.",
             "8:00 a.m.",
             "6:30 a.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Giờ mở cửa sớm hơn cho bữa sáng được thông báo trực tiếp: “Breakfast service will now open earlier at 7:00 a.m.” Tránh nhầm với 3:30 chiều (giờ đóng quầy salad và bánh mì) hay 2:00 chiều (hạn đặt cơm tối)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-63:2:choice:2",
+            "listening:lr-part4-63:2:choice:3",
+            "listening:lr-part4-63:2:choice:1",
+            "listening:lr-part4-63:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "By when must evening shift crews pre-order dinner boxes?",
           "choices": [
+            "5:00 p.m.",
+            "2:00 p.m.",
+            "3:30 p.m.",
+            "12:00 p.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Hạn chót đặt trước suất cơm tối cho nhân viên ca chiều tối nằm ở câu cuối: “Hot dinner boxes for evening shift crews can still be pre-ordered by 2:00 p.m.” Đúng mốc 2:00 chiều, không phải 3:30 chiều hay 5:00 chiều.",
+          "previousChoices": [
             "2:00 p.m.",
             "3:30 p.m.",
             "5:00 p.m.",
             "12:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Hạn chót đặt trước suất cơm tối cho nhân viên ca chiều tối nằm ở câu cuối: “Hot dinner boxes for evening shift crews can still be pre-ordered by 2:00 p.m.” Đúng mốc 2:00 chiều, không phải 3:30 chiều hay 5:00 chiều."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-63:3:choice:3",
+            "listening:lr-part4-63:3:choice:1",
+            "listening:lr-part4-63:3:choice:2",
+            "listening:lr-part4-63:3:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào buổi sáng toàn thể nhân viên. Dựa trên phản hồi từ cuộc khảo sát tháng trước, căng-tin ở tầng hai của chúng ta sẽ mở rộng khung giờ phục vụ bắt đầu từ thứ Hai. Quầy phục vụ bữa sáng giờ sẽ mở cửa sớm hơn vào lúc 7 giờ sáng, và quầy salad cùng bánh mì mang đi nhanh của chúng ta sẽ mở cửa đến 3 giờ 30 chiều để phục vụ những người ăn trưa muộn. Các phần cơm tối nóng hổi dành cho nhóm nhân viên làm ca chiều tối vẫn có thể được đặt trước muộn nhất vào lúc 2 giờ chiều.",
@@ -24706,35 +25672,77 @@
         {
           "question": "How long do most 20-point safety checks take?",
           "choices": [
+            "45 minutes",
+            "15 minutes",
+            "Under 30 minutes",
+            "One hour"
+          ],
+          "answerIndex": 2,
+          "explanation": "Quảng cáo nêu rõ thời lượng thực hiện gói kiểm tra an toàn 20 hạng mục: “most 20-point safety checks take under 30 minutes.” Hầu hết các lần kiểm tra đều hoàn tất trong chưa đầy 30 phút, không phải 45 phút hay một giờ.",
+          "previousChoices": [
             "Under 30 minutes",
             "One hour",
             "45 minutes",
             "15 minutes"
           ],
-          "answerIndex": 0,
-          "explanation": "Quảng cáo nêu rõ thời lượng thực hiện gói kiểm tra an toàn 20 hạng mục: “most 20-point safety checks take under 30 minutes.” Hầu hết các lần kiểm tra đều hoàn tất trong chưa đầy 30 phút, không phải 45 phút hay một giờ."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-64:1:choice:3",
+            "listening:lr-part4-64:1:choice:4",
+            "listening:lr-part4-64:1:choice:1",
+            "listening:lr-part4-64:1:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Is an appointment required?",
           "choices": [
             "No, walk-ins are welcome",
             "Yes, 24 hours ahead",
+            "Yes, online only",
+            "Only on weekends"
+          ],
+          "answerIndex": 0,
+          "explanation": "Người nói khẳng định khách không cần hẹn trước: “No appointment needed.” Cách diễn đạt “No, walk-ins are welcome” (không cần, khách vãng lai đến trực tiếp vẫn được phục vụ) phản ánh chính xác nội dung này.",
+          "previousChoices": [
+            "No, walk-ins are welcome",
+            "Yes, 24 hours ahead",
             "Only on weekends",
             "Yes, online only"
           ],
-          "answerIndex": 0,
-          "explanation": "Người nói khẳng định khách không cần hẹn trước: “No appointment needed.” Cách diễn đạt “No, walk-ins are welcome” (không cần, khách vãng lai đến trực tiếp vẫn được phục vụ) phản ánh chính xác nội dung này."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-64:2:choice:1",
+            "listening:lr-part4-64:2:choice:2",
+            "listening:lr-part4-64:2:choice:4",
+            "listening:lr-part4-64:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How can listeners get $15 off?",
           "choices": [
+            "By paying in cash",
+            "By mentioning the radio ad before Sunday",
+            "By booking two cars",
+            "By bringing a printed flyer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Điều kiện nhận ưu đãi giảm 15 đô la nằm ở câu kết: “Mention this radio ad before Sunday to get $15 off any synthetic oil package.” Khách chỉ cần nhắc tới quảng cáo trên radio trước Chủ nhật, không cần mang tờ rơi in hay trả tiền mặt.",
+          "previousChoices": [
             "By mentioning the radio ad before Sunday",
             "By bringing a printed flyer",
             "By booking two cars",
             "By paying in cash"
           ],
-          "answerIndex": 0,
-          "explanation": "Điều kiện nhận ưu đãi giảm 15 đô la nằm ở câu kết: “Mention this radio ad before Sunday to get $15 off any synthetic oil package.” Khách chỉ cần nhắc tới quảng cáo trên radio trước Chủ nhật, không cần mang tờ rơi in hay trả tiền mặt."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-64:3:choice:4",
+            "listening:lr-part4-64:3:choice:1",
+            "listening:lr-part4-64:3:choice:3",
+            "listening:lr-part4-64:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Bạn đang cần thay dầu nhớt hay đảo lốp xe trước chuyến đi đường dài vào cuối tuần? Hãy ghé ngay Trung tâm Bảo dưỡng Ô tô QuickFix Auto Service trên đường River Road! Không cần đặt lịch hẹn trước — hầu hết các quy trình kiểm tra an toàn 20 hạng mục chỉ mất chưa đến 30 phút trong lúc bạn thư giãn tại phòng chờ có Wi-Fi của chúng tôi. Hãy nhắc đến quảng cáo trên đài phát thanh này trước Chủ nhật để được giảm giá 15 đô la cho bất kỳ gói thay dầu tổng hợp nào.",
@@ -24777,34 +25785,76 @@
           "question": "What is the topic of the afternoon session?",
           "choices": [
             "Sustainable packaging",
+            "Patent law",
+            "Beverage marketing",
+            "Logistics automation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ngay câu mở đầu, người dẫn giới thiệu chủ đề phiên buổi chiều: “Welcome to our afternoon session on Sustainable Packaging.” Chủ đề chính là bao bì bền vững, không phải tiếp thị đồ uống hay luật sáng chế.",
+          "previousChoices": [
+            "Sustainable packaging",
             "Beverage marketing",
             "Patent law",
             "Logistics automation"
           ],
-          "answerIndex": 0,
-          "explanation": "Ngay câu mở đầu, người dẫn giới thiệu chủ đề phiên buổi chiều: “Welcome to our afternoon session on Sustainable Packaging.” Chủ đề chính là bao bì bền vững, không phải tiếp thị đồ uống hay luật sáng chế."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-65:1:choice:1",
+            "listening:lr-part4-65:1:choice:3",
+            "listening:lr-part4-65:1:choice:2",
+            "listening:lr-part4-65:1:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How many patents does Dr. Sato hold?",
           "choices": [
+            "3",
+            "10",
+            "14",
+            "50"
+          ],
+          "answerIndex": 2,
+          "explanation": "Thành tích chuyên môn của Tiến sĩ Kenji Sato được nêu rõ: “Dr. Sato holds 14 patents in plant-based polymers.” Ông nắm giữ 14 bằng sáng chế; tránh nhầm với con số 3 (ba thương hiệu đồ uống Fortune 500 ông từng dẫn dắt thiết kế lại).",
+          "previousChoices": [
             "14",
             "3",
             "50",
             "10"
           ],
-          "answerIndex": 0,
-          "explanation": "Thành tích chuyên môn của Tiến sĩ Kenji Sato được nêu rõ: “Dr. Sato holds 14 patents in plant-based polymers.” Ông nắm giữ 14 bằng sáng chế; tránh nhầm với con số 3 (ba thương hiệu đồ uống Fortune 500 ông từng dẫn dắt thiết kế lại)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-65:2:choice:2",
+            "listening:lr-part4-65:2:choice:4",
+            "listening:lr-part4-65:2:choice:1",
+            "listening:lr-part4-65:2:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What material will Dr. Sato discuss as a replacement for polystyrene?",
           "choices": [
+            "Bamboo paper",
+            "Mycelium foam",
+            "Glass fiber",
+            "Recycled aluminum"
+          ],
+          "answerIndex": 1,
+          "explanation": "Vật liệu thay thế nhựa xốp được đề cập ở câu cuối phần giới thiệu: “how mycelium foam can replace polystyrene at competitive cost.” Xốp sợi nấm (“mycelium foam”) là vật liệu Tiến sĩ Sato sẽ trình bày, không phải nhôm tái chế hay sợi thủy tinh.",
+          "previousChoices": [
             "Mycelium foam",
             "Recycled aluminum",
             "Glass fiber",
             "Bamboo paper"
           ],
-          "answerIndex": 0,
-          "explanation": "Vật liệu thay thế nhựa xốp được đề cập ở câu cuối phần giới thiệu: “how mycelium foam can replace polystyrene at competitive cost.” Xốp sợi nấm (“mycelium foam”) là vật liệu Tiến sĩ Sato sẽ trình bày, không phải nhôm tái chế hay sợi thủy tinh."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-65:3:choice:4",
+            "listening:lr-part4-65:3:choice:1",
+            "listening:lr-part4-65:3:choice:3",
+            "listening:lr-part4-65:3:choice:2"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Chào mừng quý vị đến với phiên thảo luận buổi chiều của chúng ta về chủ đề Bao bì Bền vững. Tôi rất hân hạnh được giới thiệu Tiến sĩ Kenji Sato, Nhà khoa học Vật liệu trưởng tại EcoPack Labs. Tiến sĩ Sato đang nắm giữ 14 bằng sáng chế về polymer có nguồn gốc thực vật và trước đây từng dẫn dắt các dự án thiết kế lại bao bì cho ba thương hiệu đồ uống nằm trong danh sách Fortune 500. Hôm nay ông sẽ chia sẻ cách thức xốp sợi nấm có thể thay thế nhựa xốp polystyrene với mức chi phí cạnh tranh. Xin mời quý vị cùng tôi nồng nhiệt chào đón Tiến sĩ Sato.",
@@ -24846,35 +25896,77 @@
         {
           "question": "What time does the library close tonight?",
           "choices": [
+            "9:00 p.m.",
+            "7:55 p.m.",
+            "7:40 p.m.",
+            "8:00 p.m."
+          ],
+          "answerIndex": 3,
+          "explanation": "Thông báo phân biệt rõ thời gian còn lại và giờ đóng cửa: “our building will close in twenty minutes at 8:00 p.m.” Thư viện đóng cửa lúc 8:00 tối nay; 7:55 tối là giờ máy tính tự đăng xuất, còn 9:00 sáng là giờ mở cửa ngày mai.",
+          "previousChoices": [
             "8:00 p.m.",
             "7:40 p.m.",
             "7:55 p.m.",
             "9:00 p.m."
           ],
-          "answerIndex": 0,
-          "explanation": "Thông báo phân biệt rõ thời gian còn lại và giờ đóng cửa: “our building will close in twenty minutes at 8:00 p.m.” Thư viện đóng cửa lúc 8:00 tối nay; 7:55 tối là giờ máy tính tự đăng xuất, còn 9:00 sáng là giờ mở cửa ngày mai."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-66:1:choice:4",
+            "listening:lr-part4-66:1:choice:3",
+            "listening:lr-part4-66:1:choice:2",
+            "listening:lr-part4-66:1:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "Where are the self-checkout kiosks located?",
           "choices": [
             "On Floor 1",
+            "At the side exit",
+            "On Floor 2",
+            "In the computer lab"
+          ],
+          "answerIndex": 0,
+          "explanation": "Vị trí ki-ốt tự làm thủ tục mượn sách được chỉ dẫn trực tiếp: “at the self-checkout kiosks on Floor 1.” Bạn đọc cần ra Tầng 1 để mượn nốt sách, không phải Tầng 2 hay phòng máy tính.",
+          "previousChoices": [
+            "On Floor 1",
             "On Floor 2",
             "At the side exit",
             "In the computer lab"
           ],
-          "answerIndex": 0,
-          "explanation": "Vị trí ki-ốt tự làm thủ tục mượn sách được chỉ dẫn trực tiếp: “at the self-checkout kiosks on Floor 1.” Bạn đọc cần ra Tầng 1 để mượn nốt sách, không phải Tầng 2 hay phòng máy tính."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-66:2:choice:1",
+            "listening:lr-part4-66:2:choice:3",
+            "listening:lr-part4-66:2:choice:2",
+            "listening:lr-part4-66:2:choice:4"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "What happens at 7:55 p.m.?",
           "choices": [
+            "Lights turn off",
+            "The café closes",
+            "Computers automatically log off",
+            "Doors lock"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sự việc diễn ra đúng lúc 7:55 tối nằm ở câu thứ ba: “Computers will automatically log off at 7:55 p.m.” Do đó thông báo nhắc người dùng lưu dữ liệu vào USB hoặc đám mây ngay lập tức; việc đóng cửa tòa nhà diễn ra sau đó 5 phút lúc 8:00 tối.",
+          "previousChoices": [
             "Computers automatically log off",
             "Lights turn off",
             "Doors lock",
             "The café closes"
           ],
-          "answerIndex": 0,
-          "explanation": "Sự việc diễn ra đúng lúc 7:55 tối nằm ở câu thứ ba: “Computers will automatically log off at 7:55 p.m.” Do đó thông báo nhắc người dùng lưu dữ liệu vào USB hoặc đám mây ngay lập tức; việc đóng cửa tòa nhà diễn ra sau đó 5 phút lúc 8:00 tối."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-66:3:choice:2",
+            "listening:lr-part4-66:3:choice:4",
+            "listening:lr-part4-66:3:choice:1",
+            "listening:lr-part4-66:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Xin lưu ý quý bạn đọc đang có mặt tại Thư viện Trung tâm: tòa nhà của chúng tôi sẽ đóng cửa sau hai mươi phút nữa vào lúc 8 giờ tối. Xin vui lòng hoàn tất việc mượn bất kỳ cuốn sách nào còn lại tại các ki-ốt tự làm thủ tục mượn sách ở Tầng 1. Các máy tính sẽ tự động đăng xuất vào lúc 7 giờ 55 tối, vì vậy hãy lưu dữ liệu làm việc của bạn vào ổ USB hoặc bộ nhớ đám mây ngay bây giờ. Ngày mai chúng tôi sẽ mở cửa đón khách vào lúc 9 giờ sáng.",
@@ -24918,33 +26010,75 @@
           "choices": [
             "1",
             "2",
+            "3",
+            "0"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hướng dẫn tự động cho sự cố cửa tủ không mở nằm ở câu thứ hai: “If your locker door failed to open after scanning your pickup QR code, press 1.” Phím 1 dành cho lỗi không mở tủ; phím 2 dành cho mã nhận hàng hết hạn.",
+          "previousChoices": [
+            "1",
+            "2",
             "0",
             "3"
           ],
-          "answerIndex": 0,
-          "explanation": "Hướng dẫn tự động cho sự cố cửa tủ không mở nằm ở câu thứ hai: “If your locker door failed to open after scanning your pickup QR code, press 1.” Phím 1 dành cho lỗi không mở tủ; phím 2 dành cho mã nhận hàng hết hạn."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-67:1:choice:1",
+            "listening:lr-part4-67:1:choice:2",
+            "listening:lr-part4-67:1:choice:4",
+            "listening:lr-part4-67:1:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "When do pickup codes expire?",
           "choices": [
+            "After 48 hours",
+            "24 hours after delivery",
+            "At midnight",
+            "72 hours after delivery"
+          ],
+          "answerIndex": 3,
+          "explanation": "Thời hạn hết hiệu lực của mã nhận hàng được chèn rõ trong câu thứ ba: “For expired pickup codes—which occur 72 hours after delivery.” Mã hết hạn sau 72 giờ kể từ lúc giao hàng; đừng nhầm với con số 24 giờ (thời lượng gia hạn miễn phí).",
+          "previousChoices": [
             "72 hours after delivery",
             "24 hours after delivery",
             "After 48 hours",
             "At midnight"
           ],
-          "answerIndex": 0,
-          "explanation": "Thời hạn hết hiệu lực của mã nhận hàng được chèn rõ trong câu thứ ba: “For expired pickup codes—which occur 72 hours after delivery.” Mã hết hạn sau 72 giờ kể từ lúc giao hàng; đừng nhầm với con số 24 giờ (thời lượng gia hạn miễn phí)."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-67:2:choice:3",
+            "listening:lr-part4-67:2:choice:2",
+            "listening:lr-part4-67:2:choice:4",
+            "listening:lr-part4-67:2:choice:1"
+          ],
+          "choiceOrderRevision": "2.96.7"
         },
         {
           "question": "How long is the free extension offered?",
           "choices": [
+            "48 hours",
+            "24 hours",
+            "72 hours",
+            "12 hours"
+          ],
+          "answerIndex": 1,
+          "explanation": "Độ dài thời gian gia hạn miễn phí khi bấm phím 2 được nêu ngay sau đó: “press 2 to request a free 24-hour extension.” Khách hàng được gia hạn thêm 24 giờ miễn phí, không phải 72 giờ hay 48 giờ.",
+          "previousChoices": [
             "24 hours",
             "72 hours",
             "12 hours",
             "48 hours"
           ],
-          "answerIndex": 0,
-          "explanation": "Độ dài thời gian gia hạn miễn phí khi bấm phím 2 được nêu ngay sau đó: “press 2 to request a free 24-hour extension.” Khách hàng được gia hạn thêm 24 giờ miễn phí, không phải 72 giờ hay 48 giờ."
+          "previousAnswerIndex": 0,
+          "choiceIds": [
+            "listening:lr-part4-67:3:choice:4",
+            "listening:lr-part4-67:3:choice:1",
+            "listening:lr-part4-67:3:choice:2",
+            "listening:lr-part4-67:3:choice:3"
+          ],
+          "choiceOrderRevision": "2.96.7"
         }
       ],
       "transcriptTranslation": "Cảm ơn quý khách đã gọi đến Bộ phận Hỗ trợ SmartLocker. Nếu cửa tủ khóa của quý khách không mở sau khi đã quét mã QR nhận hàng, vui lòng nhấn phím 1 và nhập mã số tủ gồm 4 chữ số được in ở phía trên màn hình. Đối với các mã nhận hàng đã hết hạn — xảy ra sau 72 giờ kể từ thời điểm giao hàng — hãy nhấn phím 2 để yêu cầu gia hạn miễn phí thêm 24 giờ. Đối với tất cả các thắc mắc khác, xin vui lòng giữ máy để được kết nối với nhân viên tổng đài.",
