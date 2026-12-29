@@ -1,7 +1,7 @@
-// Phase 6C.3.8.8 — Fixed-Scale Responsive UI & Best-Effort Zoom Lock Verification Suite
+// Phase 6C.3.8.8 / 6C.3.8.10 — Fixed-Scale Responsive UI & Best-Effort Zoom Lock Verification Suite
 // Covers: zero in-app zoom controls, best-effort zoom restrictions, non-blocking normal inputs/scroll,
-// responsive viewport/orientation/interactive matrix, 7 negative compliance fixtures, SW r25->r26 upgrade,
-// and protected dataset/audio integrity invariance.
+// responsive viewport/orientation/interactive matrix, 7 negative compliance fixtures, scope-aware SW
+// previous->active upgrade on both / and /Toeic/ with SHA-256 shell verification, and integrity invariance.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -42,18 +42,31 @@ const FILES = {
   uxPolishCss: readTxt('assets/css/ux-polish.css')
 };
 
-const TARGET_HASHES = {
-  index: sha256(readBuf('index.html')),
-  app: sha256(readBuf('assets/js/app.js')),
-  util: sha256(readBuf('assets/js/ui/util.js')),
-  screens: sha256(readBuf('assets/js/modules/screens.js')),
-  sessions: sha256(readBuf('assets/js/modules/sessions.js')),
-  learn: sha256(readBuf('assets/js/modules/learn.js')),
-  layoutCss: sha256(readBuf('assets/css/layout.css')),
-  componentsCss: sha256(readBuf('assets/css/components.css')),
-  responsiveCss: sha256(readBuf('assets/css/responsive.css')),
-  uxPolishCss: sha256(readBuf('assets/css/ux-polish.css'))
-};
+const TARGET_ASSETS = [
+  { key: 'index', asset: './index.html', sha256: sha256(readBuf('index.html')) },
+  { key: 'manifest', asset: './manifest.webmanifest', sha256: sha256(readBuf('manifest.webmanifest')) },
+  { key: 'app', asset: './assets/js/app.js', sha256: sha256(readBuf('assets/js/app.js')) },
+  { key: 'util', asset: './assets/js/ui/util.js', sha256: sha256(readBuf('assets/js/ui/util.js')) },
+  { key: 'screens', asset: './assets/js/modules/screens.js', sha256: sha256(readBuf('assets/js/modules/screens.js')) },
+  { key: 'sessions', asset: './assets/js/modules/sessions.js', sha256: sha256(readBuf('assets/js/modules/sessions.js')) },
+  { key: 'learn', asset: './assets/js/modules/learn.js', sha256: sha256(readBuf('assets/js/modules/learn.js')) },
+  { key: 'layoutCss', asset: './assets/css/layout.css', sha256: sha256(readBuf('assets/css/layout.css')) },
+  { key: 'componentsCss', asset: './assets/css/components.css', sha256: sha256(readBuf('assets/css/components.css')) },
+  { key: 'responsiveCss', asset: './assets/css/responsive.css', sha256: sha256(readBuf('assets/css/responsive.css')) },
+  { key: 'uxPolishCss', asset: './assets/css/ux-polish.css', sha256: sha256(readBuf('assets/css/ux-polish.css')) }
+];
+const TARGET_HASHES = Object.fromEntries(TARGET_ASSETS.map(a => [a.key, a.sha256]));
+
+const SHELL_ASSETS_MATCH = FILES.sw.match(/const SHELL_ASSETS = \[([\s\S]*?)\];/);
+assert(SHELL_ASSETS_MATCH, 'Could not parse SHELL_ASSETS array from sw.js');
+const DECLARED_SHELL_ASSETS = [...SHELL_ASSETS_MATCH[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
+const UNIQUE_DECLARED_SHELL_ASSETS = [...new Set(DECLARED_SHELL_ASSETS)];
+assert(UNIQUE_DECLARED_SHELL_ASSETS.length > 0, 'sw.js SHELL_ASSETS must not be empty');
+for (const entry of UNIQUE_DECLARED_SHELL_ASSETS) {
+  const rel = entry === './' ? 'index.html' : entry.replace(/^\.\//, '');
+  const full = path.join(ROOT, rel);
+  assert(fs.existsSync(full) && fs.statSync(full).isFile(), `Declared SHELL_ASSETS entry missing on disk: ${entry} -> ${rel}`);
+}
 
 const SW_VER_MATCH = FILES.sw.match(/const CACHE_VERSION = '(toeic-workspace-shell-v2\.96\.18-r(\d+))';/);
 assert(SW_VER_MATCH, 'sw.js must declare toeic-workspace-shell-v2.96.18-r<N>');
@@ -74,14 +87,22 @@ const STALE_R25_UTIL = FILES.util + '\n// simulated-stale-pre-upgrade\n';
 const STALE_R25_SCREENS = FILES.screens + '\n// simulated-stale-pre-upgrade\n';
 const STALE_R25_UX = FILES.uxPolishCss + '\n/* simulated-stale-pre-upgrade */\n';
 
-let serverMode = 'r26_real';
+let serverMode = 'active_revision';
 
 function startServer() {
   const srv = http.createServer((req, res) => {
     let u = (req.url || '/').split('?')[0];
+    if (u === '/Toeic') {
+      res.writeHead(301, { Location: '/Toeic/' });
+      res.end();
+      return;
+    }
+    if (u.startsWith('/Toeic/')) {
+      u = u.slice('/Toeic'.length) || '/';
+    }
     if (u === '/') u = '/index.html';
 
-    if (serverMode === 'r25_stale') {
+    if (serverMode === 'prev_stale') {
       const staleMap = {
         '/sw.js': { body: STALE_PREV_SW, ct: MIME['.js'] },
         '/index.html': { body: STALE_R25_INDEX, ct: MIME['.html'] },
@@ -637,129 +658,281 @@ async function run() {
     }
 
     // -----------------------------------------------------------------------
-    // 4. Service Worker r25 -> r26 Upgrade, Cache Eviction & Offline Cold Start
+    // 4. Service Worker previous -> active Upgrade, Cache Eviction,
+    //    Scope-Aware Hash Verification & Offline Cold Start (/ and /Toeic/)
     // -----------------------------------------------------------------------
     {
-      const ctxSw = await browser.newContext({ serviceWorkers: 'allow', viewport: { width: 390, height: 844 } });
-      await ctxSw.addInitScript(() => {
-        if (!localStorage.getItem('tw.prefs.v1')) {
-          localStorage.setItem('tw.prefs.v1', JSON.stringify({
-            learnerName: 'SW Tester',
-            avatar: 'fox',
-            size: 100,
-            buddy: true,
-            anim: true,
-            onboarded: true,
-            pwaDismissed: true
-          }));
-        }
-      });
-      const pSw = await ctxSw.newPage();
-      pSw.on('pageerror', e => report.pageErrors.push(`sw:${e.message}`));
+      const swScopes = [
+        { name: 'root', url: baseUrl, expectedScopePath: '/' },
+        { name: 'subpath_Toeic', url: `${baseUrl}Toeic/`, expectedScopePath: '/Toeic/' }
+      ];
+      report.checks.swUpgradePreviousToActive = {};
 
-      serverMode = 'r25_stale';
-      await pSw.goto(baseUrl + '#/settings', { waitUntil: 'networkidle' });
-      await pSw.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, { timeout: 15000 });
-      await pSw.waitForFunction(async prev => (await caches.keys()).includes(prev), PREV_SW_CACHE_VERSION, { timeout: 15000 });
-
-      await pSw.evaluate(async () => {
-        const dc = await caches.open('toeic-workspace-data-v1');
-        await dc.put('./__sentinel-6c388__', new Response(JSON.stringify({ ok: true }), { headers: { 'Content-Type': 'application/json' } }));
-      });
-      const stage1 = await pSw.evaluate(async prev => {
-        const c = await caches.open(prev);
-        const idx = await (await c.match('./index.html', { ignoreSearch: true })).text();
-        return { staleMissingMax1: !idx.includes('maximum-scale=1') };
-      }, PREV_SW_CACHE_VERSION);
-      assert.equal(stage1.staleMissingMax1, true);
-
-      serverMode = 'r26_real';
-      const swTrans = await pSw.evaluate(async ({ active, prev }) => {
-        const reg = await navigator.serviceWorker.getRegistration();
-        let updateFound = false;
-        let controllerChanged = false;
-        const uf = new Promise(r => reg.addEventListener('updatefound', () => { updateFound = true; r(true); }, { once: true }));
-        const cc = new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', () => { controllerChanged = true; r(true); }, { once: true }));
-        await reg.update();
-        await Promise.race([uf, new Promise((_, rej) => setTimeout(() => rej(new Error('updatefound timeout')), 15000))]);
-        await Promise.race([cc, new Promise((_, rej) => setTimeout(() => rej(new Error('controllerchange timeout')), 15000))]);
-        const t0 = Date.now();
-        let keys = [];
-        while (Date.now() - t0 < 10000) {
-          keys = await caches.keys();
-          if (keys.includes(active) && !keys.includes(prev)) break;
-          await new Promise(r => setTimeout(r, 100));
-        }
-        return { updateFound, controllerChanged, cacheKeys: keys };
-      }, { active: ACTIVE_SW_CACHE_VERSION, prev: PREV_SW_CACHE_VERSION });
-      assert.equal(swTrans.updateFound, true);
-      assert.equal(swTrans.controllerChanged, true);
-      assert.deepEqual(swTrans.cacheKeys.filter(k => k.startsWith('toeic-workspace-shell-')), [ACTIVE_SW_CACHE_VERSION]);
-      assert(swTrans.cacheKeys.includes('toeic-workspace-data-v1'), 'toeic-workspace-data-v1 must be preserved across SW upgrade');
-
-      await pSw.reload({ waitUntil: 'networkidle' });
-      const cachedR26 = await pSw.evaluate(async active => {
-        const c = await caches.open(active);
-        const urls = (await c.keys()).map(r => new URL(r.url).pathname);
-        const readHexHash = async p => {
-          const res = await c.match(p, { ignoreSearch: true });
-          if (!res) return '';
-          const buf = await res.arrayBuffer();
-          const dig = await crypto.subtle.digest('SHA-256', buf);
-          return Array.from(new Uint8Array(dig)).map(b => b.toString(16).padStart(2, '0')).join('');
-        };
-        const dc = await caches.open('toeic-workspace-data-v1');
-        const sentinel = await (await dc.match('./__sentinel-6c388__')).json();
-        return {
-          shellCount: urls.length,
-          dataEntriesInShellCache: urls.filter(u => u.startsWith('/data/')),
-          sentinelOk: sentinel?.ok === true,
-          hashes: {
-            index: await readHexHash('./index.html'),
-            app: await readHexHash('./assets/js/app.js'),
-            util: await readHexHash('./assets/js/ui/util.js'),
-            screens: await readHexHash('./assets/js/modules/screens.js'),
-            sessions: await readHexHash('./assets/js/modules/sessions.js'),
-            learn: await readHexHash('./assets/js/modules/learn.js'),
-            layoutCss: await readHexHash('./assets/css/layout.css'),
-            componentsCss: await readHexHash('./assets/css/components.css'),
-            responsiveCss: await readHexHash('./assets/css/responsive.css'),
-            uxPolishCss: await readHexHash('./assets/css/ux-polish.css')
+      for (const sc of swScopes) {
+        const ctxSw = await browser.newContext({ serviceWorkers: 'allow', viewport: { width: 390, height: 844 } });
+        await ctxSw.addInitScript(() => {
+          if (!localStorage.getItem('tw.prefs.v1')) {
+            localStorage.setItem('tw.prefs.v1', JSON.stringify({
+              learnerName: 'SW Tester',
+              avatar: 'fox',
+              size: 100,
+              buddy: true,
+              anim: true,
+              onboarded: true,
+              pwaDismissed: true
+            }));
           }
-        };
-      });
-      assert.deepEqual(cachedR26.dataEntriesInShellCache, []);
-      assert.equal(cachedR26.sentinelOk, true);
-      assert.deepEqual(cachedR26.hashes, TARGET_HASHES, 'Cached r26 SHA-256 mismatch against disk');
+        });
+        const pSw = await ctxSw.newPage();
+        pSw.on('pageerror', e => report.pageErrors.push(`sw:${sc.name}:${e.message}`));
 
-      // Offline cold boot verification
-      await ctxSw.setOffline(true);
-      const pOff = await ctxSw.newPage();
-      pOff.on('pageerror', e => report.pageErrors.push(`offline:${e.message}`));
-      await pOff.goto(baseUrl + '#/settings', { waitUntil: 'domcontentloaded' });
-      await pOff.waitForSelector('#pf-name', { timeout: 10000 });
-      const offCheck = await pOff.evaluate(() => {
-        const wEvt = new WheelEvent('wheel', { deltaY: -100, ctrlKey: true, cancelable: true });
-        document.dispatchEvent(wEvt);
-        return {
-          hasShell: Boolean(document.getElementById('shell')),
-          rootFontSize: document.documentElement.style.fontSize,
-          sizeChips: document.querySelectorAll('[data-act=size]').length,
-          wheelBlockedOffline: wEvt.defaultPrevented
-        };
-      });
-      assert.equal(offCheck.hasShell, true);
-      assert.equal(offCheck.rootFontSize, '100%');
-      assert.equal(offCheck.sizeChips, 0);
-      assert.equal(offCheck.wheelBlockedOffline, true);
+        // Step 1-3: Install previous revision (r26) and verify stale shell + seed data cache sentinel
+        serverMode = 'prev_stale';
+        await pSw.goto(sc.url + '#/settings', { waitUntil: 'networkidle' });
+        await pSw.waitForFunction(() => Boolean(navigator.serviceWorker && navigator.serviceWorker.controller), { timeout: 15000 });
+        await pSw.waitForFunction(async prev => (await caches.keys()).includes(prev), PREV_SW_CACHE_VERSION, { timeout: 15000 });
 
-      report.checks.swUpgradeR25ToR26 = {
-        status: 'PASS',
-        shellCount: cachedR26.shellCount,
-        cacheKeys: swTrans.cacheKeys,
-        offCheck
-      };
-      await ctxSw.close();
+        const stage1 = await pSw.evaluate(async ({ prev, expectedScopePath, sentinelKey }) => {
+          const reg = await navigator.serviceWorker.getRegistration();
+          if (!reg) throw new Error('Missing ServiceWorkerRegistration in previous stage');
+          const scopeUrl = new URL(reg.scope);
+          const expectedIndexUrl = new URL('./index.html', reg.scope);
+          const c = await caches.open(prev);
+          const reqs = await c.keys();
+          const idxReq = reqs.find(r => {
+            const u = new URL(r.url);
+            return u.origin === expectedIndexUrl.origin && u.pathname === expectedIndexUrl.pathname;
+          });
+          if (!idxReq) throw new Error(`Missing previous index.html in ${prev} for scope ${reg.scope}`);
+          const idxRes = await c.match(idxReq);
+          const idxText = idxRes ? await idxRes.text() : '';
+          const dc = await caches.open('toeic-workspace-data-v1');
+          const sentinelUrl = new URL(sentinelKey, reg.scope).href;
+          await dc.put(sentinelUrl, new Response(JSON.stringify({ ok: true, scope: reg.scope }), { headers: { 'Content-Type': 'application/json' } }));
+          return {
+            scope: reg.scope,
+            scopePathOk: scopeUrl.pathname === expectedScopePath,
+            prevEntryCount: reqs.length,
+            staleMissingMax1: !idxText.includes('maximum-scale=1'),
+            sentinelUrl
+          };
+        }, { prev: PREV_SW_CACHE_VERSION, expectedScopePath: sc.expectedScopePath, sentinelKey: './__sentinel-6c388__' });
+        assert.equal(stage1.scopePathOk, true, `${sc.name}: unexpected registration.scope=${stage1.scope}`);
+        assert.equal(stage1.prevEntryCount, UNIQUE_DECLARED_SHELL_ASSETS.length, `${sc.name}: previous shell entry count mismatch`);
+        assert.equal(stage1.staleMissingMax1, true, `${sc.name}: previous shell index.html should not contain maximum-scale=1`);
+
+        // Step 4-9: Trigger upgrade to active revision (r27), await install, activation, controllerchange & eviction
+        serverMode = 'active_revision';
+        const swTrans = await pSw.evaluate(async ({ active, prev, expectedCount }) => {
+          const reg = await navigator.serviceWorker.getRegistration();
+          if (!reg) throw new Error('Missing ServiceWorkerRegistration before update');
+          let updateFound = false;
+          let installedNew = false;
+          let controllerChanged = false;
+          const uf = new Promise(resolve => {
+            reg.addEventListener('updatefound', () => {
+              updateFound = true;
+              const nw = reg.installing;
+              if (nw) {
+                if (nw.state === 'installed' || nw.state === 'activated') installedNew = true;
+                nw.addEventListener('statechange', () => {
+                  if (nw.state === 'installed' || nw.state === 'activated') installedNew = true;
+                });
+              }
+              resolve(true);
+            }, { once: true });
+          });
+          const cc = new Promise(resolve => {
+            navigator.serviceWorker.addEventListener('controllerchange', () => {
+              controllerChanged = true;
+              resolve(true);
+            }, { once: true });
+          });
+          await reg.update();
+          await Promise.race([uf, new Promise((_, rej) => setTimeout(() => rej(new Error('updatefound timeout')), 15000))]);
+          await Promise.race([cc, new Promise((_, rej) => setTimeout(() => rej(new Error('controllerchange timeout')), 15000))]);
+
+          // Deterministically wait for active cache population AND previous cache eviction
+          const deadline = Date.now() + 15000;
+          let keys = [];
+          let activeCount = 0;
+          while (Date.now() < deadline) {
+            keys = await caches.keys();
+            if (keys.includes(active) && !keys.includes(prev)) {
+              const ac = await caches.open(active);
+              activeCount = (await ac.keys()).length;
+              if (activeCount >= expectedCount) break;
+            }
+            await new Promise(r => setTimeout(r, 50));
+          }
+          return {
+            updateFound,
+            installedNew,
+            controllerChanged,
+            cacheKeys: keys,
+            activeCount,
+            controllerScriptURL: navigator.serviceWorker.controller?.scriptURL || null,
+            controllerState: navigator.serviceWorker.controller?.state || null,
+            activeScriptURL: reg.active?.scriptURL || null,
+            activeState: reg.active?.state || null
+          };
+        }, { active: ACTIVE_SW_CACHE_VERSION, prev: PREV_SW_CACHE_VERSION, expectedCount: UNIQUE_DECLARED_SHELL_ASSETS.length });
+        assert.equal(swTrans.updateFound, true, `${sc.name}: updatefound did not fire`);
+        assert.equal(swTrans.controllerChanged, true, `${sc.name}: controllerchange did not fire`);
+        assert.equal(swTrans.controllerState, 'activated', `${sc.name}: controller not activated`);
+        assert.equal(swTrans.activeState, 'activated', `${sc.name}: registration.active not activated`);
+        assert.deepEqual(
+          swTrans.cacheKeys.filter(k => k.startsWith('toeic-workspace-shell-')),
+          [ACTIVE_SW_CACHE_VERSION],
+          `${sc.name}: expected only ${ACTIVE_SW_CACHE_VERSION} shell cache, got ${JSON.stringify(swTrans.cacheKeys)}`
+        );
+        assert(!swTrans.cacheKeys.includes('undefined'), `${sc.name}: unexpected "undefined" cache created`);
+        assert(swTrans.cacheKeys.includes('toeic-workspace-data-v1'), `${sc.name}: toeic-workspace-data-v1 must be preserved across SW upgrade`);
+
+        // Step 10-14: Reload and verify scope-aware shell completeness + exact SHA-256 for every critical asset
+        await pSw.reload({ waitUntil: 'networkidle' });
+        const cachedActiveShell = await pSw.evaluate(async ({ active, declaredAssets, targetAssets, sentinelUrl, expectedScopePath }) => {
+          if (typeof active !== 'string' || !active.trim()) {
+            throw new Error(`Invalid active cache name passed to evaluate: ${String(active)}`);
+          }
+          const reg = await navigator.serviceWorker.getRegistration();
+          if (!reg) throw new Error('Missing ServiceWorkerRegistration after reload');
+          const allCacheKeys = await caches.keys();
+          if (!allCacheKeys.includes(active)) {
+            throw new Error(`Active cache "${active}" not found in caches.keys(): ${JSON.stringify(allCacheKeys)}`);
+          }
+          const c = await caches.open(active);
+          const cachedRequests = await c.keys();
+          const dataPrefix = new URL('./data/', reg.scope).pathname;
+
+          const findCachedRequest = (asset) => {
+            const expected = new URL(asset, reg.scope);
+            const match = cachedRequests.find(r => {
+              const u = new URL(r.url);
+              return u.origin === expected.origin && u.pathname === expected.pathname;
+            });
+            return { expectedUrl: expected.href, match: match || null };
+          };
+
+          const missingDeclared = [];
+          for (const entry of declaredAssets) {
+            const { expectedUrl, match } = findCachedRequest(entry);
+            if (!match) missingDeclared.push({ asset: entry, expectedUrl });
+          }
+
+          const assetReports = [];
+          for (const item of targetAssets) {
+            const { expectedUrl, match } = findCachedRequest(item.asset);
+            if (!match) {
+              assetReports.push({
+                asset: item.asset,
+                expectedUrl,
+                matchedCacheUrl: null,
+                found: false,
+                actualSha256: '',
+                expectedSha256: item.sha256,
+                status: 'MISSING'
+              });
+              continue;
+            }
+            const res = await c.match(match);
+            if (!res) {
+              assetReports.push({
+                asset: item.asset,
+                expectedUrl,
+                matchedCacheUrl: match.url,
+                found: false,
+                actualSha256: '',
+                expectedSha256: item.sha256,
+                status: 'EMPTY_RESPONSE'
+              });
+              continue;
+            }
+            const buf = await res.arrayBuffer();
+            const dig = await crypto.subtle.digest('SHA-256', buf);
+            const actualSha256 = Array.from(new Uint8Array(dig)).map(b => b.toString(16).padStart(2, '0')).join('');
+            assetReports.push({
+              asset: item.asset,
+              expectedUrl,
+              matchedCacheUrl: match.url,
+              found: true,
+              actualSha256,
+              expectedSha256: item.sha256,
+              status: actualSha256 === item.sha256 ? 'PASS' : 'HASH_MISMATCH'
+            });
+          }
+
+          const dc = await caches.open('toeic-workspace-data-v1');
+          const sentinelRes = await dc.match(sentinelUrl);
+          const sentinel = sentinelRes ? await sentinelRes.json() : null;
+
+          return {
+            registrationScope: reg.scope,
+            scopePathOk: new URL(reg.scope).pathname === expectedScopePath,
+            controllerScriptURL: navigator.serviceWorker.controller?.scriptURL || null,
+            controllerState: navigator.serviceWorker.controller?.state || null,
+            activeScriptURL: reg.active?.scriptURL || null,
+            activeState: reg.active?.state || null,
+            waitingScriptURL: reg.waiting?.scriptURL || null,
+            installingScriptURL: reg.installing?.scriptURL || null,
+            allCacheKeys,
+            shellCount: cachedRequests.length,
+            dataEntriesInShellCache: cachedRequests.map(r => new URL(r.url).pathname).filter(p => p.startsWith(dataPrefix)),
+            missingDeclared,
+            assetReports,
+            sentinelOk: sentinel?.ok === true && sentinel?.scope === reg.scope
+          };
+        }, {
+          active: ACTIVE_SW_CACHE_VERSION,
+          declaredAssets: UNIQUE_DECLARED_SHELL_ASSETS,
+          targetAssets: TARGET_ASSETS,
+          sentinelUrl: stage1.sentinelUrl,
+          expectedScopePath: sc.expectedScopePath
+        });
+
+        assert.equal(cachedActiveShell.scopePathOk, true, `${sc.name}: scope mismatch after reload`);
+        assert.equal(cachedActiveShell.controllerState, 'activated', `${sc.name}: controller not activated after reload`);
+        assert.equal(cachedActiveShell.shellCount, UNIQUE_DECLARED_SHELL_ASSETS.length, `${sc.name}: shell cache count ${cachedActiveShell.shellCount} !== declared unique count ${UNIQUE_DECLARED_SHELL_ASSETS.length}`);
+        assert.deepEqual(cachedActiveShell.missingDeclared, [], `${sc.name}: missing declared SHELL_ASSETS: ${JSON.stringify(cachedActiveShell.missingDeclared)}`);
+        assert.deepEqual(cachedActiveShell.dataEntriesInShellCache, [], `${sc.name}: data entries leaked into shell cache`);
+        assert.equal(cachedActiveShell.sentinelOk, true, `${sc.name}: data cache sentinel missing or corrupted`);
+        const failedAssets = cachedActiveShell.assetReports.filter(r => r.status !== 'PASS');
+        assert.equal(failedAssets.length, 0, `${sc.name}: Cached active shell (${ACTIVE_SW_CACHE_VERSION}) verification failed: ${JSON.stringify(failedAssets, null, 2)}`);
+
+        // Step 15: Offline cold start verification
+        await ctxSw.setOffline(true);
+        const pOff = await ctxSw.newPage();
+        pOff.on('pageerror', e => report.pageErrors.push(`offline:${sc.name}:${e.message}`));
+        await pOff.goto(sc.url + '#/settings', { waitUntil: 'domcontentloaded' });
+        await pOff.waitForSelector('#pf-name', { timeout: 10000 });
+        const offCheck = await pOff.evaluate(() => {
+          const wEvt = new WheelEvent('wheel', { deltaY: -100, ctrlKey: true, cancelable: true });
+          document.dispatchEvent(wEvt);
+          return {
+            hasShell: Boolean(document.getElementById('shell')),
+            rootFontSize: document.documentElement.style.fontSize,
+            sizeChips: document.querySelectorAll('[data-act=size]').length,
+            wheelBlockedOffline: wEvt.defaultPrevented
+          };
+        });
+        assert.equal(offCheck.hasShell, true);
+        assert.equal(offCheck.rootFontSize, '100%');
+        assert.equal(offCheck.sizeChips, 0);
+        assert.equal(offCheck.wheelBlockedOffline, true);
+
+        report.checks.swUpgradePreviousToActive[sc.name] = {
+          status: 'PASS',
+          scope: cachedActiveShell.registrationScope,
+          controllerScriptURL: cachedActiveShell.controllerScriptURL,
+          activeCache: ACTIVE_SW_CACHE_VERSION,
+          previousCache: PREV_SW_CACHE_VERSION,
+          shellCount: cachedActiveShell.shellCount,
+          cacheKeys: cachedActiveShell.allCacheKeys,
+          verifiedAssets: cachedActiveShell.assetReports.map(r => ({ asset: r.asset, status: r.status })),
+          offCheck
+        };
+        await ctxSw.close();
+      }
     }
 
     // -----------------------------------------------------------------------
@@ -780,6 +953,10 @@ async function run() {
       routesPerViewport: ROUTES.length,
       negativeFixturesPassed: Object.keys(report.negativeFixtures).length,
       swCacheVersion: ACTIVE_SW_CACHE_VERSION,
+      swPreviousCacheVersion: PREV_SW_CACHE_VERSION,
+      swScopesVerified: Object.keys(report.checks.swUpgradePreviousToActive),
+      declaredShellAssetsCount: UNIQUE_DECLARED_SHELL_ASSETS.length,
+      targetAssetsVerifiedCount: TARGET_ASSETS.length,
       dataIntegritySha256: integrityPost.DATA_TREE_SHA256,
       audioIntegritySha256: integrityPost.AUDIO_SHA256
     }, null, 2));
