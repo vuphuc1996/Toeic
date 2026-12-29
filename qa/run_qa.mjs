@@ -444,7 +444,7 @@ async function main() {
       await pg.waitForSelector('[data-act=lplay]');
       B[`${label}_listening_tts_and_pause_resume`] = true;
 
-      // Flashcards progressive 10 words + reload resume
+      // Flashcards progressive 10 words + deterministic reload resume & state verification
       await pg.goto(url + '#/flashcards');
       await pg.waitForSelector('[data-act=fstart]');
       await pg.click('[data-act=fstart]');
@@ -463,12 +463,97 @@ async function main() {
       await pg.waitForSelector('[data-act=fqcont]');
       await pg.click('[data-act=fqcont]');
       await pg.waitForSelector('[data-act=flip]');
-      await pg.reload();
-      await pg.waitForSelector('#main h1');
+      await pg.waitForFunction(async () => {
+        const { getSession, getSessionPersistenceStatus } = await import('./assets/js/modules/sessions.js');
+        const f = getSession('flashcards');
+        const st = getSessionPersistenceStatus();
+        return f && f.i === 1 && !st.pending && st.committedSeq >= st.seq;
+      }, { timeout: 10000 });
+
+      const preFc = await pg.evaluate(async () => {
+        const { getSession, getSessionPersistenceStatus } = await import('./assets/js/modules/sessions.js');
+        const { loadSessionsStrict } = await import('./assets/js/data/store.js');
+        const { loadProgress } = await import('./assets/js/data/progress.js');
+        const f = getSession('flashcards');
+        const idb = await loadSessionsStrict();
+        const prog = await loadProgress();
+        const w1Id = f.items[0].wordId;
+        return {
+          state: f.state,
+          flow: f.flow,
+          phase: f.phase,
+          i: f.i,
+          len: f.items.length,
+          startedAt: f.startedAt,
+          w1Id,
+          w1Completed: f.items[0].completed,
+          w2Id: f.items[1].wordId,
+          w2Word: f.items[1].word,
+          w2Step: f.items[1].step,
+          idbSeq: idb?._meta?.seq || 0,
+          pending: localStorage.getItem('tw.sessions.pending.v1'),
+          status: getSessionPersistenceStatus(),
+          w1Srs: prog?.words?.[w1Id] ? { seen: prog.words[w1Id].seen, right: prog.words[w1Id].right, wrong: prog.words[w1Id].wrong } : null
+        };
+      });
+      assert.equal(preFc.state, 'active', `${label}: pre-reload f.state must be active`);
+      assert.equal(preFc.i, 1, `${label}: pre-reload f.i must be 1`);
+      assert.equal(preFc.len, 10, `${label}: pre-reload f.items.length must be 10`);
+      assert.equal(preFc.w1Completed, true, `${label}: pre-reload first item must be completed`);
+      assert.equal(preFc.w2Step, 'study', `${label}: pre-reload second item step must be study`);
+
+      await pg.reload({ waitUntil: 'domcontentloaded' });
+      await pg.waitForFunction(async () => {
+        const { getSession } = await import('./assets/js/modules/sessions.js');
+        const f = getSession('flashcards');
+        return Boolean(document.querySelector('#main h1') && f);
+      }, { timeout: 10000 });
       await pg.goto(url + '#/flashcards');
-      await pg.waitForTimeout(150);
-      const fcTxt = await pg.innerText('#main');
-      assert(fcTxt.includes('2 / 10') && fcTxt.includes('/ 10'), `${label}: flashcard resume failed`);
+      await pg.waitForFunction(async () => {
+        const { getSession } = await import('./assets/js/modules/sessions.js');
+        const f = getSession('flashcards');
+        const txt = document.getElementById('main')?.innerText || '';
+        return Boolean(f && f.i === 1 && txt.includes('2 / 10') && document.querySelector('[data-act=flip]'));
+      }, { timeout: 10000 });
+
+      const postFc = await pg.evaluate(async () => {
+        const { getSession, getSessionPersistenceStatus } = await import('./assets/js/modules/sessions.js');
+        const { loadSessionsStrict } = await import('./assets/js/data/store.js');
+        const { loadProgress } = await import('./assets/js/data/progress.js');
+        const f = getSession('flashcards');
+        const idb = await loadSessionsStrict();
+        const prog = await loadProgress();
+        const w1Id = f?.items?.[0]?.wordId;
+        return {
+          state: f?.state,
+          flow: f?.flow,
+          phase: f?.phase,
+          i: f?.i,
+          len: f?.items?.length,
+          startedAt: f?.startedAt,
+          w1Id,
+          w1Completed: f?.items?.[0]?.completed,
+          w2Id: f?.items?.[1]?.wordId,
+          w2Word: f?.items?.[1]?.word,
+          w2Step: f?.items?.[1]?.step,
+          idbSeq: idb?._meta?.seq || 0,
+          pending: localStorage.getItem('tw.sessions.pending.v1'),
+          status: getSessionPersistenceStatus(),
+          w1Srs: w1Id && prog?.words?.[w1Id] ? { seen: prog.words[w1Id].seen, right: prog.words[w1Id].right, wrong: prog.words[w1Id].wrong } : null,
+          mainText: document.getElementById('main')?.innerText || ''
+        };
+      });
+      assert.equal(postFc.state, 'active', `${label}: restored f.state must be active`);
+      assert.equal(postFc.i, 1, `${label}: restored f.i must be 1`);
+      assert.equal(postFc.len, preFc.len, `${label}: restored f.items.length changed`);
+      assert.equal(postFc.w2Id, preFc.w2Id, `${label}: restored second word ID mismatch`);
+      assert.equal(postFc.w1Id, preFc.w1Id, `${label}: restored first word ID changed`);
+      assert.equal(postFc.w1Completed, true, `${label}: first item did not remain completed`);
+      assert.equal(postFc.w2Step, 'study', `${label}: second item step mismatch`);
+      assert.equal(postFc.startedAt, preFc.startedAt, `${label}: session restarted silently`);
+      assert.deepEqual(postFc.w1Srs, preFc.w1Srs, `${label}: SRS counters duplicated or changed across reload`);
+      assert(postFc.mainText.includes('2 / 10') && postFc.mainText.includes(preFc.w2Word), `${label}: flashcard resume UI mismatch`);
+      R[`${label}_flashcards_diag`] = { pre: preFc, post: { ...postFc, mainText: postFc.mainText.slice(0, 140) } };
       B[`${label}_flashcard_10_resume`] = true;
 
       // Mock Test strict Buddy Lock during active/paused/summary, unlocked after confirm
@@ -673,6 +758,110 @@ async function main() {
     B['legacy_user_protected'] = true;
     await legCtx.close();
 
+    // 5. Repeated Flashcards Reload Stress (3x root + 3x /Toeic/) & Queued Crash-Recovery Mirror Verification
+    const repeatResults = [];
+    for (let idx = 0; idx < baseUrls.length; idx++) {
+      const url = baseUrls[idx];
+      const label = idx === 0 ? 'root' : 'subpath_Toeic';
+      for (let rep = 1; rep <= 3; rep++) {
+        const rCtx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
+        await rCtx.addInitScript(() => {
+          if (!sessionStorage.getItem('rep_onb')) {
+            localStorage.setItem('tw.prefs.v1', JSON.stringify({
+              learnerName: 'Repeat Tester', avatar: 'fox', size: 100, buddy: true, anim: true, onboarded: true, pwaDismissed: true
+            }));
+            sessionStorage.setItem('rep_onb', '1');
+          }
+        });
+        const rPg = await rCtx.newPage();
+        await rPg.goto(url + '#/flashcards');
+        await rPg.waitForSelector('[data-act=fstart]');
+        await rPg.click('[data-act=fstart]');
+        await rPg.waitForSelector('[data-act=flip]');
+        await rPg.click('[data-act=flip]');
+        await rPg.waitForSelector('[data-fc-meaning]');
+        await rPg.click('[data-act=fnext]');
+        await rPg.waitForSelector('[data-act=fquizans]');
+        const qMeta = await rPg.evaluate(async () => {
+          const { getSession } = await import('./assets/js/modules/sessions.js');
+          const f = getSession('flashcards');
+          const q = f.items[f.i].quiz;
+          return { ansIdx: q.answerIndex, perm: q.perm, w1Id: f.items[0].wordId, w2Id: f.items[1].wordId, startedAt: f.startedAt };
+        });
+        // Immediate back-to-back click sequence without artificial sleep
+        await rPg.click(`[data-act=fquizans][data-arg="${qMeta.perm.indexOf(qMeta.ansIdx)}"]`);
+        await rPg.waitForSelector('[data-act=fqcont]');
+        await rPg.click('[data-act=fqcont]');
+        await rPg.waitForSelector('[data-act=flip]');
+        await rPg.reload({ waitUntil: 'domcontentloaded' });
+        await rPg.waitForFunction(async () => {
+          const { getSession } = await import('./assets/js/modules/sessions.js');
+          const f = getSession('flashcards');
+          const txt = document.getElementById('main')?.innerText || '';
+          return Boolean(f && f.i === 1 && txt.includes('2 / 10') && document.querySelector('[data-act=flip]'));
+        }, { timeout: 10000 });
+        const afterRep = await rPg.evaluate(async () => {
+          const { getSession } = await import('./assets/js/modules/sessions.js');
+          const { loadProgress } = await import('./assets/js/data/progress.js');
+          const f = getSession('flashcards');
+          const p = await loadProgress();
+          return {
+            state: f?.state,
+            i: f?.i,
+            len: f?.items?.length,
+            w2Id: f?.items?.[1]?.wordId,
+            w1Completed: f?.items?.[0]?.completed,
+            w2Step: f?.items?.[1]?.step,
+            startedAt: f?.startedAt,
+            w1Srs: p?.words?.[f?.items?.[0]?.wordId] || null
+          };
+        });
+        assert.equal(afterRep.state, 'active');
+        assert.equal(afterRep.i, 1);
+        assert.equal(afterRep.len, 10);
+        assert.equal(afterRep.w2Id, qMeta.w2Id);
+        assert.equal(afterRep.w1Completed, true);
+        assert.equal(afterRep.w2Step, 'study');
+        assert.equal(afterRep.startedAt, qMeta.startedAt);
+        assert.equal(afterRep.w1Srs?.seen, 2, `${label} rep ${rep}: unexpected SRS seen count ${afterRep.w1Srs?.seen}`);
+        assert.equal(afterRep.w1Srs?.right, 1, `${label} rep ${rep}: unexpected SRS right count ${afterRep.w1Srs?.right}`);
+        repeatResults.push({ target: label, rep, status: 'PASS', w2Id: afterRep.w2Id });
+        await rCtx.close();
+      }
+    }
+    R.flashcardsRepeatReload = repeatResults;
+    B['flashcards_repeat_reload_3x_root_and_subpath'] = true;
+
+    // 5b. Crash-recovery regression test: queued same-writer writes (mBase=4, idbSeq=5, mSeq=6) must recover i=1
+    {
+      const cCtx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
+      const cPg = await cCtx.newPage();
+      await cPg.goto(baseUrls[0]);
+      await cPg.waitForSelector('#main h1');
+      const crashRes = await cPg.evaluate(async () => {
+        const { saveSessionsCas } = await import('./assets/js/data/store.js');
+        const { initSessions, getSession } = await import('./assets/js/modules/sessions.js');
+        await saveSessionsCas({
+          flashcards: { state: 'active', flow: 'progressive', phase: 'quiz', i: 0, items: [{ wordId: 'w1', completed: false, step: 'quiz' }, { wordId: 'w2', completed: false, step: 'study' }] },
+          _meta: { seq: 5, baseSeq: 4, writerId: 'tab-same-writer', schemaVer: 2 }
+        }, 0);
+        localStorage.setItem('tw.sessions.mirror.v1', JSON.stringify({
+          flashcards: { state: 'active', flow: 'progressive', phase: 'cards', i: 1, items: [{ wordId: 'w1', completed: true, step: 'done' }, { wordId: 'w2', completed: false, step: 'study' }] },
+          _meta: { seq: 6, baseSeq: 4, writerId: 'tab-same-writer', schemaVer: 2 }
+        }));
+        localStorage.setItem('tw.sessions.pending.v1', '1');
+        localStorage.removeItem('tw.sessions.conflict_backup.v1');
+        await initSessions();
+        const f = getSession('flashcards');
+        return { i: f?.i, phase: f?.phase, w2: f?.items?.[1]?.wordId, backup: localStorage.getItem('tw.sessions.conflict_backup.v1') };
+      });
+      assert.equal(crashRes.i, 1, `Same-writer queued mirror recovery failed: ${JSON.stringify(crashRes)}`);
+      assert.equal(crashRes.phase, 'cards');
+      assert.equal(crashRes.backup, null);
+      B['flashcards_same_writer_crash_mirror_recovery'] = true;
+      await cCtx.close();
+    }
+
     await browser.close();
     R.behaviours = B;
     fs.writeFileSync('qa/report.json', JSON.stringify(R, null, 2));
@@ -684,6 +873,7 @@ async function main() {
       `- Server port: ${port}`,
       `- Viewports checked: ${vpKeys.length}`,
       `- Routes per viewport: ${ROUTES.length}`,
+      `- Flashcards reload repetitions: ${repeatResults.length}`,
       '',
       '## Behaviours',
       ...Object.entries(B).map(([k, v]) => `- \`${k}\`: ${v ? 'PASS' : 'FAIL'}`)
@@ -694,7 +884,14 @@ async function main() {
     fs.writeFileSync('qa/REPORT_LATEST.md', mdLines.join('\n') + '\n');
     assert.equal(allIssues.length, 0, `UI QA failed with ${allIssues.length} issue(s): ${allIssues.slice(0, 5).join('; ')}`);
     console.log('QA_COMPLETE', JSON.stringify(B, null, 2));
+  } catch (err) {
+    R.behaviours = B;
+    R.error = String(err?.stack || err);
+    fs.writeFileSync('qa/report.json', JSON.stringify(R, null, 2));
+    fs.writeFileSync('qa/REPORT_LATEST.md', `# QA Report (FAILED)\n\n- Error: ${String(err?.message || err)}\n`);
+    throw err;
   } finally {
+    if (browser) await browser.close().catch(() => {});
     srv.close();
   }
 }

@@ -81,7 +81,7 @@ async function main() {
       assert(rows['Từ vựng (chính)'].text.includes('2.454'), `vocab mismatch: ${rows['Từ vựng (chính)'].text}`);
       assert(rows['Ngữ pháp'].text.includes('154 bài'), `grammar mismatch: ${rows['Ngữ pháp'].text}`);
       assert(rows['Động từ bất quy tắc'].text.includes('150 từ'), `verbs mismatch: ${rows['Động từ bất quy tắc'].text}`);
-      assert(rows['Bài nghe'].text.includes('337 tổng') && rows['Bài nghe'].text.includes('0 đạt chuẩn phát hành') && rows['Bài nghe'].text.includes('94 chờ duyệt độc lập') && rows['Bài nghe'].text.includes('243 chưa phân loại'), `listening mismatch: ${rows['Bài nghe'].text}`);
+      assert(rows['Bài nghe'].text.includes('337 tổng') && rows['Bài nghe'].text.includes('0 đạt chuẩn phát hành') && rows['Bài nghe'].text.includes('91 chờ duyệt độc lập') && rows['Bài nghe'].text.includes('240 chưa phân loại') && rows['Bài nghe'].text.includes('6 đã cách ly'), `listening mismatch: ${rows['Bài nghe'].text}`);
       assert(!rows['Bài nghe'].text.includes('243 hoạt động'), `listening must not show 243 hoạt động: ${rows['Bài nghe'].text}`);
       assert(rows['Bài đọc'].text.includes('127 hoạt động / 162 tổng'), `reading mismatch: ${rows['Bài đọc'].text}`);
       assert(rows['Câu hỏi Part 5'].text.includes('3.897 hoạt động / 4.003 tổng'), `part5 mismatch: ${rows['Câu hỏi Part 5'].text}`);
@@ -96,7 +96,7 @@ async function main() {
       const pg = await ctx.newPage();
       let failListening = true;
       let lisFetchCount = 0;
-      await pg.route('**/data/listening/listening-library.json*', route => {
+      await pg.route('**/data/listening/listening-library*.json*', route => {
         lisFetchCount++;
         if (failListening) return route.fulfill({ status: 500, body: 'Server Error' });
         return route.continue();
@@ -134,7 +134,7 @@ async function main() {
       await pg.click('[data-act=dataretry]');
       await pg.waitForFunction(() => document.querySelector('[data-stat-src="Bài nghe"]')?.dataset?.statStatus === 'loaded');
       const afterRetry = await readStatRows(pg);
-      assert(afterRetry['Bài nghe'].text.includes('337 tổng') && afterRetry['Bài nghe'].text.includes('0 đạt chuẩn phát hành') && afterRetry['Bài nghe'].text.includes('94 chờ duyệt độc lập') && afterRetry['Bài nghe'].text.includes('243 chưa phân loại'));
+      assert(afterRetry['Bài nghe'].text.includes('337 tổng') && afterRetry['Bài nghe'].text.includes('0 đạt chuẩn phát hành') && afterRetry['Bài nghe'].text.includes('91 chờ duyệt độc lập') && afterRetry['Bài nghe'].text.includes('240 chưa phân loại'));
       assert.equal(await pg.locator('[data-act=dataretry]').count(), 0);
       results['7_retry_recovers'] = 'PASS';
       await ctx.close();

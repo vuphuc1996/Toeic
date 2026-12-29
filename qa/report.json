@@ -164,6 +164,166 @@
       "navOverlap": false
     }
   },
+  "root_flashcards_diag": {
+    "pre": {
+      "state": "active",
+      "flow": "progressive",
+      "phase": "cards",
+      "i": 1,
+      "len": 10,
+      "startedAt": 1798539247887,
+      "w1Id": "financially-adv",
+      "w1Completed": true,
+      "w2Id": "occasion-n",
+      "w2Word": "occasion",
+      "w2Step": "study",
+      "idbSeq": 19,
+      "pending": null,
+      "status": {
+        "writerId": "tab-o9en5o99-my8jtscf",
+        "seq": 19,
+        "committedSeq": 19,
+        "mirrorError": "",
+        "idbError": "",
+        "conflict": null,
+        "pending": false
+      },
+      "w1Srs": {
+        "seen": 2,
+        "right": 1,
+        "wrong": 0
+      }
+    },
+    "post": {
+      "state": "active",
+      "flow": "progressive",
+      "phase": "cards",
+      "i": 1,
+      "len": 10,
+      "startedAt": 1798539247887,
+      "w1Id": "financially-adv",
+      "w1Completed": true,
+      "w2Id": "occasion-n",
+      "w2Word": "occasion",
+      "w2Step": "study",
+      "idbSeq": 19,
+      "pending": null,
+      "status": {
+        "writerId": "tab-scsju7ez-my8jtxt3",
+        "seq": 19,
+        "committedSeq": 19,
+        "mirrorError": "",
+        "idbError": "",
+        "conflict": null,
+        "pending": false
+      },
+      "w1Srs": {
+        "seen": 2,
+        "right": 1,
+        "wrong": 0
+      },
+      "mainText": "Flashcards\n\nHọc từng từ · xem nghĩa tiếng Việt khi cần · kiểm tra tăng dần độ khó.\n\nTừ 2 / 10 · Học thẻ từ vựng\nMặt trước · chưa hiện nghĩa\n"
+    }
+  },
+  "subpath_Toeic_flashcards_diag": {
+    "pre": {
+      "state": "active",
+      "flow": "progressive",
+      "phase": "cards",
+      "i": 1,
+      "len": 10,
+      "startedAt": 1798539258580,
+      "w1Id": "cashier-n",
+      "w1Completed": true,
+      "w2Id": "air-duct-n",
+      "w2Word": "air duct",
+      "w2Step": "study",
+      "idbSeq": 19,
+      "pending": null,
+      "status": {
+        "writerId": "tab-bqbmtahd-my8ju1fq",
+        "seq": 19,
+        "committedSeq": 19,
+        "mirrorError": "",
+        "idbError": "",
+        "conflict": null,
+        "pending": false
+      },
+      "w1Srs": {
+        "seen": 2,
+        "right": 1,
+        "wrong": 0
+      }
+    },
+    "post": {
+      "state": "active",
+      "flow": "progressive",
+      "phase": "cards",
+      "i": 1,
+      "len": 10,
+      "startedAt": 1798539258580,
+      "w1Id": "cashier-n",
+      "w1Completed": true,
+      "w2Id": "air-duct-n",
+      "w2Word": "air duct",
+      "w2Step": "study",
+      "idbSeq": 19,
+      "pending": null,
+      "status": {
+        "writerId": "tab-f37wsyfi-my8ju638",
+        "seq": 19,
+        "committedSeq": 19,
+        "mirrorError": "",
+        "idbError": "",
+        "conflict": null,
+        "pending": false
+      },
+      "w1Srs": {
+        "seen": 2,
+        "right": 1,
+        "wrong": 0
+      },
+      "mainText": "Flashcards\n\nHọc từng từ · xem nghĩa tiếng Việt khi cần · kiểm tra tăng dần độ khó.\n\nTừ 2 / 10 · Học thẻ từ vựng\nMặt trước · chưa hiện nghĩa\n"
+    }
+  },
+  "flashcardsRepeatReload": [
+    {
+      "target": "root",
+      "rep": 1,
+      "status": "PASS",
+      "w2Id": "due-adj"
+    },
+    {
+      "target": "root",
+      "rep": 2,
+      "status": "PASS",
+      "w2Id": "fatigue-n"
+    },
+    {
+      "target": "root",
+      "rep": 3,
+      "status": "PASS",
+      "w2Id": "allowance-n"
+    },
+    {
+      "target": "subpath_Toeic",
+      "rep": 1,
+      "status": "PASS",
+      "w2Id": "checkout-n"
+    },
+    {
+      "target": "subpath_Toeic",
+      "rep": 2,
+      "status": "PASS",
+      "w2Id": "rate-v"
+    },
+    {
+      "target": "subpath_Toeic",
+      "rep": 3,
+      "status": "PASS",
+      "w2Id": "boiler-n"
+    }
+  ],
   "behaviours": {
     "root_best_effort_zoom_policy_verified": true,
     "root_onboarding_once": true,
@@ -192,6 +352,8 @@
     "ipad_safari_install_notice": true,
     "standalone_app_skips_install_straight_to_ob_and_dash": true,
     "android_chrome_install_notice_and_prompt": true,
-    "legacy_user_protected": true
+    "legacy_user_protected": true,
+    "flashcards_repeat_reload_3x_root_and_subpath": true,
+    "flashcards_same_writer_crash_mirror_recovery": true
   }
 }

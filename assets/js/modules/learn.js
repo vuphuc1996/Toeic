@@ -815,7 +815,7 @@ export async function flashStart(targetEl=null){
       f.state=states.ACTIVE;
       f.phase='cards';
       f.startedAt=Date.now();
-      setSession('flashcards',f);
+      await setSession('flashcards',f);
       if(f.items.length<10){
         toast({type:'info',title:`Phiên gồm ${f.items.length} từ`,msg:'Bộ lọc hiện tại chỉ có đủ dữ liệu hợp lệ cho số từ này (không bù từ ngoài bộ lọc).'});
       }
@@ -882,7 +882,7 @@ export async function flashNext(targetEl=null){
           f.phase='quiz';
           f.flip=false;
           if(slot._advancing)delete slot._advancing;
-          setSession('flashcards',f);
+          await setSession('flashcards',f);
           ctx.stats=stats(ctx.progress);
           buddyEvent('curious');
           if(ctx.cur==='flashcards')redraw();
@@ -904,12 +904,12 @@ export async function flashNext(targetEl=null){
     f.answers[f.ids[f.i]]=f.flip?1:0;
   }
   if(f.i<f.ids.length-1){
-    f.i++;f.flip=false;setSession('flashcards',f);
+    f.i++;f.flip=false;await setSession('flashcards',f);
   }else{
     f.quiz=await buildFlashcardQuiz(f.words||[]);
     f.phase='quiz';
     f.state=states.ACTIVE;
-    setSession('flashcards',f);
+    await setSession('flashcards',f);
     toast({type:'info',title:`Kiểm tra ghi nhớ ${f.quiz.items.length} từ`,msg:'Hãy trả lời các câu để hoàn tất phiên học.'});
     buddyEvent('curious');
   }
@@ -1141,7 +1141,7 @@ export function flashQuizAns(di){
   evaluateFlashQuizAnswer(f,origIdx===item.answerIndex,origIdx);
 }
 
-function finishProgressiveFlashSession(f){
+async function finishProgressiveFlashSession(f){
   const s=f.stats||{};
   const checkedItems=(f.items||[]).filter(x=>!x.skipped);
   const totalChecked=checkedItems.length;
@@ -1176,7 +1176,7 @@ function finishProgressiveFlashSession(f){
   f.summary=summary;
   f.state=states.COMPLETED;
   f.phase='done';
-  setSession('flashcards',f);
+  await setSession('flashcards',f);
   toast({type:'success',title:`Hoàn thành ${totalChecked} từ`,msg:`Độc lập lần 1: ${firstRightIndependent}/${totalChecked} · Có gợi ý: ${firstRightAssisted} · Sửa đúng: ${recovered}.`});
   buddyEvent('flash_done',summary);
   buddyEvent('review_session_completed',summary);
@@ -1252,7 +1252,7 @@ export async function flashQuizContinue(targetEl=null){
             }else if(item.mode==='abcd'&&Array.isArray(item.choices)&&item.choices.length>=2){
               item.perm=reshufflePerm(item.perm,item.choices.length);
             }
-            setSession('flashcards',f);
+            await setSession('flashcards',f);
             if(ctx.cur==='flashcards')redraw();
             return;
           }
@@ -1263,7 +1263,7 @@ export async function flashQuizContinue(targetEl=null){
             f.i++;
             f.phase='cards';
             f.flip=!!(f.items[f.i]?.meaningOpen);
-            setSession('flashcards',f);
+            await setSession('flashcards',f);
             if(ctx.cur==='flashcards')redraw();
             return;
           }
@@ -1293,7 +1293,7 @@ export async function flashQuizContinue(targetEl=null){
       prevItem.perm=reshufflePerm(prevItem.perm,prevItem.choices.length);
     }
     q.cursor++;
-    setSession('flashcards',f);
+    await setSession('flashcards',f);
     redraw();
     return;
   }
@@ -1320,7 +1320,7 @@ export async function flashQuizContinue(targetEl=null){
   f.summary=summary;
   f.state=states.COMPLETED;
   f.phase='done';
-  setSession('flashcards',f);
+  await setSession('flashcards',f);
   toast({type:'success',title:'Hoàn thành 10 từ',msg:`Đúng ngay lần 1: ${summary.firstRight}/${totalChecked} · Đã sửa đúng: ${summary.recovered}.`});
   buddyEvent('flash_done',summary);
   buddyEvent('review_session_completed',summary);

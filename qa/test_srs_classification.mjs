@@ -4,9 +4,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { execSync } from 'node:child_process';
 import { chromium } from 'playwright';
-
-// Pre-Master-Task baseline SHA256s: 640de4fbca22c519274c1e67c2a50f64e4c62d3772c3884ed08b3542742e2690 -> b8cf1ba41fb570b239f165f2904893c43ae20bfc7ec38588c86aac9d4b922c52
-const BASELINE_DATA_SHA256 = '95e217c9f4f7fbe06e4db229c8ff8b14983e5fb5fe58633931e89a7b95de8332';
+import { EXPECTED_DATA_TREE_SHA256 as BASELINE_DATA_SHA256 } from './verify_data_integrity.mjs';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

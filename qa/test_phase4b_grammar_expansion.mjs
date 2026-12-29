@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT } from './verify_data_integrity.mjs';
 
 // Minimal DOM/window shims for direct Node unit checks.
 globalThis.addEventListener = () => {};
@@ -87,7 +88,7 @@ function startServer() {
 function checkManifestSha1() {
   const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
   const entries = Object.entries(manifest.integrity || {});
-  assert.equal(entries.length, 88, `Expected 88 manifest.integrity entries, got ${entries.length}`);
+  assert.equal(entries.length, EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT, `Expected ${EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT} manifest.integrity entries, got ${entries.length}`);
   let checked = 0;
   for (const [fp, expectedSha1] of entries) {
     assert(fs.existsSync(fp), `Manifest file missing: ${fp}`);

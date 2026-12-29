@@ -47,25 +47,32 @@ const TARGET_HASHES = {
   app: sha256(readBuf('assets/js/app.js')),
   util: sha256(readBuf('assets/js/ui/util.js')),
   screens: sha256(readBuf('assets/js/modules/screens.js')),
+  sessions: sha256(readBuf('assets/js/modules/sessions.js')),
+  learn: sha256(readBuf('assets/js/modules/learn.js')),
   layoutCss: sha256(readBuf('assets/css/layout.css')),
   componentsCss: sha256(readBuf('assets/css/components.css')),
   responsiveCss: sha256(readBuf('assets/css/responsive.css')),
   uxPolishCss: sha256(readBuf('assets/css/ux-polish.css'))
 };
 
-// Simulated r25 (pre-6C.3.8.8) assets for real SW r25 -> r26 propagation testing
-const STALE_R25_SW = FILES.sw.replace(
-  "const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r26';",
-  "const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r25';"
+const SW_VER_MATCH = FILES.sw.match(/const CACHE_VERSION = '(toeic-workspace-shell-v2\.96\.18-r(\d+))';/);
+assert(SW_VER_MATCH, 'sw.js must declare toeic-workspace-shell-v2.96.18-r<N>');
+const ACTIVE_SW_CACHE_VERSION = SW_VER_MATCH[1];
+const PREV_SW_CACHE_VERSION = `toeic-workspace-shell-v2.96.18-r${Number(SW_VER_MATCH[2]) - 1}`;
+
+// Simulated previous SW (pre-upgrade) assets for real SW upgrade propagation testing
+const STALE_PREV_SW = FILES.sw.replace(
+  `const CACHE_VERSION = '${ACTIVE_SW_CACHE_VERSION}';`,
+  `const CACHE_VERSION = '${PREV_SW_CACHE_VERSION}';`
 );
 const STALE_R25_INDEX = FILES.index.replace(
   'content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"',
   'content="width=device-width,initial-scale=1,viewport-fit=cover"'
 );
-const STALE_R25_APP = FILES.app + '\n// simulated-r25-pre-6c388\n';
-const STALE_R25_UTIL = FILES.util + '\n// simulated-r25-pre-6c388\n';
-const STALE_R25_SCREENS = FILES.screens + '\n// simulated-r25-pre-6c388\n';
-const STALE_R25_UX = FILES.uxPolishCss + '\n/* simulated-r25-pre-6c388 */\n';
+const STALE_R25_APP = FILES.app + '\n// simulated-stale-pre-upgrade\n';
+const STALE_R25_UTIL = FILES.util + '\n// simulated-stale-pre-upgrade\n';
+const STALE_R25_SCREENS = FILES.screens + '\n// simulated-stale-pre-upgrade\n';
+const STALE_R25_UX = FILES.uxPolishCss + '\n/* simulated-stale-pre-upgrade */\n';
 
 let serverMode = 'r26_real';
 
@@ -76,7 +83,7 @@ function startServer() {
 
     if (serverMode === 'r25_stale') {
       const staleMap = {
-        '/sw.js': { body: STALE_R25_SW, ct: MIME['.js'] },
+        '/sw.js': { body: STALE_PREV_SW, ct: MIME['.js'] },
         '/index.html': { body: STALE_R25_INDEX, ct: MIME['.html'] },
         '/assets/js/app.js': { body: STALE_R25_APP, ct: MIME['.js'] },
         '/assets/js/ui/util.js': { body: STALE_R25_UTIL, ct: MIME['.js'] },
@@ -117,16 +124,25 @@ async function launchBrowser() {
   }
 }
 
-function buildApprovedListeningFixture() {
-  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/listening/listening-library.json'), 'utf8'));
-  return JSON.stringify({
+function buildApprovedListeningFixtures() {
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/manifest.json'), 'utf8'));
+  const lsRel = manifest.listeningDataset?.path;
+  assert(lsRel, 'data/manifest.json missing listeningDataset.path');
+  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, lsRel), 'utf8'));
+  const listeningBody = JSON.stringify({
     ...raw,
     listening: (raw.listening || []).map(it =>
-      it?.editorialStatus === 'reserve-pending-independent-review'
+      it?.editorialStatus === 'reserve-pending-independent-review' || it?.editorialStatus === 'archived-duplicate'
         ? it
         : { ...it, editorialStatus: 'approved' }
     )
   });
+  const lsSha1 = crypto.createHash('sha1').update(listeningBody, 'utf8').digest('hex');
+  manifest.integrity[lsRel] = lsSha1;
+  return {
+    listeningBody,
+    manifestBody: JSON.stringify(manifest)
+  };
 }
 
 // Pure display-policy validator used for both real output verification and negative fixture suite
@@ -166,8 +182,8 @@ async function run() {
     pageErrors: []
   };
 
-  assert(FILES.sw.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r26';"), 'sw.js must be bumped to r26');
-  assert(FILES.wf.includes('toeic-workspace-shell-v2.96.18-r26'), '.github/workflows/qa.yml must check r26');
+  assert(Number(SW_VER_MATCH[2]) >= 26, `sw.js revision must be >= r26, got r${SW_VER_MATCH[2]}`);
+  assert(FILES.wf.includes(ACTIVE_SW_CACHE_VERSION), `.github/workflows/qa.yml must check active SW version (${ACTIVE_SW_CACHE_VERSION})`);
   assert(!FILES.screens.includes('data-act="size"'), 'screens.js must not render [data-act="size"] scale chips');
   assert(FILES.screens.includes('[100,112.5,125].includes'), 'screens.js validateBackupSchema must preserve legacy size compatibility');
 
@@ -294,7 +310,7 @@ async function run() {
           bodyTouchAction: getComputedStyle(document.body).touchAction,
           guardPolicy: window.__twRuntimeGuard?.displayPolicy || null
         };
-      });
+      }, ACTIVE_SW_CACHE_VERSION);
 
       assert.equal(runtimePolicy.vpCount, 1);
       assert(/minimum-scale=1/i.test(runtimePolicy.vpContent));
@@ -496,8 +512,12 @@ async function run() {
         hasTouch: vp.w < 1024,
         deviceScaleFactor: 1
       });
-      await ctx.route('**/data/listening/listening-library.json*', route =>
-        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      const { listeningBody, manifestBody } = buildApprovedListeningFixtures();
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manifestBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: listeningBody })
       );
       await ctx.addInitScript(() => {
         localStorage.setItem('tw.prefs.v1', JSON.stringify({
@@ -640,21 +660,21 @@ async function run() {
       serverMode = 'r25_stale';
       await pSw.goto(baseUrl + '#/settings', { waitUntil: 'networkidle' });
       await pSw.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, { timeout: 15000 });
-      await pSw.waitForFunction(async () => (await caches.keys()).includes('toeic-workspace-shell-v2.96.18-r25'), { timeout: 15000 });
+      await pSw.waitForFunction(async prev => (await caches.keys()).includes(prev), PREV_SW_CACHE_VERSION, { timeout: 15000 });
 
       await pSw.evaluate(async () => {
         const dc = await caches.open('toeic-workspace-data-v1');
         await dc.put('./__sentinel-6c388__', new Response(JSON.stringify({ ok: true }), { headers: { 'Content-Type': 'application/json' } }));
       });
-      const stage1 = await pSw.evaluate(async () => {
-        const c = await caches.open('toeic-workspace-shell-v2.96.18-r25');
+      const stage1 = await pSw.evaluate(async prev => {
+        const c = await caches.open(prev);
         const idx = await (await c.match('./index.html', { ignoreSearch: true })).text();
         return { staleMissingMax1: !idx.includes('maximum-scale=1') };
-      });
+      }, PREV_SW_CACHE_VERSION);
       assert.equal(stage1.staleMissingMax1, true);
 
       serverMode = 'r26_real';
-      const swTrans = await pSw.evaluate(async () => {
+      const swTrans = await pSw.evaluate(async ({ active, prev }) => {
         const reg = await navigator.serviceWorker.getRegistration();
         let updateFound = false;
         let controllerChanged = false;
@@ -667,19 +687,19 @@ async function run() {
         let keys = [];
         while (Date.now() - t0 < 10000) {
           keys = await caches.keys();
-          if (keys.includes('toeic-workspace-shell-v2.96.18-r26') && !keys.includes('toeic-workspace-shell-v2.96.18-r25')) break;
+          if (keys.includes(active) && !keys.includes(prev)) break;
           await new Promise(r => setTimeout(r, 100));
         }
         return { updateFound, controllerChanged, cacheKeys: keys };
-      });
+      }, { active: ACTIVE_SW_CACHE_VERSION, prev: PREV_SW_CACHE_VERSION });
       assert.equal(swTrans.updateFound, true);
       assert.equal(swTrans.controllerChanged, true);
-      assert.deepEqual(swTrans.cacheKeys.filter(k => k.startsWith('toeic-workspace-shell-')), ['toeic-workspace-shell-v2.96.18-r26']);
-      assert(swTrans.cacheKeys.includes('toeic-workspace-data-v1'), 'toeic-workspace-data-v1 must be preserved across SW r25->r26');
+      assert.deepEqual(swTrans.cacheKeys.filter(k => k.startsWith('toeic-workspace-shell-')), [ACTIVE_SW_CACHE_VERSION]);
+      assert(swTrans.cacheKeys.includes('toeic-workspace-data-v1'), 'toeic-workspace-data-v1 must be preserved across SW upgrade');
 
       await pSw.reload({ waitUntil: 'networkidle' });
-      const cachedR26 = await pSw.evaluate(async () => {
-        const c = await caches.open('toeic-workspace-shell-v2.96.18-r26');
+      const cachedR26 = await pSw.evaluate(async active => {
+        const c = await caches.open(active);
         const urls = (await c.keys()).map(r => new URL(r.url).pathname);
         const readHexHash = async p => {
           const res = await c.match(p, { ignoreSearch: true });
@@ -699,6 +719,8 @@ async function run() {
             app: await readHexHash('./assets/js/app.js'),
             util: await readHexHash('./assets/js/ui/util.js'),
             screens: await readHexHash('./assets/js/modules/screens.js'),
+            sessions: await readHexHash('./assets/js/modules/sessions.js'),
+            learn: await readHexHash('./assets/js/modules/learn.js'),
             layoutCss: await readHexHash('./assets/css/layout.css'),
             componentsCss: await readHexHash('./assets/css/components.css'),
             responsiveCss: await readHexHash('./assets/css/responsive.css'),
@@ -757,7 +779,7 @@ async function run() {
       viewportsVerified: report.viewportMatrix.length,
       routesPerViewport: ROUTES.length,
       negativeFixturesPassed: Object.keys(report.negativeFixtures).length,
-      swCacheVersion: 'toeic-workspace-shell-v2.96.18-r26',
+      swCacheVersion: ACTIVE_SW_CACHE_VERSION,
       dataIntegritySha256: integrityPost.DATA_TREE_SHA256,
       audioIntegritySha256: integrityPost.AUDIO_SHA256
     }, null, 2));

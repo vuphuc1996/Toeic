@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
@@ -222,23 +223,30 @@ async function main() {
       await pg.waitForSelector('[data-act=mmode][data-arg="TOEIC L&R Rút gọn (40 câu)"]');
 
       let failOnce = true;
-      await pg.route('**/data/listening/listening-library.json*', async route => {
+      const manifestObj = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+      const lsRel = manifestObj.listeningDataset?.path || 'data/listening/listening-library.json';
+      const rawLis = JSON.parse(fs.readFileSync(lsRel, 'utf8'));
+      const retryListeningBody = JSON.stringify({
+        ...rawLis,
+        listening: (rawLis.listening || []).map(it =>
+          it?.editorialStatus === 'reserve-pending-independent-review' || it?.editorialStatus === 'archived-duplicate'
+            ? it
+            : { ...it, editorialStatus: 'approved' }
+        )
+      });
+      manifestObj.integrity[lsRel] = crypto.createHash('sha1').update(retryListeningBody, 'utf8').digest('hex');
+      const retryManifestBody = JSON.stringify(manifestObj);
+      await pg.route('**/data/manifest.json*', async route => {
+        await route.fulfill({ status: 200, contentType: 'application/json', body: retryManifestBody });
+      });
+      await pg.route('**/data/listening/listening-library*.json*', async route => {
         if (failOnce) {
           failOnce = false;
           await new Promise(r => setTimeout(r, 250));
           await route.fulfill({ status: 500, body: 'Server Error' });
           return;
         }
-        const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
-        const body = JSON.stringify({
-          ...raw,
-          listening: (raw.listening || []).map(it =>
-            it?.editorialStatus === 'reserve-pending-independent-review'
-              ? it
-              : { ...it, editorialStatus: 'approved' }
-          )
-        });
-        await route.fulfill({ status: 200, contentType: 'application/json', body });
+        await route.fulfill({ status: 200, contentType: 'application/json', body: retryListeningBody });
       });
 
       await pg.click('[data-act=mmode][data-arg="TOEIC L&R Rút gọn (40 câu)"]');
@@ -287,7 +295,8 @@ async function main() {
       assert((await pg.innerText('#main')).includes('40 câu hỏi'));
       checks['03_error_recovery_guaranteed_unlock'] = 'PASS';
 
-      await pg.unroute('**/data/listening/listening-library.json*');
+      await pg.unroute('**/data/manifest.json*');
+      await pg.unroute('**/data/listening/listening-library*.json*');
       assert.equal(errs.length, 0, `Errors in test 3: ${errs.join('; ')}`);
       await ctx.close();
     }

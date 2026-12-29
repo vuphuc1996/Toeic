@@ -202,7 +202,7 @@ function queueWrite(){
   const mySeq=++seq;
   const expectedSeq=Math.max(committedSeq,queuedSeq);
   queuedSeq=mySeq;
-  cache=stampSessionMeta(cache,mySeq,expectedSeq);
+  cache=stampSessionMeta(cache,mySeq,committedSeq);
   syncMirror(cache,true);
   const snap=cloneJson(cache);
   writing=writing.catch(()=>{}).then(async()=>{
@@ -315,9 +315,10 @@ export async function initSessions(){
         return cache;
       }
 
-      // Mirror has explicit metadata: recover ONLY if its baseSeq matches IDB and mSeq > idbSeq
-      // (or IDB is empty & unpopulated).
-      const baseMatches=(!idbPopulated&&idbSeq===0)||(mBase===null?idbSeq===0:mBase===idbSeq);
+      // Mirror has explicit metadata: recover ONLY if mSeq > idbSeq and either its baseSeq matches IDB
+      // or the same tab's monotonic write queue already committed an earlier in-flight seq (mBase < idbSeq).
+      const sameWriter=Boolean(parsed._meta?.writerId&&idbData?._meta?.writerId&&parsed._meta.writerId===idbData._meta.writerId);
+      const baseMatches=(!idbPopulated&&idbSeq===0)||(mBase===null?idbSeq===0:(mBase===idbSeq||(sameWriter&&mBase<idbSeq)));
       const canRecover=(!idbReadFailed)&&(baseMatches&&mSeq>idbSeq||(!idbPopulated&&idbSeq===0));
       if(canRecover){
         cache=cloneJson(parsed);
@@ -382,7 +383,7 @@ export async function flushSessions(){
   const mySeq=++seq;
   const expectedSeq=Math.max(committedSeq,queuedSeq);
   queuedSeq=mySeq;
-  cache=stampSessionMeta(cache,mySeq,expectedSeq);
+  cache=stampSessionMeta(cache,mySeq,committedSeq);
   syncMirror(cache,true);
   const snap=cloneJson(cache);
   writing=writing.catch(()=>{}).then(async()=>{

@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
@@ -56,15 +57,19 @@ function installTtsStubCode() {
 }
 
 function buildApprovedListeningFixture() {
-  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
-  return JSON.stringify({
+  const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+  const lsRel = manifest.listeningDataset?.path || 'data/listening/listening-library.json';
+  const raw = JSON.parse(fs.readFileSync(lsRel, 'utf8'));
+  const listeningBody = JSON.stringify({
     ...raw,
     listening: (raw.listening || []).map(it =>
-      it?.editorialStatus === 'reserve-pending-independent-review'
+      it?.editorialStatus === 'reserve-pending-independent-review' || it?.editorialStatus === 'archived-duplicate'
         ? it
         : { ...it, editorialStatus: 'approved' }
     )
   });
+  manifest.integrity[lsRel] = crypto.createHash('sha1').update(listeningBody, 'utf8').digest('hex');
+  return { listeningBody, manifestBody: JSON.stringify(manifest) };
 }
 
 async function main() {
@@ -131,8 +136,12 @@ async function main() {
         }
       });
       await ctx.addInitScript(installTtsStubCode());
-      await ctx.route('**/data/listening/listening-library.json*', route =>
-        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      const { listeningBody, manifestBody } = buildApprovedListeningFixture();
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manifestBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: listeningBody })
       );
       const pg = await ctx.newPage();
       const errs = [];
@@ -377,8 +386,12 @@ async function main() {
         }
       });
       await ctx.addInitScript(installTtsStubCode());
-      await ctx.route('**/data/listening/listening-library.json*', route =>
-        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      const { listeningBody, manifestBody } = buildApprovedListeningFixture();
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manifestBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: listeningBody })
       );
       const pg = await ctx.newPage();
       const errs = [];

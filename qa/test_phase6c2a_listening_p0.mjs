@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { EXPECTED_DATA_TREE_FILE_COUNT, EXPECTED_DATA_TREE_SHA256, EXPECTED_AUDIO_COUNT, EXPECTED_AUDIO_SHA256 } from './verify_data_integrity.mjs';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -142,10 +143,10 @@ async function main() {
 
   const dataHash = dirTreeSha256('data');
   const audioHash = dirTreeSha256('assets/listening');
-  assert.equal(dataHash.count, 89);
-  assert.equal(dataHash.sha256, '1bdbc9252c7c48c24f64e4832c73ec474df9491bc5d5f24770ba35d7e148776a');
-  assert.equal(audioHash.count, 13);
-  assert.equal(audioHash.sha256, 'e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1');
+  assert.equal(dataHash.count, EXPECTED_DATA_TREE_FILE_COUNT);
+  assert.equal(dataHash.sha256, EXPECTED_DATA_TREE_SHA256);
+  assert.equal(audioHash.count, EXPECTED_AUDIO_COUNT);
+  assert.equal(audioHash.sha256, EXPECTED_AUDIO_SHA256);
   results['1_real_baseline_and_checksums'] = { status: 'PASS', partBreakdown, statusCounts };
 
   const { srv, port } = await startServer();
@@ -431,12 +432,23 @@ async function main() {
         return JSON.stringify({ listening: list });
       };
 
+      const routeListeningFixture = async (ctx, body) => {
+        const man = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+        const lsRel = man.listeningDataset?.path || 'data/listening/listening-library.json';
+        man.integrity[lsRel] = crypto.createHash('sha1').update(body, 'utf8').digest('hex');
+        const manBody = JSON.stringify(man);
+        await ctx.route('**/data/manifest.json*', route =>
+          route.fulfill({ status: 200, contentType: 'application/json', body: manBody })
+        );
+        await ctx.route('**/data/listening/listening-library*.json*', route =>
+          route.fulfill({ status: 200, contentType: 'application/json', body })
+        );
+      };
+
       // 4a. Insufficient pool: 19 mock-eligible approved/verified + all 6 disallowed statuses + mockEligible:false
       {
         const ctx = await openOnboardedContext(browser, 'Matrix19');
-        await ctx.route('**/data/listening/listening-library.json*', route =>
-          route.fulfill({ status: 200, contentType: 'application/json', body: makeControlledFixture(19) })
-        );
+        await routeListeningFixture(ctx, makeControlledFixture(19));
         const pg = await ctx.newPage();
         await pg.goto(baseUrl + '#/listening');
         await pg.waitForSelector('[data-act=lpart]');
@@ -475,9 +487,7 @@ async function main() {
       // 4b. Sufficient pool: 20 mock-eligible approved/verified -> lr40 builds strictly from approved/verified & mockEligible!==false
       {
         const ctx = await openOnboardedContext(browser, 'Matrix20');
-        await ctx.route('**/data/listening/listening-library.json*', route =>
-          route.fulfill({ status: 200, contentType: 'application/json', body: makeControlledFixture(20) })
-        );
+        await routeListeningFixture(ctx, makeControlledFixture(20));
         const pg = await ctx.newPage();
         await pg.goto(baseUrl + '#/mocktest');
         await pg.waitForSelector('[data-act=mmode]');
@@ -547,7 +557,14 @@ async function main() {
       });
 
       const ctx = await openOnboardedContext(browser, 'PromptOnlyE2E', { serviceWorkers: 'block' });
-      await ctx.route('**/data/listening/listening-library.json*', route =>
+      const man = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+      const lsRel = man.listeningDataset?.path || 'data/listening/listening-library.json';
+      man.integrity[lsRel] = crypto.createHash('sha1').update(fixturePayload, 'utf8').digest('hex');
+      const manBody = JSON.stringify(man);
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
         route.fulfill({ status: 200, contentType: 'application/json', body: fixturePayload })
       );
       const pg = await ctx.newPage();

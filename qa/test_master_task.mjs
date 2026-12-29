@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
@@ -47,15 +48,22 @@ async function onboardedContext(browser, width = 1366, height = 768) {
 }
 
 function buildApprovedListeningFixture() {
-  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
-  return JSON.stringify({
+  const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+  const lsRel = manifest.listeningDataset?.path || 'data/listening/listening-library.json';
+  const raw = JSON.parse(fs.readFileSync(lsRel, 'utf8'));
+  const listeningBody = JSON.stringify({
     ...raw,
     listening: (raw.listening || []).map(it =>
-      it?.editorialStatus === 'reserve-pending-independent-review'
+      it?.editorialStatus === 'reserve-pending-independent-review' || it?.editorialStatus === 'archived-duplicate'
         ? it
         : { ...it, editorialStatus: 'approved' }
     )
   });
+  manifest.integrity[lsRel] = crypto.createHash('sha1').update(listeningBody, 'utf8').digest('hex');
+  return {
+    listeningBody,
+    manifestBody: JSON.stringify(manifest)
+  };
 }
 
 async function main() {
@@ -303,8 +311,12 @@ async function main() {
     // B. Multi-source Review Bank Integration (Grammar + Listening Part 1 + Reading + MockTest mockWrong) + Unified Review Engine + Buddy Intelligence
     {
       const ctx = await onboardedContext(browser, 1366, 768);
-      await ctx.route('**/data/listening/listening-library.json*', route =>
-        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      const { listeningBody, manifestBody } = buildApprovedListeningFixture();
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manifestBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: listeningBody })
       );
       const pg = await ctx.newPage();
       const errs = [];
@@ -498,7 +510,8 @@ async function main() {
     // C. Verify sw.js includes review-bank.js, loading.js & r15 cache version + responsive mobile 320x740 & tablet 768x1024 on active quiz/review/buddy
     {
       const swTxt = fs.readFileSync('sw.js', 'utf8');
-      assert(swTxt.includes('toeic-workspace-shell-v2.96.18-r21'), 'sw.js cache version not bumped to r21');
+      const swVerMatch = swTxt.match(/toeic-workspace-shell-v2\.96\.18-r(\d+)/);
+      assert(swVerMatch && Number(swVerMatch[1]) >= 21, 'sw.js cache version must be >= r21');
       assert(swTxt.includes('./assets/js/modules/review-bank.js'), 'sw.js SHELL_ASSETS missing review-bank.js');
       assert(swTxt.includes('./assets/js/modules/grammar-overrides.js'), 'sw.js SHELL_ASSETS missing grammar-overrides.js');
       assert(swTxt.includes('./assets/js/ui/loading.js'), 'sw.js SHELL_ASSETS missing loading.js');

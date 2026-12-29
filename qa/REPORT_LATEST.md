@@ -1,8 +1,9 @@
 # QA Report (Node Playwright)
 
-- Server port: 24322
+- Server port: 33222
 - Viewports checked: 15
 - Routes per viewport: 16
+- Flashcards reload repetitions: 6
 
 ## Behaviours
 - `root_best_effort_zoom_policy_verified`: PASS
@@ -33,3 +34,5 @@
 - `standalone_app_skips_install_straight_to_ob_and_dash`: PASS
 - `android_chrome_install_notice_and_prompt`: PASS
 - `legacy_user_protected`: PASS
+- `flashcards_repeat_reload_3x_root_and_subpath`: PASS
+- `flashcards_same_writer_crash_mirror_recovery`: PASS

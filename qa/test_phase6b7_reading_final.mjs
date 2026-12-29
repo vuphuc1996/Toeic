@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execSync } from 'node:child_process';
 import { chromium } from 'playwright';
+import { EXPECTED_DATA_TREE_FILE_COUNT, EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT, verifyDataIntegrity } from './verify_data_integrity.mjs';
 
 globalThis.addEventListener = () => {};
 globalThis.matchMedia = () => ({ matches: false, addEventListener() {} });
@@ -32,8 +33,8 @@ const EXPECTED_FINAL_PASSAGES = 4;
 const EXPECTED_FINAL_QUESTIONS = 20;
 const EXPECTED_TOTAL_ENRICHED_PASSAGES = 89;
 const EXPECTED_TOTAL_ENRICHED_QUESTIONS = 445;
-const EXPECTED_MANIFEST_KEYS = 88;
-const EXPECTED_DATA_FILES = 89;
+const EXPECTED_MANIFEST_KEYS = EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT;
+const EXPECTED_DATA_FILES = EXPECTED_DATA_TREE_FILE_COUNT;
 
 const PILOT_6B1_IDS = new Set([
   'lr-part6-550-01',
@@ -149,7 +150,7 @@ const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: 'e4d6e025274431cef7535af7196d8ae7fa7251d56dd3325fe8a2a668a59e3560' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
-  'data/listening': { count: 1, sha256: '8f36695afa74b8082d2c2deb0c4dee2f3ec54c347da48daecb1b848757d4089c' },
+  'data/listening': { count: 3, sha256: '3acd1fe022c2b47262c2a441538ffbcc2378412fcf45f8e5d97e2f77a6f5b10e' },
   'data/ielts': { count: 4, sha256: 'f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d' },
   'data/learning-path': { count: 11, sha256: 'a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751' },
   'data/robot': { count: 1, sha256: '96ed76c6909d2a4a35721f7bb1d450cf0a50069920ed061eb587d4224b22ba89' },
@@ -245,6 +246,8 @@ function hasPassageEvidence(reason, sourceLower) {
 }
 
 function checkProtectedAndManifest() {
+  const integ = verifyDataIntegrity();
+  assert.equal(integ.ok, true, `verifyDataIntegrity failed: ${JSON.stringify(integ)}`);
   const dataInfo = dirSha256Unix('data');
   assert.equal(dataInfo.count, EXPECTED_DATA_FILES, `Expected ${EXPECTED_DATA_FILES} files under data/, got ${dataInfo.count}`);
   for (const [dir, exp] of Object.entries(EXPECTED_PROTECTED)) {
@@ -562,7 +565,7 @@ async function runPlaywrightFinalUiAndBank() {
     const bankSnapshot = await page.evaluate(async () => {
       const { getQuestionReviewBank } = await import('./assets/js/modules/review-bank.js');
       const bank = getQuestionReviewBank();
-      const s = bank.items['reading:lr-part7-library-room-booking:q2'];
+      const s = bank.items['reading:lr-part7-library-room-booking:rd-lr-part7-library-room-booking-q3'];
       return { count: Object.keys(bank.items || {}).length, sample: s };
     });
     assert(bankSnapshot.count >= 10, `Expected >= 10 Review Bank items, got ${bankSnapshot.count}`);
