@@ -6,13 +6,53 @@ import {esc} from '../ui/util.js';
 import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
-import {flashcardsCandidates,vocabPool,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
+import {flashcardsCandidates,vocabPool,retryVocabPool,getLastVocabPoolStatus,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
-import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary,migrateListeningReviewBank,isListeningMigrationPending,allQuestionReviewItems} from './review-bank.js';
+import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary,migrateListeningReviewBank,isListeningMigrationPending,migrateReadingReviewBank,isReadingMigrationPending,isReadingMigrationBlocked,getReadingMigrationError,allQuestionReviewItems} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
 import {withLoading,nextToken,currentToken,isLatestToken} from '../ui/loading.js';
+
+let lastVocabPoolWarnSig='';
+function notifyVocabPoolStatus({context='',onRetry=null,force=false}={}){
+  const st=getLastVocabPoolStatus();
+  const failed=[...(st?.failedLetters||[])].sort();
+  if(!st||(!st.partial&&!failed.length)){
+    lastVocabPoolWarnSig='';
+    return st;
+  }
+  const sig=`${st.okLetters}/${st.totalLetters}:${failed.join(',')}`;
+  if(!force&&sig===lastVocabPoolWarnSig&&!onRetry)return st;
+  lastVocabPoolWarnSig=sig;
+  const detail=context?` (${context})`:'';
+  const msg=`Không tải được ${failed.length}/${st.totalLetters} nhóm từ (${failed.join(', ')})${detail}. Kết quả hiện chỉ dựa trên ${st.okLetters}/${st.totalLetters} nhóm đã tải.`;
+  toast({
+    id:'vocab-pool-partial',
+    type:'warning',
+    title:'Kho từ vựng tải chưa đủ',
+    msg,
+    action:'Thử lại',
+    onAction:()=>{
+      lastVocabPoolWarnSig='';
+      if(typeof onRetry==='function'){
+        Promise.resolve().then(()=>onRetry()).catch(err=>{
+          toast({type:'error',title:'Thử lại thất bại',msg:String(err?.message||err)});
+        });
+        return;
+      }
+      Promise.resolve().then(()=>retryVocabPool()).then(()=>{
+        const nextSt=notifyVocabPoolStatus({context,force:true});
+        if(!nextSt?.failedLetters?.length){
+          toast({type:'success',title:'Đã tải đủ kho từ vựng',msg:`Đã tải đầy đủ ${nextSt?.okLetters||0}/${nextSt?.totalLetters||0} nhóm chữ cái.`});
+        }
+      }).catch(err=>{
+        toast({type:'error',title:'Thử lại thất bại',msg:String(err?.message||err)});
+      });
+    }
+  });
+  return st;
+}
 
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 function reshufflePerm(oldPerm, n){
@@ -258,6 +298,7 @@ async function ensureFcTopics(){
 
 async function buildSingleWordQuiz(slot, srsBefore, poolArg=null){
   const pool=poolArg||await vocabPool();
+  if(!poolArg)notifyVocabPoolStatus({context:'tạo câu hỏi từ vựng'});
   const wObj={
     id:slot.wordId,
     word:slot.word,
@@ -325,6 +366,7 @@ function isWordTestable(w, pool){
 // Legacy batch quiz builder preserved for compatibility with older saved sessions
 async function buildFlashcardQuiz(words){
   const pool=await vocabPool();
+  notifyVocabPoolStatus({context:'tạo bài kiểm tra flashcards'});
   const items=(words||[]).filter(Boolean).slice(0,10).map((w,idx)=>{
     const m=wordMeta(w);
     const rec=ctx.progress?.words?.[w.id]||null;
@@ -695,6 +737,10 @@ export async function flashStart(targetEl=null){
       toast({type:'info',title:'Đang tạo phiên',msg:'Chọn từ vựng hợp lệ từ kho từ vựng…'});
       const pool=await vocabPool();
       if(!isValid())return;
+      notifyVocabPoolStatus({
+        context:'danh sách flashcards có thể thiếu từ',
+        onRetry:()=>flashStart(targetEl)
+      });
       const candidateIds=await flashcardsCandidates(ctx.progress,{topic:F_OPT.topic,cefr:F_OPT.cefr,pool});
       if(!isValid())return;
       if(!candidateIds.length){
@@ -1185,17 +1231,20 @@ export async function flashQuizContinue(targetEl=null){
             item.retryCount=(item.retryCount||0)+1;
             if(item.mode==='fill'&&item.wrongCount>=2&&item.meaning){
               const pool=await vocabPool();
+              notifyVocabPoolStatus({context:'tạo câu trắc nghiệm gợi ý'});
               const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
               const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
               if(downgraded)Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
             }else if(item.mode==='abcd'&&item.dir==='def2en'&&item.wrongCount>=1&&item.meaning){
               const pool=await vocabPool();
+              notifyVocabPoolStatus({context:'tạo câu trắc nghiệm gợi ý'});
               const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
               const downgraded=buildVocabAbcdQuestion(wObj,pool,'vi2en')||buildVocabAbcdQuestion(wObj,pool,'en2vi');
               if(downgraded)Object.assign(item,downgraded,{difficultyLevel:downgraded.dir==='vi2en'?2:1,difficultyLabel:downgraded.dir==='vi2en'?'Cấp 2 · Nhớ chủ động VI → EN':'Cấp 1 · Nhận biết EN → VI'});
               else if(Array.isArray(item.choices)&&item.choices.length>=2)item.perm=reshufflePerm(item.perm,item.choices.length);
             }else if(item.mode==='abcd'&&item.dir==='vi2en'&&item.wrongCount>=2&&item.meaning){
               const pool=await vocabPool();
+              notifyVocabPoolStatus({context:'tạo câu trắc nghiệm gợi ý'});
               const wObj={id:item.wordId,word:item.word,meaning:item.meaning,definition:item.definition,phonetic:item.phonetic,pos:item.pos,cefr:item.cefr};
               const downgraded=buildVocabAbcdQuestion(wObj,pool,'en2vi');
               if(downgraded)Object.assign(item,downgraded,{difficultyLevel:1,difficultyLabel:'Cấp 1 · Nhận biết EN → VI'});
@@ -1518,6 +1567,10 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
       toast({type:'info',title:'Đang dựng hàng đợi ôn tập',msg:'Tổng hợp câu sai, câu yếu, mục đến hạn & từ đã thuộc…'});
       const pool=await vocabPool();
       if(!isValid())return;
+      notifyVocabPoolStatus({
+        context:'hàng đợi ôn tập có thể thiếu từ đến hạn',
+        onRetry:()=>reviewStartWithFocus(focusObj,targetEl)
+      });
       const needsLisMig=isListeningMigrationPending()||allQuestionReviewItems().some(it=>it&&it.kind==='listening'&&/:q\d+$/.test(String(it.id||'')));
       if(needsLisMig){
         try{
@@ -1525,6 +1578,16 @@ export async function reviewStartWithFocus(opts={}, targetEl=null){
           if(!isValid())return;
           migrateListeningReviewBank(lis);
         }catch{}
+      }
+      const needsReadMig=isReadingMigrationPending()||allQuestionReviewItems().some(it=>it&&it.kind==='reading'&&/:q\d+$/.test(String(it.id||'')));
+      if(needsReadMig){
+        try{
+          const rds=await readingLibraryActive();
+          if(!isValid())return;
+          migrateReadingReviewBank(rds);
+        }catch(migErr){
+          toast({type:'error',title:'Đang tạm khóa chuyển đổi Reading',msg:String(migErr?.message||migErr)});
+        }
       }
       const built=buildUnifiedReviewQueue(ctx.progress,pool,{limit:12,...focusObj});
       if(!built.queue.length){
@@ -1584,6 +1647,7 @@ export async function reviewToggleFill(targetEl=null){
       lockSelector:'[data-act=rtoggle_fill]',
       fn:async()=>{
         const pool=await vocabPool();
+        notifyVocabPoolStatus({context:'tạo phương án nhiễu cho câu hỏi'});
         const qData=buildVocabAbcdQuestion(item,pool,'en2vi')||buildVocabAbcdQuestion(item,pool,'vi2en');
         if(!qData){
           toast({type:'warning',title:'Chưa thể đổi sang trắc nghiệm',msg:'Không đủ phương án nhiễu hợp lệ cho từ này.'});
@@ -1668,6 +1732,14 @@ async function evaluateReviewAnswer(r, isCorrect, chosenOrig=null, qualityOverri
             }
             const mOld=String(origKey||'').match(/:q(\d+)$/);
             if(mOld)mkKeys.push(`L:${item.sourceId}:${Number(mOld[1])}`);
+          }else if(item.kind==='reading'&&item.sourceId){
+            // Never parse arbitrary q.id strings for Reading index; use verified questionIndex metadata only.
+            if(Number.isInteger(item.questionIndex)&&item.questionIndex>=0){
+              mkKeys.push(`R:${item.sourceId}:${item.questionIndex}`);
+            }else{
+              const mOldR=String(origKey||'').match(/:q(\d+)$/);
+              if(mOldR)mkKeys.push(`R:${item.sourceId}:${Number(mOldR[1])}`);
+            }
           }
           for(const k of mkKeys){if(nextProgress.mockWrong[k]){delete nextProgress.mockWrong[k];clearedWrong=true}}
           if(item.kind==='part5'&&pid&&nextProgress.mockWrong[pid]){delete nextProgress.mockWrong[pid];clearedWrong=true}
@@ -2151,6 +2223,7 @@ async function buildMockPool(mode){
       throw err;
     }
     try{migrateListeningReviewBank(lis)}catch{}
+    try{migrateReadingReviewBank(rds)}catch{}
     const lPool=[];
     for(const it of lis){
       if(!isListeningReleaseEligible(it))continue;
@@ -2394,6 +2467,11 @@ async function finalizeMock(m){
   mockStop();
   mockStopTimer();
   const qs=(ctx.p5||[]).slice(0,m.limit||20);
+  if(isReadingMigrationBlocked()&&qs.some((q,i)=>m.ans[i]!==undefined&&q._sec!=='L'&&q._part!=='Part 5')){
+    toast({type:'error',title:'Đang tạm khóa ghi ôn Reading',msg:getReadingMigrationError()||'Không thể ghi khóa Reading mới khi chuyển đổi SRS trước đó gặp lỗi.'});
+    redraw();
+    return;
+  }
   const nextProgress=JSON.parse(JSON.stringify(ctx.progress||{}));
   nextProgress.p5Wrong=nextProgress.p5Wrong||{};
   nextProgress.mockWrong=nextProgress.mockWrong||{};
@@ -2438,6 +2516,7 @@ async function finalizeMock(m){
           photo:q._photo||'',
           isPart1:isPart1(q),
           questionId:q.id||'',
+          questionIndex:qi,
           rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
         },
         isRight

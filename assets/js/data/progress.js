@@ -205,8 +205,9 @@ async function ensureIndex(){
   letterIndex=letterList(m);
   return letterIndex;
 }
-let lastVocabPoolStatus={okLetters:0,failedLetters:[],error:''};
-export function getLastVocabPoolStatus(){return {okLetters:lastVocabPoolStatus.okLetters,failedLetters:[...lastVocabPoolStatus.failedLetters],error:lastVocabPoolStatus.error}}
+let lastVocabPoolStatus={okLetters:0,totalLetters:0,failedLetters:[],partial:false,error:''};
+export function getLastVocabPoolStatus(){return {okLetters:lastVocabPoolStatus.okLetters,totalLetters:lastVocabPoolStatus.totalLetters,failedLetters:[...lastVocabPoolStatus.failedLetters],partial:!!lastVocabPoolStatus.partial,error:lastVocabPoolStatus.error}}
+export async function retryVocabPool(){return vocabPool()}
 export async function vocabPool(){
   // Lightweight pool: id, word, phonetic, pos, meaning, cefr, letter — loaded concurrently with deterministic A-Z order.
   const letters=await ensureIndex();
@@ -227,9 +228,13 @@ export async function vocabPool(){
     }
   }));
   const pool=chunks.flat();
+  failed.sort();
+  const isPartial=failed.length>0&&failed.length<letters.length;
   lastVocabPoolStatus={
     okLetters:letters.length-failed.length,
+    totalLetters:letters.length,
     failedLetters:failed,
+    partial:isPartial,
     error:failed.length?`Không tải được ${failed.length}/${letters.length} nhóm từ vựng (${failed.join(', ')}).`:''
   };
   if(letters.length>0&&failed.length===letters.length){

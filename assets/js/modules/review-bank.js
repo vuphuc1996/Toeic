@@ -89,6 +89,7 @@ function cleanSnapshot(snapshot={}){
   if(srcChoiceExps)out.choiceExplanations=srcChoiceExps.slice(0,8).map(x=>String(x||'').slice(0,400));
   if(Array.isArray(snapshot.rawSegments))out.rawSegments=snapshot.rawSegments.slice(0,8).map(x=>String(x).slice(0,300));
   if(Number.isInteger(snapshot.answerIndex))out.answerIndex=snapshot.answerIndex;
+  if(Number.isInteger(snapshot.questionIndex)&&snapshot.questionIndex>=0)out.questionIndex=snapshot.questionIndex;
   if(Number.isInteger(snapshot.contentVersion)&&snapshot.contentVersion>=1)out.contentVersion=snapshot.contentVersion;
   if(snapshot.isPart1===true)out.isPart1=true;
   if(snapshot.example&&typeof snapshot.example==='object'){
@@ -305,6 +306,7 @@ export function buildUnifiedReviewQueue(progress={}, vocabList=[], opts={}){
       sourceId:q.sourceId||'',
       sourceTitle:q.sourceTitle||'',
       questionId:q.questionId||'',
+      questionIndex:Number.isInteger(q.questionIndex)&&q.questionIndex>=0?q.questionIndex:null,
       grammarCategory:q.grammarCategory||'',
       part:q.part||'',
       topic:q.topic||'',
@@ -434,9 +436,13 @@ export function buildUnifiedReviewQueue(progress={}, vocabList=[], opts={}){
     if(selected.length>=limit)return false;
     if(seenKeys.has(it.reviewKey))return false;
     if(it.wordId&&seenWordIds.has(it.wordId))return false;
-    // Part 1 items share generic stem/choices ('n56vdg'); scope fingerprint dedup by sourceId so distinct photos are preserved.
+    // Part 1 items and cross-passage Reading items share generic stems/choices; scope fingerprint dedup by sourceId so distinct photos/passages are preserved.
     const fpDedupKey=it.fingerprint
-      ?(it.kind==='listening'&&it.isPart1?`p1:${it.sourceId||it.reviewKey}:${it.fingerprint}`:it.fingerprint)
+      ?(it.kind==='listening'&&it.isPart1
+        ?`p1:${it.sourceId||it.reviewKey}:${it.fingerprint}`
+        :(it.kind==='reading'
+          ?`rd:${it.sourceId||it.reviewKey}:${it.fingerprint}`
+          :it.fingerprint))
       :'';
     if(fpDedupKey&&seenFingerprints.has(fpDedupKey))return false;
     seenKeys.add(it.reviewKey);
@@ -710,7 +716,7 @@ export function migrateGrammarReviewBank(lessons, now=Date.now()){
 }
 
 const SRS_EQUALITY_FIELDS=['seen','right','wrong','recovered','firstAttemptRight','firstAttemptWrong','box','due','last','lastResult','wrongInCurrentRun'];
-const normStem=s=>String(s||'').trim().toLowerCase().replace(/\s+/g,' ');
+const normStem=s=>String(s||'').normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ');
 const normChoicesSorted=arr=>(Array.isArray(arr)?arr:[]).map(c=>String(c||'').normalize('NFC').trim().toLowerCase()).sort().join('|');
 const normSegList=arr=>(Array.isArray(arr)?arr:[]).map(s=>normStem(typeof s==='string'?s:(s?.text||''))).join('||');
 const recordPayloadHash=rec=>fnv1a(JSON.stringify({
@@ -1032,5 +1038,302 @@ export function migrateListeningReviewBank(passages, now=Date.now()){
     totalArchivedItems:Object.keys(bank.archivedItems).length,
     totalConflicts:Object.keys(bank.conflicts).length,
     dirty
+  };
+}
+
+const GENERIC_PART6_STEM_RE=/^choose the best (?:word|phrase|sentence)\b/i;
+const getReadingPassageContext=passage=>String(passage?.passage||(Array.isArray(passage?.documents)?passage.documents.map(d=>d?.text||d?.content||'').join('\n\n'):'')||'').slice(0,1800);
+const normReadingContext=s=>String(s||'').normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ');
+
+function buildReadingFpCounts(passages){
+  const counts=new Map();
+  for(const p of (passages||[])){
+    if(!p||!Array.isArray(p.questions))continue;
+    for(const q of p.questions){
+      if(!q||typeof q!=='object')continue;
+      const fp=questionFingerprint(q);
+      if(fp)counts.set(fp,(counts.get(fp)||0)+1);
+    }
+  }
+  return counts;
+}
+
+export function verifyReadingRecordIdentity(rec, passage, q, qi, candidateKey, collisionFps=null){
+  if(!rec||typeof rec!=='object')return {ok:false,reason:'invalid_record'};
+  const pid=String(passage?.id||'').trim();
+  const qid=String(q?.id||'').trim();
+  const fallbackKey=`reading:${pid}:q${qi}`;
+  const isBareQid=Boolean(qid&&candidateKey===qid);
+  if(candidateKey!==fallbackKey&&!isBareQid){
+    return {ok:false,reason:'unrecognized_legacy_key'};
+  }
+  // Never match on passage sourceId alone or fingerprint alone.
+  if(!pid||rec.sourceId!==pid){
+    return {ok:false,reason:rec.sourceId?'sourceid-mismatch':'missing-sourceid'};
+  }
+  const expectedStem=normStem(q?.question||q?.prompt||'');
+  const recStem=normStem(rec.prompt||'');
+  if(!recStem||!expectedStem||recStem!==expectedStem){
+    return {ok:false,reason:'stem-mismatch'};
+  }
+  const currChoices=normChoicesSorted(q?.choices);
+  const prevChoices=Array.isArray(q?.previousChoices)?normChoicesSorted(q.previousChoices):null;
+  const recChoices=Array.isArray(rec.choices)?normChoicesSorted(rec.choices):'';
+  if(!recChoices||(recChoices!==currChoices&&recChoices!==prevChoices)){
+    return {ok:false,reason:'choice-content-mismatch'};
+  }
+  const newFp=questionFingerprint(q);
+  const prevFp=Array.isArray(q?.previousChoices)?questionFingerprint({prompt:q.prompt,question:q.question,choices:q.previousChoices}):'';
+  if(rec.fingerprint){
+    if(rec.fingerprint!==newFp&&(!prevFp||rec.fingerprint!==prevFp)){
+      return {ok:false,reason:'fingerprint-mismatch'};
+    }
+  }
+  // Context corroboration for colliding fingerprints, generic Part 6 stems, and double/triple passages.
+  const isColliding=Boolean(newFp&&collisionFps&&collisionFps.has(newFp));
+  const isGenericP6=passage?.part==='Part 6'&&GENERIC_PART6_STEM_RE.test(expectedStem);
+  const isMultiDoc=Array.isArray(passage?.documents)&&passage.documents.length>=2;
+  const expectedCtx=normReadingContext(getReadingPassageContext(passage));
+  const recCtx=normReadingContext(rec.context||'');
+  if(recCtx){
+    const exactOrPrefixMatch=recCtx===expectedCtx||(recCtx.length>=40&&expectedCtx.startsWith(recCtx))||(expectedCtx.length>=40&&recCtx.startsWith(expectedCtx));
+    if(!exactOrPrefixMatch){
+      return {ok:false,reason:isColliding||isGenericP6?'part6-or-collision-context-mismatch':'context-mismatch'};
+    }
+  }else if(isColliding||isGenericP6){
+    return {ok:false,reason:'ambiguous-missing-context'};
+  }else if(isMultiDoc&&!rec.fingerprint){
+    return {ok:false,reason:'multidoc-missing-evidence'};
+  }
+  return {ok:true,newFp:newFp||prevFp||'',hasFingerprint:Boolean(rec.fingerprint)};
+}
+
+let pendingReadingMigration=false;
+let readingMigrationBlocked=false;
+let readingMigrationError='';
+export function markReadingMigrationPending(val=true){pendingReadingMigration=!!val;}
+export function isReadingMigrationPending(){return pendingReadingMigration;}
+export function isReadingMigrationBlocked(){return readingMigrationBlocked;}
+export function getReadingMigrationError(){return readingMigrationError;}
+
+/**
+ * Hardened zero-sum, non-destructive Reading SRS key migration (Wave 2 — 2.96.18-r8).
+ * - Never modifies questionReviewKey().
+ * - Never sums counters across keys.
+ * - Preserves all 245 existing canonical keys untouched.
+ * - Skips 65 archived questions without q.id.
+ * - Fails closed on ambiguous/colliding stems, choices, fingerprints, or contexts.
+ * - Commits atomically once on cloned bank when dirty=true; strictly idempotent.
+ */
+export function migrateReadingReviewBank(passages, now=Date.now()){
+  const liveBank=readBank();
+  if(!Array.isArray(passages)||!passages.length){
+    return {migratedCount:0,exactDupCount:0,conflictCount:0,quarantinedCount:0,untouchedCount:Object.keys(liveBank.items).length,totalActiveItems:Object.keys(liveBank.items).length,totalArchivedItems:Object.keys(liveBank.archivedItems).length,totalConflicts:Object.keys(liveBank.conflicts).length,dirty:false,blocked:readingMigrationBlocked};
+  }
+  const fpCounts=buildReadingFpCounts(passages);
+  const collisionFps=new Set([...fpCounts.entries()].filter(([,c])=>c>1).map(([fp])=>fp));
+  const bank=clone(liveBank);
+  let dirty=false;
+  let migratedCount=0;
+  let exactDupCount=0;
+  let conflictCount=0;
+  let quarantinedCount=0;
+  let untouchedCount=0;
+
+  const ensureConflict=(oldKey,newKey,reason,oldRec,newRec,extra={})=>{
+    const conflictId=`reading-conflict:${oldKey}->${newKey}`;
+    if(!bank.conflicts[conflictId]){
+      bank.conflicts[conflictId]={
+        id:conflictId,
+        kind:'reading',
+        oldKey,
+        newKey,
+        reason,
+        autoMerged:false,
+        resolutionStatus:'unresolved',
+        displaySelection:newRec?'canonical':'quarantined-legacy',
+        detectedAt:now,
+        ...extra,
+        oldSnapshot:oldRec?{seen:Number(oldRec.seen)||0,right:Number(oldRec.right)||0,wrong:Number(oldRec.wrong)||0,recovered:Number(oldRec.recovered)||0,firstAttemptRight:Number(oldRec.firstAttemptRight)||0,firstAttemptWrong:Number(oldRec.firstAttemptWrong)||0,box:Number(oldRec.box)||0,due:Number(oldRec.due)||0,last:Number(oldRec.last)||0,lastResult:oldRec.lastResult??null,wrongInCurrentRun:!!oldRec.wrongInCurrentRun,fingerprint:oldRec.fingerprint||'',sourceId:oldRec.sourceId||'',contextLen:String(oldRec.context||'').length}:null,
+        newSnapshot:newRec?{seen:Number(newRec.seen)||0,right:Number(newRec.right)||0,wrong:Number(newRec.wrong)||0,recovered:Number(newRec.recovered)||0,firstAttemptRight:Number(newRec.firstAttemptRight)||0,firstAttemptWrong:Number(newRec.firstAttemptWrong)||0,box:Number(newRec.box)||0,due:Number(newRec.due)||0,last:Number(newRec.last)||0,lastResult:newRec.lastResult??null,wrongInCurrentRun:!!newRec.wrongInCurrentRun,fingerprint:newRec.fingerprint||'',sourceId:newRec.sourceId||'',contextLen:String(newRec.context||'').length}:null
+      };
+      dirty=true;
+    }
+    return conflictId;
+  };
+
+  for(const passage of passages){
+    if(!passage||!passage.id||!Array.isArray(passage.questions))continue;
+    if(passage.editorialStatus==='archived-reading-part5')continue;
+    const passageTxt=getReadingPassageContext(passage);
+    for(let qi=0;qi<passage.questions.length;qi++){
+      const q=passage.questions[qi];
+      if(!q||typeof q!=='object')continue;
+      const qid=String(q.id||'').trim();
+      if(!qid)continue;
+      const newKey=questionReviewKey('reading',passage.id,qi,q);
+      const legacyFallbackKey=`reading:${passage.id}:q${qi}`;
+      const candidateKeys=[legacyFallbackKey];
+      if(qid!==newKey&&qid!==legacyFallbackKey)candidateKeys.push(qid);
+
+      let foundAnyLegacy=false;
+      for(const oldKey of candidateKeys){
+        if(!oldKey||oldKey===newKey)continue;
+        const oldRec=bank.items[oldKey];
+        if(!oldRec)continue;
+        foundAnyLegacy=true;
+
+        const newRec=bank.items[newKey];
+        const idCheck=verifyReadingRecordIdentity(oldRec,passage,q,qi,oldKey,collisionFps);
+
+        // Identity failure -> preserve & quarantine without overwriting or deleting.
+        if(!idCheck.ok){
+          const conflictId=ensureConflict(oldKey,newKey,idCheck.reason,oldRec,newRec||null,{identityVerified:false,displaySelection:'quarantined-legacy'});
+          const archRes=writeNonCollidingArchive(bank.archivedItems,oldKey,{
+            ...clone(oldRec),
+            archivedFromKey:oldKey,
+            superseded:false,
+            conflictId,
+            archivedAt:now,
+            archiveReason:idCheck.reason
+          });
+          if(oldRec.conflictRole!=='quarantined'||oldRec.conflictId!==conflictId||!oldRec.conflictPending||oldRec.archivedCopyKey!==archRes.key){
+            oldRec.conflictPending=true;
+            oldRec.conflictId=conflictId;
+            oldRec.conflictRole='quarantined';
+            oldRec.archivedCopyKey=archRes.key;
+            quarantinedCount++;
+            dirty=true;
+          }
+          continue;
+        }
+
+        // CASE A: Single legacy key only -> move exact SRS state verbatim & archive non-collidingly.
+        if(!newRec){
+          const archRes=writeNonCollidingArchive(bank.archivedItems,oldKey,{
+            ...clone(oldRec),
+            archivedFromKey:oldKey,
+            superseded:false,
+            migratedTo:newKey,
+            archivedAt:now,
+            archiveReason:'reading-qid-backfill-v1'
+          });
+          const migrated={
+            ...clone(oldRec),
+            id:newKey,
+            questionId:qid,
+            questionIndex:qi,
+            sourceId:passage.id,
+            sourceTitle:passage.title||oldRec.sourceTitle||passage.id,
+            part:passage.part||oldRec.part||'Part 7',
+            topic:passage.topic||oldRec.topic||'',
+            prompt:String(q.question||q.prompt||oldRec.prompt||'').slice(0,1200),
+            choices:Array.isArray(q.choices)?q.choices.slice(0,8).map(c=>String(c).slice(0,300)):oldRec.choices,
+            answerIndex:Number.isInteger(q.answerIndex)?q.answerIndex:oldRec.answerIndex,
+            explanation:String(q.explanation||oldRec.explanation||'').slice(0,1200),
+            context:(passageTxt||oldRec.context||'').slice(0,1800),
+            fingerprint:idCheck.newFp||oldRec.fingerprint,
+            legacySrsKey:oldKey,
+            migratedFromKey:oldKey,
+            archivedCopyKey:archRes.key,
+            migratedAt:now
+          };
+          delete migrated.conflictPending;
+          delete migrated.conflictId;
+          delete migrated.conflictRole;
+          bank.items[newKey]=migrated;
+          delete bank.items[oldKey];
+          migratedCount++;
+          dirty=true;
+          continue;
+        }
+
+        // CASE E: Exact duplicate backup -> verify both identities & byte-identical SRS fields, zero sum.
+        const newIdCheck=verifyReadingRecordIdentity(newRec,passage,q,qi,legacyFallbackKey,collisionFps);
+        const newFpMatch=!newRec.fingerprint||newRec.fingerprint===idCheck.newFp||(Array.isArray(q.previousChoices)&&newRec.fingerprint===questionFingerprint({prompt:q.prompt,question:q.question,choices:q.previousChoices}));
+        if(newIdCheck.ok&&newFpMatch&&areSrsFieldsIdentical(oldRec,newRec)){
+          writeNonCollidingArchive(bank.archivedItems,oldKey,{
+            ...clone(oldRec),
+            archivedFromKey:oldKey,
+            superseded:false,
+            duplicateOf:newKey,
+            archivedAt:now,
+            archiveReason:'exact-duplicate-backup-noop'
+          });
+          delete bank.items[oldKey];
+          exactDupCount++;
+          dirty=true;
+          continue;
+        }
+
+        // CASE C / D: Dual-key divergent counters or canonical newer -> NEVER sum, NEVER delete either.
+        const canonicalNewer=(Number(newRec.last)||0)>(Number(oldRec.last)||0);
+        const conflictReason=!(newIdCheck.ok&&newFpMatch)
+          ?'canonical-fingerprint-mismatch'
+          :(canonicalNewer?'dual-key-canonical-newer':'dual-key-divergent-counters');
+        const conflictId=ensureConflict(oldKey,newKey,conflictReason,oldRec,newRec,{
+          identityVerified:Boolean(newFpMatch&&newIdCheck.ok),
+          canonicalNewer,
+          displaySelection:(newFpMatch&&newIdCheck.ok)?'canonical':'quarantined-legacy'
+        });
+        const archRes=writeNonCollidingArchive(bank.archivedItems,oldKey,{
+          ...clone(oldRec),
+          archivedFromKey:oldKey,
+          superseded:false,
+          conflictId,
+          archivedAt:now,
+          archiveReason:conflictReason
+        });
+        if(oldRec.conflictRole!=='shadowed'||oldRec.conflictId!==conflictId||!oldRec.conflictPending||oldRec.archivedCopyKey!==archRes.key){
+          oldRec.conflictPending=true;
+          oldRec.conflictId=conflictId;
+          oldRec.conflictRole='shadowed';
+          oldRec.archivedCopyKey=archRes.key;
+          conflictCount++;
+          dirty=true;
+        }
+      }
+
+      if(!foundAnyLegacy&&bank.items[newKey]){
+        untouchedCount++;
+      }
+    }
+  }
+
+  if(dirty){
+    bank.migrations.push({
+      id:'wave2-reading-srs-v1',
+      at:now,
+      migratedCount,
+      exactDupCount,
+      conflictCount,
+      quarantinedCount,
+      untouchedCount
+    });
+    try{
+      setSession(BANK_KEY,bank);
+      readingMigrationBlocked=false;
+      readingMigrationError='';
+    }catch(commitErr){
+      readingMigrationBlocked=true;
+      readingMigrationError=String(commitErr?.message||commitErr||'READING_MIGRATION_COMMIT_FAILED');
+      throw commitErr;
+    }
+  }else{
+    readingMigrationBlocked=false;
+    readingMigrationError='';
+  }
+  pendingReadingMigration=false;
+  return {
+    migratedCount,
+    exactDupCount,
+    conflictCount,
+    quarantinedCount,
+    untouchedCount,
+    totalActiveItems:Object.keys(bank.items).length,
+    totalArchivedItems:Object.keys(bank.archivedItems).length,
+    totalConflicts:Object.keys(bank.conflicts).length,
+    dirty,
+    blocked:readingMigrationBlocked
   };
 }

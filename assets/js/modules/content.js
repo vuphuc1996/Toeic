@@ -9,7 +9,7 @@ import {writeProgress,stats} from '../data/progress.js';
 import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
-import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank,migrateListeningReviewBank} from './review-bank.js';
+import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank,migrateListeningReviewBank,migrateReadingReviewBank,isReadingMigrationBlocked,getReadingMigrationError} from './review-bank.js';
 import {getResolvedGrammarQuestions} from './grammar-overrides.js';
 import {ctx,redraw} from './screens.js';
 import {withLoading,nextToken,isLatestToken} from '../ui/loading.js';
@@ -1367,6 +1367,13 @@ export async function readingLoad(){
   try{
     const raw=await readingLibraryActive();
     if(!isLatestToken('reading',tok))return;
+    try{
+      migrateReadingReviewBank(raw);
+    }catch(migErr){
+      RD.err=`Không thể chuyển đổi dữ liệu ôn tập Reading an toàn (${String(migErr?.message||migErr)}). Dữ liệu gốc vẫn được giữ nguyên.`;
+      RD.ready=false;
+      return;
+    }
     RD.items=raw.filter(x=>x?.editorialStatus!=='reserve-pending-independent-review');
     const s=readingSessionObj(false);
     if(s){
@@ -1490,6 +1497,10 @@ export async function readingConfirm(targetEl=null){
     targetEl,
     lockSelector:'[data-act=rdconfirm]',
     fn:async()=>{
+      if(isReadingMigrationBlocked()){
+        toast({type:'error',title:'Đang tạm khóa ghi ôn Reading',msg:getReadingMigrationError()||'Không thể ghi khóa Reading mới khi chuyển đổi SRS trước đó gặp lỗi.'});
+        return;
+      }
       RD.confirmed=true;
       syncReadingSession({state:states.COMPLETED});
       ctx.progress.readingDone=ctx.progress.readingDone||{};
@@ -1512,6 +1523,7 @@ export async function readingConfirm(targetEl=null){
           choiceExplanations:Array.isArray(q.choiceExplanations)?q.choiceExplanations:(Array.isArray(q.optionExplanations)?q.optionExplanations:undefined),
           context:passageTxt,
           questionId:q.id||'',
+          questionIndex:qi,
           fingerprint:questionFingerprint(q)
         },RD.answered[qi]===q.answerIndex);
       });
