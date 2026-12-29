@@ -10,6 +10,20 @@ import {writingDirty,writingSaveGuard} from './modules/content.js';
 import {getActiveListeningDatasetInfo} from './data/loader.js';
 import {RUNTIME_LISTENING_CAPABILITIES} from './modules/shared.js';
 applyPrefs();
+const ZOOM_KEYS=new Set(['+','=','-','_','0']);
+const ZOOM_CODES=new Set(['Equal','Minus','Digit0','NumpadAdd','NumpadSubtract','Numpad0']);
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey)&&!e.altKey&&(ZOOM_KEYS.has(e.key)||ZOOM_CODES.has(e.code)))e.preventDefault();
+},{capture:true});
+document.addEventListener('wheel',e=>{
+  if(e.ctrlKey||e.metaKey)e.preventDefault();
+},{passive:false,capture:true});
+for(const evt of ['gesturestart','gesturechange','gestureend']){
+  document.addEventListener(evt,e=>{e.preventDefault()},{passive:false});
+}
+for(const evt of ['touchstart','touchmove']){
+  document.addEventListener(evt,e=>{if(e.touches&&e.touches.length>1)e.preventDefault()},{passive:false});
+}
 const link=n=>`<a class="nv" href="#/${n[0]}" data-r="${n[0]}" data-close title="${n[1]}" aria-label="${n[1]}">${icon(n[2],18)}<span class="lb">${n[1]}</span></a>`;
 const grp=(g,t)=>`<div class="gt lb">${t}</div>`+NAV.filter(n=>n[3]===g).map(link).join('');
 const side=()=>`<div class="brand"><i class="brand-logo"><img src="./assets/icons/icon.svg" alt="" width="38" height="38"></i><span class="lb"><b>TOEIC Dictionary</b><small>&amp; Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ &amp; CÀI ĐẶT')}`;
@@ -85,7 +99,13 @@ window.__twRuntimeGuard={
   requestSafeReload,
   showSwUpdateNotice,
   get listeningCapabilities(){return RUNTIME_LISTENING_CAPABILITIES},
-  getActiveListeningDatasetInfo
+  getActiveListeningDatasetInfo,
+  displayPolicy:{
+    mode:'fixed-scale-responsive',
+    applicationZoomDisabled:true,
+    browserZoomBestEffort:true,
+    osMagnificationControllable:false
+  }
 };
 
 await initApp(main);

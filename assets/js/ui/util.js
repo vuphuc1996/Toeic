@@ -27,5 +27,5 @@ export function hasLegacyClientData(){
   return false;
 }
 export const save=()=>{try{localStorage.setItem(K,JSON.stringify(prefs))}catch{}};
-export const applyPrefs=()=>{const h=document.documentElement;h.style.fontSize=prefs.size+'%';h.dataset.anim=prefs.anim?'on':'off'};
+export const applyPrefs=()=>{const h=document.documentElement;h.style.fontSize='100%';h.dataset.anim=prefs.anim?'on':'off'};
 export const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};

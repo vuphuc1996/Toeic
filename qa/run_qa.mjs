@@ -204,27 +204,56 @@ async function main() {
       );
       const pg = await ctx.newPage();
 
-      // Cross-platform zoom blocking check (viewport meta + gesture/wheel/keydown guards)
+      // Best-effort fixed-scale & zoom restriction check (single viewport meta + zero in-app zoom + gesture/wheel/keydown/pinch guards)
       await pg.goto(url);
       await pg.waitForSelector('#main h1');
       const zoomInfo = await pg.evaluate(() => {
-        const vp = document.querySelector('meta[name=viewport]')?.getAttribute('content') || '';
-        const kEvt = new KeyboardEvent('keydown', { key: '=', code: 'Equal', ctrlKey: true, cancelable: true });
-        document.dispatchEvent(kEvt);
-        const wEvt = new WheelEvent('wheel', { deltaY: -100, ctrlKey: true, cancelable: true });
-        document.dispatchEvent(wEvt);
+        const vpEls = [...document.querySelectorAll('meta[name=viewport]')];
+        const vp = vpEls[0]?.getAttribute('content') || '';
+        const kEq = new KeyboardEvent('keydown', { key: '=', code: 'Equal', ctrlKey: true, cancelable: true });
+        const kMin = new KeyboardEvent('keydown', { key: '-', code: 'Minus', ctrlKey: true, cancelable: true });
+        const kZero = new KeyboardEvent('keydown', { key: '0', code: 'Digit0', metaKey: true, cancelable: true });
+        document.dispatchEvent(kEq);
+        document.dispatchEvent(kMin);
+        document.dispatchEvent(kZero);
+        const wZoom = new WheelEvent('wheel', { deltaY: -100, ctrlKey: true, cancelable: true });
+        const wNorm = new WheelEvent('wheel', { deltaY: 100, ctrlKey: false, cancelable: true });
+        document.dispatchEvent(wZoom);
+        document.dispatchEvent(wNorm);
         const gEvt = new Event('gesturestart', { cancelable: true });
         document.dispatchEvent(gEvt);
+        const mkTouchEvent = (type, count) => {
+          const ev = new Event(type, { cancelable: true });
+          Object.defineProperty(ev, 'touches', { value: Array.from({ length: count }, (_, i) => ({ identifier: i })) });
+          return ev;
+        };
+        const tPinch = mkTouchEvent('touchstart', 2);
+        const tSingle = mkTouchEvent('touchmove', 1);
+        document.dispatchEvent(tPinch);
+        document.dispatchEvent(tSingle);
+        const htmlTA = getComputedStyle(document.documentElement).touchAction;
+        const bodyTA = getComputedStyle(document.body).touchAction;
         return {
+          vpSingleTag: vpEls.length === 1,
+          vpHasMin1: /minimum-scale=1/i.test(vp),
           vpHasMax1: /maximum-scale=1/i.test(vp),
           vpNoUserScale: /user-scalable=no/i.test(vp),
-          keyBlocked: kEvt.defaultPrevented,
-          wheelBlocked: wEvt.defaultPrevented,
-          gestureBlocked: gEvt.defaultPrevented
+          vpFitCover: /viewport-fit=cover/i.test(vp),
+          fixedRootFont: document.documentElement.style.fontSize === '100%',
+          noInAppZoomUi: document.querySelectorAll('[data-act=size]').length === 0,
+          keyPlusBlocked: kEq.defaultPrevented,
+          keyMinusBlocked: kMin.defaultPrevented,
+          keyZeroBlocked: kZero.defaultPrevented,
+          wheelZoomBlocked: wZoom.defaultPrevented,
+          normalWheelAllowed: !wNorm.defaultPrevented,
+          gestureBlocked: gEvt.defaultPrevented,
+          multiTouchPinchBlocked: tPinch.defaultPrevented,
+          singleTouchAllowed: !tSingle.defaultPrevented,
+          touchActionNotNone: htmlTA !== 'none' && bodyTA !== 'none'
         };
       });
-      assert(Object.values(zoomInfo).every(Boolean), `${label}: zoom blocking failed: ${JSON.stringify(zoomInfo)}`);
-      B[`${label}_zoom_blocked_all_platforms`] = true;
+      assert(Object.values(zoomInfo).every(Boolean), `${label}: best-effort zoom policy failed: ${JSON.stringify(zoomInfo)}`);
+      B[`${label}_best_effort_zoom_policy_verified`] = true;
 
       // Onboarding first-run: space validation -> valid name + avatar -> Dashboard -> reload skips onboarding
       await pg.fill('#ob-name', '   ');

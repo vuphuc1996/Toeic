@@ -10,8 +10,6 @@
   --blue-d:#254eaf;
   --soft:#edf3ff;
   --navy:#18345f;
-  --sb:248px;
-  --hdr:68px;
   --radius-card:18px;
   --shadow-card:0 5px 18px rgba(25,48,88,.045),0 1px 3px rgba(25,48,88,.035);
   --shadow-float:0 14px 38px rgba(25,48,88,.14);
@@ -26,7 +24,7 @@ body{
 .sb{
   background:rgba(255,255,255,.94);
   border-right-color:#e7edf6;
-  padding:20px 14px 16px;
+  padding:calc(20px + var(--safe-t)) 14px calc(16px + var(--safe-b)) calc(14px + var(--safe-l));
   gap:4px;
   scrollbar-width:thin;
   scrollbar-color:#d9e2f1 transparent;
@@ -67,7 +65,7 @@ body{
   border-bottom-color:#e8edf5;
   backdrop-filter:blur(14px);
   -webkit-backdrop-filter:blur(14px);
-  padding-inline:clamp(18px,3vw,38px);
+  padding:var(--safe-t) calc(clamp(16px,3vw,38px) + var(--safe-r)) 0 calc(clamp(16px,3vw,38px) + var(--safe-l));
 }
 .hdr h2{font-size:.96rem;font-weight:650;letter-spacing:-.01em}
 .hdr>.btn{
@@ -82,8 +80,9 @@ body{
 .hdr .who .ico{width:34px;height:34px;background:#eef3fb;color:#51698f}
 #main{
   max-width:1360px;
-  padding:clamp(22px,3vw,36px) clamp(18px,3vw,40px) 40px;
+  padding:clamp(22px,3vw,36px) calc(clamp(18px,3vw,40px) + var(--safe-r)) 56px calc(clamp(18px,3vw,40px) + var(--safe-l));
 }
+@media(min-width:1900px){#main,.app-footer{max-width:1520px}}
 .page-h{margin-bottom:22px;gap:12px 20px}
 .page-h h1{
   font-size:clamp(1.55rem,1.18rem + 1.25vw,2.12rem);
@@ -205,13 +204,13 @@ body{
   .brand{gap:0;justify-content:center;margin-inline:0}
   .nv{gap:0;width:48px;height:48px;min-height:48px;margin-inline:auto;justify-content:center;padding:0}
   .nv[aria-current=page]{box-shadow:none;background:var(--soft)}
-  #main{padding-inline:24px}
+  #main{padding-inline:calc(24px + var(--safe-l)) calc(24px + var(--safe-r))}
 }
 @media(max-width:599.98px){
   :root{--nav-h:66px;--hdr:56px}
-  .hdr{padding-inline:12px;gap:7px}
+  .hdr{padding:var(--safe-t) calc(12px + var(--safe-r)) 0 calc(12px + var(--safe-l));gap:7px}
   .hdr h2{font-size:.9rem}
-  #main{padding:20px 14px calc(var(--nav-h) + var(--safe-b) + 120px)}
+  #main{padding:20px calc(14px + var(--safe-r)) calc(var(--nav-h) + var(--safe-b) + 120px) calc(14px + var(--safe-l))}
   .page-h{margin-bottom:17px}
   .page-h h1{font-size:1.55rem}
   .grid{gap:13px}
@@ -237,11 +236,15 @@ body{
   .card{padding:14px}
 }
 @media(orientation:landscape) and (max-height:520px){
+  :root{--hdr:48px}
   .hdr{min-height:calc(48px + var(--safe-t))}
   #main{padding-top:14px;padding-bottom:88px}
   .page-h{margin-bottom:12px}
   .fab{width:60px;height:60px}
   .fab svg{width:54px}
+}
+@media(orientation:landscape) and (max-height:520px) and (max-width:599.98px){
+  #main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 84px)}
 }
 @media(prefers-reduced-motion:reduce){
   .card,.card.link,.btn,.nv,.item,.chip{transition:none!important}

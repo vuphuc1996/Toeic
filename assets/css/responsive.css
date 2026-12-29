@@ -10,6 +10,15 @@
  .hdr .who-btn{min-width:44px;min-height:44px;padding:4px 10px 4px 6px}
  .hdr .who-btn span{display:inline-block;max-width:10ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
+@media (max-width:379.98px){
+ .hdr .who-btn{max-width:118px;padding:4px 8px 4px 5px}
+ .hdr .who-btn span{max-width:6ch}
+ .hdr .badge.off{padding:3px 7px;font-size:.7rem}
+}
+@media (max-width:359.98px){
+ .hdr .who-btn{width:44px;padding:4px;justify-content:center}
+ .hdr .who-btn span{display:none}
+}
 /* Tablet 600-1023: compact rail + drawer */
 @media (min-width:600px) and (max-width:1023.98px){.shell,.shell.col{--sb:72px}.shell .lb{display:none}.shell .gt{height:0;padding:0;overflow:hidden}.shell .sb{padding-inline:0;align-items:center}.shell .brand{gap:0;margin-inline:0}.shell .nv{gap:0;justify-content:center;padding-inline:0}.btn-col{display:none}}
 @media (min-width:1024px){.btn-rail{display:none}}
@@ -19,7 +28,7 @@
 @media (max-width:479.98px){.g4{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:1024px){.dash{grid-template-columns:repeat(12,minmax(0,1fr))}.dash>.a7{grid-column:span 7}.dash>.a5{grid-column:span 5}.dash>.a12{grid-column:1/-1}.split{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
 @media (min-width:1440px){:root{--sb:248px}#main{max-width:1360px}}
-@media (min-width:1900px){#main{max-width:1520px}}
+@media (min-width:1900px){#main,.app-footer{max-width:1520px}}
 @media (max-height:480px){.hdr{min-height:calc(48px + var(--safe-t))}:root{--hdr:48px}#main{padding-top:10px;padding-bottom:84px}.page-h{margin-bottom:8px}.fc{min-height:132px;padding:12px}}
 @media (max-height:480px) and (max-width:599.98px){#main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 84px)}}
 
@@ -34,7 +43,7 @@
  #main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 120px)}
 }
 
-/* Keep mobile input font-size >= 16px without restricting browser pinch zoom */
+/* Keep mobile input font-size >= 16px to preserve crisp input layout on narrow screens */
 @media (max-width:899.98px){
  input,select,textarea,.field,.in,.chat input{font-size:16px!important}
 }
