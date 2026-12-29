@@ -165,7 +165,7 @@
     }
   },
   "behaviours": {
-    "root_zoom_blocked_all_platforms": true,
+    "root_best_effort_zoom_policy_verified": true,
     "root_onboarding_once": true,
     "root_pwa_ui_and_guide": true,
     "root_dashboard_eval": true,
@@ -176,7 +176,7 @@
     "root_flashcard_10_resume": true,
     "root_mocktest_buddy_lock_and_flow": true,
     "root_buddy_report_and_identity": true,
-    "subpath_Toeic_zoom_blocked_all_platforms": true,
+    "subpath_Toeic_best_effort_zoom_policy_verified": true,
     "subpath_Toeic_onboarding_once": true,
     "subpath_Toeic_pwa_ui_and_guide": true,
     "subpath_Toeic_dashboard_eval": true,

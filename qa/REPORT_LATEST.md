@@ -1,11 +1,11 @@
 # QA Report (Node Playwright)
 
-- Server port: 58789
+- Server port: 24322
 - Viewports checked: 15
 - Routes per viewport: 16
 
 ## Behaviours
-- `root_zoom_blocked_all_platforms`: PASS
+- `root_best_effort_zoom_policy_verified`: PASS
 - `root_onboarding_once`: PASS
 - `root_pwa_ui_and_guide`: PASS
 - `root_dashboard_eval`: PASS
@@ -16,7 +16,7 @@
 - `root_flashcard_10_resume`: PASS
 - `root_mocktest_buddy_lock_and_flow`: PASS
 - `root_buddy_report_and_identity`: PASS
-- `subpath_Toeic_zoom_blocked_all_platforms`: PASS
+- `subpath_Toeic_best_effort_zoom_policy_verified`: PASS
 - `subpath_Toeic_onboarding_once`: PASS
 - `subpath_Toeic_pwa_ui_and_guide`: PASS
 - `subpath_Toeic_dashboard_eval`: PASS

@@ -1,6 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
@@ -45,16 +46,24 @@ function prof(w) {
   return w < 600 ? 'mobile' : w < 1024 ? 'tablet' : w < 1440 ? 'desktop' : 'large';
 }
 
-function buildApprovedListeningFixture() {
-  const raw = JSON.parse(fs.readFileSync('data/listening/listening-library.json', 'utf8'));
-  return JSON.stringify({
+function buildApprovedListeningFixtures() {
+  const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+  const lsRel = manifest.listeningDataset?.path || 'data/listening/listening-library-2.96.8.json';
+  const raw = JSON.parse(fs.readFileSync(lsRel, 'utf8'));
+  const listeningBody = JSON.stringify({
     ...raw,
     listening: (raw.listening || []).map(it =>
-      it?.editorialStatus === 'reserve-pending-independent-review'
+      it?.editorialStatus === 'reserve-pending-independent-review' || it?.editorialStatus === 'archived-duplicate'
         ? it
         : { ...it, editorialStatus: 'approved' }
     )
   });
+  const lsSha1 = crypto.createHash('sha1').update(listeningBody, 'utf8').digest('hex');
+  manifest.integrity[lsRel] = lsSha1;
+  return {
+    listeningBody,
+    manifestBody: JSON.stringify(manifest)
+  };
 }
 
 async function main() {
@@ -199,8 +208,12 @@ async function main() {
       const url = baseUrls[idx];
       const label = idx === 0 ? 'root' : 'subpath_Toeic';
       const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
-      await ctx.route('**/data/listening/listening-library.json*', route =>
-        route.fulfill({ status: 200, contentType: 'application/json', body: buildApprovedListeningFixture() })
+      const { listeningBody, manifestBody } = buildApprovedListeningFixtures();
+      await ctx.route('**/data/manifest.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: manifestBody })
+      );
+      await ctx.route('**/data/listening/listening-library*.json*', route =>
+        route.fulfill({ status: 200, contentType: 'application/json', body: listeningBody })
       );
       const pg = await ctx.newPage();
 

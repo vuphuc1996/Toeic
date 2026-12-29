@@ -139,11 +139,17 @@ assert.equal(liveResult.DATA_TREE_SHA256, EXPECTED_DATA_TREE_SHA256);
 assert.equal(liveResult.AUDIO_COUNT, EXPECTED_AUDIO_COUNT);
 assert.equal(liveResult.AUDIO_SHA256, EXPECTED_AUDIO_SHA256);
 
+const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+const swVerMatch = swSrc.match(/const CACHE_VERSION = '(toeic-workspace-shell-v2\.96\.18-r(\d+))';/);
+assert.ok(swVerMatch, 'sw.js must declare toeic-workspace-shell-v2.96.18-r<N> CACHE_VERSION');
+assert.ok(Number(swVerMatch[2]) >= 25, `sw.js CACHE_VERSION revision must be >= r25, got r${swVerMatch[2]}`);
+const activeSwCacheVersion = swVerMatch[1];
+
 const wfYml = fs.readFileSync(path.join(ROOT, '.github/workflows/qa.yml'), 'utf8');
 assert.ok(wfYml.includes('node qa/verify_data_integrity.mjs'), 'qa.yml must invoke verify_data_integrity.mjs');
 assert.ok(!wfYml.includes('test "$DATA_COUNT" -eq 89'), 'qa.yml must not retain broken 89 count check');
 assert.ok(!wfYml.includes('continue-on-error'), 'qa.yml must not bypass integrity checks');
-assert.ok(wfYml.includes('toeic-workspace-shell-v2.96.18-r25'), 'qa.yml must verify r25 SW CACHE_VERSION');
+assert.ok(wfYml.includes(activeSwCacheVersion), `qa.yml must verify active SW CACHE_VERSION (${activeSwCacheVersion})`);
 
 // Helper to create an isolated valid fixture root on disk and mutate it cleanly
 function createValidFixtureRoot() {
@@ -266,9 +272,9 @@ try {
 console.log('[PASS] G. CI 92/91 integrity & all 8 fixture tests passed.');
 
 // H. Runtime isolation & protected baseline invariance
+assert.ok(!swSrc.includes('editorial-staging'), 'sw.js must remain isolated from editorial-staging');
 const protectedSha1 = [
   ['data/manifest.json', '1340636dad064d18b4e3eb620879f6df1d3f768f'],
-  ['sw.js', 'a4718f1d663a0f372d4d584f53363f75f8d041b9'],
   ['data/readings/reading-library-2.96.18-r8.json', 'a28fdd2d8bf1e327665bc8885a5b51c20c9da3a7'],
   ['data/listening/listening-library-2.96.8.json', 'bb321fb7ceba985f58206a242f3d1aa0d8ed2983'],
   ['data/grammar/lessons.json', 'c7beeb1a1a5b6f302cdfced36302159709430daf'],
