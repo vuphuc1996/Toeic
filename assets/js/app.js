@@ -10,17 +10,6 @@ import {writingDirty,writingSaveGuard} from './modules/content.js';
 import {getActiveListeningDatasetInfo} from './data/loader.js';
 import {RUNTIME_LISTENING_CAPABILITIES} from './modules/shared.js';
 applyPrefs();
-(()=>{
-  const block=e=>{if(e.cancelable!==false)e.preventDefault()};
-  ['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,block,{passive:false}));
-  document.addEventListener('touchstart',e=>{if(e.touches&&e.touches.length>1)block(e)},{passive:false});
-  document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1)block(e)},{passive:false});
-  document.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey)block(e)},{passive:false});
-  document.addEventListener('keydown',e=>{
-    if(!(e.ctrlKey||e.metaKey))return;
-    if(['+','-','=','_','0'].includes(e.key)||['Equal','Minus','Digit0','NumpadAdd','NumpadSubtract','Numpad0'].includes(e.code))e.preventDefault();
-  });
-})();
 const link=n=>`<a class="nv" href="#/${n[0]}" data-r="${n[0]}" data-close title="${n[1]}" aria-label="${n[1]}">${icon(n[2],18)}<span class="lb">${n[1]}</span></a>`;
 const grp=(g,t)=>`<div class="gt lb">${t}</div>`+NAV.filter(n=>n[3]===g).map(link).join('');
 const side=()=>`<div class="brand"><i class="brand-logo"><img src="./assets/icons/icon.svg" alt="" width="38" height="38"></i><span class="lb"><b>TOEIC Dictionary</b><small>&amp; Workspace</small></span></div>${grp('m','KHÔNG GIAN HỌC')}${grp('p','LUYỆN TOEIC')}<div class="push"></div>${grp('c','TRỢ LÝ &amp; CÀI ĐẶT')}`;

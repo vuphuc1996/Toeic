@@ -34,8 +34,43 @@ function normalizeProgress(p){
     savedAt:p.savedAt||0
   };
 }
-export async function loadProgress(){try{return normalizeProgress(await idb.get(PKEY))}catch(e){console.warn('progress load failed',e);return emptyProgress()}}
-export async function writeProgress(p){p.savedAt=Date.now();await idb.set(PKEY,p);return p}
+let progressReadState='idle',progressLoadFailed=false,progressLoadError='';
+export function getProgressLoadStatus(){return {state:progressReadState,failed:progressLoadFailed,error:progressLoadError}}
+export function isProgressWriteBlocked(){return progressLoadFailed}
+export async function loadProgress(){
+  try{
+    const raw=await idb.get(PKEY);
+    progressLoadFailed=false;
+    progressLoadError='';
+    if(raw===undefined||raw===null){
+      progressReadState='empty';
+      return emptyProgress();
+    }
+    progressReadState='ok';
+    return normalizeProgress(raw);
+  }catch(e){
+    progressLoadFailed=true;
+    progressLoadError=String(e?.message||e||'IDB_READ_FAILED');
+    progressReadState='error';
+    console.warn('progress load failed',e);
+    return emptyProgress();
+  }
+}
+export async function writeProgress(p,opts={}){
+  if(progressLoadFailed&&opts?.allowOverwriteOnLoadError!==true){
+    const err=new Error('Không thể ghi tiến độ khi chưa đọc được dữ liệu IndexedDB trước đó ('+(progressLoadError||'IDB_READ_FAILED')+').');
+    err.code='PROGRESS_READ_UNCERTAIN';
+    throw err;
+  }
+  p.savedAt=Date.now();
+  await idb.set(PKEY,p);
+  if(opts?.allowOverwriteOnLoadError===true){
+    progressLoadFailed=false;
+    progressLoadError='';
+    progressReadState='ok';
+  }
+  return p;
+}
 export function recordAnswer(p,wordId,quality,meta={}){
   // quality: 0 forgotten/wrong, 1 shaky/assisted/recovered, 2 known independently
   const prev=p.words[wordId];
@@ -170,11 +205,38 @@ async function ensureIndex(){
   letterIndex=letterList(m);
   return letterIndex;
 }
+let lastVocabPoolStatus={okLetters:0,failedLetters:[],error:''};
+export function getLastVocabPoolStatus(){return {okLetters:lastVocabPoolStatus.okLetters,failedLetters:[...lastVocabPoolStatus.failedLetters],error:lastVocabPoolStatus.error}}
 export async function vocabPool(){
-  // Lightweight pool: id, word, phonetic, pos, meaning, cefr, letter — loaded letter by letter.
-  const letters=await ensureIndex(),pool=[];
-  for(const L of letters){
-    try{const ws=await letterWords(L);for(const w of ws){const s0=w.senses?.[0]||{};pool.push({id:w.id,word:w.word,phonetic:w.phonetic?.us||'',pos:s0.pos||'',meaning:s0.meaning_vi||'',definition:s0.definition_en||'',tips:w.tips||w.tip||'',cefr:w.cefr_level||'',example:w.examples?.[0]||null,topics:w.topics||[],letter:L})}}catch(e){console.warn('letter load failed',L,e)}
+  // Lightweight pool: id, word, phonetic, pos, meaning, cefr, letter — loaded concurrently with deterministic A-Z order.
+  const letters=await ensureIndex();
+  const failed=[];
+  const chunks=await Promise.all(letters.map(async L=>{
+    try{
+      const ws=await letterWords(L);
+      const out=[];
+      for(const w of ws){
+        const s0=w.senses?.[0]||{};
+        out.push({id:w.id,word:w.word,phonetic:w.phonetic?.us||'',pos:s0.pos||'',meaning:s0.meaning_vi||'',definition:s0.definition_en||'',tips:w.tips||w.tip||'',cefr:w.cefr_level||'',example:w.examples?.[0]||null,topics:w.topics||[],letter:L});
+      }
+      return out;
+    }catch(e){
+      console.warn('letter load failed',L,e);
+      failed.push(L);
+      return [];
+    }
+  }));
+  const pool=chunks.flat();
+  lastVocabPoolStatus={
+    okLetters:letters.length-failed.length,
+    failedLetters:failed,
+    error:failed.length?`Không tải được ${failed.length}/${letters.length} nhóm từ vựng (${failed.join(', ')}).`:''
+  };
+  if(letters.length>0&&failed.length===letters.length){
+    const err=new Error(lastVocabPoolStatus.error||'Không tải được kho từ vựng.');
+    err.code='VOCAB_POOL_LOAD_FAILED';
+    err.failedLetters=[...failed];
+    throw err;
   }
   return pool;
 }

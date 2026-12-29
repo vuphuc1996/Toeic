@@ -34,8 +34,7 @@
  #main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 120px)}
 }
 
-/* Prevent auto-zoom on mobile inputs & double-tap zoom */
-html,body{touch-action:manipulation}
+/* Keep mobile input font-size >= 16px without restricting browser pinch zoom */
 @media (max-width:899.98px){
  input,select,textarea,.field,.in,.chat input{font-size:16px!important}
 }

@@ -8,7 +8,7 @@ import {bar,buildAiPrompt,openGoogleAiHandoff,summarizeListeningInventory} from 
 import {AVATARS,avatarSvg} from '../ui/avatars.js';
 import {initBuddy,syncBuddy,openBuddy,setBuddyFocus,buddyGreetProfile,renderBuddyReportCard,renderBuddySpecsAccordion} from '../ui/buddy.js';
 import {initPwa,getPwaState,openMobileInstallNotice,triggerPwaInstall,openPwaGuideModal,dismissPwaBanner,renderPwaSettingsCard} from '../ui/pwa.js';
-import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey} from '../data/progress.js';
+import {PKEY,loadProgress,writeProgress,stats,emptyProgress,localDateKey,getProgressLoadStatus} from '../data/progress.js';
 import {computeEvaluation,evaluateBadges} from '../data/evaluation.js';
 import {IDB_VERSION,SESSION_KEY,exportAllStore,restoreAllStore} from '../data/store.js';
 import {initSessions,getSessions,flushSessions,clearSessionMirror,resetSessionRuntimeConflicts} from './sessions.js';
@@ -253,7 +253,7 @@ function dashboard(){
 reg('welcome',{title:'Chào mừng',render:onboarding});
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
 reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy cung cấp nhắc học thông minh, giải thích bài/câu đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân (không sử dụng AI giả lập).</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}${renderBuddySpecsAccordion()}</div>`});
-reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
+reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm" for="pf-name"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><div class="chips">${[100,112.5,125].map(n=>`<button class="chip" data-act="size" data-arg="${n}" aria-pressed="${prefs.size===n}">${n}%</button>`).join('')}</div><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
 const EMPTY_SRC=()=>({status:'idle',count:null,active:null,total:null,valid:null,invalid:0,inv:null,err:''});
 const DATA_STATS={
   vocab:EMPTY_SRC(),
@@ -481,7 +481,14 @@ const actions={
  async datasha1(v,b){await withLoading({key:'data:sha1',block:false,targetEl:b,lockSelector:'[data-act=datasha1]',fn:()=>runSha1Diagnostic()})},
  toast(v){toast({type:v,msg:v})},
  async retry(v,b){await withLoading({key:'route:retry:'+ctx.cur,block:true,scope:'route',message:'Đang tải lại dữ liệu…',targetEl:b,fn:()=>enterRoute(ctx.cur,null)})},
- ai(k){const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});openGoogleAiHandoff(buildAiPrompt(k,data))}
+ ai(k){
+  const data=k==='word'?(dictState.opened||{}):k==='mocktest'?mockAiPayload():(['grammar','listening','reading'].includes(k)?contentAiPayload(k):{});
+  if(k==='mocktest'&&!data?.review){
+   toast({type:'info',title:'Tạm ẩn khi đang thi',msg:'Tính năng Hỏi Google AI chỉ khả dụng sau khi bạn nộp bài và xem lại đáp án.'});
+   return;
+  }
+  openGoogleAiHandoff(buildAiPrompt(k,data));
+ }
 };
 async function persistProgress(){await writeProgress(ctx.progress);ctx.stats=stats(ctx.progress)}
 async function exportBackup(){
@@ -607,6 +614,9 @@ async function importBackup(file){
 async function boot(){
  if(booted)return;booted=true;
  await initSessions();ctx.progress=await loadProgress();ctx.stats=stats(ctx.progress);
+ if(getProgressLoadStatus().failed){
+  toast({type:'error',id:'progress-load-err',title:'Chưa đọc được tiến độ',msg:'Đang tạm khóa ghi tiến độ để bảo vệ dữ liệu cũ. Hãy thử tải lại khi bộ nhớ trình duyệt sẵn sàng.',action:'Thử lại',onAction:async()=>{const recovered=await loadProgress();ctx.progress=recovered;ctx.stats=stats(ctx.progress);if(!getProgressLoadStatus().failed)toast({type:'success',id:'progress-load-err',title:'Đã khôi phục kết nối tiến độ'});redraw()}});
+ }
  if(!prefs.onboarded&&detectLegacyUser(ctx.progress,getSessions())){
   prefs.onboarded=true;
   save();
