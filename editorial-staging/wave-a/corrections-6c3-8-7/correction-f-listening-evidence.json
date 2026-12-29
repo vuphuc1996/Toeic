@@ -1,0 +1,211 @@
+{
+  "workstream": "WORKSTREAM_F",
+  "phase": "6C.3.8.7",
+  "sourceBatch": "editorial-staging/wave-a/batch-a6-listening.json",
+  "originalBatchPreserved": true,
+  "correctedCount": 5,
+  "retainedOtherActiveCount": 502,
+  "workstreamGHFieldsUntouched": true,
+  "corrections": [
+    {
+      "qId": "listening:part3-interview-schedule:3",
+      "passageId": "part3-interview-schedule",
+      "part": "Part 3",
+      "preservedWorkstreamGHFields": {
+        "qId": "listening:part3-interview-schedule:3",
+        "choiceIds": [
+          "listening:part3-interview-schedule:3:choice:1",
+          "listening:part3-interview-schedule:3:choice:2",
+          "listening:part3-interview-schedule:3:choice:3",
+          "listening:part3-interview-schedule:3:choice:4"
+        ],
+        "choiceOrderRevision": null,
+        "previousChoices": null,
+        "previousAnswerIndex": null,
+        "answerIndex": 1,
+        "mockEligible": true
+      },
+      "previousEvidenceText": "Friday at ten works for me. Should I bring another copy of my résumé?",
+      "correctedDraft": {
+        "evidenceText": "That would be helpful. Please also bring your certificates.",
+        "singleAnswerReason": "Dựa trực tiếp vào lời thoại \"That would be helpful. Please also bring your certificates.\", đáp án chính xác là \"A résumé and certificates\".",
+        "choiceExplanations": [
+          "Phương án nhiễu (A passport and tickets): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Đáp án đúng (A résumé and certificates): khớp trực tiếp với đoạn thoại \"That would be helpful. Please also bring your certificates.\".",
+          "Phương án nhiễu (A reference letter only): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu (A laptop and presentation): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói."
+        ]
+      },
+      "reasoning": "Question asks what the man is asked to bring ('A résumé and certificates'). Earlier line had only the man asking about his résumé; adding the woman's affirmative reply + 'Please also bring your certificates.' completes full support.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "listening:part3-interview-arrangement:1",
+      "passageId": "part3-interview-arrangement",
+      "part": "Part 3",
+      "preservedWorkstreamGHFields": {
+        "qId": "listening:part3-interview-arrangement:1",
+        "choiceIds": [
+          "listening:part3-interview-arrangement:1:choice:1",
+          "listening:part3-interview-arrangement:1:choice:2",
+          "listening:part3-interview-arrangement:1:choice:3",
+          "listening:part3-interview-arrangement:1:choice:4"
+        ],
+        "choiceOrderRevision": null,
+        "previousChoices": null,
+        "previousAnswerIndex": null,
+        "answerIndex": 1,
+        "mockEligible": true
+      },
+      "previousEvidenceText": "Thank you for letting me know. I am available on Wednesday, although I would prefer an afternoon appointment because I have a training session in the morning.",
+      "correctedDraft": {
+        "evidenceText": "That should be possible. We can schedule the interview for 2:30 p.m. at our head office.",
+        "singleAnswerReason": "Dựa trực tiếp vào lời thoại \"That should be possible. We can schedule the interview for 2:30 p.m. at our head office.\", đáp án chính xác là \"Wednesday at 2:30 p.m.\".",
+        "choiceExplanations": [
+          "Phương án nhiễu (Wednesday at 9:00 a.m.): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Đáp án đúng (Wednesday at 2:30 p.m.): khớp trực tiếp với đoạn thoại \"That should be possible. We can schedule the interview for 2:30 p.m. at our head office.\".",
+          "Phương án nhiễu (Thursday at noon): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu (Friday afternoon): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói."
+        ]
+      },
+      "reasoning": "Earlier segment showed only Wednesday afternoon preference; this segment confirms the scheduled 2:30 p.m. time.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "listening:part4-safety-announcement:2",
+      "passageId": "part4-safety-announcement",
+      "part": "Part 4",
+      "preservedWorkstreamGHFields": {
+        "qId": "listening:part4-safety-announcement:2",
+        "choiceIds": [
+          "listening:part4-safety-announcement:2:choice:1",
+          "listening:part4-safety-announcement:2:choice:2",
+          "listening:part4-safety-announcement:2:choice:3",
+          "listening:part4-safety-announcement:2:choice:4"
+        ],
+        "choiceOrderRevision": null,
+        "previousChoices": null,
+        "previousAnswerIndex": null,
+        "answerIndex": 1,
+        "mockEligible": true
+      },
+      "previousEvidenceText": "Attention, all visitors and contractors. A routine safety inspection is currently taking place in the eastern storage area. For your safety, please use the marked pedestrian walkway and do not enter the inspection zone unless accompanied by a facility supervisor.",
+      "correctedDraft": {
+        "evidenceText": "The inspection is expected to finish by 11:30 a.m.",
+        "singleAnswerReason": "Dựa trực tiếp vào lời thoại \"The inspection is expected to finish by 11:30 a.m.\", đáp án chính xác là \"By 11:30 a.m.\".",
+        "choiceExplanations": [
+          "Phương án nhiễu (At 10:00 a.m.): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Đáp án đúng (By 11:30 a.m.): khớp trực tiếp với đoạn thoại \"The inspection is expected to finish by 11:30 a.m.\".",
+          "Phương án nhiễu (At noon): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu (By 2:00 p.m.): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói."
+        ]
+      },
+      "reasoning": "Directly answers 'When is the inspection expected to finish?' ('By 11:30 a.m.').",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "listening:lr-part3-07:3",
+      "passageId": "lr-part3-07",
+      "part": "Part 3",
+      "preservedWorkstreamGHFields": {
+        "qId": "listening:lr-part3-07:3",
+        "choiceIds": [
+          "listening:lr-part3-07:3:choice:2",
+          "listening:lr-part3-07:3:choice:1",
+          "listening:lr-part3-07:3:choice:4",
+          "listening:lr-part3-07:3:choice:3"
+        ],
+        "choiceOrderRevision": "2.96.7",
+        "previousChoices": [
+          "Nothing",
+          "$25",
+          "$50",
+          "$85"
+        ],
+        "previousAnswerIndex": 1,
+        "answerIndex": 0,
+        "mockEligible": true
+      },
+      "previousEvidenceText": "Let me check availability on Flight 810 at 8:30 A.M. Saturday. Yes, there are seats left, and since you booked a Flex fare, there is no change fee.",
+      "correctedDraft": {
+        "evidenceText": "Just $25. Shall I confirm the switch and email your new boarding pass?",
+        "singleAnswerReason": "Dựa trực tiếp vào lời thoại \"Just $25. Shall I confirm the switch and email your new boarding pass?\", đáp án chính xác là \"$25\".",
+        "choiceExplanations": [
+          "Đáp án đúng ($25): khớp trực tiếp với đoạn thoại \"Just $25. Shall I confirm the switch and email your new boarding pass?\".",
+          "Phương án nhiễu (Nothing): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu ($85): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu ($50): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói."
+        ]
+      },
+      "reasoning": "Directly answers 'How much extra will she pay?' ('$25').",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "listening:lr-part3-550-09:1",
+      "passageId": "lr-part3-550-09",
+      "part": "Part 3",
+      "preservedWorkstreamGHFields": {
+        "qId": "listening:lr-part3-550-09:1",
+        "choiceIds": [
+          "listening:lr-part3-550-09:1:choice:2",
+          "listening:lr-part3-550-09:1:choice:1",
+          "listening:lr-part3-550-09:1:choice:4",
+          "listening:lr-part3-550-09:1:choice:3"
+        ],
+        "choiceOrderRevision": "2.96.7",
+        "previousChoices": [
+          "A garage expansion",
+          "New parking access rules",
+          "A fee increase",
+          "Shuttle bus hours"
+        ],
+        "previousAnswerIndex": 1,
+        "answerIndex": 0,
+        "mockEligible": true
+      },
+      "previousEvidenceText": "Starting Monday, everyone needs a digital QR sticker from security. Paper hangtags won't open the gate anymore.",
+      "correctedDraft": {
+        "evidenceText": "Did you see the memo about the employee parking garage?",
+        "singleAnswerReason": "Dựa trực tiếp vào lời thoại \"Did you see the memo about the employee parking garage?\", đáp án chính xác là \"New parking access rules\".",
+        "choiceExplanations": [
+          "Đáp án đúng (New parking access rules): khớp trực tiếp với đoạn thoại \"Did you see the memo about the employee parking garage?\".",
+          "Phương án nhiễu (A garage expansion): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu (Shuttle bus hours): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói.",
+          "Phương án nhiễu (A fee increase): không phù hợp với thông tin hoặc trọng tâm câu hỏi trong đoạn hội thoại/bài nói."
+        ]
+      },
+      "reasoning": "Directly introduces the main topic 'New parking access rules' for the whole conversation.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    }
+  ]
+}

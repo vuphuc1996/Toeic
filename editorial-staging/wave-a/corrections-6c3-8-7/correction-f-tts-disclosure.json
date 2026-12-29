@@ -1,0 +1,18 @@
+{
+  "workstream": "WORKSTREAM_F_TTS_DISCLOSURE",
+  "phase": "6C.3.8.7",
+  "sourceBatch": "editorial-staging/wave-a/batch-a6-listening.json",
+  "runtimeModified": false,
+  "ownerApprovalRequired": true,
+  "revisedDisclosure": {
+    "vi": "Lưu ý về âm thanh: Phần luyện nghe sử dụng công nghệ tổng hợp giọng nói Web Speech trên thiết bị/trình duyệt của bạn. Đây là giọng đọc tổng hợp, không phải file thu âm đề thi TOEIC thật; giọng đọc, ngữ điệu và độ rõ có thể thay đổi tùy theo thiết bị, trình duyệt và gói giọng đã cài đặt.",
+    "en": "Audio Notice: Listening practice uses your device/browser Web Speech synthesis technology. Audio playback is synthesized rather than authentic TOEIC examination recordings; available voices, accents, quality, and pronunciation may vary depending on your device, browser, and installed speech voices.",
+    "requiredDisclosuresVerified": {
+      "statesDeviceBrowserWebSpeech": true,
+      "statesSynthesizedNotAuthenticExamAudio": true,
+      "statesVoiceAndAccentDependOnDeviceBrowserInstalledVoices": true,
+      "statesVoiceQualityAndPronunciationMayVary": true,
+      "doesNotClaimRecordedMp3Exists": true
+    }
+  }
+}

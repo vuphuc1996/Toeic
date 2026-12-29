@@ -1,0 +1,145 @@
+{
+  "workstream": "WORKSTREAM_D",
+  "phase": "6C.3.8.7",
+  "sourceBatch": "editorial-staging/wave-a/batch-a4-reading-expansion.json",
+  "originalBatchPreserved": true,
+  "correctedCount": 9,
+  "retainedOtherA4Count": 74,
+  "corrections": [
+    {
+      "qId": "mega-rd-05-q5",
+      "passageId": "mega-part7-warranty-policy",
+      "correctAnswer": "Vortex Electronics",
+      "previousExplanation": "Vortex chịu phí gửi trả lại — chọn \"Vortex Electronics\" dựa trực tiếp vào thông tin trong bài: \"Vortex covers return shipping.\".",
+      "correctedExplanation": "Vortex chịu phí gửi trả lại — chọn \"Vortex Electronics\" dựa trực tiếp vào thông tin trong bài: \"Vortex covers return shipping.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-13-q5",
+      "passageId": "lr-part7-double-01",
+      "correctAnswer": "12:00 P.M.",
+      "previousExplanation": "Giao lúc 12:00 trưa — chọn \"12:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Delivery: May 16, 12:00 P.M.\".",
+      "correctedExplanation": "Giao lúc 12:00 trưa — chọn \"12:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Delivery: May 16, 12:00 P.M.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-15-q5",
+      "passageId": "lr-part6-onboarding-01",
+      "correctAnswer": "8:45 A.M.",
+      "previousExplanation": "Đến sảnh trước 8:45 sáng — chọn \"8:45 A.M.\" dựa trực tiếp vào thông tin trong bài: \"arrive at the main lobby by 8:45 A.M.\".",
+      "correctedExplanation": "Đến sảnh trước 8:45 sáng — chọn \"8:45 A.M.\" dựa trực tiếp vào thông tin trong bài: \"arrive at the main lobby by 8:45 A.M.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-18-q2",
+      "passageId": "lr-part7-newsletter-awards",
+      "correctAnswer": "Anyone (self-nominations are barred)",
+      "previousExplanation": "Không chấp nhận tự đề cử — chọn \"Anyone (self-nominations are barred)\" dựa trực tiếp vào thông tin trong bài: \"Self-nominations are not accepted.\".",
+      "correctedExplanation": "Không chấp nhận tự đề cử — chọn \"Anyone (self-nominations are barred)\" dựa trực tiếp vào thông tin trong bài: \"Self-nominations are not accepted.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-21-q5",
+      "passageId": "lr-part7-museum-schedule",
+      "correctAnswer": "4:30 P.M.",
+      "previousExplanation": "Đóng cửa lúc 4:30 chiều — chọn \"4:30 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Museum Café closes at 4:30 P.M.\".",
+      "correctedExplanation": "Đóng cửa lúc 4:30 chiều — chọn \"4:30 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Museum Café closes at 4:30 P.M.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-26-q1",
+      "passageId": "lr-part7-courier-rates",
+      "correctAnswer": "11:00 A.M.",
+      "previousExplanation": "Đặt trước 11:00 sáng — chọn \"11:00 A.M.\" dựa trực tiếp vào thông tin trong bài: \"Book by 11:00 A.M.\".",
+      "correctedExplanation": "Đặt trước 11:00 sáng — chọn \"11:00 A.M.\" dựa trực tiếp vào thông tin trong bài: \"Book by 11:00 A.M.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-29-q5",
+      "passageId": "lr-part7-double-06",
+      "correctAnswer": "Wi-Fi and breakfast",
+      "previousExplanation": "Miễn phí Wi-Fi và bữa sáng — chọn \"Wi-Fi and breakfast\" dựa trực tiếp vào thông tin trong bài: \"Includes complimentary Wi-Fi and breakfast.\".",
+      "correctedExplanation": "Miễn phí Wi-Fi và bữa sáng — chọn \"Wi-Fi and breakfast\" dựa trực tiếp vào thông tin trong bài: \"Includes complimentary Wi-Fi and breakfast.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "lr-rd-32-q4",
+      "passageId": "lr-part7-training-feedback",
+      "correctAnswer": "Friday at 5:00 P.M.",
+      "previousExplanation": "Trước 5 giờ chiều thứ Sáu — chọn \"Friday at 5:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"by Friday at 5:00 P.M.\".",
+      "correctedExplanation": "Trước 5 giờ chiều thứ Sáu — chọn \"Friday at 5:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"by Friday at 5:00 P.M.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part6-550-02-q1",
+      "passageId": "lr-part6-550-02",
+      "correctAnswer": "out of",
+      "previousExplanation": "'out of stock' = hết hàng — chọn \"out of\" dựa trực tiếp vào thông tin trong bài: \"Unfortunately, the ergonomic desk chairs you selected are currently [1] _____ stock due to high seasonal demand.\".",
+      "correctedExplanation": "'out of stock' = hết hàng — chọn \"out of\" dựa trực tiếp vào thông tin trong bài: \"Unfortunately, the ergonomic desk chairs you selected are currently [1] _____ stock due to high seasonal demand.\"",
+      "fixReason": "Removed trailing duplicate period after closing quote ('.\".' -> '.\"') without altering passage evidence, answer, or Vietnamese meaning.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    }
+  ]
+}

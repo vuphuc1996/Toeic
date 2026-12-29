@@ -1,0 +1,680 @@
+{
+  "workstream": "WORKSTREAM_B",
+  "phase": "6C.3.8.7",
+  "sourceBatch": "editorial-staging/wave-a/batch-a2-reading-evidence.json",
+  "originalBatchPreserved": true,
+  "correctedCount": 13,
+  "retainedSupportedCount": 263,
+  "preExistingSourceQuirksDocumentedSeparately": [
+    {
+      "qId": "mega-rd-03-q2",
+      "passageId": "mega-part6-software-upgrade",
+      "note": "Original reading-library-2.96.18-r8.json passage already contains '[2] prior to Friday evening' after the blank marker. Left untouched per protected dataset policy."
+    }
+  ],
+  "corrections": [
+    {
+      "qId": "rd-lr-part7-warehouse-automation-q1",
+      "passageId": "lr-part7-warehouse-automation",
+      "correctAnswer": "To announce equipment upgrades and temporary sorting changes",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "MEMO"
+        ],
+        "quotes": [
+          "During the five-day installation window, morning parcel sorting will shift to Annex B starting at 6:00 a.m. No shift hours or hourly wages will change."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Starting Monday, November 11, our South Hub facility will install high-speed barcode scanners on Lanes 1 through 4. During the five-day installation window, morning parcel sorting will shift to Annex B starting at 6:00 a.m.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "MEMO",
+            "quote": "Starting Monday, November 11, our South Hub facility will install high-speed barcode scanners on Lanes 1 through 4."
+          },
+          {
+            "sourceLabel": "MEMO",
+            "quote": "During the five-day installation window, morning parcel sorting will shift to Annex B starting at 6:00 a.m."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "MEMO"
+          ],
+          "quotes": [
+            "Starting Monday, November 11, our South Hub facility will install high-speed barcode scanners on Lanes 1 through 4.",
+            "During the five-day installation window, morning parcel sorting will shift to Annex B starting at 6:00 a.m."
+          ]
+        }
+      },
+      "reasoning": "Purpose is dual: installing high-speed barcode scanners (equipment upgrades) and shifting morning sorting to Annex B (temporary sorting changes).",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "PURPOSE_SUPPORTED",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part6-invoice-clarification-q5",
+      "passageId": "lr-part6-invoice-clarification",
+      "correctAnswer": "An express shipping fee was billed by mistake",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "EMAIL"
+        ],
+        "quotes": [
+          "[3] _____ our order totaled $460, that fee should not apply."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Upon reviewing the breakdown, our accounting team noticed that [1] _____ charges for express delivery were added.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "EMAIL",
+            "quote": "Upon reviewing the breakdown, our accounting team noticed that [1] _____ charges for express delivery were added."
+          },
+          {
+            "sourceLabel": "EMAIL",
+            "quote": "However, our annual contract [2] _____ free two-day shipping on all orders over $300. [3] _____ our order totaled $460, that fee should not apply."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "EMAIL"
+          ],
+          "quotes": [
+            "Upon reviewing the breakdown, our accounting team noticed that [1] _____ charges for express delivery were added.",
+            "However, our annual contract [2] _____ free two-day shipping on all orders over $300. [3] _____ our order totaled $460, that fee should not apply."
+          ]
+        }
+      },
+      "reasoning": "Express delivery charges were billed despite the contract granting free two-day shipping over $300 and the order totaling $460.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-maintenance-email-q3",
+      "passageId": "lr-part7-double-maintenance-email",
+      "correctAnswer": "To request auxiliary battery power for Suite 904's coolers",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - Building Notice",
+          "Document 2 - Email from Suite 904"
+        ],
+        "quotes": [
+          "Could building engineers connect Suite 904 to the auxiliary battery line before Sunday 6:00 a.m.?"
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Our diagnostic clinic in Suite 904 operates refrigerated sample coolers that cannot lose power even for 10 minutes. Could building engineers connect Suite 904 to the auxiliary battery line before Sunday 6:00 a.m.?",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - Building Notice",
+            "quote": "Power to floors 1–12 will be briefly interrupted twice during this window (around 6:30 a.m. and 8:15 a.m., for 10 minutes each)."
+          },
+          {
+            "sourceLabel": "Document 2 - Email from Suite 904",
+            "quote": "Our diagnostic clinic in Suite 904 operates refrigerated sample coolers that cannot lose power even for 10 minutes. Could building engineers connect Suite 904 to the auxiliary battery line before Sunday 6:00 a.m.?"
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - Building Notice",
+            "Document 2 - Email from Suite 904"
+          ],
+          "quotes": [
+            "Power to floors 1–12 will be briefly interrupted twice during this window (around 6:30 a.m. and 8:15 a.m., for 10 minutes each).",
+            "Our diagnostic clinic in Suite 904 operates refrigerated sample coolers that cannot lose power even for 10 minutes. Could building engineers connect Suite 904 to the auxiliary battery line before Sunday 6:00 a.m.?"
+          ]
+        }
+      },
+      "reasoning": "Document 1 warns of power interruptions; Document 2 states Suite 904's refrigerated sample coolers cannot lose power and requests auxiliary battery connection.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "PURPOSE_SUPPORTED",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-training-workshop-q1",
+      "passageId": "lr-part7-double-training-workshop",
+      "correctAnswer": "$960",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - Workshop Flyer",
+          "Document 2 - Email from HR"
+        ],
+        "quotes": [
+          "Group Rate: $240 per person for 3+ colleagues from the same company."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Group Rate: $240 per person for 3+ colleagues from the same company.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - Workshop Flyer",
+            "quote": "Group Rate: $240 per person for 3+ colleagues from the same company."
+          },
+          {
+            "sourceLabel": "Document 2 - Email from HR",
+            "quote": "We would like to enroll four team leads in the July 14–15 Effective Project Coaching workshop: Ben Ortiz, Mei Chen, Raj Patel, and Laura Novak."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - Workshop Flyer",
+            "Document 2 - Email from HR"
+          ],
+          "quotes": [
+            "Group Rate: $240 per person for 3+ colleagues from the same company.",
+            "We would like to enroll four team leads in the July 14–15 Effective Project Coaching workshop: Ben Ortiz, Mei Chen, Raj Patel, and Laura Novak."
+          ]
+        }
+      },
+      "reasoning": "Document 2 enrolls 4 team leads (>= 3 colleagues), triggering Document 1's $240/person Group Rate: 4 x $240 = $960.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-hotel-conference-q3",
+      "passageId": "lr-part7-double-hotel-conference",
+      "correctAnswer": "$3,500",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - Venue Quote #H-502",
+          "Document 2 - Email from Client"
+        ],
+        "quotes": [
+          "Could you send an updated quote with the 100-guest lunch buffet and reduced AV fee?"
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Lunch Buffet ($35/person): $2,800",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - Venue Quote #H-502",
+            "quote": "Lunch Buffet ($35/person): $2,800"
+          },
+          {
+            "sourceLabel": "Document 2 - Email from Client",
+            "quote": "Our guest count has grown from 80 to 100 people, and we will bring our own laptop and projector, so we only need the two wireless microphones ($150 instead of the $400 AV package)."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - Venue Quote #H-502",
+            "Document 2 - Email from Client"
+          ],
+          "quotes": [
+            "Lunch Buffet ($35/person): $2,800",
+            "Our guest count has grown from 80 to 100 people, and we will bring our own laptop and projector, so we only need the two wireless microphones ($150 instead of the $400 AV package)."
+          ]
+        }
+      },
+      "reasoning": "Document 1 gives Lunch Buffet rate $35/person; Document 2 raises guest count to 100 people -> 100 x $35 = $3,500.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-hotel-conference-q4",
+      "passageId": "lr-part7-double-hotel-conference",
+      "correctAnswer": "$5,450",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - Venue Quote #H-502",
+          "Document 2 - Email from Client"
+        ],
+        "quotes": [
+          "Total Quote: $5,000."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Grand Ballroom Rental: $1,800 | Lunch Buffet ($35/person): $2,800 | AV Package (2 mics + projector): $400.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - Venue Quote #H-502",
+            "quote": "Grand Ballroom Rental: $1,800 | Lunch Buffet ($35/person): $2,800 | AV Package (2 mics + projector): $400."
+          },
+          {
+            "sourceLabel": "Document 2 - Email from Client",
+            "quote": "Our guest count has grown from 80 to 100 people, and we will bring our own laptop and projector, so we only need the two wireless microphones ($150 instead of the $400 AV package)."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - Venue Quote #H-502",
+            "Document 2 - Email from Client"
+          ],
+          "quotes": [
+            "Grand Ballroom Rental: $1,800 | Lunch Buffet ($35/person): $2,800 | AV Package (2 mics + projector): $400.",
+            "Our guest count has grown from 80 to 100 people, and we will bring our own laptop and projector, so we only need the two wireless microphones ($150 instead of the $400 AV package)."
+          ]
+        }
+      },
+      "reasoning": "Combined across both documents: Grand Ballroom Rental $1,800 + updated 100-guest Lunch Buffet (100 x $35 = $3,500) + reduced wireless microphones $150 = $5,450.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-warranty-service-q1",
+      "passageId": "lr-part7-double-warranty-service",
+      "correctAnswer": "It is under 24 months old and was descaled every 3 months",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - CaféPro Warranty Policy",
+          "Document 2 - Email from Café Owner"
+        ],
+        "quotes": [
+          "I have descaled the machine every 90 days using CaféPro tablets as instructed."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "CaféPro Barista 200 is covered for 24 months from purchase for pump and heating element defects. Descaling every 3 months is required to maintain coverage.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - CaféPro Warranty Policy",
+            "quote": "CaféPro Barista 200 is covered for 24 months from purchase for pump and heating element defects. Descaling every 3 months is required to maintain coverage."
+          },
+          {
+            "sourceLabel": "Document 2 - Email from Café Owner",
+            "quote": "I bought my Barista 200 machine 18 months ago (Receipt #CP-774 attached)."
+          },
+          {
+            "sourceLabel": "Document 2 - Email from Café Owner",
+            "quote": "I have descaled the machine every 90 days using CaféPro tablets as instructed."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - CaféPro Warranty Policy",
+            "Document 2 - Email from Café Owner"
+          ],
+          "quotes": [
+            "CaféPro Barista 200 is covered for 24 months from purchase for pump and heating element defects. Descaling every 3 months is required to maintain coverage.",
+            "I bought my Barista 200 machine 18 months ago (Receipt #CP-774 attached).",
+            "I have descaled the machine every 90 days using CaféPro tablets as instructed."
+          ]
+        }
+      },
+      "reasoning": "Document 1 requires <24-month ownership for pump defects + descaling every 3 months; Document 2 states purchase 18 months ago + descaled every 90 days.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-triple-office-catering-q1",
+      "passageId": "lr-part7-triple-office-catering",
+      "correctAnswer": "The $345 order exceeded the $300 threshold",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1 - BistroWorks Menu",
+          "Document 2 - Order Invoice #BW-319"
+        ],
+        "quotes": [
+          "Executive Platter (serves 10): $110 | Salad Bowl (serves 10): $45 | Fruit Tray (serves 10): $35 | Delivery Fee: $20 (free for orders over $300)."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Items: 2 Executive Platters ($220) + 2 Salad Bowls ($90) + 1 Fruit Tray ($35) = $345 (Free Delivery Applied).",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1 - BistroWorks Menu",
+            "quote": "Delivery Fee: $20 (free for orders over $300)."
+          },
+          {
+            "sourceLabel": "Document 2 - Order Invoice #BW-319",
+            "quote": "Items: 2 Executive Platters ($220) + 2 Salad Bowls ($90) + 1 Fruit Tray ($35) = $345 (Free Delivery Applied)."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1 - BistroWorks Menu",
+            "Document 2 - Order Invoice #BW-319"
+          ],
+          "quotes": [
+            "Delivery Fee: $20 (free for orders over $300).",
+            "Items: 2 Executive Platters ($220) + 2 Salad Bowls ($90) + 1 Fruit Tray ($35) = $345 (Free Delivery Applied)."
+          ]
+        }
+      },
+      "reasoning": "Document 1 sets >$300 threshold for free delivery; Document 2 confirms the $345 invoice exceeded $300 so free delivery applied.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-01-q1",
+      "passageId": "lr-part7-550-01",
+      "correctAnswer": "To report safety audit findings and next steps",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "EMAIL"
+        ],
+        "quotes": [
+          "Subject: Quarterly Safety Audit Results"
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "However, inspectors noted two minor issues in the loading bay: three fire extinguishers need updated inspection tags, and two overhead lights above Dock 4 should be replaced. Please resolve both items by October 15 and upload photos to the compliance portal.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "EMAIL",
+            "quote": "Overall, Warehouse A scored 96%, meeting all emergency exit and forklift lane standards. However, inspectors noted two minor issues in the loading bay: three fire extinguishers need updated inspection tags, and two overhead lights above Dock 4 should be replaced."
+          },
+          {
+            "sourceLabel": "EMAIL",
+            "quote": "Please resolve both items by October 15 and upload photos to the compliance portal."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "EMAIL"
+          ],
+          "quotes": [
+            "Overall, Warehouse A scored 96%, meeting all emergency exit and forklift lane standards. However, inspectors noted two minor issues in the loading bay: three fire extinguishers need updated inspection tags, and two overhead lights above Dock 4 should be replaced.",
+            "Please resolve both items by October 15 and upload photos to the compliance portal."
+          ]
+        }
+      },
+      "reasoning": "Supports both parts of purpose: reporting the 96% score/2 minor findings AND requesting resolution/photo upload by October 15.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "PURPOSE_SUPPORTED",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-06-q3",
+      "passageId": "lr-part7-550-06",
+      "correctAnswer": "Cover letter",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1: Job Posting",
+          "Document 2: Email"
+        ],
+        "quotes": [
+          "Send your resume and cover letter to jobs@brightport.example by May 18."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Send your resume and cover letter to jobs@brightport.example by May 18.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1: Job Posting",
+            "quote": "Send your resume and cover letter to jobs@brightport.example by May 18."
+          },
+          {
+            "sourceLabel": "Document 2: Email",
+            "quote": "Attached are my resume and references."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1: Job Posting",
+            "Document 2: Email"
+          ],
+          "quotes": [
+            "Send your resume and cover letter to jobs@brightport.example by May 18.",
+            "Attached are my resume and references."
+          ]
+        }
+      },
+      "reasoning": "Document 1 requires 'resume and cover letter'; Document 2 attaches only 'resume and references', proving cover letter was omitted.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-07-q1",
+      "passageId": "lr-part7-550-07",
+      "correctAnswer": "$570",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1: FreshBite Catering Packages",
+          "Document 2: Order Confirmation"
+        ],
+        "quotes": [
+          "- Executive Box ($19/person): Wrap or salad, pasta side, dessert, sparkling water"
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "- Executive Box ($19/person): Wrap or salad, pasta side, dessert, sparkling water",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1: FreshBite Catering Packages",
+            "quote": "- Executive Box ($19/person): Wrap or salad, pasta side, dessert, sparkling water"
+          },
+          {
+            "sourceLabel": "Document 2: Order Confirmation",
+            "quote": "Selection: 30 Executive Boxes"
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1: FreshBite Catering Packages",
+            "Document 2: Order Confirmation"
+          ],
+          "quotes": [
+            "- Executive Box ($19/person): Wrap or salad, pasta side, dessert, sparkling water",
+            "Selection: 30 Executive Boxes"
+          ]
+        }
+      },
+      "reasoning": "Document 1 states Executive Box = $19/person; Document 2 selects 30 Executive Boxes -> 30 x $19 = $570.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-07-q2",
+      "passageId": "lr-part7-550-07",
+      "correctAnswer": "Yes, because it has 30 boxes",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1: FreshBite Catering Packages",
+          "Document 2: Order Confirmation"
+        ],
+        "quotes": [
+          "Free delivery on orders of 25 boxes or more."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Free delivery on orders of 25 boxes or more.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1: FreshBite Catering Packages",
+            "quote": "Free delivery on orders of 25 boxes or more."
+          },
+          {
+            "sourceLabel": "Document 2: Order Confirmation",
+            "quote": "Selection: 30 Executive Boxes"
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1: FreshBite Catering Packages",
+            "Document 2: Order Confirmation"
+          ],
+          "quotes": [
+            "Free delivery on orders of 25 boxes or more.",
+            "Selection: 30 Executive Boxes"
+          ]
+        }
+      },
+      "reasoning": "Document 1 requires 25 boxes or more for free delivery; Document 2 orders 30 Executive Boxes -> qualifies.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-07-q3",
+      "passageId": "lr-part7-550-07",
+      "correctAnswer": "Tuesday, Oct 22 at 12:00 P.M.",
+      "previousInsufficientEvidence": {
+        "sourceLabels": [
+          "Document 1: FreshBite Catering Packages",
+          "Document 2: Order Confirmation"
+        ],
+        "quotes": [
+          "Event Date: Thursday, Oct 24, 12:00 P.M."
+        ]
+      },
+      "correctedPatch": {
+        "evidenceText": "Orders must be finalized 48 hours prior to the event.",
+        "sourceEvidence": [
+          {
+            "sourceLabel": "Document 1: FreshBite Catering Packages",
+            "quote": "Orders must be finalized 48 hours prior to the event."
+          },
+          {
+            "sourceLabel": "Document 2: Order Confirmation",
+            "quote": "Event Date: Thursday, Oct 24, 12:00 P.M."
+          }
+        ],
+        "evidence": {
+          "sourceLabels": [
+            "Document 1: FreshBite Catering Packages",
+            "Document 2: Order Confirmation"
+          ],
+          "quotes": [
+            "Orders must be finalized 48 hours prior to the event.",
+            "Event Date: Thursday, Oct 24, 12:00 P.M."
+          ]
+        }
+      },
+      "reasoning": "Document 1 requires finalizing 48 hours prior; Document 2 schedules event on Thursday, Oct 24, 12:00 P.M. -> 48h prior is Tuesday, Oct 22 at 12:00 P.M.",
+      "classifications": [
+        "SOURCE_MATCH",
+        "ANSWER_SUPPORTED",
+        "MULTI_SOURCE_COMPLETE",
+        "HUMAN_REVIEW_PENDING"
+      ],
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    }
+  ]
+}

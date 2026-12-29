@@ -1,0 +1,34 @@
+{
+  "workstream": "WORKSTREAM_A",
+  "phase": "6C.3.8.7",
+  "sourceBatch": "editorial-staging/wave-a/batch-a1-grammar.json",
+  "originalBatchPreserved": true,
+  "correctedCount": 1,
+  "retainedOtherA1Count": 13,
+  "corrections": [
+    {
+      "id": "prepositions-time-ex-2",
+      "kind": "exercise",
+      "lessonId": "prepositions-time",
+      "index": 1,
+      "question": "Our annual review takes place _____ September.",
+      "choices": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "answerIndex": 2,
+      "previousStagedExplanation": "Với tháng trong năm ('September'), tiếng Anh dùng giới từ 'in' (cũng dùng cho năm, mùa). 'At' dùng cho giờ cụ thể; 'on' dùng cho ngày/thứ thể; 'to' chỉ hướng hoặc đích đến.",
+      "correctedExplanation": "Với tháng trong năm ('September'), tiếng Anh dùng giới từ 'in' (tương tự cho năm và mùa). 'At' dùng cho mốc giờ cụ thể; 'on' dùng cho ngày/thứ cụ thể; 'to' chỉ hướng hoặc đích đến.",
+      "fixReason": "Corrected Vietnamese typo 'ngày/thứ thể' -> 'ngày/thứ cụ thể' while preserving grammar rule ('in' for months), lesson ID, exercise ID, stem, choices, and answerIndex.",
+      "provenance": {
+        "aiAssisted": true,
+        "aiCrossReviewed": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    }
+  ]
+}
