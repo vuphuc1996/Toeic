@@ -1,0 +1,1034 @@
+{
+  "batchId": "BATCH_A5",
+  "domain": "part5_sentence_completion",
+  "sourceFile": "data/practice/part5-sentence-completion.json",
+  "sourceSha256": "9716685f04d82b05925a575f6ead38726115639b14b13002872cb052cbab1465",
+  "inventory": {
+    "totalQuestions": 4003,
+    "activeQuestions": 3897,
+    "archivedDuplicateQuestions": 106,
+    "nearDuplicateActiveStems": 0,
+    "invalidAnswerBounds": 0,
+    "missingBlanks": 0,
+    "missingOptionExplanations": 0
+  },
+  "stagedCount": 39,
+  "stagedItems": [
+    {
+      "id": "p5-sc-659",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Please submit all expense forms _____ Friday at 5:00 P.M.",
+      "choices": [
+        "until",
+        "by",
+        "during",
+        "while"
+      ],
+      "answerIndex": 1,
+      "beforeSnapshot": {
+        "explanation": "Hạn chót nộp hồ sơ → 'by'.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Hạn chót nộp hồ sơ → 'by' — Chọn 'by' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Please submit all expense forms _____ Friday at 5:00 P.M.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-667",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "All room rates are subject _____ local occupancy taxes.",
+      "choices": [
+        "for",
+        "with",
+        "to",
+        "of"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Cụm cố định: 'be subject to'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Cụm cố định: 'be subject to' — Chọn 'to' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'All room rates are subject _____ local occupancy taxes.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-668",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Our agency specializes _____ B2B logistics software.",
+      "choices": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Cụm cố định: 'specialize in'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Cụm cố định: 'specialize in' — Chọn 'in' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Our agency specializes _____ B2B logistics software.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-669",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The new branch is adjacent _____ the central bus terminal.",
+      "choices": [
+        "with",
+        "from",
+        "to",
+        "at"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Cụm cố định: 'adjacent to'.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Cụm cố định: 'adjacent to' — Chọn 'to' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The new branch is adjacent _____ the central bus terminal.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-714",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The hotel provides _____ airport transfers for all suite guests.",
+      "choices": [
+        "complimentary",
+        "mandatory",
+        "tentative",
+        "confidential"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'complimentary' = miễn phí.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "'complimentary' = miễn phí — Chọn 'complimentary' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The hotel provides _____ airport transfers for all suite guests.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-715",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "Attendance at the annual fire drill is _____ for everyone.",
+      "choices": [
+        "mandatory",
+        "voluntary",
+        "tentative",
+        "portable"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'mandatory' = bắt buộc.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "'mandatory' = bắt buộc — Đáp án đúng là 'mandatory' ('mandatory' = bắt buộc. (Khung câu: 'drill is _____ for everyone'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-736",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The hotel's rooftop _____ include a heated pool and sauna.",
+      "choices": [
+        "amenities",
+        "annexes",
+        "arrears",
+        "axioms"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'amenities' = các tiện nghi.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'amenities' = các tiện nghi — Chọn 'amenities' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The hotel's rooftop _____ include a heated pool and sauna.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-737",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "Business casual _____ is required for all conference presenters.",
+      "choices": [
+        "attire",
+        "acumen",
+        "attrition",
+        "addendum"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'attire' = trang phục.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "'attire' = trang phục — Đáp án đúng là 'attire' ('attire' = trang phục. (Khung câu: 'Business casual _____ is required for'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-739",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "Please _____ the fragile sticker to the top corner of the carton.",
+      "choices": [
+        "affix",
+        "abate",
+        "abstain",
+        "allot"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'affix' = dán, gắn lên.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "'affix' = dán, gắn lên — Đáp án đúng là 'affix' ('affix' = dán, gắn lên. (Khung câu: 'Please _____ the fragile sticker'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-743",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "The firm's new training center is located in the east _____.",
+      "choices": [
+        "annex",
+        "acme",
+        "acumen",
+        "aegis"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'annex' = tòa nhà phụ.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "'annex' = tòa nhà phụ — Đáp án đúng là 'annex' ('annex' = tòa nhà phụ. (Khung câu: 'the east _____'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-751",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Heavy rain _____ morning unloading at the main dock.",
+      "choices": [
+        "hampered",
+        "harnessed",
+        "heeded",
+        "honored"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'hamper' = cản trở, làm chậm.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "'hamper' = cản trở, làm chậm — Chọn 'hampered' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Heavy rain _____ morning unloading at the main dock.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-777",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Each applicant must submit a résumé _____ two reference letters.",
+      "choices": [
+        "along with",
+        "as well",
+        "in addition",
+        "moreover"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'along with + N' = cùng với.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'along with + N' = cùng với — Chọn 'along with' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Each applicant must submit a résumé _____ two reference letters.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-786",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "All safety helmets must be worn _____ inside the assembly plant.",
+      "choices": [
+        "whenever",
+        "whoever",
+        "whatever",
+        "whichever"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'whenever' = bất cứ khi nào.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'whenever' = bất cứ khi nào — Chọn 'whenever' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'All safety helmets must be worn _____ inside the assembly plant.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-874",
+      "editorialStatus": "approved",
+      "issueType": "answer_form_mismatch_in_explanation",
+      "sentence": "We have _____ several qualified candidates for the second interview.",
+      "choices": [
+        "shortlisted",
+        "shortlist",
+        "shortlisting",
+        "shortlists"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'shortlist' = đưa vào danh sách rút gọn.",
+        "singleAnswerReason": "'shortlist' = đưa vào danh sách rút gọn."
+      },
+      "proposedPatch": {
+        "explanation": "Thì hiện tại hoàn thành 'have + V3/V-ed' cần phân từ quá khứ 'shortlisted' (đưa vào danh sách rút gọn). Các dạng nguyên mẫu 'shortlist', V-ing 'shortlisting' và số ít 'shortlists' đều sai sau 'have'.",
+        "singleAnswerReason": "Đáp án đúng là 'shortlisted' vì đi sau trợ động từ 'have' trong cấu trúc hiện tại hoàn thành 'have shortlisted'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-881",
+      "editorialStatus": "approved",
+      "issueType": "answer_form_mismatch_in_explanation",
+      "sentence": "Please verify that the invoice total _____ the purchase order.",
+      "choices": [
+        "matches",
+        "match",
+        "matching",
+        "matched to"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'match' (ngoại động từ, không dùng giới từ) = khớp với.",
+        "singleAnswerReason": "'match' (ngoại động từ, không dùng giới từ) = khớp với."
+      },
+      "proposedPatch": {
+        "explanation": "Chủ ngữ số ít 'the invoice total' cần động từ chia ngôi thứ ba số ít ở thì hiện tại đơn là 'matches' (= khớp với, là ngoại động từ không đi kèm giới từ 'to'). Loại 'match', 'matching' và 'matched to'.",
+        "singleAnswerReason": "Đáp án đúng là 'matches' vì chủ ngữ 'the invoice total' ở ngôi thứ ba số ít và 'match' là ngoại động từ trực tiếp."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-891",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "_____ we lower shipping fees, we risk losing online buyers.",
+      "choices": [
+        "Unless",
+        "If",
+        "Once",
+        "Since"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'Unless' = trừ khi/nếu không.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "'Unless' = trừ khi/nếu không — Chọn 'Unless' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu '_____ we lower shipping fees, we risk losing online buyers.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-901",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The warranty becomes _____ if unauthorized repairs are made.",
+      "choices": [
+        "void",
+        "voided",
+        "voiding",
+        "voids"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'become void' = mất hiệu lực.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "'become void' = mất hiệu lực — Chọn 'void' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The warranty becomes _____ if unauthorized repairs are made.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-983",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Both the north warehouse _____ the south depot will close for inventory.",
+      "choices": [
+        "and",
+        "or",
+        "nor",
+        "but"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cặp liên từ 'Both A and B'.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Cặp liên từ 'Both A and B' — Đáp án đúng là 'and' (Cấu trúc liên từ tương quan chuẩn là 'Both X and Y' (cả hai đối tượng đều tham gia), nên sau 'Both ...' phải dùng liên từ 'and')."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-996",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The printer automatically alerts IT _____ toner levels fall below 10%.",
+      "choices": [
+        "whenever",
+        "whoever",
+        "whatever",
+        "however"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'whenever' = bất cứ khi nào.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'whenever' = bất cứ khi nào — Chọn 'whenever' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The printer automatically alerts IT _____ toner levels fall below 10%.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1051",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Customers who spend over $100 receive _____ two-day shipping.",
+      "choices": [
+        "complimentary",
+        "compliment",
+        "complimenting",
+        "compliments"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'complimentary' = miễn phí.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "'complimentary' = miễn phí — Chọn 'complimentary' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Customers who spend over $100 receive _____ two-day shipping.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1062",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The CFO will _____ the Q4 earnings forecast on Thursday morning.",
+      "choices": [
+        "present",
+        "presence",
+        "presently",
+        "presentation"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Sau 'will' dùng V0 'present'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'will' dùng V0 'present' — Chọn 'present' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The CFO will _____ the Q4 earnings forecast on Thursday morning.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1067",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Each applicant must bring a photo ID _____ their printed résumé.",
+      "choices": [
+        "along with",
+        "as well",
+        "in addition",
+        "moreover"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'along with + N' = cùng với.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'along with + N' = cùng với — Chọn 'along with' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Each applicant must bring a photo ID _____ their printed résumé.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1082",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Please _____ that all lab freezers remain at minus 20 degrees.",
+      "choices": [
+        "ensure",
+        "insure",
+        "assure",
+        "sure"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'ensure that' = đảm bảo rằng.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "'ensure that' = đảm bảo rằng — Chọn 'ensure' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Please _____ that all lab freezers remain at minus 20 degrees.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1105",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Remember to lock all filing cabinets _____ the end of your shift.",
+      "choices": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cụm cố định 'at the end of'.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Cụm cố định 'at the end of' — Chọn 'at' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Remember to lock all filing cabinets _____ the end of your shift.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1132",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Technicians will _____ the fire alarm sensors tomorrow morning.",
+      "choices": [
+        "test",
+        "testing",
+        "tested",
+        "tester"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Sau 'will' dùng V0 'test'.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'will' dùng V0 'test' — Chọn 'test' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Technicians will _____ the fire alarm sensors tomorrow morning.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1173",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Legal counsel is reviewing the _____ of the distribution agreement.",
+      "choices": [
+        "terms",
+        "termly",
+        "termed",
+        "terming"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'terms' = các điều khoản.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "'terms' = các điều khoản — Chọn 'terms' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Legal counsel is reviewing the _____ of the distribution agreement.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1177",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Mr. Silva's proposal was both practical _____ cost-effective.",
+      "choices": [
+        "and",
+        "or",
+        "but",
+        "nor"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cặp liên từ 'both A and B'.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Cặp liên từ 'both A and B' — Chọn 'and' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Mr. Silva's proposal was both practical _____ cost-effective.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1193",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The new shipping box is _____ lighter and more durable than wood.",
+      "choices": [
+        "both",
+        "either",
+        "neither",
+        "not only"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cặp liên từ 'both A and B'.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Cặp liên từ 'both A and B' — Chọn 'both' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The new shipping box is _____ lighter and more durable than wood.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1204",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The downtown clinic stays open _____ 8:00 a.m. to 7:00 p.m. daily.",
+      "choices": [
+        "from",
+        "between",
+        "since",
+        "until"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cặp giới từ 'from A to B'.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Cặp giới từ 'from A to B' — Chọn 'from' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The downtown clinic stays open _____ 8:00 a.m. to 7:00 p.m. daily.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1214",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The factory's rooftop solar panels will _____ power bills by 30%.",
+      "choices": [
+        "reduce",
+        "reduction",
+        "reductive",
+        "reducing"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Sau 'will' dùng V0 'reduce'.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'will' dùng V0 'reduce' — Chọn 'reduce' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The factory's rooftop solar panels will _____ power bills by 30%.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1228",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The morning training session will _____ promptly at 8:30 a.m.",
+      "choices": [
+        "begin",
+        "beginning",
+        "began",
+        "begun"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Sau 'will' dùng V0 'begin'.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'will' dùng V0 'begin' — Chọn 'begin' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The morning training session will _____ promptly at 8:30 a.m.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1232",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "The new rail link connects Terminal 1 _____ the downtown core.",
+      "choices": [
+        "to",
+        "among",
+        "between",
+        "onto"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Cụm 'connect A to B'.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Cụm 'connect A to B' — Đáp án đúng là 'to' (Cụm 'connect A to B'. (Khung câu: 'Terminal 1 _____ the downtown core'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1242",
+      "editorialStatus": "approved",
+      "issueType": "short_explanation_under_25",
+      "sentence": "_____ the prototype passes heat tests, production starts Monday.",
+      "choices": [
+        "Provided",
+        "Despite",
+        "During",
+        "Unless"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'Provided' = miễn là.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "'Provided' = miễn là — Đáp án đúng là 'Provided' ('Provided' = miễn là. (Khung câu: '_____ the prototype passes'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1358",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Neither the marketing director _____ the sales lead attended the call.",
+      "choices": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Cặp cố định 'neither...nor'.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Cặp cố định 'neither...nor' — Chọn 'nor' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Neither the marketing director _____ the sales lead attended the call.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1396",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Employees may work remotely _____ that they attend Monday's sync.",
+      "choices": [
+        "unless",
+        "provided",
+        "despite",
+        "although"
+      ],
+      "answerIndex": 1,
+      "beforeSnapshot": {
+        "explanation": "'provided that' = miễn là.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "'provided that' = miễn là — Chọn 'provided' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Employees may work remotely _____ that they attend Monday's sync.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1405",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_25",
+      "sentence": "Passengers are advised to arrive _____ two hours before departure.",
+      "choices": [
+        "at least",
+        "at last",
+        "at most",
+        "at once"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'at least' = ít nhất.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "'at least' = ít nhất — Đáp án đúng là 'at least' ('at least' = ít nhất. (Khung câu: 'to arrive _____ two hours before'))."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1414",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_30",
+      "sentence": "All confidential files should be stored _____ a locked cabinet.",
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "Bên trong tủ khóa -> 'in'.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Bên trong tủ khóa -> 'in' — Chọn 'in' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'All confidential files should be stored _____ a locked cabinet.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1431",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_30",
+      "sentence": "The training manual was translated _____ three languages.",
+      "choices": [
+        "into",
+        "onto",
+        "upon",
+        "within"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'translate into + ngôn ngữ'.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "'translate into + ngôn ngữ' — Chọn 'into' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'The training manual was translated _____ three languages.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "id": "p5-sc-1442",
+      "editorialStatus": "verified",
+      "issueType": "short_explanation_under_30",
+      "sentence": "Employees must comply _____ all building safety guidelines.",
+      "choices": [
+        "to",
+        "for",
+        "with",
+        "by"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "'comply with' = tuân thủ.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "'comply with' = tuân thủ — Chọn 'with' để đảm bảo đúng ngữ pháp và ngữ nghĩa trong câu 'Employees must comply _____ all building safety guidelines.'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    }
+  ]
+}

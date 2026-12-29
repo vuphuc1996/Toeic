@@ -1,0 +1,702 @@
+{
+  "batchId": "BATCH_A3_A7",
+  "domain": "vocabulary",
+  "protectedIdentities": {
+    "totalWords": 2454,
+    "uniqueWordIds": 2454,
+    "perDiemPreserved": true,
+    "pJsonSha256": "5f6c4f94ba5aed3a48dce17a0ad142ee6b5a10fbae1fa361c07d42386fe75545"
+  },
+  "ipaInventory": {
+    "verifiedCompleteNonPrevocalicRhoticCount": 12,
+    "verifiedCompletePrevocalicFalsePositivesCount": 90,
+    "flaggedPhoneticUkMissingTotal": 1830,
+    "flaggedPhoneticUkMissingEqUs": 949,
+    "flaggedPhoneticUkMissingNeUs": 881,
+    "unflaggedUkEqUsTotal": 441,
+    "auditIssuesPreservedIntact": true
+  },
+  "verifiedNonPrevocalicRhoticCandidates": [
+    {
+      "id": "acquire-v",
+      "word": "acquire",
+      "beforeSnapshot": {
+        "uk": "/əˈkwaɪər/",
+        "us": "/əˈkwaɪər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "UNSET"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "austere-a",
+      "word": "austere",
+      "beforeSnapshot": {
+        "uk": "/ɔːˈstɪər/",
+        "us": "/ɔːˈstɪər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "decipher-v",
+      "word": "decipher",
+      "beforeSnapshot": {
+        "uk": "/dɪˈsaɪfər/",
+        "us": "/dɪˈsaɪfər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "deplore-v",
+      "word": "deplore",
+      "beforeSnapshot": {
+        "uk": "/dɪˈplɔːr/",
+        "us": "/dɪˈplɔːr/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "dire-a",
+      "word": "dire",
+      "beforeSnapshot": {
+        "uk": "/daɪər/",
+        "us": "/ˈdaɪər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "engender-v",
+      "word": "engender",
+      "beforeSnapshot": {
+        "uk": "/ɪnˈdʒendər/",
+        "us": "/ɪnˈdʒendər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "expire-v",
+      "word": "expire",
+      "beforeSnapshot": {
+        "uk": "/ɪkˈspaɪər/",
+        "us": "/ɪkˈspaɪər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "UNSET"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "persevere-v",
+      "word": "persevere",
+      "beforeSnapshot": {
+        "uk": "/ˌpɜː.sɪˈvɪər/",
+        "us": "/ˌpɜːrsɪˈvɪər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "prosper-v",
+      "word": "prosper",
+      "beforeSnapshot": {
+        "uk": "/ˈprɒspər/",
+        "us": "/ˈprɒspər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "render-v",
+      "word": "render",
+      "beforeSnapshot": {
+        "uk": "/ˈrendər/",
+        "us": "/ˈrendər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "trigger-v",
+      "word": "trigger",
+      "beforeSnapshot": {
+        "uk": "/ˈtrɪɡər/",
+        "us": "/ˈtrɪɡər/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "underscore-v",
+      "word": "underscore",
+      "beforeSnapshot": {
+        "uk": "/ˌʌn.dəˈskɔːr/",
+        "us": "/ˌʌndərˈskɔːr/",
+        "auditStatus": "VERIFIED_COMPLETE",
+        "auditIssues": [],
+        "editorialStatus": "approved"
+      },
+      "diagnosticFinding": "Non-prevocalic /r/ present in phonetic.uk; likely copied US rhotic IPA into UK field.",
+      "proposedAction": "Verify UK RP IPA against authoritative Cambridge/Oxford learner dictionary before clearing or editing.",
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "HUMAN_REVIEW_PENDING"
+      }
+    }
+  ],
+  "verifiedPrevocalicFalsePositiveIds": [
+    "aggravate-v",
+    "altruistic-a",
+    "ameliorate-v",
+    "appreciable-a",
+    "appreciate-v",
+    "aspiring-a",
+    "barren-a",
+    "brief-adj",
+    "brisk-a",
+    "brittle-a",
+    "browse-v",
+    "bureaucracy-n",
+    "capricious-a",
+    "charisma-n",
+    "chronic-a",
+    "conciliatory-a",
+    "contrive-v",
+    "counteract-v",
+    "decelerate-v",
+    "degenerate-v",
+    "derail-v",
+    "deregulate-v",
+    "deride-v",
+    "dexterous-a",
+    "diatribe-n",
+    "disgruntled-a",
+    "disparate-a",
+    "doctrine-n",
+    "drastic-a",
+    "duress-n",
+    "egregious-a",
+    "entrench-v",
+    "enumerate-v",
+    "ephemeral-a",
+    "eradicate-v",
+    "erode-v",
+    "erratic-a",
+    "estranged-a",
+    "exasperate-v",
+    "exemplary-a",
+    "extrapolate-v",
+    "frivolous-a",
+    "frugal-a",
+    "gratuitous-a",
+    "impoverish-v",
+    "inaugurate-v",
+    "infringe-v",
+    "integral-a",
+    "intricate-a",
+    "morale-n",
+    "obstruct-v",
+    "patronize-v",
+    "pragmatic-a",
+    "precipitate-v",
+    "predominant-a",
+    "prestige-n",
+    "prevail-v",
+    "proliferate-v",
+    "prone-a",
+    "propel-v",
+    "prospective-a",
+    "prudent-a",
+    "rebut-v",
+    "recede-v",
+    "refute-v",
+    "reiterate-v",
+    "relinquish-v",
+    "reluctant-a",
+    "remedy-n",
+    "replicate-v",
+    "reprimand-v",
+    "repudiate-v",
+    "resilient-a",
+    "resolute-a",
+    "respective-a",
+    "retaliate-v",
+    "revamp-v",
+    "rigorous-a",
+    "robust-a",
+    "rudimentary-a",
+    "saturate-v",
+    "shrewd-a",
+    "strive-v",
+    "suppress-v",
+    "tolerate-v",
+    "transcend-v",
+    "transient-a",
+    "transparent-a",
+    "trivial-a",
+    "unprecedented-a"
+  ],
+  "posAudit": {
+    "strictSinglePosMismatchesCount": 7,
+    "strictSinglePosMismatches": [
+      {
+        "id": "biodegradable-n",
+        "word": "biodegradable",
+        "idSuffix": "n",
+        "sensePoses": [
+          "adj"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:biodegradable-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "enroll-n",
+        "word": "enroll",
+        "idSuffix": "n",
+        "sensePoses": [
+          "v"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:enroll-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "nevertheless-adj",
+        "word": "nevertheless",
+        "idSuffix": "adj",
+        "sensePoses": [
+          "adv"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:nevertheless-adj SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "protective-n",
+        "word": "protective",
+        "idSuffix": "n",
+        "sensePoses": [
+          "adj"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:protective-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "recycle-n",
+        "word": "recycle",
+        "idSuffix": "n",
+        "sensePoses": [
+          "v"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:recycle-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "renewable-n",
+        "word": "renewable",
+        "idSuffix": "n",
+        "sensePoses": [
+          "adj"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:renewable-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      },
+      {
+        "id": "sanitize-n",
+        "word": "sanitize",
+        "idSuffix": "n",
+        "sensePoses": [
+          "v"
+        ],
+        "legacyIdPreserved": true,
+        "recommendedAction": "Keep legacy id untouched (vocab:sanitize-n SRS stability); verify sense POS accuracy or display badge in human review.",
+        "provenance": {
+          "aiAssisted": true,
+          "humanReviewed": false,
+          "ownerApproved": false,
+          "stageStatus": "HUMAN_REVIEW_PENDING"
+        }
+      }
+    ],
+    "compoundMultiPosIdsCount": 48,
+    "compoundMultiPosIds": [
+      "access-nv",
+      "advocate-vn",
+      "aggregate-nv",
+      "approximate-adjv",
+      "attribute-nv",
+      "benefit-nv",
+      "bias-nv",
+      "breach-nv",
+      "budget-nv",
+      "challenge-nv",
+      "channel-nv",
+      "commute-vn",
+      "complement-nv",
+      "contemporary-nv",
+      "date-nv",
+      "debate-nv",
+      "decline-vn",
+      "discount-nv",
+      "dispute-nv",
+      "draft-nv",
+      "emergency-nadj",
+      "encounter-nv",
+      "estimate-nv",
+      "guarantee-nv",
+      "invoice-nv",
+      "launch-nv",
+      "lease-nv",
+      "malfunction-nv",
+      "merchandise-nv",
+      "monthly-adjadv",
+      "notice-nv",
+      "overstock-nv",
+      "package-nv",
+      "purchase-nv",
+      "quarterly-adjadv",
+      "rent-nv",
+      "repair-nv",
+      "retrofit-nv",
+      "rework-nv",
+      "schedule-nv",
+      "scrap-nv",
+      "shelter-nv",
+      "transfer-nv",
+      "update-nv",
+      "weekly-adjadv",
+      "yearly-adjadv",
+      "yield-nv",
+      "zero-nadj"
+    ]
+  },
+  "tipsAudit": {
+    "shortTipsUnder40Count": 346,
+    "repeatedTemplatesCount": 15,
+    "repeatedTipTemplates": [
+      {
+        "template": "Mẹo: <WORD> + TO.",
+        "count": 3
+      },
+      {
+        "template": "Ghi nhớ qua cụm chuẩn: \"<WORD> afternoon\".",
+        "count": 3
+      },
+      {
+        "template": "Mẹo: <WORD> manner.",
+        "count": 2
+      },
+      {
+        "template": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"staff <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Mẹo: <WORD> issue.",
+        "count": 2
+      },
+      {
+        "template": "Dùng được ở nhiều từ loại (n / v): nhìn vị trí trước/sau chỗ trống trong Part 5 để chọn đúng nghĩa. Cụm hay ra thi: \"contract <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Mẹo: <WORD> tone.",
+        "count": 2
+      },
+      {
+        "template": "Hậu tố -ity tạo danh từ chỉ trạng thái; trọng âm thường rơi vào âm ngay trước -ity. Cụm hay ra thi: \"maintain <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"asset <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Mẹo: <WORD> + FROM.",
+        "count": 2
+      },
+      {
+        "template": "Hậu tố -tion đánh dấu danh từ chỉ hành động/kết quả; trọng âm rơi vào âm tiết ngay trước nó. Cụm hay ra thi: \"<WORD> process\".",
+        "count": 2
+      },
+      {
+        "template": "Học theo cụm thay vì nhớ rời: \"apply for an <WORD>\" hoặc \"<WORD> requirement\". Thường gặp trong bối cảnh hợp đồng, quy định tuân thủ và pháp chế.",
+        "count": 2
+      },
+      {
+        "template": "Đuôi -ly thường là trạng từ bổ nghĩa động từ, tính từ hoặc cả mệnh đề. Cụm hay ra thi: \"respond <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Hậu tố -ment chuyển động từ thành danh từ chỉ quá trình hoặc kết quả. Cụm hay ra thi: \"monthly <WORD>\".",
+        "count": 2
+      },
+      {
+        "template": "Ghi nhớ qua cụm chuẩn: \"<WORD> morning\".",
+        "count": 2
+      }
+    ],
+    "shortTipSamples": [
+      {
+        "id": "abate-v",
+        "word": "abate",
+        "tip": "Mẹo: Nội động từ chỉ mức độ giảm dần."
+      },
+      {
+        "id": "abound-v",
+        "word": "abound",
+        "tip": "Mẹo: 'abound in/at' = có nhiều."
+      },
+      {
+        "id": "abscond-v",
+        "word": "abscond",
+        "tip": "Mẹo: Từ pháp lý tài chính."
+      },
+      {
+        "id": "acme-n",
+        "word": "acme",
+        "tip": "Mẹo: Đồng nghĩa với 'peak / pinnacle'."
+      },
+      {
+        "id": "acquaint-v",
+        "word": "acquaint",
+        "tip": "Mẹo: Acquaint + oneself + with."
+      },
+      {
+        "id": "acumen-n",
+        "word": "acumen",
+        "tip": "Mẹo: Cụm cố định: 'business acumen'."
+      },
+      {
+        "id": "adduce-v",
+        "word": "adduce",
+        "tip": "Mẹo: 'adduce evidence / proof'."
+      },
+      {
+        "id": "adjunct-n",
+        "word": "adjunct",
+        "tip": "Mẹo: 'adjunct to + N'."
+      },
+      {
+        "id": "admonish-v",
+        "word": "admonish",
+        "tip": "Mẹo: Nhẹ hơn 'reprimand'."
+      },
+      {
+        "id": "adorn-v",
+        "word": "adorn",
+        "tip": "Mẹo: Adorn + with."
+      },
+      {
+        "id": "affiliated-a",
+        "word": "affiliated",
+        "tip": "Mẹo: Affiliated + WITH + tổ chức."
+      },
+      {
+        "id": "affix-v",
+        "word": "affix",
+        "tip": "Mẹo: 'affix + label/stamp + to'."
+      },
+      {
+        "id": "aggravate-v",
+        "word": "aggravate",
+        "tip": "Mẹo: Aggravate + problem/situation."
+      },
+      {
+        "id": "agile-a",
+        "word": "agile",
+        "tip": "Mẹo: Agile methodology/team."
+      },
+      {
+        "id": "allege-v",
+        "word": "allege",
+        "tip": "Mẹo: Allegedly = được cho là."
+      },
+      {
+        "id": "altruistic-a",
+        "word": "altruistic",
+        "tip": "Mẹo: Altruistic initiative."
+      },
+      {
+        "id": "amass-v",
+        "word": "amass",
+        "tip": "Mẹo: Tương tự 'accumulate'."
+      },
+      {
+        "id": "ambit-n",
+        "word": "ambit",
+        "tip": "Mẹo: 'within/outside the ambit of'."
+      },
+      {
+        "id": "ameliorate-v",
+        "word": "ameliorate",
+        "tip": "Mẹo: Ameliorate + conditions."
+      },
+      {
+        "id": "amiable-a",
+        "word": "amiable",
+        "tip": "Mẹo: Amiable manner."
+      },
+      {
+        "id": "ample-a",
+        "word": "ample",
+        "tip": "Mẹo: Ample time/space/parking."
+      },
+      {
+        "id": "anomalous-a",
+        "word": "anomalous",
+        "tip": "Mẹo: Anomalous spike/data."
+      },
+      {
+        "id": "apportion-v",
+        "word": "apportion",
+        "tip": "Mẹo: Portion (phần) -> chia phần."
+      },
+      {
+        "id": "appreciable-a",
+        "word": "appreciable",
+        "tip": "Mẹo: Appreciable difference."
+      },
+      {
+        "id": "apprise-v",
+        "word": "apprise",
+        "tip": "Mẹo: 'apprise someone of something'."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "phase": "6C.3.8.5",
+  "wave": "Wave A",
+  "mode": "NON_RUNTIME_EDITORIAL_STAGING",
+  "runtimeLoadsStaging": false,
+  "activeDatasetsModified": false,
+  "protectedHashesAtStagingCreation": {
+    "data/manifest.json": "102a52e6be79be316eeafca9264867c95571f1ac3d8fcefbeac50e278909a380",
+    "sw.js": "881a235c153150e0bfbd2d67e8ece7f79320ea0a58ddcb436f0fcee20f6c401d",
+    "data/readings/reading-library.json": "cf6697d3e1f76ab02b24a507cdebc3557259ca222d42d0e6961c27c2ad2dad6f",
+    "data/readings/reading-library-2.96.18-r8.json": "d2da4f70d427eaa1b310fa538ce04785383585669c5b833239b48caa22f090a3",
+    "data/listening/listening-library-2.96.8.json": "f68eb857cf93cec6f55789c62eb4394dcaa89607d5f485130fec53ce2589f386",
+    "data/grammar/lessons.json": "16561e45ccb18006109f24039bb93ba15fb192365ab06568b2049fca1e6ca084",
+    "data/practice/part5-sentence-completion.json": "9716685f04d82b05925a575f6ead38726115639b14b13002872cb052cbab1465",
+    "data/vocabulary/P.json": "5f6c4f94ba5aed3a48dce17a0ad142ee6b5a10fbae1fa361c07d42386fe75545"
+  },
+  "governanceDefaults": {
+    "aiAssisted": true,
+    "humanReviewed": false,
+    "ownerApproved": false,
+    "releaseEligibleChanged": false,
+    "editorialStatusPromoted": false
+  },
+  "batches": [
+    {
+      "id": "BATCH_A1",
+      "file": "batch-a1-grammar.json",
+      "stagedCount": 14
+    },
+    {
+      "id": "BATCH_A2",
+      "file": "batch-a2-reading-evidence.json",
+      "stagedCount": 276
+    },
+    {
+      "id": "BATCH_A3_A7",
+      "file": "batch-a3-a7-vocabulary.json",
+      "candidateCount": 1849
+    },
+    {
+      "id": "BATCH_A4",
+      "file": "batch-a4-reading-expansion.json",
+      "stagedCount": 83
+    },
+    {
+      "id": "BATCH_A5",
+      "file": "batch-a5-part5.json",
+      "stagedCount": 39
+    },
+    {
+      "id": "BATCH_A6",
+      "file": "batch-a6-listening.json",
+      "stagedCount": 507
+    }
+  ]
+}

@@ -1,0 +1,2236 @@
+{
+  "batchId": "BATCH_A4",
+  "domain": "reading_full_audit",
+  "sourceFile": "data/readings/reading-library-2.96.18-r8.json",
+  "sourceSha256": "d2da4f70d427eaa1b310fa538ce04785383585669c5b833239b48caa22f090a3",
+  "inventory": {
+    "passages": 162,
+    "totalQuestions": 810,
+    "activeUnsetOrInternalPassages": 38,
+    "multiDocPassages": 37,
+    "part6Q5Passages": 28,
+    "part6Q5MockEligibleFalse": 28
+  },
+  "activeUnsetOrInternalPassages": [
+    {
+      "id": "office-schedule",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "meeting-notice",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "business-travel",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "invoice-payment",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "shipping-update",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "job-opening",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "customer-service",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "facility-maintenance",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "customer-refund-email",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "facility-maintenance-notice",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "job-posting-analyst",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "supplier-invoice-followup",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "travel-itinerary",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "double-passage-order",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "training-announcement",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "triple-passage-meeting",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-training-center-newsletter",
+      "part": "Part 6",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-customer-service-email",
+      "part": "Part 6",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-job-posting",
+      "part": "Part 6",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-equipment-memo",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-training-email",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-order-delay",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-conference-arrangements",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-product-workshop-registration",
+      "part": "Part 6",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-equipment-order",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-training-reimbursement",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-regional-sales-meeting",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-facility-renovation",
+      "part": "Part 7",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-supplier-service-bulletin",
+      "part": "Part 6",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-quarterly-billing-update",
+      "part": "Part 6",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-staff-development-newsletter",
+      "part": "Part 6",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part6-facility-service-notice",
+      "part": "Part 6",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-vendor-delivery-calendar",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-safety-procedure-update",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-contract-renewal-notice",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-single-facility-reservation",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-vendor-credit",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-conference-exhibitor-logistics",
+      "part": "Part 7",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    }
+  ],
+  "multiDocPassages": [
+    {
+      "id": "double-passage-order",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "triple-passage-meeting",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-order-delay",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-conference-arrangements",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-equipment-order",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-training-reimbursement",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-regional-sales-meeting",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-facility-renovation",
+      "editorialStatus": "UNSET",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-vendor-credit",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-triple-conference-exhibitor-logistics",
+      "editorialStatus": "internal-editorial-reviewed",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-training-registration",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-delivery-reschedule",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "part7-double-product-recall",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "batch025-part7-double-conference-booking",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "batch025-part7-double-shipping-delay",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "batch025-part7-double-job-fair",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "batch025-part7-double-software-renewal",
+      "editorialStatus": "reserve-pending-independent-review",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-01",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-02",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-03",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-04",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-05",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-06",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-07",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-expo-schedule",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-catering-order",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-travel-itinerary",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-triple-conference-refund",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-maintenance-email",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-training-workshop",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-ad-and-review",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-triple-office-relocation",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-hotel-conference",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-double-warranty-service",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-triple-office-catering",
+      "editorialStatus": "approved",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-550-06",
+      "editorialStatus": "verified",
+      "questionCount": 5
+    },
+    {
+      "id": "lr-part7-550-07",
+      "editorialStatus": "verified",
+      "questionCount": 5
+    }
+  ],
+  "part6Q5Inventory": [
+    {
+      "id": "part6-training-center-newsletter",
+      "q5Id": "rd-part6-training-center-newsletter-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-customer-service-email",
+      "q5Id": "rd-part6-customer-service-email-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-job-posting",
+      "q5Id": "rd-part6-job-posting-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-product-workshop-registration",
+      "q5Id": "rd-part6-product-workshop-registration-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-supplier-service-bulletin",
+      "q5Id": "rd-part6-supplier-service-bulletin-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-quarterly-billing-update",
+      "q5Id": "rd-part6-quarterly-billing-update-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-staff-development-newsletter",
+      "q5Id": "rd-part6-staff-development-newsletter-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "part6-facility-service-notice",
+      "q5Id": "rd-part6-facility-service-notice-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "mega-part6-software-upgrade",
+      "q5Id": "mega-rd-03-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "mega-part6-green-office",
+      "q5Id": "mega-rd-09-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-onboarding-01",
+      "q5Id": "lr-rd-15-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-client-apology",
+      "q5Id": "lr-rd-19-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-survey-invite",
+      "q5Id": "lr-rd-25-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-warehouse-policy",
+      "q5Id": "lr-rd-30-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-branch-opening",
+      "q5Id": "lr-rd-34-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-invoice-clarification",
+      "q5Id": "rd-lr-part6-invoice-clarification-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-policy-remote-stipend",
+      "q5Id": "rd-lr-part6-policy-remote-stipend-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-software-renewal",
+      "q5Id": "rd-lr-part6-software-renewal-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-warehouse-safety-memo",
+      "q5Id": "rd-lr-part6-warehouse-safety-memo-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-bank-card-security",
+      "q5Id": "rd-lr-part6-bank-card-security-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-cafeteria-menu",
+      "q5Id": "rd-lr-part6-cafeteria-menu-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-employee-survey",
+      "q5Id": "rd-lr-part6-employee-survey-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-warehouse-inventory-email",
+      "q5Id": "rd-lr-part6-warehouse-inventory-email-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-hotel-spa-promo",
+      "q5Id": "rd-lr-part6-hotel-spa-promo-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-550-01",
+      "q5Id": "rd-lr-part6-550-01-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-550-02",
+      "q5Id": "rd-lr-part6-550-02-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-550-03",
+      "q5Id": "rd-lr-part6-550-03-q5",
+      "mockEligible": false
+    },
+    {
+      "id": "lr-part6-550-04",
+      "q5Id": "rd-lr-part6-550-04-q5",
+      "mockEligible": false
+    }
+  ],
+  "shortExplanationStagedCount": 83,
+  "shortExplanationStagedItems": [
+    {
+      "qId": "mega-rd-04-q2",
+      "passageId": "mega-part7-hotel-conference",
+      "editorialStatus": "approved",
+      "question": "How many guests can the Harbor Ballroom hold?",
+      "correctAnswer": "240",
+      "beforeSnapshot": {
+        "explanation": "Phòng chứa tối đa 240 khách.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Phòng chứa tối đa 240 khách — chọn \"240\" dựa trực tiếp vào thông tin trong bài: \"accommodates up to 240 guests\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-05-q2",
+      "passageId": "mega-part7-warranty-policy",
+      "editorialStatus": "approved",
+      "question": "How long is the warranty valid?",
+      "correctAnswer": "Two years",
+      "beforeSnapshot": {
+        "explanation": "Thời hạn bảo hành là 2 năm.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Thời hạn bảo hành là 2 năm — chọn \"Two years\" dựa trực tiếp vào thông tin trong bài: \"for two years from the original date of purchase\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-05-q5",
+      "passageId": "mega-part7-warranty-policy",
+      "editorialStatus": "approved",
+      "question": "Who pays for return shipping back to the customer?",
+      "correctAnswer": "Vortex Electronics",
+      "beforeSnapshot": {
+        "explanation": "Vortex chịu phí gửi trả lại.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Vortex chịu phí gửi trả lại — chọn \"Vortex Electronics\" dựa trực tiếp vào thông tin trong bài: \"Vortex covers return shipping.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-06-q3",
+      "passageId": "mega-part7-warehouse-safety",
+      "editorialStatus": "approved",
+      "question": "What is the speed limit for forklifts inside aisles?",
+      "correctAnswer": "8 km/h",
+      "beforeSnapshot": {
+        "explanation": "Tốc độ tối đa là 8 km/h.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Tốc độ tối đa là 8 km/h — chọn \"8 km/h\" dựa trực tiếp vào thông tin trong bài: \"may not exceed 8 km/h inside storage aisles\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-07-q1",
+      "passageId": "mega-part7-recruitment-ad",
+      "editorialStatus": "approved",
+      "question": "Where is the position based?",
+      "correctAnswer": "Portland",
+      "beforeSnapshot": {
+        "explanation": "Vị trí làm việc tại Portland.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Vị trí làm việc tại Portland — chọn \"Portland\" dựa trực tiếp vào thông tin trong bài: \"join our logistics planning team in Portland\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-08-q5",
+      "passageId": "mega-part7-airline-schedule",
+      "editorialStatus": "approved",
+      "question": "Which seat is assigned to Mr. Takahashi?",
+      "correctAnswer": "14A",
+      "beforeSnapshot": {
+        "explanation": "Ghế 14A.",
+        "length": 8
+      },
+      "proposedPatch": {
+        "explanation": "Ghế 14A — chọn \"14A\" dựa trực tiếp vào thông tin trong bài: \"seat 14A remain the same\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-10-q1",
+      "passageId": "mega-part7-training-workshop",
+      "editorialStatus": "approved",
+      "question": "Who is leading the workshop?",
+      "correctAnswer": "Marcus Bell",
+      "beforeSnapshot": {
+        "explanation": "Huấn luyện viên Marcus Bell.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Huấn luyện viên Marcus Bell — chọn \"Marcus Bell\" dựa trực tiếp vào thông tin trong bài: \"led by certified coach Marcus Bell\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-10-q4",
+      "passageId": "mega-part7-training-workshop",
+      "editorialStatus": "approved",
+      "question": "Where will the workshop take place?",
+      "correctAnswer": "Training Room 204",
+      "beforeSnapshot": {
+        "explanation": "Tại Phòng Đào tạo 204.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Tại Phòng Đào tạo 204 — chọn \"Training Room 204\" dựa trực tiếp vào thông tin trong bài: \"in Training Room 204\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-11-q3",
+      "passageId": "mega-part7-customer-survey",
+      "editorialStatus": "approved",
+      "question": "When did the two suburban hubs open?",
+      "correctAnswer": "In April",
+      "beforeSnapshot": {
+        "explanation": "Mở cửa vào tháng Tư.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Mở cửa vào tháng Tư — chọn \"In April\" dựa trực tiếp vào thông tin trong bài: \"opening of two suburban sorting hubs in April\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-12-q2",
+      "passageId": "mega-part7-library-membership",
+      "editorialStatus": "approved",
+      "question": "How much does the Pro Pass cost per year?",
+      "correctAnswer": "$60",
+      "beforeSnapshot": {
+        "explanation": "Gói Pro có giá $60/năm.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Gói Pro có giá $60/năm — chọn \"$60\" dựa trực tiếp vào thông tin trong bài: \"Pro Pass ($60/year)\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "mega-rd-12-q4",
+      "passageId": "mega-part7-library-membership",
+      "editorialStatus": "approved",
+      "question": "How many employees can share one Corporate Pass?",
+      "correctAnswer": "Up to 5",
+      "beforeSnapshot": {
+        "explanation": "Tối đa 5 nhân viên.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Tối đa 5 nhân viên — chọn \"Up to 5\" dựa trực tiếp vào thông tin trong bài: \"for up to 5 employees\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-13-q5",
+      "passageId": "lr-part7-double-01",
+      "editorialStatus": "approved",
+      "question": "When will the food be delivered?",
+      "correctAnswer": "12:00 P.M.",
+      "beforeSnapshot": {
+        "explanation": "Giao lúc 12:00 trưa.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Giao lúc 12:00 trưa — chọn \"12:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Delivery: May 16, 12:00 P.M.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-14-q4",
+      "passageId": "lr-part7-double-02",
+      "editorialStatus": "approved",
+      "question": "How long will shipping take?",
+      "correctAnswer": "Two business days",
+      "beforeSnapshot": {
+        "explanation": "Giao trong 2 ngày làm việc.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Giao trong 2 ngày làm việc — chọn \"Two business days\" dựa trực tiếp vào thông tin trong bài: \"arrive in 2 business days\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-15-q5",
+      "passageId": "lr-part6-onboarding-01",
+      "editorialStatus": "approved",
+      "question": "What time should the new hire arrive?",
+      "correctAnswer": "8:45 A.M.",
+      "beforeSnapshot": {
+        "explanation": "Đến sảnh trước 8:45 sáng.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Đến sảnh trước 8:45 sáng — chọn \"8:45 A.M.\" dựa trực tiếp vào thông tin trong bài: \"arrive at the main lobby by 8:45 A.M.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-16-q1",
+      "passageId": "lr-part7-utility-notice",
+      "editorialStatus": "approved",
+      "question": "Why is water service being shut off?",
+      "correctAnswer": "To replace a main valve",
+      "beforeSnapshot": {
+        "explanation": "Để thay van chính ở tầng 6.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Để thay van chính ở tầng 6 — chọn \"To replace a main valve\" dựa trực tiếp vào thông tin trong bài: \"To replace a main valve on the sixth floor\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-17-q2",
+      "passageId": "lr-part7-expense-policy",
+      "editorialStatus": "approved",
+      "question": "What is the nightly hotel limit in major metro areas?",
+      "correctAnswer": "$190",
+      "beforeSnapshot": {
+        "explanation": "Tối đa $190/đêm ở đô thị lớn.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Tối đa $190/đêm ở đô thị lớn — chọn \"$190\" dựa trực tiếp vào thông tin trong bài: \"capped at $190 per night in major metro areas\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-17-q4",
+      "passageId": "lr-part7-expense-policy",
+      "editorialStatus": "approved",
+      "question": "What is the daily meal allowance?",
+      "correctAnswer": "$65",
+      "beforeSnapshot": {
+        "explanation": "Khoán $65/ngày.",
+        "length": 15
+      },
+      "proposedPatch": {
+        "explanation": "Khoán $65/ngày — chọn \"$65\" dựa trực tiếp vào thông tin trong bài: \"flat per diem of $65 per day\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-17-q5",
+      "passageId": "lr-part7-expense-policy",
+      "editorialStatus": "approved",
+      "question": "How soon must expense claims be submitted after returning?",
+      "correctAnswer": "Within 10 business days",
+      "beforeSnapshot": {
+        "explanation": "Trong vòng 10 ngày làm việc.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Trong vòng 10 ngày làm việc — chọn \"Within 10 business days\" dựa trực tiếp vào thông tin trong bài: \"within 10 business days of returning\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-18-q1",
+      "passageId": "lr-part7-newsletter-awards",
+      "editorialStatus": "approved",
+      "question": "What is the deadline to submit a nomination?",
+      "correctAnswer": "December 5",
+      "beforeSnapshot": {
+        "explanation": "Trước ngày 5 tháng 12.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Trước ngày 5 tháng 12 — chọn \"December 5\" dựa trực tiếp vào thông tin trong bài: \"before December 5\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-18-q2",
+      "passageId": "lr-part7-newsletter-awards",
+      "editorialStatus": "approved",
+      "question": "Who is NOT allowed to be nominated by themselves?",
+      "correctAnswer": "Anyone (self-nominations are barred)",
+      "beforeSnapshot": {
+        "explanation": "Không chấp nhận tự đề cử.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Không chấp nhận tự đề cử — chọn \"Anyone (self-nominations are barred)\" dựa trực tiếp vào thông tin trong bài: \"Self-nominations are not accepted.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-18-q3",
+      "passageId": "lr-part7-newsletter-awards",
+      "editorialStatus": "approved",
+      "question": "How many winners will be chosen?",
+      "correctAnswer": "Six",
+      "beforeSnapshot": {
+        "explanation": "Sáu người chiến thắng.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Sáu người chiến thắng — chọn \"Six\" dựa trực tiếp vào thông tin trong bài: \"announce the six winners\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-18-q4",
+      "passageId": "lr-part7-newsletter-awards",
+      "editorialStatus": "approved",
+      "question": "When will the winners be announced?",
+      "correctAnswer": "December 19",
+      "beforeSnapshot": {
+        "explanation": "Tại Gala ngày 19/12.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Tại Gala ngày 19/12 — chọn \"December 19\" dựa trực tiếp vào thông tin trong bài: \"at the Winter Gala on December 19\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-19-q5",
+      "passageId": "lr-part6-client-apology",
+      "editorialStatus": "approved",
+      "question": "What compensation did the company offer?",
+      "correctAnswer": "A $35 account credit",
+      "beforeSnapshot": {
+        "explanation": "Tặng $35 tín dụng tài khoản.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Tặng $35 tín dụng tài khoản — chọn \"A $35 account credit\" dựa trực tiếp vào thông tin trong bài: \"issued a $35 credit to your account\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-20-q3",
+      "passageId": "lr-part7-product-recall",
+      "editorialStatus": "approved",
+      "question": "Where is the batch code located?",
+      "correctAnswer": "On the bottom label",
+      "beforeSnapshot": {
+        "explanation": "In trên nhãn ở đáy máy.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "In trên nhãn ở đáy máy — chọn \"On the bottom label\" dựa trực tiếp vào thông tin trong bài: \"printed on the bottom label\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-20-q4",
+      "passageId": "lr-part7-product-recall",
+      "editorialStatus": "approved",
+      "question": "What replacement model is offered?",
+      "correctAnswer": "WC-500",
+      "beforeSnapshot": {
+        "explanation": "Đổi sang mẫu WC-500 miễn phí.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Đổi sang mẫu WC-500 miễn phí — chọn \"WC-500\" dựa trực tiếp vào thông tin trong bài: \"free replacement Model WC-500\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-20-q5",
+      "passageId": "lr-part7-product-recall",
+      "editorialStatus": "approved",
+      "question": "Is a sales receipt needed for the recall?",
+      "correctAnswer": "No receipt is required",
+      "beforeSnapshot": {
+        "explanation": "Không cần hóa đơn mua hàng.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Không cần hóa đơn mua hàng — chọn \"No receipt is required\" dựa trực tiếp vào thông tin trong bài: \"No store receipt is required\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-21-q2",
+      "passageId": "lr-part7-museum-schedule",
+      "editorialStatus": "approved",
+      "question": "Who can join the Kid's Chemistry Lab?",
+      "correctAnswer": "Ages 7–12",
+      "beforeSnapshot": {
+        "explanation": "Dành cho trẻ 7–12 tuổi.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Dành cho trẻ 7–12 tuổi — chọn \"Ages 7–12\" dựa trực tiếp vào thông tin trong bài: \"Ages 7–12\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-21-q3",
+      "passageId": "lr-part7-museum-schedule",
+      "editorialStatus": "approved",
+      "question": "Where does Dr. Maya Lin's talk take place?",
+      "correctAnswer": "Auditorium",
+      "beforeSnapshot": {
+        "explanation": "Tại Auditorium lúc 3:00 P.M.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Tại Auditorium lúc 3:00 P.M — chọn \"Auditorium\" dựa trực tiếp vào thông tin trong bài: \"Auditorium, Free\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-21-q5",
+      "passageId": "lr-part7-museum-schedule",
+      "editorialStatus": "approved",
+      "question": "When does the Museum Café close?",
+      "correctAnswer": "4:30 P.M.",
+      "beforeSnapshot": {
+        "explanation": "Đóng cửa lúc 4:30 chiều.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Đóng cửa lúc 4:30 chiều — chọn \"4:30 P.M.\" dựa trực tiếp vào thông tin trong bài: \"Museum Café closes at 4:30 P.M.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-22-q5",
+      "passageId": "lr-part7-it-phishing",
+      "editorialStatus": "approved",
+      "question": "Who sent this security alert?",
+      "correctAnswer": "Cybersecurity Operations",
+      "beforeSnapshot": {
+        "explanation": "Từ Cybersecurity Operations.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Từ Cybersecurity Operations — chọn \"Cybersecurity Operations\" dựa trực tiếp vào thông tin trong bài: \"From: Cybersecurity Operations\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-23-q3",
+      "passageId": "lr-part7-double-03",
+      "editorialStatus": "approved",
+      "question": "How many exhibitor passes will NovaCloud receive?",
+      "correctAnswer": "4",
+      "beforeSnapshot": {
+        "explanation": "Corner Booth đi kèm 4 thẻ.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Corner Booth đi kèm 4 thẻ — chọn \"4\" dựa trực tiếp vào thông tin trong bài: \"4 exhibitor passes\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-23-q4",
+      "passageId": "lr-part7-double-03",
+      "editorialStatus": "approved",
+      "question": "What add-on did NovaCloud order?",
+      "correctAnswer": "A power outlet",
+      "beforeSnapshot": {
+        "explanation": "Đặt thêm một ổ cắm điện.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Đặt thêm một ổ cắm điện — chọn \"A power outlet\" dựa trực tiếp vào thông tin trong bài: \"one Add-on Power Outlet\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-23-q5",
+      "passageId": "lr-part7-double-03",
+      "editorialStatus": "approved",
+      "question": "When will the passes be mailed?",
+      "correctAnswer": "October 1",
+      "beforeSnapshot": {
+        "explanation": "Gửi qua bưu điện ngày 1/10.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Gửi qua bưu điện ngày 1/10 — chọn \"October 1\" dựa trực tiếp vào thông tin trong bài: \"mailed on October 1\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-24-q3",
+      "passageId": "lr-part7-double-04",
+      "editorialStatus": "approved",
+      "question": "What is the deadline to return the 12-month renewal form?",
+      "correctAnswer": "August 25",
+      "beforeSnapshot": {
+        "explanation": "Hạn chót là ngày 25 tháng 8.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Hạn chót là ngày 25 tháng 8 — chọn \"August 25\" dựa trực tiếp vào thông tin trong bài: \"return the enclosed form by August 25\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-25-q5",
+      "passageId": "lr-part6-survey-invite",
+      "editorialStatus": "approved",
+      "question": "How long does the survey take?",
+      "correctAnswer": "10 minutes",
+      "beforeSnapshot": {
+        "explanation": "Khoảng 10 phút.",
+        "length": 15
+      },
+      "proposedPatch": {
+        "explanation": "Khoảng 10 phút — chọn \"10 minutes\" dựa trực tiếp vào thông tin trong bài: \"takes roughly 10 minutes\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-26-q1",
+      "passageId": "lr-part7-courier-rates",
+      "editorialStatus": "approved",
+      "question": "What is the booking cutoff for Same-Day Metro delivery?",
+      "correctAnswer": "11:00 A.M.",
+      "beforeSnapshot": {
+        "explanation": "Đặt trước 11:00 sáng.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Đặt trước 11:00 sáng — chọn \"11:00 A.M.\" dựa trực tiếp vào thông tin trong bài: \"Book by 11:00 A.M.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-26-q4",
+      "passageId": "lr-part7-courier-rates",
+      "editorialStatus": "approved",
+      "question": "Which service takes 2–4 business days?",
+      "correctAnswer": "Standard Ground",
+      "beforeSnapshot": {
+        "explanation": "Gói Standard Ground.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Gói Standard Ground — chọn \"Standard Ground\" dựa trực tiếp vào thông tin trong bài: \"Standard Ground... 2–4 business days\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-27-q2",
+      "passageId": "lr-part7-press-expansion",
+      "editorialStatus": "approved",
+      "question": "How much did SolarTech invest in the facility?",
+      "correctAnswer": "$45 million",
+      "beforeSnapshot": {
+        "explanation": "Khoản đầu tư 45 triệu USD.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Khoản đầu tư 45 triệu USD — chọn \"$45 million\" dựa trực tiếp vào thông tin trong bài: \"a $45 million investment\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-27-q3",
+      "passageId": "lr-part7-press-expansion",
+      "editorialStatus": "approved",
+      "question": "How many staff will work there by year-end?",
+      "correctAnswer": "320",
+      "beforeSnapshot": {
+        "explanation": "320 kỹ sư và kỹ thuật viên.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "320 kỹ sư và kỹ thuật viên — chọn \"320\" dựa trực tiếp vào thông tin trong bài: \"employ 320 engineers and assembly technicians\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-27-q4",
+      "passageId": "lr-part7-press-expansion",
+      "editorialStatus": "approved",
+      "question": "Why will regional shipping times drop by 40%?",
+      "correctAnswer": "Proximity to deep-water ports",
+      "beforeSnapshot": {
+        "explanation": "Nhờ gần cảng nước sâu.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Nhờ gần cảng nước sâu — chọn \"Proximity to deep-water ports\" dựa trực tiếp vào thông tin trong bài: \"proximity to deep-water ports will cut regional shipping times by 40 percent\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-28-q2",
+      "passageId": "lr-part7-double-05",
+      "editorialStatus": "approved",
+      "question": "What is the monthly subscription total for 120 users?",
+      "correctAnswer": "$1,800",
+      "beforeSnapshot": {
+        "explanation": "120 x $15 = $1,800.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "120 x $15 = $1,800 — chọn \"$1,800\" dựa trực tiếp vào thông tin trong bài: \"120 employee seats... $15/user/month\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-28-q3",
+      "passageId": "lr-part7-double-05",
+      "editorialStatus": "approved",
+      "question": "Which fee does the buyer ask to waive?",
+      "correctAnswer": "$600 onboarding fee",
+      "beforeSnapshot": {
+        "explanation": "Xin miễn phí thiết lập $600.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Xin miễn phí thiết lập $600 — chọn \"$600 onboarding fee\" dựa trực tiếp vào thông tin trong bài: \"waive the $600 onboarding fee\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-28-q4",
+      "passageId": "lr-part7-double-05",
+      "editorialStatus": "approved",
+      "question": "Why did they request the waiver?",
+      "correctAnswer": "They are signing a 12-month contract",
+      "beforeSnapshot": {
+        "explanation": "Vì ký hợp đồng 12 tháng.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Vì ký hợp đồng 12 tháng — chọn \"They are signing a 12-month contract\" dựa trực tiếp vào thông tin trong bài: \"since we are signing a 12-month contract\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-28-q5",
+      "passageId": "lr-part7-double-05",
+      "editorialStatus": "approved",
+      "question": "When does the subscription begin?",
+      "correctAnswer": "July 1",
+      "beforeSnapshot": {
+        "explanation": "Bắt đầu ngày 1 tháng 7.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Bắt đầu ngày 1 tháng 7 — chọn \"July 1\" dựa trực tiếp vào thông tin trong bài: \"starting July 1\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-29-q1",
+      "passageId": "lr-part7-double-06",
+      "editorialStatus": "approved",
+      "question": "How many nights will the group stay?",
+      "correctAnswer": "Two",
+      "beforeSnapshot": {
+        "explanation": "Từ Oct 8–10 là 2 đêm.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Từ Oct 8–10 là 2 đêm — chọn \"Two\" dựa trực tiếp vào thông tin trong bài: \"Oct 8–10 (2 nights)\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-29-q5",
+      "passageId": "lr-part7-double-06",
+      "editorialStatus": "approved",
+      "question": "Which amenities are complimentary for all reserved rooms?",
+      "correctAnswer": "Wi-Fi and breakfast",
+      "beforeSnapshot": {
+        "explanation": "Miễn phí Wi-Fi và bữa sáng.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Miễn phí Wi-Fi và bữa sáng — chọn \"Wi-Fi and breakfast\" dựa trực tiếp vào thông tin trong bài: \"Includes complimentary Wi-Fi and breakfast.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-30-q5",
+      "passageId": "lr-part6-warehouse-policy",
+      "editorialStatus": "approved",
+      "question": "When must truck engines be turned off?",
+      "correctAnswer": "Once parked in the bay",
+      "beforeSnapshot": {
+        "explanation": "Ngay sau khi xe đỗ vào bến.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Ngay sau khi xe đỗ vào bến — chọn \"Once parked in the bay\" dựa trực tiếp vào thông tin trong bài: \"immediately once the truck is parked\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-31-q1",
+      "passageId": "lr-part7-gym-promo",
+      "editorialStatus": "approved",
+      "question": "What is the discounted monthly rate for partner employees?",
+      "correctAnswer": "$45",
+      "beforeSnapshot": {
+        "explanation": "Giá ưu đãi là $45/tháng.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Giá ưu đãi là $45/tháng — chọn \"$45\" dựa trực tiếp vào thông tin trong bài: \"$45/month instead of $60/month\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-31-q5",
+      "passageId": "lr-part7-gym-promo",
+      "editorialStatus": "approved",
+      "question": "When does this promotional offer end?",
+      "correctAnswer": "May 31",
+      "beforeSnapshot": {
+        "explanation": "Hạn chót ngày 31 tháng 5.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Hạn chót ngày 31 tháng 5 — chọn \"May 31\" dựa trực tiếp vào thông tin trong bài: \"by May 31\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-32-q1",
+      "passageId": "lr-part7-training-feedback",
+      "editorialStatus": "approved",
+      "question": "How long will the workshop recording stay online?",
+      "correctAnswer": "60 days",
+      "beforeSnapshot": {
+        "explanation": "Lưu trữ trong 60 ngày.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Lưu trữ trong 60 ngày — chọn \"60 days\" dựa trực tiếp vào thông tin trong bài: \"remain accessible for 60 days\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-32-q4",
+      "passageId": "lr-part7-training-feedback",
+      "editorialStatus": "approved",
+      "question": "When is the survey deadline?",
+      "correctAnswer": "Friday at 5:00 P.M.",
+      "beforeSnapshot": {
+        "explanation": "Trước 5 giờ chiều thứ Sáu.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "Trước 5 giờ chiều thứ Sáu — chọn \"Friday at 5:00 P.M.\" dựa trực tiếp vào thông tin trong bài: \"by Friday at 5:00 P.M.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-32-q5",
+      "passageId": "lr-part7-training-feedback",
+      "editorialStatus": "approved",
+      "question": "When will certificates be emailed?",
+      "correctAnswer": "Next Monday",
+      "beforeSnapshot": {
+        "explanation": "Gửi vào thứ Hai tuần tới.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Gửi vào thứ Hai tuần tới — chọn \"Next Monday\" dựa trực tiếp vào thông tin trong bài: \"emailed next Monday\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-33-q1",
+      "passageId": "lr-part7-product-review",
+      "editorialStatus": "approved",
+      "question": "What product did Mr. Reyes buy?",
+      "correctAnswer": "A tower fan",
+      "beforeSnapshot": {
+        "explanation": "Mua quạt tháp BreezeMax.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Mua quạt tháp BreezeMax — chọn \"A tower fan\" dựa trực tiếp vào thông tin trong bài: \"BreezeMax Tower Fan\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-33-q2",
+      "passageId": "lr-part7-product-review",
+      "editorialStatus": "approved",
+      "question": "What did Mr. Reyes like about the product?",
+      "correctAnswer": "Quiet operation and fast cooling",
+      "beforeSnapshot": {
+        "explanation": "Chạy êm và làm mát nhanh.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Chạy êm và làm mát nhanh — chọn \"Quiet operation and fast cooling\" dựa trực tiếp vào thông tin trong bài: \"super quiet at night and cools my bedroom quickly\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-33-q5",
+      "passageId": "lr-part7-product-review",
+      "editorialStatus": "approved",
+      "question": "What should Mr. Reyes provide when emailing support?",
+      "correctAnswer": "His order number",
+      "beforeSnapshot": {
+        "explanation": "Cung cấp mã đơn hàng.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Cung cấp mã đơn hàng — chọn \"His order number\" dựa trực tiếp vào thông tin trong bài: \"with your order number\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-34-q2",
+      "passageId": "lr-part6-branch-opening",
+      "editorialStatus": "approved",
+      "question": "Which verb fits blank [2]?",
+      "correctAnswer": "receive",
+      "beforeSnapshot": {
+        "explanation": "Sau 'will' dùng V0 'receive'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'will' dùng V0 'receive' — vị trí chỗ trống cần động từ nguyên mẫu không 'to' (V0) để đảm bảo đúng cấu trúc ngữ pháp của câu."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-35-q2",
+      "passageId": "lr-part7-double-07",
+      "editorialStatus": "approved",
+      "question": "Where will the 10:15 A.M. session take place now?",
+      "correctAnswer": "Grand Hall",
+      "beforeSnapshot": {
+        "explanation": "Chuyển sang Grand Hall.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Chuyển sang Grand Hall — chọn \"Grand Hall\" dựa trực tiếp vào thông tin trong bài: \"relocated that session from Room 201 to the Grand Hall\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-35-q4",
+      "passageId": "lr-part7-double-07",
+      "editorialStatus": "approved",
+      "question": "What time does the Opening Keynote start?",
+      "correctAnswer": "9:00 A.M.",
+      "beforeSnapshot": {
+        "explanation": "Bắt đầu lúc 9:00 sáng.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Bắt đầu lúc 9:00 sáng — chọn \"9:00 A.M.\" dựa trực tiếp vào thông tin trong bài: \"9:00 A.M. – Opening Keynote\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-35-q5",
+      "passageId": "lr-part7-double-07",
+      "editorialStatus": "approved",
+      "question": "Which room was originally assigned to B2B Negotiation Tactics?",
+      "correctAnswer": "Room 201",
+      "beforeSnapshot": {
+        "explanation": "Ban đầu xếp ở Room 201.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Ban đầu xếp ở Room 201 — chọn \"Room 201\" dựa trực tiếp vào thông tin trong bài: \"from Room 201 to the Grand Hall\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-36-q2",
+      "passageId": "lr-part7-parking-rules",
+      "editorialStatus": "approved",
+      "question": "What is the deadline to submit the online vehicle form?",
+      "correctAnswer": "June 20",
+      "beforeSnapshot": {
+        "explanation": "Trước ngày 20 tháng 6.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Trước ngày 20 tháng 6 — chọn \"June 20\" dựa trực tiếp vào thông tin trong bài: \"by June 20\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-36-q3",
+      "passageId": "lr-part7-parking-rules",
+      "editorialStatus": "approved",
+      "question": "Where can staff pick up the new blue hangtags?",
+      "correctAnswer": "At Security Desk B",
+      "beforeSnapshot": {
+        "explanation": "Tại bàn An ninh B.",
+        "length": 18
+      },
+      "proposedPatch": {
+        "explanation": "Tại bàn An ninh B — chọn \"At Security Desk B\" dựa trực tiếp vào thông tin trong bài: \"at Security Desk B\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-36-q4",
+      "passageId": "lr-part7-parking-rules",
+      "editorialStatus": "approved",
+      "question": "When do the old green permits expire?",
+      "correctAnswer": "June 30",
+      "beforeSnapshot": {
+        "explanation": "Hết hạn ngày 30 tháng 6.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Hết hạn ngày 30 tháng 6 — chọn \"June 30\" dựa trực tiếp vào thông tin trong bài: \"expire on June 30\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-37-q3",
+      "passageId": "lr-part7-supplier-award",
+      "editorialStatus": "approved",
+      "question": "How much did ApexMart save annually on freight fuel?",
+      "correctAnswer": "$380,000",
+      "beforeSnapshot": {
+        "explanation": "Tiết kiệm $380,000 mỗi năm.",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Tiết kiệm $380,000 mỗi năm — chọn \"$380,000\" dựa trực tiếp vào thông tin trong bài: \"lowering ApexMart's annual freight fuel costs by $380,000\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "lr-rd-37-q4",
+      "passageId": "lr-part7-supplier-award",
+      "editorialStatus": "approved",
+      "question": "How long is the new contract between the two firms?",
+      "correctAnswer": "Three years",
+      "beforeSnapshot": {
+        "explanation": "Hợp đồng kéo dài 3 năm.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Hợp đồng kéo dài 3 năm — chọn \"Three years\" dựa trực tiếp vào thông tin trong bài: \"signed a three-year contract\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-hotel-loyalty-update-q4",
+      "passageId": "lr-part7-hotel-loyalty-update",
+      "editorialStatus": "approved",
+      "question": "How many hotels participate in the program?",
+      "correctAnswer": "28",
+      "beforeSnapshot": {
+        "explanation": "'at all 28 properties'.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"28\" vì đoạn đọc nêu rõ dẫn chứng 'at all 28 properties' (trích: \"Members who stay 15 nights within a calendar year will automatically unlock complimentary breakfast for two and late 2:00 p.m. checkout at a\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-catering-order-q5",
+      "passageId": "lr-part7-double-catering-order",
+      "editorialStatus": "approved",
+      "question": "How much extra did the bakery charge for the fruit cups?",
+      "correctAnswer": "Nothing",
+      "beforeSnapshot": {
+        "explanation": "'at no extra cost.'",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Nothing\" vì đoạn đọc nêu rõ dẫn chứng 'at no extra cost.' (trích: \"We confirmed your June 12 delivery for Apex Media Group at 11:45 a.m. Please note that we ran out of gluten-free crackers this morning, so w\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-library-room-booking-q2",
+      "passageId": "lr-part7-library-room-booking",
+      "editorialStatus": "approved",
+      "question": "How long can a cardholder book a pod per day?",
+      "correctAnswer": "Up to 2 hours",
+      "beforeSnapshot": {
+        "explanation": "'for a maximum of two hours'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Up to 2 hours\" vì đoạn đọc nêu rõ dẫn chứng 'for a maximum of two hours' (trích: \"Cardholders may reserve one pod per day for a maximum of two hours via library.city.gov/pods.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-job-posting-supply-analyst-q5",
+      "passageId": "lr-part7-job-posting-supply-analyst",
+      "editorialStatus": "approved",
+      "question": "What is the application deadline?",
+      "correctAnswer": "August 20",
+      "beforeSnapshot": {
+        "explanation": "'by August 20.'",
+        "length": 15
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"August 20\" vì đoạn đọc nêu rõ dẫn chứng 'by August 20.' (trích: \"Send your CV to careers@vanguardlog.example by August 20.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-maintenance-email-q2",
+      "passageId": "lr-part7-double-maintenance-email",
+      "editorialStatus": "approved",
+      "question": "How long will each power outage last?",
+      "correctAnswer": "10 minutes",
+      "beforeSnapshot": {
+        "explanation": "'for 10 minutes each.'",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"10 minutes\" vì đoạn đọc nêu rõ dẫn chứng 'for 10 minutes each.' (trích: \"Electrical engineers will test the backup generators this Sunday, June 8, from 6:00 a.m. to 9:00 a.m. Power to floors 1–12 will be briefly i\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part6-cafeteria-menu-q5",
+      "passageId": "lr-part6-cafeteria-menu",
+      "editorialStatus": "approved",
+      "question": "By what time must mobile orders be placed?",
+      "correctAnswer": "11:15 a.m.",
+      "beforeSnapshot": {
+        "explanation": "'before 11:15 a.m.'",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"11:15 a.m.\" vì đoạn đọc nêu rõ dẫn chứng 'before 11:15 a.m.' (trích: \"Simply [1] _____ your meal before 11:15 a.m. and select a pickup window between noon and 1:30 p.m. Hot bowls, salads, and cold drinks are pr\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-training-workshop-q3",
+      "passageId": "lr-part7-double-training-workshop",
+      "editorialStatus": "approved",
+      "question": "What is included in the workshop fee?",
+      "correctAnswer": "Lunch and a workbook",
+      "beforeSnapshot": {
+        "explanation": "'includes lunch & workbook'.",
+        "length": 28
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Lunch and a workbook\" vì đoạn đọc nêu rõ dẫn chứng 'includes lunch & workbook' (trích: \"Fee: $280 per person (includes lunch & workbook).\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part6-employee-survey-q4",
+      "passageId": "lr-part6-employee-survey",
+      "editorialStatus": "approved",
+      "question": "Choose the best word for [4]:",
+      "correctAnswer": "begin",
+      "beforeSnapshot": {
+        "explanation": "Sau 'to' dùng V0 'begin'.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Sau 'to' dùng V0 'begin' — vị trí chỗ trống cần động từ nguyên mẫu không 'to' (V0) để đảm bảo đúng cấu trúc ngữ pháp của câu."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-product-manual-printer-q2",
+      "passageId": "lr-part7-product-manual-printer",
+      "editorialStatus": "approved",
+      "question": "Why should users avoid pulling paper forcefully from the front?",
+      "correctAnswer": "It can damage internal sensors",
+      "beforeSnapshot": {
+        "explanation": "'as this can tear sensors.'",
+        "length": 27
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"It can damage internal sensors\" vì đoạn đọc nêu rõ dẫn chứng 'as this can tear sensors.' (trích: \"Error Code E-14 (Tray 2 Paper Jam): Do not pull paper out forcefully from the front slot, as this can tear sensors.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-museum-membership-q1",
+      "passageId": "lr-part7-museum-membership",
+      "editorialStatus": "approved",
+      "question": "How much does the Annual Family Pass cost?",
+      "correctAnswer": "$120 per year",
+      "beforeSnapshot": {
+        "explanation": "'for $120 per year!'",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"$120 per year\" vì đoạn đọc nêu rõ dẫn chứng 'for $120 per year!' (trích: \"Join City Science Museum as an Annual Family Member for $120 per year!\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-triple-office-relocation-q5",
+      "passageId": "lr-part7-triple-office-relocation",
+      "editorialStatus": "approved",
+      "question": "By what time on Thursday did staff have to pack personal items?",
+      "correctAnswer": "4:00 p.m.",
+      "beforeSnapshot": {
+        "explanation": "'by 4:00 p.m. Thursday.'",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"4:00 p.m.\" vì đoạn đọc nêu rõ dẫn chứng 'by 4:00 p.m. Thursday.' (trích: \"Please pack personal desk items into labeled plastic crates by 4:00 p.m. Thursday.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-shuttle-schedule-notice-q2",
+      "passageId": "lr-part7-shuttle-schedule-notice",
+      "editorialStatus": "approved",
+      "question": "How much does a round-trip ticket cost?",
+      "correctAnswer": "$14",
+      "beforeSnapshot": {
+        "explanation": "'or $14 round-trip.'",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"$14\" vì đoạn đọc nêu rõ dẫn chứng 'or $14 round-trip.' (trích: \"Buses run every 20 minutes until 11:30 p.m., with a flat one-way fare of $8 (or $14 round-trip).\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-shuttle-schedule-notice-q3",
+      "passageId": "lr-part7-shuttle-schedule-notice",
+      "editorialStatus": "approved",
+      "question": "How often do Route 10 buses operate?",
+      "correctAnswer": "Every 20 minutes",
+      "beforeSnapshot": {
+        "explanation": "'Buses run every 20 minutes'.",
+        "length": 29
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Every 20 minutes\" vì đoạn đọc nêu rõ dẫn chứng 'Buses run every 20 minutes' (trích: \"Buses run every 20 minutes until 11:30 p.m., with a flat one-way fare of $8 (or $14 round-trip).\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-job-posting-qa-lead-q5",
+      "passageId": "lr-part7-job-posting-qa-lead",
+      "editorialStatus": "approved",
+      "question": "When do applications close?",
+      "correctAnswer": "July 30",
+      "beforeSnapshot": {
+        "explanation": "'by July 30.'",
+        "length": 13
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"July 30\" vì đoạn đọc nêu rõ dẫn chứng 'by July 30.' (trích: \"Apply at precisionparts.example/jobs by July 30.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-double-warranty-service-q5",
+      "passageId": "lr-part7-double-warranty-service",
+      "editorialStatus": "approved",
+      "question": "When does the owner want to visit the District 1 center?",
+      "correctAnswer": "This Thursday",
+      "beforeSnapshot": {
+        "explanation": "'this Thursday'.",
+        "length": 16
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"This Thursday\" vì đoạn đọc nêu rõ dẫn chứng 'this Thursday' (trích: \"Can I bring it to your District 1 service center for a free warranty repair this Thursday?\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-triple-office-catering-q5",
+      "passageId": "lr-part7-triple-office-catering",
+      "editorialStatus": "approved",
+      "question": "Who signed for the first delivery on Floor 7?",
+      "correctAnswer": "Mia",
+      "beforeSnapshot": {
+        "explanation": "'(signed by Mia).'.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Mia\" vì đoạn đọc nêu rõ dẫn chứng '(signed by Mia).' (trích: \"Delivered 2 Executive Platters and 2 Salad Bowls to Floor 7 Kitchen (signed by Mia).\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part6-550-02-q1",
+      "passageId": "lr-part6-550-02",
+      "editorialStatus": "verified",
+      "question": "Choose the best word for [1].",
+      "correctAnswer": "out of",
+      "beforeSnapshot": {
+        "explanation": "'out of stock' = hết hàng.",
+        "length": 26
+      },
+      "proposedPatch": {
+        "explanation": "'out of stock' = hết hàng — chọn \"out of\" dựa trực tiếp vào thông tin trong bài: \"Unfortunately, the ergonomic desk chairs you selected are currently [1] _____ stock due to high seasonal demand.\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-03-q3",
+      "passageId": "lr-part7-550-03",
+      "editorialStatus": "verified",
+      "question": "What is the final amount due?",
+      "correctAnswer": "$1,620.00",
+      "beforeSnapshot": {
+        "explanation": "Total Due: $1,620.00.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Total Due: $1,620.00 — chọn \"$1,620.00\" dựa trực tiếp vào thông tin trong bài: \"Total Due: $1,620.00\"."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    },
+    {
+      "qId": "rd-lr-part7-550-08-q4",
+      "passageId": "lr-part7-550-08",
+      "editorialStatus": "verified",
+      "question": "How quickly are prepaid shipping labels sent for approved claims?",
+      "correctAnswer": "Within 2 business days",
+      "beforeSnapshot": {
+        "explanation": "'within 2 business days'.",
+        "length": 25
+      },
+      "proposedPatch": {
+        "explanation": "Đáp án đúng là \"Within 2 business days\" vì đoạn đọc nêu rõ dẫn chứng 'within 2 business days' (trích: \"Approved claims receive a prepaid shipping label within 2 business days.\")."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION"
+      }
+    }
+  ]
+}

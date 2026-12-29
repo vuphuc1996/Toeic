@@ -1,0 +1,413 @@
+{
+  "batchId": "BATCH_A1",
+  "domain": "grammar",
+  "sourceFile": "data/grammar/lessons.json",
+  "sourceSha256": "16561e45ccb18006109f24039bb93ba15fb192365ab06568b2049fca1e6ca084",
+  "inventory": {
+    "lessons": 154,
+    "questions": 1078,
+    "exercises": 169,
+    "totalItems": 1247
+  },
+  "p0Checks": {
+    "invalidAnswerBounds": 0,
+    "duplicateChoices": 0,
+    "emptyExplanations": 0,
+    "answerExplanationContradictions": 0
+  },
+  "stagedCount": 14,
+  "stagedItems": [
+    {
+      "id": "modal-verbs-ex-2",
+      "kind": "exercise",
+      "lessonId": "modal-verbs",
+      "index": 1,
+      "question": "Could you _____ me the updated schedule?",
+      "choices": [
+        "sent",
+        "sending",
+        "send",
+        "to send"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Sau could dùng V1 send.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Trong câu hỏi lịch sự với động từ khuyết thiếu 'Could + S + V0...?', động từ chính đứng sau chủ ngữ phải ở dạng nguyên mẫu không 'to', nên chọn 'send'. Loại 'sent' (V2/V3), 'sending' (V-ing) và 'to send' (có 'to')."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "prepositions-time-ex-1",
+      "kind": "exercise",
+      "lessonId": "prepositions-time",
+      "index": 0,
+      "question": "The conference begins _____ 8:30 a.m.",
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Giờ cụ thể dùng at.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Với mốc giờ cụ thể trong ngày ('8:30 a.m.'), tiếng Anh dùng giới từ 'at'. 'In' dùng cho tháng/năm/buổi; 'on' dùng cho ngày/thứ; 'by' mang nghĩa trước hoặc muộn nhất là một thời điểm."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "prepositions-time-ex-2",
+      "kind": "exercise",
+      "lessonId": "prepositions-time",
+      "index": 1,
+      "question": "Our annual review takes place _____ September.",
+      "choices": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Tháng dùng in.",
+        "length": 14
+      },
+      "proposedPatch": {
+        "explanation": "Với tháng trong năm ('September'), tiếng Anh dùng giới từ 'in' (cũng dùng cho năm, mùa). 'At' dùng cho giờ cụ thể; 'on' dùng cho ngày/thứ thể; 'to' chỉ hướng hoặc đích đến."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "verb-patterns-toeic-ex-2",
+      "kind": "exercise",
+      "lessonId": "verb-patterns-toeic",
+      "index": 1,
+      "question": "Please avoid _____ confidential information by email.",
+      "choices": [
+        "send",
+        "to send",
+        "sent",
+        "sending"
+      ],
+      "answerIndex": 3,
+      "beforeSnapshot": {
+        "explanation": "Avoid đi với V-ing.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Động từ 'avoid' (tránh) luôn đi kèm danh động từ (V-ing): 'avoid sending' (tránh gửi). Các dạng nguyên mẫu 'send', 'to send' và quá khứ 'sent' đều sai mẫu động từ của 'avoid'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "batch025-parallel-structure-toeic-ex-3",
+      "kind": "exercise",
+      "lessonId": "batch025-parallel-structure-toeic",
+      "index": 2,
+      "question": "Applicants may submit the form either online _____ by mail.",
+      "choices": [
+        "nor",
+        "but",
+        "or",
+        "yet"
+      ],
+      "answerIndex": 2,
+      "beforeSnapshot": {
+        "explanation": "Cấu trúc either…or.",
+        "length": 19
+      },
+      "proposedPatch": {
+        "explanation": "Cặp liên từ tương quan cố định 'either A or B' (hoặc A hoặc B) nối hai cụm đồng đẳng ('online' và 'by mail'). Loại 'nor' (đi với 'neither'), 'but' (đi với 'not only... but also') và 'yet'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "batch026-reported-speech-toeic-ex-2",
+      "kind": "exercise",
+      "lessonId": "batch026-reported-speech-toeic",
+      "index": 1,
+      "question": "The supervisor _____ us that the forms were incomplete.",
+      "choices": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "answerIndex": 1,
+      "beforeSnapshot": {
+        "explanation": "Tell cần tân ngữ us.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Động từ tường thuật 'tell/told' bắt buộc có tân ngữ chỉ người ngay sau ('told us that...'). 'Said', 'spoke', 'talked' không đi trực tiếp với tân ngữ người + mệnh đề 'that' mà phải có giới từ 'to'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "q-dp-5",
+      "kind": "question",
+      "lessonId": "toeic-demonstrative-pronouns-comparison",
+      "index": 4,
+      "question": "The speed of fiber internet is far faster than _____ of DSL.",
+      "choices": [
+        "it",
+        "that",
+        "those",
+        "them"
+      ],
+      "answerIndex": 1,
+      "beforeSnapshot": {
+        "explanation": "'speed' số ít → 'that'.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Trong cấu trúc so sánh, đại từ chỉ định thay cho danh từ số ít đã nhắc trước đó ('the speed') phải dùng 'that' (thay thế kèm cụm 'of ...'). 'It' không đứng trước 'of DSL' kiểu so sánh song song; 'those' dùng cho số nhiều; 'them' là tân ngữ."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "q-ca2-5",
+      "kind": "question",
+      "lessonId": "toeic-compound-adjectives-hyphen",
+      "index": 4,
+      "question": "This printer comes with a _____ warranty.",
+      "choices": [
+        "three-years",
+        "three-year",
+        "three years",
+        "third-years"
+      ],
+      "answerIndex": 1,
+      "beforeSnapshot": {
+        "explanation": "'a three-year warranty'.",
+        "length": 24
+      },
+      "proposedPatch": {
+        "explanation": "Danh từ ghép có dấu gạch nối dùng làm tính từ trước danh từ ('warranty') luôn giữ danh từ đếm được ở dạng số ít: 'three-year warranty'. Các dạng thêm '-s' ('three-years', 'third-years') hoặc thiếu gạch nối ('three years') đều sai ngữ pháp."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-causative-have-get-make-let-q5",
+      "kind": "question",
+      "lessonId": "toeic-causative-have-get-make-let",
+      "index": 4,
+      "question": "The new policy lets staff _____ remotely on Fridays.",
+      "choices": [
+        "work",
+        "to work",
+        "worked",
+        "working"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "let + O + V0 -> 'work'.",
+        "length": 23
+      },
+      "proposedPatch": {
+        "explanation": "Động từ gây khiến 'let' đi theo cấu trúc 'let + O + V0 (nguyên mẫu không to)' mang nghĩa cho phép ai làm gì. Do đó sau 'lets staff' chọn động từ nguyên mẫu 'work' (loại 'to work', 'worked', 'working')."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-essential-phrasal-verbs-business-q2",
+      "kind": "question",
+      "lessonId": "toeic-essential-phrasal-verbs-business",
+      "index": 1,
+      "question": "Due to snow, the airline had to _____ off three flights.",
+      "choices": [
+        "call",
+        "carry",
+        "turn",
+        "take"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'call off' = hủy bỏ.",
+        "length": 20
+      },
+      "proposedPatch": {
+        "explanation": "Cụm động từ 'call off' mang nghĩa hủy bỏ (tương đương 'cancel'), phù hợp ngữ cảnh thời tiết tuyết rơi khiến hãng bay phải hủy ba chuyến. 'Carry off' (giành được/thành công), 'turn off' (tắt), 'take off' (cất cánh/cởi ra) đều sai nghĩa."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-essential-phrasal-verbs-business-q3",
+      "kind": "question",
+      "lessonId": "toeic-essential-phrasal-verbs-business",
+      "index": 2,
+      "question": "The board _____ down our request for extra budget.",
+      "choices": [
+        "turned",
+        "looked",
+        "carried",
+        "called"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'turn down' = từ chối.",
+        "length": 22
+      },
+      "proposedPatch": {
+        "explanation": "Cụm động từ 'turn down' nghĩa là từ chối (một đề nghị/yêu cầu). 'Look down' (nhìn xuống/khinh thường), 'carry down' và 'call down' không mang nghĩa bác bỏ yêu cầu ngân sách."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-essential-phrasal-verbs-business-q5",
+      "kind": "question",
+      "lessonId": "toeic-essential-phrasal-verbs-business",
+      "index": 4,
+      "question": "We cannot _____ off the software update any longer.",
+      "choices": [
+        "put",
+        "look",
+        "carry",
+        "turn"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'put off' = trì hoãn.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Cụm động từ 'put off' nghĩa là trì hoãn (postpone), khớp ngữ cảnh không thể trì hoãn bản cập nhật phần mềm thêm nữa. 'Look off', 'carry off', 'turn off' không tạo nghĩa trì hoãn."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-equal-comparison-and-multiples-q4",
+      "kind": "question",
+      "lessonId": "toeic-equal-comparison-and-multiples",
+      "index": 3,
+      "question": "Please return the signed lease as _____ as you can.",
+      "choices": [
+        "soon",
+        "sooner",
+        "soonest",
+        "fastly"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'as soon as you can'.",
+        "length": 21
+      },
+      "proposedPatch": {
+        "explanation": "Cụm so sánh bằng cố định 'as + adj/adv nguyên thể + as you can' (càng sớm càng tốt) dùng trạng từ nguyên thể 'soon'. Loại dạng so sánh hơn 'sooner', nhất 'soonest' và từ sai chính tả 'fastly'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    },
+    {
+      "id": "toeic-modal-verbs-advice-necessity-q3",
+      "kind": "question",
+      "lessonId": "toeic-modal-verbs-advice-necessity",
+      "index": 2,
+      "question": "We ought _____ verify the customs code before shipping.",
+      "choices": [
+        "to",
+        "for",
+        "at",
+        "be"
+      ],
+      "answerIndex": 0,
+      "beforeSnapshot": {
+        "explanation": "'ought + to + V0'.",
+        "length": 18
+      },
+      "proposedPatch": {
+        "explanation": "Động từ khuyết thiếu 'ought' luôn bắt buộc đi với 'to + V0' ('ought to verify' = nên kiểm tra/xác minh). Các giới từ 'for', 'at' hay trợ động từ 'be' đều sai cấu trúc của 'ought'."
+      },
+      "provenance": {
+        "aiAssisted": true,
+        "humanReviewed": false,
+        "ownerApproved": false,
+        "stageStatus": "STAGED_CORRECTION",
+        "note": "Non-runtime staging draft; answerIndex and choices preserved unchanged."
+      }
+    }
+  ]
+}
