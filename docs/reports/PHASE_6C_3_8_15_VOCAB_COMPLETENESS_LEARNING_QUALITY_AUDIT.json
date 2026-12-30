@@ -1,0 +1,676 @@
+{
+  "phase": "6C.3.8.15",
+  "title": "Vocabulary Completeness & Learning Quality Audit",
+  "mode": "READ_ONLY_AUDIT_NO_IMPLEMENTATION",
+  "date": "2026-12-30",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "protectedBaseline": {
+    "datasetFilesCount": 26,
+    "vocabDirTotalFiles": 65,
+    "archivalBatchFilesCount": 39,
+    "dataTreeFileCount": 92,
+    "dataTreeSha256": "7c504d41f4e4128541ac176e91df65fe7fe67121fd6fe38e7c27e78d99030ae1",
+    "manifestFileSha256": "2e831722f43231ae73cac085c9cfcfe358c1536fcaf915a3572b40b1dac39e57",
+    "manifestIntegrityEntries": 91,
+    "manifestIntegrityMatches": 91,
+    "dShardSha1": "c55591fa2faefa9cff774d471b969816bff39a0b",
+    "pShardSha1": "e62ee265a4d1efc9edfd61dfb3d6e3cd7f2fd114",
+    "audioFilesCount": 13,
+    "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "verifiedMultiSenseCoverage": "158/158",
+    "verifiedP0MultiSensePreserved": "40/40",
+    "verifiedP1MultiSensePreserved": "70/70",
+    "verifiedEdgeCasePreserved": "3/3",
+    "verifiedDateNvP2Preserved": "1/1",
+    "verifiedIpaCorrectionsPreserved": "31/31",
+    "distinctProtectedIdsPresent": [
+      "per-diem-n",
+      "perdiem-n",
+      "dogmatic-a",
+      "impromptu-adj",
+      "commute-vn",
+      "date-nv",
+      "repair-nv",
+      "emergency-nadj",
+      "complement-nv"
+    ]
+  },
+  "datasetTotals": {
+    "totalRecords": 2454,
+    "uniqueIds": 2454,
+    "duplicateIds": 0,
+    "uniqueRawHeadwords": 2453,
+    "uniqueNormalizedHeadwords": 2453,
+    "multiRecordNormalizedGroups": 1,
+    "multiRecordNormalizedGroupDetail": {
+      "normalizedWord": "per diem",
+      "ids": [
+        "per-diem-n",
+        "perdiem-n"
+      ]
+    },
+    "totalSenses": 2619,
+    "singleSenseRecords": 2296,
+    "twoSenseRecords": 151,
+    "threeSenseRecords": 7,
+    "multiSenseRecords": 158,
+    "totalExamples": 2620,
+    "cefrDistribution": {
+      "A1": 65,
+      "A2": 268,
+      "B1": 499,
+      "B2": 917,
+      "C1": 705
+    },
+    "sensePosDistribution": {
+      "n": 1346,
+      "v": 720,
+      "adj": 509,
+      "adv": 41,
+      "prep": 2,
+      "conj": 1
+    },
+    "verbContainingRecords": 717,
+    "primaryVerbRecords": 661,
+    "secondaryVerbOnlyRecords": 56,
+    "nonVerbRecords": 1737,
+    "auditStatusDistribution": {
+      "NEEDS_REVIEW": 2100,
+      "VERIFIED_COMPLETE": 284,
+      "VERIFIED_IPA_CAMBRIDGE": 70
+    },
+    "auditIssuesDistribution": {
+      "phonetic_uk_missing": 1830,
+      "empty_array": 340,
+      "key_absent": 284
+    }
+  },
+  "recordPrioritySummary": {
+    "accountingRule": "Single primary priority tier assigned per unique record ID in strict precedence P0 > HOLD > P1 > P2 > PASS so totals sum to 2454 without double-counting.",
+    "uniqueRecordCounts": {
+      "P0": 1,
+      "HOLD": 2,
+      "P1": 1906,
+      "P2": 545,
+      "PASS": 0,
+      "total": 2454
+    },
+    "p0RecordIds": [
+      "coerce-v"
+    ],
+    "mandatoryHoldRecordIds": [
+      "dogmatic-a",
+      "impromptu-adj"
+    ],
+    "nonOverlappingP1SubsetsNote": "1906 unique P1 records comprise union of 30 IPA INCORRECT defects, 933 Phase-5 unverified uk===us records, 124 missing verb_forms, and 1473 English-only collocation records.",
+    "urgentP1CoreUnionNoEqUs": 1611,
+    "urgentP1IpaAndVerbFormsUnion": 154
+  },
+  "areas": {
+    "A_phonetics_ipa": {
+      "totalRecords": 2454,
+      "physicallyMissingUs": 0,
+      "physicallyMissingUk": 0,
+      "malformedDelimitersOrSpaces": 0,
+      "ukEqualsUs": 1359,
+      "ukDiffersFromUs": 1095,
+      "nonOverlappingClassification": {
+        "PASS_verified_6c3_8_13": 31,
+        "PASS_verified_legacy_provenance": 121,
+        "PASS_verified_ipa_cambridge_status": 35,
+        "INCORRECT_uk_rhotic_leak": 29,
+        "INCORRECT_us_uk_symbol_mix": 1,
+        "INCOMPLETE_deferred_stress_6c3_8_13": 3,
+        "HOLD_mandatory_6c3_8_13": 2,
+        "UNVERIFIED_phase5_uk_eq_us_flagged": 933,
+        "UNVERIFIED_phase5_uk_rule_diff_flagged": 871,
+        "UNVERIFIED_legacy_unprovenanced_verified_complete": 220,
+        "UNVERIFIED_legacy_unprovenanced_needs_review": 208
+      },
+      "subtotalPass": 187,
+      "subtotalIncorrect": 30,
+      "subtotalIncomplete": 3,
+      "subtotalHold": 2,
+      "subtotalUnverified": 2232,
+      "incorrectIds": [
+        "adverse-adj",
+        "affirm-v",
+        "amortizable-adj",
+        "assert-v",
+        "avert-v",
+        "caretaker-n",
+        "carte-n",
+        "certificate-of-origin-n",
+        "commerce-n",
+        "covert-a",
+        "deter-v",
+        "detour-n",
+        "ductwork-n",
+        "employee-turnover-n",
+        "firm-n",
+        "foreclose-v",
+        "foreclosure-n",
+        "observe-v",
+        "occur-v",
+        "paperwork-n",
+        "per-diem-n",
+        "perdiem-n",
+        "performance-appraisal-n",
+        "reimbursement-form-n",
+        "shareholder-n",
+        "tuition-reimbursement-n",
+        "underline-v",
+        "undermine-v",
+        "workforce-planning-n",
+        "workplace-safety-n"
+      ],
+      "deferredStressIds": [
+        "bank-n",
+        "dire-a",
+        "hour-n"
+      ],
+      "mandatoryHoldIds": [
+        "dogmatic-a",
+        "impromptu-adj"
+      ],
+      "staleAuditIssueUkMissingCount": 1830
+    },
+    "B_verb_forms": {
+      "totalRecords": 2454,
+      "inapplicableNonVerbRecords": 1737,
+      "nonVerbPopulatedErrors": 0,
+      "applicableVerbRecords": 717,
+      "populatedAndValid": 593,
+      "incompleteSubkeys": 0,
+      "morphologicalErrors": 0,
+      "missing": 124,
+      "missingBreakdown": {
+        "keyAbsent": 123,
+        "explicitNull": 1,
+        "primaryVerb": 123,
+        "secondaryVerb": 1,
+        "secondaryVerbId": "sublease-n",
+        "byCefr": {
+          "B1": 10,
+          "B2": 25,
+          "C1": 89
+        }
+      }
+    },
+    "C_word_family": {
+      "totalRecords": 2454,
+      "populatedAndValid": 331,
+      "totalFamilyItems": 428,
+      "missingOrEmpty": 2123,
+      "missingBreakdown": {
+        "keyAbsent": 481,
+        "emptyArray": 1642,
+        "explicitNull": 0
+      },
+      "subkeyDefects": 0,
+      "duplicateOrSelfOnly": 0
+    },
+    "D_collocations": {
+      "totalRecords": 2454,
+      "totalItems": 5611,
+      "missingOrEmptyRecords": 0,
+      "recordsAllWithViGloss": 981,
+      "itemsWithViGloss": 1962,
+      "recordsMixedViGloss": 0,
+      "recordsNoViGloss": 1473,
+      "itemsNoViGloss": 3649,
+      "noViGlossByCefr": {
+        "A1": 56,
+        "A2": 213,
+        "B1": 355,
+        "B2": 622,
+        "C1": 227
+      },
+      "withinRecordDuplicates": 0,
+      "targetStemMissing": 0,
+      "singleTokenItems": 4,
+      "singleTokenRecordIds": [
+        "compliant-a",
+        "deprive-v",
+        "sensitive-adj",
+        "year-n"
+      ]
+    },
+    "E_synonyms_antonyms": {
+      "totalRecords": 2454,
+      "totalSenses": 2619,
+      "synonyms": {
+        "recordsPopulated": 461,
+        "recordsEmptyOrMissing": 1993,
+        "sensesPopulated": 572,
+        "sensesEmptyArray": 1566,
+        "sensesKeyAbsent": 481,
+        "emptyOrMissingByCefr": {
+          "A1": 17,
+          "A2": 103,
+          "B1": 376,
+          "B2": 813,
+          "C1": 684
+        },
+        "duplicatesOrSelfRef": 0
+      },
+      "antonyms": {
+        "classification": "OPTIONAL_GAP",
+        "recordsPopulated": 220,
+        "recordsEmptyOrMissing": 2234,
+        "sensesPopulated": 264,
+        "sensesEmptyArray": 1874,
+        "sensesKeyAbsent": 481,
+        "duplicatesOrSelfRef": 0
+      }
+    },
+    "F_examples_and_sense_alignment": {
+      "totalRecords": 2454,
+      "totalExamples": 2620,
+      "missingEnOrVi": 0,
+      "multiSenseRecords": 158,
+      "multiSenseCompleteAndOrdered": 158,
+      "singleSenseRecords": 2296,
+      "singleSenseMissingExample": 0,
+      "singleSenseMissingSenseIndexKey": 481,
+      "p0PosWordFormDefectCount": 1,
+      "p0DefectRecordIds": [
+        "coerce-v"
+      ],
+      "p2ParticiplePolishCount": 1,
+      "p2ParticiplePolishIds": [
+        "abridge-v"
+      ],
+      "shortExamplesUnder5Words": 14,
+      "shortExampleIds": [
+        "counterfeit-a",
+        "dexterous-a",
+        "disgruntled-a",
+        "disparate-a",
+        "elusive-a",
+        "formidable-a",
+        "frivolous-a",
+        "hasten-v",
+        "inflexible-a",
+        "ominous-a",
+        "periodic-adj",
+        "precipitate-v",
+        "succinct-a",
+        "vehement-a"
+      ],
+      "runtimeMaskTargetWordMissesTotal": 101,
+      "runtimeMaskMissesSingleSense": 95,
+      "runtimeMaskMissesMultiSense": 6,
+      "runtimeMaskValidInflectionOrDiacriticCodeGap": 99
+    },
+    "G_tips_definitions_schema_metadata": {
+      "tips": {
+        "missing": 0,
+        "exactDuplicate": 0,
+        "mechanicalTemplateQuickTip": 231,
+        "mechanicalTemplateBreakdown": {
+          "officeExampleVariant": 130,
+          "workContextVariant": 101
+        },
+        "ultraShortUnder25Chars": 77,
+        "totalActionableTipUpgrades": 308,
+        "byCefr": {
+          "A1": 4,
+          "A2": 17,
+          "B1": 62,
+          "B2": 112,
+          "C1": 113
+        }
+      },
+      "definitions": {
+        "missingEn": 0,
+        "missingVi": 0,
+        "enEqualsVi": 0,
+        "shortOrFragmentDefinitions": 8,
+        "shortDefinitionIds": [
+          "clemency-n",
+          "colossal-a",
+          "elated-a",
+          "fatigue-n",
+          "frequent-adj",
+          "machinery-n",
+          "massive-adj",
+          "yearly-adjadv"
+        ]
+      },
+      "schemaAndGovernance": {
+        "cefrMissing": 0,
+        "topicsMissingOrInvalid": 0,
+        "samePosMultiSense": 10,
+        "legacySingleSenseIdSuffixMismatch": 7,
+        "multiSensePrimaryPosIdSuffixMismatch": 14,
+        "staleAuditIssuesPhoneticUkMissing": 1830,
+        "recordsMissingLevelBasis": 481,
+        "archivalBatchFilesCount": 39,
+        "archivalBatchWordsNotInRuntime": 0
+      }
+    }
+  },
+  "historicalComparison": [
+    {
+      "metric": "Physically missing phonetic.uk",
+      "historicalValue": "1830 (2026-12-18 VOCABULARY_QUALITY_REPORT / AUDIT_REGISTER)",
+      "currentValue": 0,
+      "explanation": "Phase 5 (2026-12-23) populated all 1,830 strings, leaving 0 physically empty; however auditIssues=['phonetic_uk_missing'] remained set on all 1,830 records."
+    },
+    {
+      "metric": "Unverified / non-provenanced phonetic.uk",
+      "historicalValue": "Unverified after Phase 5 rule-conversion (~1,830)",
+      "currentValue": "2232 UNVERIFIED + 30 INCORRECT + 3 INCOMPLETE + 2 HOLD (vs 187 PASS)",
+      "explanation": "Only 187 records hold Cambridge/Oxford provenance or verified Cambridge status; 1,830 Phase-5-populated records and 428 legacy unprovenanced records have not yet been audited source-by-source."
+    },
+    {
+      "metric": "UK IPA distinct from US (uk !== us)",
+      "historicalValue": "183 (pre-Phase 5) -> 1064 (post-Phase 5)",
+      "currentValue": 1095,
+      "explanation": "Phase 5 added 881 rule-based UK diffs; Phase 6C.3.8.13/13C added 31 Cambridge-verified diffs (1064 + 31 = 1095)."
+    },
+    {
+      "metric": "Multi-sense example coverage gaps",
+      "historicalValue": "110 (40 P0 + 70 P1) + 1 P2 (date-nv)",
+      "currentValue": 0,
+      "explanation": "Phase 6C.3.8.14A-14H resolved 100% (158/158 multi-sense entries covered with S0 first)."
+    },
+    {
+      "metric": "Missing verb_forms on verb records",
+      "historicalValue": "Not separately inventoried in Phase 5",
+      "currentValue": 124,
+      "explanation": "123 primary-verb entries in the 284-word VERIFIED_COMPLETE cohort plus secondary verb sublease-n lack verb_forms."
+    },
+    {
+      "metric": "Collocations missing Vietnamese gloss",
+      "historicalValue": "981 empty/missing collocations (pre-Phase 5) -> 0 empty",
+      "currentValue": "1473 records (3649 items) English-only",
+      "explanation": "Phase 5 glossed 981 previously empty entries (1,962 items); the 1,473 pre-existing entries still carry English-only collocations."
+    },
+    {
+      "metric": "Tips missing / low pedagogical quality",
+      "historicalValue": "1725 missing (pre-Phase 5) -> claimed 0 boilerplate/short in Phase 5",
+      "currentValue": "0 missing; 231 mechanical templates + 77 <25-char stubs (308 total)",
+      "explanation": "Direct string inspection identified 231 'Mẹo nhớ nhanh' repetitive meaning-copy templates plus 77 <25-char stubs."
+    },
+    {
+      "metric": "Empty word_family / synonyms / antonyms",
+      "historicalValue": "2123 word_family; 1995 synonyms; 2238 antonyms (2026-12-18)",
+      "currentValue": "2123 word_family; 1993 synonyms; 2234 antonyms",
+      "explanation": "Minor enrichment deltas occurred during Phase 6C.3.8.14 multi-sense updates; core lexicon-enrichment backlog remains."
+    }
+  ],
+  "verificationRuns": {
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (25 runtime, 71 qa, 5 core JSON, 0 warnings, 0 errors)",
+    "verifyDataIntegrity": "PASS (DATA count=92 sha256=7c504d41f4e4128541ac176e91df65fe7fe67121fd6fe38e7c27e78d99030ae1, MANIFEST 91/91, AUDIO 13/13)",
+    "testPhase6c3_8_14h_date_nv_closure": "PASS (158/158 multi-sense, 40/40 P0, 70/70 P1 preserved)",
+    "testPhase5Vocabulary": "PASS",
+    "testFlashcardLearningFlow": "PASS (20/20)",
+    "testSrsClassification": "PASS (21/21)",
+    "qaRunQaAndFileWritingSuites": "NOT_RUN_READONLY_GUARD (skipped run_qa.mjs, test_data_cache_update.mjs, test_phase6c3_8_7_staging_and_ci_integrity.mjs to maintain zero workspace mutations outside audit reports; passed 28/28 in 6C.3.8.14H)",
+    "historicalMilestone14aTo14gScripts": "NOT_RUN_SUPERSEDED (assert historical 2534-2619 example counts superseded by 14H 2620)"
+  },
+  "roadmap": [
+    {
+      "batchId": "6C.3.8.16A",
+      "priority": "P0/P2",
+      "targetFields": [
+        "examples",
+        "senses.definition_en"
+      ],
+      "estimatedEntryCount": 24,
+      "selectionCriteria": "1 P0 wrong-POS example (coerce-v), 1 P2 participle-adjective example polish (abridge-v), 14 single-sense examples <5 words, 8 ultra-short definitions",
+      "dependencyPrerequisites": "None; preserves 158/158 multi-sense baseline",
+      "verificationRequired": "npm run build, npm run lint, verify_data_integrity, test_flashcard_learning_flow, dedicated mask/POS assertion",
+      "sourceVerificationRequirements": "Editorial TOEIC corpus review; English/Vietnamese POS alignment",
+      "rollbackBoundary": "Single-pass diff on targeted 24 IDs + manifest integrity SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Closes the sole remaining P0 Vocabulary content defect (coerce-v)."
+    },
+    {
+      "batchId": "6C.3.8.16B",
+      "priority": "P1",
+      "targetFields": [
+        "verb_forms"
+      ],
+      "estimatedEntryCount": 124,
+      "selectionCriteria": "All remaining verb-containing records lacking verb_forms (10 B1, 25 B2, 89 C1 including sublease-n)",
+      "dependencyPrerequisites": "None; orthogonal to examples/IPA",
+      "verificationRequired": "Regular & irregular morphology verification against data/verbs/irregular-verbs.json + 5-key completeness test + build/lint/integrity",
+      "sourceVerificationRequirements": "Standard British/American verb inflection rules & irregular-verbs cross-check",
+      "rollbackBoundary": "Verb shards only + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Brings applicable verb_forms coverage from 593/717 to 717/717 (100%)."
+    },
+    {
+      "batchId": "6C.3.8.16C",
+      "priority": "P1",
+      "targetFields": [
+        "phonetic.uk",
+        "phonetic.us",
+        "auditIssues"
+      ],
+      "estimatedEntryCount": 33,
+      "selectionCriteria": "30 confirmed IPA symbol/rhotic/US-UK mix defects + 3 deferred stress cases (bank-n, dire-a, hour-n); excludes mandatory HOLDs dogmatic-a & impromptu-adj",
+      "dependencyPrerequisites": "Live HTTP access to Cambridge & Oxford; keep per-diem-n and perdiem-n IDs distinct",
+      "verificationRequired": "Machine-readable provenance JSON (exact Cambridge primary + Oxford secondary), 31/31 prior IPA preservation check, build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge Dictionary HTTP 200 primary + Oxford Learner's Dictionaries HTTP 200 secondary",
+      "rollbackBoundary": "IPA fields + auditIssues on the 33 IDs + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Eliminates all automatically detectable UK rhotic leaks and mixed US/UK vowel bugs."
+    },
+    {
+      "batchId": "6C.3.8.17A",
+      "priority": "P1",
+      "targetFields": [
+        "phonetic.uk",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 388,
+      "selectionCriteria": "Phase-5 unverified uk===us records in A2 (129) and B1 (259)",
+      "dependencyPrerequisites": "Completion of 6C.3.8.16C",
+      "verificationRequired": "Cambridge/Oxford provenance JSON, zero rhotic/US-symbol leaks in UK, build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary IPA lookup",
+      "rollbackBoundary": "Shard-level phonetic.uk + audit flag updates + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Highest-impact learner tier where US IPA was copied unchanged into UK."
+    },
+    {
+      "batchId": "6C.3.8.17B",
+      "priority": "P1",
+      "targetFields": [
+        "phonetic.uk",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 388,
+      "selectionCriteria": "Phase-5 unverified uk===us records in B2 (388)",
+      "dependencyPrerequisites": "6C.3.8.17A",
+      "verificationRequired": "Cambridge/Oxford provenance JSON + build/lint/integrity + test_phase5_vocabulary",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary IPA lookup",
+      "rollbackBoundary": "Shard-level phonetic.uk + audit flag updates + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Continues B2 UK IPA verification."
+    },
+    {
+      "batchId": "6C.3.8.17C",
+      "priority": "P1",
+      "targetFields": [
+        "phonetic.uk",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 157,
+      "selectionCriteria": "Phase-5 unverified uk===us records in C1 (157)",
+      "dependencyPrerequisites": "6C.3.8.17B",
+      "verificationRequired": "Cambridge/Oxford provenance JSON + build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary IPA lookup",
+      "rollbackBoundary": "Shard-level phonetic.uk + audit flag updates + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Completes verification of all 933 Phase-5 uk===us entries."
+    },
+    {
+      "batchId": "6C.3.8.18A",
+      "priority": "P2",
+      "targetFields": [
+        "phonetic.uk",
+        "phonetic.us",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 421,
+      "selectionCriteria": "Remaining unverified IPA in A1/A2/B1 (337 rule-diff + 84 legacy unprovenanced)",
+      "dependencyPrerequisites": "6C.3.8.17C",
+      "verificationRequired": "Cambridge/Oxford provenance JSON + build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary verification",
+      "rollbackBoundary": "Shard-level phonetic + audit flags + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Audits rule-converted uk!==us and early A1/A2/B1 legacy entries."
+    },
+    {
+      "batchId": "6C.3.8.18B",
+      "priority": "P2",
+      "targetFields": [
+        "phonetic.uk",
+        "phonetic.us",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 460,
+      "selectionCriteria": "Remaining unverified IPA in B2 (401 rule-diff + 59 legacy unprovenanced)",
+      "dependencyPrerequisites": "6C.3.8.18A",
+      "verificationRequired": "Cambridge/Oxford provenance JSON + build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary verification",
+      "rollbackBoundary": "Shard-level phonetic + audit flags + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Clears stale phonetic_uk_missing flags upon verified UK confirmation."
+    },
+    {
+      "batchId": "6C.3.8.18C",
+      "priority": "P2",
+      "targetFields": [
+        "phonetic.uk",
+        "phonetic.us",
+        "auditIssues",
+        "auditStatus"
+      ],
+      "estimatedEntryCount": 418,
+      "selectionCriteria": "Remaining unverified IPA in C1 (133 rule-diff + 285 legacy unprovenanced)",
+      "dependencyPrerequisites": "6C.3.8.18B",
+      "verificationRequired": "Cambridge/Oxford provenance JSON + stale flag count === 0 check + build/lint/integrity",
+      "sourceVerificationRequirements": "Cambridge primary + Oxford secondary verification",
+      "rollbackBoundary": "Shard-level phonetic + audit flags + manifest SHA-1",
+      "estimatedRiskLevel": "Medium",
+      "notes": "Closes IPA source verification & clears all remaining stale auditIssues flags."
+    },
+    {
+      "batchId": "6C.3.8.19A",
+      "priority": "P1",
+      "targetFields": [
+        "collocations"
+      ],
+      "estimatedEntryCount": 269,
+      "selectionCriteria": "All English-only collocation records in A1 (56) and A2 (213), plus year-n short-collocation repair",
+      "dependencyPrerequisites": "None (can run parallel/before 17A if scoped strictly to collocations)",
+      "verificationRequired": "Regex format check matching '(nghĩa tiếng Việt)', test_phase5_vocabulary, build/lint/integrity",
+      "sourceVerificationRequirements": "Bilingual TOEIC editorial glossing; preserve existing English phrases",
+      "rollbackBoundary": "Collocations array updates + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Begins bilingual collocation parity across foundation levels."
+    },
+    {
+      "batchId": "6C.3.8.19B",
+      "priority": "P1",
+      "targetFields": [
+        "collocations"
+      ],
+      "estimatedEntryCount": 355,
+      "selectionCriteria": "All English-only collocation records in B1 (355), plus compliant-a, deprive-v, sensitive-adj polish",
+      "dependencyPrerequisites": "6C.3.8.19A",
+      "verificationRequired": "Regex gloss format check + build/lint/integrity",
+      "sourceVerificationRequirements": "Bilingual TOEIC editorial glossing",
+      "rollbackBoundary": "Collocations array updates + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Completes B1 collocation glossing."
+    },
+    {
+      "batchId": "6C.3.8.19C",
+      "priority": "P1",
+      "targetFields": [
+        "collocations"
+      ],
+      "estimatedEntryCount": 311,
+      "selectionCriteria": "First half of B2 English-only collocation records (A–M, ~311)",
+      "dependencyPrerequisites": "6C.3.8.19B",
+      "verificationRequired": "Regex gloss format check + build/lint/integrity",
+      "sourceVerificationRequirements": "Bilingual TOEIC editorial glossing",
+      "rollbackBoundary": "Shards A-M collocations + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Splits B2 (622) cleanly into manageable ~311-entry batches."
+    },
+    {
+      "batchId": "6C.3.8.19D",
+      "priority": "P1",
+      "targetFields": [
+        "collocations"
+      ],
+      "estimatedEntryCount": 538,
+      "selectionCriteria": "Second half of B2 English-only collocation records (N–Z, ~311) + C1 (227)",
+      "dependencyPrerequisites": "6C.3.8.19C",
+      "verificationRequired": "100% of 5,611 collocations carry Vietnamese glosses + build/lint/integrity",
+      "sourceVerificationRequirements": "Bilingual TOEIC editorial glossing",
+      "rollbackBoundary": "Shards N-Z B2 + C1 collocations + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Or split B2(N-Z) 311 and C1 227 into 19D/19E for strict <=350 cap per batch."
+    },
+    {
+      "batchId": "6C.3.8.20",
+      "priority": "P2",
+      "targetFields": [
+        "tips"
+      ],
+      "estimatedEntryCount": 308,
+      "selectionCriteria": "231 mechanical 'Mẹo nhớ nhanh' template tips + 77 ultra-short <25-char tip stubs",
+      "dependencyPrerequisites": "None",
+      "verificationRequired": "Uniqueness, length >=30 chars, zero generic templates, build/lint/integrity",
+      "sourceVerificationRequirements": "TOEIC Part 5/6/7 usage, grammar contrast, and collocation heuristics",
+      "rollbackBoundary": "Tips field on targeted 308 IDs + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Eliminates all low-value template and stub tips."
+    },
+    {
+      "batchId": "6C.3.8.21",
+      "priority": "P2",
+      "targetFields": [
+        "word_family"
+      ],
+      "estimatedEntryCount": 2123,
+      "selectionCriteria": "2,123 empty/missing word_family records executed in CEFR-staged sub-batches (A1+A2: 266; B1: 384; B2 Part 1: 400; B2 Part 2: 400; C1 Part 1: 350; C1 Part 2: 323)",
+      "dependencyPrerequisites": "None",
+      "verificationRequired": "Structured {word, pos, meaning_vi} validation, zero self-reference/duplicates, build/lint/integrity",
+      "sourceVerificationRequirements": "Standard English derivational morphology & Vietnamese gloss accuracy",
+      "rollbackBoundary": "word_family array per sub-batch + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Optional high-value enrichment; can stop gracefully after A1–B2 if desired."
+    },
+    {
+      "batchId": "6C.3.8.22",
+      "priority": "P2",
+      "targetFields": [
+        "senses.synonyms",
+        "senses.antonyms"
+      ],
+      "estimatedEntryCount": 1993,
+      "selectionCriteria": "1,993 records with zero synonyms (staged A1+A2: 120; B1: 376; B2 Part 1/2: 813; C1 Part 1/2: 684); authentic antonyms added opportunistically only (OPTIONAL_GAP)",
+      "dependencyPrerequisites": "None",
+      "verificationRequired": "Same-POS per-sense alignment, zero self-reference/duplicates, build/lint/integrity",
+      "sourceVerificationRequirements": "TOEIC paraphrase equivalence check",
+      "rollbackBoundary": "senses[].synonyms/antonyms per sub-batch + manifest SHA-1",
+      "estimatedRiskLevel": "Low",
+      "notes": "Directly strengthens TOEIC Reading Part 7 paraphrase recognition and Dictionary search."
+    }
+  ]
+}
