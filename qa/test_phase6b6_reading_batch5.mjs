@@ -161,7 +161,7 @@ const FINAL_6B7_IDS = new Set([
 ]);
 
 const EXPECTED_PROTECTED = {
-  'data/vocabulary': { count: 65, sha256: '6e7dc1ed1659901635d69a65296b8d20b5122325b9ca7a0a0619251ef9c6439f' },
+  'data/vocabulary': { count: 65, sha256: '0d69f2b03d7e8634e0b8243153da38feeabf5f8d9f8adcb08d37a73386194180' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
   'data/listening': { count: 3, sha256: '3acd1fe022c2b47262c2a441538ffbcc2378412fcf45f8e5d97e2f77a6f5b10e' },

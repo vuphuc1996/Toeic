@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798605035713,
-      "w1Id": "persevere-v",
+      "startedAt": 1798621404867,
+      "w1Id": "team-n",
       "w1Completed": true,
-      "w2Id": "confirmed-adj",
-      "w2Word": "confirmed",
+      "w2Id": "chronic-a",
+      "w2Word": "chronic",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-faejlusd-my9mzuwu",
+        "writerId": "tab-g5iplya2-my9wqp57",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798605035713,
-      "w1Id": "persevere-v",
+      "startedAt": 1798621404867,
+      "w1Id": "team-n",
       "w1Completed": true,
-      "w2Id": "confirmed-adj",
-      "w2Word": "confirmed",
+      "w2Id": "chronic-a",
+      "w2Word": "chronic",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-cbw0q6vx-my9n000e",
+        "writerId": "tab-krhhm1n5-my9wqum2",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798605045662,
-      "w1Id": "unanimously-adv",
+      "startedAt": 1798621416487,
+      "w1Id": "transferable-adj",
       "w1Completed": true,
-      "w2Id": "chagrin-n",
-      "w2Word": "chagrin",
+      "w2Id": "hasten-v",
+      "w2Word": "hasten",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-br60jvh4-my9n03dr",
+        "writerId": "tab-7euhuu5n-my9wqy3z",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798605045662,
-      "w1Id": "unanimously-adv",
+      "startedAt": 1798621416487,
+      "w1Id": "transferable-adj",
       "w1Completed": true,
-      "w2Id": "chagrin-n",
-      "w2Word": "chagrin",
+      "w2Id": "hasten-v",
+      "w2Word": "hasten",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-wuuahwjp-my9n07mx",
+        "writerId": "tab-jcq299be-my9wr3ia",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "response-n"
+      "w2Id": "communicate-v"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "sole-source-adj"
+      "w2Id": "innovative-adj"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "grievance-n"
+      "w2Id": "exposure-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "firewall-n"
+      "w2Id": "review-v"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "applicant-n"
+      "w2Id": "forgo-v"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "justify-v"
+      "w2Id": "endorsement-n"
     }
   ],
   "behaviours": {

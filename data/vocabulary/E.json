@@ -2077,9 +2077,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "In an emergency, all visitors should follow the exit signs to the parking lot.",
+          "vi": "Trong tình huống khẩn cấp, tất cả khách tham quan nên đi theo biển chỉ dẫn lối ra tới bãi đỗ xe.",
+          "sense_index": 0
+        },
+        {
           "en": "Call the emergency number if assistance is required.",
           "vi": "Gọi số khẩn cấp nếu cần hỗ trợ.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

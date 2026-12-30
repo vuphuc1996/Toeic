@@ -4089,9 +4089,14 @@
       },
       "examples": [
         {
+          "en": "The technician completed the repair on the copy machine before the morning meeting.",
+          "vi": "Kỹ thuật viên đã hoàn thành việc sửa chữa máy photocopy trước cuộc họp buổi sáng.",
+          "sense_index": 0
+        },
+        {
           "en": "The maintenance team will repair the elevator controls after the replacement parts arrive.",
           "vi": "Đội bảo trì sẽ sửa bộ điều khiển thang máy sau khi linh kiện thay thế được chuyển đến.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
