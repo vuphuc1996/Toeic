@@ -493,9 +493,14 @@
       },
       "examples": [
         {
+          "en": "Leaving lights on in empty rooms wastes electricity and raises our monthly bill.",
+          "vi": "Để đèn sáng trong phòng trống làm lãng phí điện năng và tăng hóa đơn hằng tháng của chúng tôi.",
+          "sense_index": 0
+        },
+        {
           "en": "The new process reduces material waste.",
           "vi": "Quy trình mới giảm lãng phí vật liệu.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -900,9 +905,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "The distributor focuses on wholesale rather than running retail shops.",
+          "vi": "Nhà phân phối tập trung vào hoạt động bán buôn thay vì vận hành cửa hàng bán lẻ.",
+          "sense_index": 0
+        },
+        {
           "en": "The company sells office supplies at wholesale prices.",
           "vi": "Công ty bán vật tư văn phòng với giá bán buôn.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

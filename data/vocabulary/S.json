@@ -578,9 +578,14 @@
       },
       "examples": [
         {
+          "en": "Visitors stopped by the booth to sample our new herbal tea.",
+          "vi": "Khách tham quan đã ghé gian hàng để dùng thử loại trà thảo mộc mới của chúng tôi.",
+          "sense_index": 0
+        },
+        {
           "en": "The supplier sent a sample for inspection.",
           "vi": "Nhà cung cấp gửi mẫu để kiểm tra.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -4497,9 +4502,14 @@
       },
       "examples": [
         {
+          "en": "The clinic needs extra nurses to staff the front desk on weekends.",
+          "vi": "Phòng khám cần thêm y tá để bố trí nhân sự trực quầy lễ tân vào cuối tuần.",
+          "sense_index": 0
+        },
+        {
           "en": "The staff will receive safety training.",
           "vi": "Nhân viên sẽ được đào tạo an toàn.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5189,9 +5199,14 @@
       },
       "examples": [
         {
+          "en": "Most office supply stores stock printer ink and paper in bulk sizes.",
+          "vi": "Phần lớn cửa hàng văn phòng phẩm đều trữ sẵn mực in và giấy ở dạng đóng gói số lượng lớn.",
+          "sense_index": 0
+        },
+        {
           "en": "The store has enough stock for the weekend.",
           "vi": "Cửa hàng có đủ hàng tồn kho cho cuối tuần.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -7498,9 +7513,14 @@
       },
       "examples": [
         {
+          "en": "Human resources surveyed remote employees about their preferred meeting hours.",
+          "vi": "Phòng nhân sự đã khảo sát các nhân viên làm việc từ xa về khung giờ họp mong muốn của họ.",
+          "sense_index": 0
+        },
+        {
           "en": "Employees completed an online survey.",
           "vi": "Nhân viên hoàn thành khảo sát trực tuyến.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

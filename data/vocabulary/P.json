@@ -3354,9 +3354,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "Sales representatives called several potential customers before launching the new service.",
+          "vi": "Đại diện kinh doanh đã gọi điện cho một số khách hàng tiềm năng trước khi ra mắt dịch vụ mới.",
+          "sense_index": 0
+        },
+        {
           "en": "The proposal has potential to reduce costs.",
           "vi": "Đề xuất có tiềm năng giảm chi phí.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

@@ -32,7 +32,7 @@ const EXPECTED_MANIFEST_KEYS = EXPECTED_MANIFEST_INTEGRITY_ENTRY_COUNT;
 const EXPECTED_DATA_FILES = EXPECTED_DATA_TREE_FILE_COUNT;
 
 const EXPECTED_PROTECTED = {
-  'data/vocabulary': { count: 65, sha256: '4e74b195aeb3abf1267c9f3da00355f723d214f0d97c42dafa3765b980b27ebf' },
+  'data/vocabulary': { count: 65, sha256: 'febf73390aecb874200e66dd25d8b9c9724bc1fbadca8b44520ff6626b947482' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/readings': { count: 2, sha256: '8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551' },
   'data/listening': { count: 3, sha256: '3acd1fe022c2b47262c2a441538ffbcc2378412fcf45f8e5d97e2f77a6f5b10e' },

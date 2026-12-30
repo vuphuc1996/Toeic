@@ -264,9 +264,14 @@
       },
       "examples": [
         {
+          "en": "Salaries for this position range widely based on each candidate's experience.",
+          "vi": "Mức lương cho vị trí này dao động rất lớn tùy vào kinh nghiệm của từng ứng viên.",
+          "sense_index": 0
+        },
+        {
           "en": "The store offers a wide range of products.",
           "vi": "Cửa hàng cung cấp nhiều loại sản phẩm.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -410,9 +415,14 @@
       },
       "examples": [
         {
+          "en": "Most guests rate the hotel staff highly for their prompt and helpful service.",
+          "vi": "Đa số khách lưu trú đánh giá cao nhân viên khách sạn vì dịch vụ nhanh chóng và nhiệt tình.",
+          "sense_index": 0
+        },
+        {
           "en": "The hotel offers a reduced rate for groups.",
           "vi": "Khách sạn có mức giá giảm cho các đoàn.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -2443,9 +2453,14 @@
       },
       "examples": [
         {
+          "en": "The airline promised to refund the full ticket price after canceling the flight.",
+          "vi": "Hãng hàng không đã hứa hoàn lại toàn bộ giá vé sau khi hủy chuyến bay.",
+          "sense_index": 0
+        },
+        {
           "en": "Customers may request a refund within seven days.",
           "vi": "Khách hàng có thể yêu cầu hoàn tiền trong vòng bảy ngày.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -4589,9 +4604,14 @@
       },
       "examples": [
         {
+          "en": "Please request a printed receipt when paying for business meals.",
+          "vi": "Vui lòng yêu cầu hóa đơn in sẵn khi thanh toán các bữa ăn công tác.",
+          "sense_index": 0
+        },
+        {
           "en": "We received a request for additional information.",
           "vi": "Chúng tôi nhận được yêu cầu cung cấp thêm thông tin.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -4986,9 +5006,14 @@
       },
       "examples": [
         {
+          "en": "Our engineers are researching cheaper materials for the next packaging line.",
+          "vi": "Các kỹ sư của chúng tôi đang nghiên cứu những vật liệu rẻ hơn cho dây chuyền đóng gói tiếp theo.",
+          "sense_index": 0
+        },
+        {
           "en": "The team conducted market research.",
           "vi": "Nhóm đã tiến hành nghiên cứu thị trường.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5996,9 +6021,14 @@
       },
       "examples": [
         {
+          "en": "Skipping regular checks can result in costly equipment repairs.",
+          "vi": "Bỏ qua việc kiểm tra định kỳ có thể dẫn đến chi phí sửa chữa thiết bị tốn kém.",
+          "sense_index": 0
+        },
+        {
           "en": "The survey results will be published tomorrow.",
           "vi": "Kết quả khảo sát sẽ được công bố vào ngày mai.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -7313,9 +7343,14 @@
       },
       "examples": [
         {
+          "en": "We should not risk missing the contract deadline by waiting for late quotes.",
+          "vi": "Chúng ta không nên mạo hiểm để lỡ hạn chót hợp đồng vì chờ các báo giá muộn.",
+          "sense_index": 0
+        },
+        {
           "en": "The company must assess the financial risk.",
           "vi": "Công ty phải đánh giá rủi ro tài chính.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

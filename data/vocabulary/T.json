@@ -304,9 +304,14 @@
       },
       "examples": [
         {
+          "en": "The new advertising campaign targets young professionals living in major cities.",
+          "vi": "Chiến dịch quảng cáo mới nhắm tới những người đi làm trẻ đang sống tại các thành phố lớn.",
+          "sense_index": 0
+        },
+        {
           "en": "The sales team exceeded its monthly target.",
           "vi": "Đội bán hàng vượt mục tiêu tháng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -2676,9 +2681,14 @@
       },
       "examples": [
         {
+          "en": "The two neighboring countries trade agricultural goods without heavy import taxes.",
+          "vi": "Hai quốc gia láng giềng mua bán nông sản mà không chịu thuế nhập khẩu cao.",
+          "sense_index": 0
+        },
+        {
           "en": "International trade increased last year.",
           "vi": "Thương mại quốc tế tăng trong năm ngoái.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

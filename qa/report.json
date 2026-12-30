@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798599715417,
-      "w1Id": "underwriter-n",
+      "startedAt": 1798600637534,
+      "w1Id": "retrofit-nv",
       "w1Completed": true,
-      "w2Id": "certification-n",
-      "w2Word": "certification",
+      "w2Id": "paperwork-n",
+      "w2Word": "paperwork",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-duc16ge9-my9jttnk",
+        "writerId": "tab-0mwjph6v-my9kdkhm",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798599715417,
-      "w1Id": "underwriter-n",
+      "startedAt": 1798600637534,
+      "w1Id": "retrofit-nv",
       "w1Completed": true,
-      "w2Id": "certification-n",
-      "w2Word": "certification",
+      "w2Id": "paperwork-n",
+      "w2Word": "paperwork",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-za19o6h0-my9jtyxo",
+        "writerId": "tab-kpzxazyh-my9kdqsr",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798599726654,
-      "w1Id": "appraiser-n",
+      "startedAt": 1798600649795,
+      "w1Id": "facilitate-v",
       "w1Completed": true,
-      "w2Id": "sanitation-n",
-      "w2Word": "sanitation",
+      "w2Id": "humid-adj",
+      "w2Word": "humid",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-nlx2dujn-my9ju2ej",
+        "writerId": "tab-3etd7m9j-my9kdukv",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798599726654,
-      "w1Id": "appraiser-n",
+      "startedAt": 1798600649795,
+      "w1Id": "facilitate-v",
       "w1Completed": true,
-      "w2Id": "sanitation-n",
-      "w2Word": "sanitation",
+      "w2Id": "humid-adj",
+      "w2Word": "humid",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-wp9acuz1-my9ju7fw",
+        "writerId": "tab-aseimyhy-my9kdzv4",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "handling-n"
+      "w2Id": "wire-transfer-n"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "section-n"
+      "w2Id": "approval-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "exposure-n"
+      "w2Id": "contingent-adj"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "degenerate-v"
+      "w2Id": "oversight-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "compromise-n"
+      "w2Id": "genuine-adj"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "capability-n"
+      "w2Id": "accumulate-v"
     }
   ],
   "behaviours": {
