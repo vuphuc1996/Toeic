@@ -3,7 +3,6 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "toeic-dictionary",
       "dependencies": {
         "playwright": "^1.66.0",
       },
