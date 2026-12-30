@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798621404867,
-      "w1Id": "team-n",
+      "startedAt": 1798622476105,
+      "w1Id": "suspend-v",
       "w1Completed": true,
-      "w2Id": "chronic-a",
-      "w2Word": "chronic",
+      "w2Id": "risk-v",
+      "w2Word": "risk",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-g5iplya2-my9wqp57",
+        "writerId": "tab-zs6ps4iz-my9xdnhv",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798621404867,
-      "w1Id": "team-n",
+      "startedAt": 1798622476105,
+      "w1Id": "suspend-v",
       "w1Completed": true,
-      "w2Id": "chronic-a",
-      "w2Word": "chronic",
+      "w2Id": "risk-v",
+      "w2Word": "risk",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-krhhm1n5-my9wqum2",
+        "writerId": "tab-hzbz582y-my9xdt1r",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798621416487,
-      "w1Id": "transferable-adj",
+      "startedAt": 1798622487163,
+      "w1Id": "net-worth-n",
       "w1Completed": true,
-      "w2Id": "hasten-v",
-      "w2Word": "hasten",
+      "w2Id": "drastic-a",
+      "w2Word": "drastic",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-7euhuu5n-my9wqy3z",
+        "writerId": "tab-qb6giygy-my9xdwpv",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798621416487,
-      "w1Id": "transferable-adj",
+      "startedAt": 1798622487163,
+      "w1Id": "net-worth-n",
       "w1Completed": true,
-      "w2Id": "hasten-v",
-      "w2Word": "hasten",
+      "w2Id": "drastic-a",
+      "w2Word": "drastic",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-jcq299be-my9wr3ia",
+        "writerId": "tab-0e567co9-my9xe1mm",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -297,31 +297,31 @@
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "innovative-adj"
+      "w2Id": "correspondence-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "exposure-n"
+      "w2Id": "proposal-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "review-v"
+      "w2Id": "relocation-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "forgo-v"
+      "w2Id": "statement-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "endorsement-n"
+      "w2Id": "channel-nv"
     }
   ],
   "behaviours": {

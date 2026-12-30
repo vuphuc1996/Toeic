@@ -1854,6 +1854,11 @@
           "en": "Passengers should proceed to Terminal 2.",
           "vi": "Hành khách nên di chuyển đến Nhà ga số 2.",
           "sense_index": 0
+        },
+        {
+          "en": "Freight trains complete safety inspections at the terminal station before unloading cargo.",
+          "vi": "Các đoàn tàu chở hàng hoàn tất kiểm tra an toàn tại ga đầu cuối trước khi dỡ hàng hóa.",
+          "sense_index": 1
         }
       ],
       "collocations": [

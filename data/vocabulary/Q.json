@@ -651,6 +651,11 @@
           "en": "Please quote the price for one hundred units.",
           "vi": "Vui lòng báo giá cho 100 đơn vị.",
           "sense_index": 0
+        },
+        {
+          "en": "Purchasing must collect at least three written quotes before selecting a printing vendor.",
+          "vi": "Bộ phận mua hàng phải thu thập ít nhất ba bảng báo giá bằng văn bản trước khi chọn nhà cung cấp dịch vụ in ấn.",
+          "sense_index": 1
         }
       ],
       "collocations": [
