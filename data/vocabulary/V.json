@@ -726,6 +726,11 @@
           "en": "Please indicate on the registration form if you require a vegetarian meal.",
           "vi": "Vui lòng ghi rõ trên mẫu đăng ký nếu quý vị cần suất ăn chay.",
           "sense_index": 0
+        },
+        {
+          "en": "Two guests on our conference panel are vegetarians who avoid all seafood.",
+          "vi": "Hai khách mời trong hội thảo của chúng tôi là người ăn chay và không dùng mọi loại hải sản.",
+          "sense_index": 1
         }
       ],
       "collocations": [

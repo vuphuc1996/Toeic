@@ -162,6 +162,11 @@
           "en": "The IT team creates a backup of the customer database every night.",
           "vi": "Đội CNTT tạo bản sao lưu cơ sở dữ liệu khách hàng mỗi đêm.",
           "sense_index": 0
+        },
+        {
+          "en": "Bring a backup battery for the projector in case the power strip fails.",
+          "vi": "Hãy mang theo một viên pin dự phòng cho máy chiếu phòng trường hợp ổ cắm điện bị hỏng.",
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -1037,6 +1042,11 @@
           "en": "The purchasing manager negotiated a bargain with the equipment supplier.",
           "vi": "Trưởng bộ phận mua hàng đã thương lượng được một thỏa thuận có lợi với nhà cung cấp thiết bị.",
           "sense_index": 0
+        },
+        {
+          "en": "Tourists often bargain with street vendors over handmade souvenirs.",
+          "vi": "Du khách thường mặc cả với người bán hàng rong về các món quà lưu niệm thủ công.",
+          "sense_index": 1
         }
       ],
       "collocations": [

@@ -2110,6 +2110,11 @@
           "en": "The network outage caused a delay in processing several online orders.",
           "vi": "Sự cố mạng đã gây chậm trễ trong quá trình xử lý một số đơn hàng trực tuyến.",
           "sense_index": 0
+        },
+        {
+          "en": "Technicians are still looking for the exact cause of the printer jam.",
+          "vi": "Các kỹ thuật viên vẫn đang tìm nguyên nhân chính xác khiến máy in bị kẹt giấy.",
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -7077,6 +7082,11 @@
           "en": "Please complete the application form.",
           "vi": "Vui lòng hoàn thành mẫu đơn đăng ký.",
           "sense_index": 0
+        },
+        {
+          "en": "The auditor requested a complete list of last quarter's travel receipts.",
+          "vi": "Kiểm toán viên đã yêu cầu một danh sách đầy đủ các biên lai công tác của quý trước.",
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -10828,6 +10838,11 @@
           "en": "Please contact the support team if you need help.",
           "vi": "Vui lòng liên hệ đội hỗ trợ nếu bạn cần giúp đỡ.",
           "sense_index": 0
+        },
+        {
+          "en": "Our regional manager is the main contact for all supplier questions.",
+          "vi": "Quản lý khu vực của chúng tôi là người liên hệ chính cho mọi câu hỏi của nhà cung cấp.",
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -12710,6 +12725,11 @@
           "en": "The repair will cost about fifty dollars.",
           "vi": "Việc sửa chữa sẽ tốn khoảng 50 đô la.",
           "sense_index": 0
+        },
+        {
+          "en": "We must check the total cost before approving this order.",
+          "vi": "Chúng ta phải kiểm tra tổng chi phí trước khi phê duyệt đơn hàng này.",
+          "sense_index": 1
         }
       ],
       "collocations": [

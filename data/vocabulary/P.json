@@ -4894,6 +4894,11 @@
           "en": "The team processes orders within one day.",
           "vi": "Đội ngũ xử lý đơn hàng trong vòng một ngày.",
           "sense_index": 0
+        },
+        {
+          "en": "Our hiring process usually includes a phone screening and one panel meeting.",
+          "vi": "Quy trình tuyển dụng của chúng tôi thường gồm một cuộc sàng lọc qua điện thoại và một buổi họp với hội đồng.",
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5109,6 +5114,11 @@
           "en": "The factory produces about five thousand units a month.",
           "vi": "Nhà máy sản xuất khoảng 5.000 đơn vị mỗi tháng.",
           "sense_index": 0
+        },
+        {
+          "en": "The cafeteria buys fresh produce from nearby farms every Tuesday morning.",
+          "vi": "Căng tin mua nông sản tươi sống từ các trang trại lân cận vào mỗi sáng thứ Ba.",
+          "sense_index": 1
         }
       ],
       "collocations": [

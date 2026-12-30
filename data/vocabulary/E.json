@@ -5847,6 +5847,11 @@
           "en": "Customers can exchange items within seven days.",
           "vi": "Khách hàng có thể đổi hàng trong vòng bảy ngày.",
           "sense_index": 0
+        },
+        {
+          "en": "The store allows a free size exchange within two weeks of purchase.",
+          "vi": "Cửa hàng cho phép đổi kích cỡ miễn phí trong vòng hai tuần kể từ ngày mua.",
+          "sense_index": 1
         }
       ],
       "collocations": [
