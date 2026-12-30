@@ -391,9 +391,14 @@
       },
       "examples": [
         {
+          "en": "Every Friday, the accountant balances our office budget before sending the report.",
+          "vi": "Vào mỗi thứ Sáu, kế toán viên cân đối ngân sách văn phòng trước khi gửi báo cáo.",
+          "sense_index": 0
+        },
+        {
           "en": "Please check the balance before making a transfer.",
           "vi": "Vui lòng kiểm tra số dư trước khi chuyển khoản.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

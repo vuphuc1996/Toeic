@@ -852,9 +852,14 @@
       },
       "examples": [
         {
+          "en": "Our startup partnered with a national distributor to reach more customers.",
+          "vi": "Công ty khởi nghiệp của chúng tôi đã hợp tác với một nhà phân phối toàn quốc để tiếp cận nhiều khách hàng hơn.",
+          "sense_index": 0
+        },
+        {
           "en": "We are looking for a reliable business partner.",
           "vi": "Chúng tôi đang tìm đối tác kinh doanh đáng tin cậy.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -2119,9 +2124,14 @@
       },
       "examples": [
         {
+          "en": "Building security does not permit photography inside the research lab.",
+          "vi": "An ninh tòa nhà không cho phép chụp ảnh bên trong phòng thí nghiệm nghiên cứu.",
+          "sense_index": 0
+        },
+        {
           "en": "Visitors must obtain a parking permit.",
           "vi": "Khách tham quan phải xin giấy phép đỗ xe.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5490,9 +5500,14 @@
       },
       "examples": [
         {
+          "en": "Local hotels profit greatly from the annual technology convention.",
+          "vi": "Các khách sạn địa phương thu lợi lớn từ hội nghị công nghệ thường niên.",
+          "sense_index": 0
+        },
+        {
           "en": "The company reported a higher profit this year.",
           "vi": "Công ty báo cáo lợi nhuận cao hơn trong năm nay.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5647,9 +5662,14 @@
       },
       "examples": [
         {
+          "en": "The office renovation is progressing smoothly and should finish on time.",
+          "vi": "Việc cải tạo văn phòng đang tiến triển thuận lợi và dự kiến hoàn thành đúng hạn.",
+          "sense_index": 0
+        },
+        {
           "en": "The project is making good progress.",
           "vi": "Dự án đang tiến triển tốt.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -5796,9 +5816,14 @@
       },
       "examples": [
         {
+          "en": "Our finance team projects a slight increase in operating costs next year.",
+          "vi": "Bộ phận tài chính của chúng tôi dự báo chi phí vận hành sẽ tăng nhẹ vào năm tới.",
+          "sense_index": 0
+        },
+        {
           "en": "The project will be completed in September.",
           "vi": "Dự án sẽ hoàn thành vào tháng Chín.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

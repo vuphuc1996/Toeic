@@ -49,9 +49,14 @@
       },
       "examples": [
         {
+          "en": "Warehouse staff must label each fragile box clearly before loading the truck.",
+          "vi": "Nhân viên kho phải dán nhãn rõ ràng cho từng thùng hàng dễ vỡ trước khi chất lên xe tải.",
+          "sense_index": 0
+        },
+        {
           "en": "Check the shipping label before dispatch.",
           "vi": "Kiểm tra nhãn vận chuyển trước khi gửi.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -1857,9 +1862,14 @@
       },
       "examples": [
         {
+          "en": "The city council licenses local contractors to perform commercial electrical work.",
+          "vi": "Hội đồng thành phố cấp phép cho các nhà thầu địa phương thực hiện công việc điện thương mại.",
+          "sense_index": 0
+        },
+        {
           "en": "The software license expires in December.",
           "vi": "Giấy phép phần mềm hết hạn vào tháng Mười Hai.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -1964,9 +1974,14 @@
       },
       "examples": [
         {
+          "en": "New airline rules limit each passenger to one carry-on bag.",
+          "vi": "Quy định mới của hãng hàng không giới hạn mỗi hành khách chỉ được mang một túi xách tay.",
+          "sense_index": 0
+        },
+        {
           "en": "The company set a limit on travel expenses.",
           "vi": "Công ty đặt giới hạn chi phí đi lại.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

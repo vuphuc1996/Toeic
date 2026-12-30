@@ -5977,9 +5977,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "Several senior executives met behind closed doors to discuss the merger.",
+          "vi": "Một số giám đốc điều hành cấp cao đã họp kín để thảo luận về vụ sáp nhập.",
+          "sense_index": 0
+        },
+        {
           "en": "The executive team approved the expansion plan.",
           "vi": "Ban điều hành đã phê duyệt kế hoạch mở rộng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

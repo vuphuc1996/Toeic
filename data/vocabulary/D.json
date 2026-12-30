@@ -2075,9 +2075,14 @@
       },
       "examples": [
         {
+          "en": "Heavy fog forced the airline to delay the morning flight for two hours.",
+          "vi": "Sương mù dày đặc buộc hãng hàng không phải trì hoãn chuyến bay buổi sáng trong hai giờ.",
+          "sense_index": 0
+        },
+        {
           "en": "Bad weather caused a delay in delivery.",
           "vi": "Thời tiết xấu gây chậm trễ giao hàng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -3594,9 +3599,14 @@
       },
       "examples": [
         {
+          "en": "Customers can deposit cash into their business accounts at any branch.",
+          "vi": "Khách hàng có thể gửi tiền mặt vào tài khoản doanh nghiệp tại bất kỳ chi nhánh nào.",
+          "sense_index": 0
+        },
+        {
           "en": "A deposit is required to reserve the room.",
           "vi": "Cần đặt cọc để giữ phòng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -4071,9 +4081,14 @@
       },
       "examples": [
         {
+          "en": "Our marketing team will design a new brochure for the upcoming trade show.",
+          "vi": "Đội ngũ tiếp thị của chúng tôi sẽ thiết kế một tờ gấp giới thiệu mới cho hội chợ thương mại sắp tới.",
+          "sense_index": 0
+        },
+        {
           "en": "The designer presented the new website design.",
           "vi": "Nhà thiết kế đã trình bày thiết kế website mới.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

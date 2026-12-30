@@ -1458,9 +1458,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "The reception hall looks small from the street, yet there is plenty of space within.",
+          "vi": "Nhìn từ ngoài đường, sảnh lễ tân trông nhỏ nhưng bên trong có rất nhiều không gian.",
+          "sense_index": 0
+        },
+        {
           "en": "Please respond within three business days.",
           "vi": "Vui lòng phản hồi trong vòng ba ngày làm việc.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

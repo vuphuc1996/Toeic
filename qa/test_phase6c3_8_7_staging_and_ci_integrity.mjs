@@ -274,12 +274,12 @@ console.log('[PASS] G. CI 92/91 integrity & all 8 fixture tests passed.');
 // H. Runtime isolation & protected baseline invariance
 assert.ok(!swSrc.includes('editorial-staging'), 'sw.js must remain isolated from editorial-staging');
 const protectedSha1 = [
-  ['data/manifest.json', 'a87a007b7296b174dda215a84223de3ba62f8a3f'],
+  ['data/manifest.json', '934cbb093566440c314ae07fa95e6ac7539fd10b'],
   ['data/readings/reading-library-2.96.18-r8.json', 'a28fdd2d8bf1e327665bc8885a5b51c20c9da3a7'],
   ['data/listening/listening-library-2.96.8.json', 'bb321fb7ceba985f58206a242f3d1aa0d8ed2983'],
   ['data/grammar/lessons.json', 'c7beeb1a1a5b6f302cdfced36302159709430daf'],
   ['data/practice/part5-sentence-completion.json', '7ff9ab7cbc15327b94cff5f61a84c808fca99230'],
-  ['data/vocabulary/P.json', 'b95b9cef7e58a4d81a7aca745a52befe424a997c']
+  ['data/vocabulary/P.json', '2cb46cf954c3b5b323db773c3c4c4a1081df89cf']
 ];
 for (const [fp, exp] of protectedSha1) {
   assert.equal(sha1(fp), exp, `Protected SHA-1 changed on ${fp}`);

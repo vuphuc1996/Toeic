@@ -2118,9 +2118,14 @@
       },
       "examples": [
         {
+          "en": "Shipping costs are expected to increase next quarter.",
+          "vi": "Chi phí vận chuyển dự kiến sẽ tăng vào quý tới.",
+          "sense_index": 0
+        },
+        {
           "en": "The company reported an increase in sales.",
           "vi": "Công ty báo cáo doanh số tăng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -4623,9 +4628,14 @@
       },
       "examples": [
         {
+          "en": "The hiring manager plans to interview three qualified applicants tomorrow afternoon.",
+          "vi": "Trưởng phòng tuyển dụng dự định phỏng vấn ba ứng viên đủ điều kiện vào chiều mai.",
+          "sense_index": 0
+        },
+        {
           "en": "The candidate has an interview on Monday.",
           "vi": "Ứng viên có buổi phỏng vấn vào thứ Hai.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

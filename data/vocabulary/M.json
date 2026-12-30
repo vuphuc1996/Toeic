@@ -1447,9 +1447,14 @@
       },
       "examples": [
         {
+          "en": "We use quarterly surveys to measure customer satisfaction across all stores.",
+          "vi": "Chúng tôi sử dụng các khảo sát hằng quý để đo lường mức độ hài lòng của khách hàng tại tất cả cửa hàng.",
+          "sense_index": 0
+        },
+        {
           "en": "The company introduced measures to reduce waste.",
           "vi": "Công ty áp dụng các biện pháp giảm lãng phí.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -2153,9 +2158,14 @@
       "verb_forms": null,
       "examples": [
         {
+          "en": "To open this account, you must keep your balance above the required minimum.",
+          "vi": "Để mở tài khoản này, bạn phải giữ số dư cao hơn mức tối thiểu theo quy định.",
+          "sense_index": 0
+        },
+        {
           "en": "The supplier requires a minimum order of fifty units to qualify for wholesale pricing.",
           "vi": "Nhà cung cấp yêu cầu đơn hàng tối thiểu 50 sản phẩm để được áp dụng giá bán sỉ.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

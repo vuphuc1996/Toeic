@@ -3051,9 +3051,14 @@
       },
       "examples": [
         {
+          "en": "We need to transfer the payment to the vendor's bank account before Friday.",
+          "vi": "Chúng tôi cần chuyển khoản thanh toán sang tài khoản ngân hàng của nhà cung cấp trước thứ Sáu.",
+          "sense_index": 0
+        },
+        {
           "en": "The transfer of funds will appear on the next account statement.",
           "vi": "Việc chuyển tiền sẽ xuất hiện trên sao kê tài khoản tiếp theo.",
-          "sense_index": 0
+          "sense_index": 1
         },
         {
           "en": "The employee requested a transfer to another branch.",

@@ -1409,9 +1409,14 @@
       },
       "examples": [
         {
+          "en": "A regional bank agreed to finance the renovation of our downtown warehouse.",
+          "vi": "Một ngân hàng khu vực đã đồng ý cấp vốn cho việc cải tạo nhà kho ở trung tâm thành phố của chúng tôi.",
+          "sense_index": 0
+        },
+        {
           "en": "She works in the finance department.",
           "vi": "Cô ấy làm việc tại phòng tài chính.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
@@ -2651,9 +2656,14 @@
       },
       "examples": [
         {
+          "en": "Industry analysts forecast strong demand for electric delivery vans this year.",
+          "vi": "Các nhà phân tích trong ngành dự báo nhu cầu cao đối với xe tải giao hàng chạy điện trong năm nay.",
+          "sense_index": 0
+        },
+        {
           "en": "The sales forecast has been revised.",
           "vi": "Dự báo doanh số đã được điều chỉnh.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

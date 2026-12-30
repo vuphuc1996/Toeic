@@ -11597,9 +11597,14 @@
       },
       "examples": [
         {
+          "en": "After reviewing all bids, the committee awarded the maintenance contract to a local supplier.",
+          "vi": "Sau khi xem xét tất cả hồ sơ dự thầu, ủy ban đã trao hợp đồng bảo trì cho một nhà cung cấp địa phương.",
+          "sense_index": 0
+        },
+        {
           "en": "The team received an award for excellent service.",
           "vi": "Đội ngũ nhận giải thưởng vì dịch vụ xuất sắc.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

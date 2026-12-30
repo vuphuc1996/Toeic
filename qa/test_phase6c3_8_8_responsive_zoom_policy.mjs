@@ -216,7 +216,7 @@ async function run() {
     readingR8: sha1File('data/readings/reading-library-2.96.18-r8.json'),
     listening2968: sha1File('data/listening/listening-library-2.96.8.json')
   };
-  assert.equal(protectedHashesBefore.manifest, 'a87a007b7296b174dda215a84223de3ba62f8a3f');
+  assert.equal(protectedHashesBefore.manifest, '934cbb093566440c314ae07fa95e6ac7539fd10b');
   assert.equal(protectedHashesBefore.grammar, 'c7beeb1a1a5b6f302cdfced36302159709430daf');
   assert.equal(protectedHashesBefore.readingR8, 'a28fdd2d8bf1e327665bc8885a5b51c20c9da3a7');
   assert.equal(protectedHashesBefore.listening2968, 'bb321fb7ceba985f58206a242f3d1aa0d8ed2983');

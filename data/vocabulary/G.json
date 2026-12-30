@@ -1933,9 +1933,14 @@
       },
       "examples": [
         {
+          "en": "A receptionist will guide new visitors to the meeting room on the second floor.",
+          "vi": "Nhân viên lễ tân sẽ hướng dẫn khách mới đến phòng họp ở tầng hai.",
+          "sense_index": 0
+        },
+        {
           "en": "Please follow the installation guide.",
           "vi": "Vui lòng làm theo hướng dẫn cài đặt.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [

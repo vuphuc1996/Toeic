@@ -854,9 +854,14 @@
       },
       "examples": [
         {
+          "en": "Job seekers attend the conference to network with employers from leading firms.",
+          "vi": "Người tìm việc tham dự hội nghị để mở rộng mối quan hệ nghề nghiệp với các nhà tuyển dụng từ những công ty hàng đầu.",
+          "sense_index": 0
+        },
+        {
           "en": "The office network is temporarily unavailable.",
           "vi": "Mạng văn phòng tạm thời không khả dụng.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
