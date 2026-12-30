@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798623295295,
-      "w1Id": "announcement-n",
+      "startedAt": 1798624500707,
+      "w1Id": "epitome-n",
       "w1Completed": true,
-      "w2Id": "bureaucracy-n",
-      "w2Word": "bureaucracy",
+      "w2Id": "failure-n",
+      "w2Word": "failure",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-i49cxrgv-my9xv7zy",
+        "writerId": "tab-bcq1hgt9-my9yl203",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798623295295,
-      "w1Id": "announcement-n",
+      "startedAt": 1798624500707,
+      "w1Id": "epitome-n",
       "w1Completed": true,
-      "w2Id": "bureaucracy-n",
-      "w2Word": "bureaucracy",
+      "w2Id": "failure-n",
+      "w2Word": "failure",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-xi32iian-my9xvd7y",
+        "writerId": "tab-fh8bp0e6-my9yl7ac",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798623306506,
-      "w1Id": "condense-v",
+      "startedAt": 1798624511726,
+      "w1Id": "acknowledge-v",
       "w1Completed": true,
-      "w2Id": "revoke-v",
-      "w2Word": "revoke",
+      "w2Id": "progress-v",
+      "w2Word": "progress",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-sdl42ovx-my9xvgu0",
+        "writerId": "tab-u3csbs3a-my9ylapm",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798623306506,
-      "w1Id": "condense-v",
+      "startedAt": 1798624511726,
+      "w1Id": "acknowledge-v",
       "w1Completed": true,
-      "w2Id": "revoke-v",
-      "w2Word": "revoke",
+      "w2Id": "progress-v",
+      "w2Word": "progress",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-olfcwloh-my9xvlt9",
+        "writerId": "tab-kabuo5zh-my9ylfuj",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "filter-v"
+      "w2Id": "enqueue-v"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "languish-v"
+      "w2Id": "maximize-v"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "attenuate-v"
+      "w2Id": "bleak-a"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "error-n"
+      "w2Id": "destitute-a"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "hint-n"
+      "w2Id": "bookkeeping-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "implicit-a"
+      "w2Id": "designation-n"
     }
   ],
   "behaviours": {
