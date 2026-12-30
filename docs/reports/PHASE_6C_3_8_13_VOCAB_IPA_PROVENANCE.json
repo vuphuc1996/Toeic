@@ -1,0 +1,1745 @@
+{
+  "phase": "6C.3.8.13",
+  "title": "Controlled Vocabulary IPA Batch 1 Provenance",
+  "status": "PARTIAL",
+  "generatedAt": "2026-12-29T17:35:00-08:00",
+  "accessMethod": "Direct HTTP GET to canonical Cambridge Dictionary and Oxford Learner's Dictionaries entry pages (HTTP 200)",
+  "accessDate": "2026-12-29",
+  "accessedAtUtc": "2026-12-30T01:33:00Z",
+  "historicalProvenancePreserved": "docs/reports/VOCAB_IPA_PROVENANCE.json",
+  "baseline": {
+    "manifestSha256Before": "102a52e6be79be316eeafca9264867c95571f1ac3d8fcefbeac50e278909a380",
+    "manifestSha1Before": "1340636dad064d18b4e3eb620879f6df1d3f768f",
+    "manifestSha256After": "023cfd297b27cf9b801c47920fd7ee35287d0975565ebb498c9ddd84189a9526",
+    "manifestSha1After": "475e63c89ab29c953e881a5d59ff9ff27c1d0c85",
+    "shards26AggregateSha256Before": "3a91a413168a11bffb63664984abb3a55e462ce3e96e8097a476b68597ee5b65",
+    "shards26AggregateSha256After": "aad81e96790e6b18d4bfbda82584f013012b67771e8db7fdb27a8a96fc72f7ef",
+    "dataTreeCount": 92,
+    "dataTreeSha256After": "36ff4ebc7bc8c8c005fce162f07857b28af9f02ea081e7ce61eb908850af207e",
+    "audioCount": 13,
+    "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+  },
+  "counts": {
+    "authorizedProposed": 31,
+    "groupAProposed": 24,
+    "groupASourceVerifiedExact": 21,
+    "groupAApplied": 21,
+    "groupAHeldMismatch": 3,
+    "groupBProposed": 7,
+    "groupBSourceVerifiedExact": 7,
+    "groupBApplied": 7,
+    "totalAppliedFieldChanges": 28,
+    "mandatoryHoldRecordsChecked": 2
+  },
+  "unmodifiedDeferredRecords": [
+    "bank-n",
+    "dire-a",
+    "hour-n",
+    "commute-vn"
+  ],
+  "entries": [
+    {
+      "id": "anomalous-a",
+      "word": "anomalous",
+      "shard": "A",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/əˈnɒmələs/",
+      "existingPhoneticPair": {
+        "us": "/əˈnɒmələs/",
+        "uk": "/əˈnɒmələs/"
+      },
+      "proposedFieldValue": "/əˈnɑː.mə.ləs/",
+      "appliedFieldValue": "/əˈnɑː.mə.ləs/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/anomalous",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/əˈnɒm.ə.ləs/",
+        "usDisplayed": "/əˈnɑː.mə.ləs/",
+        "otherDictionaryBlocks": []
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/anomalous",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/əˈnɒmələs/"
+        ],
+        "nameDisplayed": [
+          "/əˈnɑːmələs/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "boast-v",
+      "word": "boast",
+      "shard": "B",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/bəʊst/",
+      "existingPhoneticPair": {
+        "us": "/bəʊst/",
+        "uk": "/bəʊst/"
+      },
+      "proposedFieldValue": "/boʊst/",
+      "appliedFieldValue": "/boʊst/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/boast",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/bəʊst/",
+        "usDisplayed": "/boʊst/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/boʊst/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/boast_1",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/bəʊst/"
+        ],
+        "nameDisplayed": [
+          "/bəʊst/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "bureaucracy-n",
+      "word": "bureaucracy",
+      "shard": "B",
+      "pos": "n",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/bjʊəˈrɒkrəsi/",
+      "existingPhoneticPair": {
+        "us": "/bjʊəˈrɒkrəsi/",
+        "uk": "/bjʊəˈrɒkrəsi/"
+      },
+      "proposedFieldValue": "/bjʊˈrɑː.krə.si/",
+      "appliedFieldValue": "/bjʊˈrɑː.krə.si/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/bureaucracy",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "ukDisplayed": "/bjʊəˈrɒk.rə.si/",
+        "usDisplayed": "/bjʊˈrɑː.krə.si/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "noun",
+            "uk": [],
+            "us": [
+              "/bjʊˈrɑk·rə·si/"
+            ]
+          },
+          {
+            "pos": "noun",
+            "uk": [
+              "/bjʊəˈrɒkrəsi/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/bureaucracy",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "breDisplayed": [
+          "/bjʊəˈrɒkrəsi/"
+        ],
+        "nameDisplayed": [
+          "/bjʊˈrɑːkrəsi/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /bjʊˈrɑː.krə.si/ applied; Oxford NAmE /bjʊˈrɑːkrəsi/ corroborates primary /bjʊˈrɑː/ stress.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "chronic-a",
+      "word": "chronic",
+      "shard": "C",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈkrɒnɪk/",
+      "existingPhoneticPair": {
+        "us": "/ˈkrɒnɪk/",
+        "uk": "/ˈkrɒnɪk/"
+      },
+      "proposedFieldValue": "/ˈkrɑː.nɪk/",
+      "appliedFieldValue": "/ˈkrɑː.nɪk/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/chronic",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈkrɒn.ɪk/",
+        "usDisplayed": "/ˈkrɑː.nɪk/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈkrɑn·ɪk/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/chronic",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈkrɒnɪk/"
+        ],
+        "nameDisplayed": [
+          "/ˈkrɑːnɪk/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "colossal-a",
+      "word": "colossal",
+      "shard": "C",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/kəˈlɒsəl/",
+      "existingPhoneticPair": {
+        "us": "/kəˈlɒsəl/",
+        "uk": "/kəˈlɒsəl/"
+      },
+      "proposedFieldValue": "/kəˈlɑː.səl/",
+      "appliedFieldValue": "/kəˈlɑː.səl/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/colossal",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/kəˈlɒs.əl/",
+        "usDisplayed": "/kəˈlɑː.səl/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/kəˈlɑs·əl/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/colossal",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/kəˈlɒsl/"
+        ],
+        "nameDisplayed": [
+          "/kəˈlɑːsl/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "conscientious-a",
+      "word": "conscientious",
+      "shard": "C",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˌkɒnʃiˈenʃəs/",
+      "existingPhoneticPair": {
+        "us": "/ˌkɒnʃiˈenʃəs/",
+        "uk": "/ˌkɒnʃiˈenʃəs/"
+      },
+      "proposedFieldValue": "/ˌkɑːn.ʃiˈen.ʃəs/",
+      "appliedFieldValue": "/ˌkɑːn.ʃiˈen.ʃəs/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/conscientious",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˌkɒn.ʃiˈen.ʃəs/",
+        "usDisplayed": "/ˌkɑːn.ʃiˈen.ʃəs/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˌkɑn·ʃiˈen·ʃəs/"
+            ]
+          },
+          {
+            "pos": "adjective",
+            "uk": [
+              "/ˌkɒnʃiˈenʃəs/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/conscientious",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˌkɒnʃiˈenʃəs/"
+        ],
+        "nameDisplayed": [
+          "/ˌkɑːnʃiˈenʃəs/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "constitute-v",
+      "word": "constitute",
+      "shard": "C",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈkɒnstɪtjuːt/",
+      "existingPhoneticPair": {
+        "us": "/ˈkɒnstɪtjuːt/",
+        "uk": "/ˈkɒnstɪtjuːt/"
+      },
+      "proposedFieldValue": "/ˈkɑːn.stə.tuːt/",
+      "appliedFieldValue": "/ˈkɑːn.stə.tuːt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/constitute",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ˈkɒn.stɪ.tʃuːt/",
+        "usDisplayed": "/ˈkɑːn.stə.tuːt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/ˈkɑn·stɪˌtut/"
+            ]
+          },
+          {
+            "pos": "verb",
+            "uk": [
+              "/ˈkɒnstɪtjuːt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/constitute",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ˈkɒnstɪtjuːt/"
+        ],
+        "nameDisplayed": [
+          "/ˈkɑːnstɪtuːt/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /ˈkɑːn.stə.tuːt/ applied; Oxford NAmE variant /ˈkɑːnstɪtuːt/ documented without blending. UK unchanged.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "despondent-a",
+      "word": "despondent",
+      "shard": "D",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/dɪˈspɒndənt/",
+      "existingPhoneticPair": {
+        "us": "/dɪˈspɒndənt/",
+        "uk": "/dɪˈspɒndənt/"
+      },
+      "proposedFieldValue": "/dɪˈspɑːn.dənt/",
+      "appliedFieldValue": "/dɪˈspɑːn.dənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/despondent",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/dɪˈspɒn.dənt/",
+        "usDisplayed": "/dɪˈspɑːn.dənt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/dɪˈspɑn·dənt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/despondent",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/dɪˈspɒndənt/"
+        ],
+        "nameDisplayed": [
+          "/dɪˈspɑːndənt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "devolve-v",
+      "word": "devolve",
+      "shard": "D",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/dɪˈvɒlv/",
+      "existingPhoneticPair": {
+        "us": "/dɪˈvɒlv/",
+        "uk": "/dɪˈvɒlv/"
+      },
+      "proposedFieldValue": "/dɪˈvɑːlv/",
+      "appliedFieldValue": "/dɪˈvɑːlv/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/devolve",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/dɪˈvɒlv/",
+        "usDisplayed": "/dɪˈvɑːlv/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [
+              "/dɪˈvɒlv/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/devolve",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/dɪˈvɒlv/"
+        ],
+        "nameDisplayed": [
+          "/dɪˈvɑːlv/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "docile-a",
+      "word": "docile",
+      "shard": "D",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "HELD_EXACT_SOURCE_MISMATCH",
+      "existingFieldValue": "/ˈdəʊsaɪl/",
+      "existingPhoneticPair": {
+        "us": "/ˈdəʊsaɪl/",
+        "uk": "/ˈdəʊsaɪl/"
+      },
+      "proposedFieldValue": "/ˈdɑːsəl/",
+      "appliedFieldValue": null,
+      "exactCambridgePrimaryMatch": false,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/docile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈdəʊ.saɪl/",
+        "usDisplayed": "/ˈdɑː.səl/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈdɑs·əl/",
+              "/-ˌɑɪl/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/docile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈdəʊsaɪl/"
+        ],
+        "nameDisplayed": [
+          "/ˈdɑːsl/"
+        ]
+      },
+      "notes": "Proposed string /ˈdɑːsəl/ lacks syllable dot present on live Cambridge CALD primary entry /ˈdɑː.səl/ (Cambridge American shows /ˈdɑs·əl/; Oxford NAmE shows /ˈdɑːsl/). Held unchanged per exact-match policy.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "doctrine-n",
+      "word": "doctrine",
+      "shard": "D",
+      "pos": "n",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈdɒktrɪn/",
+      "existingPhoneticPair": {
+        "us": "/ˈdɒktrɪn/",
+        "uk": "/ˈdɒktrɪn/"
+      },
+      "proposedFieldValue": "/ˈdɑːk.trɪn/",
+      "appliedFieldValue": "/ˈdɑːk.trɪn/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/doctrine",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "ukDisplayed": "/ˈdɒk.trɪn/",
+        "usDisplayed": "/ˈdɑːk.trɪn/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "noun",
+            "uk": [],
+            "us": [
+              "/ˈdɑk·trən/"
+            ]
+          },
+          {
+            "pos": "noun",
+            "uk": [
+              "/ˈdɒktrɪn/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/doctrine",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "breDisplayed": [
+          "/ˈdɒktrɪn/"
+        ],
+        "nameDisplayed": [
+          "/ˈdɑːktrɪn/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "erode-v",
+      "word": "erode",
+      "shard": "E",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ɪˈrəʊd/",
+      "existingPhoneticPair": {
+        "us": "/ɪˈrəʊd/",
+        "uk": "/ɪˈrəʊd/"
+      },
+      "proposedFieldValue": "/ɪˈroʊd/",
+      "appliedFieldValue": "/ɪˈroʊd/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/erode",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ɪˈrəʊd/",
+        "usDisplayed": "/ɪˈroʊd/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/ɪˈroʊd/"
+            ]
+          },
+          {
+            "pos": "verb",
+            "uk": [
+              "/ɪˈrəʊd/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/erode",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ɪˈrəʊd/"
+        ],
+        "nameDisplayed": [
+          "/ɪˈrəʊd/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "evoke-v",
+      "word": "evoke",
+      "shard": "E",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ɪˈvəʊk/",
+      "existingPhoneticPair": {
+        "us": "/ɪˈvəʊk/",
+        "uk": "/ɪˈvəʊk/"
+      },
+      "proposedFieldValue": "/ɪˈvoʊk/",
+      "appliedFieldValue": "/ɪˈvoʊk/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/evoke",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ɪˈvəʊk/",
+        "usDisplayed": "/ɪˈvoʊk/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/ɪˈvoʊk/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/evoke",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ɪˈvəʊk/"
+        ],
+        "nameDisplayed": [
+          "/ɪˈvəʊk/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "impoverish-v",
+      "word": "impoverish",
+      "shard": "I",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ɪmˈpɒvərɪʃ/",
+      "existingPhoneticPair": {
+        "us": "/ɪmˈpɒvərɪʃ/",
+        "uk": "/ɪmˈpɒvərɪʃ/"
+      },
+      "proposedFieldValue": "/ɪmˈpɑː.vɚ.ɪʃ/",
+      "appliedFieldValue": "/ɪmˈpɑː.vɚ.ɪʃ/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/impoverish",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ɪmˈpɒv.ər.ɪʃ/",
+        "usDisplayed": "/ɪmˈpɑː.vɚ.ɪʃ/",
+        "otherDictionaryBlocks": []
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/impoverish",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ɪmˈpɒvərɪʃ/"
+        ],
+        "nameDisplayed": [
+          "/ɪmˈpɑːvərɪʃ/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /ɪmˈpɑː.vɚ.ɪʃ/ applied with /ɚ/ preserved exactly; Oxford NAmE /ɪmˈpɑːvərɪʃ/ documented.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "monopolize-v",
+      "word": "monopolize",
+      "shard": "M",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "HELD_EXACT_SOURCE_MISMATCH",
+      "existingFieldValue": "/məˈnɒpəlaɪz/",
+      "existingPhoneticPair": {
+        "us": "/məˈnɒpəlaɪz/",
+        "uk": "/məˈnɒpəlaɪz/"
+      },
+      "proposedFieldValue": "/məˈnɑːpəlaɪz/",
+      "appliedFieldValue": null,
+      "exactCambridgePrimaryMatch": false,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/monopolize",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/məˈnɒp.əl.aɪz/",
+        "usDisplayed": "/məˈnɑː.pəl.aɪz/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/məˈnɑp·əˌlɑɪz/"
+            ]
+          },
+          {
+            "pos": "verb",
+            "uk": [
+              "/məˈnɒpəlaɪz/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/monopolize",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/məˈnɒpəlaɪz/"
+        ],
+        "nameDisplayed": [
+          "/məˈnɑːpəlaɪz/"
+        ]
+      },
+      "notes": "Proposed string /məˈnɑːpəlaɪz/ matches Oxford NAmE, NOT live Cambridge CALD primary entry /məˈnɑː.pəl.aɪz/ (which includes syllable dots). Held unchanged per Cambridge-primary exact-match policy.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "ominous-a",
+      "word": "ominous",
+      "shard": "O",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈɒmɪnəs/",
+      "existingPhoneticPair": {
+        "us": "/ˈɒmɪnəs/",
+        "uk": "/ˈɒmɪnəs/"
+      },
+      "proposedFieldValue": "/ˈɑː.mə.nəs/",
+      "appliedFieldValue": "/ˈɑː.mə.nəs/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/ominous",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈɒm.ɪ.nəs/",
+        "usDisplayed": "/ˈɑː.mə.nəs/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈɑm·ə·nəs/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/ominous",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈɒmɪnəs/"
+        ],
+        "nameDisplayed": [
+          "/ˈɑːmɪnəs/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "opaque-a",
+      "word": "opaque",
+      "shard": "O",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/əʊˈpeɪk/",
+      "existingPhoneticPair": {
+        "us": "/əʊˈpeɪk/",
+        "uk": "/əʊˈpeɪk/"
+      },
+      "proposedFieldValue": "/oʊˈpeɪk/",
+      "appliedFieldValue": "/oʊˈpeɪk/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/opaque",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/əʊˈpeɪk/",
+        "usDisplayed": "/oʊˈpeɪk/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/oʊˈpeɪk/"
+            ]
+          },
+          {
+            "pos": "adjective",
+            "uk": [
+              "/əʊˈpeɪk/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/opaque",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/əʊˈpeɪk/"
+        ],
+        "nameDisplayed": [
+          "/əʊˈpeɪk/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "predominant-a",
+      "word": "predominant",
+      "shard": "P",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/prɪˈdɒmɪnənt/",
+      "existingPhoneticPair": {
+        "us": "/prɪˈdɒmɪnənt/",
+        "uk": "/prɪˈdɒmɪnənt/"
+      },
+      "proposedFieldValue": "/prɪˈdɑː.mə.nənt/",
+      "appliedFieldValue": "/prɪˈdɑː.mə.nənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/predominant",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/prɪˈdɒm.ɪ.nənt/",
+        "usDisplayed": "/prɪˈdɑː.mə.nənt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/prɪˈdɑm·ə·nənt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/predominant",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/prɪˈdɒmɪnənt/"
+        ],
+        "nameDisplayed": [
+          "/prɪˈdɑːmɪnənt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "prone-a",
+      "word": "prone",
+      "shard": "P",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/prəʊn/",
+      "existingPhoneticPair": {
+        "us": "/prəʊn/",
+        "uk": "/prəʊn/"
+      },
+      "proposedFieldValue": "/proʊn/",
+      "appliedFieldValue": "/proʊn/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/prone",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/prəʊn/",
+        "usDisplayed": "/proʊn/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/proʊn/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/prone",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/prəʊn/"
+        ],
+        "nameDisplayed": [
+          "/prəʊn/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "prosper-v",
+      "word": "prosper",
+      "shard": "P",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈprɒspər/",
+      "existingPhoneticPair": {
+        "us": "/ˈprɒspər/",
+        "uk": "/ˈprɒspər/"
+      },
+      "proposedFieldValue": "/ˈprɑː.spɚ/",
+      "appliedFieldValue": "/ˈprɑː.spɚ/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/prosper",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ˈprɒs.pər/",
+        "usDisplayed": "/ˈprɑː.spɚ/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/ˈprɑs·pər/"
+            ]
+          },
+          {
+            "pos": "verb",
+            "uk": [
+              "/ˈprɒspər/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/prosper",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ˈprɒspə(r)/"
+        ],
+        "nameDisplayed": [
+          "/ˈprɑːspər/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /ˈprɑː.spɚ/ applied. UK /ˈprɒspər/ preserved unchanged per approved flattened linking-/r/ policy.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "qualitative-a",
+      "word": "qualitative",
+      "shard": "Q",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "HELD_EXACT_SOURCE_MISMATCH",
+      "existingFieldValue": "/ˈkwɒlɪtətɪv/",
+      "existingPhoneticPair": {
+        "us": "/ˈkwɒlɪtətɪv/",
+        "uk": "/ˈkwɒlɪtətɪv/"
+      },
+      "proposedFieldValue": "/ˈkwɑː.lɪ.teɪ.tɪv/",
+      "appliedFieldValue": null,
+      "exactCambridgePrimaryMatch": false,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/qualitative",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈkwɒl.ɪ.tə.tɪv/",
+        "usDisplayed": "/ˈkwɑː.lə.teɪ.t̬ɪv/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈkwɑl·ɪˌteɪ·t̬ɪv/"
+            ]
+          },
+          {
+            "pos": "adjective",
+            "uk": [
+              "/ˈkwɒlɪtətɪv/"
+            ],
+            "us": [
+              "/ˈkwɒlɪˌteɪtɪv/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/qualitative",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈkwɒlɪtətɪv/"
+        ],
+        "nameDisplayed": [
+          "/ˈkwɑːlɪteɪtɪv/"
+        ]
+      },
+      "notes": "Proposed string /ˈkwɑː.lɪ.teɪ.tɪv/ differs from live Cambridge CALD primary entry /ˈkwɑː.lə.teɪ.t̬ɪv/ (second vowel /ə/ vs /ɪ/ and tapped /t̬/). Oxford NAmE shows /ˈkwɑːlɪteɪtɪv/. Held unchanged per Cambridge-primary exact-match policy.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "robust-a",
+      "word": "robust",
+      "shard": "R",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/rəʊˈbʌst/",
+      "existingPhoneticPair": {
+        "us": "/rəʊˈbʌst/",
+        "uk": "/rəʊˈbʌst/"
+      },
+      "proposedFieldValue": "/roʊˈbʌst/",
+      "appliedFieldValue": "/roʊˈbʌst/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/robust",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/rəʊˈbʌst/",
+        "usDisplayed": "/roʊˈbʌst/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/roʊˈbʌst/"
+            ]
+          },
+          {
+            "pos": "adjective",
+            "uk": [
+              "/rəʊˈbʌst/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/robust",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/rəʊˈbʌst/"
+        ],
+        "nameDisplayed": [
+          "/rəʊˈbʌst/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /oʊ/ matches proposed target; Oxford NAmE uses house /əʊ/ notation for GOAT vowel.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "tolerate-v",
+      "word": "tolerate",
+      "shard": "T",
+      "pos": "v",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈtɒləreɪt/",
+      "existingPhoneticPair": {
+        "us": "/ˈtɒləreɪt/",
+        "uk": "/ˈtɒləreɪt/"
+      },
+      "proposedFieldValue": "/ˈtɑː.lə.reɪt/",
+      "appliedFieldValue": "/ˈtɑː.lə.reɪt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/tolerate",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/ˈtɒl.ər.eɪt/",
+        "usDisplayed": "/ˈtɑː.lə.reɪt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/ˈtɑl·əˌreɪt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/tolerate",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/ˈtɒləreɪt/"
+        ],
+        "nameDisplayed": [
+          "/ˈtɑːləreɪt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "volatile-a",
+      "word": "volatile",
+      "shard": "V",
+      "pos": "adj",
+      "group": "A",
+      "targetField": "phonetic.us",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈvɒlətaɪl/",
+      "existingPhoneticPair": {
+        "us": "/ˈvɒlətaɪl/",
+        "uk": "/ˈvɒlətaɪl/"
+      },
+      "proposedFieldValue": "/ˈvɑː.lə.t̬əl/",
+      "appliedFieldValue": "/ˈvɑː.lə.t̬əl/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/volatile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈvɒl.ə.taɪl/",
+        "usDisplayed": "/ˈvɑː.lə.t̬əl/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈvɑl·ə·t̬əl/"
+            ]
+          },
+          {
+            "pos": "adjective",
+            "uk": [
+              "/ˈvɒlətaɪl/"
+            ],
+            "us": [
+              "/ˈvɑːlətəl/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/volatile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈvɒlətaɪl/"
+        ],
+        "nameDisplayed": [
+          "/ˈvɑːlətl/"
+        ]
+      },
+      "notes": "Cambridge CALD primary US /ˈvɑː.lə.t̬əl/ applied with tapped /t̬/ (U+032C) preserved; Oxford NAmE /ˈvɑːlətl/ documented.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "accomplishment-n",
+      "word": "accomplishment",
+      "shard": "A",
+      "pos": "n",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/əˈkɑːmplɪʃmənt/",
+      "existingPhoneticPair": {
+        "us": "/əˈkɑːmplɪʃmənt/",
+        "uk": "/əˈkɑːmplɪʃmənt/"
+      },
+      "proposedFieldValue": "/əˈkʌm.plɪʃ.mənt/",
+      "appliedFieldValue": "/əˈkʌm.plɪʃ.mənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/accomplishment",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "ukDisplayed": "/əˈkʌm.plɪʃ.mənt/",
+        "usDisplayed": "/əˈkɑːm.plɪʃ.mənt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "noun",
+            "uk": [],
+            "us": [
+              "/əˈkɑm·plɪʃ·mənt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/accomplishment",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "breDisplayed": [
+          "/əˈkʌmplɪʃmənt/"
+        ],
+        "nameDisplayed": [
+          "/əˈkɑːmplɪʃmənt/"
+        ]
+      },
+      "notes": "Protected legacy VERIFIED_COMPLETE record. UK corrected to STRUT /əˈkʌm.plɪʃ.mənt/ (corroborated by Oxford BrE /əˈkʌmplɪʃmənt/). Only phonetic.uk changed; all legacy fields preserved.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "chronological-adj",
+      "word": "chronological",
+      "shard": "C",
+      "pos": "adj",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˌkrɑː.nəˈlɑː.dʒɪ.kəl/",
+      "existingPhoneticPair": {
+        "us": "/ˌkrɑː.nəˈlɑː.dʒɪ.kəl/",
+        "uk": "/ˌkrɑː.nəˈlɑː.dʒɪ.kəl/"
+      },
+      "proposedFieldValue": "/ˌkrɒn.əˈlɒdʒ.ɪ.kəl/",
+      "appliedFieldValue": "/ˌkrɒn.əˈlɒdʒ.ɪ.kəl/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/chronological",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˌkrɒn.əˈlɒdʒ.ɪ.kəl/",
+        "usDisplayed": "/ˌkrɑː.nəˈlɑː.dʒɪ.kəl/",
+        "otherDictionaryBlocks": []
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/chronological",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˌkrɒnəˈlɒdʒɪkl/"
+        ],
+        "nameDisplayed": [
+          "/ˌkrɑːnəˈlɑːdʒɪkl/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "cognizant-adj",
+      "word": "cognizant",
+      "shard": "C",
+      "pos": "adj",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈkɑːɡ.nɪ.zənt/",
+      "existingPhoneticPair": {
+        "us": "/ˈkɑːɡ.nɪ.zənt/",
+        "uk": "/ˈkɑːɡ.nɪ.zənt/"
+      },
+      "proposedFieldValue": "/ˈkɒɡ.nɪ.zənt/",
+      "appliedFieldValue": "/ˈkɒɡ.nɪ.zənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/cognizant",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈkɒɡ.nɪ.zənt/",
+        "usDisplayed": "/ˈkɑːɡ.nɪ.zənt/",
+        "otherDictionaryBlocks": []
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/cognizant",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈkɒɡnɪzənt/"
+        ],
+        "nameDisplayed": [
+          "/ˈkɑːɡnɪzənt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "concomitant-adj",
+      "word": "concomitant",
+      "shard": "C",
+      "pos": "adj",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/kənˈkɑː.mɪ.tənt/",
+      "existingPhoneticPair": {
+        "us": "/kənˈkɑː.mɪ.tənt/",
+        "uk": "/kənˈkɑː.mɪ.tənt/"
+      },
+      "proposedFieldValue": "/kənˈkɒm.ɪ.tənt/",
+      "appliedFieldValue": "/kənˈkɒm.ɪ.tənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/concomitant",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/kənˈkɒm.ɪ.tənt/",
+        "usDisplayed": "/kənˈkɑː.mə.t̬ənt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [
+              "/kənˈkɒm.ɪ.tənt/"
+            ],
+            "us": [
+              "/kənˈkɑː.mə.t̬ənt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/concomitant_1",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/kənˈkɒmɪtənt/"
+        ],
+        "nameDisplayed": [
+          "/kənˈkɑːmɪtənt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "corroborate-v",
+      "word": "corroborate",
+      "shard": "C",
+      "pos": "v",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/kəˈrɑː.bə.reɪt/",
+      "existingPhoneticPair": {
+        "us": "/kəˈrɑː.bə.reɪt/",
+        "uk": "/kəˈrɑː.bə.reɪt/"
+      },
+      "proposedFieldValue": "/kəˈrɒb.ə.reɪt/",
+      "appliedFieldValue": "/kəˈrɒb.ə.reɪt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/corroborate",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "ukDisplayed": "/kəˈrɒb.ə.reɪt/",
+        "usDisplayed": "/kəˈrɑː.bə.reɪt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "verb",
+            "uk": [],
+            "us": [
+              "/kəˈrɑb·əˌreɪt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/corroborate",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/kəˈrɒbəreɪt/"
+        ],
+        "nameDisplayed": [
+          "/kəˈrɑːbəreɪt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "prerogative-n",
+      "word": "prerogative",
+      "shard": "P",
+      "pos": "n",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/prɪˈrɑː.ɡə.tɪv/",
+      "existingPhoneticPair": {
+        "us": "/prɪˈrɑː.ɡə.tɪv/",
+        "uk": "/prɪˈrɑː.ɡə.tɪv/"
+      },
+      "proposedFieldValue": "/prɪˈrɒɡ.ə.tɪv/",
+      "appliedFieldValue": "/prɪˈrɒɡ.ə.tɪv/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/prerogative",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "ukDisplayed": "/prɪˈrɒɡ.ə.tɪv/",
+        "usDisplayed": "/prɪˈrɑː.ɡə.t̬ɪv/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "noun",
+            "uk": [],
+            "us": [
+              "/prɪˈrɑɡ·ə·t̬ɪv/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/prerogative",
+        "httpStatus": 200,
+        "posDisplayed": "noun",
+        "breDisplayed": [
+          "/prɪˈrɒɡətɪv/"
+        ],
+        "nameDisplayed": [
+          "/prɪˈrɑːɡətɪv/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "prominent-adj",
+      "word": "prominent",
+      "shard": "P",
+      "pos": "adj",
+      "group": "B",
+      "targetField": "phonetic.uk",
+      "disposition": "APPLIED",
+      "existingFieldValue": "/ˈprɑː.mɪ.nənt/",
+      "existingPhoneticPair": {
+        "us": "/ˈprɑː.mɪ.nənt/",
+        "uk": "/ˈprɑː.mɪ.nənt/"
+      },
+      "proposedFieldValue": "/ˈprɒm.ɪ.nənt/",
+      "appliedFieldValue": "/ˈprɒm.ɪ.nənt/",
+      "exactCambridgePrimaryMatch": true,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/prominent",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ˈprɒm.ɪ.nənt/",
+        "usDisplayed": "/ˈprɑː.mə.nənt/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ˈprɑm·ə·nənt/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/prominent",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈprɒmɪnənt/"
+        ],
+        "nameDisplayed": [
+          "/ˈprɑːmɪnənt/"
+        ]
+      },
+      "notes": "Exact character-for-character match with live Cambridge CALD primary entry.",
+      "humanSpotCheckNeeded": false
+    },
+    {
+      "id": "dogmatic-a",
+      "word": "dogmatic",
+      "shard": "D",
+      "pos": "adj",
+      "group": "HOLD",
+      "targetField": null,
+      "disposition": "MANDATORY_HOLD",
+      "existingFieldValue": null,
+      "existingPhoneticPair": {
+        "us": "/dɒɡˈmætɪk/",
+        "uk": "/dɒɡˈmætɪk/"
+      },
+      "proposedFieldValue": null,
+      "appliedFieldValue": null,
+      "exactCambridgePrimaryMatch": null,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/dogmatic",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/dɒɡˈmæt.ɪk/",
+        "usDisplayed": "/dɑːɡˈmæt̬.ɪk/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/dɔɡˈmæt̬·ɪk/",
+              "/dɑɡ-/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/dogmatic",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/dɒɡˈmætɪk/"
+        ],
+        "nameDisplayed": [
+          "/dɔːɡˈmætɪk/"
+        ]
+      },
+      "notes": "Mandatory hold per Phase 6C.3.8.13 owner scope. Live Cambridge CALD shows US /dɑːɡˈmæt̬.ɪk/ (no stray dot); Oxford NAmE shows /dɔːɡˈmætɪk/. Pending owner decision.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "impromptu-adj",
+      "word": "impromptu",
+      "shard": "I",
+      "pos": "adj",
+      "group": "HOLD",
+      "targetField": null,
+      "disposition": "MANDATORY_HOLD",
+      "existingFieldValue": null,
+      "existingPhoneticPair": {
+        "us": "/ɪmˈprɑːmp.tuː/",
+        "uk": "/ɪmˈprɑːmp.tuː/"
+      },
+      "proposedFieldValue": null,
+      "appliedFieldValue": null,
+      "exactCambridgePrimaryMatch": null,
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T01:33:00Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/impromptu",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "ukDisplayed": "/ɪmˈprɒmp.tʃuː/",
+        "usDisplayed": "/ɪmˈprɑːmp.tuː/",
+        "otherDictionaryBlocks": [
+          {
+            "pos": "adjective",
+            "uk": [],
+            "us": [
+              "/ɪmˈprɑmp·tu/"
+            ]
+          }
+        ]
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/impromptu_2",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ɪmˈprɒmptjuː/"
+        ],
+        "nameDisplayed": [
+          "/ɪmˈprɑːmptuː/"
+        ]
+      },
+      "notes": "Mandatory hold per Phase 6C.3.8.13 owner scope. Live Cambridge CALD shows UK /ɪmˈprɒmp.tʃuː/; Oxford NAmE/BrE (_2 adjective) shows UK /ɪmˈprɒmptjuː/. Pending owner decision.",
+      "humanSpotCheckNeeded": true
+    }
+  ]
+}

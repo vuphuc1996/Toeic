@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798540209199,
-      "w1Id": "referral-n",
+      "startedAt": 1798594631109,
+      "w1Id": "encompass-v",
       "w1Completed": true,
-      "w2Id": "depositor-n",
-      "w2Word": "depositor",
+      "w2Id": "courtesy-n",
+      "w2Word": "courtesy",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-14slscw1-my8kee4l",
+        "writerId": "tab-jj54v4u0-my9gsumd",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798540209199,
-      "w1Id": "referral-n",
+      "startedAt": 1798594631109,
+      "w1Id": "encompass-v",
       "w1Completed": true,
-      "w2Id": "depositor-n",
-      "w2Word": "depositor",
+      "w2Id": "courtesy-n",
+      "w2Word": "courtesy",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-8blaeet2-my8kejj7",
+        "writerId": "tab-tqg9vku5-my9gszqf",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798540220399,
-      "w1Id": "plumber-n",
+      "startedAt": 1798594642551,
+      "w1Id": "bulk-n",
       "w1Completed": true,
-      "w2Id": "accessibility-n",
-      "w2Word": "accessibility",
+      "w2Id": "briefing-n",
+      "w2Word": "briefing",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-zwitacvs-my8ken6o",
+        "writerId": "tab-woq1xbrz-my9gt3e9",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798540220399,
-      "w1Id": "plumber-n",
+      "startedAt": 1798594642551,
+      "w1Id": "bulk-n",
       "w1Completed": true,
-      "w2Id": "accessibility-n",
-      "w2Word": "accessibility",
+      "w2Id": "briefing-n",
+      "w2Word": "briefing",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-pjx59od3-my8kes7s",
+        "writerId": "tab-3qjunwzm-my9gt8n9",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "harm-n"
+      "w2Id": "estimate-nv"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "teleconference-n"
+      "w2Id": "correspondence-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "boarding-pass-n"
+      "w2Id": "recruitment-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "norm-n"
+      "w2Id": "clandestine-a"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "frugal-a"
+      "w2Id": "foreclosure-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "trigger-v"
+      "w2Id": "invoice-nv"
     }
   ],
   "behaviours": {
