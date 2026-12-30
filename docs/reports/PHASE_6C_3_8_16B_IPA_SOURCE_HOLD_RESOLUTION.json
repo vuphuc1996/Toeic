@@ -1,0 +1,606 @@
+{
+  "phase": "6C.3.8.16B",
+  "title": "IPA Source-Hold Resolution — 13 Remaining Hold Targets & Verified No-Change Reconciliation",
+  "mode": "CONTROLLED_SOURCE_VERIFIED_IMPLEMENTATION",
+  "status": "PARTIAL_WITH_REMAINING_SOURCE_HOLDS",
+  "date": "2026-12-30",
+  "prerequisitePhase": "6C.3.8.16A",
+  "authoritativeInputs": [
+    "docs/reports/PHASE_6C_3_8_15_VOCAB_COMPLETENESS_LEARNING_QUALITY_AUDIT.md",
+    "docs/reports/PHASE_6C_3_8_15_VOCAB_COMPLETENESS_LEARNING_QUALITY_AUDIT.json",
+    "docs/reports/PHASE_6C_3_8_16A_CRITICAL_VOCABULARY_CORRECTIONS.md",
+    "docs/reports/PHASE_6C_3_8_16A_CRITICAL_VOCABULARY_CORRECTIONS.json"
+  ],
+  "reconciliationFormula30Targets": {
+    "correctedTotal": 16,
+    "correctedIn16A": 16,
+    "correctedIn16B": 0,
+    "verifiedNoChangeTotal": 3,
+    "verifiedNoChangeReconciledFrom16A": [
+      "occur-v"
+    ],
+    "verifiedNoChangePromotedIn16B": [
+      "deter-v",
+      "detour-n"
+    ],
+    "holdRemainingTotal": 11,
+    "holdRemainingIds": [
+      "carte-n",
+      "per-diem-n",
+      "perdiem-n",
+      "certificate-of-origin-n",
+      "ductwork-n",
+      "employee-turnover-n",
+      "performance-appraisal-n",
+      "reimbursement-form-n",
+      "tuition-reimbursement-n",
+      "workforce-planning-n",
+      "workplace-safety-n"
+    ],
+    "formulaCheck": "16 + 3 + 11 = 30"
+  },
+  "allowlist13Summary": {
+    "allowlist13Ids": [
+      "deter-v",
+      "detour-n",
+      "carte-n",
+      "per-diem-n",
+      "perdiem-n",
+      "certificate-of-origin-n",
+      "ductwork-n",
+      "employee-turnover-n",
+      "performance-appraisal-n",
+      "reimbursement-form-n",
+      "tuition-reimbursement-n",
+      "workforce-planning-n",
+      "workplace-safety-n"
+    ],
+    "correctedIn16B": 0,
+    "verifiedNoChangeIn16B": 2,
+    "holdRemainingIn16B": 11,
+    "allowlist13FormulaCheck": "0 + 2 + 11 = 13"
+  },
+  "occurVDisposition": {
+    "id": "occur-v",
+    "word": "occur",
+    "shard": "data/vocabulary/O.json",
+    "pos": "v",
+    "runtimePhonetic": {
+      "uk": "/əˈkɜːr/",
+      "us": "/əˈkɜːr/"
+    },
+    "auditStatus": "NEEDS_REVIEW",
+    "auditIssues": [
+      "phonetic_uk_missing"
+    ],
+    "flaggedDefectIn6C3815": "UK pre-consonantal/final non-schwa rhotic /ɜːr/ flag on phonetic.uk",
+    "cambridgePrimary": {
+      "url": "https://dictionary.cambridge.org/dictionary/english/occur",
+      "httpStatus": 200,
+      "ukDisplayedHtml": "/əˈkɜː<span class=\"sp dsp\">r</span>/",
+      "ukFlattenedConvention": "/əˈkɜːr/",
+      "usDisplayedCald": "/əˈkɝː/",
+      "usDisplayedCacd": "/əˈkɜr/"
+    },
+    "oxfordSecondary": {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/occur",
+      "httpStatus": 200,
+      "breDisplayed": "/əˈkɜː(r)/",
+      "nameDisplayed": "/əˈkɜːr/"
+    },
+    "accessDate": "2026-12-30",
+    "decision": "VERIFIED_NO_CHANGE",
+    "runtimeModified": false,
+    "rationale": "Current phonetic.uk (/əˈkɜːr/) is an exact character-for-character match to Cambridge CALD UK /əˈkɜː<span class=\"sp dsp\">r</span>/ under the repository's established flat linking-/r/ convention (consistent with prosper-v, detour-n, caretaker-n, foreclosure-n, shareholder-n). No modification required; excluded phonetic.us (uk===us 933-record backlog) untouched."
+  },
+  "targetVerificationLedger13": [
+    {
+      "id": "deter-v",
+      "word": "deter",
+      "shard": "D",
+      "pos": "v",
+      "runtimePhonetic": {
+        "uk": "/dɪˈtɜːr/",
+        "us": "/dɪˈtɜːr/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "Automated regex flag on word-final /ɜːr/ inside phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deter",
+        "httpStatus": 200,
+        "ukCaldRawHtml": "/dɪˈtɜː<span class=\"sp dsp\">r</span>/",
+        "ukCaldFlattened": "/dɪˈtɜːr/",
+        "ukCbedRawHtml": "/dɪˈtɜː<span class=\"sp dsp\">r</span>/",
+        "usCald": "/dɪˈtɝː/",
+        "usCacd": "/dɪˈtɜr/"
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/deter",
+        "httpStatus": 200,
+        "breDisplayed": "/dɪˈtɜː(r)/",
+        "nameDisplayed": "/dɪˈtɜːr/"
+      },
+      "accessDate": "2026-12-30",
+      "decision": "VERIFIED_NO_CHANGE",
+      "originalIpa": "/dɪˈtɜːr/",
+      "correctedIpa": null,
+      "rationale": "Exact match between runtime phonetic.uk (/dɪˈtɜːr/) and Cambridge CALD/CBED UK (/dɪˈtɜː<span class=\"sp dsp\">r</span>/) flattened under the established flat linking-/r/ policy (Oxford BrE /dɪˈtɜː(r)/ corroborates). Identical structural rule to occur-v. Excluded uk===us phonetic.us (/dɪˈtɜːr/) and stale auditIssues left untouched per Section 7."
+    },
+    {
+      "id": "detour-n",
+      "word": "detour",
+      "shard": "D",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ˈdiː.tɔːr/",
+        "us": "/ˈdiː.tʊr/"
+      },
+      "auditStatus": "VERIFIED_IPA_CAMBRIDGE",
+      "auditIssues": [],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "Automated regex flag on word-final /ɔːr/ inside phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/detour",
+        "httpStatus": 200,
+        "ukCaldRawHtml": "/ˈdiː.tɔː<span class=\"sp dsp\">r</span>/",
+        "ukCaldFlattened": "/ˈdiː.tɔːr/",
+        "usCald": "/ˈdiː.tʊr/",
+        "usCacd": "/ˈdi·tʊər/"
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/detour_1",
+        "httpStatus": 200,
+        "breDisplayed": "/ˈdiːtʊə(r)/",
+        "nameDisplayed": "/ˈdiːtʊr/"
+      },
+      "accessDate": "2026-12-30",
+      "decision": "VERIFIED_NO_CHANGE",
+      "originalIpa": "/ˈdiː.tɔːr/",
+      "correctedIpa": null,
+      "rationale": "Already VERIFIED_IPA_CAMBRIDGE. Both phonetic.uk (/ˈdiː.tɔːr/, flattened Cambridge linking-/r/) and phonetic.us (/ˈdiː.tʊr/) match live Cambridge CALD character-for-character."
+    },
+    {
+      "id": "carte-n",
+      "word": "carte",
+      "shard": "C",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/kɑːrt/",
+        "us": "/kɑːrt/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "Non-linking final non-schwa rhotic /ɑːrt/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/carte",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/a-la-carte?q=carte",
+        "httpStatus": 200,
+        "canonicalEntryFound": false,
+        "redirectedPhraseDisplayed": "à la carte (adverb): UK /ˌælə ˈkɑːt/, US /ˌɑː lə ˈkɑːrt/"
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/carte",
+        "httpStatus": 404,
+        "searchRedirectUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/a-la-carte?q=carte",
+        "redirectedPhraseDisplayed": "BrE /ˌɑː lɑː ˈkɑːt/, NAmE /ˌɑː lɑː ˈkɑːrt/"
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/kɑːrt/",
+      "correctedIpa": null,
+      "rationale": "Neither Cambridge nor Oxford has a standalone noun entry for 'carte' (Cambridge search/lookup redirects to phrase 'à la carte', Oxford returns 404). Section 3 prohibits inferring IPA from another expression or POS."
+    },
+    {
+      "id": "per-diem-n",
+      "word": "per diem",
+      "shard": "P",
+      "pos": "n, adj",
+      "runtimePhonetic": {
+        "uk": "/ˌpɜːr ˈdiː.əm/",
+        "us": "/ˌpɜːr ˈdiː.əm/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːr/ in /ˌpɜːr ˈdiː.əm/",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/per-diem",
+        "httpStatus": 200,
+        "canonicalEntryFound": true,
+        "writtenIpaCount": 0,
+        "audioOnly": true,
+        "audioAssetsObserved": [
+          "/media/english/uk_pron/e/epd/epd22/epd22042.mp3",
+          "/media/english/us_pron/e/eus/eus21/eus21619.mp3"
+        ]
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/per-diem_1",
+        "httpStatus": 200,
+        "breDisplayed": "/ˌpɜː ˈdiːem/",
+        "nameDisplayed": "/ˌpɜːr ˈdiːem/",
+        "supplementalAdverbUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/per-diem_2"
+      },
+      "supplementalEvidenceForFutureReview": "Oxford Learner's Dictionaries (secondary only) lists BrE /ˌpɜː ˈdiːem/ and NAmE /ˌpɜːr ˈdiːem/ (final /em/ diverges from runtime /ˈdiː.əm/); Cambridge provides UK audio epd22042.mp3 without written IPA.",
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ˌpɜːr ˈdiː.əm/",
+      "correctedIpa": null,
+      "rationale": "Cambridge canonical entry omits written IPA (0 pron spans; audio tags only). Per Section 2, Oxford alone does not override the Cambridge primary-source policy, and Oxford's /ˌpɜː ˈdiːem/ diverges in final vowel (/em/ vs /əm/) and syllable dot."
+    },
+    {
+      "id": "perdiem-n",
+      "word": "per diem",
+      "shard": "P",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/pər ˈdiː.əm/",
+        "us": "/pər ˈdiː.əm/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ər/ in /pər ˈdiː.əm/",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/perdiem",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "spellcheckUrl": "https://dictionary.cambridge.org/spellcheck/english/?q=perdiem",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/perdiem",
+        "httpStatus": 404,
+        "searchUrl": "https://www.oxfordlearnersdictionaries.com/spellcheck/english/?q=perdiem"
+      },
+      "supplementalEvidenceForFutureReview": "Hyphenated 'per-diem' exists on Cambridge without written IPA and on Oxford as BrE /ˌpɜː ˈdiːem/ (diverges on initial stress ˌpɜː vs pər and final vowel /em/ vs /əm/).",
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/pər ˈdiː.əm/",
+      "correctedIpa": null,
+      "rationale": "Separate protected record verified independently per Section 3: 'perdiem' has no entry in Cambridge or Oxford, and spaced 'per diem' on Cambridge lacks written IPA while Oxford's /ˌpɜː ˈdiːem/ conflicts on initial stress and vowel."
+    },
+    {
+      "id": "certificate-of-origin-n",
+      "word": "certificate of origin",
+      "shard": "C",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/sərˈtɪf.ə.kət əv ˈɔːr.ə.dʒɪn/",
+        "us": "/sərˈtɪf.ə.kət əv ˈɔːr.ə.dʒɪn/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal /ər/ and intervocalic US-copied /ɔːr/ in compound phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/certificate-of-origin",
+        "httpStatus": 200,
+        "canonicalEntryFound": true,
+        "writtenIpaCount": 0,
+        "audioOnly": true
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/certificate-of-origin",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/sərˈtɪf.ə.kət əv ˈɔːr.ə.dʒɪn/",
+      "correctedIpa": null,
+      "rationale": "Complete compound exists in Cambridge Business English without written IPA (0 pron spans) and is 404 in Oxford; synthetic component concatenation excluded by Section 3."
+    },
+    {
+      "id": "ductwork-n",
+      "word": "ductwork",
+      "shard": "D",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ˈdʌkt.wɜːrk/",
+        "us": "/ˈdʌkt.wɜːrk/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrk/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/ductwork",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "spellcheckUrl": "https://dictionary.cambridge.org/spellcheck/english/?q=ductwork",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/ductwork",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ˈdʌkt.wɜːrk/",
+      "correctedIpa": null,
+      "rationale": "Complete headword 'ductwork' has no entry in Cambridge or Oxford; synthetic component assembly ('duct' + 'work') excluded by Section 3."
+    },
+    {
+      "id": "employee-turnover-n",
+      "word": "employee turnover",
+      "shard": "E",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ɪmˈplɔɪ.iː ˈtɜːrnˌəʊ.və/",
+        "us": "/ɪmˈplɔɪ.iː ˈtɜːrnˌoʊ.vər/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrn/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/employee-turnover",
+        "httpStatus": 200,
+        "canonicalEntryFound": true,
+        "writtenIpaCount": 0,
+        "audioOnly": true
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/employee-turnover",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ɪmˈplɔɪ.iː ˈtɜːrnˌəʊ.və/",
+      "correctedIpa": null,
+      "rationale": "Complete compound exists in Cambridge Business English without written IPA (0 pron spans) and is 404 in Oxford; concatenating 'employee' + 'turnover' excluded by Section 3."
+    },
+    {
+      "id": "performance-appraisal-n",
+      "word": "performance appraisal",
+      "shard": "P",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/pərˈfɔː.məns əˈpreɪ.zəl/",
+        "us": "/pərˈfɔːr.məns əˈpreɪ.zəl/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ər/ in /pərˈfɔː.məns/",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/performance-appraisal",
+        "httpStatus": 200,
+        "canonicalEntryFound": true,
+        "writtenIpaCount": 0,
+        "audioOnly": true
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/performance-appraisal",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/pərˈfɔː.məns əˈpreɪ.zəl/",
+      "correctedIpa": null,
+      "rationale": "Complete compound exists in Cambridge Business English without written IPA (0 pron spans) and is 404 in Oxford; component assembly excluded by Section 3."
+    },
+    {
+      "id": "reimbursement-form-n",
+      "word": "reimbursement form",
+      "shard": "R",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ˌriː.ɪmˈbɜːrs.mənt fɔːm/",
+        "us": "/ˌriː.ɪmˈbɜːrs.mənt fɔːrm/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrs/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/reimbursement-form",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "spellcheckUrl": "https://dictionary.cambridge.org/spellcheck/english/?q=reimbursement+form",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/reimbursement-form",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ˌriː.ɪmˈbɜːrs.mənt fɔːm/",
+      "correctedIpa": null,
+      "rationale": "Complete compound has no whole-headword entry in Cambridge or Oxford; synthetic component assembly excluded by Section 3."
+    },
+    {
+      "id": "tuition-reimbursement-n",
+      "word": "tuition reimbursement",
+      "shard": "T",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/",
+        "us": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrs/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/tuition-reimbursement",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "spellcheckUrl": "https://dictionary.cambridge.org/spellcheck/english/?q=tuition+reimbursement",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tuition-reimbursement",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/tuːˈɪʃ.ən ˌriː.ɪmˈbɜːrs.mənt/",
+      "correctedIpa": null,
+      "rationale": "Complete compound has no whole-headword entry in Cambridge or Oxford (component 'tuition' also diverges UK /tʃuː/ vs US /tuː/); synthetic assembly excluded by Section 3."
+    },
+    {
+      "id": "workforce-planning-n",
+      "word": "workforce planning",
+      "shard": "W",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ˈwɜːrk.fɔːs ˈplæn.ɪŋ/",
+        "us": "/ˈwɜːrk.fɔːrs ˈplæn.ɪŋ/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrk/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/workforce-planning",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "spellcheckUrl": "https://dictionary.cambridge.org/spellcheck/english/?q=workforce+planning",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/workforce-planning",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ˈwɜːrk.fɔːs ˈplæn.ɪŋ/",
+      "correctedIpa": null,
+      "rationale": "Complete compound has no whole-headword entry in Cambridge or Oxford; synthetic assembly excluded by Section 3."
+    },
+    {
+      "id": "workplace-safety-n",
+      "word": "workplace safety",
+      "shard": "W",
+      "pos": "n",
+      "runtimePhonetic": {
+        "uk": "/ˈwɜːrk.pleɪs ˈseɪf.ti/",
+        "us": "/ˈwɜːrk.pleɪs ˈseɪf.ti/"
+      },
+      "auditStatus": "NEEDS_REVIEW",
+      "auditIssues": [
+        "phonetic_uk_missing"
+      ],
+      "flaggedField": "phonetic.uk",
+      "flaggedDefect": "UK pre-consonantal rhotic /ɜːrk/ in phonetic.uk",
+      "cambridgePrimary": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/workplace-safety",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/safety?q=workplace-safety",
+        "httpStatus": 200,
+        "canonicalEntryFound": false
+      },
+      "oxfordSecondary": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/workplace-safety",
+        "httpStatus": 404
+      },
+      "accessDate": "2026-12-30",
+      "decision": "HOLD",
+      "originalIpa": "/ˈwɜːrk.pleɪs ˈseɪf.ti/",
+      "correctedIpa": null,
+      "rationale": "Complete compound has no whole-headword entry in Cambridge (redirects to single word 'safety') or Oxford (404); synthetic assembly excluded by Section 3."
+    }
+  ],
+  "priorBaselinePreservation": {
+    "totalRecords": 2454,
+    "uniqueRecordIds": 2454,
+    "totalSenses": 2619,
+    "totalExamples": 2620,
+    "multiSenseCoverage": "158/158",
+    "priorP0MultiSensePreserved": "40/40",
+    "priorP1MultiSensePreserved": "70/70",
+    "priorEdgeCasesPreserved": "3/3",
+    "priorDateNvP2Preserved": "1/1",
+    "phase16aCoerceVP0Preserved": "1/1",
+    "phase16aIpaCorrectionsPreserved": "16/16",
+    "phase6c3813And13cIpaCorrectionsPreserved": "31/31",
+    "preExistingUntouchedMandatoryHolds": [
+      "dogmatic-a",
+      "impromptu-adj"
+    ],
+    "distinctProtectedPerDiemRecordsIntact": [
+      "per-diem-n",
+      "perdiem-n"
+    ]
+  },
+  "filesModifiedAndChecksums": {
+    "runtimeDataShardsModified": 0,
+    "manifestModified": false,
+    "qaFilesModified": 0,
+    "runtimeCodeModified": 0,
+    "swJsVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "newDeliverablesCreated": [
+      "docs/reports/PHASE_6C_3_8_16B_IPA_SOURCE_HOLD_RESOLUTION.md",
+      "docs/reports/PHASE_6C_3_8_16B_IPA_SOURCE_HOLD_RESOLUTION.json"
+    ],
+    "verifiedUnchangedChecksums": {
+      "manifestJsonSha1": "382c66cf50a3c929ad25ad64e6513294d67497c8",
+      "manifestJsonSha256": "cbdb418fd4fceb274a2c09934c20f52bd6a5b99887769de05ca85d387c70af15",
+      "dataTree92Sha256": "777b51390b8b79322c0272a23772045555b3753962f65b5657d0c3720a28e858",
+      "audio13Sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+      "candidateShards12Sha1": {
+        "A.json": "859c8cda703397e95b41a53244aee34f43da0c1f",
+        "C.json": "4ff4aebfbcc39c612bcd35aec0c0611ba0c90739",
+        "D.json": "c55591fa2faefa9cff774d471b969816bff39a0b",
+        "E.json": "7f72064c79b80ff0e2dc76e366d1327d807eabb5",
+        "F.json": "5a19da5964e78ab5140eb06443990c1fce051c1e",
+        "O.json": "a4f64e0b12bb9d662a751d8ac34610f0b41eaaee",
+        "P.json": "31e2967aa9ad9a1506dfd94904c6f666af423d0e",
+        "R.json": "b3747b2f4d13a3e6da7280925989d2ead1d991c9",
+        "S.json": "35ea58e49633dab93143767cb27113bc4e52e7e0",
+        "T.json": "edfa944be90dde6bc3d1afeb89bb0bfa79452537",
+        "U.json": "de50a03d4bbf2947ae822300452564cd3b13ba6d",
+        "W.json": "b392aaa542b2d7e1da7597a356d7423638d0df39"
+      }
+    }
+  },
+  "verificationResults": {
+    "build": "PASS",
+    "lint": "PASS (25 runtime, 71 qa, 5 core json, 0 warnings, 0 errors)",
+    "manifestAndDataIntegrity": "PASS (92 data files, 91/91 manifest SHA-1 matches, self_excluded=true, 13 audio files)",
+    "dedicated16bAndRegressionValidation": "PASS (13/13 allowlist verified, occur-v verified no change, 16/16 16A intact, 31/31 6C.3.8.13/13C intact, coerce-v intact, 158/158 multi-sense intact)",
+    "existingQaSuites": "28/28 PASS (0 failed, 0 skipped; executed non-destructively across two sequential command invocations after npm run qa exceeded the single-command 360s shell timeout during test_flashcard_learning_flow)",
+    "limitations": [
+      "Cambridge Dictionary displays audio players only without written IPA spans on per-diem, certificate-of-origin, employee-turnover, and performance-appraisal.",
+      "Cambridge and Oxford lack canonical standalone entries for carte, perdiem, ductwork, reimbursement-form, tuition-reimbursement, workforce-planning, and workplace-safety.",
+      "Oxford cannot override Cambridge primary policy when Cambridge lacks written IPA, and Oxford /ˌpɜː ˈdiːem/ diverges from runtime /ˈdiː.əm/."
+    ]
+  },
+  "outOfScopePreservation": {
+    "runtimeModified": "NONE",
+    "swJsPreserved": "toeic-workspace-shell-v2.96.18-r27",
+    "learnerDataModified": "NONE",
+    "governanceModified": "NONE",
+    "excludedBacklogsModified": "NONE"
+  },
+  "gitAndReleaseStatus": {
+    "gitAvailable": false,
+    "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+    "gitCommitPush": "NOT_EXECUTED",
+    "githubActions": "NOT_EXECUTED",
+    "pagesDeployment": "NOT_EXECUTED",
+    "learnerRelease": "NOT_EXECUTED"
+  }
+}
