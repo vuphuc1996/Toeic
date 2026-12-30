@@ -1,6 +1,6 @@
 # QA Report (Node Playwright)
 
-- Server port: 45846
+- Server port: 26206
 - Viewports checked: 15
 - Routes per viewport: 16
 - Flashcards reload repetitions: 6

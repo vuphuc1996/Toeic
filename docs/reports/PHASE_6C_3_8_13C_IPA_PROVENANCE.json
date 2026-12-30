@@ -1,0 +1,140 @@
+{
+  "phase": "6C.3.8.13C",
+  "title": "Final Three Vocabulary IPA Corrections Provenance",
+  "status": "PASS",
+  "accessDate": "2026-12-29",
+  "accessMethod": "Fresh direct HTTP GET to canonical Cambridge Dictionary and Oxford Learner's Dictionaries entry pages (HTTP 200)",
+  "previousProvenancePreserved": [
+    "docs/reports/VOCAB_IPA_PROVENANCE.json",
+    "docs/reports/PHASE_6C_3_8_13_VOCAB_IPA_PROVENANCE.json"
+  ],
+  "baseline": {
+    "manifestSha256Before": "023cfd297b27cf9b801c47920fd7ee35287d0975565ebb498c9ddd84189a9526",
+    "manifestSha1Before": "475e63c89ab29c953e881a5d59ff9ff27c1d0c85",
+    "manifestSha256After": "09b7cdda7b03392b21dfca54ea69a30b4ff5396d0e80b191616bc353fbbced2c",
+    "manifestSha1After": "a87a007b7296b174dda215a84223de3ba62f8a3f",
+    "dataTreeSha256Before": "36ff4ebc7bc8c8c005fce162f07857b28af9f02ea081e7ce61eb908850af207e",
+    "dataTreeSha256After": "53f598f91cf0e6e91696eb064500e4f45301e8d1334687e1ea8d826d62f4fa5e",
+    "dataTreeFileCount": 92,
+    "vocabDir65Sha256Before": "280ef54127a4dbdee81fbb2b377745b19cf7f47ce088633857be1af9be2d2e56",
+    "vocabDir65Sha256After": "65d8752186257b995cd6510ed14bc57169a9fe878b0d9bb4bbd7ebc75dfaf383",
+    "shards26AggregateSha256After": "2e6da21f6ea16fd6295e6fb7ae17795517853d97f9106fbaf2cf602ec16440d5",
+    "pJsonSha1Unchanged": "b95b9cef7e58a4d81a7aca745a52befe424a997c"
+  },
+  "entries": [
+    {
+      "id": "docile-a",
+      "word": "docile",
+      "shard": "D",
+      "path": "data/vocabulary/D.json",
+      "pos": "adjective",
+      "targetField": "phonetic.us",
+      "oldRuntimeValue": "/ˈdəʊsaɪl/",
+      "newRuntimeValue": "/ˈdɑː.səl/",
+      "phoneticUkUnchanged": "/ˈdəʊsaɪl/",
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T02:29:30.744Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/docile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "usDisplayed": "/ˈdɑː.səl/",
+        "ukDisplayed": "/ˈdəʊ.saɪl/",
+        "usRawHtml": "ˈdɑː.s<span class=\"sp dsp\">ə</span>l",
+        "exactCodePointMatch": true
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/docile",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈdəʊsaɪl/"
+        ],
+        "nameDisplayed": [
+          "/ˈdɑːsl/"
+        ]
+      },
+      "sourceConfidence": "HIGH (live direct canonical HTTP 200 entry, exact Unicode code-point match)",
+      "humanSpotCheckNote": "Cambridge CALD superscript schwa flattened to /ˈdɑː.səl/ per repo convention; Oxford NAmE /ˈdɑːsl/ documented as secondary variant.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "monopolize-v",
+      "word": "monopolize",
+      "shard": "M",
+      "path": "data/vocabulary/M.json",
+      "pos": "verb",
+      "targetField": "phonetic.us",
+      "oldRuntimeValue": "/məˈnɒpəlaɪz/",
+      "newRuntimeValue": "/məˈnɑː.pəl.aɪz/",
+      "phoneticUkUnchanged": "/məˈnɒpəlaɪz/",
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T02:29:31.330Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/monopolize",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "usDisplayed": "/məˈnɑː.pəl.aɪz/",
+        "ukDisplayed": "/məˈnɒp.əl.aɪz/",
+        "usRawHtml": "məˈnɑː.p<span class=\"sp dsp\">ə</span>l.aɪz",
+        "exactCodePointMatch": true
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/monopolize",
+        "httpStatus": 200,
+        "posDisplayed": "verb",
+        "breDisplayed": [
+          "/məˈnɒpəlaɪz/"
+        ],
+        "nameDisplayed": [
+          "/məˈnɑːpəlaɪz/"
+        ]
+      },
+      "sourceConfidence": "HIGH (live direct canonical HTTP 200 entry, exact Unicode code-point match)",
+      "humanSpotCheckNote": "Cambridge CALD primary /məˈnɑː.pəl.aɪz/ (superscript schwa flattened) applied; Oxford NAmE /məˈnɑːpəlaɪz/ documented as secondary variant.",
+      "humanSpotCheckNeeded": true
+    },
+    {
+      "id": "qualitative-a",
+      "word": "qualitative",
+      "shard": "Q",
+      "path": "data/vocabulary/Q.json",
+      "pos": "adjective",
+      "targetField": "phonetic.us",
+      "oldRuntimeValue": "/ˈkwɒlɪtətɪv/",
+      "newRuntimeValue": "/ˈkwɑː.lə.teɪ.t̬ɪv/",
+      "phoneticUkUnchanged": "/ˈkwɒlɪtətɪv/",
+      "accessDate": "2026-12-29",
+      "accessedAtUtc": "2026-12-30T02:29:31.928Z",
+      "primarySource": {
+        "dictionary": "Cambridge Dictionary (Cambridge Advanced Learner's Dictionary)",
+        "canonicalUrl": "https://dictionary.cambridge.org/dictionary/english/qualitative",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "usDisplayed": "/ˈkwɑː.lə.teɪ.t̬ɪv/",
+        "ukDisplayed": "/ˈkwɒl.ɪ.tə.tɪv/",
+        "usRawHtml": "ˈkwɑː.lə.teɪ.t̬ɪv",
+        "exactCodePointMatch": true
+      },
+      "secondarySource": {
+        "dictionary": "Oxford Learner's Dictionaries",
+        "canonicalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/qualitative",
+        "httpStatus": 200,
+        "posDisplayed": "adjective",
+        "breDisplayed": [
+          "/ˈkwɒlɪtətɪv/"
+        ],
+        "nameDisplayed": [
+          "/ˈkwɑːlɪteɪtɪv/"
+        ]
+      },
+      "sourceConfidence": "HIGH (live direct canonical HTTP 200 entry, exact Unicode code-point match)",
+      "humanSpotCheckNote": "Cambridge CALD primary /ˈkwɑː.lə.teɪ.t̬ɪv/ with tapped /t̬/ (U+032C) preserved; Oxford NAmE /ˈkwɑːlɪteɪtɪv/ documented as secondary variant.",
+      "humanSpotCheckNeeded": true
+    }
+  ]
+}
