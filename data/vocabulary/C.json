@@ -7020,9 +7020,14 @@
       },
       "examples": [
         {
+          "en": "The automated billing dashboard is a useful complement to our monthly audit reports.",
+          "vi": "Bảng điều khiển lập hóa đơn tự động là một phần bổ trợ hữu ích cho các báo cáo kiểm toán hằng tháng của chúng tôi.",
+          "sense_index": 0
+        },
+        {
           "en": "The two services complement each other.",
           "vi": "Hai dịch vụ bổ trợ cho nhau.",
-          "sense_index": 0
+          "sense_index": 1
         }
       ],
       "collocations": [
