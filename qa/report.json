@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798624500707,
-      "w1Id": "epitome-n",
+      "startedAt": 1798625682533,
+      "w1Id": "deprive-v",
       "w1Completed": true,
-      "w2Id": "failure-n",
-      "w2Word": "failure",
+      "w2Id": "transient-a",
+      "w2Word": "transient",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-bcq1hgt9-my9yl203",
+        "writerId": "tab-9x904rv2-my9zadnq",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798624500707,
-      "w1Id": "epitome-n",
+      "startedAt": 1798625682533,
+      "w1Id": "deprive-v",
       "w1Completed": true,
-      "w2Id": "failure-n",
-      "w2Word": "failure",
+      "w2Id": "transient-a",
+      "w2Word": "transient",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-fh8bp0e6-my9yl7ac",
+        "writerId": "tab-8k3sxyhk-my9zaj7r",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798624511726,
-      "w1Id": "acknowledge-v",
+      "startedAt": 1798625694025,
+      "w1Id": "prohibitive-adj",
       "w1Completed": true,
-      "w2Id": "progress-v",
-      "w2Word": "progress",
+      "w2Id": "onboarding-n",
+      "w2Word": "onboarding",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-u3csbs3a-my9ylapm",
+        "writerId": "tab-hxuk4s6u-my9zamu2",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798624511726,
-      "w1Id": "acknowledge-v",
+      "startedAt": 1798625694025,
+      "w1Id": "prohibitive-adj",
       "w1Completed": true,
-      "w2Id": "progress-v",
-      "w2Word": "progress",
+      "w2Id": "onboarding-n",
+      "w2Word": "onboarding",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-kabuo5zh-my9ylfuj",
+        "writerId": "tab-d7zz81am-my9zas2r",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "enqueue-v"
+      "w2Id": "faulty-adj"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "maximize-v"
+      "w2Id": "frivolous-a"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "bleak-a"
+      "w2Id": "trustee-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "destitute-a"
+      "w2Id": "volume-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "bookkeeping-n"
+      "w2Id": "building-inspection-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "designation-n"
+      "w2Id": "smoke-detector-n"
     }
   ],
   "behaviours": {
