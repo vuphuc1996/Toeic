@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798594631109,
-      "w1Id": "encompass-v",
+      "startedAt": 1798596040035,
+      "w1Id": "bellhop-n",
       "w1Completed": true,
-      "w2Id": "courtesy-n",
-      "w2Word": "courtesy",
+      "w2Id": "consumer-n",
+      "w2Word": "consumer",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-jj54v4u0-my9gsumd",
+        "writerId": "tab-ou3wug5k-my9hn24i",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798594631109,
-      "w1Id": "encompass-v",
+      "startedAt": 1798596040035,
+      "w1Id": "bellhop-n",
       "w1Completed": true,
-      "w2Id": "courtesy-n",
-      "w2Word": "courtesy",
+      "w2Id": "consumer-n",
+      "w2Word": "consumer",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-tqg9vku5-my9gszqf",
+        "writerId": "tab-i1f51ll8-my9hn6xj",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798594642551,
-      "w1Id": "bulk-n",
+      "startedAt": 1798596051507,
+      "w1Id": "deliberation-n",
       "w1Completed": true,
-      "w2Id": "briefing-n",
-      "w2Word": "briefing",
+      "w2Id": "voucher-n",
+      "w2Word": "voucher",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-woq1xbrz-my9gt3e9",
+        "writerId": "tab-8ppeyy0z-my9hnaot",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798594642551,
-      "w1Id": "bulk-n",
+      "startedAt": 1798596051507,
+      "w1Id": "deliberation-n",
       "w1Completed": true,
-      "w2Id": "briefing-n",
-      "w2Word": "briefing",
+      "w2Id": "voucher-n",
+      "w2Word": "voucher",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-3qjunwzm-my9gt8n9",
+        "writerId": "tab-33iqkn0n-my9hnfr5",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "estimate-nv"
+      "w2Id": "heating-n"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "correspondence-n"
+      "w2Id": "accountant-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "recruitment-n"
+      "w2Id": "convenience-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "clandestine-a"
+      "w2Id": "overcast-adj"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "foreclosure-n"
+      "w2Id": "compliant-a"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "invoice-nv"
+      "w2Id": "ephemeral-a"
     }
   ],
   "behaviours": {
