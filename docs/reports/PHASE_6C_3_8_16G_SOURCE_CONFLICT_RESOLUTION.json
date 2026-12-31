@@ -1,0 +1,3668 @@
+{
+  "phase": "6C.3.8.16G",
+  "title": "41 Original Source-Conflict Resolution",
+  "mode": "CONTROLLED_SOURCE_CONFLICT_VERIFICATION_AND_CONDITIONAL_IMPLEMENTATION",
+  "status": "PARTIAL_WITH_SOURCE_AND_SCHEMA_HOLDS",
+  "date": "2026-12-30",
+  "authoritativeInputs": [
+    "docs/reports/PHASE_6C_3_8_16C_IDENTICAL_IPA_FORENSIC_AUDIT.md",
+    "docs/reports/PHASE_6C_3_8_16C_IDENTICAL_IPA_FORENSIC_AUDIT.json",
+    "docs/reports/PHASE_6C_3_8_16D_WAVE_A_140_IPA_FIELD_CORRECTIONS.md",
+    "docs/reports/PHASE_6C_3_8_16D_WAVE_A_140_IPA_FIELD_CORRECTIONS.json",
+    "docs/reports/PHASE_6C_3_8_16E_WAVE_B_SUSPICIOUS_IPA_VERIFICATION.md",
+    "docs/reports/PHASE_6C_3_8_16E_WAVE_B_SUSPICIOUS_IPA_VERIFICATION.json",
+    "docs/reports/PHASE_6C_3_8_16F_WAVE_C_UNVERIFIED_IPA_RESOLUTION.md",
+    "docs/reports/PHASE_6C_3_8_16F_WAVE_C_UNVERIFIED_IPA_RESOLUTION.json",
+    "docs/reports/PHASE_6C_3_8_16A_CRITICAL_VOCABULARY_CORRECTIONS.json",
+    "docs/reports/PHASE_6C_3_8_16B_IPA_SOURCE_HOLD_RESOLUTION.json"
+  ],
+  "allowlistReconciliation": {
+    "sourceClassification": "HOLD_SOURCE_CONFLICT",
+    "initialTargets": 41,
+    "uniqueIds": 41,
+    "baselineDriftCount": 0,
+    "formula": "2 CORRECTED + 5 VERIFIED_NO_CHANGE + 6 HOLD_SCHEMA_REPRESENTATION + 3 HOLD_SOURCE_CONFLICT + 10 HOLD_NO_WRITTEN_IPA + 15 HOLD_NO_STANDALONE_ENTRY = 41",
+    "corrected": 2,
+    "verifiedNoChange": 5,
+    "holdTotal": 34,
+    "dispositionCounts": {
+      "HOLD_NO_STANDALONE_ENTRY": 15,
+      "HOLD_SOURCE_CONFLICT": 3,
+      "HOLD_NO_WRITTEN_IPA": 10,
+      "HOLD_SCHEMA_REPRESENTATION": 6,
+      "VERIFIED_NO_CHANGE": 5,
+      "CORRECTED": 2
+    },
+    "original16CSubTypeCounts": {
+      "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY": 16,
+      "CAMBRIDGE_NO_WRITTEN_IPA": 19,
+      "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD": 6
+    },
+    "primaryConflictTypeCounts": {
+      "NO_STANDALONE_HEADWORD": 14,
+      "CAMBRIDGE_OXFORD_PRONUNCIATION_CONFLICT": 2,
+      "AUDIO_ONLY_NO_WRITTEN_IPA": 16,
+      "MULTI_POS_HETERONYM": 6,
+      "REDIRECT_OR_MISSING_ENTRY": 2,
+      "TRANSCRIPTION_CONVENTION_CONFLICT": 1
+    },
+    "subTypeByDecisionCrossTab": {
+      "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY__HOLD_NO_STANDALONE_ENTRY": 15,
+      "CAMBRIDGE_NO_WRITTEN_IPA__HOLD_SOURCE_CONFLICT": 3,
+      "CAMBRIDGE_NO_WRITTEN_IPA__HOLD_NO_WRITTEN_IPA": 10,
+      "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD__HOLD_SCHEMA_REPRESENTATION": 6,
+      "CAMBRIDGE_NO_WRITTEN_IPA__VERIFIED_NO_CHANGE": 5,
+      "CAMBRIDGE_NO_WRITTEN_IPA__CORRECTED": 1,
+      "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY__CORRECTED": 1
+    },
+    "idsByDisposition": {
+      "HOLD_NO_STANDALONE_ENTRY": [
+        "access-badge-n",
+        "access-panel-n",
+        "agenda-item-n",
+        "applicant-pool-n",
+        "building-inspection-n",
+        "building-maintenance-n",
+        "cancellation-fee-n",
+        "capacity-utilization-n",
+        "connecting-flight-n",
+        "consignment-agreement-n",
+        "itinerary-change-n",
+        "maintenance-log-n",
+        "packaging-line-n",
+        "roof-leak-n",
+        "warranty-claim-n"
+      ],
+      "HOLD_SOURCE_CONFLICT": [
+        "accounts-payable-n",
+        "accounts-receivable-n",
+        "pay-stub-n"
+      ],
+      "HOLD_NO_WRITTEN_IPA": [
+        "accrued-interest-n",
+        "aisle-seat-n",
+        "breakout-session-n",
+        "bulk-discount-n",
+        "cash-advance-n",
+        "criteria-n",
+        "customs-clearance-n",
+        "customs-declaration-n",
+        "cycle-count-n",
+        "packing-list-n"
+      ],
+      "HOLD_SCHEMA_REPRESENTATION": [
+        "advocate-vn",
+        "affiliate-n",
+        "aggregate-nv",
+        "attribute-nv",
+        "delegate-v",
+        "discount-nv"
+      ],
+      "VERIFIED_NO_CHANGE": [
+        "audit-trail-n",
+        "bill-of-lading-n",
+        "billable-adj",
+        "checkup-n",
+        "customs-n"
+      ],
+      "CORRECTED": [
+        "kickoff-n",
+        "offsite-adj"
+      ]
+    },
+    "overlapsWithProtectedSets": {
+      "valid206": 0,
+      "variant48": 0,
+      "waveA140": 0,
+      "waveB158": 0,
+      "waveC340": 0,
+      "waveAHolds3": 0,
+      "waveBHolds23": 0,
+      "waveCHolds8": 0,
+      "phase16ACorrected16": 0,
+      "phase16BHolds11": 0,
+      "phase16BVnc3": 0,
+      "mandatoryHolds4": 0,
+      "coerceV": 0,
+      "dateNv": 0
+    }
+  },
+  "sourceCoverageAndRateLimit": {
+    "cambridge": {
+      "targetsQueried": 41,
+      "sequentialDelayMs": 600,
+      "http429Count": 0,
+      "withIpaBlocks": 0,
+      "audioOnlyNoWrittenIpa": 24,
+      "redirectedToHome": 14,
+      "noIpaNoAudio": 3
+    },
+    "oxford": {
+      "urlsQueried": 43,
+      "sequentialDelayMs": 650,
+      "http429Count": 0,
+      "http200Matches": 0,
+      "breakdownNote": "35 non-heteronym lookups + 3 hyphenated alternates + 6 heteronym lookups across 41 records (43 cached keys)"
+    }
+  },
+  "fieldChangeSummary": {
+    "uniqueRecordsCorrected": 2,
+    "correctedIds": [
+      "kickoff-n",
+      "offsite-adj"
+    ],
+    "ukOnlyRecords": 0,
+    "usOnlyRecords": 0,
+    "bothFieldsRecords": 2,
+    "ukFieldsChanged": 2,
+    "usFieldsChanged": 2,
+    "totalIndividualIpaFieldChanges": 4,
+    "byteIdenticalUkUsAll2454Before": 1139,
+    "byteIdenticalUkUsAll2454After": 1137,
+    "byteIdenticalUkUsCohort933Before": 722,
+    "byteIdenticalUkUsCohort933After": 720,
+    "recordsTurnedDistinct": 2,
+    "recordsCorrectedStayingIdentical": 0
+  },
+  "schemaRepresentationFindings": {
+    "affectedCount": 6,
+    "runtimeRendererCitation": "assets/js/modules/shared.js:314",
+    "runtimeRendererPattern": "${esc(w.phonetic?.us||'')} ${w.phonetic?.uk&&w.phonetic.uk!==w.phonetic?.us?`· UK ${esc(w.phonetic.uk)}`:''}",
+    "finding": "Vocabulary records store a single top-level phonetic.{us,uk} object with no sense-level or POS-level IPA array, and the dictionary renderer displays only one US/UK phonetic pair per record. Splitting multi-POS entries or adding sense-level IPA requires an explicit schema/UI change outside Phase 16G scope.",
+    "records": [
+      {
+        "id": "advocate-vn",
+        "word": "advocate",
+        "shard": "A",
+        "pos": [
+          "v",
+          "n"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/ˈæd.və.keɪt/",
+          "us": "/ˈæd.və.keɪt/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/advocate",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/advocate",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "advocate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈæd.və.keɪt/"
+              ],
+              "us": [
+                "/ˈæd.və.keɪt/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "advocate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈæd.və.kət/"
+              ],
+              "us": [
+                "/ˈæd.və.kət/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "advocate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæd·vəˌkeɪt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": null,
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæd·və·kə·si/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": null,
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæd·və·kət/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "advocate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈædvəkeɪt/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "advocate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈædvəkət/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/advocate",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "advocate",
+          "pos": [
+            "noun",
+            "verb",
+            "noun"
+          ],
+          "uk": [
+            "/ˈædvəkət/"
+          ],
+          "us": [
+            "/ˈædvəkət/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (verb:UK=/ˈæd.və.keɪt/,US=/ˈæd.və.keɪt/; noun:UK=/ˈæd.və.kət/,US=/ˈæd.və.kət/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      },
+      {
+        "id": "affiliate-n",
+        "word": "affiliate",
+        "shard": "A",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/əˈfɪl.i.ət/",
+          "us": "/əˈfɪl.i.ət/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/affiliate",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/affiliate",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "affiliate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/əˈfɪl.i.eɪt/"
+              ],
+              "us": [
+                "/əˈfɪl.i.eɪt/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "affiliate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/əˈfɪl.i.ət/"
+              ],
+              "us": [
+                "/əˈfɪl.i.ət/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "affiliate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [],
+              "us": [
+                "/əˈfɪl·iˌeɪt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": null,
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/əˌfɪl·iˈeɪ·ʃən/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "affiliate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/əˈfɪl·i·ət, -ˌeɪt/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "affiliate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/əˈfɪliət/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "affiliate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/əˈfɪlieɪt/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affiliate",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "affiliate",
+          "pos": [
+            "verb",
+            "noun",
+            "noun"
+          ],
+          "uk": [
+            "/əˈfɪlieɪt/",
+            "/əˈfɪlieɪts/",
+            "/əˈfɪlieɪtɪd/",
+            "/əˈfɪlieɪtɪŋ/"
+          ],
+          "us": [
+            "/əˈfɪlieɪt/",
+            "/əˈfɪlieɪts/",
+            "/əˈfɪlieɪtɪd/",
+            "/əˈfɪlieɪtɪŋ/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (verb:UK=/əˈfɪl.i.eɪt/,US=/əˈfɪl.i.eɪt/; noun:UK=/əˈfɪl.i.ət/,US=/əˈfɪl.i.ət/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      },
+      {
+        "id": "aggregate-nv",
+        "word": "aggregate",
+        "shard": "A",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/ˈæɡ.rə.ɡət/",
+          "us": "/ˈæɡ.rə.ɡət/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/aggregate",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/aggregate",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "aggregate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈæɡ.rɪ.ɡət/"
+              ],
+              "us": [
+                "/ˈæɡ.rə.ɡət/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "aggregate",
+              "pos": [
+                "adjective"
+              ],
+              "uk": [
+                "/ˈæɡ.rɪ.ɡət/"
+              ],
+              "us": [
+                "/ˈæɡ.rə.ɡət/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "aggregate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈæɡ.rɪ.ɡeɪt/"
+              ],
+              "us": [
+                "/ˈæɡ.rə.ɡeɪt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "aggregate",
+              "pos": [
+                "adjective"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæɡ·rɪ·ɡət/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": null,
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæɡ·rɪ·ɡət/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": null,
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˌæɡ·rɪˈɡeɪˈʃən/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "aggregate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæɡ·rɪˌɡeɪt/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "aggregate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈæɡrɪɡət/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "aggregate",
+              "pos": [
+                "adjective"
+              ],
+              "uk": [
+                "/ˈæɡrɪɡət/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "aggregate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈæɡrɪɡeɪt/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/aggregate",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "aggregate",
+          "pos": [
+            "noun",
+            "adjective",
+            "verb",
+            "noun"
+          ],
+          "uk": [
+            "/ˈæɡrɪɡət/"
+          ],
+          "us": [
+            "/ˈæɡrɪɡət/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈæɡ.rɪ.ɡət/,US=/ˈæɡ.rə.ɡət/; adjective:UK=/ˈæɡ.rɪ.ɡət/,US=/ˈæɡ.rə.ɡət/; verb:UK=/ˈæɡ.rɪ.ɡeɪt/,US=/ˈæɡ.rə.ɡeɪt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      },
+      {
+        "id": "attribute-nv",
+        "word": "attribute",
+        "shard": "A",
+        "pos": [
+          "v",
+          "n"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/əˈtrɪb.juːt/",
+          "us": "/əˈtrɪb.juːt/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/attribute",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/attribute",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "attribute",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈæt.rɪ.bjuːt/"
+              ],
+              "us": [
+                "/ˈæt.rɪ.bjuːt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "attribute",
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈæ·trəˌbjut/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "attribute",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈætrɪbjuːt/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "attribute",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/əˈtrɪbjuːt/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/attribute",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "attribute",
+          "pos": [
+            "verb",
+            "noun",
+            "noun"
+          ],
+          "uk": [
+            "/əˈtrɪbjuːt/",
+            "/əˈtrɪbjuːts/",
+            "/əˈtrɪbjuːtɪd/",
+            "/əˈtrɪbjuːtɪŋ/"
+          ],
+          "us": [
+            "/əˈtrɪbjuːt/",
+            "/əˈtrɪbjuːts/",
+            "/əˈtrɪbjuːtɪd/",
+            "/əˈtrɪbjuːtɪŋ/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈæt.rɪ.bjuːt/,US=/ˈæt.rɪ.bjuːt/; noun:UK=/ˈætrɪbjuːt/,US=-; verb:UK=/əˈtrɪbjuːt/,US=-). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      },
+      {
+        "id": "delegate-v",
+        "word": "delegate",
+        "shard": "D",
+        "pos": [
+          "v",
+          "n"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/ˈdel.ə.ɡeɪt/",
+          "us": "/ˈdel.ə.ɡeɪt/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/delegate",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/delegate",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "delegate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈdel.ɪ.ɡət/"
+              ],
+              "us": [
+                "/ˈdel.ə.ɡət/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "delegate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈdel.ɪ.ɡeɪt/"
+              ],
+              "us": [
+                "/ˈdel.ə.ɡeɪt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "delegate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈdel·ɪ·ɡət/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "delegate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈdel·ɪˌɡeɪt/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "delegate",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈdelɪɡət/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "delegate",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/ˈdelɪɡeɪt/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/delegate",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "delegate",
+          "pos": [
+            "noun",
+            "verb",
+            "noun"
+          ],
+          "uk": [
+            "/ˈdelɪɡət/"
+          ],
+          "us": [
+            "/ˈdelɪɡət/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈdel.ɪ.ɡət/,US=/ˈdel.ə.ɡət/; verb:UK=/ˈdel.ɪ.ɡeɪt/,US=/ˈdel.ə.ɡeɪt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      },
+      {
+        "id": "discount-nv",
+        "word": "discount",
+        "shard": "D",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "sensesCount": 2,
+        "runtimePhonetic": {
+          "uk": "/ˈdɪs.kaʊnt/",
+          "us": "/ˈdɪs.kaʊnt/"
+        },
+        "cambridgeEvidence": {
+          "url": "https://dictionary.cambridge.org/dictionary/english/discount",
+          "finalUrl": "https://dictionary.cambridge.org/dictionary/english/discount",
+          "httpStatus": 200,
+          "redirectedHome": false,
+          "redirectedOther": false,
+          "hasAudio": true,
+          "accessDate": "2026-12-30",
+          "ipaBlocks": [
+            {
+              "dictId": "cald4",
+              "hw": "discount",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈdɪs.kaʊnt/"
+              ],
+              "us": [
+                "/ˈdɪs.kaʊnt/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "discount",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/dɪˈskaʊnt/"
+              ],
+              "us": [
+                "/dɪˈskaʊnt/"
+              ]
+            },
+            {
+              "dictId": "cald4",
+              "hw": "discount",
+              "pos": [
+                "adjective"
+              ],
+              "uk": [
+                "/ˈdɪs.kaʊnt/"
+              ],
+              "us": [
+                "/ˈdɪs.kaʊnt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "discount",
+              "pos": [
+                "noun"
+              ],
+              "uk": [],
+              "us": [
+                "/ˈdɪs·kɑʊnt/"
+              ]
+            },
+            {
+              "dictId": "cacd",
+              "hw": "discount",
+              "pos": [
+                "verb"
+              ],
+              "uk": [],
+              "us": [
+                "/dɪsˈkɑʊnt, ˈdɪs·kɑʊnt/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "discount",
+              "pos": [
+                "noun"
+              ],
+              "uk": [
+                "/ˈdɪskaʊnt/"
+              ],
+              "us": []
+            },
+            {
+              "dictId": "cbed",
+              "hw": "discount",
+              "pos": [
+                "verb"
+              ],
+              "uk": [
+                "/dɪˈskaʊnt/"
+              ],
+              "us": [
+                "/ˈdɪskaʊnt/"
+              ]
+            },
+            {
+              "dictId": "cbed",
+              "hw": "discount",
+              "pos": [
+                "adjective"
+              ],
+              "uk": [
+                "/ˈdɪskaʊnt/"
+              ],
+              "us": []
+            }
+          ]
+        },
+        "oxfordCrossCheck": {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/discount",
+          "httpStatus": 200,
+          "accessDate": "2026-12-30",
+          "headword": "discount",
+          "pos": [
+            "noun",
+            "verb",
+            "noun"
+          ],
+          "uk": [
+            "/ˈdɪskaʊnt/"
+          ],
+          "us": [
+            "/ˈdɪskaʊnt/"
+          ]
+        },
+        "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈdɪs.kaʊnt/,US=/ˈdɪs.kaʊnt/; verb:UK=/dɪˈskaʊnt/,US=/dɪˈskaʊnt/; adjective:UK=/ˈdɪs.kaʊnt/,US=/ˈdɪs.kaʊnt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously."
+      }
+    ]
+  },
+  "datasetInvariantsPost16G": {
+    "totalRecords": 2454,
+    "uniqueIds": 2454,
+    "totalSenses": 2619,
+    "totalExamples": 2620,
+    "multiSenseCoverage": "158/158",
+    "actualChangedRecordCount": 2,
+    "actualChangedIds": [
+      "kickoff-n",
+      "offsite-adj"
+    ],
+    "outOfScopeRecordChanges": 0,
+    "nonIpaFieldChanges": 0
+  },
+  "checksumsAndShards": {
+    "oldManifestSha1": "342b753c37b25810932a5269cc77ce62c0092061",
+    "newManifestSha1": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf",
+    "oldManifestSha256": "d3db5e4461a1273f655ffd0d0712a6397b3681c91e4cee6cb5943007fb51c1e4",
+    "newManifestSha256": "6c55952b9feb581da7a81388b0f2bac43d27fcf6b5dd8d16ecf08841feabf1b6",
+    "manifestEntryCount": 15,
+    "dataTree92Sha256Before": "d4d275df0ed701d483157ae25cb6d1f88106089f36e93ebc7d3869befae8900e",
+    "dataTree92Sha256After": "1ff96ebe2ed403f9fb144bd64d6b60864678a8781fc9ca44a57ea5b74dffc55b",
+    "vocab65Sha256Before": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+    "vocab65Sha256After": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+    "audioTree13Sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "modifiedShardsCount": 2,
+    "unmodifiedShardsCount": 24,
+    "modifiedShardList": [
+      "K.json",
+      "O.json"
+    ],
+    "unmodifiedShardList": [
+      "A.json",
+      "B.json",
+      "C.json",
+      "D.json",
+      "E.json",
+      "F.json",
+      "G.json",
+      "H.json",
+      "I.json",
+      "J.json",
+      "L.json",
+      "M.json",
+      "N.json",
+      "P.json",
+      "Q.json",
+      "R.json",
+      "S.json",
+      "T.json",
+      "U.json",
+      "V.json",
+      "W.json",
+      "X.json",
+      "Y.json",
+      "Z.json"
+    ],
+    "pJsonModified": false,
+    "shardDiffs": {
+      "K.json": {
+        "path": "data/vocabulary/K.json",
+        "oldSha1": "e05d3be6d7db6fd6c1abd43a871098bc80c8f9f3",
+        "newSha1": "e5cc96fe5af5d2cb6c31a5c2eb1d0e3da2c8036c",
+        "oldSha256": "47be78208e9fe3ad2bdcaa44e69b9c81e4fcc07250b88d6ae77e4e54eb3b633f",
+        "newSha256": "3911b50883274e4fae3f3492d129d084b04d95a3442285f9386e750c809c9718",
+        "correctedCount": 1
+      },
+      "O.json": {
+        "path": "data/vocabulary/O.json",
+        "oldSha1": "a4f64e0b12bb9d662a751d8ac34610f0b41eaaee",
+        "newSha1": "ef8b85f2980721a348dc56ff9fcd40913ce2ab3f",
+        "oldSha256": "903cc219d110f75c24d5a64414a57bdf6c7bbcaed26a540218d09a70b9cc4be9",
+        "newSha256": "2925a58254c9e3705035c5aee52876f7cb61ca715228d770e784fe5b5c83f63e",
+        "correctedCount": 1
+      }
+    }
+  },
+  "qaMutableHashUpdates": {
+    "updatedFilesCount": 11,
+    "historicalStagingGuardsTouched": 0,
+    "pJsonAssertionTouched": false,
+    "updates": [
+      {
+        "file": "qa/verify_data_integrity.mjs",
+        "line": 12,
+        "oldValue": "d4d275df0ed701d483157ae25cb6d1f88106089f36e93ebc7d3869befae8900e",
+        "newValue": "1ff96ebe2ed403f9fb144bd64d6b60864678a8781fc9ca44a57ea5b74dffc55b"
+      },
+      {
+        "file": "qa/test_phase6a_part5.mjs",
+        "line": 35,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b1_reading_pilot.mjs",
+        "line": 146,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b2_reading_batch1.mjs",
+        "line": 148,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b3_reading_batch2.mjs",
+        "line": 150,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b4_reading_batch3.mjs",
+        "line": 152,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b5_reading_batch4.mjs",
+        "line": 162,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b6_reading_batch5.mjs",
+        "line": 164,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6b7_reading_final.mjs",
+        "line": 150,
+        "oldValue": "0318de94f09d7ce03a2beb1d24e45c0908cbee216abdf9bc62f5c5b43e09bfc3",
+        "newValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588"
+      },
+      {
+        "file": "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+        "line": 277,
+        "oldValue": "342b753c37b25810932a5269cc77ce62c0092061",
+        "newValue": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf"
+      },
+      {
+        "file": "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+        "line": 219,
+        "oldValue": "342b753c37b25810932a5269cc77ce62c0092061",
+        "newValue": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf"
+      }
+    ]
+  },
+  "verificationResults": {
+    "verifyDataIntegrity": "PASS (DATA: count=92 sha256=1ff96ebe... MANIFEST: entries=91 matches=91 self_excluded=true AUDIO: count=13 sha256=e332389d...)",
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (runtimeFilesChecked=25, qaFilesChecked=71, coreJsonChecked=5, warnings=0, errors=0)",
+    "qaSuitesPassed": "28/28",
+    "qaSuiteBatches": {
+      "batch1_1to14": "14/14 PASS",
+      "batch2_15to22": "8/8 PASS",
+      "batch3_23to28": "6/6 PASS"
+    }
+  },
+  "protectedBaselinesPreserved": {
+    "waveACorrected137And199Fields": "137/137 preserved (114 UK + 85 US = 199 field edits intact)",
+    "waveAHolds3": [
+      "cooling-n",
+      "dining-n",
+      "dispatching-n"
+    ],
+    "waveBCorrected51And95Fields": "51/51 preserved (47 UK + 48 US = 95 field edits intact)",
+    "waveBVerifiedNoChange84": "84/84 preserved",
+    "waveBHolds23Count": 23,
+    "waveCCorrected84And109Fields": "84/84 preserved (53 UK + 56 US = 109 field edits intact)",
+    "waveCVerifiedNoChange248": "248/248 preserved",
+    "waveCHolds8": {
+      "HOLD_SOURCE_CONFLICT": [
+        "financing-n",
+        "revaluation-n"
+      ],
+      "HOLD_NO_DIRECT_SOURCE": [
+        "groundskeeping-n",
+        "incurrence-n",
+        "invoiceable-adj",
+        "pretax-adj",
+        "vested-adj",
+        "waybill-n"
+      ],
+      "HOLD_POS_LEMMA_MISMATCH": [],
+      "HOLD_RATE_LIMITED": []
+    },
+    "phase13And13CIpa31": "31/31 preserved",
+    "phase16ACorrectedIpa16": "16/16 preserved",
+    "phase16ACoerceVP0": "preserved",
+    "phase16BVerifiedNoChange3": [
+      "occur-v",
+      "deter-v",
+      "detour-n"
+    ],
+    "phase16BRemainingHolds11": [
+      "carte-n",
+      "certificate-of-origin-n",
+      "ductwork-n",
+      "employee-turnover-n",
+      "per-diem-n",
+      "perdiem-n",
+      "performance-appraisal-n",
+      "reimbursement-form-n",
+      "tuition-reimbursement-n",
+      "workforce-planning-n",
+      "workplace-safety-n"
+    ],
+    "phase16CValidNoChange254": "254/254 untouched",
+    "mandatoryHoldsUntouched": [
+      "dogmatic-a",
+      "impromptu-adj",
+      "per-diem-n",
+      "perdiem-n"
+    ],
+    "multiSenseCoverage158": "158/158 preserved",
+    "dateNvP2": "preserved",
+    "runtimeJsCssHtmlModified": 0,
+    "swCacheVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "priorPhaseReportsModified": 0,
+    "learnerSrsGovernanceModified": 0
+  },
+  "aggregate933RecomputedFromLedgers": {
+    "verificationMethod": "Recomputed directly from individual rows across 16C valid/variant-policy (254) + 16D (140) + 16E (158) + 16F (340) + 16G (41).",
+    "totalRecords": 933,
+    "uniqueIds": 933,
+    "duplicateIds": 0,
+    "missingFrom16C": 0,
+    "extraOutside16C": 0,
+    "formula": "274 CORRECTED + 591 VERIFIED_NO_CHANGE + 68 HOLD = 933",
+    "totals": {
+      "CORRECTED": 274,
+      "VERIFIED_NO_CHANGE": 591,
+      "HOLD": 68
+    },
+    "totalIndividualIpaFieldEdits": 407,
+    "ukFieldEdits": 216,
+    "usFieldEdits": 191,
+    "holdBreakdownAcross933": {
+      "Cambridge Dictionary lists cooling under adjective headword only (no standalone noun entry matching cooling-n POS).": 1,
+      "Phase 16C evidence matched verb lemma dine (/daɪn/) rather than headword dining.": 1,
+      "Phase 16C evidence matched verb lemma dispatch (/dɪˈspætʃ/) rather than headword dispatching.": 1,
+      "HOLD_SOURCE_CONFLICT": 11,
+      "HOLD_NO_DIRECT_SOURCE": 23,
+      "HOLD_NO_STANDALONE_ENTRY": 15,
+      "HOLD_NO_WRITTEN_IPA": 10,
+      "HOLD_SCHEMA_REPRESENTATION": 6
+    },
+    "byWave": {
+      "16C_BASELINE": {
+        "total": 254,
+        "CORRECTED": 0,
+        "VERIFIED_NO_CHANGE": 254,
+        "HOLD": 0,
+        "ukEdits": 0,
+        "usEdits": 0,
+        "totalFieldEdits": 0
+      },
+      "16D_WAVE_A": {
+        "total": 140,
+        "CORRECTED": 137,
+        "VERIFIED_NO_CHANGE": 0,
+        "HOLD": 3,
+        "ukEdits": 114,
+        "usEdits": 85,
+        "totalFieldEdits": 199
+      },
+      "16E_WAVE_B": {
+        "total": 158,
+        "CORRECTED": 51,
+        "VERIFIED_NO_CHANGE": 84,
+        "HOLD": 23,
+        "ukEdits": 47,
+        "usEdits": 48,
+        "totalFieldEdits": 95
+      },
+      "16F_WAVE_C": {
+        "total": 340,
+        "CORRECTED": 84,
+        "VERIFIED_NO_CHANGE": 248,
+        "HOLD": 8,
+        "ukEdits": 53,
+        "usEdits": 56,
+        "totalFieldEdits": 109
+      },
+      "16G_CONFLICT_41": {
+        "total": 41,
+        "CORRECTED": 2,
+        "VERIFIED_NO_CHANGE": 5,
+        "HOLD": 34,
+        "ukEdits": 2,
+        "usEdits": 2,
+        "totalFieldEdits": 4
+      }
+    }
+  },
+  "holdsRemainingPhase16G": {
+    "HOLD_SCHEMA_REPRESENTATION": [
+      "advocate-vn",
+      "affiliate-n",
+      "aggregate-nv",
+      "attribute-nv",
+      "delegate-v",
+      "discount-nv"
+    ],
+    "HOLD_SOURCE_CONFLICT": [
+      "accounts-payable-n",
+      "accounts-receivable-n",
+      "pay-stub-n"
+    ],
+    "HOLD_NO_WRITTEN_IPA": [
+      "accrued-interest-n",
+      "aisle-seat-n",
+      "breakout-session-n",
+      "bulk-discount-n",
+      "cash-advance-n",
+      "criteria-n",
+      "customs-clearance-n",
+      "customs-declaration-n",
+      "cycle-count-n",
+      "packing-list-n"
+    ],
+    "HOLD_NO_STANDALONE_ENTRY": [
+      "access-badge-n",
+      "access-panel-n",
+      "agenda-item-n",
+      "applicant-pool-n",
+      "building-inspection-n",
+      "building-maintenance-n",
+      "cancellation-fee-n",
+      "capacity-utilization-n",
+      "connecting-flight-n",
+      "consignment-agreement-n",
+      "itinerary-change-n",
+      "maintenance-log-n",
+      "packaging-line-n",
+      "roof-leak-n",
+      "warranty-claim-n"
+    ]
+  },
+  "gitAndReleaseStatus": {
+    "localGit": "LOCAL_GIT_UNAVAILABLE",
+    "ci": "NOT_EXECUTED",
+    "pagesDeploy": "NOT_EXECUTED",
+    "release": "NOT_EXECUTED",
+    "nextRecommendedStep": "Phase 6C.3.8.16G closes the initial 933-record forensic audit loop. Any follow-up on the 6 multi-POS heteronyms requires explicit schema/UI design approval; any follow-up on the remaining 62 dictionary/source HOLDs requires alternative authoritative dictionary access or editorial policy."
+  },
+  "recordLedger41": [
+    {
+      "id": "access-badge-n",
+      "word": "access badge",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈæk.ses bædʒ/",
+      "oldUs": "/ˈæk.ses bædʒ/",
+      "newUk": "/ˈæk.ses bædʒ/",
+      "newUs": "/ˈæk.ses bædʒ/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/access-badge",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/access-badge",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "access-panel-n",
+      "word": "access panel",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈæk.ses ˈpæn.əl/",
+      "oldUs": "/ˈæk.ses ˈpæn.əl/",
+      "newUk": "/ˈæk.ses ˈpæn.əl/",
+      "newUs": "/ˈæk.ses ˈpæn.əl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/access-panel",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/access-panel",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "accounts-payable-n",
+      "word": "accounts payable",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "CAMBRIDGE_OXFORD_PRONUNCIATION_CONFLICT",
+      "decision": "HOLD_SOURCE_CONFLICT",
+      "oldUk": "/əˈkaʊnts ˈpeɪ.ə.bəl/",
+      "oldUs": "/əˈkaʊnts ˈpeɪ.ə.bəl/",
+      "newUk": "/əˈkaʊnts ˈpeɪ.ə.bəl/",
+      "newUs": "/əˈkaʊnts ˈpeɪ.ə.bəl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge CBED is audio-only (no written IPA); Oxford noun displays secondary+primary stress /əˌkaʊnts ˈpeɪəbl/ vs runtime double primary stress /əˈkaʊnts ˈpeɪ.ə.bəl/.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/accounts-payable",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/accounts-payable",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/accounts-payable",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "accounts payable",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/əˌkaʊnts ˈpeɪəbl/"
+        ],
+        "us": [
+          "/əˌkaʊnts ˈpeɪəbl/"
+        ]
+      }
+    },
+    {
+      "id": "accounts-receivable-n",
+      "word": "accounts receivable",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "CAMBRIDGE_OXFORD_PRONUNCIATION_CONFLICT",
+      "decision": "HOLD_SOURCE_CONFLICT",
+      "oldUk": "/əˈkaʊnts rɪˈsiː.və.bəl/",
+      "oldUs": "/əˈkaʊnts rɪˈsiː.və.bəl/",
+      "newUk": "/əˈkaʊnts rɪˈsiː.və.bəl/",
+      "newUs": "/əˈkaʊnts rɪˈsiː.və.bəl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge CBED is audio-only (no written IPA); Oxford noun displays secondary+primary stress /əˌkaʊnts rɪˈsiːvəbl/ vs runtime double primary stress /əˈkaʊnts rɪˈsiː.və.bəl/.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/accounts-receivable",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/accounts-receivable",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/accounts-receivable",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "accounts receivable",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/əˌkaʊnts rɪˈsiːvəbl/"
+        ],
+        "us": [
+          "/əˌkaʊnts rɪˈsiːvəbl/"
+        ]
+      }
+    },
+    {
+      "id": "accrued-interest-n",
+      "word": "accrued interest",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/əˈkruːd ˈɪn.trəst/",
+      "oldUs": "/əˈkruːd ˈɪn.trəst/",
+      "newUk": "/əˈkruːd ˈɪn.trəst/",
+      "newUs": "/əˈkruːd ˈɪn.trəst/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/accrued-interest",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/accrued-interest",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/accrued-interest",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "advocate-vn",
+      "word": "advocate",
+      "shard": "A",
+      "pos": [
+        "v",
+        "n"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/ˈæd.və.keɪt/",
+      "oldUs": "/ˈæd.və.keɪt/",
+      "newUk": "/ˈæd.və.keɪt/",
+      "newUs": "/ˈæd.və.keɪt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (verb:UK=/ˈæd.və.keɪt/,US=/ˈæd.və.keɪt/; noun:UK=/ˈæd.və.kət/,US=/ˈæd.və.kət/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/advocate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/advocate",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "advocate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈæd.və.keɪt/"
+            ],
+            "us": [
+              "/ˈæd.və.keɪt/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "advocate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈæd.və.kət/"
+            ],
+            "us": [
+              "/ˈæd.və.kət/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "advocate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæd·vəˌkeɪt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæd·və·kə·si/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæd·və·kət/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "advocate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈædvəkeɪt/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "advocate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈædvəkət/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/advocate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "advocate",
+        "pos": [
+          "noun",
+          "verb",
+          "noun"
+        ],
+        "uk": [
+          "/ˈædvəkət/"
+        ],
+        "us": [
+          "/ˈædvəkət/"
+        ]
+      }
+    },
+    {
+      "id": "affiliate-n",
+      "word": "affiliate",
+      "shard": "A",
+      "pos": [
+        "n",
+        "v"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/əˈfɪl.i.ət/",
+      "oldUs": "/əˈfɪl.i.ət/",
+      "newUk": "/əˈfɪl.i.ət/",
+      "newUs": "/əˈfɪl.i.ət/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (verb:UK=/əˈfɪl.i.eɪt/,US=/əˈfɪl.i.eɪt/; noun:UK=/əˈfɪl.i.ət/,US=/əˈfɪl.i.ət/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/affiliate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/affiliate",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "affiliate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/əˈfɪl.i.eɪt/"
+            ],
+            "us": [
+              "/əˈfɪl.i.eɪt/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "affiliate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/əˈfɪl.i.ət/"
+            ],
+            "us": [
+              "/əˈfɪl.i.ət/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "affiliate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/əˈfɪl·iˌeɪt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/əˌfɪl·iˈeɪ·ʃən/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "affiliate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/əˈfɪl·i·ət, -ˌeɪt/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "affiliate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/əˈfɪliət/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "affiliate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/əˈfɪlieɪt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affiliate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "affiliate",
+        "pos": [
+          "verb",
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/əˈfɪlieɪt/",
+          "/əˈfɪlieɪts/",
+          "/əˈfɪlieɪtɪd/",
+          "/əˈfɪlieɪtɪŋ/"
+        ],
+        "us": [
+          "/əˈfɪlieɪt/",
+          "/əˈfɪlieɪts/",
+          "/əˈfɪlieɪtɪd/",
+          "/əˈfɪlieɪtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "agenda-item-n",
+      "word": "agenda item",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/əˈdʒen.də ˈaɪ.təm/",
+      "oldUs": "/əˈdʒen.də ˈaɪ.təm/",
+      "newUk": "/əˈdʒen.də ˈaɪ.təm/",
+      "newUs": "/əˈdʒen.də ˈaɪ.təm/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/agenda-item",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/agenda-item",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "aggregate-nv",
+      "word": "aggregate",
+      "shard": "A",
+      "pos": [
+        "n",
+        "v"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/ˈæɡ.rə.ɡət/",
+      "oldUs": "/ˈæɡ.rə.ɡət/",
+      "newUk": "/ˈæɡ.rə.ɡət/",
+      "newUs": "/ˈæɡ.rə.ɡət/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈæɡ.rɪ.ɡət/,US=/ˈæɡ.rə.ɡət/; adjective:UK=/ˈæɡ.rɪ.ɡət/,US=/ˈæɡ.rə.ɡət/; verb:UK=/ˈæɡ.rɪ.ɡeɪt/,US=/ˈæɡ.rə.ɡeɪt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/aggregate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/aggregate",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "aggregate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈæɡ.rɪ.ɡət/"
+            ],
+            "us": [
+              "/ˈæɡ.rə.ɡət/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "aggregate",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [
+              "/ˈæɡ.rɪ.ɡət/"
+            ],
+            "us": [
+              "/ˈæɡ.rə.ɡət/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "aggregate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈæɡ.rɪ.ɡeɪt/"
+            ],
+            "us": [
+              "/ˈæɡ.rə.ɡeɪt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "aggregate",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæɡ·rɪ·ɡət/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæɡ·rɪ·ɡət/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˌæɡ·rɪˈɡeɪˈʃən/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "aggregate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæɡ·rɪˌɡeɪt/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "aggregate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈæɡrɪɡət/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "aggregate",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [
+              "/ˈæɡrɪɡət/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "aggregate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈæɡrɪɡeɪt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/aggregate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "aggregate",
+        "pos": [
+          "noun",
+          "adjective",
+          "verb",
+          "noun"
+        ],
+        "uk": [
+          "/ˈæɡrɪɡət/"
+        ],
+        "us": [
+          "/ˈæɡrɪɡət/"
+        ]
+      }
+    },
+    {
+      "id": "aisle-seat-n",
+      "word": "aisle seat",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈaɪl siːt/",
+      "oldUs": "/ˈaɪl siːt/",
+      "newUk": "/ˈaɪl siːt/",
+      "newUs": "/ˈaɪl siːt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry lacks both written IPA spans and audio; Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/aisle-seat",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/aisle-seat",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/aisle-seat",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "applicant-pool-n",
+      "word": "applicant pool",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈæp.lɪ.kənt puːl/",
+      "oldUs": "/ˈæp.lɪ.kənt puːl/",
+      "newUk": "/ˈæp.lɪ.kənt puːl/",
+      "newUs": "/ˈæp.lɪ.kənt puːl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/applicant-pool",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/applicant-pool",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "attribute-nv",
+      "word": "attribute",
+      "shard": "A",
+      "pos": [
+        "v",
+        "n"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/əˈtrɪb.juːt/",
+      "oldUs": "/əˈtrɪb.juːt/",
+      "newUk": "/əˈtrɪb.juːt/",
+      "newUs": "/əˈtrɪb.juːt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈæt.rɪ.bjuːt/,US=/ˈæt.rɪ.bjuːt/; noun:UK=/ˈætrɪbjuːt/,US=-; verb:UK=/əˈtrɪbjuːt/,US=-). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/attribute",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/attribute",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "attribute",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈæt.rɪ.bjuːt/"
+            ],
+            "us": [
+              "/ˈæt.rɪ.bjuːt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "attribute",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈæ·trəˌbjut/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "attribute",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈætrɪbjuːt/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "attribute",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/əˈtrɪbjuːt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/attribute",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "attribute",
+        "pos": [
+          "verb",
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/əˈtrɪbjuːt/",
+          "/əˈtrɪbjuːts/",
+          "/əˈtrɪbjuːtɪd/",
+          "/əˈtrɪbjuːtɪŋ/"
+        ],
+        "us": [
+          "/əˈtrɪbjuːt/",
+          "/əˈtrɪbjuːts/",
+          "/əˈtrɪbjuːtɪd/",
+          "/əˈtrɪbjuːtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "audit-trail-n",
+      "word": "audit trail",
+      "shard": "A",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "VERIFIED_NO_CHANGE",
+      "oldUk": "/ˈɔː.dɪt treɪl/",
+      "oldUs": "/ˈɔː.dɪt treɪl/",
+      "newUk": "/ˈɔː.dɪt treɪl/",
+      "newUs": "/ˈɔː.dɪt treɪl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge CBED has audio only (no written IPA), but direct Oxford noun entry confirms UK & US /ˈɔːdɪt treɪl/, matching runtime /ˈɔː.dɪt treɪl/ identically.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/audit-trail",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/audit-trail",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/audit-trail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "audit trail",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/ˈɔːdɪt treɪl/"
+        ],
+        "us": [
+          "/ˈɔːdɪt treɪl/"
+        ]
+      }
+    },
+    {
+      "id": "bill-of-lading-n",
+      "word": "bill of lading",
+      "shard": "B",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "VERIFIED_NO_CHANGE",
+      "oldUk": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+      "oldUs": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+      "newUk": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+      "newUs": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge CBED has audio only (no written IPA), but direct Oxford noun entry confirms UK & US /ˌbɪl əv ˈleɪdɪŋ/, matching runtime /ˌbɪl əv ˈleɪ.dɪŋ/ identically.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/bill-of-lading",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/bill-of-lading",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/bill-of-lading",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "bill of lading",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/ˌbɪl əv ˈleɪdɪŋ/"
+        ],
+        "us": [
+          "/ˌbɪl əv ˈleɪdɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "billable-adj",
+      "word": "billable",
+      "shard": "B",
+      "pos": [
+        "adj"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "VERIFIED_NO_CHANGE",
+      "oldUk": "/ˈbɪ.lə.bəl/",
+      "oldUs": "/ˈbɪ.lə.bəl/",
+      "newUk": "/ˈbɪ.lə.bəl/",
+      "newUs": "/ˈbɪ.lə.bəl/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Live Cambridge CBED confirms UK /ˈbɪləbl/ and Oxford confirms adjective UK & US /ˈbɪləbl/; matches runtime /ˈbɪ.lə.bəl/ under dot-boundary/syllabic-/l/ equivalence.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/billable",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/billable",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cbed",
+            "hw": "billable",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [
+              "/ˈbɪləbl/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/billable",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "billable",
+        "pos": [
+          "adjective",
+          "noun"
+        ],
+        "uk": [
+          "/ˈbɪləbl/"
+        ],
+        "us": [
+          "/ˈbɪləbl/"
+        ]
+      }
+    },
+    {
+      "id": "breakout-session-n",
+      "word": "breakout session",
+      "shard": "B",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈbreɪk.aʊt ˈseʃ.ən/",
+      "oldUs": "/ˈbreɪk.aʊt ˈseʃ.ən/",
+      "newUk": "/ˈbreɪk.aʊt ˈseʃ.ən/",
+      "newUs": "/ˈbreɪk.aʊt ˈseʃ.ən/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry lacks both written IPA spans and audio; Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/breakout-session",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/breakout-session",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/breakout-session",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "building-inspection-n",
+      "word": "building inspection",
+      "shard": "B",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/",
+      "oldUs": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/",
+      "newUk": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/",
+      "newUs": "/ˈbɪl.dɪŋ ɪnˈspek.ʃən/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/building-inspection",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/building-inspection",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "building-maintenance-n",
+      "word": "building maintenance",
+      "shard": "B",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/",
+      "oldUs": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/",
+      "newUk": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/",
+      "newUs": "/ˈbɪl.dɪŋ ˈmeɪn.tən.əns/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/building-maintenance",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/building-maintenance",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "bulk-discount-n",
+      "word": "bulk discount",
+      "shard": "B",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/bʌlk ˈdɪs.kaʊnt/",
+      "oldUs": "/bʌlk ˈdɪs.kaʊnt/",
+      "newUk": "/bʌlk ˈdɪs.kaʊnt/",
+      "newUs": "/bʌlk ˈdɪs.kaʊnt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/bulk-discount",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/bulk-discount",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/bulk-discount",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "cancellation-fee-n",
+      "word": "cancellation fee",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˌkæn.səˈleɪ.ʃən fiː/",
+      "oldUs": "/ˌkæn.səˈleɪ.ʃən fiː/",
+      "newUk": "/ˌkæn.səˈleɪ.ʃən fiː/",
+      "newUs": "/ˌkæn.səˈleɪ.ʃən fiː/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/cancellation-fee",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cancellation-fee",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "capacity-utilization-n",
+      "word": "capacity utilization",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/",
+      "oldUs": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/",
+      "newUk": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/",
+      "newUs": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/capacity-utilization",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/capacity-utilization",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "cash-advance-n",
+      "word": "cash advance",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/kæʃ ədˈvæns/",
+      "oldUs": "/kæʃ ədˈvæns/",
+      "newUk": "/kæʃ ədˈvæns/",
+      "newUs": "/kæʃ ədˈvæns/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/cash-advance",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/cash-advance",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cash-advance",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "checkup-n",
+      "word": "checkup",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "VERIFIED_NO_CHANGE",
+      "oldUk": "/ˈtʃek.ʌp/",
+      "oldUs": "/ˈtʃek.ʌp/",
+      "newUk": "/ˈtʃek.ʌp/",
+      "newUs": "/ˈtʃek.ʌp/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Phase 16C missed Cambridge cald4-us section. Live Cambridge cald4-us checkup [noun] displays UK & US /ˈtʃek.ʌp/ (exact byte match with runtime); Oxford check-up [noun] confirms /ˈtʃek ʌp/.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/checkup",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/checkup",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4-us",
+            "hw": "checkup",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈtʃek.ʌp/"
+            ],
+            "us": [
+              "/ˈtʃek.ʌp/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "checkup",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈtʃekˌʌp/"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/checkup",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "connecting-flight-n",
+      "word": "connecting flight",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "REDIRECT_OR_MISSING_ENTRY",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/kəˈnek.tɪŋ flaɪt/",
+      "oldUs": "/kəˈnek.tɪŋ flaɪt/",
+      "newUk": "/kəˈnek.tɪŋ flaɪt/",
+      "newUs": "/kəˈnek.tɪŋ flaɪt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to unrelated base verb (https://dictionary.cambridge.org/dictionary/english/connect?q=connecting-flight); Oxford returned HTTP 404. No standalone entry for complete compound.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/connecting-flight",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/connect?q=connecting-flight",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": true,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "connect",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/kəˈnekt/"
+            ],
+            "us": [
+              "/kəˈnekt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "connect",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/kəˈnekt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": null,
+            "pos": [
+              "adjective"
+            ],
+            "uk": [],
+            "us": [
+              "/kəˈnek·tɪŋ/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "connect",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/kəˈnekt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/connecting-flight",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "consignment-agreement-n",
+      "word": "consignment agreement",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/kənˈsaɪn.mənt əˈɡriː.mənt/",
+      "oldUs": "/kənˈsaɪn.mənt əˈɡriː.mənt/",
+      "newUk": "/kənˈsaɪn.mənt əˈɡriː.mənt/",
+      "newUs": "/kənˈsaɪn.mənt əˈɡriː.mənt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/consignment-agreement",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/consignment-agreement",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "criteria-n",
+      "word": "criteria",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/kraɪ.ˈtɪ.ri.ə/",
+      "oldUs": "/kraɪ.ˈtɪ.ri.ə/",
+      "newUk": "/kraɪ.ˈtɪ.ri.ə/",
+      "newUs": "/kraɪ.ˈtɪ.ri.ə/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry lacks both written IPA spans and audio; Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/criteria",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/criteria",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/criteria",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "customs-n",
+      "word": "customs",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "VERIFIED_NO_CHANGE",
+      "oldUk": "/ˈkʌs.təmz/",
+      "oldUs": "/ˈkʌs.təmz/",
+      "newUk": "/ˈkʌs.təmz/",
+      "newUs": "/ˈkʌs.təmz/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Live Cambridge CBED confirms UK /ˈkʌstəmz/, CACD confirms US /ˈkʌs·təmz/, and Oxford confirms noun UK & US /ˈkʌstəmz/, matching runtime /ˈkʌs.təmz/ identically.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/customs",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/customs",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cacd",
+            "hw": "customs",
+            "pos": [
+              "plural noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈkʌs·təmz/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "customs",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈkʌs·təmz/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "customs",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈkʌstəmz/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/customs",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "customs",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/ˈkʌstəmz/"
+        ],
+        "us": [
+          "/ˈkʌstəmz/"
+        ]
+      }
+    },
+    {
+      "id": "customs-clearance-n",
+      "word": "customs clearance",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈkʌs.təmz ˈklɪr.əns/",
+      "oldUs": "/ˈkʌs.təmz ˈklɪr.əns/",
+      "newUk": "/ˈkʌs.təmz ˈklɪr.əns/",
+      "newUs": "/ˈkʌs.təmz ˈklɪr.əns/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/customs-clearance",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/customs-clearance",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/customs-clearance",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "customs-declaration-n",
+      "word": "customs declaration",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+      "oldUs": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+      "newUk": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+      "newUs": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/customs-declaration",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/customs-declaration",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/customs-declaration",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "cycle-count-n",
+      "word": "cycle count",
+      "shard": "C",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈsaɪ.kəl kaʊnt/",
+      "oldUs": "/ˈsaɪ.kəl kaʊnt/",
+      "newUk": "/ˈsaɪ.kəl kaʊnt/",
+      "newUs": "/ˈsaɪ.kəl kaʊnt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/cycle-count",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/cycle-count",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cycle-count",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "delegate-v",
+      "word": "delegate",
+      "shard": "D",
+      "pos": [
+        "v",
+        "n"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/ˈdel.ə.ɡeɪt/",
+      "oldUs": "/ˈdel.ə.ɡeɪt/",
+      "newUk": "/ˈdel.ə.ɡeɪt/",
+      "newUs": "/ˈdel.ə.ɡeɪt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈdel.ɪ.ɡət/,US=/ˈdel.ə.ɡət/; verb:UK=/ˈdel.ɪ.ɡeɪt/,US=/ˈdel.ə.ɡeɪt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/delegate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/delegate",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "delegate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈdel.ɪ.ɡət/"
+            ],
+            "us": [
+              "/ˈdel.ə.ɡət/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "delegate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈdel.ɪ.ɡeɪt/"
+            ],
+            "us": [
+              "/ˈdel.ə.ɡeɪt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "delegate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈdel·ɪ·ɡət/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "delegate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈdel·ɪˌɡeɪt/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "delegate",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈdelɪɡət/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "delegate",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/ˈdelɪɡeɪt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/delegate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "delegate",
+        "pos": [
+          "noun",
+          "verb",
+          "noun"
+        ],
+        "uk": [
+          "/ˈdelɪɡət/"
+        ],
+        "us": [
+          "/ˈdelɪɡət/"
+        ]
+      }
+    },
+    {
+      "id": "discount-nv",
+      "word": "discount",
+      "shard": "D",
+      "pos": [
+        "n",
+        "v"
+      ],
+      "sensesCount": 2,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "MULTI_POS_HOMOGRAPH_SINGLE_IPA_FIELD",
+      "primaryConflictType": "MULTI_POS_HETERONYM",
+      "decision": "HOLD_SCHEMA_REPRESENTATION",
+      "oldUk": "/ˈdɪs.kaʊnt/",
+      "oldUs": "/ˈdɪs.kaʊnt/",
+      "newUk": "/ˈdɪs.kaʊnt/",
+      "newUs": "/ˈdɪs.kaʊnt/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Confirmed multi-POS heteronym in Cambridge & Oxford (noun:UK=/ˈdɪs.kaʊnt/,US=/ˈdɪs.kaʊnt/; verb:UK=/dɪˈskaʊnt/,US=/dɪˈskaʊnt/; adjective:UK=/ˈdɪs.kaʊnt/,US=/ˈdɪs.kaʊnt/). Current single {uk,us} schema and renderer (assets/js/modules/shared.js:314) cannot safely represent distinct POS readings simultaneously.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/discount",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/discount",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "discount",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈdɪs.kaʊnt/"
+            ],
+            "us": [
+              "/ˈdɪs.kaʊnt/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "discount",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/dɪˈskaʊnt/"
+            ],
+            "us": [
+              "/dɪˈskaʊnt/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "discount",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [
+              "/ˈdɪs.kaʊnt/"
+            ],
+            "us": [
+              "/ˈdɪs.kaʊnt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "discount",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈdɪs·kɑʊnt/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "discount",
+            "pos": [
+              "verb"
+            ],
+            "uk": [],
+            "us": [
+              "/dɪsˈkɑʊnt, ˈdɪs·kɑʊnt/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "discount",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈdɪskaʊnt/"
+            ],
+            "us": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "discount",
+            "pos": [
+              "verb"
+            ],
+            "uk": [
+              "/dɪˈskaʊnt/"
+            ],
+            "us": [
+              "/ˈdɪskaʊnt/"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "discount",
+            "pos": [
+              "adjective"
+            ],
+            "uk": [
+              "/ˈdɪskaʊnt/"
+            ],
+            "us": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/discount",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "discount",
+        "pos": [
+          "noun",
+          "verb",
+          "noun"
+        ],
+        "uk": [
+          "/ˈdɪskaʊnt/"
+        ],
+        "us": [
+          "/ˈdɪskaʊnt/"
+        ]
+      }
+    },
+    {
+      "id": "itinerary-change-n",
+      "word": "itinerary change",
+      "shard": "I",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/",
+      "oldUs": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/",
+      "newUk": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/",
+      "newUs": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/itinerary-change",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/itinerary-change",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "kickoff-n",
+      "word": "kickoff",
+      "shard": "K",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "CORRECTED",
+      "oldUk": "/ˈkɪk.ɔːf/",
+      "oldUs": "/ˈkɪk.ɔːf/",
+      "newUk": "/ˈkɪk.ɒf/",
+      "newUs": "/ˈkɪk.ɑːf/",
+      "ukChanged": true,
+      "usChanged": true,
+      "rationale": "Phase 16C missed Cambridge cald4-us section. Live Cambridge cald4-us kickoff [noun] directly provides UK /ˈkɪk.ɒf/ and US /ˈkɪk.ɑːf/ (correcting runtime /ˈkɪk.ɔːf/; note cacd secondary US /ˈkɪkˌɔf/ documented).",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/kickoff",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/kickoff",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4-us",
+            "hw": "kickoff",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˈkɪk.ɒf/"
+            ],
+            "us": [
+              "/ˈkɪk.ɑːf/"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "kickoff",
+            "pos": [
+              "noun"
+            ],
+            "uk": [],
+            "us": [
+              "/ˈkɪkˌɔf/"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/kickoff",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "maintenance-log-n",
+      "word": "maintenance log",
+      "shard": "M",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈmeɪn.tən.əns lɔːɡ/",
+      "oldUs": "/ˈmeɪn.tən.əns lɔːɡ/",
+      "newUk": "/ˈmeɪn.tən.əns lɔːɡ/",
+      "newUs": "/ˈmeɪn.tən.əns lɔːɡ/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/maintenance-log",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/maintenance-log",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "offsite-adj",
+      "word": "offsite",
+      "shard": "O",
+      "pos": [
+        "adj"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "REDIRECT_OR_MISSING_ENTRY",
+      "decision": "CORRECTED",
+      "oldUk": "/ˌɔːfˈsaɪt/",
+      "oldUs": "/ˌɔːfˈsaɪt/",
+      "newUk": "/ˌɒfˈsaɪt/",
+      "newUs": "/ˌɑːfˈsaɪt/",
+      "ukChanged": true,
+      "usChanged": true,
+      "rationale": "Cambridge offsite redirects cleanly to the exact same standalone adjective headword off-site (off-site?q=offsite). Live Cambridge cald4 off-site [adjective, adverb] directly provides UK /ˌɒfˈsaɪt/ and US /ˌɑːfˈsaɪt/ (correcting runtime /ˌɔːfˈsaɪt/).",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/offsite",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/off-site?q=offsite",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": true,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": [
+          {
+            "dictId": "cald4",
+            "hw": "off-site",
+            "pos": [
+              "adjective, adverb"
+            ],
+            "uk": [
+              "/ˌɒfˈsaɪt/"
+            ],
+            "us": [
+              "/ˌɑːfˈsaɪt/"
+            ]
+          },
+          {
+            "dictId": "cald4",
+            "hw": "off-site",
+            "pos": [
+              "noun"
+            ],
+            "uk": [
+              "/ˌɒfˈsaɪt/"
+            ],
+            "us": [
+              "/ˈɑːfˌsaɪt/"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/offsite",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "packaging-line-n",
+      "word": "packaging line",
+      "shard": "P",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/",
+      "oldUs": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/",
+      "newUk": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/",
+      "newUs": "/ˈpæk.ɪ.dʒɪŋ ˌlaɪn/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/packaging-line",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/packaging-line",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "packing-list-n",
+      "word": "packing list",
+      "shard": "P",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "AUDIO_ONLY_NO_WRITTEN_IPA",
+      "decision": "HOLD_NO_WRITTEN_IPA",
+      "oldUk": "/ˈpæk.ɪŋ lɪst/",
+      "oldUs": "/ˈpæk.ɪŋ lɪst/",
+      "newUk": "/ˈpæk.ɪŋ lɪst/",
+      "newUs": "/ˈpæk.ɪŋ lɪst/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge entry displays pronunciation audio only without written IPA spans; Oxford returned HTTP 404. No fabricated transcription applied.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/packing-list",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/packing-list",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/packing-list",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "pay-stub-n",
+      "word": "pay stub",
+      "shard": "P",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_NO_WRITTEN_IPA",
+      "primaryConflictType": "TRANSCRIPTION_CONVENTION_CONFLICT",
+      "decision": "HOLD_SOURCE_CONFLICT",
+      "oldUk": "/peɪ stʌb/",
+      "oldUs": "/peɪ stʌb/",
+      "newUk": "/peɪ stʌb/",
+      "newUs": "/peɪ stʌb/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge CBED is audio-only (no written IPA); Oxford noun displays primary stress /ˈpeɪ stʌb/ vs runtime unstressed /peɪ stʌb/.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/pay-stub",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/pay-stub",
+        "httpStatus": 200,
+        "redirectedHome": false,
+        "redirectedOther": false,
+        "hasAudio": true,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pay-stub",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "headword": "pay stub",
+        "pos": [
+          "noun",
+          "noun"
+        ],
+        "uk": [
+          "/ˈpeɪ stʌb/"
+        ],
+        "us": [
+          "/ˈpeɪ stʌb/"
+        ]
+      }
+    },
+    {
+      "id": "roof-leak-n",
+      "word": "roof leak",
+      "shard": "R",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ruːf liːk/",
+      "oldUs": "/ruːf liːk/",
+      "newUk": "/ruːf liːk/",
+      "newUs": "/ruːf liːk/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/roof-leak",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/roof-leak",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    },
+    {
+      "id": "warranty-claim-n",
+      "word": "warranty claim",
+      "shard": "W",
+      "pos": [
+        "n"
+      ],
+      "sensesCount": 1,
+      "original16CClassification": "HOLD_SOURCE_CONFLICT",
+      "original16CSubType": "CAMBRIDGE_REDIRECT_NO_STANDALONE_ENTRY",
+      "primaryConflictType": "NO_STANDALONE_HEADWORD",
+      "decision": "HOLD_NO_STANDALONE_ENTRY",
+      "oldUk": "/ˈwɔːr.ən.ti kleɪm/",
+      "oldUs": "/ˈwɔːr.ən.ti kleɪm/",
+      "newUk": "/ˈwɔːr.ən.ti kleɪm/",
+      "newUs": "/ˈwɔːr.ən.ti kleɪm/",
+      "ukChanged": false,
+      "usChanged": false,
+      "rationale": "Cambridge redirected to dictionary homepage (no standalone entry); Oxford returned HTTP 404.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/warranty-claim",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/",
+        "httpStatus": 200,
+        "redirectedHome": true,
+        "redirectedOther": false,
+        "hasAudio": false,
+        "accessDate": "2026-12-30",
+        "ipaBlocks": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/warranty-claim",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "headword": null,
+        "pos": [],
+        "uk": [],
+        "us": []
+      }
+    }
+  ]
+}
