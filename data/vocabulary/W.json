@@ -38,8 +38,8 @@
         }
       ],
       "collocations": [
-        "hourly wage",
-        "minimum wage"
+        "hourly wage (tiền lương theo giờ)",
+        "minimum wage (mức lương tối thiểu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -164,8 +164,8 @@
         }
       ],
       "collocations": [
-        "liability waiver",
-        "waiver form"
+        "liability waiver (giấy miễn trừ trách nhiệm)",
+        "waiver form (mẫu đơn xin miễn trừ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -210,8 +210,8 @@
         }
       ],
       "collocations": [
-        "warehouse manager",
-        "warehouse inventory"
+        "warehouse manager (quản lý kho)",
+        "warehouse inventory (hàng tồn kho)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -251,8 +251,8 @@
         }
       ],
       "collocations": [
-        "assistant warehouseman",
-        "bonded warehouseman"
+        "assistant warehouseman (trợ lý thủ kho)",
+        "bonded warehouseman (nhân viên kho ngoại quan)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -294,9 +294,9 @@
         }
       ],
       "collocations": [
-        "warehousing costs",
-        "warehousing contract",
-        "warehousing and distribution"
+        "warehousing costs (chi phí lưu kho)",
+        "warehousing contract (hợp đồng thuê kho)",
+        "warehousing and distribution (lưu kho và phân phối)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -388,8 +388,8 @@
         }
       ],
       "collocations": [
-        "warranty period",
-        "under warranty"
+        "warranty period (thời hạn bảo hành)",
+        "under warranty (còn trong thời gian bảo hành)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -430,9 +430,9 @@
         }
       ],
       "collocations": [
-        "file a warranty claim",
-        "process a warranty claim",
-        "valid warranty claim"
+        "file a warranty claim (nộp yêu cầu bảo hành)",
+        "process a warranty claim (xử lý yêu cầu bảo hành)",
+        "valid warranty claim (yêu cầu bảo hành hợp lệ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -504,8 +504,8 @@
         }
       ],
       "collocations": [
-        "reduce waste",
-        "waste time"
+        "reduce waste (giảm lãng phí)",
+        "waste time (lãng phí thời gian)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -544,9 +544,9 @@
         }
       ],
       "collocations": [
-        "air waybill",
-        "sea waybill",
-        "inspect the waybill"
+        "air waybill (vận đơn hàng không)",
+        "sea waybill (vận đơn đường biển)",
+        "inspect the waybill (kiểm tra vận đơn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -629,7 +629,7 @@
         }
       ],
       "collocations": [
-        "Wednesday morning"
+        "Wednesday morning (sáng Thứ Tư)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -673,8 +673,8 @@
         }
       ],
       "collocations": [
-        "weekday schedule",
-        "during the weekdays"
+        "weekday schedule (lịch ngày trong tuần)",
+        "during the weekdays (vào các ngày trong tuần)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -720,8 +720,8 @@
         }
       ],
       "collocations": [
-        "over the weekend",
-        "weekend trip"
+        "over the weekend (vào cuối tuần)",
+        "weekend trip (chuyến đi cuối tuần)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -781,8 +781,8 @@
         }
       ],
       "collocations": [
-        "weekly report",
-        "weekly meeting"
+        "weekly report (báo cáo hằng tuần)",
+        "weekly meeting (cuộc họp hằng tuần)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -916,8 +916,8 @@
         }
       ],
       "collocations": [
-        "wholesale price",
-        "wholesale market"
+        "wholesale price (giá bán buôn)",
+        "wholesale market (thị trường bán sỉ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -959,9 +959,9 @@
         }
       ],
       "collocations": [
-        "regional wholesaler",
-        "authorized wholesaler",
-        "wholesaler network"
+        "regional wholesaler (nhà bán buôn khu vực)",
+        "authorized wholesaler (nhà bán buôn được ủy quyền)",
+        "wholesaler network (mạng lưới nhà bán buôn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1051,8 +1051,8 @@
         }
       ],
       "collocations": [
-        "willing to help",
-        "willing participant"
+        "willing to help (sẵn lòng giúp đỡ)",
+        "willing participant (người tham gia sẵn sàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1171,9 +1171,9 @@
         }
       ],
       "collocations": [
-        "electrical wiring",
-        "wiring diagram",
-        "replace the wiring"
+        "electrical wiring (hệ thống dây điện)",
+        "wiring diagram (sơ đồ đi dây điện)",
+        "replace the wiring (thay thế hệ thống dây điện)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1233,8 +1233,8 @@
         }
       ],
       "collocations": [
-        "withdraw money",
-        "withdraw an offer"
+        "withdraw money (rút tiền)",
+        "withdraw an offer (rút lại lời đề nghị)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -1280,8 +1280,8 @@
         }
       ],
       "collocations": [
-        "cash withdrawal",
-        "withdrawal limit"
+        "cash withdrawal (rút tiền mặt)",
+        "withdrawal limit (hạn mức rút tiền)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1327,8 +1327,8 @@
         }
       ],
       "collocations": [
-        "withhold payment",
-        "withhold information"
+        "withhold payment (giữ lại khoản thanh toán)",
+        "withhold information (giấu thông tin)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1368,8 +1368,8 @@
         }
       ],
       "collocations": [
-        "tax withholding",
-        "withholding tax"
+        "tax withholding (khấu lưu thuế)",
+        "withholding tax (thuế khấu lưu tại nguồn)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1411,9 +1411,9 @@
         }
       ],
       "collocations": [
-        "withholding tax rate",
-        "withholding tax deduction",
-        "withholding tax certificate"
+        "withholding tax rate (thuế suất khấu lưu)",
+        "withholding tax deduction (khoản khấu trừ thuế khấu lưu)",
+        "withholding tax certificate (giấy chứng nhận thuế khấu lưu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -1479,8 +1479,8 @@
         }
       ],
       "collocations": [
-        "within a week",
-        "within budget"
+        "within a week (trong vòng một tuần)",
+        "within budget (trong phạm vi ngân sách)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1532,8 +1532,8 @@
         }
       ],
       "collocations": [
-        "withstand pressure",
-        "withstand impact"
+        "withstand pressure (chịu đựng áp lực)",
+        "withstand impact (chịu được va đập)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1621,9 +1621,9 @@
         }
       ],
       "collocations": [
-        "issue a work order",
-        "work order number",
-        "work order request"
+        "issue a work order (phát hành lệnh công việc)",
+        "work order number (số phiếu công việc)",
+        "work order request (yêu cầu thực hiện công việc)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1664,9 +1664,9 @@
         }
       ],
       "collocations": [
-        "valid work permit",
-        "apply for a work permit",
-        "work permit application"
+        "valid work permit (giấy phép lao động hợp lệ)",
+        "apply for a work permit (xin giấy phép lao động)",
+        "work permit application (hồ sơ xin giấy phép lao động)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1707,9 +1707,9 @@
         }
       ],
       "collocations": [
-        "approval workflow",
-        "streamline workflow",
-        "automated workflow"
+        "approval workflow (quy trình phê duyệt)",
+        "streamline workflow (tinh giản quy trình làm việc)",
+        "automated workflow (quy trình tự động)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1749,8 +1749,8 @@
         }
       ],
       "collocations": [
-        "skilled workforce",
-        "workforce planning"
+        "skilled workforce (lực lượng lao động lành nghề)",
+        "workforce planning (hoạch định nguồn nhân lực)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1791,9 +1791,9 @@
         }
       ],
       "collocations": [
-        "strategic workforce planning",
-        "workforce planning model",
-        "quarterly workforce planning"
+        "strategic workforce planning (hoạch định nhân sự chiến lược)",
+        "workforce planning model (mô hình hoạch định nhân lực)",
+        "quarterly workforce planning (kế hoạch nhân sự hằng quý)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1834,9 +1834,9 @@
         }
       ],
       "collocations": [
-        "working capital requirement",
-        "sufficient working capital",
-        "working capital loan"
+        "working capital requirement (nhu cầu vốn lưu động)",
+        "sufficient working capital (đủ vốn lưu động)",
+        "working capital loan (khoản vay vốn lưu động)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1917,8 +1917,8 @@
         }
       ],
       "collocations": [
-        "workplace safety",
-        "workplace policy"
+        "workplace safety (an toàn nơi làm việc)",
+        "workplace policy (chính sách nơi làm việc)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1958,8 +1958,8 @@
         }
       ],
       "collocations": [
-        "workplace safety rules",
-        "workplace safety inspection"
+        "workplace safety rules (quy định an toàn lao động)",
+        "workplace safety inspection (kiểm tra an toàn nơi làm việc)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2005,8 +2005,8 @@
         }
       ],
       "collocations": [
-        "training workshop",
-        "workshop session"
+        "training workshop (hội thảo đào tạo)",
+        "workshop session (buổi hội thảo)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2045,9 +2045,9 @@
         }
       ],
       "collocations": [
-        "shared workspace",
-        "workspace design",
-        "workspace allocation"
+        "shared workspace (không gian làm việc chung)",
+        "workspace design (thiết kế không gian làm việc)",
+        "workspace allocation (phân bổ không gian làm việc)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2089,9 +2089,9 @@
         }
       ],
       "collocations": [
-        "computer workstation",
-        "workstation setup",
-        "workstation equipment"
+        "computer workstation (máy trạm máy tính)",
+        "workstation setup (bố trí bàn làm việc)",
+        "workstation equipment (thiết bị tại máy trạm)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2157,8 +2157,8 @@
         }
       ],
       "collocations": [
-        "worldwide sales",
-        "worldwide network"
+        "worldwide sales (doanh số toàn cầu)",
+        "worldwide network (mạng lưới toàn cầu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2198,9 +2198,9 @@
         }
       ],
       "collocations": [
-        "bad-debt write-off",
-        "record a write-off",
-        "tax write-off"
+        "bad-debt write-off (xóa sổ nợ khó đòi)",
+        "record a write-off (ghi nhận khoản xóa sổ)",
+        "tax write-off (xóa sổ chi phí để khấu trừ thuế)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",

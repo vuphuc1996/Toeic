@@ -42,8 +42,8 @@
         }
       ],
       "collocations": [
-        "job vacancy",
-        "fill a vacancy"
+        "job vacancy (vị trí còn trống)",
+        "fill a vacancy (lấp đầy vị trí tuyển dụng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -92,9 +92,9 @@
         }
       ],
       "collocations": [
-        "vacant position",
-        "vacant suite",
-        "remain vacant"
+        "vacant position (vị trí trống)",
+        "vacant suite (căn hộ văn phòng còn trống)",
+        "remain vacant (vẫn còn trống)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -176,9 +176,9 @@
         }
       ],
       "collocations": [
-        "valet parking",
-        "valet service",
-        "valet attendant"
+        "valet parking (dịch vụ đỗ xe hộ)",
+        "valet service (dịch vụ phục vụ đỗ xe)",
+        "valet attendant (nhân viên đỗ xe hộ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -224,8 +224,8 @@
         }
       ],
       "collocations": [
-        "valid passport",
-        "valid contract"
+        "valid passport (hộ chiếu còn hiệu lực)",
+        "valid contract (hợp đồng hợp lệ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -363,8 +363,8 @@
         }
       ],
       "collocations": [
-        "valuable experience",
-        "valuable resource"
+        "valuable experience (kinh nghiệm quý giá)",
+        "valuable resource (nguồn lực có giá trị)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -414,9 +414,9 @@
         }
       ],
       "collocations": [
-        "property valuation",
-        "independent valuation",
-        "company valuation"
+        "property valuation (định giá bất động sản)",
+        "independent valuation (định giá độc lập)",
+        "company valuation (định giá doanh nghiệp)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -506,8 +506,8 @@
         }
       ],
       "collocations": [
-        "market value",
-        "add value"
+        "market value (giá trị thị trường)",
+        "add value (tạo thêm giá trị)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -643,8 +643,8 @@
         }
       ],
       "collocations": [
-        "various reasons",
-        "various products"
+        "various reasons (nhiều lý do khác nhau)",
+        "various products (đa dạng sản phẩm)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -741,9 +741,9 @@
         }
       ],
       "collocations": [
-        "vegetarian option",
-        "vegetarian meal",
-        "vegetarian menu"
+        "vegetarian option (lựa chọn món chay)",
+        "vegetarian meal (bữa ăn chay)",
+        "vegetarian menu (thực đơn chay)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -820,8 +820,8 @@
         }
       ],
       "collocations": [
-        "commercial vehicle",
-        "vehicle maintenance"
+        "commercial vehicle (phương tiện thương mại)",
+        "vehicle maintenance (bảo dưỡng xe)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -866,8 +866,8 @@
         }
       ],
       "collocations": [
-        "software vendor",
-        "approved vendor"
+        "software vendor (nhà cung cấp phần mềm)",
+        "approved vendor (nhà cung cấp được phê duyệt)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -908,9 +908,9 @@
         }
       ],
       "collocations": [
-        "approved vendor list",
-        "update the vendor list",
-        "preferred vendor list"
+        "approved vendor list (danh sách nhà cung cấp được duyệt)",
+        "update the vendor list (cập nhật danh sách nhà cung cấp)",
+        "preferred vendor list (danh sách nhà cung cấp ưu tiên)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -951,9 +951,9 @@
         }
       ],
       "collocations": [
-        "ventilation system",
-        "proper ventilation",
-        "ventilation equipment"
+        "ventilation system (hệ thống thông gió)",
+        "proper ventilation (thông gió đúng cách)",
+        "ventilation equipment (thiết bị thông gió)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -994,9 +994,9 @@
         }
       ],
       "collocations": [
-        "install a ventilation system",
-        "central ventilation system",
-        "inspect the ventilation system"
+        "install a ventilation system (lắp đặt hệ thống thông gió)",
+        "central ventilation system (hệ thống thông gió trung tâm)",
+        "inspect the ventilation system (kiểm tra hệ thống thông gió)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1170,9 +1170,9 @@
         }
       ],
       "collocations": [
-        "verifiable evidence",
-        "verifiable data",
-        "publicly verifiable"
+        "verifiable evidence (bằng chứng có thể xác minh)",
+        "verifiable data (dữ liệu có thể kiểm chứng)",
+        "publicly verifiable (có thể xác minh công khai)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1216,8 +1216,8 @@
         }
       ],
       "collocations": [
-        "identity verification",
-        "verification process"
+        "identity verification (xác minh danh tính)",
+        "verification process (quy trình kiểm chứng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1281,8 +1281,8 @@
         }
       ],
       "collocations": [
-        "verify information",
-        "verify an identity"
+        "verify information (xác minh thông tin)",
+        "verify an identity (xác minh danh tính)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -1361,8 +1361,8 @@
         }
       ],
       "collocations": [
-        "latest version",
-        "software version"
+        "latest version (phiên bản mới nhất)",
+        "software version (phiên bản phần mềm)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1406,8 +1406,8 @@
         }
       ],
       "collocations": [
-        "vest in an employee",
-        "vested rights"
+        "vest in an employee (trao quyền lợi cho nhân viên)",
+        "vested rights (quyền lợi đã được xác lập)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1447,8 +1447,8 @@
         }
       ],
       "collocations": [
-        "vested interest",
-        "vested benefit"
+        "vested interest (quyền lợi liên quan)",
+        "vested benefit (phúc lợi đã được trao quyền)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1488,8 +1488,8 @@
         }
       ],
       "collocations": [
-        "financial viability",
-        "assess viability"
+        "financial viability (tính khả thi tài chính)",
+        "assess viability (đánh giá tính khả thi)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1537,8 +1537,8 @@
         }
       ],
       "collocations": [
-        "viable option",
-        "financially viable"
+        "viable option (phương án khả thi)",
+        "financially viable (khả thi về mặt tài chính)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1650,9 +1650,9 @@
         }
       ],
       "collocations": [
-        "visa application",
-        "visa requirements",
-        "work visa"
+        "visa application (đơn xin thị thực)",
+        "visa requirements (yêu cầu về thị thực)",
+        "work visa (thị thực lao động)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1698,8 +1698,8 @@
         }
       ],
       "collocations": [
-        "office visitor",
-        "visitor badge"
+        "office visitor (khách đến văn phòng)",
+        "visitor badge (thẻ khách tham quan)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -1815,8 +1815,8 @@
         }
       ],
       "collocations": [
-        "sales volume",
-        "order volume"
+        "sales volume (khối lượng bán hàng)",
+        "order volume (số lượng đơn hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1857,8 +1857,8 @@
         }
       ],
       "collocations": [
-        "voluntary participation",
-        "voluntary program"
+        "voluntary participation (sự tham gia tự nguyện)",
+        "voluntary program (chương trình tự nguyện)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1900,9 +1900,9 @@
         }
       ],
       "collocations": [
-        "meal voucher",
-        "travel voucher",
-        "discount voucher"
+        "meal voucher (phiếu ăn)",
+        "travel voucher (phiếu du lịch)",
+        "discount voucher (phiếu giảm giá)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",

@@ -40,9 +40,9 @@
         }
       ],
       "collocations": [
-        "fabricate steel frames",
-        "custom fabricate",
-        "fabricate components"
+        "fabricate steel frames (gia công khung thép)",
+        "custom fabricate (chế tạo theo yêu cầu)",
+        "fabricate components (chế tạo linh kiện)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -94,8 +94,8 @@
         }
       ],
       "collocations": [
-        "facilitate communication",
-        "facilitate the approval process"
+        "facilitate communication (tạo điều kiện giao tiếp)",
+        "facilitate the approval process (hỗ trợ quy trình phê duyệt)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -141,8 +141,8 @@
         }
       ],
       "collocations": [
-        "workshop facilitator",
-        "meeting facilitator"
+        "workshop facilitator (người điều phối hội thảo)",
+        "meeting facilitator (người điều phối cuộc họp)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -187,8 +187,8 @@
         }
       ],
       "collocations": [
-        "office facility",
-        "production facility"
+        "office facility (cơ sở văn phòng)",
+        "production facility (nhà xưởng sản xuất)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -276,8 +276,8 @@
         }
       ],
       "collocations": [
-        "factory worker",
-        "factory floor"
+        "factory worker (công nhân nhà máy)",
+        "factory floor (khu vực sàn sản xuất)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -364,8 +364,8 @@
         }
       ],
       "collocations": [
-        "system failure",
-        "failure to deliver"
+        "system failure (sự cố hệ thống)",
+        "failure to deliver (không giao hàng đúng hạn)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -493,8 +493,8 @@
         }
       ],
       "collocations": [
-        "bus fare",
-        "one-way fare"
+        "bus fare (giá vé xe buýt)",
+        "one-way fare (giá vé một chiều)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -577,9 +577,9 @@
         }
       ],
       "collocations": [
-        "faulty equipment",
-        "faulty product",
-        "faulty component"
+        "faulty equipment (thiết bị bị lỗi)",
+        "faulty product (sản phẩm lỗi)",
+        "faulty component (linh kiện hỏng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -661,8 +661,8 @@
         }
       ],
       "collocations": [
-        "feasibility study",
-        "technical feasibility"
+        "feasibility study (nghiên cứu khả thi)",
+        "technical feasibility (tính khả thi kỹ thuật)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -749,8 +749,8 @@
         }
       ],
       "collocations": [
-        "key feature",
-        "product feature"
+        "key feature (tính năng nổi bật)",
+        "product feature (đặc điểm sản phẩm)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -878,8 +878,8 @@
         }
       ],
       "collocations": [
-        "customer feedback",
-        "provide feedback"
+        "customer feedback (phản hồi của khách hàng)",
+        "provide feedback (gửi ý kiến phản hồi)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -958,9 +958,9 @@
         }
       ],
       "collocations": [
-        "ferry service",
-        "ferry terminal",
-        "ferry crossing"
+        "ferry service (dịch vụ phà)",
+        "ferry terminal (bến phà)",
+        "ferry crossing (chuyến vượt phà)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1344,9 +1344,9 @@
         }
       ],
       "collocations": [
-        "finalize the schedule",
-        "finalize a contract",
-        "finalize travel arrangements"
+        "finalize the schedule (chốt lịch trình)",
+        "finalize a contract (hoàn tất hợp đồng)",
+        "finalize travel arrangements (chốt kế hoạch đi công tác)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1420,8 +1420,8 @@
         }
       ],
       "collocations": [
-        "corporate finance",
-        "finance a project"
+        "corporate finance (tài chính doanh nghiệp)",
+        "finance a project (cấp vốn cho dự án)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1460,9 +1460,9 @@
         }
       ],
       "collocations": [
-        "financial report",
-        "financial performance",
-        "financial position"
+        "financial report (báo cáo tài chính)",
+        "financial performance (kết quả tài chính)",
+        "financial position (vị thế tài chính)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -1503,9 +1503,9 @@
         }
       ],
       "collocations": [
-        "financially viable",
-        "financially stable",
-        "financially independent"
+        "financially viable (khả thi về tài chính)",
+        "financially stable (ổn định tài chính)",
+        "financially independent (độc lập về tài chính)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -1546,9 +1546,9 @@
         }
       ],
       "collocations": [
-        "private financier",
-        "project financier",
-        "financier's backing"
+        "private financier (nhà tài chính tư nhân)",
+        "project financier (nhà tài trợ vốn dự án)",
+        "financier's backing (sự hậu thuẫn của nhà tài chính)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -1595,9 +1595,9 @@
         }
       ],
       "collocations": [
-        "project financing",
-        "secure financing",
-        "financing arrangement"
+        "project financing (tài trợ vốn dự án)",
+        "secure financing (huy động nguồn vốn)",
+        "financing arrangement (thỏa thuận cấp vốn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1680,9 +1680,9 @@
         }
       ],
       "collocations": [
-        "scheduled fire drill",
-        "conduct a fire drill",
-        "participate in a fire drill"
+        "scheduled fire drill (buổi diễn tập phòng cháy theo lịch)",
+        "conduct a fire drill (tổ chức diễn tập phòng cháy)",
+        "participate in a fire drill (tham gia diễn tập phòng cháy)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1723,9 +1723,9 @@
         }
       ],
       "collocations": [
-        "fireproof material",
-        "fireproof cabinet",
-        "fireproof coating"
+        "fireproof material (vật liệu chống cháy)",
+        "fireproof cabinet (tủ chống cháy)",
+        "fireproof coating (lớp phủ chống cháy)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1766,9 +1766,9 @@
         }
       ],
       "collocations": [
-        "network firewall",
-        "corporate firewall",
-        "firewall settings"
+        "network firewall (tường lửa mạng)",
+        "corporate firewall (tường lửa doanh nghiệp)",
+        "firewall settings (cài đặt tường lửa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -1930,8 +1930,8 @@
         }
       ],
       "collocations": [
-        "fiscal year",
-        "fiscal policy"
+        "fiscal year (năm tài chính)",
+        "fiscal policy (chính sách tài khóa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1971,8 +1971,8 @@
         }
       ],
       "collocations": [
-        "current fiscal year",
-        "end of fiscal year"
+        "current fiscal year (năm tài chính hiện tại)",
+        "end of fiscal year (cuối năm tài chính)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2013,9 +2013,9 @@
         }
       ],
       "collocations": [
-        "fiscally responsible",
-        "fiscally sustainable",
-        "fiscally sound"
+        "fiscally responsible (có trách nhiệm về tài khóa)",
+        "fiscally sustainable (bền vững về tài chính)",
+        "fiscally sound (lành mạnh về tài khóa)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -2057,9 +2057,9 @@
         }
       ],
       "collocations": [
-        "lighting fixture",
-        "bathroom fixture",
-        "ceiling fixture"
+        "lighting fixture (thiết bị chiếu sáng cố định)",
+        "bathroom fixture (thiết bị phòng tắm)",
+        "ceiling fixture (thiết bị gắn trần)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2132,8 +2132,8 @@
         }
       ],
       "collocations": [
-        "vehicle fleet",
-        "fleet management"
+        "vehicle fleet (đội xe)",
+        "fleet management (quản lý đội xe)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2179,8 +2179,8 @@
         }
       ],
       "collocations": [
-        "work flexibility",
-        "scheduling flexibility"
+        "work flexibility (tính linh hoạt trong công việc)",
+        "scheduling flexibility (sự linh hoạt lịch trình)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2239,8 +2239,8 @@
         }
       ],
       "collocations": [
-        "flexible schedule",
-        "flexible hours"
+        "flexible schedule (lịch làm việc linh hoạt)",
+        "flexible hours (giờ giấc linh hoạt)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -2289,9 +2289,9 @@
         }
       ],
       "collocations": [
-        "respond flexibly",
-        "schedule flexibly",
-        "operate flexibly"
+        "respond flexibly (phản hồi linh hoạt)",
+        "schedule flexibly (sắp lịch linh hoạt)",
+        "operate flexibly (vận hành linh hoạt)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2412,9 +2412,9 @@
         }
       ],
       "collocations": [
-        "flooring material",
-        "vinyl flooring",
-        "flooring installation"
+        "flooring material (vật liệu lát sàn)",
+        "vinyl flooring (sàn nhựa vinyl)",
+        "flooring installation (lắp đặt sàn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2468,8 +2468,8 @@
         }
       ],
       "collocations": [
-        "prices fluctuate",
-        "fluctuate significantly"
+        "prices fluctuate (giá cả biến động)",
+        "fluctuate significantly (dao động đáng kể)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2512,9 +2512,9 @@
         }
       ],
       "collocations": [
-        "promotional flyer",
-        "distribute flyers",
-        "event flyer"
+        "promotional flyer (tờ rơi quảng cáo)",
+        "distribute flyers (phát tờ rơi)",
+        "event flyer (tờ rơi sự kiện)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -2553,9 +2553,9 @@
         }
       ],
       "collocations": [
-        "conduct a focus group",
-        "focus group study",
-        "focus group participant"
+        "conduct a focus group (tổ chức nhóm thảo luận khảo sát)",
+        "focus group study (nghiên cứu nhóm tập trung)",
+        "focus group participant (người tham gia nhóm khảo sát)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2597,9 +2597,9 @@
         }
       ],
       "collocations": [
-        "follow-up call",
-        "follow-up letter",
-        "follow-up interview"
+        "follow-up call (cuộc gọi theo dõi tiếp)",
+        "follow-up letter (thư liên hệ lại)",
+        "follow-up interview (buổi phỏng vấn vòng sau)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2667,8 +2667,8 @@
         }
       ],
       "collocations": [
-        "sales forecast",
-        "forecast demand"
+        "sales forecast (dự báo doanh số)",
+        "forecast demand (dự báo nhu cầu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2714,9 +2714,9 @@
         }
       ],
       "collocations": [
-        "foreclose on a property",
-        "foreclose a mortgage",
-        "lender forecloses on a home"
+        "foreclose on a property (tịch thu tài sản thế chấp)",
+        "foreclose a mortgage (thu hồi bất động sản thế chấp)",
+        "lender forecloses on a home (bên cho vay tịch thu nhà thế chấp)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -2758,9 +2758,9 @@
         }
       ],
       "collocations": [
-        "foreclosure proceedings",
-        "face foreclosure",
-        "foreclosure notice"
+        "foreclosure proceedings (thủ tục phát mãi tài sản thế chấp)",
+        "face foreclosure (đối mặt việc bị thu hồi nhà)",
+        "foreclosure notice (thông báo tịch thu tài sản thế chấp)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2839,8 +2839,8 @@
         }
       ],
       "collocations": [
-        "foresee a problem",
-        "foresee demand"
+        "foresee a problem (lường trước vấn đề)",
+        "foresee demand (dự đoán nhu cầu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2880,8 +2880,8 @@
         }
       ],
       "collocations": [
-        "foreseeable future",
-        "foreseeable risk"
+        "foreseeable future (tương lai gần có thể dự đoán)",
+        "foreseeable risk (rủi ro có thể lường trước)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2929,9 +2929,9 @@
         }
       ],
       "collocations": [
-        "forfeit a deposit",
-        "forfeit the right",
-        "forfeit a discount"
+        "forfeit a deposit (mất tiền đặt cọc)",
+        "forfeit the right (mất quyền lợi)",
+        "forfeit a discount (mất quyền hưởng chiết khấu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2972,9 +2972,9 @@
         }
       ],
       "collocations": [
-        "deposit forfeiture",
-        "forfeiture clause",
-        "risk forfeiture"
+        "deposit forfeiture (mất tiền đặt cọc)",
+        "forfeiture clause (điều khoản mất quyền lợi)",
+        "risk forfeiture (rủi ro bị mất quyền)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3055,9 +3055,9 @@
         }
       ],
       "collocations": [
-        "operate a forklift",
-        "forklift operator",
-        "forklift truck"
+        "operate a forklift (vận hành xe nâng)",
+        "forklift operator (tài xế xe nâng)",
+        "forklift truck (xe nâng hàng)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3099,9 +3099,9 @@
         }
       ],
       "collocations": [
-        "formerly known as",
-        "formerly employed at",
-        "formerly served as"
+        "formerly known as (trước đây gọi là)",
+        "formerly employed at (từng làm việc tại)",
+        "formerly served as (từng giữ chức vụ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3262,8 +3262,8 @@
         }
       ],
       "collocations": [
-        "forward an email",
-        "forward a customer request"
+        "forward an email (chuyển tiếp email)",
+        "forward a customer request (chuyển tiếp yêu cầu khách hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3343,9 +3343,9 @@
         }
       ],
       "collocations": [
-        "fragile items",
-        "handle fragile goods",
-        "fragile label"
+        "fragile items (hàng dễ vỡ)",
+        "handle fragile goods (bốc xếp hàng dễ vỡ)",
+        "fragile label (nhãn hàng dễ vỡ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3404,8 +3404,8 @@
         }
       ],
       "collocations": [
-        "franchise agreement",
-        "franchise operation"
+        "franchise agreement (hợp đồng nhượng quyền)",
+        "franchise operation (hoạt động nhượng quyền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3445,8 +3445,8 @@
         }
       ],
       "collocations": [
-        "franchisee agreement",
-        "local franchisee"
+        "franchisee agreement (thỏa thuận bên nhận quyền)",
+        "local franchisee (bên nhận quyền địa phương)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3486,8 +3486,8 @@
         }
       ],
       "collocations": [
-        "franchisor support",
-        "franchisor network"
+        "franchisor support (sự hỗ trợ từ bên nhượng quyền)",
+        "franchisor network (mạng lưới nhượng quyền)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3565,8 +3565,8 @@
         }
       ],
       "collocations": [
-        "freight costs",
-        "freight forwarder"
+        "freight costs (chi phí vận tải hàng hóa)",
+        "freight forwarder (đơn vị giao nhận vận tải)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -3607,9 +3607,9 @@
         }
       ],
       "collocations": [
-        "prepaid freight charge",
-        "standard freight charge",
-        "waive the freight charge"
+        "prepaid freight charge (cước vận chuyển trả trước)",
+        "standard freight charge (cước phí vận chuyển tiêu chuẩn)",
+        "waive the freight charge (miễn cước vận chuyển)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3657,8 +3657,8 @@
         }
       ],
       "collocations": [
-        "frequent visits",
-        "frequent delays"
+        "frequent visits (ghé thăm thường xuyên)",
+        "frequent delays (chậm trễ thường xuyên)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3698,8 +3698,8 @@
         }
       ],
       "collocations": [
-        "Friday evening",
-        "by Friday"
+        "Friday evening (tối Thứ Sáu)",
+        "by Friday (trước Thứ Sáu)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -3807,9 +3807,9 @@
         }
       ],
       "collocations": [
-        "front desk agent",
-        "call the front desk",
-        "front desk manager"
+        "front desk agent (nhân viên lễ tân)",
+        "call the front desk (gọi quầy lễ tân)",
+        "front desk manager (trưởng bộ phận lễ tân)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -3925,8 +3925,8 @@
         }
       ],
       "collocations": [
-        "fulfill an obligation",
-        "fulfill a requirement"
+        "fulfill an obligation (hoàn thành nghĩa vụ)",
+        "fulfill a requirement (đáp ứng yêu cầu)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3972,8 +3972,8 @@
         }
       ],
       "collocations": [
-        "order fulfillment",
-        "fulfillment center"
+        "order fulfillment (hoàn tất đơn hàng)",
+        "fulfillment center (trung tâm hoàn tất đơn hàng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4014,9 +4014,9 @@
         }
       ],
       "collocations": [
-        "automated fulfillment center",
-        "fulfillment center operations",
-        "fulfillment center staff"
+        "automated fulfillment center (trung tâm xử lý đơn hàng tự động)",
+        "fulfillment center operations (vận hành trung tâm hoàn tất đơn hàng)",
+        "fulfillment center staff (nhân viên trung tâm xử lý đơn hàng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4080,8 +4080,8 @@
         }
       ],
       "collocations": [
-        "main function",
-        "function properly"
+        "main function (chức năng chính)",
+        "function properly (hoạt động bình thường)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

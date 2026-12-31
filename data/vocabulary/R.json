@@ -275,8 +275,8 @@
         }
       ],
       "collocations": [
-        "price range",
-        "wide range"
+        "price range (khoảng giá)",
+        "wide range (phạm vi rộng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -426,8 +426,8 @@
         }
       ],
       "collocations": [
-        "exchange rate",
-        "hourly rate"
+        "exchange rate (tỷ giá hối đoái)",
+        "hourly rate (mức lương theo giờ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -473,9 +473,9 @@
         }
       ],
       "collocations": [
-        "ratify an agreement",
-        "ratify a contract",
-        "formally ratify"
+        "ratify an agreement (phê chuẩn thỏa thuận)",
+        "ratify a contract (phê chuẩn hợp đồng)",
+        "formally ratify (chính thức phê chuẩn)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -738,9 +738,9 @@
         }
       ],
       "collocations": [
-        "expand readership",
-        "digital readership",
-        "target readership"
+        "expand readership (mở rộng lượng độc giả)",
+        "digital readership (độc giả trực tuyến)",
+        "target readership (nhóm độc giả mục tiêu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -782,9 +782,9 @@
         }
       ],
       "collocations": [
-        "readily available",
-        "readily accessible",
-        "readily accept"
+        "readily available (có sẵn dễ dàng)",
+        "readily accessible (dễ dàng tiếp cận)",
+        "readily accept (sẵn sàng chấp nhận)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -873,9 +873,9 @@
         }
       ],
       "collocations": [
-        "reallocate resources",
-        "reallocate budget",
-        "reallocate staffing"
+        "reallocate resources (phân bổ lại nguồn lực)",
+        "reallocate budget (điều chỉnh phân bổ ngân sách)",
+        "reallocate staffing (sắp xếp lại nhân sự)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -917,9 +917,9 @@
         }
       ],
       "collocations": [
-        "at a reasonable price",
-        "a reasonable request",
-        "within a reasonable time"
+        "at a reasonable price (với mức giá hợp lý)",
+        "a reasonable request (yêu cầu hợp lý)",
+        "within a reasonable time (trong thời gian hợp lý)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -960,9 +960,9 @@
         }
       ],
       "collocations": [
-        "cash rebate",
-        "mail-in rebate",
-        "receive a rebate"
+        "cash rebate (khoản hoàn tiền mặt)",
+        "mail-in rebate (hoàn tiền qua thư)",
+        "receive a rebate (nhận khoản hoàn tiền)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1009,9 +1009,9 @@
         }
       ],
       "collocations": [
-        "rebook a flight",
-        "rebook a ticket",
-        "rebook a passenger"
+        "rebook a flight (đặt lại chuyến bay)",
+        "rebook a ticket (đổi đặt lại vé)",
+        "rebook a passenger (bố trí chuyến mới cho hành khách)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1116,9 +1116,9 @@
         }
       ],
       "collocations": [
-        "product recall",
-        "voluntary recall",
-        "issue a recall"
+        "product recall (thu hồi sản phẩm)",
+        "voluntary recall (thu hồi tự nguyện)",
+        "issue a recall (ra lệnh thu hồi)"
       ],
       "tips": "Trọng âm UK/US: (v) /rɪˈkɔːl/ · (n) /ˈriː.kɔːl/ (đợt thu hồi sản phẩm).",
       "cefr_level": "B2",
@@ -1200,8 +1200,8 @@
         }
       ],
       "collocations": [
-        "issue a receipt",
-        "proof of receipt"
+        "issue a receipt (xuất biên lai)",
+        "proof of receipt (bằng chứng đã nhận hàng)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -1237,9 +1237,9 @@
         }
       ],
       "collocations": [
-        "accounts receivable",
-        "receivable balance",
-        "receivable amount"
+        "accounts receivable (khoản phải thu)",
+        "receivable balance (số dư phải thu)",
+        "receivable amount (số tiền phải thu)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1297,8 +1297,8 @@
         }
       ],
       "collocations": [
-        "receive a package",
-        "receive payment"
+        "receive a package (nhận bưu kiện)",
+        "receive payment (nhận thanh toán)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -1342,8 +1342,8 @@
         }
       ],
       "collocations": [
-        "recent update",
-        "recent experience"
+        "recent update (bản cập nhật gần đây)",
+        "recent experience (kinh nghiệm gần đây)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1463,9 +1463,9 @@
         }
       ],
       "collocations": [
-        "reclaim tax",
-        "reclaim storage space",
-        "reclaimed materials"
+        "reclaim tax (đòi lại tiền thuế)",
+        "reclaim storage space (tận dụng lại không gian lưu trữ)",
+        "reclaimed materials (vật liệu tái chế thu hồi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1519,8 +1519,8 @@
         }
       ],
       "collocations": [
-        "highly recommend",
-        "recommend a solution"
+        "highly recommend (nhiệt tình khuyến nghị)",
+        "recommend a solution (đề xuất giải pháp)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1572,8 +1572,8 @@
         }
       ],
       "collocations": [
-        "reconcile accounts",
-        "reconcile a statement"
+        "reconcile accounts (đối chiếu tài khoản)",
+        "reconcile a statement (đối soát bảng sao kê)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1611,8 +1611,8 @@
         }
       ],
       "collocations": [
-        "bank reconciliation",
-        "account reconciliation"
+        "bank reconciliation (đối chiếu ngân hàng)",
+        "account reconciliation (đối soát tài khoản)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1682,8 +1682,8 @@
         }
       ],
       "collocations": [
-        "keep a record",
-        "record a transaction"
+        "keep a record (lưu giữ hồ sơ)",
+        "record a transaction (ghi nhận giao dịch)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -1761,9 +1761,9 @@
         }
       ],
       "collocations": [
-        "legal recourse",
-        "without recourse",
-        "recourse to arbitration"
+        "legal recourse (biện pháp pháp lý)",
+        "without recourse (không truy đòi)",
+        "recourse to arbitration (nhờ đến trọng tài giải quyết)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1865,8 +1865,8 @@
         }
       ],
       "collocations": [
-        "recruit staff",
-        "recruitment process"
+        "recruit staff (tuyển dụng nhân sự)",
+        "recruitment process (quy trình tuyển dụng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -1915,9 +1915,9 @@
         }
       ],
       "collocations": [
-        "corporate recruiter",
-        "lead recruiter",
-        "technical recruiter"
+        "corporate recruiter (chuyên viên tuyển dụng doanh nghiệp)",
+        "lead recruiter (trưởng nhóm tuyển dụng)",
+        "technical recruiter (chuyên viên tuyển dụng kỹ thuật)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1961,8 +1961,8 @@
         }
       ],
       "collocations": [
-        "recruitment process",
-        "recruitment agency"
+        "recruitment process (quy trình tuyển dụng)",
+        "recruitment agency (công ty tuyển dụng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2010,9 +2010,9 @@
         }
       ],
       "collocations": [
-        "rectify an error",
-        "rectify a billing issue",
-        "rectify the problem"
+        "rectify an error (sửa chữa sai sót)",
+        "rectify a billing issue (khắc phục lỗi thanh toán)",
+        "rectify the problem (giải quyết triệt để vấn đề)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2052,8 +2052,8 @@
         }
       ],
       "collocations": [
-        "recurring payment",
-        "recurring meeting"
+        "recurring payment (thanh toán định kỳ)",
+        "recurring meeting (cuộc họp định kỳ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2101,8 +2101,8 @@
         }
       ],
       "collocations": [
-        "recycle paper",
-        "recycle used materials"
+        "recycle paper (tái chế giấy)",
+        "recycle used materials (tái chế vật liệu đã qua sử dụng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2142,9 +2142,9 @@
         }
       ],
       "collocations": [
-        "voucher redemption",
-        "early redemption",
-        "redemption rate"
+        "voucher redemption (đổi phiếu mua hàng)",
+        "early redemption (tất toán sớm)",
+        "redemption rate (tỷ lệ quy đổi)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2198,8 +2198,8 @@
         }
       ],
       "collocations": [
-        "reduce costs",
-        "reduce waste"
+        "reduce costs (giảm chi phí)",
+        "reduce waste (giảm lãng phí)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2237,8 +2237,8 @@
         }
       ],
       "collocations": [
-        "make redundancies",
-        "redundancy payment"
+        "make redundancies (cắt giảm nhân sự dôi dư)",
+        "redundancy payment (trợ cấp thôi việc do dôi dư)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2278,8 +2278,8 @@
         }
       ],
       "collocations": [
-        "redundant staff",
-        "become redundant"
+        "redundant staff (nhân sự dôi dư)",
+        "become redundant (trở nên không còn cần thiết)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2321,9 +2321,9 @@
         }
       ],
       "collocations": [
-        "employee referral",
-        "referral bonus",
-        "customer referral"
+        "employee referral (giới thiệu ứng viên nội bộ)",
+        "referral bonus (thưởng giới thiệu)",
+        "customer referral (giới thiệu từ khách hàng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2367,9 +2367,9 @@
         }
       ],
       "collocations": [
-        "reforestation project",
-        "reforestation effort",
-        "reforestation program"
+        "reforestation project (dự án tái trồng rừng)",
+        "reforestation effort (nỗ lực trồng lại rừng)",
+        "reforestation program (chương trình tái trồng rừng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -2411,9 +2411,9 @@
         }
       ],
       "collocations": [
-        "light refreshments",
-        "serve refreshments",
-        "complimentary refreshments"
+        "light refreshments (đồ ăn nhẹ giải lao)",
+        "serve refreshments (phục vụ đồ ăn thức uống nhẹ)",
+        "complimentary refreshments (đồ giải lao miễn phí)"
       ],
       "tips": "Trong bối cảnh hội họp/sự kiện thường dùng số nhiều: refreshments (đồ ăn nhẹ và thức uống).",
       "cefr_level": "B2",
@@ -2483,8 +2483,8 @@
         }
       ],
       "collocations": [
-        "full refund",
-        "issue a refund"
+        "full refund (hoàn tiền toàn bộ)",
+        "issue a refund (thực hiện hoàn tiền)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2530,9 +2530,9 @@
         }
       ],
       "collocations": [
-        "refurbish an office",
-        "fully refurbished",
-        "refurbish the premises"
+        "refurbish an office (tân trang văn phòng)",
+        "fully refurbished (đã được cải tạo hoàn toàn)",
+        "refurbish the premises (tân trang mặt bằng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2650,8 +2650,8 @@
         }
       ],
       "collocations": [
-        "register online",
-        "register a complaint"
+        "register online (đăng ký trực tuyến)",
+        "register a complaint (gửi đơn khiếu nại)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2744,8 +2744,8 @@
         }
       ],
       "collocations": [
-        "regular customer",
-        "regular inspection"
+        "regular customer (khách hàng thường xuyên)",
+        "regular inspection (kiểm tra định kỳ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2789,8 +2789,8 @@
         }
       ],
       "collocations": [
-        "government regulation",
-        "safety regulation"
+        "government regulation (quy định của chính phủ)",
+        "safety regulation (quy định an toàn)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2840,8 +2840,8 @@
         }
       ],
       "collocations": [
-        "reimburse travel expenses",
-        "reimburse an employee"
+        "reimburse travel expenses (bồi hoàn chi phí đi lại)",
+        "reimburse an employee (hoàn tiền cho nhân viên)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2887,8 +2887,8 @@
         }
       ],
       "collocations": [
-        "expense reimbursement",
-        "reimbursement request"
+        "expense reimbursement (hoàn trả chi phí)",
+        "reimbursement request (yêu cầu hoàn tiền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2929,9 +2929,9 @@
         }
       ],
       "collocations": [
-        "complete a reimbursement form",
-        "mileage reimbursement form",
-        "submit a reimbursement form"
+        "complete a reimbursement form (điền biểu mẫu hoàn tiền)",
+        "mileage reimbursement form (mẫu hoàn chi phí di chuyển)",
+        "submit a reimbursement form (nộp mẫu đề nghị hoàn tiền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3065,8 +3065,8 @@
         }
       ],
       "collocations": [
-        "reject an application",
-        "reject an offer"
+        "reject an application (từ chối đơn xin)",
+        "reject an offer (từ chối lời đề nghị)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3136,8 +3136,8 @@
         }
       ],
       "collocations": [
-        "release a product",
-        "press release"
+        "release a product (ra mắt sản phẩm)",
+        "press release (thông cáo báo chí)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3183,9 +3183,9 @@
         }
       ],
       "collocations": [
-        "equipment reliability",
-        "reliability test",
-        "reliability rating"
+        "equipment reliability (độ tin cậy của thiết bị)",
+        "reliability test (kiểm tra độ tin cậy)",
+        "reliability rating (xếp hạng độ tin cậy)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3320,9 +3320,9 @@
         }
       ],
       "collocations": [
-        "relocate an office",
-        "relocate employees",
-        "relocate to a new site"
+        "relocate an office (di dời văn phòng)",
+        "relocate employees (chuyển địa điểm làm việc cho nhân viên)",
+        "relocate to a new site (chuyển sang địa điểm mới)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3365,8 +3365,8 @@
         }
       ],
       "collocations": [
-        "relocation assistance",
-        "office relocation"
+        "relocation assistance (hỗ trợ chuyển chỗ ở)",
+        "office relocation (di dời văn phòng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3453,8 +3453,8 @@
         }
       ],
       "collocations": [
-        "remain unchanged",
-        "remain available"
+        "remain unchanged (không thay đổi)",
+        "remain available (vẫn còn sẵn có)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3494,9 +3494,9 @@
         }
       ],
       "collocations": [
-        "environmental remediation",
-        "remediation plan",
-        "security remediation"
+        "environmental remediation (khắc phục môi trường)",
+        "remediation plan (kế hoạch khắc phục sự cố)",
+        "security remediation (khắc phục lỗ hổng bảo mật)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3583,8 +3583,8 @@
         }
       ],
       "collocations": [
-        "remind someone of",
-        "remind staff"
+        "remind someone of (nhắc ai đó về)",
+        "remind staff (nhắc nhở nhân viên)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3631,8 +3631,8 @@
         }
       ],
       "collocations": [
-        "remit payment",
-        "remit funds"
+        "remit payment (chuyển tiền thanh toán)",
+        "remit funds (gửi tiền)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3672,8 +3672,8 @@
         }
       ],
       "collocations": [
-        "remittance advice",
-        "send a remittance"
+        "remittance advice (giấy báo chuyển tiền)",
+        "send a remittance (gửi khoản tiền thanh toán)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3719,8 +3719,8 @@
         }
       ],
       "collocations": [
-        "remunerate employees",
-        "fairly remunerated"
+        "remunerate employees (trả thù lao cho nhân viên)",
+        "fairly remunerated (được trả công xứng đáng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3760,8 +3760,8 @@
         }
       ],
       "collocations": [
-        "annual remuneration",
-        "remuneration package"
+        "annual remuneration (thù lao hằng năm)",
+        "remuneration package (gói thù lao)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3858,8 +3858,8 @@
         }
       ],
       "collocations": [
-        "renew a contract",
-        "renew a license"
+        "renew a contract (gia hạn hợp đồng)",
+        "renew a license (gia hạn giấy phép)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4001,8 +4001,8 @@
         }
       ],
       "collocations": [
-        "renovate an office",
-        "renovate the company building"
+        "renovate an office (cải tạo văn phòng)",
+        "renovate the company building (cải tạo tòa nhà công ty)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4102,8 +4102,8 @@
         }
       ],
       "collocations": [
-        "pay monthly rent",
-        "rent office space"
+        "pay monthly rent (trả tiền thuê hằng tháng)",
+        "rent office space (thuê mặt bằng văn phòng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -4159,9 +4159,9 @@
         }
       ],
       "collocations": [
-        "repair work",
-        "repair a machine",
-        "cost of repairs"
+        "repair work (công việc sửa chữa)",
+        "repair a machine (sửa chữa máy móc)",
+        "cost of repairs (chi phí sửa chữa)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4202,9 +4202,9 @@
         }
       ],
       "collocations": [
-        "provide a repair estimate",
-        "approve a repair estimate",
-        "repair estimate request"
+        "provide a repair estimate (cung cấp báo giá sửa chữa)",
+        "approve a repair estimate (duyệt dự toán sửa chữa)",
+        "repair estimate request (yêu cầu báo giá sửa chữa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4245,9 +4245,9 @@
         }
       ],
       "collocations": [
-        "monthly repayment",
-        "loan repayment",
-        "repayment schedule"
+        "monthly repayment (khoản trả nợ hằng tháng)",
+        "loan repayment (trả nợ khoản vay)",
+        "repayment schedule (lịch trả nợ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4340,8 +4340,8 @@
         }
       ],
       "collocations": [
-        "replace a device",
-        "replace a battery"
+        "replace a device (thay thế thiết bị)",
+        "replace a battery (thay pin)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4385,8 +4385,8 @@
         }
       ],
       "collocations": [
-        "replacement part",
-        "replacement employee"
+        "replacement part (linh kiện thay thế)",
+        "replacement employee (nhân viên thay thế)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4433,9 +4433,9 @@
         }
       ],
       "collocations": [
-        "replenish stock",
-        "replenish inventory",
-        "replenish supplies"
+        "replenish stock (bổ sung hàng tồn)",
+        "replenish inventory (nhập bổ sung hàng tồn kho)",
+        "replenish supplies (bổ sung vật tư)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4476,9 +4476,9 @@
         }
       ],
       "collocations": [
-        "inventory replenishment",
-        "stock replenishment",
-        "replenishment schedule"
+        "inventory replenishment (bổ sung hàng tồn kho)",
+        "stock replenishment (cấp bù lượng hàng bán ra)",
+        "replenishment schedule (lịch bổ sung hàng hóa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4560,9 +4560,9 @@
         }
       ],
       "collocations": [
-        "repossession proceedings",
-        "repossession notice",
-        "repossession order"
+        "repossession proceedings (thủ tục thu hồi tài sản)",
+        "repossession notice (thông báo thu hồi tài sản)",
+        "repossession order (lệnh thu hồi tài sản)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -4710,8 +4710,8 @@
         }
       ],
       "collocations": [
-        "make a request",
-        "request assistance"
+        "make a request (gửi yêu cầu)",
+        "request assistance (yêu cầu hỗ trợ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4750,9 +4750,9 @@
         }
       ],
       "collocations": [
-        "issue a request for proposal",
-        "draft a request for proposal",
-        "evaluate a request for proposal"
+        "issue a request for proposal (phát hành hồ sơ mời thầu)",
+        "draft a request for proposal (soạn yêu cầu đề xuất giải pháp)",
+        "evaluate a request for proposal (đánh giá hồ sơ đề xuất)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4812,8 +4812,8 @@
         }
       ],
       "collocations": [
-        "require approval",
-        "require training"
+        "require approval (cần sự phê duyệt)",
+        "require training (yêu cầu đào tạo)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4898,8 +4898,8 @@
         }
       ],
       "collocations": [
-        "purchase requisition",
-        "requisition form"
+        "purchase requisition (phiếu yêu cầu mua hàng)",
+        "requisition form (biểu mẫu yêu cầu cấp phát)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4950,9 +4950,9 @@
         }
       ],
       "collocations": [
-        "reroute traffic",
-        "reroute a shipment",
-        "reroute a call"
+        "reroute traffic (chuyển hướng giao thông)",
+        "reroute a shipment (đổi lộ trình lô hàng)",
+        "reroute a call (chuyển tiếp cuộc gọi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -4996,8 +4996,8 @@
         }
       ],
       "collocations": [
-        "reschedule a meeting",
-        "reschedule an appointment"
+        "reschedule a meeting (dời lịch cuộc họp)",
+        "reschedule an appointment (đổi lịch hẹn)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5043,8 +5043,8 @@
         }
       ],
       "collocations": [
-        "rescind an offer",
-        "rescind a contract"
+        "rescind an offer (rút lại lời đề nghị)",
+        "rescind a contract (hủy bỏ hợp đồng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5112,8 +5112,8 @@
         }
       ],
       "collocations": [
-        "market research",
-        "conduct research"
+        "market research (nghiên cứu thị trường)",
+        "conduct research (tiến hành nghiên cứu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -5165,8 +5165,8 @@
         }
       ],
       "collocations": [
-        "make a reservation",
-        "hotel reservation"
+        "make a reservation (đặt chỗ trước)",
+        "hotel reservation (đặt phòng khách sạn)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -5244,8 +5244,8 @@
         }
       ],
       "collocations": [
-        "reserve a room",
-        "reserve a seat"
+        "reserve a room (đặt trước phòng)",
+        "reserve a seat (giữ chỗ ngồi)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5289,8 +5289,8 @@
         }
       ],
       "collocations": [
-        "resign from a position",
-        "resign as director"
+        "resign from a position (từ chức khỏi vị trí)",
+        "resign as director (từ chức giám đốc)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5330,8 +5330,8 @@
         }
       ],
       "collocations": [
-        "letter of resignation",
-        "accept a resignation"
+        "letter of resignation (đơn xin từ chức)",
+        "accept a resignation (chấp thuận đơn từ chức)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5445,9 +5445,9 @@
         }
       ],
       "collocations": [
-        "issue resolution",
-        "complaint resolution",
-        "resolution time"
+        "issue resolution (giải quyết vấn đề)",
+        "complaint resolution (xử lý khiếu nại)",
+        "resolution time (thời gian giải quyết)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5501,9 +5501,9 @@
         }
       ],
       "collocations": [
-        "resolve an issue",
-        "resolve a complaint",
-        "resolve a dispute"
+        "resolve an issue (giải quyết vấn đề)",
+        "resolve a complaint (xử lý khiếu nại)",
+        "resolve a dispute (giải quyết tranh chấp)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5549,8 +5549,8 @@
         }
       ],
       "collocations": [
-        "human resources",
-        "natural resources"
+        "human resources (nguồn nhân lực)",
+        "natural resources (tài nguyên thiên nhiên)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5641,8 +5641,8 @@
         }
       ],
       "collocations": [
-        "respond quickly",
-        "respond to a request"
+        "respond quickly (phản hồi nhanh chóng)",
+        "respond to a request (trả lời yêu cầu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5735,8 +5735,8 @@
         }
       ],
       "collocations": [
-        "take responsibility",
-        "job responsibility"
+        "take responsibility (nhận trách nhiệm)",
+        "job responsibility (trách nhiệm công việc)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5781,9 +5781,9 @@
         }
       ],
       "collocations": [
-        "responsive customer service",
-        "responsive support team",
-        "highly responsive"
+        "responsive customer service (dịch vụ chăm sóc khách hàng phản hồi nhanh)",
+        "responsive support team (đội hỗ trợ phản hồi kịp thời)",
+        "highly responsive (phản hồi rất nhanh nhạy)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5830,9 +5830,9 @@
         }
       ],
       "collocations": [
-        "customer responsiveness",
-        "responsiveness to inquiries",
-        "service responsiveness"
+        "customer responsiveness (mức độ phản hồi khách hàng)",
+        "responsiveness to inquiries (sự nhanh nhạy trước yêu cầu)",
+        "service responsiveness (khả năng đáp ứng dịch vụ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5923,9 +5923,9 @@
         }
       ],
       "collocations": [
-        "restock shelves",
-        "restock inventory",
-        "restocking fee"
+        "restock shelves (bổ sung hàng lên kệ)",
+        "restock inventory (nhập bổ sung hàng tồn kho)",
+        "restocking fee (phí nhập lại kho)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -5964,9 +5964,9 @@
         }
       ],
       "collocations": [
-        "waive the restocking fee",
-        "restocking fee policy",
-        "charge a restocking fee"
+        "waive the restocking fee (miễn phí nhập lại kho)",
+        "restocking fee policy (chính sách phí nhập lại kho)",
+        "charge a restocking fee (thu phí nhập lại kho)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6014,9 +6014,9 @@
         }
       ],
       "collocations": [
-        "restructure debt",
-        "restructure operations",
-        "restructure an organization"
+        "restructure debt (tái cơ cấu nợ)",
+        "restructure operations (tái cơ cấu hoạt động)",
+        "restructure an organization (tái cấu trúc tổ chức)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6058,9 +6058,9 @@
         }
       ],
       "collocations": [
-        "corporate restructuring",
-        "debt restructuring",
-        "restructuring plan"
+        "corporate restructuring (tái cơ cấu doanh nghiệp)",
+        "debt restructuring (tái cơ cấu nợ)",
+        "restructuring plan (kế hoạch tái cơ cấu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6132,8 +6132,8 @@
         }
       ],
       "collocations": [
-        "final result",
-        "result in"
+        "final result (kết quả cuối cùng)",
+        "result in (dẫn đến)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -6234,8 +6234,8 @@
         }
       ],
       "collocations": [
-        "retail price",
-        "retail store"
+        "retail price (giá bán lẻ)",
+        "retail store (cửa hàng bán lẻ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -6321,9 +6321,9 @@
         }
       ],
       "collocations": [
-        "retain employees",
-        "retain information",
-        "retain control"
+        "retain employees (giữ chân nhân viên)",
+        "retain information (ghi nhớ thông tin)",
+        "retain control (duy trì quyền kiểm soát)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -6363,8 +6363,8 @@
         }
       ],
       "collocations": [
-        "monthly retainer",
-        "retainer fee"
+        "monthly retainer (phí giữ chân hằng tháng)",
+        "retainer fee (khoản phí trả trước)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6452,8 +6452,8 @@
         }
       ],
       "collocations": [
-        "staff retention",
-        "customer retention"
+        "staff retention (giữ chân nhân sự)",
+        "customer retention (duy trì khách hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -6505,8 +6505,8 @@
         }
       ],
       "collocations": [
-        "retire from work",
-        "retire at age 65"
+        "retire from work (nghỉ hưu)",
+        "retire at age 65 (về hưu ở tuổi 65)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6546,8 +6546,8 @@
         }
       ],
       "collocations": [
-        "company retiree",
-        "retired employee"
+        "company retiree (người về hưu của công ty)",
+        "retired employee (nhân viên đã nghỉ hưu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6593,8 +6593,8 @@
         }
       ],
       "collocations": [
-        "retirement plan",
-        "retirement age"
+        "retirement plan (kế hoạch hưu trí)",
+        "retirement age (tuổi nghỉ hưu)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6642,9 +6642,9 @@
         }
       ],
       "collocations": [
-        "retrieve stored data",
-        "retrieve checked luggage",
-        "retrieve archived files"
+        "retrieve stored data (truy xuất dữ liệu đã lưu)",
+        "retrieve checked luggage (lấy lại hành lý ký gửi)",
+        "retrieve archived files (tìm lại hồ sơ lưu trữ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6738,9 +6738,9 @@
         }
       ],
       "collocations": [
-        "energy retrofit",
-        "retrofit a building",
-        "retrofit project"
+        "energy retrofit (nâng cấp tiết kiệm năng lượng)",
+        "retrofit a building (cải tạo bổ sung cho tòa nhà)",
+        "retrofit project (dự án nâng cấp hệ thống cũ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6781,9 +6781,9 @@
         }
       ],
       "collocations": [
-        "building retrofitting",
-        "retrofitting project",
-        "energy retrofitting"
+        "building retrofitting (cải tạo nâng cấp tòa nhà)",
+        "retrofitting project (dự án trang bị bổ sung)",
+        "energy retrofitting (nâng cấp hiệu quả năng lượng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6824,9 +6824,9 @@
         }
       ],
       "collocations": [
-        "thirty-day return policy",
-        "store return policy",
-        "review the return policy"
+        "thirty-day return policy (chính sách đổi trả 30 ngày)",
+        "store return policy (chính sách đổi trả của cửa hàng)",
+        "review the return policy (xem lại chính sách đổi trả)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6868,9 +6868,9 @@
         }
       ],
       "collocations": [
-        "asset revaluation",
-        "revaluation reserve",
-        "revaluation of property"
+        "asset revaluation (đánh giá lại tài sản)",
+        "revaluation reserve (quỹ dự phòng đánh giá lại)",
+        "revaluation of property (định giá lại bất động sản)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -6918,9 +6918,9 @@
         }
       ],
       "collocations": [
-        "revalue assets",
-        "revalue a property",
-        "revalue a currency"
+        "revalue assets (định giá lại tài sản)",
+        "revalue a property (định giá lại bất động sản)",
+        "revalue a currency (nâng giá trị đồng tiền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -7007,8 +7007,8 @@
         }
       ],
       "collocations": [
-        "annual revenue",
-        "revenue growth"
+        "annual revenue (doanh thu hằng năm)",
+        "revenue growth (tăng trưởng doanh thu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -7048,8 +7048,8 @@
         }
       ],
       "collocations": [
-        "new revenue stream",
-        "diversify revenue streams"
+        "new revenue stream (nguồn doanh thu mới)",
+        "diversify revenue streams (đa dạng hóa nguồn doanh thu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7117,8 +7117,8 @@
         }
       ],
       "collocations": [
-        "performance review",
-        "review a contract"
+        "performance review (đánh giá hiệu suất)",
+        "review a contract (rà soát hợp đồng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7176,8 +7176,8 @@
         }
       ],
       "collocations": [
-        "revise a plan",
-        "revise a document"
+        "revise a plan (điều chỉnh kế hoạch)",
+        "revise a document (chỉnh sửa tài liệu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7221,8 +7221,8 @@
         }
       ],
       "collocations": [
-        "final revision",
-        "schedule revision"
+        "final revision (bản sửa đổi cuối cùng)",
+        "schedule revision (điều chỉnh lịch trình)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7263,9 +7263,9 @@
         }
       ],
       "collocations": [
-        "license revocation",
-        "access revocation",
-        "notice of revocation"
+        "license revocation (thu hồi giấy phép)",
+        "access revocation (thu hồi quyền truy cập)",
+        "notice of revocation (thông báo hủy hiệu lực)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7313,9 +7313,9 @@
         }
       ],
       "collocations": [
-        "revoke access",
-        "revoke a license",
-        "revoke a permit"
+        "revoke access (thu hồi quyền truy cập)",
+        "revoke a license (thu hồi giấy phép)",
+        "revoke a permit (hủy bỏ giấy phép)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7376,9 +7376,9 @@
         }
       ],
       "collocations": [
-        "rework cost",
-        "rework process",
-        "rework time"
+        "rework cost (chi phí làm lại)",
+        "rework process (quy trình chỉnh sửa lại)",
+        "rework time (thời gian làm lại)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7483,8 +7483,8 @@
         }
       ],
       "collocations": [
-        "reduce risk",
-        "at risk"
+        "reduce risk (giảm thiểu rủi ro)",
+        "at risk (gặp rủi ro)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7561,8 +7561,8 @@
         }
       ],
       "collocations": [
-        "key role",
-        "play a role"
+        "key role (vai trò chủ chốt)",
+        "play a role (đóng một vai trò)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7601,9 +7601,9 @@
         }
       ],
       "collocations": [
-        "schedule a roof inspection",
-        "roof inspection report",
-        "roof inspection service"
+        "schedule a roof inspection (lên lịch kiểm tra mái nhà)",
+        "roof inspection report (báo cáo kiểm tra mái nhà)",
+        "roof inspection service (dịch vụ kiểm tra mái nhà)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7644,9 +7644,9 @@
         }
       ],
       "collocations": [
-        "repair a roof leak",
-        "report a roof leak",
-        "roof leak inspection"
+        "repair a roof leak (sửa chỗ dột mái)",
+        "report a roof leak (báo cáo sự cố dột mái)",
+        "roof leak inspection (kiểm tra vị trí dột mái)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7687,9 +7687,9 @@
         }
       ],
       "collocations": [
-        "roofing materials",
-        "roofing contractor",
-        "roofing repair"
+        "roofing materials (vật liệu lợp mái)",
+        "roofing contractor (nhà thầu lợp mái)",
+        "roofing repair (sửa chữa mái)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7771,9 +7771,9 @@
         }
       ],
       "collocations": [
-        "complimentary room upgrade",
-        "request a room upgrade",
-        "hotel room upgrade"
+        "complimentary room upgrade (nâng hạng phòng miễn phí)",
+        "request a room upgrade (yêu cầu nâng hạng phòng)",
+        "hotel room upgrade (nâng hạng phòng khách sạn)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7847,9 +7847,9 @@
         }
       ],
       "collocations": [
-        "round-trip ticket",
-        "round-trip airfare",
-        "round-trip shuttle"
+        "round-trip ticket (vé khứ hồi)",
+        "round-trip airfare (giá vé máy bay khứ hồi)",
+        "round-trip shuttle (xe đưa đón khứ hồi)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7895,8 +7895,8 @@
         }
       ],
       "collocations": [
-        "delivery route",
-        "alternative route"
+        "delivery route (tuyến đường giao hàng)",
+        "alternative route (lộ trình thay thế)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7936,9 +7936,9 @@
         }
       ],
       "collocations": [
-        "routinely checked",
-        "routinely performed",
-        "routinely inspected"
+        "routinely checked (được kiểm tra định kỳ)",
+        "routinely performed (được thực hiện thường lệ)",
+        "routinely inspected (được thanh tra định kỳ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8015,9 +8015,9 @@
         }
       ],
       "collocations": [
-        "airport runway",
-        "main runway",
-        "runway closure"
+        "airport runway (đường băng sân bay)",
+        "main runway (đường băng chính)",
+        "runway closure (đóng cửa đường băng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch 4 expansion",

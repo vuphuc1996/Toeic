@@ -39,9 +39,9 @@
         }
       ],
       "collocations": [
-        "building janitor",
-        "janitor’s closet",
-        "janitorial staff"
+        "building janitor (nhân viên vệ sinh tòa nhà)",
+        "janitor’s closet (phòng chứa dụng cụ vệ sinh)",
+        "janitorial staff (nhân viên vệ sinh)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -88,9 +88,9 @@
         }
       ],
       "collocations": [
-        "janitorial services",
-        "janitorial staff",
-        "janitorial supplies"
+        "janitorial services (dịch vụ vệ sinh tòa nhà)",
+        "janitorial staff (đội ngũ nhân viên vệ sinh)",
+        "janitorial supplies (vật tư vệ sinh)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -180,9 +180,9 @@
         }
       ],
       "collocations": [
-        "jeopardize a deal",
-        "jeopardize safety",
-        "jeopardize a timeline"
+        "jeopardize a deal (gây nguy hại cho thương vụ)",
+        "jeopardize safety (đe dọa an toàn)",
+        "jeopardize a timeline (ảnh hưởng xấu đến tiến độ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -224,9 +224,9 @@
         }
       ],
       "collocations": [
-        "recover from jet lag",
-        "severe jet lag",
-        "suffer from jet lag"
+        "recover from jet lag (hồi phục sau lệch múi giờ)",
+        "severe jet lag (lệch múi giờ nghiêm trọng)",
+        "suffer from jet lag (bị lệch múi giờ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -265,9 +265,9 @@
         }
       ],
       "collocations": [
-        "write a job description",
-        "job description template",
-        "detailed job description"
+        "write a job description (viết bản mô tả công việc)",
+        "job description template (mẫu mô tả công việc)",
+        "detailed job description (bản mô tả công việc chi tiết)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -308,9 +308,9 @@
         }
       ],
       "collocations": [
-        "annual job fair",
-        "attend a job fair",
-        "university job fair"
+        "annual job fair (ngày hội việc làm thường niên)",
+        "attend a job fair (tham dự hội chợ việc làm)",
+        "university job fair (ngày hội việc làm đại học)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -351,9 +351,9 @@
         }
       ],
       "collocations": [
-        "job rotation program",
-        "implement job rotation",
-        "department job rotation"
+        "job rotation program (chương trình luân chuyển công việc)",
+        "implement job rotation (triển khai luân chuyển công việc)",
+        "department job rotation (luân chuyển công việc trong phòng ban)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -394,9 +394,9 @@
         }
       ],
       "collocations": [
-        "job shadowing program",
-        "arrange job shadowing",
-        "job shadowing session"
+        "job shadowing program (chương trình quan sát công việc thực tế)",
+        "arrange job shadowing (sắp xếp buổi quan sát công việc)",
+        "job shadowing session (buổi theo dõi công việc thực tế)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -450,8 +450,8 @@
         }
       ],
       "collocations": [
-        "join a meeting",
-        "join the company"
+        "join a meeting (tham gia cuộc họp)",
+        "join the company (gia nhập công ty)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -533,9 +533,9 @@
         }
       ],
       "collocations": [
-        "jointly develop",
-        "jointly manage",
-        "jointly hosted by"
+        "jointly develop (cùng nhau phát triển)",
+        "jointly manage (cùng quản lý)",
+        "jointly hosted by (đồng tổ chức bởi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -579,8 +579,8 @@
         }
       ],
       "collocations": [
-        "academic journal",
-        "keep a journal"
+        "academic journal (tạp chí học thuật)",
+        "keep a journal (ghi nhật ký)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -626,8 +626,8 @@
         }
       ],
       "collocations": [
-        "business journey",
-        "return journey"
+        "business journey (chuyến công tác)",
+        "return journey (hành trình trở về)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -855,8 +855,8 @@
         }
       ],
       "collocations": [
-        "junior staff",
-        "junior position"
+        "junior staff (nhân viên cấp dưới)",
+        "junior position (vị trí cấp thấp)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -894,8 +894,8 @@
         }
       ],
       "collocations": [
-        "legal jurisdiction",
-        "within the jurisdiction"
+        "legal jurisdiction (thẩm quyền pháp lý)",
+        "within the jurisdiction (trong phạm vi thẩm quyền)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -941,8 +941,8 @@
         }
       ],
       "collocations": [
-        "justify the expense",
-        "justify a business decision"
+        "justify the expense (giải trình tính hợp lý của chi phí)",
+        "justify a business decision (chứng minh quyết định kinh doanh là hợp lý)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",

@@ -263,9 +263,9 @@
         }
       ],
       "collocations": [
-        "not necessarily",
-        "necessarily mean",
-        "necessarily require"
+        "not necessarily (không nhất thiết)",
+        "necessarily mean (tất yếu có nghĩa là)",
+        "necessarily require (đòi hỏi nhất thiết)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -322,8 +322,8 @@
         }
       ],
       "collocations": [
-        "necessary documents",
-        "when necessary"
+        "necessary documents (tài liệu cần thiết)",
+        "when necessary (khi cần thiết)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -494,9 +494,9 @@
         }
       ],
       "collocations": [
-        "professional negligence",
-        "gross negligence",
-        "allege negligence"
+        "professional negligence (sơ suất nghề nghiệp)",
+        "gross negligence (sơ suất nghiêm trọng)",
+        "allege negligence (cáo buộc sơ suất)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -538,9 +538,9 @@
         }
       ],
       "collocations": [
-        "negligible impact",
-        "negligible cost",
-        "negligible difference"
+        "negligible impact (tác động không đáng kể)",
+        "negligible cost (chi phí không đáng kể)",
+        "negligible difference (sự khác biệt rất nhỏ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -602,8 +602,8 @@
         }
       ],
       "collocations": [
-        "negotiate a contract",
-        "negotiate terms"
+        "negotiate a contract (đàm phán hợp đồng)",
+        "negotiate terms (thương lượng điều khoản)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -660,8 +660,8 @@
         }
       ],
       "collocations": [
-        "contract negotiations",
-        "salary negotiation"
+        "contract negotiations (đàm phán hợp đồng)",
+        "salary negotiation (thương lượng lương)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -710,8 +710,8 @@
         }
       ],
       "collocations": [
-        "chief negotiator",
-        "skilled negotiator"
+        "chief negotiator (trưởng đoàn đàm phán)",
+        "skilled negotiator (nhà đàm phán giỏi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -752,9 +752,9 @@
         }
       ],
       "collocations": [
-        "report net income",
-        "net income after tax",
-        "net income growth"
+        "report net income (báo cáo lợi nhuận ròng)",
+        "net income after tax (thu nhập ròng sau thuế)",
+        "net income growth (tăng trưởng lợi nhuận ròng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -795,9 +795,9 @@
         }
       ],
       "collocations": [
-        "personal net worth",
-        "high net worth individual",
-        "calculate net worth"
+        "personal net worth (giá trị tài sản ròng cá nhân)",
+        "high net worth individual (cá nhân có tài sản ròng lớn)",
+        "calculate net worth (tính giá trị tài sản ròng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -865,8 +865,8 @@
         }
       ],
       "collocations": [
-        "computer network",
-        "professional network"
+        "computer network (mạng máy tính)",
+        "professional network (mạng lưới nghề nghiệp)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -988,9 +988,9 @@
         }
       ],
       "collocations": [
-        "no-show penalty",
-        "no-show rate",
-        "hotel no-show"
+        "no-show penalty (phí phạt không đến theo lịch hẹn)",
+        "no-show rate (tỷ lệ khách không đến)",
+        "hotel no-show (khách đặt phòng không đến)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1074,9 +1074,9 @@
         }
       ],
       "collocations": [
-        "regulatory non-compliance",
-        "non-compliance risk",
-        "non-compliance with tax rules"
+        "regulatory non-compliance (không tuân thủ quy định)",
+        "non-compliance risk (rủi ro không tuân thủ)",
+        "non-compliance with tax rules (vi phạm quy định thuế)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -1118,9 +1118,9 @@
         }
       ],
       "collocations": [
-        "non-compliant filing",
-        "non-compliant product",
-        "remain non-compliant with regulations"
+        "non-compliant filing (hồ sơ không đúng quy định)",
+        "non-compliant product (sản phẩm không đạt chuẩn)",
+        "remain non-compliant with regulations (tiếp tục không tuân thủ quy định)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -1161,9 +1161,9 @@
         }
       ],
       "collocations": [
-        "sign a non-disclosure agreement",
-        "breach a non-disclosure agreement",
-        "non-disclosure agreement clause"
+        "sign a non-disclosure agreement (ký thỏa thuận bảo mật)",
+        "breach a non-disclosure agreement (vi phạm thỏa thuận bảo mật)",
+        "non-disclosure agreement clause (điều khoản bảo mật thông tin)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1203,8 +1203,8 @@
         }
       ],
       "collocations": [
-        "regulatory noncompliance",
-        "report noncompliance"
+        "regulatory noncompliance (không tuân thủ quy định)",
+        "report noncompliance (báo cáo hành vi không tuân thủ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1244,8 +1244,8 @@
         }
       ],
       "collocations": [
-        "noncompliant equipment",
-        "noncompliant supplier"
+        "noncompliant equipment (thiết bị không đạt chuẩn)",
+        "noncompliant supplier (nhà cung cấp không tuân thủ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1381,8 +1381,8 @@
         }
       ],
       "collocations": [
-        "notarize a document",
-        "notarized copy"
+        "notarize a document (công chứng tài liệu)",
+        "notarized copy (bản sao đã công chứng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1428,8 +1428,8 @@
         }
       ],
       "collocations": [
-        "notarized document",
-        "notarized translation"
+        "notarized document (tài liệu đã công chứng)",
+        "notarized translation (bản dịch công chứng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1496,9 +1496,9 @@
         }
       ],
       "collocations": [
-        "give notice",
-        "public notice",
-        "notice a change"
+        "give notice (thông báo trước)",
+        "public notice (thông báo công khai)",
+        "notice a change (nhận thấy sự thay đổi)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -1539,9 +1539,9 @@
         }
       ],
       "collocations": [
-        "serve a notice period",
-        "contractual notice period",
-        "notice period requirement"
+        "serve a notice period (thực hiện thời gian báo trước)",
+        "contractual notice period (thời hạn báo trước theo hợp đồng)",
+        "notice period requirement (yêu cầu thời hạn báo trước)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1582,9 +1582,9 @@
         }
       ],
       "collocations": [
-        "issue a notice to vacate",
-        "notice to vacate period",
-        "receive a notice to vacate"
+        "issue a notice to vacate (ban hành thông báo trả mặt bằng)",
+        "notice to vacate period (thời hạn trả mặt bằng)",
+        "receive a notice to vacate (nhận thông báo yêu cầu chuyển đi)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1638,8 +1638,8 @@
         }
       ],
       "collocations": [
-        "notify customers",
-        "notify in advance"
+        "notify customers (thông báo cho khách hàng)",
+        "notify in advance (thông báo trước)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

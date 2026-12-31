@@ -126,8 +126,8 @@
         }
       ],
       "collocations": [
-        "quality control",
-        "high quality"
+        "quality control (kiểm soát chất lượng)",
+        "high quality (chất lượng cao)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -168,9 +168,9 @@
         }
       ],
       "collocations": [
-        "quality assurance team",
-        "quality assurance process",
-        "quality assurance standards"
+        "quality assurance team (đội đảm bảo chất lượng)",
+        "quality assurance process (quy trình đảm bảo chất lượng)",
+        "quality assurance standards (tiêu chuẩn đảm bảo chất lượng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -211,9 +211,9 @@
         }
       ],
       "collocations": [
-        "quality control inspection",
-        "quality control process",
-        "quality control standards"
+        "quality control inspection (kiểm tra kiểm soát chất lượng)",
+        "quality control process (quy trình kiểm soát chất lượng)",
+        "quality control standards (tiêu chuẩn kiểm soát chất lượng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -309,8 +309,8 @@
         }
       ],
       "collocations": [
-        "large quantity",
-        "minimum quantity"
+        "large quantity (số lượng lớn)",
+        "minimum quantity (số lượng tối thiểu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -353,8 +353,8 @@
         }
       ],
       "collocations": [
-        "first quarter",
-        "quarterly report"
+        "first quarter (quý đầu năm)",
+        "quarterly report (báo cáo hằng quý)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -413,8 +413,8 @@
         }
       ],
       "collocations": [
-        "quarterly report",
-        "quarterly meeting"
+        "quarterly report (báo cáo hằng quý)",
+        "quarterly meeting (cuộc họp hằng quý)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -459,8 +459,8 @@
         }
       ],
       "collocations": [
-        "customer query",
-        "respond to a query"
+        "customer query (câu hỏi của khách hàng)",
+        "respond to a query (phản hồi câu hỏi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -533,8 +533,8 @@
         }
       ],
       "collocations": [
-        "sales quota",
-        "meet a quota"
+        "sales quota (chỉ tiêu doanh số)",
+        "meet a quota (đạt hạn ngạch)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -586,8 +586,8 @@
         }
       ],
       "collocations": [
-        "price quotation",
-        "written quotation"
+        "price quotation (bảng báo giá)",
+        "written quotation (báo giá bằng văn bản)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -659,8 +659,8 @@
         }
       ],
       "collocations": [
-        "request a quote",
-        "quote a price"
+        "request a quote (yêu cầu báo giá)",
+        "quote a price (báo giá)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

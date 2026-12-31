@@ -60,8 +60,8 @@
         }
       ],
       "collocations": [
-        "product label",
-        "label a package"
+        "product label (nhãn sản phẩm)",
+        "label a package (dán nhãn kiện hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -105,8 +105,8 @@
         }
       ],
       "collocations": [
-        "labor costs",
-        "labor market"
+        "labor costs (chi phí nhân công)",
+        "labor market (thị trường lao động)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -144,8 +144,8 @@
         }
       ],
       "collocations": [
-        "labor-intensive process",
-        "labor-intensive industry"
+        "labor-intensive process (quy trình thâm dụng lao động)",
+        "labor-intensive industry (ngành thâm dụng lao động)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -772,8 +772,8 @@
         }
       ],
       "collocations": [
-        "product launch",
-        "launch a campaign"
+        "product launch (ra mắt sản phẩm)",
+        "launch a campaign (khởi động chiến dịch)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -1086,8 +1086,8 @@
         }
       ],
       "collocations": [
-        "lead a project",
-        "take the lead"
+        "lead a project (dẫn dắt dự án)",
+        "take the lead (dẫn đầu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1127,9 +1127,9 @@
         }
       ],
       "collocations": [
-        "shorten lead time",
-        "lead time estimate",
-        "supplier lead time"
+        "shorten lead time (rút ngắn thời gian chờ giao hàng)",
+        "lead time estimate (ước tính thời gian giao hàng)",
+        "supplier lead time (thời gian giao hàng của nhà cung cấp)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1200,8 +1200,8 @@
         }
       ],
       "collocations": [
-        "sign a lease",
-        "lease agreement"
+        "sign a lease (ký hợp đồng thuê)",
+        "lease agreement (hợp đồng thuê tài sản)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -1289,9 +1289,9 @@
         }
       ],
       "collocations": [
-        "leasehold property",
-        "leasehold interest",
-        "leasehold agreement"
+        "leasehold property (tài sản thuê dài hạn)",
+        "leasehold interest (quyền lợi từ hợp đồng thuê)",
+        "leasehold agreement (thỏa thuận thuê tài sản)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1331,8 +1331,8 @@
         }
       ],
       "collocations": [
-        "general ledger",
-        "ledger account"
+        "general ledger (sổ cái chung)",
+        "ledger account (tài khoản sổ cái)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1380,8 +1380,8 @@
         }
       ],
       "collocations": [
-        "legal advice",
-        "legal requirement"
+        "legal advice (tư vấn pháp lý)",
+        "legal requirement (yêu cầu pháp lý)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1466,8 +1466,8 @@
         }
       ],
       "collocations": [
-        "lend money",
-        "lend a hand"
+        "lend money (cho vay tiền)",
+        "lend a hand (giúp đỡ một tay)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1506,9 +1506,9 @@
         }
       ],
       "collocations": [
-        "commercial lender",
-        "mortgage lender",
-        "major lender"
+        "commercial lender (tổ chức cho vay thương mại)",
+        "mortgage lender (bên cho vay thế chấp)",
+        "major lender (bên cho vay lớn)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; Cambridge's Intermediate descriptor is not an explicit CEFR assignment",
@@ -1581,8 +1581,8 @@
         }
       ],
       "collocations": [
-        "commercial lessee",
-        "rights of the lessee"
+        "commercial lessee (bên thuê mặt bằng thương mại)",
+        "rights of the lessee (quyền lợi của bên thuê)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1622,8 +1622,8 @@
         }
       ],
       "collocations": [
-        "property lessor",
-        "rights of the lessor"
+        "property lessor (bên cho thuê bất động sản)",
+        "rights of the lessor (quyền của bên cho thuê)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1704,9 +1704,9 @@
         }
       ],
       "collocations": [
-        "impose a levy",
-        "annual levy",
-        "local service levy"
+        "impose a levy (áp đặt khoản thuế phí)",
+        "annual levy (khoản phí hằng năm)",
+        "local service levy (phí dịch vụ địa phương)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1885,8 +1885,8 @@
         }
       ],
       "collocations": [
-        "business license",
-        "driver's license"
+        "business license (giấy phép kinh doanh)",
+        "driver's license (bằng lái xe)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1924,8 +1924,8 @@
         }
       ],
       "collocations": [
-        "tax lien",
-        "place a lien on"
+        "tax lien (quyền giữ tài sản do nợ thuế)",
+        "place a lien on (áp đặt quyền giữ tài sản đối với)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1997,8 +1997,8 @@
         }
       ],
       "collocations": [
-        "spending limit",
-        "time limit"
+        "spending limit (hạn mức chi tiêu)",
+        "time limit (giới hạn thời gian)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2075,8 +2075,8 @@
         }
       ],
       "collocations": [
-        "liquidate assets",
-        "liquidate a company"
+        "liquidate assets (thanh lý tài sản)",
+        "liquidate a company (giải thể thanh lý công ty)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2117,9 +2117,9 @@
         }
       ],
       "collocations": [
-        "liquidated damages clause",
-        "pay liquidated damages",
-        "assess liquidated damages"
+        "liquidated damages clause (điều khoản bồi thường thiệt hại định trước)",
+        "pay liquidated damages (trả tiền bồi thường định trước)",
+        "assess liquidated damages (xác định khoản bồi thường định trước)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2159,8 +2159,8 @@
         }
       ],
       "collocations": [
-        "voluntary liquidation",
-        "liquidation sale"
+        "voluntary liquidation (thanh lý tự nguyện)",
+        "liquidation sale (đợt bán thanh lý)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2201,9 +2201,9 @@
         }
       ],
       "collocations": [
-        "maintain liquidity",
-        "liquidity ratio",
-        "cash liquidity"
+        "maintain liquidity (duy trì tính thanh khoản)",
+        "liquidity ratio (tỷ số thanh khoản)",
+        "cash liquidity (thanh khoản tiền mặt)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2284,9 +2284,9 @@
         }
       ],
       "collocations": [
-        "commercial litigation",
-        "avoid litigation",
-        "litigation costs"
+        "commercial litigation (tranh chấp kiện tụng thương mại)",
+        "avoid litigation (tránh kiện tụng)",
+        "litigation costs (chi phí kiện tụng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2327,9 +2327,9 @@
         }
       ],
       "collocations": [
-        "loading bay door",
-        "loading bay schedule",
-        "loading bay area"
+        "loading bay door (cửa khu bốc dỡ hàng)",
+        "loading bay schedule (lịch bốc dỡ hàng)",
+        "loading bay area (khu vực bốc dỡ hàng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2370,9 +2370,9 @@
         }
       ],
       "collocations": [
-        "loading dock schedule",
-        "loading dock area",
-        "loading dock equipment"
+        "loading dock schedule (lịch điều phối bến bốc dỡ)",
+        "loading dock area (khu vực bến bốc dỡ)",
+        "loading dock equipment (thiết bị bốc dỡ hàng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2508,8 +2508,8 @@
         }
       ],
       "collocations": [
-        "locate a package",
-        "locate an office"
+        "locate a package (xác định vị trí kiện hàng)",
+        "locate an office (tìm vị trí văn phòng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2548,9 +2548,9 @@
         }
       ],
       "collocations": [
-        "lockout tagout procedure",
-        "lockout device",
-        "safety lockout"
+        "lockout tagout procedure (quy trình khóa và gắn thẻ cách ly)",
+        "lockout device (thiết bị khóa cách ly)",
+        "safety lockout (khóa an toàn cách ly nguồn điện)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2590,8 +2590,8 @@
         }
       ],
       "collocations": [
-        "logistical arrangements",
-        "logistical support"
+        "logistical arrangements (sắp xếp hậu cần)",
+        "logistical support (hỗ trợ hậu cần)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2637,8 +2637,8 @@
         }
       ],
       "collocations": [
-        "logistics provider",
-        "logistics costs"
+        "logistics provider (đơn vị cung cấp dịch vụ hậu cần)",
+        "logistics costs (chi phí hậu cần)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2677,9 +2677,9 @@
         }
       ],
       "collocations": [
-        "lost and found counter",
-        "turn in to lost and found",
-        "airline lost and found"
+        "lost and found counter (quầy giữ đồ thất lạc)",
+        "turn in to lost and found (giao nộp cho bộ phận đồ thất lạc)",
+        "airline lost and found (bộ phận đồ thất lạc của hãng hàng không)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2721,9 +2721,9 @@
         }
       ],
       "collocations": [
-        "customer loyalty",
-        "loyalty program",
-        "brand loyalty"
+        "customer loyalty (lòng trung thành của khách hàng)",
+        "loyalty program (chương trình khách hàng thân thiết)",
+        "brand loyalty (lòng trung thành với thương hiệu)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2764,9 +2764,9 @@
         }
       ],
       "collocations": [
-        "join a loyalty program",
-        "customer loyalty program",
-        "loyalty program rewards"
+        "join a loyalty program (tham gia chương trình khách hàng thân thiết)",
+        "customer loyalty program (chương trình tích điểm cho khách hàng)",
+        "loyalty program rewards (ưu đãi chương trình khách hàng thân thiết)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2841,9 +2841,9 @@
         }
       ],
       "collocations": [
-        "lucrative contract",
-        "lucrative market",
-        "lucrative opportunity"
+        "lucrative contract (hợp đồng béo bở)",
+        "lucrative market (thị trường sinh lời cao)",
+        "lucrative opportunity (cơ hội sinh lời lớn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2886,8 +2886,8 @@
         }
       ],
       "collocations": [
-        "carry-on luggage",
-        "luggage allowance"
+        "carry-on luggage (hành lý xách tay)",
+        "luggage allowance (định mức hành lý)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",

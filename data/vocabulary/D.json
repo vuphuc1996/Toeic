@@ -38,8 +38,8 @@
         }
       ],
       "collocations": [
-        "data analysis",
-        "collect data"
+        "data analysis (phân tích dữ liệu)",
+        "collect data (thu thập dữ liệu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -117,9 +117,9 @@
         }
       ],
       "collocations": [
-        "due date",
-        "date of birth",
-        "expiration date"
+        "due date (ngày đến hạn)",
+        "date of birth (ngày sinh)",
+        "expiration date (ngày hết hạn)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -195,9 +195,9 @@
         }
       ],
       "collocations": [
-        "business day",
-        "day off",
-        "every day"
+        "business day (ngày làm việc)",
+        "day off (ngày nghỉ)",
+        "every day (hằng ngày)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -240,8 +240,8 @@
         }
       ],
       "collocations": [
-        "meet a deadline",
-        "extend the deadline"
+        "meet a deadline (đáp ứng thời hạn)",
+        "extend the deadline (gia hạn thời hạn)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -283,9 +283,9 @@
         }
       ],
       "collocations": [
-        "break a deadlock",
-        "reach a deadlock",
-        "contract deadlock"
+        "break a deadlock (phá vỡ thế bế tắc)",
+        "reach a deadlock (rơi vào thế bế tắc)",
+        "contract deadlock (bế tắc trong đàm phán hợp đồng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -462,8 +462,8 @@
         }
       ],
       "collocations": [
-        "hold a debate",
-        "heated debate"
+        "hold a debate (tổ chức cuộc tranh luận)",
+        "heated debate (cuộc tranh luận sôi nổi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -544,9 +544,9 @@
         }
       ],
       "collocations": [
-        "debit entry",
-        "debit balance",
-        "record a debit"
+        "debit entry (bút toán ghi nợ)",
+        "debit balance (số dư nợ)",
+        "record a debit (ghi nhận khoản ghi nợ)"
       ],
       "cefr_level": "B2",
       "level_basis": "Cambridge Dictionary explicitly labels the noun sense B2",
@@ -635,9 +635,9 @@
         }
       ],
       "collocations": [
-        "debrief the team",
-        "debrief participants",
-        "post-project debrief"
+        "debrief the team (trao đổi tổng kết với nhóm)",
+        "debrief participants (họp rút kinh nghiệm với người tham gia)",
+        "post-project debrief (buổi họp tổng kết sau dự án)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -679,9 +679,9 @@
         }
       ],
       "collocations": [
-        "principal debtor",
-        "debtor's account",
-        "debtor owes money"
+        "principal debtor (con nợ chính)",
+        "debtor's account (tài khoản của con nợ)",
+        "debtor owes money (con nợ có nghĩa vụ trả tiền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -850,8 +850,8 @@
         }
       ],
       "collocations": [
-        "decide on",
-        "decide to do something"
+        "decide on (quyết định lựa chọn)",
+        "decide to do something (quyết định làm gì)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -969,9 +969,9 @@
         }
       ],
       "collocations": [
-        "take decisive action",
-        "a decisive factor",
-        "a decisive victory"
+        "take decisive action (hành động quyết đoán)",
+        "a decisive factor (yếu tố quyết định)",
+        "a decisive victory (chiến thắng quyết định)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1073,9 +1073,9 @@
         }
       ],
       "collocations": [
-        "decline in sales",
-        "decline an offer",
-        "sharply decline"
+        "decline in sales (sụt giảm doanh số)",
+        "decline an offer (từ chối lời đề nghị)",
+        "sharply decline (giảm mạnh)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -1156,9 +1156,9 @@
         }
       ],
       "collocations": [
-        "decontamination procedure",
-        "decontamination station",
-        "thorough decontamination"
+        "decontamination procedure (quy trình khử nhiễm)",
+        "decontamination station (trạm khử nhiễm)",
+        "thorough decontamination (khử nhiễm triệt để)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1266,9 +1266,9 @@
         }
       ],
       "collocations": [
-        "dedicate time to",
-        "dedicated team",
-        "dedicated workspace"
+        "dedicate time to (dành thời gian cho)",
+        "dedicated team (đội ngũ tận tâm)",
+        "dedicated workspace (không gian làm việc riêng biệt)"
       ],
       "verb_forms": {
         "v1": "dedicate",
@@ -1325,8 +1325,8 @@
         }
       ],
       "collocations": [
-        "deduct taxes from salary",
-        "deduct expenses from the total"
+        "deduct taxes from salary (khấu trừ thuế từ lương)",
+        "deduct expenses from the total (trừ chi phí khỏi tổng số)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1378,9 +1378,9 @@
         }
       ],
       "collocations": [
-        "annual deductible",
-        "insurance deductible",
-        "meet the deductible"
+        "annual deductible (mức khấu trừ hằng năm)",
+        "insurance deductible (mức khấu trừ bảo hiểm)",
+        "meet the deductible (đạt mức khấu trừ bảo hiểm)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1426,8 +1426,8 @@
         }
       ],
       "collocations": [
-        "tax deduction",
-        "salary deduction"
+        "tax deduction (khoản khấu trừ thuế)",
+        "salary deduction (khoản khấu trừ lương)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1509,9 +1509,9 @@
         }
       ],
       "collocations": [
-        "go into default",
-        "default on a loan",
-        "loan default"
+        "go into default (rơi vào tình trạng vỡ nợ)",
+        "default on a loan (không trả được khoản vay)",
+        "loan default (vỡ nợ khoản vay)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -1558,9 +1558,9 @@
         }
       ],
       "collocations": [
-        "manufacturing defect",
-        "product defect",
-        "detect a defect"
+        "manufacturing defect (lỗi sản xuất)",
+        "product defect (khiếm khuyết sản phẩm)",
+        "detect a defect (phát hiện lỗi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1655,9 +1655,9 @@
         }
       ],
       "collocations": [
-        "defer payment",
-        "defer a decision",
-        "defer the launch"
+        "defer payment (hoãn thanh toán)",
+        "defer a decision (trì hoãn quyết định)",
+        "defer the launch (hoãn ngày ra mắt)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1731,9 +1731,9 @@
         }
       ],
       "collocations": [
-        "payment deferment",
-        "request a deferment",
-        "temporary deferment"
+        "payment deferment (việc hoãn thanh toán)",
+        "request a deferment (đề nghị gia hạn thời gian)",
+        "temporary deferment (sự tạm hoãn)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1774,9 +1774,9 @@
         }
       ],
       "collocations": [
-        "identify a deficiency",
-        "safety deficiency",
-        "correct a deficiency"
+        "identify a deficiency (phát hiện thiếu sót)",
+        "safety deficiency (khiếm khuyết về an toàn)",
+        "correct a deficiency (khắc phục thiếu sót)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1858,8 +1858,8 @@
         }
       ],
       "collocations": [
-        "budget deficit",
-        "trade deficit"
+        "budget deficit (thâm hụt ngân sách)",
+        "trade deficit (thâm hụt thương mại)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2119,8 +2119,8 @@
         }
       ],
       "collocations": [
-        "unexpected delay",
-        "delay a flight"
+        "unexpected delay (sự chậm trễ bất ngờ)",
+        "delay a flight (làm chậm chuyến bay)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2177,8 +2177,8 @@
         }
       ],
       "collocations": [
-        "delegate a task to a colleague",
-        "delegate responsibility to a manager"
+        "delegate a task to a colleague (giao việc cho đồng nghiệp)",
+        "delegate responsibility to a manager (ủy quyền trách nhiệm cho quản lý)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2218,8 +2218,8 @@
         }
       ],
       "collocations": [
-        "delegation of authority",
-        "trade delegation"
+        "delegation of authority (sự ủy quyền)",
+        "trade delegation (đoàn đại biểu thương mại)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2301,8 +2301,8 @@
         }
       ],
       "collocations": [
-        "deliberately omit",
-        "deliberately delay"
+        "deliberately omit (cố tình bỏ sót)",
+        "deliberately delay (cố ý trì hoãn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2482,8 +2482,8 @@
         }
       ],
       "collocations": [
-        "deliver a package",
-        "deliver on time"
+        "deliver a package (giao bưu kiện)",
+        "deliver on time (giao đúng hạn)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2532,8 +2532,8 @@
         }
       ],
       "collocations": [
-        "project deliverable",
-        "key deliverables"
+        "project deliverable (sản phẩm bàn giao của dự án)",
+        "key deliverables (các hạng mục bàn giao chính)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2589,8 +2589,8 @@
         }
       ],
       "collocations": [
-        "delivery date",
-        "delivery service"
+        "delivery date (ngày giao hàng)",
+        "delivery service (dịch vụ giao hàng)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -2630,9 +2630,9 @@
         }
       ],
       "collocations": [
-        "sign a delivery note",
-        "delivery note number",
-        "attach a delivery note"
+        "sign a delivery note (ký phiếu giao hàng)",
+        "delivery note number (số phiếu giao hàng)",
+        "attach a delivery note (đính kèm phiếu giao hàng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2779,9 +2779,9 @@
         }
       ],
       "collocations": [
-        "customer demographics",
-        "target demographics",
-        "changing demographics"
+        "customer demographics (đặc điểm nhân khẩu học khách hàng)",
+        "target demographics (nhóm khách hàng mục tiêu theo nhân khẩu học)",
+        "changing demographics (sự thay đổi cơ cấu dân số)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2871,8 +2871,8 @@
         }
       ],
       "collocations": [
-        "demolition work",
-        "demolition project"
+        "demolition work (công việc phá dỡ)",
+        "demolition project (dự án phá dỡ công trình)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2930,8 +2930,8 @@
         }
       ],
       "collocations": [
-        "demonstrate a capability",
-        "demonstrate how to use"
+        "demonstrate a capability (chứng minh năng lực)",
+        "demonstrate how to use (hướng dẫn cách sử dụng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2980,9 +2980,9 @@
         }
       ],
       "collocations": [
-        "product demonstration",
-        "live demonstration",
-        "clear demonstration"
+        "product demonstration (buổi trình diễn sản phẩm)",
+        "live demonstration (buổi trình diễn trực tiếp)",
+        "clear demonstration (minh chứng rõ ràng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3061,9 +3061,9 @@
         }
       ],
       "collocations": [
-        "demurrage fees",
-        "demurrage charges",
-        "incur demurrage"
+        "demurrage fees (phí lưu container quá hạn)",
+        "demurrage charges (chi phí lưu tàu)",
+        "incur demurrage (phát sinh phí lưu bãi)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3120,8 +3120,8 @@
         }
       ],
       "collocations": [
-        "denote a category",
-        "symbol denotes"
+        "denote a category (biểu thị một danh mục)",
+        "symbol denotes (ký hiệu biểu thị)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3222,8 +3222,8 @@
         }
       ],
       "collocations": [
-        "depart from",
-        "departure time"
+        "depart from (khởi hành từ)",
+        "departure time (giờ khởi hành)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -3269,8 +3269,8 @@
         }
       ],
       "collocations": [
-        "sales department",
-        "department manager"
+        "sales department (phòng kinh doanh)",
+        "department manager (trưởng phòng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -3356,8 +3356,8 @@
         }
       ],
       "collocations": [
-        "international departure lounge",
-        "wait in the departure lounge"
+        "international departure lounge (phòng chờ khởi hành quốc tế)",
+        "wait in the departure lounge (chờ tại phòng chờ khởi hành)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -3397,9 +3397,9 @@
         }
       ],
       "collocations": [
-        "a dependable supplier",
-        "dependable performance",
-        "a dependable service"
+        "a dependable supplier (nhà cung cấp đáng tin cậy)",
+        "dependable performance (hiệu suất ổn định đáng tin cậy)",
+        "a dependable service (dịch vụ đáng tin cậy)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3655,8 +3655,8 @@
         }
       ],
       "collocations": [
-        "security deposit",
-        "deposit money"
+        "security deposit (tiền đặt cọc bảo đảm)",
+        "deposit money (gửi tiền vào ngân hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3695,9 +3695,9 @@
         }
       ],
       "collocations": [
-        "bank depositor",
-        "depositor protection",
-        "depositor account"
+        "bank depositor (người gửi tiền ngân hàng)",
+        "depositor protection (bảo vệ người gửi tiền)",
+        "depositor account (tài khoản người gửi tiền)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -3738,9 +3738,9 @@
         }
       ],
       "collocations": [
-        "securities depository",
-        "central depository",
-        "depository institution"
+        "securities depository (tổ chức lưu ký chứng khoán)",
+        "central depository (trung tâm lưu ký)",
+        "depository institution (tổ chức lưu ký)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -3788,9 +3788,9 @@
         }
       ],
       "collocations": [
-        "depreciate over time",
-        "depreciate in value",
-        "depreciate assets annually"
+        "depreciate over time (khấu hao theo thời gian)",
+        "depreciate in value (sụt giảm giá trị)",
+        "depreciate assets annually (khấu hao tài sản hằng năm)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3830,8 +3830,8 @@
         }
       ],
       "collocations": [
-        "asset depreciation",
-        "depreciation expense"
+        "asset depreciation (khấu hao tài sản)",
+        "depreciation expense (chi phí khấu hao)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4088,9 +4088,9 @@
         }
       ],
       "collocations": [
-        "derive from",
-        "derive information",
-        "derive benefit"
+        "derive from (bắt nguồn từ)",
+        "derive information (thu thập thông tin)",
+        "derive benefit (thu được lợi ích)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -4158,8 +4158,8 @@
         }
       ],
       "collocations": [
-        "product design",
-        "design a brochure"
+        "product design (thiết kế sản phẩm)",
+        "design a brochure (thiết kế tờ rơi quảng cáo)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4209,8 +4209,8 @@
         }
       ],
       "collocations": [
-        "designate an area",
-        "designated representative"
+        "designate an area (chỉ định một khu vực)",
+        "designated representative (người đại diện được chỉ định)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4256,8 +4256,8 @@
         }
       ],
       "collocations": [
-        "job designation",
-        "official designation"
+        "job designation (chức danh công việc)",
+        "official designation (chức danh chính thức)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4413,8 +4413,8 @@
         }
       ],
       "collocations": [
-        "tourist destination",
-        "final destination"
+        "tourist destination (điểm đến du lịch)",
+        "final destination (điểm đến cuối cùng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -4491,9 +4491,9 @@
         }
       ],
       "collocations": [
-        "detect a problem",
-        "detect changes",
-        "early detection"
+        "detect a problem (phát hiện vấn đề)",
+        "detect changes (phát hiện thay đổi)",
+        "early detection (phát hiện sớm)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -4589,9 +4589,9 @@
         }
       ],
       "collocations": [
-        "deteriorate rapidly",
-        "conditions deteriorate",
-        "performance deteriorates"
+        "deteriorate rapidly (xuống cấp nhanh chóng)",
+        "conditions deteriorate (điều kiện trở nên xấu đi)",
+        "performance deteriorates (hiệu suất suy giảm)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -4682,9 +4682,9 @@
         }
       ],
       "collocations": [
-        "take a detour",
-        "detour sign",
-        "temporary detour"
+        "take a detour (đi đường vòng)",
+        "detour sign (biển báo đường vòng)",
+        "temporary detour (đường vòng tạm thời)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -4805,9 +4805,9 @@
         }
       ],
       "collocations": [
-        "currency devaluation",
-        "devaluation of the currency",
-        "prevent devaluation"
+        "currency devaluation (phá giá tiền tệ)",
+        "devaluation of the currency (sự giảm giá trị đồng tiền)",
+        "prevent devaluation (ngăn ngừa phá giá tiền tệ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -4861,8 +4861,8 @@
         }
       ],
       "collocations": [
-        "develop a strategy",
-        "develop software"
+        "develop a strategy (xây dựng chiến lược)",
+        "develop software (phát triển phần mềm)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -5152,8 +5152,8 @@
         }
       ],
       "collocations": [
-        "medical diagnosis",
-        "accurate diagnosis"
+        "medical diagnosis (chẩn đoán y khoa)",
+        "accurate diagnosis (chẩn đoán chính xác)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5267,8 +5267,8 @@
         }
       ],
       "collocations": [
-        "make a difference",
-        "key difference"
+        "make a difference (tạo ra sự khác biệt)",
+        "key difference (sự khác biệt chính)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -5412,9 +5412,9 @@
         }
       ],
       "collocations": [
-        "diligent efforts",
-        "diligent research",
-        "a diligent worker"
+        "diligent efforts (nỗ lực cần mẫn)",
+        "diligent research (nghiên cứu kỹ lưỡng)",
+        "a diligent worker (nhân viên chăm chỉ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5456,9 +5456,9 @@
         }
       ],
       "collocations": [
-        "work diligently",
-        "diligently investigate",
-        "diligently follow guidelines"
+        "work diligently (làm việc cần mẫn)",
+        "diligently investigate (điều tra kỹ lưỡng)",
+        "diligently follow guidelines (tuân thủ nghiêm túc các hướng dẫn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5516,8 +5516,8 @@
         }
       ],
       "collocations": [
-        "diminish the impact",
-        "diminish in importance"
+        "diminish the impact (làm giảm tác động)",
+        "diminish in importance (giảm dần tầm quan trọng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5632,9 +5632,9 @@
         }
       ],
       "collocations": [
-        "set up a direct debit",
-        "cancel a direct debit",
-        "direct debit mandate"
+        "set up a direct debit (thiết lập ủy nhiệm thu)",
+        "cancel a direct debit (hủy ủy nhiệm thu)",
+        "direct debit mandate (ủy quyền trích nợ tự động)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -5675,9 +5675,9 @@
         }
       ],
       "collocations": [
-        "direct deposit authorization",
-        "enroll in direct deposit",
-        "receive payment by direct deposit"
+        "direct deposit authorization (ủy quyền chuyển khoản lương trực tiếp)",
+        "enroll in direct deposit (đăng ký nhận lương chuyển khoản)",
+        "receive payment by direct deposit (nhận thanh toán trực tiếp vào tài khoản)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5729,8 +5729,8 @@
         }
       ],
       "collocations": [
-        "disburse funds",
-        "disburse payments"
+        "disburse funds (giải ngân quỹ)",
+        "disburse payments (chi trả khoản thanh toán)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5776,8 +5776,8 @@
         }
       ],
       "collocations": [
-        "cash disbursement",
-        "disbursement record"
+        "cash disbursement (khoản chi tiền mặt)",
+        "disbursement record (hồ sơ giải ngân)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -5863,8 +5863,8 @@
         }
       ],
       "collocations": [
-        "disclose financial information",
-        "disclose a conflict of interest"
+        "disclose financial information (công bố thông tin tài chính)",
+        "disclose a conflict of interest (tiết lộ xung đột lợi ích)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6005,8 +6005,8 @@
         }
       ],
       "collocations": [
-        "offer a discount",
-        "discount rate"
+        "offer a discount (đề nghị giảm giá)",
+        "discount rate (tỷ lệ chiết khấu)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -6088,8 +6088,8 @@
         }
       ],
       "collocations": [
-        "discrete units",
-        "discrete variables"
+        "discrete units (các đơn vị riêng biệt)",
+        "discrete variables (các biến rời rạc)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6129,8 +6129,8 @@
         }
       ],
       "collocations": [
-        "at one’s discretion",
-        "use discretion"
+        "at one’s discretion (theo quyết định riêng của ai đó)",
+        "use discretion (cân nhắc thận trọng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6170,8 +6170,8 @@
         }
       ],
       "collocations": [
-        "discretionary spending",
-        "discretionary bonus"
+        "discretionary spending (chi tiêu không bắt buộc)",
+        "discretionary bonus (tiền thưởng tùy nghi)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6229,8 +6229,8 @@
         }
       ],
       "collocations": [
-        "discriminate between",
-        "discriminate against"
+        "discriminate between (phân biệt giữa)",
+        "discriminate against (phân biệt đối xử với)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6279,9 +6279,9 @@
         }
       ],
       "collocations": [
-        "workplace discrimination",
-        "age discrimination",
-        "prevent discrimination"
+        "workplace discrimination (phân biệt đối xử nơi làm việc)",
+        "age discrimination (phân biệt tuổi tác)",
+        "prevent discrimination (ngăn chặn phân biệt đối xử)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -6326,9 +6326,9 @@
         }
       ],
       "collocations": [
-        "disembark safely",
-        "disembark the vessel",
-        "disembark from the aircraft"
+        "disembark safely (xuống tàu hoặc máy bay an toàn)",
+        "disembark the vessel (rời khỏi tàu)",
+        "disembark from the aircraft (xuống máy bay)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6483,9 +6483,9 @@
         }
       ],
       "collocations": [
-        "unfair dismissal",
-        "immediate dismissal",
-        "dismissal notice"
+        "unfair dismissal (sa thải bất công)",
+        "immediate dismissal (sa thải ngay lập tức)",
+        "dismissal notice (thông báo sa thải)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6591,8 +6591,8 @@
         }
       ],
       "collocations": [
-        "dispatch center",
-        "dispatch date"
+        "dispatch center (trung tâm điều phối giao hàng)",
+        "dispatch date (ngày gửi hàng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6632,8 +6632,8 @@
         }
       ],
       "collocations": [
-        "dispatching system",
-        "dispatching department"
+        "dispatching system (hệ thống điều phối gửi hàng)",
+        "dispatching department (bộ phận điều phối gửi hàng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6755,9 +6755,9 @@
         }
       ],
       "collocations": [
-        "disposable income",
-        "disposable cutlery",
-        "disposable packaging"
+        "disposable income (thu nhập khả dụng)",
+        "disposable cutlery (bộ dao nĩa dùng một lần)",
+        "disposable packaging (bao bì dùng một lần)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6817,9 +6817,9 @@
         }
       ],
       "collocations": [
-        "contract dispute",
-        "resolve a dispute",
-        "dispute an invoice"
+        "contract dispute (tranh chấp hợp đồng)",
+        "resolve a dispute (giải quyết tranh chấp)",
+        "dispute an invoice (khiếu nại hóa đơn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6860,9 +6860,9 @@
         }
       ],
       "collocations": [
-        "risk disqualification",
-        "automatic disqualification",
-        "grounds for disqualification"
+        "risk disqualification (có nguy cơ bị loại)",
+        "automatic disqualification (bị loại tự động)",
+        "grounds for disqualification (căn cứ loại bỏ tư cách)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6905,8 +6905,8 @@
         }
       ],
       "collocations": [
-        "service disruption",
-        "business disruption"
+        "service disruption (gián đoạn dịch vụ)",
+        "business disruption (gián đoạn hoạt động kinh doanh)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6947,9 +6947,9 @@
         }
       ],
       "collocations": [
-        "dissatisfied customer",
-        "dissatisfied with the service",
-        "highly dissatisfied"
+        "dissatisfied customer (khách hàng không hài lòng)",
+        "dissatisfied with the service (không hài lòng với dịch vụ)",
+        "highly dissatisfied (rất không hài lòng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -6997,9 +6997,9 @@
         }
       ],
       "collocations": [
-        "disseminate information",
-        "disseminate guidelines",
-        "disseminate findings"
+        "disseminate information (phổ biến thông tin)",
+        "disseminate guidelines (truyền đạt hướng dẫn)",
+        "disseminate findings (công bố kết quả)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7210,8 +7210,8 @@
         }
       ],
       "collocations": [
-        "distort the facts",
-        "distorted image"
+        "distort the facts (bóp méo sự thật)",
+        "distorted image (hình ảnh bị biến dạng)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7268,8 +7268,8 @@
         }
       ],
       "collocations": [
-        "distribute the documents",
-        "distribute promotional materials"
+        "distribute the documents (phân phát tài liệu)",
+        "distribute promotional materials (phân phối tài liệu quảng cáo)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7321,9 +7321,9 @@
         }
       ],
       "collocations": [
-        "distribution center",
-        "distribution network",
-        "distribution channel"
+        "distribution center (trung tâm phân phối)",
+        "distribution network (mạng lưới phân phối)",
+        "distribution channel (kênh phân phối)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7365,9 +7365,9 @@
         }
       ],
       "collocations": [
-        "regional distribution network",
-        "distribution network capacity",
-        "distribution network expansion"
+        "regional distribution network (mạng lưới phân phối khu vực)",
+        "distribution network capacity (năng lực mạng lưới phân phối)",
+        "distribution network expansion (mở rộng mạng lưới phân phối)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7418,8 +7418,8 @@
         }
       ],
       "collocations": [
-        "authorized distributor",
-        "local distributor"
+        "authorized distributor (nhà phân phối ủy quyền)",
+        "local distributor (nhà phân phối địa phương)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7500,9 +7500,9 @@
         }
       ],
       "collocations": [
-        "diverse range",
-        "culturally diverse",
-        "diverse background"
+        "diverse range (phạm vi đa dạng)",
+        "culturally diverse (đa dạng về văn hóa)",
+        "diverse background (nền tảng đa dạng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -7550,9 +7550,9 @@
         }
       ],
       "collocations": [
-        "diversify investments",
-        "diversify the product line",
-        "diversify revenue streams"
+        "diversify investments (đa dạng hóa danh mục đầu tư)",
+        "diversify the product line (đa dạng hóa dòng sản phẩm)",
+        "diversify revenue streams (đa dạng hóa nguồn doanh thu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7634,8 +7634,8 @@
         }
       ],
       "collocations": [
-        "pay a dividend",
-        "annual dividend"
+        "pay a dividend (trả cổ tức)",
+        "annual dividend (cổ tức hằng năm)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7808,8 +7808,8 @@
         }
       ],
       "collocations": [
-        "supporting document",
-        "document a process"
+        "supporting document (tài liệu chứng minh)",
+        "document a process (ghi chép lại quy trình)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -7847,8 +7847,8 @@
         }
       ],
       "collocations": [
-        "supporting documentation",
-        "technical documentation"
+        "supporting documentation (hồ sơ chứng từ bổ sung)",
+        "technical documentation (tài liệu kỹ thuật)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -7922,8 +7922,8 @@
         }
       ],
       "collocations": [
-        "domain knowledge",
-        "research domain"
+        "domain knowledge (kiến thức chuyên ngành)",
+        "research domain (lĩnh vực nghiên cứu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8031,9 +8031,9 @@
         }
       ],
       "collocations": [
-        "recommended dosage",
-        "daily dosage",
-        "dosage instructions"
+        "recommended dosage (liều lượng khuyến nghị)",
+        "daily dosage (liều dùng hằng ngày)",
+        "dosage instructions (hướng dẫn liều lượng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -8077,9 +8077,9 @@
         }
       ],
       "collocations": [
-        "heavy downpour",
-        "sudden downpour",
-        "brief downpour"
+        "heavy downpour (mưa như trút nước)",
+        "sudden downpour (cơn mưa rào bất chợt)",
+        "brief downpour (cơn mưa rào ngắn)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -8125,9 +8125,9 @@
         }
       ],
       "collocations": [
-        "downsize operations",
-        "downsize the workforce",
-        "downsize office space"
+        "downsize operations (thu hẹp quy mô hoạt động)",
+        "downsize the workforce (cắt giảm lực lượng lao động)",
+        "downsize office space (thu hẹp diện tích văn phòng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8167,7 +8167,7 @@
         }
       ],
       "collocations": [
-        "system downtime",
+        "system downtime (thời gian ngừng hoạt động hệ thống)",
         " minimize downtime"
       ],
       "cefr_level": "B2",
@@ -8233,8 +8233,8 @@
         }
       ],
       "collocations": [
-        "draft a proposal",
-        "prepare a first draft"
+        "draft a proposal (soạn thảo đề xuất)",
+        "prepare a first draft (chuẩn bị bản nháp đầu tiên)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -8273,9 +8273,9 @@
         }
       ],
       "collocations": [
-        "drainage system",
-        "drainage maintenance",
-        "stormwater drainage"
+        "drainage system (hệ thống thoát nước)",
+        "drainage maintenance (bảo trì hệ thống thoát nước)",
+        "stormwater drainage (thoát nước mưa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8352,9 +8352,9 @@
         }
       ],
       "collocations": [
-        "light drizzle",
-        "fine drizzle",
-        "steady drizzle"
+        "light drizzle (mưa phùn nhẹ)",
+        "fine drizzle (mưa phùn mịn)",
+        "steady drizzle (mưa phùn kéo dài)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -8434,9 +8434,9 @@
         }
       ],
       "collocations": [
-        "repair drywall",
-        "drywall installation",
-        "drywall partition"
+        "repair drywall (sửa chữa vách thạch cao)",
+        "drywall installation (lắp đặt tấm thạch cao)",
+        "drywall partition (vách ngăn thạch cao)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8510,9 +8510,9 @@
         }
       ],
       "collocations": [
-        "inspect the ductwork",
-        "damaged ductwork",
-        "ductwork installation"
+        "inspect the ductwork (kiểm tra hệ thống ống dẫn khí)",
+        "damaged ductwork (ống dẫn khí bị hư hại)",
+        "ductwork installation (lắp đặt hệ thống ống dẫn khí)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8560,8 +8560,8 @@
         }
       ],
       "collocations": [
-        "due date",
-        "payment due"
+        "due date (ngày đến hạn)",
+        "payment due (khoản thanh toán đến hạn)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -8601,9 +8601,9 @@
         }
       ],
       "collocations": [
-        "payment due date",
-        "miss the due date",
-        "extend the due date"
+        "payment due date (ngày đến hạn thanh toán)",
+        "miss the due date (quá ngày đến hạn)",
+        "extend the due date (gia hạn ngày đến hạn)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; the payment-deadline sense is selected, not the childbirth sense",
@@ -8643,8 +8643,8 @@
         }
       ],
       "collocations": [
-        "duplicate record",
-        "duplicate invoice"
+        "duplicate record (bản ghi trùng lặp)",
+        "duplicate invoice (hóa đơn trùng lặp)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8725,8 +8725,8 @@
         }
       ],
       "collocations": [
-        "course duration",
-        "contract duration"
+        "course duration (thời lượng khóa học)",
+        "contract duration (thời hạn hợp đồng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -8807,8 +8807,8 @@
         }
       ],
       "collocations": [
-        "job duties",
-        "duty manager"
+        "job duties (nhiệm vụ công việc)",
+        "duty manager (quản lý trực ca)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

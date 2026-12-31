@@ -222,8 +222,8 @@
         }
       ],
       "collocations": [
-        "maintain equipment",
-        "maintain a relationship"
+        "maintain equipment (bảo trì thiết bị)",
+        "maintain a relationship (duy trì mối quan hệ)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -311,9 +311,9 @@
         }
       ],
       "collocations": [
-        "update the maintenance log",
-        "maintenance log entry",
-        "equipment maintenance log"
+        "update the maintenance log (cập nhật nhật ký bảo trì)",
+        "maintenance log entry (mục ghi nhật ký bảo trì)",
+        "equipment maintenance log (nhật ký bảo trì thiết bị)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -354,9 +354,9 @@
         }
       ],
       "collocations": [
-        "follow the maintenance schedule",
-        "maintenance schedule update",
-        "preventive maintenance schedule"
+        "follow the maintenance schedule (tuân thủ lịch bảo trì)",
+        "maintenance schedule update (cập nhật lịch bảo dưỡng)",
+        "preventive maintenance schedule (lịch bảo trì phòng ngừa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -501,9 +501,9 @@
         }
       ],
       "collocations": [
-        "equipment malfunction",
-        "system malfunction",
-        "report a malfunction"
+        "equipment malfunction (sự cố trục trặc thiết bị)",
+        "system malfunction (lỗi trục trặc hệ thống)",
+        "report a malfunction (báo cáo sự cố thiết bị)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -563,8 +563,8 @@
         }
       ],
       "collocations": [
-        "manage a department",
-        "manage resources"
+        "manage a department (quản lý phòng ban)",
+        "manage resources (quản lý nguồn lực)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -616,8 +616,8 @@
         }
       ],
       "collocations": [
-        "sales manager",
-        "project manager"
+        "sales manager (giám đốc kinh doanh)",
+        "project manager (quản lý dự án)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -672,8 +672,8 @@
         }
       ],
       "collocations": [
-        "legal mandate",
-        "mandate a review"
+        "legal mandate (nhiệm vụ pháp lý bắt buộc)",
+        "mandate a review (yêu cầu tiến hành rà soát)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -756,9 +756,9 @@
         }
       ],
       "collocations": [
-        "shipping manifest",
-        "cargo manifest",
-        "passenger manifest"
+        "shipping manifest (bản kê khai vận chuyển)",
+        "cargo manifest (bảng kê khai hàng hóa)",
+        "passenger manifest (danh sách hành khách)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -798,8 +798,8 @@
         }
       ],
       "collocations": [
-        "manpower shortage",
-        "manpower requirements"
+        "manpower shortage (thiếu hụt nhân lực)",
+        "manpower requirements (nhu cầu nhân lực)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -901,8 +901,8 @@
         }
       ],
       "collocations": [
-        "manufacture goods",
-        "manufactured product"
+        "manufacture goods (sản xuất hàng hóa)",
+        "manufactured product (sản phẩm được sản xuất)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -946,8 +946,8 @@
         }
       ],
       "collocations": [
-        "original manufacturer",
-        "equipment manufacturer"
+        "original manufacturer (nhà sản xuất gốc)",
+        "equipment manufacturer (nhà sản xuất thiết bị)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -987,8 +987,8 @@
         }
       ],
       "collocations": [
-        "profit margin",
-        "gross margin"
+        "profit margin (biên lợi nhuận)",
+        "gross margin (biên lợi nhuận gộp)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1035,9 +1035,9 @@
         }
       ],
       "collocations": [
-        "seasonal markdown",
-        "price markdown",
-        "deep markdown"
+        "seasonal markdown (giảm giá theo mùa)",
+        "price markdown (mức giảm giá bán lẻ)",
+        "deep markdown (đợt giảm giá sâu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -1116,9 +1116,9 @@
         }
       ],
       "collocations": [
-        "gain market share",
-        "domestic market share",
-        "market share growth"
+        "gain market share (gia tăng thị phần)",
+        "domestic market share (thị phần nội địa)",
+        "market share growth (tăng trưởng thị phần)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1159,9 +1159,9 @@
         }
       ],
       "collocations": [
-        "masonry work",
-        "masonry contractor",
-        "masonry repair"
+        "masonry work (công việc xây gạch đá)",
+        "masonry contractor (nhà thầu xây nề)",
+        "masonry repair (sửa chữa hạng mục xây gạch)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1265,8 +1265,8 @@
         }
       ],
       "collocations": [
-        "raw material",
-        "training material"
+        "raw material (nguyên liệu thô)",
+        "training material (tài liệu đào tạo)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1304,9 +1304,9 @@
         }
       ],
       "collocations": [
-        "maternity leave benefits",
-        "take maternity leave",
-        "maternity leave policy"
+        "maternity leave benefits (chế độ nghỉ thai sản)",
+        "take maternity leave (nghỉ thai sản)",
+        "maternity leave policy (chính sách nghỉ thai sản)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1348,9 +1348,9 @@
         }
       ],
       "collocations": [
-        "maturity date",
-        "reach maturity",
-        "market maturity"
+        "maturity date (ngày đáo hạn)",
+        "reach maturity (đạt đến giai đoạn trưởng thành)",
+        "market maturity (sự bão hòa của thị trường)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1398,9 +1398,9 @@
         }
       ],
       "collocations": [
-        "maximize efficiency",
-        "maximize profits",
-        "maximize productivity"
+        "maximize efficiency (tối đa hóa hiệu quả)",
+        "maximize profits (tối đa hóa lợi nhuận)",
+        "maximize productivity (tối đa hóa năng suất)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1468,8 +1468,8 @@
         }
       ],
       "collocations": [
-        "safety measure",
-        "measure performance"
+        "safety measure (biện pháp an toàn)",
+        "measure performance (đo lường hiệu suất)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1548,9 +1548,9 @@
         }
       ],
       "collocations": [
-        "mediation process",
-        "mediation session",
-        "independent mediation"
+        "mediation process (quy trình hòa giải)",
+        "mediation session (phiên hòa giải)",
+        "independent mediation (hòa giải độc lập)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1732,8 +1732,8 @@
         }
       ],
       "collocations": [
-        "display merchandise",
-        "merchandise inventory"
+        "display merchandise (trưng bày hàng hóa)",
+        "merchandise inventory (tồn kho hàng hóa)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -1775,9 +1775,9 @@
         }
       ],
       "collocations": [
-        "visual merchandising",
-        "merchandising display",
-        "retail merchandising"
+        "visual merchandising (trưng bày sản phẩm trực quan)",
+        "merchandising display (khu trưng bày bán hàng)",
+        "retail merchandising (nghệ thuật trưng bày bán lẻ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1823,8 +1823,8 @@
         }
       ],
       "collocations": [
-        "merge departments",
-        "merge with a competitor"
+        "merge departments (sáp nhập các phòng ban)",
+        "merge with a competitor (sáp nhập với đối thủ cạnh tranh)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1872,8 +1872,8 @@
         }
       ],
       "collocations": [
-        "company merger",
-        "merger agreement"
+        "company merger (sáp nhập công ty)",
+        "merger agreement (thỏa thuận sáp nhập)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1956,8 +1956,8 @@
         }
       ],
       "collocations": [
-        "payment method",
-        "effective method"
+        "payment method (phương thức thanh toán)",
+        "effective method (phương pháp hiệu quả)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2028,8 +2028,8 @@
         }
       ],
       "collocations": [
-        "reach a milestone",
-        "project milestone"
+        "reach a milestone (đạt cột mốc quan trọng)",
+        "project milestone (mốc tiến độ dự án)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2070,9 +2070,9 @@
         }
       ],
       "collocations": [
-        "hotel minibar",
-        "stocked minibar",
-        "minibar charges"
+        "hotel minibar (tủ lạnh mini khách sạn)",
+        "stocked minibar (tủ lạnh nhỏ đầy đủ đồ uống)",
+        "minibar charges (phí đồ uống trong minibar)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -2118,9 +2118,9 @@
         }
       ],
       "collocations": [
-        "minimize risks",
-        "minimize costs",
-        "minimize downtime"
+        "minimize risks (giảm thiểu rủi ro)",
+        "minimize costs (cắt giảm tối đa chi phí)",
+        "minimize downtime (hạn chế thời gian ngừng hoạt động)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2186,8 +2186,8 @@
         }
       ],
       "collocations": [
-        "minimum wage",
-        "minimum requirement"
+        "minimum wage (mức lương tối thiểu)",
+        "minimum requirement (yêu cầu tối thiểu)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2225,9 +2225,9 @@
         }
       ],
       "collocations": [
-        "minimum order quantity requirement",
-        "meet the minimum order quantity",
-        "set a minimum order quantity"
+        "minimum order quantity requirement (yêu cầu số lượng đặt hàng tối thiểu)",
+        "meet the minimum order quantity (đạt số lượng đặt hàng tối thiểu)",
+        "set a minimum order quantity (đặt mức số lượng đặt hàng tối thiểu)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2285,9 +2285,9 @@
         }
       ],
       "collocations": [
-        "meeting minutes",
-        "in a minute",
-        "minute hand"
+        "meeting minutes (biên bản cuộc họp)",
+        "in a minute (trong một phút)",
+        "minute hand (kim phút)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate",
@@ -2329,9 +2329,9 @@
         }
       ],
       "collocations": [
-        "material misstatement",
-        "correct a misstatement",
-        "misstatement of financial results"
+        "material misstatement (sai sót trọng yếu)",
+        "correct a misstatement (điều chỉnh thông tin sai lệch)",
+        "misstatement of financial results (trình bày sai kết quả tài chính)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -2378,9 +2378,9 @@
         }
       ],
       "collocations": [
-        "mitigate risk",
-        "mitigate the impact",
-        "mitigate damage"
+        "mitigate risk (giảm thiểu rủi ro)",
+        "mitigate the impact (giảm nhẹ tác động)",
+        "mitigate damage (hạn chế thiệt hại)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; batch-1 draft, verify by sense",
@@ -2426,8 +2426,8 @@
         }
       ],
       "collocations": [
-        "resource mobilization",
-        "staff mobilization"
+        "resource mobilization (huy động nguồn lực)",
+        "staff mobilization (huy động nhân sự)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2479,8 +2479,8 @@
         }
       ],
       "collocations": [
-        "mobilize resources",
-        "mobilize a team"
+        "mobilize resources (huy động nguồn lực)",
+        "mobilize a team (huy động đội ngũ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2521,9 +2521,9 @@
         }
       ],
       "collocations": [
-        "moisture level",
-        "measure moisture",
-        "moisture sensor"
+        "moisture level (mức độ ẩm)",
+        "measure moisture (đo độ ẩm)",
+        "moisture sensor (cảm biến độ ẩm)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2564,9 +2564,9 @@
         }
       ],
       "collocations": [
-        "remove mold",
-        "mold inspection",
-        "mold damage"
+        "remove mold (loại bỏ nấm mốc)",
+        "mold inspection (kiểm tra nấm mốc)",
+        "mold damage (hư hại do nấm mốc)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2608,8 +2608,8 @@
         }
       ],
       "collocations": [
-        "next Monday",
-        "Monday morning"
+        "next Monday (Thứ Hai tuần tới)",
+        "Monday morning (sáng Thứ Hai)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -2679,8 +2679,8 @@
         }
       ],
       "collocations": [
-        "monitor performance",
-        "computer monitor"
+        "monitor performance (theo dõi hiệu suất)",
+        "computer monitor (màn hình máy tính)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2768,9 +2768,9 @@
         }
       ],
       "collocations": [
-        "next month",
-        "monthly report",
-        "per month"
+        "next month (tháng sau)",
+        "monthly report (báo cáo hằng tháng)",
+        "per month (mỗi tháng)"
       ],
       "cefr_level": "A1",
       "level_basis": "editorial-estimate",
@@ -2836,8 +2836,8 @@
         }
       ],
       "collocations": [
-        "monthly report",
-        "monthly payment"
+        "monthly report (báo cáo hằng tháng)",
+        "monthly payment (khoản thanh toán hằng tháng)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -2910,8 +2910,8 @@
         }
       ],
       "collocations": [
-        "payment moratorium",
-        "impose a moratorium"
+        "payment moratorium (tạm hoãn thanh toán)",
+        "impose a moratorium (ban hành lệnh tạm đình chỉ)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2994,9 +2994,9 @@
         }
       ],
       "collocations": [
-        "mortgagor's obligations",
-        "mortgagor's property",
-        "mortgagor's equity"
+        "mortgagor's obligations (nghĩa vụ của bên thế chấp)",
+        "mortgagor's property (tài sản của bên thế chấp)",
+        "mortgagor's equity (vốn chủ sở hữu trong tài sản thế chấp)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; not published by Cambridge",
@@ -3050,8 +3050,8 @@
         }
       ],
       "collocations": [
-        "motivate a team",
-        "highly motivated"
+        "motivate a team (tạo động lực cho nhóm)",
+        "highly motivated (có động lực cao)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [

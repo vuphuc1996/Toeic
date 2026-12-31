@@ -100,8 +100,8 @@
         }
       ],
       "collocations": [
-        "business objective",
-        "objective assessment"
+        "business objective (mục tiêu kinh doanh)",
+        "objective assessment (đánh giá khách quan)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -147,8 +147,8 @@
         }
       ],
       "collocations": [
-        "legal obligation",
-        "contractual obligation"
+        "legal obligation (nghĩa vụ pháp lý)",
+        "contractual obligation (nghĩa vụ theo hợp đồng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -186,8 +186,8 @@
         }
       ],
       "collocations": [
-        "obligatory course",
-        "obligatory requirement"
+        "obligatory course (khóa học bắt buộc)",
+        "obligatory requirement (yêu cầu bắt buộc)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -367,9 +367,9 @@
         }
       ],
       "collocations": [
-        "obsolete equipment",
-        "become obsolete",
-        "replace obsolete systems"
+        "obsolete equipment (thiết bị lỗi thời)",
+        "become obsolete (trở nên lỗi thời)",
+        "replace obsolete systems (thay thế hệ thống lỗi thời)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -502,8 +502,8 @@
         }
       ],
       "collocations": [
-        "obtain permission",
-        "obtain information"
+        "obtain permission (xin phép)",
+        "obtain information (thu thập thông tin)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate",
@@ -669,9 +669,9 @@
         }
       ],
       "collocations": [
-        "obtain an occupancy permit",
-        "occupancy permit application",
-        "occupancy permit inspection"
+        "obtain an occupancy permit (xin giấy phép sử dụng công trình)",
+        "occupancy permit application (đơn xin giấy phép đưa vào sử dụng)",
+        "occupancy permit inspection (kiểm tra cấp phép sử dụng công trình)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -718,9 +718,9 @@
         }
       ],
       "collocations": [
-        "building occupant",
-        "maximum occupants",
-        "occupant safety"
+        "building occupant (người sử dụng tòa nhà)",
+        "maximum occupants (số người tối đa được phép)",
+        "occupant safety (an toàn cho người bên trong)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -760,8 +760,8 @@
         }
       ],
       "collocations": [
-        "occupational health",
-        "occupational safety"
+        "occupational health (sức khỏe nghề nghiệp)",
+        "occupational safety (an toàn lao động)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -801,8 +801,8 @@
         }
       ],
       "collocations": [
-        "occupational safety standards",
-        "occupational safety training"
+        "occupational safety standards (tiêu chuẩn an toàn lao động)",
+        "occupational safety training (đào tạo an toàn lao động)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -855,9 +855,9 @@
         }
       ],
       "collocations": [
-        "occupy an office",
-        "fully occupied",
-        "occupy the premises"
+        "occupy an office (sử dụng văn phòng)",
+        "fully occupied (được lấp đầy hoàn toàn)",
+        "occupy the premises (sử dụng mặt bằng)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1078,8 +1078,8 @@
         }
       ],
       "collocations": [
-        "special offer",
-        "offer assistance"
+        "special offer (ưu đãi đặc biệt)",
+        "offer assistance (đề nghị hỗ trợ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1117,8 +1117,8 @@
         }
       ],
       "collocations": [
-        "elected officeholder",
-        "public officeholder"
+        "elected officeholder (người giữ chức vụ được bầu)",
+        "public officeholder (viên chức đương nhiệm)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1166,9 +1166,9 @@
         }
       ],
       "collocations": [
-        "offload cargo",
-        "offload inventory",
-        "offload routine tasks"
+        "offload cargo (dỡ hàng hóa)",
+        "offload inventory (xả bớt hàng tồn kho)",
+        "offload routine tasks (chuyển bớt công việc thường lệ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1216,9 +1216,9 @@
         }
       ],
       "collocations": [
-        "offset costs",
-        "offset losses",
-        "offset carbon emissions"
+        "offset costs (bù đắp chi phí)",
+        "offset losses (bù đắp thua lỗ)",
+        "offset carbon emissions (bù đắp lượng phát thải carbon)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1260,8 +1260,8 @@
         }
       ],
       "collocations": [
-        "offsite meeting",
-        "offsite training"
+        "offsite meeting (cuộc họp ngoài văn phòng)",
+        "offsite training (đào tạo ngoài địa điểm làm việc)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1384,8 +1384,8 @@
         }
       ],
       "collocations": [
-        "employee onboarding",
-        "onboarding process"
+        "employee onboarding (hội nhập nhân viên mới)",
+        "onboarding process (quy trình tiếp nhận nhân viên mới)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1426,9 +1426,9 @@
         }
       ],
       "collocations": [
-        "smooth onboarding process",
-        "complete the onboarding process",
-        "employee onboarding process"
+        "smooth onboarding process (quy trình hội nhập suôn sẻ)",
+        "complete the onboarding process (hoàn tất quy trình hội nhập)",
+        "employee onboarding process (quy trình tiếp nhận nhân viên mới)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1561,8 +1561,8 @@
         }
       ],
       "collocations": [
-        "operate machinery",
-        "operate a business"
+        "operate machinery (vận hành máy móc)",
+        "operate a business (điều hành doanh nghiệp)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -1616,8 +1616,8 @@
         }
       ],
       "collocations": [
-        "business operation",
-        "daily operations"
+        "business operation (hoạt động kinh doanh)",
+        "daily operations (hoạt động hằng ngày)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1665,9 +1665,9 @@
         }
       ],
       "collocations": [
-        "fully operational",
-        "operational costs",
-        "operational efficiency"
+        "fully operational (hoạt động hoàn chỉnh)",
+        "operational costs (chi phí vận hành)",
+        "operational efficiency (hiệu quả vận hành)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1714,9 +1714,9 @@
         }
       ],
       "collocations": [
-        "machine operator",
-        "system operator",
-        "certified operator"
+        "machine operator (nhân viên vận hành máy)",
+        "system operator (người vận hành hệ thống)",
+        "certified operator (người vận hành có chứng chỉ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1765,8 +1765,8 @@
         }
       ],
       "collocations": [
-        "career opportunity",
-        "take an opportunity"
+        "career opportunity (cơ hội nghề nghiệp)",
+        "take an opportunity (nắm bắt cơ hội)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate",
@@ -1814,9 +1814,9 @@
         }
       ],
       "collocations": [
-        "optimize performance",
-        "optimize workflow",
-        "optimize resource allocation"
+        "optimize performance (tối ưu hóa hiệu suất)",
+        "optimize workflow (tối ưu quy trình làm việc)",
+        "optimize resource allocation (tối ưu phân bổ nguồn lực)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -1862,8 +1862,8 @@
         }
       ],
       "collocations": [
-        "payment option",
-        "available option"
+        "payment option (phương thức thanh toán)",
+        "available option (lựa chọn có sẵn)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -1986,8 +1986,8 @@
         }
       ],
       "collocations": [
-        "place an order",
-        "order confirmation"
+        "place an order (đặt hàng)",
+        "order confirmation (xác nhận đơn hàng)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
@@ -2024,9 +2024,9 @@
         }
       ],
       "collocations": [
-        "order fulfillment center",
-        "order fulfillment rate",
-        "streamline order fulfillment"
+        "order fulfillment center (trung tâm hoàn tất đơn hàng)",
+        "order fulfillment rate (tỷ lệ hoàn tất đơn hàng)",
+        "streamline order fulfillment (tối ưu hóa quy trình giao đơn hàng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2067,9 +2067,9 @@
         }
       ],
       "collocations": [
-        "order processing system",
-        "order processing time",
-        "automated order processing"
+        "order processing system (hệ thống xử lý đơn hàng)",
+        "order processing time (thời gian xử lý đơn hàng)",
+        "automated order processing (xử lý đơn hàng tự động)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2123,8 +2123,8 @@
         }
       ],
       "collocations": [
-        "organize a meeting",
-        "organize files"
+        "organize a meeting (tổ chức cuộc họp)",
+        "organize files (sắp xếp hồ sơ)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2203,8 +2203,8 @@
         }
       ],
       "collocations": [
-        "power outage",
-        "service outage"
+        "power outage (mất điện)",
+        "service outage (gián đoạn dịch vụ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2252,8 +2252,8 @@
         }
       ],
       "collocations": [
-        "expected outcome",
-        "project outcome"
+        "expected outcome (kết quả dự kiến)",
+        "project outcome (kết quả dự án)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -2293,9 +2293,9 @@
         }
       ],
       "collocations": [
-        "outgoing director",
-        "outgoing mail",
-        "outgoing shipments"
+        "outgoing director (giám đốc sắp rời nhiệm sở)",
+        "outgoing mail (thư gửi đi)",
+        "outgoing shipments (lô hàng xuất đi)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2336,9 +2336,9 @@
         }
       ],
       "collocations": [
-        "initial outlay",
-        "capital outlay",
-        "annual outlay"
+        "initial outlay (khoản chi ban đầu)",
+        "capital outlay (chi phí đầu tư vốn)",
+        "annual outlay (khoản chi hằng năm)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2462,9 +2462,9 @@
         }
       ],
       "collocations": [
-        "outpatient clinic",
-        "outpatient care",
-        "outpatient visit"
+        "outpatient clinic (phòng khám ngoại trú)",
+        "outpatient care (chăm sóc ngoại trú)",
+        "outpatient visit (lần khám ngoại trú)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch 4 expansion",
@@ -2514,8 +2514,8 @@
         }
       ],
       "collocations": [
-        "outsource production",
-        "outsource a service"
+        "outsource production (thuê ngoài sản xuất)",
+        "outsource a service (thuê ngoài dịch vụ)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2561,8 +2561,8 @@
         }
       ],
       "collocations": [
-        "IT outsourcing",
-        "business process outsourcing"
+        "IT outsourcing (thuê ngoài công nghệ thông tin)",
+        "business process outsourcing (thuê ngoài quy trình kinh doanh)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2651,9 +2651,9 @@
         }
       ],
       "collocations": [
-        "overbooked flight",
-        "overbooked hotel",
-        "accidentally overbook"
+        "overbooked flight (chuyến bay bị đặt quá chỗ)",
+        "overbooked hotel (khách sạn bị đặt vượt công suất)",
+        "accidentally overbook (vô tình nhận đặt chỗ quá số lượng)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verified batch expansion",
@@ -2693,9 +2693,9 @@
         }
       ],
       "collocations": [
-        "overbooking policy",
-        "overbooking compensation",
-        "flight overbooking"
+        "overbooking policy (chính sách xử lý đặt quá chỗ)",
+        "overbooking compensation (bồi thường do đặt quá chỗ)",
+        "flight overbooking (tình trạng đặt vượt số ghế chuyến bay)"
       ],
       "cefr_level": "C1",
       "level_basis": "editorial-estimate; verify by sense",
@@ -2824,9 +2824,9 @@
         }
       ],
       "collocations": [
-        "overdraw an account",
-        "overdraw by $50",
-        "overdraw a current account"
+        "overdraw an account (rút quá số dư tài khoản)",
+        "overdraw by $50 (rút vượt số dư 50 đô la)",
+        "overdraw a current account (rút thấu chi tài khoản vãng lai)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -2867,9 +2867,9 @@
         }
       ],
       "collocations": [
-        "overdrawn account",
-        "overdrawn by $100",
-        "become overdrawn"
+        "overdrawn account (tài khoản bị thấu chi)",
+        "overdrawn by $100 (tài khoản âm 100 đô la)",
+        "become overdrawn (trở nên thấu chi)"
       ],
       "cefr_level": "C1",
       "level_basis": "Cambridge C1 (official)",
@@ -2969,8 +2969,8 @@
         }
       ],
       "collocations": [
-        "a major overhaul",
-        "overhaul the production equipment"
+        "a major overhaul (cuộc cải tổ toàn diện)",
+        "overhaul the production equipment (đại tu thiết bị sản xuất)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3023,8 +3023,8 @@
         }
       ],
       "collocations": [
-        "overhead costs",
-        "reduce overhead"
+        "overhead costs (chi phí vận hành chung)",
+        "reduce overhead (giảm chi phí gián tiếp)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3064,8 +3064,8 @@
         }
       ],
       "collocations": [
-        "fixed overhead costs",
-        "allocate overhead costs"
+        "fixed overhead costs (chi phí quản lý chung cố định)",
+        "allocate overhead costs (phân bổ chi phí chung)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3107,9 +3107,9 @@
         }
       ],
       "collocations": [
-        "tax overpayment",
-        "salary overpayment",
-        "refund an overpayment"
+        "tax overpayment (nộp thừa thuế)",
+        "salary overpayment (chi trả thừa lương)",
+        "refund an overpayment (hoàn lại khoản thanh toán thừa)"
       ],
       "cefr_level": "B1",
       "level_basis": "editorial-estimate; not published by Cambridge for this selected sense",
@@ -3163,8 +3163,8 @@
         }
       ],
       "collocations": [
-        "oversee operations",
-        "oversee a project"
+        "oversee operations (giám sát hoạt động)",
+        "oversee a project (giám sát dự án)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [
@@ -3256,9 +3256,9 @@
         }
       ],
       "collocations": [
-        "clear overstock",
-        "overstock inventory",
-        "overstock levels"
+        "clear overstock (xả hàng tồn kho dư thừa)",
+        "overstock inventory (tồn trữ quá nhiều hàng)",
+        "overstock levels (mức hàng tồn dư thừa)"
       ],
       "cefr_level": "B2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3298,8 +3298,8 @@
         }
       ],
       "collocations": [
-        "work overtime",
-        "overtime pay"
+        "work overtime (làm thêm giờ)",
+        "overtime pay (tiền làm thêm giờ)"
       ],
       "cefr_level": "A2",
       "level_basis": "editorial-estimate; verify by sense",
@@ -3347,8 +3347,8 @@
         }
       ],
       "collocations": [
-        "business owner",
-        "property owner"
+        "business owner (chủ doanh nghiệp)",
+        "property owner (chủ sở hữu bất động sản)"
       ],
       "auditStatus": "NEEDS_REVIEW",
       "auditIssues": [],
