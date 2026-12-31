@@ -732,7 +732,14 @@
       "collocations": [
         "quell rumors (dập tắt tin đồn)",
         "quell unrest (ổn định bất ổn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "quell",
+        "vs_es": "quells",
+        "v2": "quelled",
+        "v3": "quelled",
+        "ving": "quelling"
+      }
     }
   ],
   "total": 16

@@ -3001,7 +3001,14 @@
       "collocations": [
         "boast high ratings (tự hào đạt đánh giá cao)",
         "boast a broad network (sở hữu mạng lưới rộng lớn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "boast",
+        "vs_es": "boasts",
+        "v2": "boasted",
+        "v3": "boasted",
+        "ving": "boasting"
+      }
     },
     {
       "id": "bode-v",
@@ -4561,7 +4568,14 @@
       "collocations": [
         "browse a catalog (xem lướt danh mục)",
         "browse online (duyệt tìm trực tuyến)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "browse",
+        "vs_es": "browses",
+        "v2": "browsed",
+        "v3": "browsed",
+        "ving": "browsing"
+      }
     },
     {
       "id": "budget-nv",

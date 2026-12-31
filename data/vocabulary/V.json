@@ -264,7 +264,14 @@
       "collocations": [
         "validate data (xác thực dữ liệu)",
         "validate parking (đóng dấu miễn/giảm phí gửi xe)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "validate",
+        "vs_es": "validates",
+        "v2": "validated",
+        "v3": "validated",
+        "ving": "validating"
+      }
     },
     {
       "id": "validity-n",
@@ -1603,7 +1610,14 @@
       "collocations": [
         "vindicate a decision (chứng minh quyết định đúng đắn)",
         "fully vindicated (được minh oan hoàn toàn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "vindicate",
+        "vs_es": "vindicates",
+        "v2": "vindicated",
+        "v3": "vindicated",
+        "ving": "vindicating"
+      }
     },
     {
       "id": "visa-n",

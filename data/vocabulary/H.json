@@ -707,7 +707,14 @@
       "collocations": [
         "hasten delivery (đẩy nhanh giao hàng)",
         "hasten recovery (thúc đẩy phục hồi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "hasten",
+        "vs_es": "hastens",
+        "v2": "hastened",
+        "v3": "hastened",
+        "ving": "hastening"
+      }
     },
     {
       "id": "hazard-n",

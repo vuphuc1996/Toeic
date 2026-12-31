@@ -516,7 +516,14 @@
       "collocations": [
         "sales languish (doanh số trì trệ)",
         "languish in backlog (tồn đọng lâu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "languish",
+        "vs_es": "languishes",
+        "v2": "languished",
+        "v3": "languished",
+        "ving": "languishing"
+      }
     },
     {
       "id": "lapse-n",

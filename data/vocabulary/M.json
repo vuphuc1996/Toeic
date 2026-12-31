@@ -1508,7 +1508,14 @@
       "collocations": [
         "mediate a conflict (hòa giải mâu thuẫn)",
         "mediate talks (đứng giữa điều phối đàm phán)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "mediate",
+        "vs_es": "mediates",
+        "v2": "mediated",
+        "v3": "mediated",
+        "ving": "mediating"
+      }
     },
     {
       "id": "mediation-n",
@@ -2712,7 +2719,14 @@
       "collocations": [
         "monopolize the market (độc chiếm thị trường)",
         "monopolize the meeting (chiếm hết thời gian họp)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "monopolize",
+        "vs_es": "monopolizes",
+        "v2": "monopolized",
+        "v3": "monopolized",
+        "ving": "monopolizing"
+      }
     },
     {
       "id": "month-n",

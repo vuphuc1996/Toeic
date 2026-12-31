@@ -1,0 +1,5170 @@
+{
+  "phase": "6C.3.8.17A",
+  "title": "Vocabulary Verb Forms Completeness",
+  "mode": "CONTROLLED_AUDIT_AND_CONDITIONAL_IMPLEMENTATION",
+  "status": "COMPLETE_ALLOWLIST_WITH_OUT_OF_SCOPE_POPULATED_DEFECTS_REPORTED",
+  "date": "2026-12-30",
+  "authoritativeInputs": [
+    "docs/reports/PHASE_6C_3_8_15_VOCAB_COMPLETENESS_LEARNING_QUALITY_AUDIT.md",
+    "docs/reports/PHASE_6C_3_8_15_VOCAB_COMPLETENESS_LEARNING_QUALITY_AUDIT.json",
+    "docs/reports/PHASE_6C_3_8_16D_WAVE_A_140_IPA_FIELD_CORRECTIONS.json",
+    "docs/reports/PHASE_6C_3_8_16E_WAVE_B_SUSPICIOUS_IPA_VERIFICATION.json",
+    "docs/reports/PHASE_6C_3_8_16F_WAVE_C_UNVERIFIED_IPA_RESOLUTION.json",
+    "docs/reports/PHASE_6C_3_8_16G_SOURCE_CONFLICT_RESOLUTION.json",
+    "data/verbs/irregular-verbs.json"
+  ],
+  "missingRequestedInputNote": "docs/reports/PHASE_6C_3_8_11_VOCAB_EDITORIAL_BACKLOG_AUDIT.md does not exist in docs/reports/ (190 files checked). Exact historical baseline (124 missing: 123 key absent + 1 explicit null sublease-n) was reconciled directly against Phase 6C.3.8.15.",
+  "allowlistReconciliation": {
+    "historicalCandidates": 124,
+    "phase15Reference": {
+      "totalRecords": 2454,
+      "inapplicableNonVerbRecords": 1737,
+      "nonVerbPopulatedErrors": 0,
+      "applicableVerbRecords": 717,
+      "populatedAndValid": 593,
+      "incompleteSubkeys": 0,
+      "morphologicalErrors": 0,
+      "missing": 124,
+      "missingBreakdown": {
+        "keyAbsent": 123,
+        "explicitNull": 1,
+        "primaryVerb": 123,
+        "secondaryVerb": 1,
+        "secondaryVerbId": "sublease-n",
+        "byCefr": {
+          "B1": 10,
+          "B2": 25,
+          "C1": 89
+        }
+      }
+    },
+    "currentExactAllowlistSize": 124,
+    "additionsFromHistorical": 0,
+    "removalsFromHistorical": 0,
+    "formula": "124 CORRECTED + 0 VERIFIED_NO_CHANGE + 0 HOLD + 0 NOT_APPLICABLE = 124",
+    "dispositionCounts": {
+      "CORRECTED": 124,
+      "VERIFIED_NO_CHANGE": 0,
+      "HOLD_POS_OR_LEMMA_AMBIGUITY": 0,
+      "HOLD_SOURCE_CONFLICT": 0,
+      "HOLD_NO_DIRECT_SOURCE": 0,
+      "NOT_APPLICABLE": 0
+    },
+    "holdIds": [],
+    "originalStateBreakdown": {
+      "KEY_ABSENT": 123,
+      "EXPLICIT_NULL": 1,
+      "EMPTY_OBJECT": 0,
+      "EMPTY_STRING_IN_OBJECT": 0,
+      "POPULATED_INCOMPLETE": 0,
+      "EXPLICIT_NULL_ID": "sublease-n"
+    },
+    "cefrBreakdown": {
+      "C1": 89,
+      "B2": 25,
+      "B1": 10
+    },
+    "morphologyCategoryCounts": {
+      "regular_phrasal_redirect": 1,
+      "regular_silent_e_drop": 71,
+      "regular_standard": 38,
+      "regular_sibilant_es": 7,
+      "regular_doubling_variant": 1,
+      "regular_us_spelling_variant": 1,
+      "regular_consonant_doubling": 3,
+      "irregular_with_regular_variant": 1,
+      "multi_pos_regular_e_drop": 1
+    }
+  },
+  "schemaAndRuntimeUsage": {
+    "existingSchemaKeys": [
+      "v1",
+      "vs_es",
+      "v2",
+      "v3",
+      "ving"
+    ],
+    "keyOrderUsed": "v1, vs_es, v2, v3, ving (matches 504/593 previously populated records)",
+    "runtimeRendererCitation": "assets/js/modules/shared.js:311-312, 317",
+    "variantConvention": "Slash-delimited with no spaces (matching data/verbs/irregular-verbs.json, e.g., was/were, burned/burnt, proven/proved)",
+    "dualVariantRecordsEnriched": [
+      "combat-v",
+      "strive-v"
+    ]
+  },
+  "fieldLevelInventory": {
+    "totalRecords": 2454,
+    "applicableVerbRecords": 717,
+    "notApplicableNonVerbRecords": 1737,
+    "nonVerbWithVerbFormsErrors": 0,
+    "before": {
+      "populated": 593,
+      "populatedWithoutKnownDefect": 581,
+      "populatedWithOutOfScopeDefectsDiscovered": 12,
+      "keyAbsent": 123,
+      "explicitNull": 1,
+      "emptyObject": 0,
+      "emptyValuesInObject": 0,
+      "incomplete": 0
+    },
+    "after": {
+      "populated": 717,
+      "populatedCoveragePercent": "100.0%",
+      "populatedWithoutKnownDefect": 705,
+      "populatedWithOutOfScopeDefectsDiscovered": 12,
+      "keyAbsent": 0,
+      "explicitNull": 0,
+      "emptyObject": 0,
+      "emptyValuesInObject": 0,
+      "incomplete": 0
+    },
+    "distributionByShard": {
+      "A.json": {
+        "total": 263,
+        "verbApplicable": 94,
+        "prePopulated": 80,
+        "preMissing": 14,
+        "correctedIn17A": 14,
+        "postComplete": 94,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 169
+      },
+      "B.json": {
+        "total": 128,
+        "verbApplicable": 25,
+        "prePopulated": 23,
+        "preMissing": 2,
+        "correctedIn17A": 2,
+        "postComplete": 25,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 103
+      },
+      "C.json": {
+        "total": 341,
+        "verbApplicable": 94,
+        "prePopulated": 85,
+        "preMissing": 9,
+        "correctedIn17A": 9,
+        "postComplete": 94,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 247
+      },
+      "D.json": {
+        "total": 201,
+        "verbApplicable": 77,
+        "prePopulated": 58,
+        "preMissing": 19,
+        "correctedIn17A": 19,
+        "postComplete": 77,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 124
+      },
+      "E.json": {
+        "total": 168,
+        "verbApplicable": 72,
+        "prePopulated": 51,
+        "preMissing": 21,
+        "correctedIn17A": 21,
+        "postComplete": 72,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 96
+      },
+      "F.json": {
+        "total": 93,
+        "verbApplicable": 22,
+        "prePopulated": 22,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 22,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 71
+      },
+      "G.json": {
+        "total": 46,
+        "verbApplicable": 14,
+        "prePopulated": 13,
+        "preMissing": 1,
+        "correctedIn17A": 1,
+        "postComplete": 14,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 32
+      },
+      "H.json": {
+        "total": 44,
+        "verbApplicable": 13,
+        "prePopulated": 12,
+        "preMissing": 1,
+        "correctedIn17A": 1,
+        "postComplete": 13,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 31
+      },
+      "I.json": {
+        "total": 125,
+        "verbApplicable": 39,
+        "prePopulated": 30,
+        "preMissing": 9,
+        "correctedIn17A": 9,
+        "postComplete": 39,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 86
+      },
+      "J.json": {
+        "total": 22,
+        "verbApplicable": 4,
+        "prePopulated": 4,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 4,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 18
+      },
+      "K.json": {
+        "total": 15,
+        "verbApplicable": 1,
+        "prePopulated": 1,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 1,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 14
+      },
+      "L.json": {
+        "total": 66,
+        "verbApplicable": 12,
+        "prePopulated": 11,
+        "preMissing": 1,
+        "correctedIn17A": 1,
+        "postComplete": 12,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 54
+      },
+      "M.json": {
+        "total": 67,
+        "verbApplicable": 16,
+        "prePopulated": 14,
+        "preMissing": 2,
+        "correctedIn17A": 2,
+        "postComplete": 16,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 51
+      },
+      "N.json": {
+        "total": 41,
+        "verbApplicable": 10,
+        "prePopulated": 10,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 10,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 31
+      },
+      "O.json": {
+        "total": 72,
+        "verbApplicable": 23,
+        "prePopulated": 20,
+        "preMissing": 3,
+        "correctedIn17A": 3,
+        "postComplete": 23,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 49
+      },
+      "P.json": {
+        "total": 165,
+        "verbApplicable": 35,
+        "prePopulated": 26,
+        "preMissing": 9,
+        "correctedIn17A": 9,
+        "postComplete": 35,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 130
+      },
+      "Q.json": {
+        "total": 16,
+        "verbApplicable": 4,
+        "prePopulated": 3,
+        "preMissing": 1,
+        "correctedIn17A": 1,
+        "postComplete": 4,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 12
+      },
+      "R.json": {
+        "total": 170,
+        "verbApplicable": 71,
+        "prePopulated": 59,
+        "preMissing": 12,
+        "correctedIn17A": 12,
+        "postComplete": 71,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 99
+      },
+      "S.json": {
+        "total": 177,
+        "verbApplicable": 48,
+        "prePopulated": 36,
+        "preMissing": 12,
+        "correctedIn17A": 12,
+        "postComplete": 48,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 129
+      },
+      "T.json": {
+        "total": 91,
+        "verbApplicable": 14,
+        "prePopulated": 10,
+        "preMissing": 4,
+        "correctedIn17A": 4,
+        "postComplete": 14,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 77
+      },
+      "U.json": {
+        "total": 39,
+        "verbApplicable": 14,
+        "prePopulated": 12,
+        "preMissing": 2,
+        "correctedIn17A": 2,
+        "postComplete": 14,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 25
+      },
+      "V.json": {
+        "total": 42,
+        "verbApplicable": 7,
+        "prePopulated": 5,
+        "preMissing": 2,
+        "correctedIn17A": 2,
+        "postComplete": 7,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 35
+      },
+      "W.json": {
+        "total": 48,
+        "verbApplicable": 7,
+        "prePopulated": 7,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 7,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 41
+      },
+      "X.json": {
+        "total": 1,
+        "verbApplicable": 0,
+        "prePopulated": 0,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 0,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 1
+      },
+      "Y.json": {
+        "total": 6,
+        "verbApplicable": 1,
+        "prePopulated": 1,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 1,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 5
+      },
+      "Z.json": {
+        "total": 7,
+        "verbApplicable": 0,
+        "prePopulated": 0,
+        "preMissing": 0,
+        "correctedIn17A": 0,
+        "postComplete": 0,
+        "postMissing": 0,
+        "nonVerbNotApplicable": 7
+      }
+    }
+  },
+  "outOfScopePreExistingPopulatedDefects": {
+    "policyNote": "Per Phase 17A Sections 2 and 3, pre-existing defects in the already-populated 593 cohort were NOT silently added to the 124 allowlist and remain completely unchanged. Reported for potential follow-up phase.",
+    "defectCount": 12,
+    "defects": [
+      {
+        "id": "allot-v",
+        "word": "allot",
+        "current": {
+          "v1": "allot",
+          "vs_es": "allots",
+          "v2": "alloted",
+          "v3": "alloted",
+          "ving": "alloting"
+        },
+        "expectedIssue": "missing consonant doubling: alloted/alloting -> allotted/allotting"
+      },
+      {
+        "id": "annul-v",
+        "word": "annul",
+        "current": {
+          "v1": "annul",
+          "vs_es": "annuls",
+          "v2": "annuled",
+          "v3": "annuled",
+          "ving": "annuling"
+        },
+        "expectedIssue": "missing consonant doubling: annuled/annuling -> annulled/annulling"
+      },
+      {
+        "id": "aver-v",
+        "word": "aver",
+        "current": {
+          "v1": "aver",
+          "v2": "avered",
+          "v3": "avered",
+          "ving": "avering",
+          "vs_es": "avers"
+        },
+        "expectedIssue": "missing consonant doubling: avered/avering -> averred/averring"
+      },
+      {
+        "id": "compel-v",
+        "word": "compel",
+        "current": {
+          "v1": "compel",
+          "vs_es": "compels",
+          "v2": "compeled",
+          "v3": "compeled",
+          "ving": "compeling"
+        },
+        "expectedIssue": "missing consonant doubling: compeled/compeling -> compelled/compelling"
+      },
+      {
+        "id": "demur-v",
+        "word": "demur",
+        "current": {
+          "v1": "demur",
+          "v2": "demured",
+          "v3": "demured",
+          "ving": "demuring",
+          "vs_es": "demurs"
+        },
+        "expectedIssue": "missing consonant doubling: demured/demuring -> demurred/demurring"
+      },
+      {
+        "id": "deter-v",
+        "word": "deter",
+        "current": {
+          "v1": "deter",
+          "vs_es": "deters",
+          "v2": "detered",
+          "v3": "detered",
+          "ving": "detering"
+        },
+        "expectedIssue": "missing consonant doubling: detered/detering -> deterred/deterring"
+      },
+      {
+        "id": "emit-v",
+        "word": "emit",
+        "current": {
+          "v1": "emit",
+          "vs_es": "emits",
+          "v2": "emited",
+          "v3": "emited",
+          "ving": "emiting"
+        },
+        "expectedIssue": "missing consonant doubling: emited/emiting -> emitted/emitting"
+      },
+      {
+        "id": "establish-v",
+        "word": "establish",
+        "current": {
+          "v1": "establish",
+          "vs_es": "establishs",
+          "v2": "established",
+          "v3": "established",
+          "ving": "establishing"
+        },
+        "expectedIssue": "missing -es on sibilant: establishs -> establishes"
+      },
+      {
+        "id": "extol-v",
+        "word": "extol",
+        "current": {
+          "v1": "extol",
+          "v2": "extoled",
+          "v3": "extoled",
+          "ving": "extoling",
+          "vs_es": "extols"
+        },
+        "expectedIssue": "missing consonant doubling: extoled/extoling -> extolled/extolling"
+      },
+      {
+        "id": "occur-v",
+        "word": "occur",
+        "current": {
+          "v1": "occur",
+          "vs_es": "occurs",
+          "v2": "occured",
+          "v3": "occured",
+          "ving": "occuring"
+        },
+        "expectedIssue": "missing consonant doubling: occured/occuring -> occurred/occurring"
+      },
+      {
+        "id": "omit-v",
+        "word": "omit",
+        "current": {
+          "v1": "omit",
+          "vs_es": "omits",
+          "v2": "omited",
+          "v3": "omited",
+          "ving": "omiting"
+        },
+        "expectedIssue": "missing consonant doubling: omited/omiting -> omitted/omitting"
+      },
+      {
+        "id": "uphold-v",
+        "word": "uphold",
+        "current": {
+          "v1": "uphold",
+          "v2": "upholded",
+          "v3": "upholded",
+          "ving": "upholding",
+          "vs_es": "upholds"
+        },
+        "expectedIssue": "wrong irregular past/participle: upholded/upholded -> upheld/upheld"
+      }
+    ],
+    "variantNotes": [
+      {
+        "id": "forecast-v",
+        "word": "forecast",
+        "current": {
+          "v1": "forecast",
+          "vs_es": "forecasts",
+          "v2": "forecasted",
+          "v3": "forecasted",
+          "ving": "forecasting"
+        },
+        "note": "Uses accepted regular variant \"forecasted\" rather than primary/dual \"forecast/forecasted\"; left unchanged as out of scope."
+      }
+    ]
+  },
+  "sourceCoverageAndRateLimit": {
+    "cambridge": {
+      "targetsQueried": 124,
+      "verbEntriesMatched": 124,
+      "noVerbEntry": 0,
+      "http429Count": 0,
+      "specialInflectionMarkersFound": 5,
+      "specialInflectionIds": [
+        "combat-v",
+        "equip-v",
+        "propel-v",
+        "rebut-v",
+        "strive-v"
+      ]
+    },
+    "oxford": {
+      "baseUrlsQueried": 23,
+      "baseHttp200": 22,
+      "supplementalUrlsQueried": [
+        "combat_2",
+        "avail_2",
+        "acquaint"
+      ],
+      "http429Count": 0
+    }
+  },
+  "scopeAndDatasetInvariants": {
+    "totalRecords": 2454,
+    "uniqueIds": 2454,
+    "totalSenses": 2619,
+    "totalExamples": 2620,
+    "multiSenseCoverage": "158/158",
+    "uniqueRecordsAffected": 124,
+    "ipaRecordsChanged": 0,
+    "nonVerbFormsFieldsChanged": 0,
+    "outOfScopeChanges": 0
+  },
+  "checksumsAndShards": {
+    "oldManifestSha1": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf",
+    "newManifestSha1": "65976919820873716bd776d549a9c0853b59281c",
+    "oldManifestSha256": "6c55952b9feb581da7a81388b0f2bac43d27fcf6b5dd8d16ecf08841feabf1b6",
+    "newManifestSha256": "550e4ceb787a86b9504758502a08a7262cea8d3954302b58b8933154bba93398",
+    "manifestEntriesUpdated": 18,
+    "manifestTotalEntries": 91,
+    "dataTree92Sha256Before": "1ff96ebe2ed403f9fb144bd64d6b60864678a8781fc9ca44a57ea5b74dffc55b",
+    "dataTree92Sha256After": "cd238a6ea0ac856baecacf46f02c89089e3f43794424fe0f826ab772c6be22c7",
+    "vocab65Sha256Before": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+    "vocab65Sha256After": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+    "audioTree13Sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "modifiedShardsCount": 18,
+    "unmodifiedShardsCount": 8,
+    "modifiedShards": [
+      "A.json",
+      "B.json",
+      "C.json",
+      "D.json",
+      "E.json",
+      "G.json",
+      "H.json",
+      "I.json",
+      "L.json",
+      "M.json",
+      "O.json",
+      "P.json",
+      "Q.json",
+      "R.json",
+      "S.json",
+      "T.json",
+      "U.json",
+      "V.json"
+    ],
+    "unmodifiedShards": [
+      "F.json",
+      "J.json",
+      "K.json",
+      "N.json",
+      "W.json",
+      "X.json",
+      "Y.json",
+      "Z.json"
+    ],
+    "shardDiffs": {
+      "A.json": {
+        "path": "data/vocabulary/A.json",
+        "oldSha1": "202af985822b5bb141a20c9d584257366f546a8d",
+        "newSha1": "509ac052fb90525582c8b49c1cfe8599dc9915a6",
+        "oldSha256": "cb9b2ee266d11db52d4c7f70699d493a31bccf346501be9b10f4c6781de0a4f1",
+        "newSha256": "b54c1f6d78d87e4cf1d9a6c44f6e431838a1a4a1c35beb946677d57cba5e747b",
+        "oldBytes": 356710,
+        "newBytes": 359057,
+        "correctedCount": 14
+      },
+      "B.json": {
+        "path": "data/vocabulary/B.json",
+        "oldSha1": "f52bd2ba45602753b854d55c6da046f379f12c06",
+        "newSha1": "7b17f10df14ed21c2c034b3c281b71631883ab3e",
+        "oldSha256": "c8328b6a40ece3351719d37f636adbfaad7de3f4302b9d7dc20b328bd89d706a",
+        "newSha256": "8ef990b1eca8d08373033cd56379f33f0ad73d15ae395ae66803d9904b4edf9c",
+        "oldBytes": 173052,
+        "newBytes": 173370,
+        "correctedCount": 2
+      },
+      "C.json": {
+        "path": "data/vocabulary/C.json",
+        "oldSha1": "c295cc9352c63129cd5a54ef9e8cb20eade0e684",
+        "newSha1": "c02bfc6ec8a959b28f68a3932aa99b49088ba08a",
+        "oldSha256": "a6308218e0a15755a1a34c9a8304dc64e051aa9e4805ebfb0954f31868900847",
+        "newSha256": "5e722ad5f11c437ab5883ca6bada84266935af3f439e20152168648641302699",
+        "oldBytes": 464539,
+        "newBytes": 466098,
+        "correctedCount": 9
+      },
+      "D.json": {
+        "path": "data/vocabulary/D.json",
+        "oldSha1": "aadf3a4b025e309c02e5318fa4cdfe40c84aa169",
+        "newSha1": "ba9a0c083a2f268bd48ebad1d2b1c4aecbab23cf",
+        "oldSha256": "0ae9be7ae29ab77a078021bf23397a9ae2eb93345e4515fba5476d2e8883c68f",
+        "newSha256": "173dd181982a599480da52f9bbf81776f05919321cb79ec5b59eb5029f80dfdc",
+        "oldBytes": 261418,
+        "newBytes": 264648,
+        "correctedCount": 19
+      },
+      "E.json": {
+        "path": "data/vocabulary/E.json",
+        "oldSha1": "91dcc55c3c9c70f7067bc60206b3e7b91a3e1d42",
+        "newSha1": "512d7b7ea9623713c78a9c9f81955db854949068",
+        "oldSha256": "59821986dea874ac965d872df9d2ae329ce67d3fb1ea1ecb4a29592f45ab4a39",
+        "newSha256": "964b9f0f0bd5ee2fa73ce1d651d7bcff09b3ec4a6d8345bbb2e082a783e18086",
+        "oldBytes": 218269,
+        "newBytes": 221813,
+        "correctedCount": 21
+      },
+      "G.json": {
+        "path": "data/vocabulary/G.json",
+        "oldSha1": "6b3a0465fee86e2ae39d31489aa5180e69f1bbcf",
+        "newSha1": "c9c514fe852a75bd5859ea13f6ab412019f07ed7",
+        "oldSha256": "285f477ee1f8c34dd595bf1618d25cc495d653a7dbd13366cec6c73bacda3f70",
+        "newSha256": "4b41cd24a0d4d382840db7ce0690a2c8f4af71423e7d945282ff65e09717091d",
+        "oldBytes": 61641,
+        "newBytes": 61799,
+        "correctedCount": 1
+      },
+      "H.json": {
+        "path": "data/vocabulary/H.json",
+        "oldSha1": "886e33362a2693c6e595e472acd20659c9f04575",
+        "newSha1": "3bc9e51d35cebf4fe436360274ba37c022d38c1d",
+        "oldSha256": "827cf73ce38d7037effbdac7f1eb511a6399ebe732dfe2e44b92368273374969",
+        "newSha256": "78843b83b8a8ba27e78dddda942625c0c3c653ab69efc21c4b07c6590f47524a",
+        "oldBytes": 59246,
+        "newBytes": 59409,
+        "correctedCount": 1
+      },
+      "I.json": {
+        "path": "data/vocabulary/I.json",
+        "oldSha1": "57dec36c5edfc83cc3532b940b91c61f71546538",
+        "newSha1": "c4190522dd448fe7a345336a1d8b0ba74a77979e",
+        "oldSha256": "1acf33d9d0511707494aac033d73592968d320cccea3ff6b632ccb05cac30c7e",
+        "newSha256": "29f5a468b69edcf33f253238d7c7a187acf08cbbbae205898e60d98369b8384c",
+        "oldBytes": 163975,
+        "newBytes": 165535,
+        "correctedCount": 9
+      },
+      "L.json": {
+        "path": "data/vocabulary/L.json",
+        "oldSha1": "39cf2c3b4a073ee9bfb1b3156cefcc0508917b17",
+        "newSha1": "86a180a3060c9b90d405b7a96471ef8dae86d84f",
+        "oldSha256": "83cb6b7fc81ad66262a5de6951888084f710c515a06a991ff0e80a29f81caddd",
+        "newSha256": "f3866ee2385caa95318433df17b47cd66f9294ba810fbb34b8224203d8d32d68",
+        "oldBytes": 87890,
+        "newBytes": 88064,
+        "correctedCount": 1
+      },
+      "M.json": {
+        "path": "data/vocabulary/M.json",
+        "oldSha1": "1c3fa97025b30e34c1b7c2ceb13e01e00197e45f",
+        "newSha1": "b8880128285aa603124e8798cb802b0b844808c1",
+        "oldSha256": "89bc42964e887e037d75e61624162a8ce02a890979c3730941b311b9a090a93a",
+        "newSha256": "28e4ff620c6286bd36f98d9e0d16d483786ea83f488b1cb9dc27e90cc499d889",
+        "oldBytes": 94491,
+        "newBytes": 94836,
+        "correctedCount": 2
+      },
+      "O.json": {
+        "path": "data/vocabulary/O.json",
+        "oldSha1": "ef8b85f2980721a348dc56ff9fcd40913ce2ab3f",
+        "newSha1": "6f2f29672deb8d42f7bad14dedbd0efdcbfc8b85",
+        "oldSha256": "2925a58254c9e3705035c5aee52876f7cb61ca715228d770e784fe5b5c83f63e",
+        "newSha256": "79e4681385aad58ba93d56257b45b579607574b9b512b20dd538c81c8c35ee55",
+        "oldBytes": 102860,
+        "newBytes": 103383,
+        "correctedCount": 3
+      },
+      "P.json": {
+        "path": "data/vocabulary/P.json",
+        "oldSha1": "c6c8aca6003455f75c75e3933e1846b4a205fe32",
+        "newSha1": "7cf668f1205970d3f17bdfebd80fe3142ca9e318",
+        "oldSha256": "9ab85d14ef704396827799ce51d20b69115469b26f7618c68b191e5dd73ee000",
+        "newSha256": "ff224c37114c0ec9e0c7ccecf9ff9d9c17acff621fedb7bcc4b413b3a620acfd",
+        "oldBytes": 223948,
+        "newBytes": 225506,
+        "correctedCount": 9
+      },
+      "Q.json": {
+        "path": "data/vocabulary/Q.json",
+        "oldSha1": "8e71b95eeae8af49bc9154bb57ed7e0a783cf637",
+        "newSha1": "df99b0f4b7db5b0560099d9978d1de85225c1ae8",
+        "oldSha256": "19322372a854c2bc32ed9be61edce297e7ea035ff54623f204e794735a53df4e",
+        "newSha256": "8e5966654f6bd4a20314524535adecfa1acd3a24ac38f933faa97ef0e158ac60",
+        "oldBytes": 22122,
+        "newBytes": 22280,
+        "correctedCount": 1
+      },
+      "R.json": {
+        "path": "data/vocabulary/R.json",
+        "oldSha1": "6c80751a97a2f631d768917b121c41e9fc8b786c",
+        "newSha1": "3b53ec3ed7639aa4f8db9d5e63bb984b998582e5",
+        "oldSha256": "9f7b8fa1838788af420ecbad00b350d60bbc0959e262e9db4b9d194a62f688a1",
+        "newSha256": "227c9873f97ff8dfecaa73f0a6918f8857c1785994c345d9c13bb8e10081480d",
+        "oldBytes": 240711,
+        "newBytes": 242755,
+        "correctedCount": 12
+      },
+      "S.json": {
+        "path": "data/vocabulary/S.json",
+        "oldSha1": "fbba083b4850aa485581d436bb0cfcd1f1e90ceb",
+        "newSha1": "5a4ba607ca2646ae590f0d6159ea2f7fbb37a667",
+        "oldSha256": "05adb7ce38e1f45f931b982e402ec54cfd1d4dfb13135655157f3baab0608baf",
+        "newSha256": "f30a558267d2ec31ac983bb38ed2e2c5933cbc309325563c77fd6bd2f074c2f0",
+        "oldBytes": 243162,
+        "newBytes": 245193,
+        "correctedCount": 12
+      },
+      "T.json": {
+        "path": "data/vocabulary/T.json",
+        "oldSha1": "50019986758ac6914aa0f542b38a4d74dd5a1d6b",
+        "newSha1": "4d4594b0392663c90d5da035761be595955d8c47",
+        "oldSha256": "c706e06c0011c070a9d201715b91b22afc2f61870a5759986b5fb55f490bb5f1",
+        "newSha256": "cf4b9bce7d643967dc09ff378befd1a1a3df389a3f428664878f4482226f135d",
+        "oldBytes": 127206,
+        "newBytes": 127885,
+        "correctedCount": 4
+      },
+      "U.json": {
+        "path": "data/vocabulary/U.json",
+        "oldSha1": "99abbd0fdfc5ff16cf2aa39de0ed17c5621f5233",
+        "newSha1": "a3513bf70b4b546d64985bd8bee006ed3f2b6588",
+        "oldSha256": "267c64d121352bd267b0920d0a31924e4aeec9fcc4a210ca910d26e9a7992f67",
+        "newSha256": "98be5229c7927226c9b83a75c2b050ad01407f17486cabb6adc3796077a051c9",
+        "oldBytes": 56038,
+        "newBytes": 56381,
+        "correctedCount": 2
+      },
+      "V.json": {
+        "path": "data/vocabulary/V.json",
+        "oldSha1": "1f3fd977f32124d539e147762066cc2c0aa72060",
+        "newSha1": "ba35fde8b70c3d130a72cf415801f47850167740",
+        "oldSha256": "3bd0804f473d3d743994f19efcef634523ca9e07a846261ad86002cd617f64e3",
+        "newSha256": "3567146b7ad3264e21a592949b1ff19647d894dc8ab55b412dab84c20c309b45",
+        "oldBytes": 56681,
+        "newBytes": 57026,
+        "correctedCount": 2
+      }
+    }
+  },
+  "qaMutableHashUpdates": {
+    "updatedAssertionsCount": 12,
+    "updatedFilesCount": 11,
+    "historicalStagingGuardsTouched": 0,
+    "pJsonNote": "data/vocabulary/P.json SHA-1 at qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs:282 was updated because Phase 17A authorized 9 verb_forms additions in P.json.",
+    "updates": [
+      {
+        "file": "qa/verify_data_integrity.mjs",
+        "line": 12,
+        "oldValue": "1ff96ebe2ed403f9fb144bd64d6b60864678a8781fc9ca44a57ea5b74dffc55b",
+        "newValue": "cd238a6ea0ac856baecacf46f02c89089e3f43794424fe0f826ab772c6be22c7"
+      },
+      {
+        "file": "qa/test_phase6a_part5.mjs",
+        "line": 35,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b1_reading_pilot.mjs",
+        "line": 146,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b2_reading_batch1.mjs",
+        "line": 148,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b3_reading_batch2.mjs",
+        "line": 150,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b4_reading_batch3.mjs",
+        "line": 152,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b5_reading_batch4.mjs",
+        "line": 162,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b6_reading_batch5.mjs",
+        "line": 164,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6b7_reading_final.mjs",
+        "line": 150,
+        "oldValue": "576c1d4795a1ed2f00da502913d6d261c0952ea561a30c46225e332fa6e72588",
+        "newValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6"
+      },
+      {
+        "file": "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+        "line": 277,
+        "oldValue": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf",
+        "newValue": "65976919820873716bd776d549a9c0853b59281c"
+      },
+      {
+        "file": "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+        "line": 282,
+        "oldValue": "c6c8aca6003455f75c75e3933e1846b4a205fe32",
+        "newValue": "7cf668f1205970d3f17bdfebd80fe3142ca9e318"
+      },
+      {
+        "file": "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+        "line": 219,
+        "oldValue": "0ebb8a167c4585481ab91d31c9f5dca4bda8cdcf",
+        "newValue": "65976919820873716bd776d549a9c0853b59281c"
+      }
+    ]
+  },
+  "verificationResults": {
+    "verifyDataIntegrity": "PASS (DATA: count=92 sha256=cd238a6e... MANIFEST: entries=91 matches=91 self_excluded=true AUDIO: count=13)",
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (runtimeFilesChecked=25, qaFilesChecked=71, coreJsonChecked=5, warnings=0, errors=0)",
+    "dedicatedVerbFormsValidation": "PASS (717/717 complete, 0 missing, 0 non-verb errors, 0 morph fails, 0 IPA changes, 0 out-of-scope changes)",
+    "qaSuitesPassed": "28/28"
+  },
+  "protectedPriorWorkPreserved": {
+    "multiSenseCoverage": "158/158 preserved",
+    "coerceV": "preserved",
+    "dateNv": "preserved",
+    "perDiemDistinct": true,
+    "phase13Ipa": "33/33 entries preserved",
+    "phase13CIpa": "3/3 entries preserved",
+    "phase16AIpa": "16/16 preserved",
+    "phase16BIpa": "13/13 preserved",
+    "waveA137": "137/137 preserved",
+    "waveB51": "51/51 preserved",
+    "waveC84": "84/84 preserved",
+    "phase16G2": "2/2 preserved",
+    "cohort933Aggregate": {
+      "CORRECTED": 274,
+      "VERIFIED_NO_CHANGE": 591,
+      "HOLD": 68
+    },
+    "cohort933FieldEdits": 407,
+    "runtimeJsCssHtmlModified": 0,
+    "swCacheVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "priorReportsModified": 0,
+    "learnerSrsGovernanceModified": 0
+  },
+  "gitAndReleaseStatus": {
+    "localGit": "LOCAL_GIT_UNAVAILABLE",
+    "ci": "NOT_EXECUTED",
+    "pagesDeploy": "NOT_EXECUTED",
+    "release": "NOT_EXECUTED",
+    "shareReadyClaim": false,
+    "note": "Completing verb_forms does not imply all 2,454 Vocabulary records are complete or share-ready. Stop after Phase 17A per instructions."
+  },
+  "recordLedger124": [
+    {
+      "id": "acquaint-v",
+      "word": "acquaint",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "acquaint",
+        "vs_es": "acquaints",
+        "v2": "acquainted",
+        "v3": "acquainted",
+        "ving": "acquainting"
+      },
+      "morphologyCategory": "regular_phrasal_redirect",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge redirects \"acquaint\" to \"acquaint-with\" (phrasal verb, regular); Oxford \"acquaint\" [verb] directly confirms acquaints/acquainted/acquainted/acquainting.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/acquaint",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/acquaint-with",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/acquaint",
+        "httpStatus": 200,
+        "verbFormRows": [
+          "acquaints",
+          "acquainted",
+          "acquainting"
+        ]
+      }
+    },
+    {
+      "id": "acquire-v",
+      "word": "acquire",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "acquire",
+        "vs_es": "acquires",
+        "v2": "acquired",
+        "v3": "acquired",
+        "ving": "acquiring"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"acquire\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/acquire",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/acquire",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "adjust-v",
+      "word": "adjust",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "adjust",
+        "vs_es": "adjusts",
+        "v2": "adjusted",
+        "v3": "adjusted",
+        "ving": "adjusting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"adjust\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/adjust",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/adjust",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "adorn-v",
+      "word": "adorn",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "adorn",
+        "vs_es": "adorns",
+        "v2": "adorned",
+        "v3": "adorned",
+        "ving": "adorning"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"adorn\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/adorn",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/adorn",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "aggravate-v",
+      "word": "aggravate",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "aggravate",
+        "vs_es": "aggravates",
+        "v2": "aggravated",
+        "v3": "aggravated",
+        "ving": "aggravating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"aggravate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/aggravate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/aggravate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "allege-v",
+      "word": "allege",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "allege",
+        "vs_es": "alleges",
+        "v2": "alleged",
+        "v3": "alleged",
+        "ving": "alleging"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"allege\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/allege",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/allege",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 4,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "ameliorate-v",
+      "word": "ameliorate",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "ameliorate",
+        "vs_es": "ameliorates",
+        "v2": "ameliorated",
+        "v3": "ameliorated",
+        "ving": "ameliorating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"ameliorate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/ameliorate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/ameliorate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "appreciate-v",
+      "word": "appreciate",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "appreciate",
+        "vs_es": "appreciates",
+        "v2": "appreciated",
+        "v3": "appreciated",
+        "ving": "appreciating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"appreciate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/appreciate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/appreciate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "archive-v",
+      "word": "archive",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "archive",
+        "vs_es": "archives",
+        "v2": "archived",
+        "v3": "archived",
+        "ving": "archiving"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"archive\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/archive",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/archive",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "articulate-v",
+      "word": "articulate",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "articulate",
+        "vs_es": "articulates",
+        "v2": "articulated",
+        "v3": "articulated",
+        "ving": "articulating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"articulate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/articulate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/articulate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "assist-v",
+      "word": "assist",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "assist",
+        "vs_es": "assists",
+        "v2": "assisted",
+        "v3": "assisted",
+        "ving": "assisting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"assist\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/assist",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/assist",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "attach-v",
+      "word": "attach",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "attach",
+        "vs_es": "attaches",
+        "v2": "attached",
+        "v3": "attached",
+        "ving": "attaching"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"attach\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/attach",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/attach",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "attend-v",
+      "word": "attend",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "attend",
+        "vs_es": "attends",
+        "v2": "attended",
+        "v3": "attended",
+        "ving": "attending"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"attend\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/attend",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/attend",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "avail-v",
+      "word": "avail",
+      "shard": "A.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "avail",
+        "vs_es": "avails",
+        "v2": "availed",
+        "v3": "availed",
+        "ving": "availing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"avail\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/avail",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/avail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/avail_2",
+        "httpStatus": 200,
+        "verbFormRows": [
+          "avails",
+          "availed",
+          "availing"
+        ]
+      }
+    },
+    {
+      "id": "boast-v",
+      "word": "boast",
+      "shard": "B.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "boast",
+        "vs_es": "boasts",
+        "v2": "boasted",
+        "v3": "boasted",
+        "ving": "boasting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"boast\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/boast",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/boast",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "browse-v",
+      "word": "browse",
+      "shard": "B.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "browse",
+        "vs_es": "browses",
+        "v2": "browsed",
+        "v3": "browsed",
+        "ving": "browsing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"browse\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/browse",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/browse",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "combat-v",
+      "word": "combat",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "combat",
+        "vs_es": "combats",
+        "v2": "combated/combatted",
+        "v3": "combated/combatted",
+        "ving": "combating/combatting"
+      },
+      "morphologyCategory": "regular_doubling_variant",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge verb entry displays \"-tt- or -t-\" (UK/US variant); Oxford combat_2 confirms combated/combatted and combating/combatting. Both variants preserved using irregular-verbs.json slash convention.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/combat",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/combat",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": [
+          "-tt- or -t-",
+          "-tt- or -t-"
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/combat_2",
+        "httpStatus": 200,
+        "verbFormRows": [
+          "combats",
+          "combated/combatted",
+          "combating/combatting"
+        ]
+      }
+    },
+    {
+      "id": "conduct-v",
+      "word": "conduct",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "conduct",
+        "vs_es": "conducts",
+        "v2": "conducted",
+        "v3": "conducted",
+        "ving": "conducting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"conduct\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/conduct",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/conduct",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "constitute-v",
+      "word": "constitute",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "constitute",
+        "vs_es": "constitutes",
+        "v2": "constituted",
+        "v3": "constituted",
+        "ving": "constituting"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"constitute\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/constitute",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/constitute",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "consult-v",
+      "word": "consult",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "consult",
+        "vs_es": "consults",
+        "v2": "consulted",
+        "v3": "consulted",
+        "ving": "consulting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"consult\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/consult",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/consult",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "contend-v",
+      "word": "contend",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "contend",
+        "vs_es": "contends",
+        "v2": "contended",
+        "v3": "contended",
+        "ving": "contending"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"contend\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/contend",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/contend",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "contrive-v",
+      "word": "contrive",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "contrive",
+        "vs_es": "contrives",
+        "v2": "contrived",
+        "v3": "contrived",
+        "ving": "contriving"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"contrive\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/contrive",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/contrive",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "converge-v",
+      "word": "converge",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "converge",
+        "vs_es": "converges",
+        "v2": "converged",
+        "v3": "converged",
+        "ving": "converging"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"converge\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/converge",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/converge",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "counteract-v",
+      "word": "counteract",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "counteract",
+        "vs_es": "counteracts",
+        "v2": "counteracted",
+        "v3": "counteracted",
+        "ving": "counteracting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"counteract\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/counteract",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/counteract",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "covet-v",
+      "word": "covet",
+      "shard": "C.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "covet",
+        "vs_es": "covets",
+        "v2": "coveted",
+        "v3": "coveted",
+        "ving": "coveting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"covet\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/covet",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/covet",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/covet",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they covet /ˈkʌvət/ /ˈkʌvət/",
+          "he / she / it covets /ˈkʌvəts/ /ˈkʌvəts/",
+          "past simple coveted /ˈkʌvətɪd/ /ˈkʌvətɪd/",
+          "past participle coveted /ˈkʌvətɪd/ /ˈkʌvətɪd/",
+          "-ing form coveting /ˈkʌvətɪŋ/ /ˈkʌvətɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "decelerate-v",
+      "word": "decelerate",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "decelerate",
+        "vs_es": "decelerates",
+        "v2": "decelerated",
+        "v3": "decelerated",
+        "ving": "decelerating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"decelerate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/decelerate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/decelerate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "decipher-v",
+      "word": "decipher",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "decipher",
+        "vs_es": "deciphers",
+        "v2": "deciphered",
+        "v3": "deciphered",
+        "ving": "deciphering"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"decipher\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/decipher",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/decipher",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/decipher",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they decipher /dɪˈsaɪfə(r)/ /dɪˈsaɪfər/",
+          "he / she / it deciphers /dɪˈsaɪfəz/ /dɪˈsaɪfərz/",
+          "past simple deciphered /dɪˈsaɪfəd/ /dɪˈsaɪfərd/",
+          "past participle deciphered /dɪˈsaɪfəd/ /dɪˈsaɪfərd/",
+          "-ing form deciphering /dɪˈsaɪfərɪŋ/ /dɪˈsaɪfərɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "deem-v",
+      "word": "deem",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "deem",
+        "vs_es": "deems",
+        "v2": "deemed",
+        "v3": "deemed",
+        "ving": "deeming"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"deem\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deem",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/deem",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "degenerate-v",
+      "word": "degenerate",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "degenerate",
+        "vs_es": "degenerates",
+        "v2": "degenerated",
+        "v3": "degenerated",
+        "ving": "degenerating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"degenerate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/degenerate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/degenerate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "deplore-v",
+      "word": "deplore",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "deplore",
+        "vs_es": "deplores",
+        "v2": "deplored",
+        "v3": "deplored",
+        "ving": "deploring"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"deplore\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deplore",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/deplore",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "derail-v",
+      "word": "derail",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "derail",
+        "vs_es": "derails",
+        "v2": "derailed",
+        "v3": "derailed",
+        "ving": "derailing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"derail\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/derail",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/derail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/derail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they derail /diːˈreɪl/ /diːˈreɪl/",
+          "he / she / it derails /diːˈreɪlz/ /diːˈreɪlz/",
+          "past simple derailed /diːˈreɪld/ /diːˈreɪld/",
+          "past participle derailed /diːˈreɪld/ /diːˈreɪld/",
+          "-ing form derailing /diːˈreɪlɪŋ/ /diːˈreɪlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "deregulate-v",
+      "word": "deregulate",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "deregulate",
+        "vs_es": "deregulates",
+        "v2": "deregulated",
+        "v3": "deregulated",
+        "ving": "deregulating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"deregulate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deregulate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/deregulate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "deride-v",
+      "word": "deride",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "deride",
+        "vs_es": "derides",
+        "v2": "derided",
+        "v3": "derided",
+        "ving": "deriding"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"deride\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deride",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/deride",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "devolve-v",
+      "word": "devolve",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "devolve",
+        "vs_es": "devolves",
+        "v2": "devolved",
+        "v3": "devolved",
+        "ving": "devolving"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"devolve\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/devolve",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/devolve",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "diffuse-v",
+      "word": "diffuse",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "diffuse",
+        "vs_es": "diffuses",
+        "v2": "diffused",
+        "v3": "diffused",
+        "ving": "diffusing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"diffuse\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/diffuse",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/diffuse",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "discern-v",
+      "word": "discern",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "discern",
+        "vs_es": "discerns",
+        "v2": "discerned",
+        "v3": "discerned",
+        "ving": "discerning"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"discern\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/discern",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/discern",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "discontinue-v",
+      "word": "discontinue",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "discontinue",
+        "vs_es": "discontinues",
+        "v2": "discontinued",
+        "v3": "discontinued",
+        "ving": "discontinuing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"discontinue\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/discontinue",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/discontinue",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "dismantle-v",
+      "word": "dismantle",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "dismantle",
+        "vs_es": "dismantles",
+        "v2": "dismantled",
+        "v3": "dismantled",
+        "ving": "dismantling"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"dismantle\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/dismantle",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/dismantle",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "dispense-v",
+      "word": "dispense",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "dispense",
+        "vs_es": "dispenses",
+        "v2": "dispensed",
+        "v3": "dispensed",
+        "ving": "dispensing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"dispense\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/dispense",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/dispense",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "disperse-v",
+      "word": "disperse",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "disperse",
+        "vs_es": "disperses",
+        "v2": "dispersed",
+        "v3": "dispersed",
+        "ving": "dispersing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"disperse\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/disperse",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/disperse",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "dissipate-v",
+      "word": "dissipate",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "dissipate",
+        "vs_es": "dissipates",
+        "v2": "dissipated",
+        "v3": "dissipated",
+        "ving": "dissipating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"dissipate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/dissipate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/dissipate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "dissuade-v",
+      "word": "dissuade",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "dissuade",
+        "vs_es": "dissuades",
+        "v2": "dissuaded",
+        "v3": "dissuaded",
+        "ving": "dissuading"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"dissuade\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/dissuade",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/dissuade",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "distill-v",
+      "word": "distill",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "distill",
+        "vs_es": "distills",
+        "v2": "distilled",
+        "v3": "distilled",
+        "ving": "distilling"
+      },
+      "morphologyCategory": "regular_us_spelling_variant",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge cald4/cacd list \"distill\" [verb] as regular; Oxford \"distil\" (NAmE also \"distill\") confirms distilled, distilling.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/distill",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/distill",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/distill",
+        "httpStatus": 404,
+        "accessDate": "2026-12-30",
+        "verbFormRows": []
+      }
+    },
+    {
+      "id": "diverge-v",
+      "word": "diverge",
+      "shard": "D.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "diverge",
+        "vs_es": "diverges",
+        "v2": "diverged",
+        "v3": "diverged",
+        "ving": "diverging"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"diverge\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/diverge",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/diverge",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "eclipse-v",
+      "word": "eclipse",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "eclipse",
+        "vs_es": "eclipses",
+        "v2": "eclipsed",
+        "v3": "eclipsed",
+        "ving": "eclipsing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"eclipse\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/eclipse",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/eclipse",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "elucidate-v",
+      "word": "elucidate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "elucidate",
+        "vs_es": "elucidates",
+        "v2": "elucidated",
+        "v3": "elucidated",
+        "ving": "elucidating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"elucidate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/elucidate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/elucidate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "emanate-v",
+      "word": "emanate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "emanate",
+        "vs_es": "emanates",
+        "v2": "emanated",
+        "v3": "emanated",
+        "ving": "emanating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"emanate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/emanate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/emanate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "embellish-v",
+      "word": "embellish",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "embellish",
+        "vs_es": "embellishes",
+        "v2": "embellished",
+        "v3": "embellished",
+        "ving": "embellishing"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"embellish\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/embellish",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/embellish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "engender-v",
+      "word": "engender",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "engender",
+        "vs_es": "engenders",
+        "v2": "engendered",
+        "v3": "engendered",
+        "ving": "engendering"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"engender\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/engender",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/engender",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/engender",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they engender /ɪnˈdʒendə(r)/ /ɪnˈdʒendər/",
+          "he / she / it engenders /ɪnˈdʒendəz/ /ɪnˈdʒendərz/",
+          "past simple engendered /ɪnˈdʒendəd/ /ɪnˈdʒendərd/",
+          "past participle engendered /ɪnˈdʒendəd/ /ɪnˈdʒendərd/",
+          "-ing form engendering /ɪnˈdʒendərɪŋ/ /ɪnˈdʒendərɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "entail-v",
+      "word": "entail",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "entail",
+        "vs_es": "entails",
+        "v2": "entailed",
+        "v3": "entailed",
+        "ving": "entailing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"entail\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/entail",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/entail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/entail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they entail /ɪnˈteɪl/ /ɪnˈteɪl/",
+          "he / she / it entails /ɪnˈteɪlz/ /ɪnˈteɪlz/",
+          "past simple entailed /ɪnˈteɪld/ /ɪnˈteɪld/",
+          "past participle entailed /ɪnˈteɪld/ /ɪnˈteɪld/",
+          "-ing form entailing /ɪnˈteɪlɪŋ/ /ɪnˈteɪlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "entrench-v",
+      "word": "entrench",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "entrench",
+        "vs_es": "entrenches",
+        "v2": "entrenched",
+        "v3": "entrenched",
+        "ving": "entrenching"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"entrench\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/entrench",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/entrench",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "enumerate-v",
+      "word": "enumerate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "enumerate",
+        "vs_es": "enumerates",
+        "v2": "enumerated",
+        "v3": "enumerated",
+        "ving": "enumerating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"enumerate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/enumerate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/enumerate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "envisage-v",
+      "word": "envisage",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "envisage",
+        "vs_es": "envisages",
+        "v2": "envisaged",
+        "v3": "envisaged",
+        "ving": "envisaging"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"envisage\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/envisage",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/envisage",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "equip-v",
+      "word": "equip",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "equip",
+        "vs_es": "equips",
+        "v2": "equipped",
+        "v3": "equipped",
+        "ving": "equipping"
+      },
+      "morphologyCategory": "regular_consonant_doubling",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge cald4/cacd/cbed display \"-pp-\"; Oxford confirms equipped, equipping.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/equip",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/equip",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": [
+          "-pp-",
+          "-pp-",
+          "-pp-",
+          "-pp-",
+          "-pp-",
+          "-pp-"
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/equip",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they equip /ɪˈkwɪp/ /ɪˈkwɪp/",
+          "he / she / it equips /ɪˈkwɪps/ /ɪˈkwɪps/",
+          "past simple equipped /ɪˈkwɪpt/ /ɪˈkwɪpt/",
+          "past participle equipped /ɪˈkwɪpt/ /ɪˈkwɪpt/",
+          "-ing form equipping /ɪˈkwɪpɪŋ/ /ɪˈkwɪpɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "eradicate-v",
+      "word": "eradicate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "eradicate",
+        "vs_es": "eradicates",
+        "v2": "eradicated",
+        "v3": "eradicated",
+        "ving": "eradicating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"eradicate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/eradicate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/eradicate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "erode-v",
+      "word": "erode",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "erode",
+        "vs_es": "erodes",
+        "v2": "eroded",
+        "v3": "eroded",
+        "ving": "eroding"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"erode\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/erode",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/erode",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "eschew-v",
+      "word": "eschew",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "eschew",
+        "vs_es": "eschews",
+        "v2": "eschewed",
+        "v3": "eschewed",
+        "ving": "eschewing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"eschew\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/eschew",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/eschew",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "evoke-v",
+      "word": "evoke",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "evoke",
+        "vs_es": "evokes",
+        "v2": "evoked",
+        "v3": "evoked",
+        "ving": "evoking"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"evoke\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/evoke",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/evoke",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "exacerbate-v",
+      "word": "exacerbate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "exacerbate",
+        "vs_es": "exacerbates",
+        "v2": "exacerbated",
+        "v3": "exacerbated",
+        "ving": "exacerbating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"exacerbate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/exacerbate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/exacerbate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "exalt-v",
+      "word": "exalt",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "exalt",
+        "vs_es": "exalts",
+        "v2": "exalted",
+        "v3": "exalted",
+        "ving": "exalting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"exalt\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/exalt",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/exalt",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "exasperate-v",
+      "word": "exasperate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "exasperate",
+        "vs_es": "exasperates",
+        "v2": "exasperated",
+        "v3": "exasperated",
+        "ving": "exasperating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"exasperate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/exasperate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/exasperate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "excavate-v",
+      "word": "excavate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "excavate",
+        "vs_es": "excavates",
+        "v2": "excavated",
+        "v3": "excavated",
+        "ving": "excavating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"excavate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/excavate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/excavate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "expand-v",
+      "word": "expand",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "expand",
+        "vs_es": "expands",
+        "v2": "expanded",
+        "v3": "expanded",
+        "ving": "expanding"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"expand\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/expand",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/expand",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "expire-v",
+      "word": "expire",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "expire",
+        "vs_es": "expires",
+        "v2": "expired",
+        "v3": "expired",
+        "ving": "expiring"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"expire\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/expire",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/expire",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "extrapolate-v",
+      "word": "extrapolate",
+      "shard": "E.json",
+      "subBatch": "SUB_BATCH_1_A_TO_E",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "extrapolate",
+        "vs_es": "extrapolates",
+        "v2": "extrapolated",
+        "v3": "extrapolated",
+        "ving": "extrapolating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"extrapolate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/extrapolate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/extrapolate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "glean-v",
+      "word": "glean",
+      "shard": "G.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "glean",
+        "vs_es": "gleans",
+        "v2": "gleaned",
+        "v3": "gleaned",
+        "ving": "gleaning"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"glean\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/glean",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/glean",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "hasten-v",
+      "word": "hasten",
+      "shard": "H.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "hasten",
+        "vs_es": "hastens",
+        "v2": "hastened",
+        "v3": "hastened",
+        "ving": "hastening"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"hasten\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/hasten",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/hasten",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hasten",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they hasten /ˈheɪsn/ /ˈheɪsn/",
+          "he / she / it hastens /ˈheɪsnz/ /ˈheɪsnz/",
+          "past simple hastened /ˈheɪsnd/ /ˈheɪsnd/",
+          "past participle hastened /ˈheɪsnd/ /ˈheɪsnd/",
+          "-ing form hastening /ˈheɪsnɪŋ/ /ˈheɪsnɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "implicate-v",
+      "word": "implicate",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "implicate",
+        "vs_es": "implicates",
+        "v2": "implicated",
+        "v3": "implicated",
+        "ving": "implicating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"implicate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/implicate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/implicate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "impoverish-v",
+      "word": "impoverish",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "impoverish",
+        "vs_es": "impoverishes",
+        "v2": "impoverished",
+        "v3": "impoverished",
+        "ving": "impoverishing"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"impoverish\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/impoverish",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/impoverish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "inaugurate-v",
+      "word": "inaugurate",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "inaugurate",
+        "vs_es": "inaugurates",
+        "v2": "inaugurated",
+        "v3": "inaugurated",
+        "ving": "inaugurating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"inaugurate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/inaugurate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/inaugurate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "induce-v",
+      "word": "induce",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "induce",
+        "vs_es": "induces",
+        "v2": "induced",
+        "v3": "induced",
+        "ving": "inducing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"induce\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/induce",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/induce",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "infringe-v",
+      "word": "infringe",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "infringe",
+        "vs_es": "infringes",
+        "v2": "infringed",
+        "v3": "infringed",
+        "ving": "infringing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"infringe\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/infringe",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/infringe",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "inhibit-v",
+      "word": "inhibit",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "inhibit",
+        "vs_es": "inhibits",
+        "v2": "inhibited",
+        "v3": "inhibited",
+        "ving": "inhibiting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"inhibit\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/inhibit",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/inhibit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/inhibit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they inhibit /ɪnˈhɪbɪt/ /ɪnˈhɪbɪt/",
+          "he / she / it inhibits /ɪnˈhɪbɪts/ /ɪnˈhɪbɪts/",
+          "past simple inhibited /ɪnˈhɪbɪtɪd/ /ɪnˈhɪbɪtɪd/",
+          "past participle inhibited /ɪnˈhɪbɪtɪd/ /ɪnˈhɪbɪtɪd/",
+          "-ing form inhibiting /ɪnˈhɪbɪtɪŋ/ /ɪnˈhɪbɪtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "instigate-v",
+      "word": "instigate",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "instigate",
+        "vs_es": "instigates",
+        "v2": "instigated",
+        "v3": "instigated",
+        "ving": "instigating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"instigate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/instigate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/instigate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "intercept-v",
+      "word": "intercept",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "intercept",
+        "vs_es": "intercepts",
+        "v2": "intercepted",
+        "v3": "intercepted",
+        "ving": "intercepting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"intercept\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/intercept",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/intercept",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "inundate-v",
+      "word": "inundate",
+      "shard": "I.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "inundate",
+        "vs_es": "inundates",
+        "v2": "inundated",
+        "v3": "inundated",
+        "ving": "inundating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"inundate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/inundate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/inundate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "languish-v",
+      "word": "languish",
+      "shard": "L.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "languish",
+        "vs_es": "languishes",
+        "v2": "languished",
+        "v3": "languished",
+        "ving": "languishing"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"languish\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/languish",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/languish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "mediate-v",
+      "word": "mediate",
+      "shard": "M.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "mediate",
+        "vs_es": "mediates",
+        "v2": "mediated",
+        "v3": "mediated",
+        "ving": "mediating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"mediate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/mediate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/mediate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "monopolize-v",
+      "word": "monopolize",
+      "shard": "M.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "monopolize",
+        "vs_es": "monopolizes",
+        "v2": "monopolized",
+        "v3": "monopolized",
+        "ving": "monopolizing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"monopolize\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/monopolize",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/monopolize",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "obstruct-v",
+      "word": "obstruct",
+      "shard": "O.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "obstruct",
+        "vs_es": "obstructs",
+        "v2": "obstructed",
+        "v3": "obstructed",
+        "ving": "obstructing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"obstruct\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/obstruct",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/obstruct",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "orchestrate-v",
+      "word": "orchestrate",
+      "shard": "O.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "orchestrate",
+        "vs_es": "orchestrates",
+        "v2": "orchestrated",
+        "v3": "orchestrated",
+        "ving": "orchestrating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"orchestrate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/orchestrate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/orchestrate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "outpace-v",
+      "word": "outpace",
+      "shard": "O.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "outpace",
+        "vs_es": "outpaces",
+        "v2": "outpaced",
+        "v3": "outpaced",
+        "ving": "outpacing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"outpace\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/outpace",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/outpace",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "patronize-v",
+      "word": "patronize",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "patronize",
+        "vs_es": "patronizes",
+        "v2": "patronized",
+        "v3": "patronized",
+        "ving": "patronizing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"patronize\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/patronize",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/patronize",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "persevere-v",
+      "word": "persevere",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "persevere",
+        "vs_es": "perseveres",
+        "v2": "persevered",
+        "v3": "persevered",
+        "ving": "persevering"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"persevere\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/persevere",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/persevere",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "plummet-v",
+      "word": "plummet",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "plummet",
+        "vs_es": "plummets",
+        "v2": "plummeted",
+        "v3": "plummeted",
+        "ving": "plummeting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"plummet\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/plummet",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/plummet",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/plummet",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they plummet /ˈplʌmɪt/ /ˈplʌmɪt/",
+          "he / she / it plummets /ˈplʌmɪts/ /ˈplʌmɪts/",
+          "past simple plummeted /ˈplʌmɪtɪd/ /ˈplʌmɪtɪd/",
+          "past participle plummeted /ˈplʌmɪtɪd/ /ˈplʌmɪtɪd/",
+          "-ing form plummeting /ˈplʌmɪtɪŋ/ /ˈplʌmɪtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "precipitate-v",
+      "word": "precipitate",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "precipitate",
+        "vs_es": "precipitates",
+        "v2": "precipitated",
+        "v3": "precipitated",
+        "ving": "precipitating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"precipitate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/precipitate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/precipitate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "prevail-v",
+      "word": "prevail",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "prevail",
+        "vs_es": "prevails",
+        "v2": "prevailed",
+        "v3": "prevailed",
+        "ving": "prevailing"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"prevail\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/prevail",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/prevail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/prevail",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they prevail /prɪˈveɪl/ /prɪˈveɪl/",
+          "he / she / it prevails /prɪˈveɪlz/ /prɪˈveɪlz/",
+          "past simple prevailed /prɪˈveɪld/ /prɪˈveɪld/",
+          "past participle prevailed /prɪˈveɪld/ /prɪˈveɪld/",
+          "-ing form prevailing /prɪˈveɪlɪŋ/ /prɪˈveɪlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "proliferate-v",
+      "word": "proliferate",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "proliferate",
+        "vs_es": "proliferates",
+        "v2": "proliferated",
+        "v3": "proliferated",
+        "ving": "proliferating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"proliferate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/proliferate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/proliferate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "propel-v",
+      "word": "propel",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "propel",
+        "vs_es": "propels",
+        "v2": "propelled",
+        "v3": "propelled",
+        "ving": "propelling"
+      },
+      "morphologyCategory": "regular_consonant_doubling",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge cald4/cacd display \"-ll-\"; Oxford confirms propelled, propelling.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/propel",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/propel",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": [
+          "-ll-",
+          "-ll-",
+          "-ll-",
+          "-ll-"
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/propel",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they propel /prəˈpel/ /prəˈpel/",
+          "he / she / it propels /prəˈpelz/ /prəˈpelz/",
+          "past simple propelled /prəˈpeld/ /prəˈpeld/",
+          "past participle propelled /prəˈpeld/ /prəˈpeld/",
+          "-ing form propelling /prəˈpelɪŋ/ /prəˈpelɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "prosper-v",
+      "word": "prosper",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "prosper",
+        "vs_es": "prospers",
+        "v2": "prospered",
+        "v3": "prospered",
+        "ving": "prospering"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"prosper\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/prosper",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/prosper",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/prosper",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they prosper /ˈprɒspə(r)/ /ˈprɑːspər/",
+          "he / she / it prospers /ˈprɒspəz/ /ˈprɑːspərz/",
+          "past simple prospered /ˈprɒspəd/ /ˈprɑːspərd/",
+          "past participle prospered /ˈprɒspəd/ /ˈprɑːspərd/",
+          "-ing form prospering /ˈprɒspərɪŋ/ /ˈprɑːspərɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "purport-v",
+      "word": "purport",
+      "shard": "P.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "purport",
+        "vs_es": "purports",
+        "v2": "purported",
+        "v3": "purported",
+        "ving": "purporting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"purport\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/purport",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/purport",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "quell-v",
+      "word": "quell",
+      "shard": "Q.json",
+      "subBatch": "SUB_BATCH_2_G_TO_Q",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "quell",
+        "vs_es": "quells",
+        "v2": "quelled",
+        "v3": "quelled",
+        "ving": "quelling"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"quell\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/quell",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/quell",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/quell",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they quell /kwel/ /kwel/",
+          "he / she / it quells /kwelz/ /kwelz/",
+          "past simple quelled /kweld/ /kweld/",
+          "past participle quelled /kweld/ /kweld/",
+          "-ing form quelling /ˈkwelɪŋ/ /ˈkwelɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "rebut-v",
+      "word": "rebut",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "rebut",
+        "vs_es": "rebuts",
+        "v2": "rebutted",
+        "v3": "rebutted",
+        "ving": "rebutting"
+      },
+      "morphologyCategory": "regular_consonant_doubling",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge cald4/cacd/cbed display \"-tt-\"; Oxford confirms rebutted, rebutting.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/rebut",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/rebut",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": [
+          "-tt-",
+          "-tt-",
+          "-tt-",
+          "-tt-",
+          "-tt-",
+          "-tt-"
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/rebut",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they rebut /rɪˈbʌt/ /rɪˈbʌt/",
+          "he / she / it rebuts /rɪˈbʌts/ /rɪˈbʌts/",
+          "past simple rebutted /rɪˈbʌtɪd/ /rɪˈbʌtɪd/",
+          "past participle rebutted /rɪˈbʌtɪd/ /rɪˈbʌtɪd/",
+          "-ing form rebutting /rɪˈbʌtɪŋ/ /rɪˈbʌtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "recede-v",
+      "word": "recede",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "recede",
+        "vs_es": "recedes",
+        "v2": "receded",
+        "v3": "receded",
+        "ving": "receding"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"recede\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/recede",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/recede",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "refute-v",
+      "word": "refute",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "refute",
+        "vs_es": "refutes",
+        "v2": "refuted",
+        "v3": "refuted",
+        "ving": "refuting"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"refute\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/refute",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/refute",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "reinforce-v",
+      "word": "reinforce",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "reinforce",
+        "vs_es": "reinforces",
+        "v2": "reinforced",
+        "v3": "reinforced",
+        "ving": "reinforcing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"reinforce\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/reinforce",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/reinforce",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "reiterate-v",
+      "word": "reiterate",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "reiterate",
+        "vs_es": "reiterates",
+        "v2": "reiterated",
+        "v3": "reiterated",
+        "ving": "reiterating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"reiterate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/reiterate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/reiterate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "relinquish-v",
+      "word": "relinquish",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "relinquish",
+        "vs_es": "relinquishes",
+        "v2": "relinquished",
+        "v3": "relinquished",
+        "ving": "relinquishing"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"relinquish\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/relinquish",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/relinquish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "render-v",
+      "word": "render",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "render",
+        "vs_es": "renders",
+        "v2": "rendered",
+        "v3": "rendered",
+        "ving": "rendering"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"render\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/render",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/render",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/render",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they render /ˈrendə(r)/ /ˈrendər/",
+          "he / she / it renders /ˈrendəz/ /ˈrendərz/",
+          "past simple rendered /ˈrendəd/ /ˈrendərd/",
+          "past participle rendered /ˈrendəd/ /ˈrendərd/",
+          "-ing form rendering /ˈrendərɪŋ/ /ˈrendərɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "replicate-v",
+      "word": "replicate",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "replicate",
+        "vs_es": "replicates",
+        "v2": "replicated",
+        "v3": "replicated",
+        "ving": "replicating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"replicate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/replicate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/replicate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "reprimand-v",
+      "word": "reprimand",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "reprimand",
+        "vs_es": "reprimands",
+        "v2": "reprimanded",
+        "v3": "reprimanded",
+        "ving": "reprimanding"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"reprimand\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/reprimand",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/reprimand",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "repudiate-v",
+      "word": "repudiate",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "repudiate",
+        "vs_es": "repudiates",
+        "v2": "repudiated",
+        "v3": "repudiated",
+        "ving": "repudiating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"repudiate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/repudiate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/repudiate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "retaliate-v",
+      "word": "retaliate",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "retaliate",
+        "vs_es": "retaliates",
+        "v2": "retaliated",
+        "v3": "retaliated",
+        "ving": "retaliating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"retaliate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/retaliate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/retaliate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "revamp-v",
+      "word": "revamp",
+      "shard": "R.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "revamp",
+        "vs_es": "revamps",
+        "v2": "revamped",
+        "v3": "revamped",
+        "ving": "revamping"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"revamp\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/revamp",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/revamp",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "saturate-v",
+      "word": "saturate",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "saturate",
+        "vs_es": "saturates",
+        "v2": "saturated",
+        "v3": "saturated",
+        "ving": "saturating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"saturate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/saturate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/saturate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "seize-v",
+      "word": "seize",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "seize",
+        "vs_es": "seizes",
+        "v2": "seized",
+        "v3": "seized",
+        "ving": "seizing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"seize\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/seize",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/seize",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "simulate-v",
+      "word": "simulate",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "simulate",
+        "vs_es": "simulates",
+        "v2": "simulated",
+        "v3": "simulated",
+        "ving": "simulating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"simulate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/simulate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/simulate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "spearhead-v",
+      "word": "spearhead",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "spearhead",
+        "vs_es": "spearheads",
+        "v2": "spearheaded",
+        "v3": "spearheaded",
+        "ving": "spearheading"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"spearhead\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/spearhead",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/spearhead",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "speculate-v",
+      "word": "speculate",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "speculate",
+        "vs_es": "speculates",
+        "v2": "speculated",
+        "v3": "speculated",
+        "ving": "speculating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"speculate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/speculate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/speculate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "stifle-v",
+      "word": "stifle",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "stifle",
+        "vs_es": "stifles",
+        "v2": "stifled",
+        "v3": "stifled",
+        "ving": "stifling"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"stifle\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/stifle",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/stifle",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "stimulate-v",
+      "word": "stimulate",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "stimulate",
+        "vs_es": "stimulates",
+        "v2": "stimulated",
+        "v3": "stimulated",
+        "ving": "stimulating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"stimulate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/stimulate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/stimulate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "strive-v",
+      "word": "strive",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "strive",
+        "vs_es": "strives",
+        "v2": "strove/strived",
+        "v3": "striven/strived",
+        "ving": "striving"
+      },
+      "morphologyCategory": "irregular_with_regular_variant",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge cald4 displays \"strove or strived | striven or strived\" (cacd: strove/strived, striven/strived); Oxford confirms both strove/strived and striven/strived. Both variants preserved using irregular-verbs.json slash convention.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/strive",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/strive",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": [
+          "strove or strived | striven or strived",
+          "strove or strived",
+          "past tense strove us / stroʊv /",
+          "past participle striven us / ˈstrɪv·ən /",
+          "past tense"
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/strive",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they strive /straɪv/ /straɪv/",
+          "he / she / it strives /straɪvz/ /straɪvz/",
+          "past simple strove /strəʊv/ /strəʊv/",
+          "past simple strived /straɪvd/ /straɪvd/",
+          "past participle striven /ˈstrɪvn/ /ˈstrɪvn/",
+          "past participle strived /straɪvd/ /straɪvd/",
+          "-ing form striving /ˈstraɪvɪŋ/ /ˈstraɪvɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "sublease-n",
+      "word": "sublease",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "n",
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 2,
+      "originalState": "EXPLICIT_NULL",
+      "originalValue": null,
+      "finalVerbForms": {
+        "v1": "sublease",
+        "vs_es": "subleases",
+        "v2": "subleased",
+        "v3": "subleased",
+        "ving": "subleasing"
+      },
+      "morphologyCategory": "multi_pos_regular_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Multi-POS record ([\"n\",\"v\"]) with explicit verb_forms: null. Cambridge CBED lists verb [I or T] (\"also sublet\"); Oxford confirms regular forms subleases/subleased/subleased/subleasing for lemma \"sublease\" (\"sublet\" is a distinct synonym).",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/sublease",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/sublease",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 1,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/sublease",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they sublease /ˌsʌbˈliːs/ /ˌsʌbˈliːs/",
+          "he / she / it subleases /ˌsʌbˈliːsɪz/ /ˌsʌbˈliːsɪz/",
+          "past simple subleased /ˌsʌbˈliːst/ /ˌsʌbˈliːst/",
+          "past participle subleased /ˌsʌbˈliːst/ /ˌsʌbˈliːst/",
+          "-ing form subleasing /ˌsʌbˈliːsɪŋ/ /ˌsʌbˈliːsɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "substantiate-v",
+      "word": "substantiate",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "substantiate",
+        "vs_es": "substantiates",
+        "v2": "substantiated",
+        "v3": "substantiated",
+        "ving": "substantiating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"substantiate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/substantiate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/substantiate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "suffice-v",
+      "word": "suffice",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "suffice",
+        "vs_es": "suffices",
+        "v2": "sufficed",
+        "v3": "sufficed",
+        "ving": "sufficing"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"suffice\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/suffice",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/suffice",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "suppress-v",
+      "word": "suppress",
+      "shard": "S.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "suppress",
+        "vs_es": "suppresses",
+        "v2": "suppressed",
+        "v3": "suppressed",
+        "ving": "suppressing"
+      },
+      "morphologyCategory": "regular_sibilant_es",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"suppress\" (HTTP 200, 0 irregular/doubling markers) confirms regular sibilant -es inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/suppress",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/suppress",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "thwart-v",
+      "word": "thwart",
+      "shard": "T.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "thwart",
+        "vs_es": "thwarts",
+        "v2": "thwarted",
+        "v3": "thwarted",
+        "ving": "thwarting"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"thwart\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/thwart",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/thwart",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "tolerate-v",
+      "word": "tolerate",
+      "shard": "T.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "tolerate",
+        "vs_es": "tolerates",
+        "v2": "tolerated",
+        "v3": "tolerated",
+        "ving": "tolerating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"tolerate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/tolerate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/tolerate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "transcend-v",
+      "word": "transcend",
+      "shard": "T.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "transcend",
+        "vs_es": "transcends",
+        "v2": "transcended",
+        "v3": "transcended",
+        "ving": "transcending"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"transcend\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/transcend",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/transcend",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "trigger-v",
+      "word": "trigger",
+      "shard": "T.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "trigger",
+        "vs_es": "triggers",
+        "v2": "triggered",
+        "v3": "triggered",
+        "ving": "triggering"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"trigger\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/trigger",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/trigger",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/trigger",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they trigger /ˈtrɪɡə(r)/ /ˈtrɪɡər/",
+          "he / she / it triggers /ˈtrɪɡəz/ /ˈtrɪɡərz/",
+          "past simple triggered /ˈtrɪɡəd/ /ˈtrɪɡərd/",
+          "past participle triggered /ˈtrɪɡəd/ /ˈtrɪɡərd/",
+          "-ing form triggering /ˈtrɪɡərɪŋ/ /ˈtrɪɡərɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "underscore-v",
+      "word": "underscore",
+      "shard": "U.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "underscore",
+        "vs_es": "underscores",
+        "v2": "underscored",
+        "v3": "underscored",
+        "ving": "underscoring"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"underscore\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/underscore",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/underscore",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "unveil-v",
+      "word": "unveil",
+      "shard": "U.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "unveil",
+        "vs_es": "unveils",
+        "v2": "unveiled",
+        "v3": "unveiled",
+        "ving": "unveiling"
+      },
+      "morphologyCategory": "regular_standard",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"unveil\" (HTTP 200, 0 irregular/doubling markers) confirms regular standard inflection; Oxford verb_forms_table matches.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/unveil",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/unveil",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/unveil",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbFormRows": [
+          "present simple I / you / we / they unveil /ˌʌnˈveɪl/ /ˌʌnˈveɪl/",
+          "he / she / it unveils /ˌʌnˈveɪlz/ /ˌʌnˈveɪlz/",
+          "past simple unveiled /ˌʌnˈveɪld/ /ˌʌnˈveɪld/",
+          "past participle unveiled /ˌʌnˈveɪld/ /ˌʌnˈveɪld/",
+          "-ing form unveiling /ˌʌnˈveɪlɪŋ/ /ˌʌnˈveɪlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "validate-v",
+      "word": "validate",
+      "shard": "V.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "B2",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "validate",
+        "vs_es": "validates",
+        "v2": "validated",
+        "v3": "validated",
+        "ving": "validating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"validate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/validate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/validate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 3,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    },
+    {
+      "id": "vindicate-v",
+      "word": "vindicate",
+      "shard": "V.json",
+      "subBatch": "SUB_BATCH_3_R_TO_V",
+      "pos": [
+        "v"
+      ],
+      "cefrLevel": "C1",
+      "sensesCount": 1,
+      "originalState": "KEY_ABSENT",
+      "originalValue": "ABSENT",
+      "finalVerbForms": {
+        "v1": "vindicate",
+        "vs_es": "vindicates",
+        "v2": "vindicated",
+        "v3": "vindicated",
+        "ving": "vindicating"
+      },
+      "morphologyCategory": "regular_silent_e_drop",
+      "decision": "CORRECTED",
+      "rationale": "Cambridge live verb headword \"vindicate\" (HTTP 200, 0 irregular/doubling markers) confirms regular silent-e drop inflection.",
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/vindicate",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/vindicate",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaderCount": 2,
+        "inflectionMarkers": []
+      },
+      "oxfordCrossCheck": null
+    }
+  ]
+}

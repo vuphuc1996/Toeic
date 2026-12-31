@@ -1121,7 +1121,14 @@
       "collocations": [
         "patronize local shops (ủng hộ cửa hàng địa phương)",
         "patronizing tone (giọng điệu kẻ cả)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "patronize",
+        "vs_es": "patronizes",
+        "v2": "patronized",
+        "v3": "patronized",
+        "ving": "patronizing"
+      }
     },
     {
       "id": "pay-raise-n",
@@ -2211,7 +2218,14 @@
       "collocations": [
         "persevere through setbacks (kiên trì vượt trở ngại)",
         "persevere in training (bền bỉ rèn luyện)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "persevere",
+        "vs_es": "perseveres",
+        "v2": "persevered",
+        "v3": "persevered",
+        "ving": "persevering"
+      }
     },
     {
       "id": "persist-v",
@@ -2845,7 +2859,14 @@
       "collocations": [
         "shares plummet (cổ phiếu lao dốc)",
         "profits plummet (lợi nhuận tụt mạnh)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "plummet",
+        "vs_es": "plummets",
+        "v2": "plummeted",
+        "v3": "plummeted",
+        "ving": "plummeting"
+      }
     },
     {
       "id": "point-of-sale-n",
@@ -3527,7 +3548,14 @@
       "collocations": [
         "precipitate a crisis (châm ngòi khủng hoảng)",
         "precipitate a sell-off (gây làn sóng bán tháo)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "precipitate",
+        "vs_es": "precipitates",
+        "v2": "precipitated",
+        "v3": "precipitated",
+        "ving": "precipitating"
+      }
     },
     {
       "id": "preclude-v",
@@ -4317,7 +4345,14 @@
       "collocations": [
         "prevail over rivals (thắng thế đối thủ)",
         "calm prevails (sự bình tĩnh chiếm ưu thế)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "prevail",
+        "vs_es": "prevails",
+        "v2": "prevailed",
+        "v3": "prevailed",
+        "ving": "prevailing"
+      }
     },
     {
       "id": "prevent-v",
@@ -5939,7 +5974,14 @@
       "collocations": [
         "apps proliferate (ứng dụng nở rộ)",
         "vendors proliferate (nhà cung cấp mọc lên nhanh)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "proliferate",
+        "vs_es": "proliferates",
+        "v2": "proliferated",
+        "v3": "proliferated",
+        "ving": "proliferating"
+      }
     },
     {
       "id": "prolong-v",
@@ -6316,7 +6358,14 @@
       "collocations": [
         "propel growth (thúc đẩy tăng trưởng)",
         "propel sales (đẩy mạnh doanh số)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "propel",
+        "vs_es": "propels",
+        "v2": "propelled",
+        "v3": "propelled",
+        "ving": "propelling"
+      }
     },
     {
       "id": "property-n",
@@ -6598,7 +6647,14 @@
       "collocations": [
         "prosper under leadership (phát đạt dưới sự dẫn dắt)",
         "businesses prosper (doanh nghiệp làm ăn phát đạt)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "prosper",
+        "vs_es": "prospers",
+        "v2": "prospered",
+        "v3": "prospered",
+        "ving": "prospering"
+      }
     },
     {
       "id": "protective-n",
@@ -7271,7 +7327,14 @@
       "collocations": [
         "purport to be (tự nhận là)",
         "purportedly signed (được cho là đã ký)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "purport",
+        "vs_es": "purports",
+        "v2": "purported",
+        "v3": "purported",
+        "ving": "purporting"
+      }
     },
     {
       "id": "purpose-n",

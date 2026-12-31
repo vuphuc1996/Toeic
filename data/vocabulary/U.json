@@ -570,7 +570,14 @@
       "collocations": [
         "underscore importance (nhấn mạnh tầm quan trọng)",
         "underscore commitment (khẳng định cam kết)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "underscore",
+        "vs_es": "underscores",
+        "v2": "underscored",
+        "v3": "underscored",
+        "ving": "underscoring"
+      }
     },
     {
       "id": "understaffed-adj",
@@ -1279,7 +1286,14 @@
       "collocations": [
         "unveil a product (công bố sản phẩm mới)",
         "unveil plans (hé lộ kế hoạch)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "unveil",
+        "vs_es": "unveils",
+        "v2": "unveiled",
+        "v3": "unveiled",
+        "ving": "unveiling"
+      }
     },
     {
       "id": "upcoming-adj",

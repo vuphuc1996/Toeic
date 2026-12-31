@@ -813,7 +813,14 @@
       "collocations": [
         "glean insights (thu thập hiểu biết sâu sắc)",
         "glean information (chắt lọc thông tin)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "glean",
+        "vs_es": "gleans",
+        "v2": "gleaned",
+        "v3": "gleaned",
+        "ving": "gleaning"
+      }
     },
     {
       "id": "global-adj",

@@ -1052,7 +1052,14 @@
       "collocations": [
         "rebut an allegation (bác bỏ cáo buộc)",
         "rebut claims (phản bác luận điểm)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "rebut",
+        "vs_es": "rebuts",
+        "v2": "rebutted",
+        "v3": "rebutted",
+        "ving": "rebutting"
+      }
     },
     {
       "id": "recall-v",
@@ -1150,7 +1157,14 @@
       "collocations": [
         "inflation recedes (lạm phát hạ nhiệt)",
         "concerns recede (mối lo lắng lắng xuống)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "recede",
+        "vs_es": "recedes",
+        "v2": "receded",
+        "v3": "receded",
+        "ving": "receding"
+      }
     },
     {
       "id": "receipt-n",
@@ -2559,7 +2573,14 @@
       "collocations": [
         "refute a theory (bác bỏ giả thuyết)",
         "refute allegations (chứng minh cáo buộc sai)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "refute",
+        "vs_es": "refutes",
+        "v2": "refuted",
+        "v3": "refuted",
+        "ving": "refuting"
+      }
     },
     {
       "id": "register-v",
@@ -2951,7 +2972,14 @@
       "collocations": [
         "reinforce a message (củng cố thông điệp)",
         "reinforce compliance (siết chặt tuân thủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "reinforce",
+        "vs_es": "reinforces",
+        "v2": "reinforced",
+        "v3": "reinforced",
+        "ving": "reinforcing"
+      }
     },
     {
       "id": "reiterate-v",
@@ -2984,7 +3012,14 @@
       "collocations": [
         "reiterate a commitment (nhắc lại cam kết)",
         "reiterate clearly (nhấn mạnh lại rõ ràng)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "reiterate",
+        "vs_es": "reiterates",
+        "v2": "reiterated",
+        "v3": "reiterated",
+        "ving": "reiterating"
+      }
     },
     {
       "id": "reject-v",
@@ -3238,7 +3273,14 @@
       "collocations": [
         "relinquish control (từ bỏ quyền kiểm soát)",
         "relinquish a claim (rút yêu sách)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "relinquish",
+        "vs_es": "relinquishes",
+        "v2": "relinquished",
+        "v3": "relinquished",
+        "ving": "relinquishing"
+      }
     },
     {
       "id": "relocate-v",
@@ -3760,7 +3802,14 @@
       "collocations": [
         "render assistance (hỗ trợ)",
         "render invalid (làm mất hiệu lực)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "render",
+        "vs_es": "renders",
+        "v2": "rendered",
+        "v3": "rendered",
+        "ving": "rendering"
+      }
     },
     {
       "id": "renew-v",
@@ -4470,7 +4519,14 @@
       "collocations": [
         "replicate success (nhân rộng thành công)",
         "replicate results (tái lập kết quả)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "replicate",
+        "vs_es": "replicates",
+        "v2": "replicated",
+        "v3": "replicated",
+        "ving": "replicating"
+      }
     },
     {
       "id": "repossession-n",
@@ -4547,7 +4603,14 @@
       "collocations": [
         "formally reprimand (khiển trách chính thức)",
         "reprimand staff (nhắc nhở kỷ luật nhân viên)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "reprimand",
+        "vs_es": "reprimands",
+        "v2": "reprimanded",
+        "v3": "reprimanded",
+        "ving": "reprimanding"
+      }
     },
     {
       "id": "repudiate-v",
@@ -4580,7 +4643,14 @@
       "collocations": [
         "repudiate a debt (từ chối trả nợ)",
         "repudiate rumors (phủ nhận tin đồn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "repudiate",
+        "vs_es": "repudiates",
+        "v2": "repudiated",
+        "v3": "repudiated",
+        "ving": "repudiating"
+      }
     },
     {
       "id": "request-v",
@@ -6335,7 +6405,14 @@
       "collocations": [
         "retaliate with tariffs (đáp trả bằng thuế quan)",
         "retaliate against staff (trả đũa nhân viên)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "retaliate",
+        "vs_es": "retaliates",
+        "v2": "retaliated",
+        "v3": "retaliated",
+        "ving": "retaliating"
+      }
     },
     {
       "id": "retention-n",
@@ -6884,7 +6961,14 @@
       "collocations": [
         "revamp the website (làm mới trang web)",
         "revamp a process (cải tiến toàn diện quy trình)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "revamp",
+        "vs_es": "revamps",
+        "v2": "revamped",
+        "v3": "revamped",
+        "ving": "revamping"
+      }
     },
     {
       "id": "revenue-n",

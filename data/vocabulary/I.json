@@ -1116,7 +1116,14 @@
       "collocations": [
         "implicate a vendor (liên lụy nhà cung cấp)",
         "implicated in fraud (dính líu gian lận)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "implicate",
+        "vs_es": "implicates",
+        "v2": "implicated",
+        "v3": "implicated",
+        "ving": "implicating"
+      }
     },
     {
       "id": "implicit-a",
@@ -1362,7 +1369,14 @@
       "collocations": [
         "impoverish communities (làm nghèo hóa cộng đồng)",
         "impoverished region (vùng kinh tế khó khăn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "impoverish",
+        "vs_es": "impoverishes",
+        "v2": "impoverished",
+        "v3": "impoverished",
+        "ving": "impoverishing"
+      }
     },
     {
       "id": "impromptu-adj",
@@ -1566,7 +1580,14 @@
       "collocations": [
         "inaugurate a branch (khánh thành chi nhánh)",
         "inaugurate a service (khai trương dịch vụ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "inaugurate",
+        "vs_es": "inaugurates",
+        "v2": "inaugurated",
+        "v3": "inaugurated",
+        "ving": "inaugurating"
+      }
     },
     {
       "id": "inauguration-n",
@@ -2513,7 +2534,14 @@
       "collocations": [
         "induce buyers (thúc đẩy người mua)",
         "induce sleepiness (gây buồn ngủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "induce",
+        "vs_es": "induces",
+        "v2": "induced",
+        "v3": "induced",
+        "ving": "inducing"
+      }
     },
     {
       "id": "induct-v",
@@ -2886,7 +2914,14 @@
       "collocations": [
         "infringe a patent (xâm phạm bằng sáng chế)",
         "infringe copyright (vi phạm bản quyền)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "infringe",
+        "vs_es": "infringes",
+        "v2": "infringed",
+        "v3": "infringed",
+        "ving": "infringing"
+      }
     },
     {
       "id": "infringement-n",
@@ -3070,7 +3105,14 @@
       "collocations": [
         "inhibit growth (kìm hãm tăng trưởng)",
         "inhibit innovation (hạn chế sáng tạo)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "inhibit",
+        "vs_es": "inhibits",
+        "v2": "inhibited",
+        "v3": "inhibited",
+        "ving": "inhibiting"
+      }
     },
     {
       "id": "initiative-n",
@@ -3831,7 +3873,14 @@
       "collocations": [
         "instigate an inquiry (khởi xướng điều tra)",
         "instigate change (châm ngòi thay đổi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "instigate",
+        "vs_es": "instigates",
+        "v2": "instigated",
+        "v3": "instigated",
+        "ving": "instigating"
+      }
     },
     {
       "id": "instruction-n",
@@ -4328,7 +4377,14 @@
       "collocations": [
         "intercept a shipment (chặn lô hàng)",
         "intercept data (chặn bắt dữ liệu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "intercept",
+        "vs_es": "intercepts",
+        "v2": "intercepted",
+        "v3": "intercepted",
+        "ving": "intercepting"
+      }
     },
     {
       "id": "interest-rate-n",
@@ -4775,7 +4831,14 @@
       "collocations": [
         "inundated with orders (quá tải đơn hàng)",
         "inundated with emails (ngập tràn email)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "inundate",
+        "vs_es": "inundates",
+        "v2": "inundated",
+        "v3": "inundated",
+        "ving": "inundating"
+      }
     },
     {
       "id": "invaluable-a",

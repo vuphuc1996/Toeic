@@ -452,7 +452,14 @@
       "collocations": [
         "obstruct visibility (che khuất tầm nhìn)",
         "obstruct an investigation (cản trở điều tra)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "obstruct",
+        "vs_es": "obstructs",
+        "v2": "obstructed",
+        "v3": "obstructed",
+        "ving": "obstructing"
+      }
     },
     {
       "id": "obtain-v",
@@ -1895,7 +1902,14 @@
       "collocations": [
         "orchestrate a rollout (điều phối đợt triển khai)",
         "orchestrate a campaign (chỉ đạo chiến dịch)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "orchestrate",
+        "vs_es": "orchestrates",
+        "v2": "orchestrated",
+        "v3": "orchestrated",
+        "ving": "orchestrating"
+      }
     },
     {
       "id": "order-v",
@@ -2406,7 +2420,14 @@
       "collocations": [
         "outpace inflation (vượt tốc độ lạm phát)",
         "outpace rivals (vượt trước đối thủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "outpace",
+        "vs_es": "outpaces",
+        "v2": "outpaced",
+        "v3": "outpaced",
+        "ving": "outpacing"
+      }
     },
     {
       "id": "outpatient-n",

@@ -2301,7 +2301,14 @@
       "collocations": [
         "thwart a plan (làm phá sản kế hoạch)",
         "thwart fraud (ngăn chặn gian lận)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "thwart",
+        "vs_es": "thwarts",
+        "v2": "thwarted",
+        "v3": "thwarted",
+        "ving": "thwarting"
+      }
     },
     {
       "id": "ticketing-n",
@@ -2598,7 +2605,14 @@
       "collocations": [
         "tolerate delays (chấp nhận chậm trễ)",
         "zero-tolerance policy (chính sách không khoan nhượng)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "tolerate",
+        "vs_es": "tolerates",
+        "v2": "tolerated",
+        "v3": "tolerated",
+        "ving": "tolerating"
+      }
     },
     {
       "id": "toll-n",
@@ -2984,7 +2998,14 @@
       "collocations": [
         "transcend borders (vượt qua biên giới)",
         "transcend expectations (vượt trên mong đợi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "transcend",
+        "vs_es": "transcends",
+        "v2": "transcended",
+        "v3": "transcended",
+        "ving": "transcending"
+      }
     },
     {
       "id": "transcript-n",
@@ -3625,7 +3646,14 @@
       "collocations": [
         "trigger an alert (kích hoạt cảnh báo)",
         "trigger a refund (kích hoạt hoàn tiền)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "trigger",
+        "vs_es": "triggers",
+        "v2": "triggered",
+        "v3": "triggered",
+        "ving": "triggering"
+      }
     },
     {
       "id": "trivial-a",

@@ -5510,7 +5510,14 @@
       "collocations": [
         "combat fraud (chống gian lận)",
         "combat inflation (kiềm chế lạm phát)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "combat",
+        "vs_es": "combats",
+        "v2": "combated/combatted",
+        "v3": "combated/combatted",
+        "ving": "combating/combatting"
+      }
     },
     {
       "id": "commemorate-v",
@@ -8542,7 +8549,14 @@
       "collocations": [
         "conduct an audit (tiến hành kiểm toán)",
         "conduct interviews (tổ chức phỏng vấn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "conduct",
+        "vs_es": "conducts",
+        "v2": "conducted",
+        "v3": "conducted",
+        "ving": "conducting"
+      }
     },
     {
       "id": "conduit-n",
@@ -10276,7 +10290,14 @@
       "collocations": [
         "constitute a violation (cấu thành hành vi vi phạm)",
         "constitute a quorum (đủ túc số biểu quyết)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "constitute",
+        "vs_es": "constitutes",
+        "v2": "constituted",
+        "v3": "constituted",
+        "ving": "constituting"
+      }
     },
     {
       "id": "constrain-v",
@@ -10457,7 +10478,14 @@
       "collocations": [
         "consult a specialist (tham vấn chuyên gia)",
         "consult the manual (tra cứu sổ tay)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "consult",
+        "vs_es": "consults",
+        "v2": "consulted",
+        "v3": "consulted",
+        "ving": "consulting"
+      }
     },
     {
       "id": "consultancy-n",
@@ -11083,7 +11111,14 @@
       "collocations": [
         "contend with competition (đối mặt cạnh tranh)",
         "contend that (cho rằng)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "contend",
+        "vs_es": "contends",
+        "v2": "contended",
+        "v3": "contended",
+        "ving": "contending"
+      }
     },
     {
       "id": "contentious-a",
@@ -11618,7 +11653,14 @@
       "collocations": [
         "contrive a solution (xoay xở tìm giải pháp)",
         "contrive a scheme (dựng lên mưu đồ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "contrive",
+        "vs_es": "contrives",
+        "v2": "contrived",
+        "v3": "contrived",
+        "ving": "contriving"
+      }
     },
     {
       "id": "conundrum-n",
@@ -11875,7 +11917,14 @@
       "collocations": [
         "trends converge (xu hướng hội tụ)",
         "views converge (quan điểm thống nhất)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "converge",
+        "vs_es": "converges",
+        "v2": "converged",
+        "v3": "converged",
+        "ving": "converging"
+      }
     },
     {
       "id": "conversion-n",
@@ -12854,7 +12903,14 @@
       "collocations": [
         "counteract losses (bù đắp thua lỗ)",
         "counteract bias (khắc phục thiên lệch)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "counteract",
+        "vs_es": "counteracts",
+        "v2": "counteracted",
+        "v3": "counteracted",
+        "ving": "counteracting"
+      }
     },
     {
       "id": "counterfeit-a",
@@ -13373,7 +13429,14 @@
       "collocations": [
         "coveted award (giải thưởng đáng mơ ước)",
         "covet a position (khao khát vị trí)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "covet",
+        "vs_es": "covets",
+        "v2": "coveted",
+        "v3": "coveted",
+        "ving": "coveting"
+      }
     },
     {
       "id": "create-v",

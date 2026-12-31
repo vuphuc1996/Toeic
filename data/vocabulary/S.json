@@ -812,7 +812,14 @@
       "collocations": [
         "saturate the market (làm bão hòa thị trường)",
         "saturated sector (ngành đã quá nhiều đối thủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "saturate",
+        "vs_es": "saturates",
+        "v2": "saturated",
+        "v3": "saturated",
+        "ving": "saturating"
+      }
     },
     {
       "id": "saturday-n",
@@ -1761,7 +1768,14 @@
       "collocations": [
         "seize an opportunity (chớp cơ hội)",
         "seize assets (tịch thu tài sản)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "seize",
+        "vs_es": "seizes",
+        "v2": "seized",
+        "v3": "seized",
+        "ving": "seizing"
+      }
     },
     {
       "id": "select-v",
@@ -3253,7 +3267,14 @@
       "collocations": [
         "simulate traffic (mô phỏng lưu lượng)",
         "simulate an outage (giả lập sự cố)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "simulate",
+        "vs_es": "simulates",
+        "v2": "simulated",
+        "v3": "simulated",
+        "ving": "simulating"
+      }
     },
     {
       "id": "simultaneous-a",
@@ -4059,7 +4080,14 @@
       "collocations": [
         "spearhead a campaign (dẫn đầu chiến dịch)",
         "spearhead reform (tiên phong cải cách)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "spearhead",
+        "vs_es": "spearheads",
+        "v2": "spearheaded",
+        "v3": "spearheaded",
+        "ving": "spearheading"
+      }
     },
     {
       "id": "specific-adj",
@@ -4243,7 +4271,14 @@
       "collocations": [
         "speculate about prices (suy đoán giá cả)",
         "speculate in real estate (đầu cơ nhà đất)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "speculate",
+        "vs_es": "speculates",
+        "v2": "speculated",
+        "v3": "speculated",
+        "ving": "speculating"
+      }
     },
     {
       "id": "sponsor-n",
@@ -5002,7 +5037,14 @@
       "collocations": [
         "stifle creativity (kìm hãm sáng tạo)",
         "stifle dissent (bóp nghẹt ý kiến phản biện)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "stifle",
+        "vs_es": "stifles",
+        "v2": "stifled",
+        "v3": "stifled",
+        "ving": "stifling"
+      }
     },
     {
       "id": "stimulate-v",
@@ -5035,7 +5077,14 @@
       "collocations": [
         "stimulate demand (kích thích nhu cầu)",
         "stimulate growth (thúc đẩy tăng trưởng)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "stimulate",
+        "vs_es": "stimulates",
+        "v2": "stimulated",
+        "v3": "stimulated",
+        "ving": "stimulating"
+      }
     },
     {
       "id": "stipend-n",
@@ -5621,7 +5670,14 @@
       "collocations": [
         "strive for excellence (phấn đấu đạt xuất sắc)",
         "strive to improve (nỗ lực cải thiện)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "strive",
+        "vs_es": "strives",
+        "v2": "strove/strived",
+        "v3": "striven/strived",
+        "ving": "striving"
+      }
     },
     {
       "id": "structural-damage-n",
@@ -5868,7 +5924,13 @@
         "OFFICE"
       ],
       "word_family": [],
-      "verb_forms": null,
+      "verb_forms": {
+        "v1": "sublease",
+        "vs_es": "subleases",
+        "v2": "subleased",
+        "v3": "subleased",
+        "ving": "subleasing"
+      },
       "examples": [
         {
           "en": "Written approval from the landlord is required before signing a sublease for the office suite.",
@@ -6482,7 +6544,14 @@
       "collocations": [
         "substantiate claims (chứng minh tuyên bố bằng bằng chứng)",
         "substantiate expenses (chứng từ hóa chi phí)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "substantiate",
+        "vs_es": "substantiates",
+        "v2": "substantiated",
+        "v3": "substantiated",
+        "ving": "substantiating"
+      }
     },
     {
       "id": "succession-n",
@@ -6634,7 +6703,14 @@
       "collocations": [
         "suffice to say (chỉ cần nói rằng)",
         "a brief note suffices (một ghi chú ngắn là đủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "suffice",
+        "vs_es": "suffices",
+        "v2": "sufficed",
+        "v3": "sufficed",
+        "ving": "sufficing"
+      }
     },
     {
       "id": "sufficient-adj",
@@ -7362,7 +7438,14 @@
       "collocations": [
         "suppress demand (kìm nén nhu cầu)",
         "suppress information (bưng bít thông tin)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "suppress",
+        "vs_es": "suppresses",
+        "v2": "suppressed",
+        "v3": "suppressed",
+        "ving": "suppressing"
+      }
     },
     {
       "id": "surcharge-n",

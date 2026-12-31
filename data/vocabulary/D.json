@@ -764,7 +764,14 @@
       "collocations": [
         "growth decelerates (tăng trưởng chậm lại)",
         "decelerate smoothly (giảm tốc êm ái)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "decelerate",
+        "vs_es": "decelerates",
+        "v2": "decelerated",
+        "v3": "decelerated",
+        "ving": "decelerating"
+      }
     },
     {
       "id": "deceptive-a",
@@ -921,7 +928,14 @@
       "collocations": [
         "decipher handwriting (đọc giải mã chữ viết tay)",
         "decipher a code (giải mã ký hiệu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "decipher",
+        "vs_es": "deciphers",
+        "v2": "deciphered",
+        "v3": "deciphered",
+        "ving": "deciphering"
+      }
     },
     {
       "id": "decisive-adj",
@@ -1454,7 +1468,14 @@
       "collocations": [
         "deem necessary (xem là cần thiết)",
         "deemed eligible (được đánh giá đủ điều kiện)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "deem",
+        "vs_es": "deems",
+        "v2": "deemed",
+        "v3": "deemed",
+        "ving": "deeming"
+      }
     },
     {
       "id": "default-n",
@@ -2027,7 +2048,14 @@
       "collocations": [
         "degenerate into chaos (trở nên hỗn loạn)",
         "degenerate over time (xuống cấp dần)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "degenerate",
+        "vs_es": "degenerates",
+        "v2": "degenerated",
+        "v3": "degenerated",
+        "ving": "degenerating"
+      }
     },
     {
       "id": "delay-v",
@@ -3508,7 +3536,14 @@
       "collocations": [
         "deplore the incident (lên án sự cố)",
         "deplore waste (phê phán sự lãng phí)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "deplore",
+        "vs_es": "deplores",
+        "v2": "deplored",
+        "v3": "deplored",
+        "ving": "deploring"
+      }
     },
     {
       "id": "deploy-v",
@@ -3927,7 +3962,14 @@
       "collocations": [
         "derail a merger (làm đổ bể thương vụ sáp nhập)",
         "derail progress (làm chệch tiến độ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "derail",
+        "vs_es": "derails",
+        "v2": "derailed",
+        "v3": "derailed",
+        "ving": "derailing"
+      }
     },
     {
       "id": "deregulate-v",
@@ -3960,7 +4002,14 @@
       "collocations": [
         "deregulate the market (giảm kiểm soát thị trường)",
         "deregulated industry (ngành nới lỏng quản lý)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "deregulate",
+        "vs_es": "deregulates",
+        "v2": "deregulated",
+        "v3": "deregulated",
+        "ving": "deregulating"
+      }
     },
     {
       "id": "deride-v",
@@ -3993,7 +4042,14 @@
       "collocations": [
         "deride a proposal (chế giễu đề xuất)",
         "widely derided (bị chê cười rộng rãi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "deride",
+        "vs_es": "derides",
+        "v2": "derided",
+        "v3": "derided",
+        "ving": "deriding"
+      }
     },
     {
       "id": "derive-v",
@@ -4974,7 +5030,14 @@
       "collocations": [
         "devolve authority (phân quyền xuống cấp dưới)",
         "devolve into chaos (trượt dần vào hỗn loạn)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "devolve",
+        "vs_es": "devolves",
+        "v2": "devolved",
+        "v3": "devolved",
+        "ving": "devolving"
+      }
     },
     {
       "id": "devote-v",
@@ -5275,7 +5338,14 @@
       "collocations": [
         "diffuse knowledge (phổ biến kiến thức)",
         "diffuse tension (giải tỏa căng thẳng)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "diffuse",
+        "vs_es": "diffuses",
+        "v2": "diffused",
+        "v3": "diffused",
+        "ving": "diffusing"
+      }
     },
     {
       "id": "dilapidated-a",
@@ -5748,7 +5818,14 @@
       "collocations": [
         "discern a trend (nhận ra xu hướng)",
         "discern the difference (phân biệt sự khác nhau)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "discern",
+        "vs_es": "discerns",
+        "v2": "discerned",
+        "v3": "discerned",
+        "ving": "discerning"
+      }
     },
     {
       "id": "disclose-v",
@@ -5860,7 +5937,14 @@
       "collocations": [
         "discontinue a line (ngừng sản xuất dòng hàng)",
         "discontinued model (mẫu đã ngừng bán)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "discontinue",
+        "vs_es": "discontinues",
+        "v2": "discontinued",
+        "v3": "discontinued",
+        "ving": "discontinuing"
+      }
     },
     {
       "id": "discount-nv",
@@ -6359,7 +6443,14 @@
       "collocations": [
         "dismantle equipment (tháo dỡ thiết bị)",
         "dismantle barriers (gỡ bỏ rào cản)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "dismantle",
+        "vs_es": "dismantles",
+        "v2": "dismantled",
+        "v3": "dismantled",
+        "ving": "dismantling"
+      }
     },
     {
       "id": "dismissal-n",
@@ -6583,7 +6674,14 @@
       "collocations": [
         "dispense medication (cấp phát thuốc)",
         "dispense with formalities (bỏ qua nghi thức)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "dispense",
+        "vs_es": "dispenses",
+        "v2": "dispensed",
+        "v3": "dispensed",
+        "ving": "dispensing"
+      }
     },
     {
       "id": "disperse-v",
@@ -6616,7 +6714,14 @@
       "collocations": [
         "disperse the crowd (giải tán đám đông)",
         "widely dispersed (phân tán rộng rãi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "disperse",
+        "vs_es": "disperses",
+        "v2": "dispersed",
+        "v3": "dispersed",
+        "ving": "dispersing"
+      }
     },
     {
       "id": "disposable-adj",
@@ -6968,7 +7073,14 @@
       "collocations": [
         "dissipate fears (xua tan lo lắng)",
         "profits dissipate (lợi nhuận hao hụt dần)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "dissipate",
+        "vs_es": "dissipates",
+        "v2": "dissipated",
+        "v3": "dissipated",
+        "ving": "dissipating"
+      }
     },
     {
       "id": "dissuade-v",
@@ -7001,7 +7113,14 @@
       "collocations": [
         "dissuade from leaving (thuyết phục không rời đi)",
         "dissuade investors (can ngăn nhà đầu tư)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "dissuade",
+        "vs_es": "dissuades",
+        "v2": "dissuaded",
+        "v3": "dissuaded",
+        "ving": "dissuading"
+      }
     },
     {
       "id": "distill-v",
@@ -7034,7 +7153,14 @@
       "collocations": [
         "distill key points (chắt lọc ý chính)",
         "distilled water (nước cất)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "distill",
+        "vs_es": "distills",
+        "v2": "distilled",
+        "v3": "distilled",
+        "ving": "distilling"
+      }
     },
     {
       "id": "distort-v",
@@ -7334,7 +7460,14 @@
       "collocations": [
         "opinions diverge (ý kiến chia rẽ)",
         "diverge from targets (lệch khỏi mục tiêu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "diverge",
+        "vs_es": "diverges",
+        "v2": "diverged",
+        "v3": "diverged",
+        "ving": "diverging"
+      }
     },
     {
       "id": "diverse-adj",

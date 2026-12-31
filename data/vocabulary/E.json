@@ -352,7 +352,14 @@
       "collocations": [
         "eclipse expectations (vượt xa kỳ vọng)",
         "eclipse competitors (vượt mặt đối thủ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "eclipse",
+        "vs_es": "eclipses",
+        "v2": "eclipsed",
+        "v3": "eclipsed",
+        "ving": "eclipsing"
+      }
     },
     {
       "id": "economic-adj",
@@ -1661,7 +1668,14 @@
       "collocations": [
         "elucidate a policy (làm sáng tỏ chính sách)",
         "elucidate details (giải thích cặn kẽ chi tiết)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "elucidate",
+        "vs_es": "elucidates",
+        "v2": "elucidated",
+        "v3": "elucidated",
+        "ving": "elucidating"
+      }
     },
     {
       "id": "elusive-a",
@@ -1727,7 +1741,14 @@
       "collocations": [
         "emanate from headquarters (xuất phát từ trụ sở chính)",
         "emanate confidence (tỏa ra sự tự tin)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "emanate",
+        "vs_es": "emanates",
+        "v2": "emanated",
+        "v3": "emanated",
+        "ving": "emanating"
+      }
     },
     {
       "id": "embark-v",
@@ -1900,7 +1921,14 @@
       "collocations": [
         "embellish facts (thêu dệt sự thật)",
         "embellish a resume (làm đẹp quá mức hồ sơ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "embellish",
+        "vs_es": "embellishes",
+        "v2": "embellished",
+        "v3": "embellished",
+        "ving": "embellishing"
+      }
     },
     {
       "id": "embezzlement-n",
@@ -3468,7 +3496,14 @@
       "collocations": [
         "engender trust (tạo dựng niềm tin)",
         "engender debate (gây ra tranh luận)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "engender",
+        "vs_es": "engenders",
+        "v2": "engendered",
+        "v3": "engendered",
+        "ving": "engendering"
+      }
     },
     {
       "id": "enhance-v",
@@ -3897,7 +3932,14 @@
       "collocations": [
         "entail extra costs (kéo theo chi phí phát sinh)",
         "entail travel (đòi hỏi đi công tác)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "entail",
+        "vs_es": "entails",
+        "v2": "entailed",
+        "v3": "entailed",
+        "ving": "entailing"
+      }
     },
     {
       "id": "enterprise-n",
@@ -4135,7 +4177,14 @@
       "collocations": [
         "entrench market share (củng cố vững chắc thị phần)",
         "entrenched habit (thói quen ăn sâu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "entrench",
+        "vs_es": "entrenches",
+        "v2": "entrenched",
+        "v3": "entrenched",
+        "ving": "entrenching"
+      }
     },
     {
       "id": "enumerate-v",
@@ -4168,7 +4217,14 @@
       "collocations": [
         "enumerate risks (liệt kê các rủi ro)",
         "enumerate steps (nêu từng bước một)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "enumerate",
+        "vs_es": "enumerates",
+        "v2": "enumerated",
+        "v3": "enumerated",
+        "ving": "enumerating"
+      }
     },
     {
       "id": "envisage-v",
@@ -4201,7 +4257,14 @@
       "collocations": [
         "envisage expansion (dự tính mở rộng)",
         "envisage a delay (hình dung trước sự chậm trễ)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "envisage",
+        "vs_es": "envisages",
+        "v2": "envisaged",
+        "v3": "envisaged",
+        "ving": "envisaging"
+      }
     },
     {
       "id": "ephemeral-a",
@@ -4299,7 +4362,14 @@
       "collocations": [
         "equip the lab (trang bị cho phòng thí nghiệm)",
         "well-equipped office (văn phòng đầy đủ tiện nghi)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "equip",
+        "vs_es": "equips",
+        "v2": "equipped",
+        "v3": "equipped",
+        "ving": "equipping"
+      }
     },
     {
       "id": "equipment-n",
@@ -4584,7 +4654,14 @@
       "collocations": [
         "eradicate defects (xóa sổ lỗi sản phẩm)",
         "eradicate poverty (xóa đói giảm nghèo)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "eradicate",
+        "vs_es": "eradicates",
+        "v2": "eradicated",
+        "v3": "eradicated",
+        "ving": "eradicating"
+      }
     },
     {
       "id": "ergonomic-adj",
@@ -4660,7 +4737,14 @@
       "collocations": [
         "erode margins (bào mòn biên lợi nhuận)",
         "erode consumer trust (làm xói mòn lòng tin)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "erode",
+        "vs_es": "erodes",
+        "v2": "eroded",
+        "v3": "eroded",
+        "ving": "eroding"
+      }
     },
     {
       "id": "erratic-a",
@@ -4900,7 +4984,14 @@
       "collocations": [
         "eschew shortcuts (tránh làm tắt)",
         "eschew jargon (tránh thuật ngữ khó hiểu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "eschew",
+        "vs_es": "eschews",
+        "v2": "eschewed",
+        "v3": "eschewed",
+        "ving": "eschewing"
+      }
     },
     {
       "id": "escrow-n",
@@ -5544,7 +5635,14 @@
       "collocations": [
         "evoke nostalgia (gợi nỗi hoài niệm)",
         "evoke strong reaction (gây phản ứng mạnh)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "evoke",
+        "vs_es": "evokes",
+        "v2": "evoked",
+        "v3": "evoked",
+        "ving": "evoking"
+      }
     },
     {
       "id": "exacerbate-v",
@@ -5577,7 +5675,14 @@
       "collocations": [
         "exacerbate delays (làm trầm trọng thêm trễ hạn)",
         "exacerbate shortages (khoét sâu thiếu hụt)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "exacerbate",
+        "vs_es": "exacerbates",
+        "v2": "exacerbated",
+        "v3": "exacerbated",
+        "ving": "exacerbating"
+      }
     },
     {
       "id": "exalt-v",
@@ -5610,7 +5715,14 @@
       "collocations": [
         "exalt excellence (tôn vinh sự xuất sắc)",
         "exalted status (địa vị cao quý)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "exalt",
+        "vs_es": "exalts",
+        "v2": "exalted",
+        "v3": "exalted",
+        "ving": "exalting"
+      }
     },
     {
       "id": "exasperate-v",
@@ -5643,7 +5755,14 @@
       "collocations": [
         "exasperate callers (khiến người gọi bực bội)",
         "exasperated staff (nhân viên mệt mỏi, cáu gắt)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "exasperate",
+        "vs_es": "exasperates",
+        "v2": "exasperated",
+        "v3": "exasperated",
+        "ving": "exasperating"
+      }
     },
     {
       "id": "excavate-v",
@@ -5676,7 +5795,14 @@
       "collocations": [
         "excavate the site (đào xới mặt bằng)",
         "excavate a trench (đào rãnh kỹ thuật)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "excavate",
+        "vs_es": "excavates",
+        "v2": "excavated",
+        "v3": "excavated",
+        "ving": "excavating"
+      }
     },
     {
       "id": "exceed-v",
@@ -6419,7 +6545,14 @@
       "collocations": [
         "expand operations (mở rộng hoạt động)",
         "expand into Asia (mở rộng sang châu Á)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "expand",
+        "vs_es": "expands",
+        "v2": "expanded",
+        "v3": "expanded",
+        "ving": "expanding"
+      }
     },
     {
       "id": "expedite-v",
@@ -6893,7 +7026,14 @@
       "collocations": [
         "contract expires (hợp đồng hết hạn)",
         "warranty expires (bảo hành hết hiệu lực)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "expire",
+        "vs_es": "expires",
+        "v2": "expired",
+        "v3": "expired",
+        "ving": "expiring"
+      }
     },
     {
       "id": "export-license-n",
@@ -7201,7 +7341,14 @@
       "collocations": [
         "extrapolate trends (suy rộng xu hướng)",
         "extrapolate from data (ngoại suy từ số liệu)"
-      ]
+      ],
+      "verb_forms": {
+        "v1": "extrapolate",
+        "vs_es": "extrapolates",
+        "v2": "extrapolated",
+        "v3": "extrapolated",
+        "ving": "extrapolating"
+      }
     },
     {
       "id": "eyewash-n",
