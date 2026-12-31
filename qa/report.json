@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798627693989,
-      "w1Id": "conciliatory-a",
+      "startedAt": 1798631182410,
+      "w1Id": "headhunter-n",
       "w1Completed": true,
-      "w2Id": "manual-n",
-      "w2Word": "manual",
+      "w2Id": "reluctant-a",
+      "w2Word": "reluctant",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-rgwb3yy3-mya0hiux",
+        "writerId": "tab-seon29ta-mya2k9k9",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798627693989,
-      "w1Id": "conciliatory-a",
+      "startedAt": 1798631182410,
+      "w1Id": "headhunter-n",
       "w1Completed": true,
-      "w2Id": "manual-n",
-      "w2Word": "manual",
+      "w2Id": "reluctant-a",
+      "w2Word": "reluctant",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-z92ztlln-mya0hn8i",
+        "writerId": "tab-fkhwj1qk-mya2kf1b",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798627705707,
-      "w1Id": "approve-v",
+      "startedAt": 1798631193746,
+      "w1Id": "oversee-v",
       "w1Completed": true,
-      "w2Id": "debtor-n",
-      "w2Word": "debtor",
+      "w2Id": "clerk-n",
+      "w2Word": "clerk",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-rz2denkr-mya0hqzm",
+        "writerId": "tab-6nwx21w4-mya2kih4",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798627705707,
-      "w1Id": "approve-v",
+      "startedAt": 1798631193746,
+      "w1Id": "oversee-v",
       "w1Completed": true,
-      "w2Id": "debtor-n",
-      "w2Word": "debtor",
+      "w2Id": "clerk-n",
+      "w2Word": "clerk",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-y5qm5kj9-mya0hwdb",
+        "writerId": "tab-pgqivgnf-mya2knmc",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "rate-v"
+      "w2Id": "postage-n"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "apologize-v"
+      "w2Id": "additional-adj"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "arrangement-n"
+      "w2Id": "quantity-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "comport-v"
+      "w2Id": "work-order-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "domestic-adj"
+      "w2Id": "air-freight-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "protocol-n"
+      "w2Id": "coerce-v"
     }
   ],
   "behaviours": {
