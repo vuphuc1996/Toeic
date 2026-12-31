@@ -1,0 +1,1464 @@
+{
+  "phase": "6C.3.8.17B",
+  "title": "Populated Verb Forms Correctness Repair (12 Morphology Defects + forecast-v Variant Review)",
+  "mode": "CONTROLLED_SOURCE_VERIFIED_IMPLEMENTATION",
+  "status": "COMPLETE",
+  "date": "2026-12-30",
+  "prerequisitePhase": "6C.3.8.17A",
+  "authoritativeInputs": [
+    "docs/reports/PHASE_6C_3_8_17A_VOCAB_VERB_FORMS_COMPLETENESS.md",
+    "docs/reports/PHASE_6C_3_8_17A_VOCAB_VERB_FORMS_COMPLETENESS.json",
+    "docs/reports/PHASE_6C_3_8_15_VOCAB_COMPLETENESS_LEARNING_QUALITY_AUDIT.json",
+    "data/verbs/irregular-verbs.json"
+  ],
+  "allowlistReconciliation": {
+    "initialTargetsTotal": 13,
+    "defectCandidatesCount": 12,
+    "variantReviewCount": 1,
+    "formula": "13 CORRECTED (12 defect repairs + 1 variant completion) + 0 VERIFIED_NO_CHANGE + 0 HOLD = 13",
+    "overallDispositionCounts": {
+      "CORRECTED": 13,
+      "VERIFIED_NO_CHANGE": 0,
+      "HOLD_SOURCE_CONFLICT": 0,
+      "HOLD_NO_DIRECT_SOURCE": 0,
+      "HOLD_POS_OR_LEMMA_AMBIGUITY": 0
+    },
+    "defectCandidates12Outcome": {
+      "CORRECTED": 12,
+      "VERIFIED_NO_CHANGE": 0,
+      "HOLD": 0,
+      "individualFormsCorrected": 33
+    },
+    "variantReviewForecastVOutcome": {
+      "id": "forecast-v",
+      "decision": "CORRECTED",
+      "finding": "Current runtime listed only secondary regular variant \"forecasted\" for v2/v3 and omitted the primary irregular form \"forecast\" listed first in Cambridge UK, Cambridge US, Cambridge Business, and Oxford forecast_2. Updated v2/v3 to \"forecast/forecasted\" using slash convention matching data/verbs/irregular-verbs.json and Phase 17A (strive-v, combat-v).",
+      "individualFormsCorrected": 2
+    },
+    "holdIds": [],
+    "totalRecordsCorrected": 13,
+    "totalIndividualFormsCorrected": 35
+  },
+  "datasetInvariantsPost17B": {
+    "totalRecords": 2454,
+    "uniqueIds": 2454,
+    "totalSenses": 2619,
+    "totalExamples": 2620,
+    "applicableVerbRecords": 717,
+    "populatedVerbForms": 717,
+    "nonVerbRecordsNotApplicable": 1737,
+    "nonVerbWithVerbFormsErrors": 0,
+    "noteOnExhaustiveVerification": "717/717 applicable verb records have a populated 5-key verb_forms field; this does not claim all 717 records have been exhaustively re-verified beyond the 124 (17A) + 13 (17B) + rule/irregular checks.",
+    "uniqueRecordsChanged": 13,
+    "ipaFieldsChanged": 0,
+    "nonVerbFormsFieldsChanged": 0,
+    "outOfScopeChanges": 0
+  },
+  "checksumsAndShards": {
+    "oldManifestSha1": "65976919820873716bd776d549a9c0853b59281c",
+    "newManifestSha1": "0829039f4baf2a753f10cc4e476d538bac1a0382",
+    "oldManifestSha256": "550e4ceb787a86b9504758502a08a7262cea8d3954302b58b8933154bba93398",
+    "newManifestSha256": "d323af92930fb3e0fd43ba485b6d526d31e90f3cb214226997a01341062e9002",
+    "manifestEntriesUpdated": 7,
+    "manifestTotalEntries": 91,
+    "dataTree92Sha256Before": "cd238a6ea0ac856baecacf46f02c89089e3f43794424fe0f826ab772c6be22c7",
+    "dataTree92Sha256After": "026be5c63ba6b5399980f9a702acf8476fc30318e0f452307787bbead0a48bfa",
+    "vocab65Sha256Before": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+    "vocab65Sha256After": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6",
+    "audioTree13Sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "modifiedShardsCount": 7,
+    "unmodifiedShardsCount": 19,
+    "modifiedShards": [
+      "A.json",
+      "C.json",
+      "D.json",
+      "E.json",
+      "F.json",
+      "O.json",
+      "U.json"
+    ],
+    "unmodifiedShards": [
+      "B.json",
+      "G.json",
+      "H.json",
+      "I.json",
+      "J.json",
+      "K.json",
+      "L.json",
+      "M.json",
+      "N.json",
+      "P.json",
+      "Q.json",
+      "R.json",
+      "S.json",
+      "T.json",
+      "V.json",
+      "W.json",
+      "X.json",
+      "Y.json",
+      "Z.json"
+    ],
+    "pJsonModified": false,
+    "shardDiffs": {
+      "A.json": {
+        "path": "data/vocabulary/A.json",
+        "oldSha1": "509ac052fb90525582c8b49c1cfe8599dc9915a6",
+        "newSha1": "3f30c953c03e5fac68cd5bc9f079b7e772f4d334",
+        "oldSha256": "b54c1f6d78d87e4cf1d9a6c44f6e431838a1a4a1c35beb946677d57cba5e747b",
+        "newSha256": "cb5d1431ad12cca1ee2a2a4250c05e9f12eab44c3f7bef9909898661a57bc034",
+        "oldBytes": 359057,
+        "newBytes": 359066,
+        "correctedCount": 3
+      },
+      "C.json": {
+        "path": "data/vocabulary/C.json",
+        "oldSha1": "c02bfc6ec8a959b28f68a3932aa99b49088ba08a",
+        "newSha1": "a1ae20dc326f4174a9664d381b0af5ee67faf179",
+        "oldSha256": "5e722ad5f11c437ab5883ca6bada84266935af3f439e20152168648641302699",
+        "newSha256": "5ce757cc74fe919eed23b94b7fac1f8d58448b7418f03bd6e0ed471499726404",
+        "oldBytes": 466098,
+        "newBytes": 466101,
+        "correctedCount": 1
+      },
+      "D.json": {
+        "path": "data/vocabulary/D.json",
+        "oldSha1": "ba9a0c083a2f268bd48ebad1d2b1c4aecbab23cf",
+        "newSha1": "acb7b11713624ffe8245371f4baf29e9973280eb",
+        "oldSha256": "173dd181982a599480da52f9bbf81776f05919321cb79ec5b59eb5029f80dfdc",
+        "newSha256": "9e0272cf4998dc5b937112eff33dd6430e18df33d28d266faa3f9621a2de0d18",
+        "oldBytes": 264648,
+        "newBytes": 264654,
+        "correctedCount": 2
+      },
+      "E.json": {
+        "path": "data/vocabulary/E.json",
+        "oldSha1": "512d7b7ea9623713c78a9c9f81955db854949068",
+        "newSha1": "0ac264a90d5c297132fc8ce2211ea9be2365c125",
+        "oldSha256": "964b9f0f0bd5ee2fa73ce1d651d7bcff09b3ec4a6d8345bbb2e082a783e18086",
+        "newSha256": "3961dc8f430cbeb1b56362838f59a50e6d972fc844cc282115f4e55a70eb05da",
+        "oldBytes": 221813,
+        "newBytes": 221820,
+        "correctedCount": 3
+      },
+      "F.json": {
+        "path": "data/vocabulary/F.json",
+        "oldSha1": "af2bb4b229bf7ff2c943127b837d91996a5db6fe",
+        "newSha1": "c2ebba69b84b2ead4fd51f38ef6ee8f998468a44",
+        "oldSha256": "091f6e9bf2a8099e3bbfea209e10ad974c1f5da366aedf9fac984490743a1bd9",
+        "newSha256": "012069ff7bf3157ecf0daa4fdb75a423f63270b61554aafc0bfd5d6a89d072db",
+        "oldBytes": 124604,
+        "newBytes": 124622,
+        "correctedCount": 1
+      },
+      "O.json": {
+        "path": "data/vocabulary/O.json",
+        "oldSha1": "6f2f29672deb8d42f7bad14dedbd0efdcbfc8b85",
+        "newSha1": "7adeaa9d2bfaad9e01f9cd053632dc7b8a40f7f0",
+        "oldSha256": "79e4681385aad58ba93d56257b45b579607574b9b512b20dd538c81c8c35ee55",
+        "newSha256": "a555bf86146b2b900f6eece2c8092d16357fdc5b1e2e63af1397b464e75045c7",
+        "oldBytes": 103383,
+        "newBytes": 103389,
+        "correctedCount": 2
+      },
+      "U.json": {
+        "path": "data/vocabulary/U.json",
+        "oldSha1": "a3513bf70b4b546d64985bd8bee006ed3f2b6588",
+        "newSha1": "0ea941eebc5667232f70ae006623ee435a69b834",
+        "oldSha256": "98be5229c7927226c9b83a75c2b050ad01407f17486cabb6adc3796077a051c9",
+        "newSha256": "7eb49ef476a091d98813bd63ff3a4a04ec1261af0a250fe995ae4dac29e8d60c",
+        "oldBytes": 56381,
+        "newBytes": 56377,
+        "correctedCount": 1
+      }
+    }
+  },
+  "qaMutableHashUpdates": {
+    "updatedAssertionsCount": 11,
+    "updatedFilesCount": 11,
+    "pJsonAssertionTouched": false,
+    "historicalStagingGuardsTouched": 0,
+    "updates": [
+      {
+        "file": "qa/verify_data_integrity.mjs",
+        "line": 12,
+        "oldValue": "cd238a6ea0ac856baecacf46f02c89089e3f43794424fe0f826ab772c6be22c7",
+        "newValue": "026be5c63ba6b5399980f9a702acf8476fc30318e0f452307787bbead0a48bfa"
+      },
+      {
+        "file": "qa/test_phase6a_part5.mjs",
+        "line": 35,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b1_reading_pilot.mjs",
+        "line": 146,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b2_reading_batch1.mjs",
+        "line": 148,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b3_reading_batch2.mjs",
+        "line": 150,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b4_reading_batch3.mjs",
+        "line": 152,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b5_reading_batch4.mjs",
+        "line": 162,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b6_reading_batch5.mjs",
+        "line": 164,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6b7_reading_final.mjs",
+        "line": 150,
+        "oldValue": "956e94682899f3212e82081082431f80a22df5c954a5c7e50cf37b15c376bcc6",
+        "newValue": "f8742e30f4acf58f987d567de5dbbf14f21528380219c759db27f893f21ef0d6"
+      },
+      {
+        "file": "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+        "line": 277,
+        "oldValue": "65976919820873716bd776d549a9c0853b59281c",
+        "newValue": "0829039f4baf2a753f10cc4e476d538bac1a0382"
+      },
+      {
+        "file": "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+        "line": 219,
+        "oldValue": "65976919820873716bd776d549a9c0853b59281c",
+        "newValue": "0829039f4baf2a753f10cc4e476d538bac1a0382"
+      }
+    ]
+  },
+  "verificationResults": {
+    "verifyDataIntegrity": "PASS (DATA: count=92 sha256=026be5c6... MANIFEST: entries=91 matches=91 self_excluded=true AUDIO: count=13)",
+    "npmRunBuild": "PASS",
+    "npmRunLint": "PASS (runtimeFilesChecked=25, qaFilesChecked=71, coreJsonChecked=5, warnings=0, errors=0)",
+    "dedicatedValidation": "PASS (13/13 patched, 124/124 Phase 17A preserved, 717/717 populated, 0 IPA drift, 0 out-of-scope changes)",
+    "qaSuitesPassed": "28/28"
+  },
+  "protectedBaselinesPreserved": {
+    "phase17A124Records": "124/124 untouched",
+    "phase17ASpecialRecords": [
+      "strive-v (strove/strived, striven/strived)",
+      "combat-v (combated/combatted, combating/combatting)",
+      "distill-v (distills/distilled/distilling)",
+      "sublease-n (multi-POS n/v preserved)",
+      "acquaint-v (acquaints/acquainted/acquainting)"
+    ],
+    "deterVOccurVIpaUnchanged": true,
+    "phase13Ipa33Entries": "33/33 unchanged (0 drift)",
+    "phase13CIpa3Entries": "3/3 unchanged (0 drift)",
+    "phase16AIpa16": "16/16 unchanged (0 drift)",
+    "phase16B13": "13/13 unchanged (0 drift)",
+    "cohort933Aggregate": {
+      "CORRECTED": 274,
+      "VERIFIED_NO_CHANGE": 591,
+      "HOLD": 68
+    },
+    "cohort933FieldEdits": 407,
+    "coerceVP0": "preserved",
+    "dateNvP2": "preserved",
+    "multiSenseCoverage": "158/158 preserved",
+    "perDiemDistinct": true,
+    "runtimeJsCssHtmlModified": 0,
+    "swCacheVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "priorReportsModified": 0,
+    "learnerSrsGovernanceModified": 0
+  },
+  "gitAndReleaseStatus": {
+    "localGit": "LOCAL_GIT_UNAVAILABLE",
+    "ci": "NOT_EXECUTED",
+    "pagesDeploy": "NOT_EXECUTED",
+    "release": "NOT_EXECUTED"
+  },
+  "recordLedger13": [
+    {
+      "id": "allot-v",
+      "word": "allot",
+      "shard": "A.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "allot",
+        "vs_es": "allots",
+        "v2": "alloted",
+        "v3": "alloted",
+        "ving": "alloting"
+      },
+      "finalVerbForms": {
+        "v1": "allot",
+        "vs_es": "allots",
+        "v2": "allotted",
+        "v3": "allotted",
+        "ving": "allotting"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "alloted",
+          "after": "allotted"
+        },
+        {
+          "key": "v3",
+          "before": "alloted",
+          "after": "allotted"
+        },
+        {
+          "key": "ving",
+          "before": "alloting",
+          "after": "allotting"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/allot",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/allot",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "allot",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "allot",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "allot",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/allot",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/allot",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they allot /əˈlɒt/ /əˈlɑːt/",
+          "he / she / it allots /əˈlɒts/ /əˈlɑːts/",
+          "past simple allotted /əˈlɒtɪd/ /əˈlɑːtɪd/",
+          "past participle allotted /əˈlɒtɪd/ /əˈlɑːtɪd/",
+          "-ing form allotting /əˈlɒtɪŋ/ /əˈlɑːtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "annul-v",
+      "word": "annul",
+      "shard": "A.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "annul",
+        "vs_es": "annuls",
+        "v2": "annuled",
+        "v3": "annuled",
+        "ving": "annuling"
+      },
+      "finalVerbForms": {
+        "v1": "annul",
+        "vs_es": "annuls",
+        "v2": "annulled",
+        "v3": "annulled",
+        "ving": "annulling"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "annuled",
+          "after": "annulled"
+        },
+        {
+          "key": "v3",
+          "before": "annuled",
+          "after": "annulled"
+        },
+        {
+          "key": "ving",
+          "before": "annuling",
+          "after": "annulling"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/annul",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/annul",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "annul",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "annul",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "annul",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [],
+            "inflLabels": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/annul",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/annul",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they annul /əˈnʌl/ /əˈnʌl/",
+          "he / she / it annuls /əˈnʌlz/ /əˈnʌlz/",
+          "past simple annulled /əˈnʌld/ /əˈnʌld/",
+          "past participle annulled /əˈnʌld/ /əˈnʌld/",
+          "-ing form annulling /əˈnʌlɪŋ/ /əˈnʌlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "aver-v",
+      "word": "aver",
+      "shard": "A.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "aver",
+        "v2": "avered",
+        "v3": "avered",
+        "ving": "avering",
+        "vs_es": "avers"
+      },
+      "finalVerbForms": {
+        "v1": "aver",
+        "v2": "averred",
+        "v3": "averred",
+        "ving": "averring",
+        "vs_es": "avers"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "avered",
+          "after": "averred"
+        },
+        {
+          "key": "v3",
+          "before": "avered",
+          "after": "averred"
+        },
+        {
+          "key": "ving",
+          "before": "avering",
+          "after": "averring"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/aver",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/aver",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "aver",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/aver",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/aver",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they aver /əˈvɜː(r)/ /əˈvɜːr/",
+          "he / she / it avers /əˈvɜːz/ /əˈvɜːrz/",
+          "past simple averred /əˈvɜːd/ /əˈvɜːrd/",
+          "past participle averred /əˈvɜːd/ /əˈvɜːrd/",
+          "-ing form averring /əˈvɜːrɪŋ/ /əˈvɜːrɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "compel-v",
+      "word": "compel",
+      "shard": "C.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "compel",
+        "vs_es": "compels",
+        "v2": "compeled",
+        "v3": "compeled",
+        "ving": "compeling"
+      },
+      "finalVerbForms": {
+        "v1": "compel",
+        "vs_es": "compels",
+        "v2": "compelled",
+        "v3": "compelled",
+        "ving": "compelling"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "compeled",
+          "after": "compelled"
+        },
+        {
+          "key": "v3",
+          "before": "compeled",
+          "after": "compelled"
+        },
+        {
+          "key": "ving",
+          "before": "compeling",
+          "after": "compelling"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/compel",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/compel",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "compel",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "compel",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/compel",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/compel",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they compel /kəmˈpel/ /kəmˈpel/",
+          "he / she / it compels /kəmˈpelz/ /kəmˈpelz/",
+          "past simple compelled /kəmˈpeld/ /kəmˈpeld/",
+          "past participle compelled /kəmˈpeld/ /kəmˈpeld/",
+          "-ing form compelling /kəmˈpelɪŋ/ /kəmˈpelɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "demur-v",
+      "word": "demur",
+      "shard": "D.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "demur",
+        "v2": "demured",
+        "v3": "demured",
+        "ving": "demuring",
+        "vs_es": "demurs"
+      },
+      "finalVerbForms": {
+        "v1": "demur",
+        "v2": "demurred",
+        "v3": "demurred",
+        "ving": "demurring",
+        "vs_es": "demurs"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "demured",
+          "after": "demurred"
+        },
+        {
+          "key": "v3",
+          "before": "demured",
+          "after": "demurred"
+        },
+        {
+          "key": "ving",
+          "before": "demuring",
+          "after": "demurring"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/demur",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/demur",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "demur",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "demur",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/demur",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/demur_1",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they demur /dɪˈmɜː(r)/ /dɪˈmɜːr/",
+          "he / she / it demurs /dɪˈmɜːz/ /dɪˈmɜːrz/",
+          "past simple demurred /dɪˈmɜːd/ /dɪˈmɜːrd/",
+          "past participle demurred /dɪˈmɜːd/ /dɪˈmɜːrd/",
+          "-ing form demurring /dɪˈmɜːrɪŋ/ /dɪˈmɜːrɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "deter-v",
+      "word": "deter",
+      "shard": "D.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "deter",
+        "vs_es": "deters",
+        "v2": "detered",
+        "v3": "detered",
+        "ving": "detering"
+      },
+      "finalVerbForms": {
+        "v1": "deter",
+        "vs_es": "deters",
+        "v2": "deterred",
+        "v3": "deterred",
+        "ving": "deterring"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "detered",
+          "after": "deterred"
+        },
+        {
+          "key": "v3",
+          "before": "detered",
+          "after": "deterred"
+        },
+        {
+          "key": "ving",
+          "before": "detering",
+          "after": "deterring"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/deter",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/deter",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "deter",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "deter",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "deter",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/deter",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/deter",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they deter /dɪˈtɜː(r)/ /dɪˈtɜːr/",
+          "he / she / it deters /dɪˈtɜːz/ /dɪˈtɜːrz/",
+          "past simple deterred /dɪˈtɜːd/ /dɪˈtɜːrd/",
+          "past participle deterred /dɪˈtɜːd/ /dɪˈtɜːrd/",
+          "-ing form deterring /dɪˈtɜːrɪŋ/ /dɪˈtɜːrɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "emit-v",
+      "word": "emit",
+      "shard": "E.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "emit",
+        "vs_es": "emits",
+        "v2": "emited",
+        "v3": "emited",
+        "ving": "emiting"
+      },
+      "finalVerbForms": {
+        "v1": "emit",
+        "vs_es": "emits",
+        "v2": "emitted",
+        "v3": "emitted",
+        "ving": "emitting"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "emited",
+          "after": "emitted"
+        },
+        {
+          "key": "v3",
+          "before": "emited",
+          "after": "emitted"
+        },
+        {
+          "key": "ving",
+          "before": "emiting",
+          "after": "emitting"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/emit",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/emit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "emit",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "emit",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/emit",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/emit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they emit /iˈmɪt/ /iˈmɪt/",
+          "he / she / it emits /iˈmɪts/ /iˈmɪts/",
+          "past simple emitted /iˈmɪtɪd/ /iˈmɪtɪd/",
+          "past participle emitted /iˈmɪtɪd/ /iˈmɪtɪd/",
+          "-ing form emitting /iˈmɪtɪŋ/ /iˈmɪtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "establish-v",
+      "word": "establish",
+      "shard": "E.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "establish",
+        "vs_es": "establishs",
+        "v2": "established",
+        "v3": "established",
+        "ving": "establishing"
+      },
+      "finalVerbForms": {
+        "v1": "establish",
+        "vs_es": "establishes",
+        "v2": "established",
+        "v3": "established",
+        "ving": "establishing"
+      },
+      "changedFields": [
+        {
+          "key": "vs_es",
+          "before": "establishs",
+          "after": "establishes"
+        }
+      ],
+      "changedFieldCount": 1,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/establish",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/establish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "establish",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [],
+            "inflLabels": []
+          },
+          {
+            "dictId": "cacd",
+            "hw": "establish",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [],
+            "inflLabels": []
+          },
+          {
+            "dictId": "cbed",
+            "hw": "establish",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [],
+            "inflLabels": []
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/establish",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/establish",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they establish /ɪˈstæblɪʃ/ /ɪˈstæblɪʃ/",
+          "he / she / it establishes /ɪˈstæblɪʃɪz/ /ɪˈstæblɪʃɪz/",
+          "past simple established /ɪˈstæblɪʃt/ /ɪˈstæblɪʃt/",
+          "past participle established /ɪˈstæblɪʃt/ /ɪˈstæblɪʃt/",
+          "-ing form establishing /ɪˈstæblɪʃɪŋ/ /ɪˈstæblɪʃɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "extol-v",
+      "word": "extol",
+      "shard": "E.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "extol",
+        "v2": "extoled",
+        "v3": "extoled",
+        "ving": "extoling",
+        "vs_es": "extols"
+      },
+      "finalVerbForms": {
+        "v1": "extol",
+        "v2": "extolled",
+        "v3": "extolled",
+        "ving": "extolling",
+        "vs_es": "extols"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "extoled",
+          "after": "extolled"
+        },
+        {
+          "key": "v3",
+          "before": "extoled",
+          "after": "extolled"
+        },
+        {
+          "key": "ving",
+          "before": "extoling",
+          "after": "extolling"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/extol",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/extol",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "extol",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "extol",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-ll-"
+            ],
+            "inflLabels": [
+              "-ll-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/extol",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/extol",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they extol /ɪkˈstəʊl/ /ɪkˈstəʊl/",
+          "he / she / it extols /ɪkˈstəʊlz/ /ɪkˈstəʊlz/",
+          "past simple extolled /ɪkˈstəʊld/ /ɪkˈstəʊld/",
+          "past participle extolled /ɪkˈstəʊld/ /ɪkˈstəʊld/",
+          "-ing form extolling /ɪkˈstəʊlɪŋ/ /ɪkˈstəʊlɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "forecast-v",
+      "word": "forecast",
+      "shard": "F.json",
+      "group": "VARIANT_REVIEW",
+      "pos": [
+        "v",
+        "n"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "forecast",
+        "vs_es": "forecasts",
+        "v2": "forecasted",
+        "v3": "forecasted",
+        "ving": "forecasting"
+      },
+      "finalVerbForms": {
+        "v1": "forecast",
+        "vs_es": "forecasts",
+        "v2": "forecast/forecasted",
+        "v3": "forecast/forecasted",
+        "ving": "forecasting"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "forecasted",
+          "after": "forecast/forecasted"
+        },
+        {
+          "key": "v3",
+          "before": "forecasted",
+          "after": "forecast/forecasted"
+        }
+      ],
+      "changedFieldCount": 2,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/forecast",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/forecast",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "",
+            "hw": "forecast",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "forecast or forecasted | forecast or forecasted"
+            ],
+            "inflLabels": [
+              "forecast or forecasted"
+            ]
+          },
+          {
+            "dictId": "",
+            "hw": "",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "past tense and past participle forecast or forecasted"
+            ],
+            "inflLabels": [
+              "past tense and past participle"
+            ]
+          },
+          {
+            "dictId": "",
+            "hw": "forecast",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "forecast | forecasted | forecast | forecasted"
+            ],
+            "inflLabels": [
+              "forecast"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/forecast_2",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/forecast_2",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they forecast /ˈfɔːkɑːst/ /ˈfɔːrkæst/",
+          "he / she / it forecasts /ˈfɔːkɑːsts/ /ˈfɔːrkæsts/",
+          "past simple forecast /ˈfɔːkɑːst/ /ˈfɔːrkæst/",
+          "past participle forecast /ˈfɔːkɑːst/ /ˈfɔːrkæst/",
+          "past simple forecasted /ˈfɔːkɑːstɪd/ /ˈfɔːrkæstɪd/",
+          "past participle forecasted /ˈfɔːkɑːstɪd/ /ˈfɔːrkæstɪd/",
+          "-ing form forecasting /ˈfɔːkɑːstɪŋ/ /ˈfɔːrkæstɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "occur-v",
+      "word": "occur",
+      "shard": "O.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "occur",
+        "vs_es": "occurs",
+        "v2": "occured",
+        "v3": "occured",
+        "ving": "occuring"
+      },
+      "finalVerbForms": {
+        "v1": "occur",
+        "vs_es": "occurs",
+        "v2": "occurred",
+        "v3": "occurred",
+        "ving": "occurring"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "occured",
+          "after": "occurred"
+        },
+        {
+          "key": "v3",
+          "before": "occured",
+          "after": "occurred"
+        },
+        {
+          "key": "ving",
+          "before": "occuring",
+          "after": "occurring"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/occur",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/occur",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "occur",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "occur",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-rr-"
+            ],
+            "inflLabels": [
+              "-rr-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/occur",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/occur",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they occur /əˈkɜː(r)/ /əˈkɜːr/",
+          "he / she / it occurs /əˈkɜːz/ /əˈkɜːrz/",
+          "past simple occurred /əˈkɜːd/ /əˈkɜːrd/",
+          "past participle occurred /əˈkɜːd/ /əˈkɜːrd/",
+          "-ing form occurring /əˈkɜːrɪŋ/ /əˈkɜːrɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "omit-v",
+      "word": "omit",
+      "shard": "O.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "omit",
+        "vs_es": "omits",
+        "v2": "omited",
+        "v3": "omited",
+        "ving": "omiting"
+      },
+      "finalVerbForms": {
+        "v1": "omit",
+        "vs_es": "omits",
+        "v2": "omitted",
+        "v3": "omitted",
+        "ving": "omitting"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "omited",
+          "after": "omitted"
+        },
+        {
+          "key": "v3",
+          "before": "omited",
+          "after": "omitted"
+        },
+        {
+          "key": "ving",
+          "before": "omiting",
+          "after": "omitting"
+        }
+      ],
+      "changedFieldCount": 3,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/omit",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/omit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "omit",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "omit",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "-tt-"
+            ],
+            "inflLabels": [
+              "-tt-"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/omit",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/omit",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they omit /əˈmɪt/ /əˈmɪt/",
+          "he / she / it omits /əˈmɪts/ /əˈmɪts/",
+          "past simple omitted /əˈmɪtɪd/ /əˈmɪtɪd/",
+          "past participle omitted /əˈmɪtɪd/ /əˈmɪtɪd/",
+          "-ing form omitting /əˈmɪtɪŋ/ /əˈmɪtɪŋ/"
+        ]
+      }
+    },
+    {
+      "id": "uphold-v",
+      "word": "uphold",
+      "shard": "U.json",
+      "group": "DEFECT",
+      "pos": [
+        "v"
+      ],
+      "decision": "CORRECTED",
+      "originalVerbForms": {
+        "v1": "uphold",
+        "v2": "upholded",
+        "v3": "upholded",
+        "ving": "upholding",
+        "vs_es": "upholds"
+      },
+      "finalVerbForms": {
+        "v1": "uphold",
+        "v2": "upheld",
+        "v3": "upheld",
+        "ving": "upholding",
+        "vs_es": "upholds"
+      },
+      "changedFields": [
+        {
+          "key": "v2",
+          "before": "upholded",
+          "after": "upheld"
+        },
+        {
+          "key": "v3",
+          "before": "upholded",
+          "after": "upheld"
+        }
+      ],
+      "changedFieldCount": 2,
+      "cambridgeEvidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/uphold",
+        "finalUrl": "https://dictionary.cambridge.org/dictionary/english/uphold",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "verbHeaders": [
+          {
+            "dictId": "cald4",
+            "hw": "uphold",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "upheld | upheld"
+            ],
+            "inflLabels": [
+              "upheld"
+            ]
+          },
+          {
+            "dictId": "cacd",
+            "hw": "uphold",
+            "pos": "verb",
+            "lab": "us",
+            "infGroups": [
+              "past tense and past participle upheld us / ʌpˈheld /"
+            ],
+            "inflLabels": [
+              "past tense and past participle"
+            ]
+          },
+          {
+            "dictId": "cbed",
+            "hw": "uphold",
+            "pos": "verb",
+            "lab": "uk",
+            "infGroups": [
+              "upheld | upheld"
+            ],
+            "inflLabels": [
+              "upheld"
+            ]
+          }
+        ]
+      },
+      "oxfordCrossCheck": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/uphold",
+        "finalUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/uphold",
+        "httpStatus": 200,
+        "accessDate": "2026-12-30",
+        "pos": "verb",
+        "verbFormRows": [
+          "present simple I / you / we / they uphold /ʌpˈhəʊld/ /ʌpˈhəʊld/",
+          "he / she / it upholds /ʌpˈhəʊldz/ /ʌpˈhəʊldz/",
+          "past simple upheld /ʌpˈheld/ /ʌpˈheld/",
+          "past participle upheld /ʌpˈheld/ /ʌpˈheld/",
+          "-ing form upholding /ʌpˈhəʊldɪŋ/ /ʌpˈhəʊldɪŋ/"
+        ]
+      }
+    }
+  ]
+}

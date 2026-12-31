@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798689050247,
-      "w1Id": "transient-a",
+      "startedAt": 1798690208640,
+      "w1Id": "sales-forecast-n",
       "w1Completed": true,
-      "w2Id": "underwriter-n",
-      "w2Word": "underwriter",
+      "w2Id": "accounting-n",
+      "w2Word": "accounting",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-ievsyn6x-myb10kxp",
+        "writerId": "tab-zxphqpww-myb1pf92",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798689050247,
-      "w1Id": "transient-a",
+      "startedAt": 1798690208640,
+      "w1Id": "sales-forecast-n",
       "w1Completed": true,
-      "w2Id": "underwriter-n",
-      "w2Word": "underwriter",
+      "w2Id": "accounting-n",
+      "w2Word": "accounting",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-6fvcc5eh-myb10q0y",
+        "writerId": "tab-791wsmq8-myb1pjvt",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798689061354,
-      "w1Id": "coercive-adj",
+      "startedAt": 1798690219909,
+      "w1Id": "guideline-n",
       "w1Completed": true,
-      "w2Id": "difference-n",
-      "w2Word": "difference",
+      "w2Id": "resource-n",
+      "w2Word": "resource",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-35wwfy5m-myb10tit",
+        "writerId": "tab-p2zq9lnz-myb1pnl1",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798689061354,
-      "w1Id": "coercive-adj",
+      "startedAt": 1798690219909,
+      "w1Id": "guideline-n",
       "w1Completed": true,
-      "w2Id": "difference-n",
-      "w2Word": "difference",
+      "w2Id": "resource-n",
+      "w2Word": "resource",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-gwcl447a-myb10yli",
+        "writerId": "tab-lepdwkpw-myb1pslf",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "warranty-n"
+      "w2Id": "benefit-nv"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "challenging-adj"
+      "w2Id": "fabricate-v"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "ameliorate-v"
+      "w2Id": "exhaustive-a"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "research-v"
+      "w2Id": "proprietor-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "refurbish-v"
+      "w2Id": "capital-expenditure-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "oversight-n"
+      "w2Id": "liquidity-n"
     }
   ],
   "behaviours": {
