@@ -1,0 +1,2881 @@
+{
+  "auditName": "LISTENING_MVP_READINESS_RUNTIME_BLOCKER_AUDIT",
+  "mode": "STRICT_READ_ONLY",
+  "generatedAt": "2026-12-31T08:56:50.288Z",
+  "project": "TOEIC Dictionary",
+  "branch": "main",
+  "vocabularyWorkstreamNotice": {
+    "status": "PAUSED_AFTER_PHASE_17C",
+    "completedBaseline": {
+      "multiSenseCoverage": "158/158",
+      "applicableVerbForms": "717/717",
+      "ipaCohort933": {
+        "total": 933,
+        "corrected": 274,
+        "verifiedNoChange": 591,
+        "hold": 68
+      },
+      "collocationVietnameseGlosses": "3648/3649",
+      "recentVerification": "Phase 17C completed; build, lint, and 28/28 QA suites passed"
+    },
+    "priorityChange": "Word Families enrichment and further optional Vocabulary expansion are formally deferred until the Listening MVP is usable for learners."
+  },
+  "currentRuntimeTruth": {
+    "manifestVersion": "2.96.8",
+    "activeListeningPath": "data/listening/listening-library-2.96.8.json",
+    "fileIntegrity": {
+      "v2968": {
+        "path": "data/listening/listening-library-2.96.8.json",
+        "bytes": 1303996,
+        "gzipBytes": 219621,
+        "sha1": "bb321fb7ceba985f58206a242f3d1aa0d8ed2983",
+        "sha256": "f68eb857cf93cec6f55789c62eb4394dcaa89607d5f485130fec53ce2589f386",
+        "manifestSha1": "bb321fb7ceba985f58206a242f3d1aa0d8ed2983",
+        "manifestMatch": true
+      },
+      "v2967": {
+        "path": "data/listening/listening-library-2.96.7.json",
+        "bytes": 1270612,
+        "gzipBytes": 216721,
+        "sha1": "8fe3bfff805544dfb4dfed0beaf490e8a9fcc115",
+        "sha256": "b7287e0ee005e8a680a836ab185aa769026057f3fd04e0b10a052e9485b97e35",
+        "manifestSha1": "8fe3bfff805544dfb4dfed0beaf490e8a9fcc115",
+        "manifestMatch": true
+      },
+      "v2966": {
+        "path": "data/listening/listening-library.json",
+        "bytes": 1084424,
+        "gzipBytes": 199820,
+        "sha1": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+        "sha256": "23f2ec69f7fdc2dbbb0c22ff9b25849328f5c7e21cf2b13b04f9db3f23283359",
+        "manifestSha1": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+        "manifestMatch": true
+      },
+      "foundation": {
+        "path": "data/learning-path/foundation-listening.json",
+        "bytes": 112709,
+        "gzipBytes": 16125,
+        "sha1": "627b3bdbd5d44a2adb750316904e26488563ea7f",
+        "sha256": "a940e42665acf973c172266c652ee8798ece993a520379b01d95692a356f3fc8",
+        "manifestSha1": "627b3bdbd5d44a2adb750316904e26488563ea7f",
+        "manifestMatch": true
+      }
+    },
+    "swCacheVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "listeningMediaAssets": {
+      "directory": "assets/listening",
+      "totalFiles": 13,
+      "breakdown": {
+        ".csv": 1,
+        ".jpg": 12
+      },
+      "actualRecordedAudioFiles": 0,
+      "part1ImagesVerified": 12
+    },
+    "corpusTotals": {
+      "passages": 337,
+      "questions": 710,
+      "segments": 647,
+      "editorialStatus": {
+        "reserve": 91,
+        "missing": 240,
+        "archived": 6
+      },
+      "byPart": {
+        "Part 1": 12,
+        "Part 2": 145,
+        "Part 3": 96,
+        "Part 4": 84
+      },
+      "byStatusAndPart": {
+        "reserve|Part 1": 4,
+        "missing|Part 2": 105,
+        "missing|Part 3": 68,
+        "missing|Part 4": 59,
+        "missing|Part 1": 8,
+        "reserve|Part 2": 35,
+        "archived|Part 2": 5,
+        "reserve|Part 3": 28,
+        "reserve|Part 4": 24,
+        "archived|Part 4": 1
+      },
+      "qIds": {
+        "total": 710,
+        "present": 710,
+        "missing": 0,
+        "uniqueCount": 710,
+        "duplicates": [],
+        "patternMatch": 710
+      },
+      "choiceOrderRevisions": {
+        "MISSING": 307,
+        "2.17.0": 13,
+        "2.96.7": 390
+      },
+      "questionFields": {
+        "questionOnly": 705,
+        "promptOnly": 5,
+        "both": 0,
+        "neither": 0,
+        "byStatus": {
+          "reserve|questionOnly": 195,
+          "missing|questionOnly": 507,
+          "archived|questionOnly": 3,
+          "archived|promptOnly": 5
+        }
+      },
+      "mockEligibleFalse": {
+        "total": 15,
+        "active": 0,
+        "reserve": 0,
+        "archived": 2,
+        "passageIds": [
+          "part4-office-announcement",
+          "part4-conference-update",
+          "part4-safety-announcement",
+          "part4-product-launch",
+          "part4-quarterly-town-hall",
+          "part4-customer-voicemail",
+          "part4-warehouse-safety-briefing",
+          "part4-training-registration",
+          "part4-travel-service-update",
+          "part4-quarterly-inventory-report",
+          "batch025-part2-client-appointment",
+          "batch025-part2-equipment-status"
+        ],
+        "missing": 13
+      }
+    },
+    "foundationListening": {
+      "path": "data/learning-path/foundation-listening.json",
+      "clips": 36,
+      "questions": 98,
+      "recordedAudioFiles": 0,
+      "playbackMechanism": "window.speechSynthesis via data-act=\"speak\" with explicit \"(TTS)\" label"
+    }
+  },
+  "historicalVsCurrentReconciliation": [
+    {
+      "topic": "Dataset revision & active path",
+      "historical": "2.96.6 (listening-library.json) in Phase 6C.2A/2C -> 2.96.7 (Workstream G) -> 2.96.8 (Workstream H)",
+      "current": "2.96.8 (data/listening/listening-library-2.96.8.json), SHA-1 bb321fb7ceba985f58206a242f3d1aa0d8ed2983 matches manifest",
+      "status": "CONFIRMED_UPDATED"
+    },
+    {
+      "topic": "Editorial governance statuses",
+      "historical": "0 approved, 0 verified, 91 reserve, 240 missing, 6 archived-duplicate",
+      "current": "0 approved, 0 verified, 91 reserve, 240 missing, 6 archived-duplicate (unchanged across 2.96.7 and 2.96.8)",
+      "status": "CONFIRMED_UNCHANGED"
+    },
+    {
+      "topic": "Explicit question.id (Workstream H)",
+      "historical": "664/710 missing in 6C.2C -> 710/710 backfilled in 2.96.8",
+      "current": "710/710 unique deterministic IDs (listening:<pid>:<1-based-index>), 0 duplicates",
+      "status": "COMPLETED_IN_2_96_8"
+    },
+    {
+      "topic": "Choice rebalancing (Workstream G)",
+      "historical": "182 passages / 390 questions rebalanced in 2.96.7",
+      "current": "390 questions carry choiceOrderRevision=\"2.96.7\"; active Part 1 (2/2/2/2), Part 2 (39/33/33), Part 3 (51/51/51/51), Part 4 (48/48/47/47) balanced; 91 Reserve untouched",
+      "status": "COMPLETED_IN_2_96_7_PRESERVED_IN_2_96_8"
+    },
+    {
+      "topic": "Question prompt vs question normalization",
+      "historical": "280 prompt-only questions in 6C.2C",
+      "current": "705/710 use canonical question; only 5 questions in archived-duplicate records remain prompt-only (0 in active/reserve)",
+      "status": "COMPLETED_ON_NON_ARCHIVED"
+    },
+    {
+      "topic": "Part 3 M:/W: embedded segments (DF-04)",
+      "historical": "31 active passages (lr-part3-51..81) had single embedded segment",
+      "current": "0 embedded M:/W: segments remain (all 31 split)",
+      "status": "COMPLETED"
+    },
+    {
+      "topic": "Part 2 spoken question in q.question (DF-03) vs item.title",
+      "historical": "30 Part 2 passages fixed in Workstream C",
+      "current": "0 active Part 2 questions leak spoken question in q.question; HOWEVER, 39 active lr-part2-31..70 (excl. 56) STILL leak verbatim spoken question in item.title and content.js displays Part 2 titles before submit",
+      "status": "NEW_LIVE_FINDING_UNMASKED_TITLE_LEAK"
+    },
+    {
+      "topic": "Part 1 visual & transcriptTranslation parity",
+      "historical": "4 Part 1 titles/wording fixed per DEC-06; pairTranscriptTranslations assumed working",
+      "current": "All 8 active Part 1 passages STILL contain 2-sentence instruction boilerplate in transcriptTranslation instead of A-D translations, causing options A-C to lack translations post-submit and option D to show boilerplate",
+      "status": "NEW_LIVE_FINDING_PART1_BOILERPLATE_TRANSLATION"
+    },
+    {
+      "topic": "Part 3 pairTranscriptTranslations() line pairing",
+      "historical": "Not flagged as runtime code defect during content waves",
+      "current": "content.js:1060 fails to split on \\n before sentence split, dumping entire Vietnamese translation into last turn on 43 active passages (8 Part 1 + 35 Part 3, 23 of which already have matching \\n lines)",
+      "status": "NEW_LIVE_FINDING_RUNTIME_PAIRING_BUG"
+    },
+    {
+      "topic": "Deferred short explanations (<60 chars)",
+      "historical": "40 active passages noted in 6C.3.5.10",
+      "current": "39 active passages (46 questions) + 32 reserve passages remain <60 chars; 0 placeholder explanations remain; 0 explanation letter mismatches remain",
+      "status": "RECONCILED"
+    },
+    {
+      "topic": "Recorded audio files",
+      "historical": "verify_data_integrity.mjs reports AUDIO_COUNT = 13",
+      "current": "0 actual audio files exist; assets/listening has 12 .jpg photos + 1 ATTRIBUTION.csv; runtime uses 100% Web Speech API TTS",
+      "status": "CONFIRMED_ZERO_AUDIO_FILES"
+    }
+  ],
+  "mvpScopeDefinition": {
+    "recommendedAudioModeForImmediateMvp": "DISCLOSED_SYNTHETIC_TTS_WITH_AUDIO_FALLBACK_DISCLOSURE",
+    "inScopeMvp": [
+      "Explicit audio-mode disclosure + graceful TTS error/unsupported/no-voice handling on #/listening",
+      "Fix Part 2 spoken-question title leak (UI masking in content.js + clean titles on lr-part2-31..70)",
+      "Fix pairTranscriptTranslations() \\n splitting in content.js + A-D translations for 8 active Part 1 passages",
+      "Fix Review Bank Part 2-4 context playback (persist rawSegments for all parts in content.js:1297 + fallback parser in learn.js:1921)",
+      "Curated MVP Pilot Cohort (40-50 clean active passages across Parts 1-4 yielding >=20 mockEligible questions so Practice + lr40 Mock Test + Dashboard L evaluation + Review Bank all work end-to-end)",
+      "DEC-09 2nd-person independent review, browser TTS spot-check, QA regression pass, and explicit owner batch approval"
+    ],
+    "postMvpDeferred": [
+      "Pre-baked/recorded human or neural MP3/Opus audio assets + Seek/Scrubber/Waveforms/Audio offline CacheStorage",
+      "Full remediation of remaining non-pilot active Content-Incomplete passages (e.g., 39 short explanations <60 chars, 12 Part 3 alignment rewrites, choiceExplanations[] structured arrays)",
+      "Reserve pool expansion (91 passages: Choice rebalancing + content cleanup + independent review)",
+      "lr100 (needs >=50 mockEligible L Qs) and lr200 (needs >=100 mockEligible L Qs)",
+      "Offline image caching in sw.js (r28+)"
+    ]
+  },
+  "blockers": [
+    {
+      "id": "BLK-01",
+      "category": "AUDIO_ASSET_BLOCKER",
+      "severity": "P0",
+      "evidence": "assets/listening/ contains 13 files total: 12 Part 1 JPEG images and ATTRIBUTION.csv (0 .mp3/.wav/.ogg/.m4a/.aac files). data/listening/listening-library-2.96.8.json has 0 audio/audioUrl fields across all 337 passages; foundation-listening.json has 0 audio files across 36 clips. qa/verify_data_integrity.mjs misleadingly logs \"AUDIO: count=13\" for assets/listening/.",
+      "affectedSurface": "Practice (#/listening), Mock Test (#/mocktest lr40/lr100/lr200), Review Bank (#/review), Roadmap PRE-A1 (#/roadmap), Offline PWA",
+      "userImpact": "Learners hear no authentic recorded voice actors; playback depends 100% on client browser Web Speech API TTS, which has 0 voices installed in headless/some restricted Linux/Android WebView environments and inconsistent pronunciation.",
+      "rootCause": "Listening feature was originally built around Web Speech API speechSynthesis without recorded audio files or CDN/bundled MP3 generation.",
+      "recommendedFix": "Owner policy decision: either (A) ship Phase L1/L2 MVP explicitly disclosed as Web Speech API synthetic TTS with pre-baked audio deferred, or (B) generate/record authentic MP3/Opus audio for the MVP pilot batch before general release.",
+      "dependsOn": "DEC-10 (Owner audio strategy lock)",
+      "verificationMethod": "Verify filesystem assets/listening/*.mp3|ogg or verified browser audio player <audio> playback telemetry & explicit UI mode disclosure."
+    },
+    {
+      "id": "BLK-02",
+      "category": "GOVERNANCE_APPROVAL_BLOCKER",
+      "severity": "P0",
+      "evidence": "In data/listening/listening-library-2.96.8.json: 0 approved, 0 verified, 240 missing editorialStatus, 91 reserve-pending-independent-review, 6 archived-duplicate. DEC-09 (2026-12-25) requires remediation + 2nd-person semantic review + TTS spot-check + QA + explicit owner approval before any promotion.",
+      "affectedSurface": "All learner-facing Listening entry points (#/listening, #/mocktest lr40/lr100/lr200, Dashboard L evaluation)",
+      "userImpact": "Zero Listening passages or Mock Test questions are accessible to learners.",
+      "rootCause": "Workstreams G and H completed schema/rebalancing/q.id work on 2.96.8 while intentionally preserving editorialStatus=missing pending Phase 6C.3 content fixes, independent review, and owner approval.",
+      "recommendedFix": "Assemble an initial clean MVP pilot batch (recommended: 40-50 passages spanning Part 1 (8), Part 2 (12-16), Part 3 (10-13 -> 30-39 Qs), Part 4 (10-13 -> 30-39 Qs), >=20 mock-eligible Qs so lr40 also unlocks), run DEC-09 2nd-person review + TTS spot-check, and obtain explicit owner approval to promote only that verified pilot.",
+      "dependsOn": "BLK-01, BLK-04, BLK-05, BLK-06",
+      "verificationMethod": "Verify summarizeListeningInventory() shows approved+verified == pilotCount (0 Reserve/Archived promoted) and lr40 builds cleanly."
+    },
+    {
+      "id": "BLK-03",
+      "category": "RUNTIME_ACCESS_GATE",
+      "severity": "P0",
+      "evidence": "assets/js/modules/shared.js:455 defines LISTENING_RELEASE_STATUSES = new Set([\"approved\",\"verified\"]), gating content.js:1093 and learn.js:2229,2321. Live Playwright verification on #/listening renders \"Thư viện Listening đang trong quá trình kiểm duyệt. Hiện chưa có bài nghe được phê duyệt để phát hành.\" and #/mocktest lr40/lr100/lr200 disable Start.",
+      "affectedSurface": "Practice (#/listening), Mock Test (#/mocktest)",
+      "userImpact": "Learners cannot open, play, or submit any Listening exercise or L&R Mock Test.",
+      "rootCause": "Fail-closed containment from Phase 6C.2A combined with 0 approved/verified records in 2.96.8.",
+      "recommendedFix": "Keep fail-closed gate intact (do NOT bypass or weaken LISTENING_RELEASE_STATUSES); improve empty-state UX with optional link to PRE-A1 foundation listening or status explanation, and unlock via controlled promotion of the verified pilot batch.",
+      "dependsOn": "BLK-02",
+      "verificationMethod": "Playwright unmocked run confirms #/listening loads >= pilotCount passages across Part 1-4 and lr40 starts cleanly while Reserve/Archived remain excluded."
+    },
+    {
+      "id": "BLK-04",
+      "category": "PLAYER_IMPLEMENTATION_BLOCKER",
+      "severity": "P0",
+      "evidence": "1) assets/js/modules/content.js:1232: onErr resets L.playing=false;L.paused=false;redraw() with NO toast or inline error banner (verified via Playwright missing window.speechSynthesis & simulated onerror -> toastTxt=\"\", hasAnyErrorInMain=false). 2) Real headless Chromium window.speechSynthesis.getVoices() returns [] (0 voices). 3) content.js:1184 shows \"nghe 1 lượt liền mạch chuẩn TOEIC\" without disclosing synthetic TTS. 4) shared.js:268-284 pauseSpeak() calls cancel() and rewinds entire interrupted utterance on resume; content.js:1258 changing rate during playback stops audio; no progress bar or active-speaker indicator.",
+      "affectedSurface": "Practice (#/listening), shared TTS queue (shared.js), Mock Test TTS (learn.js:2648)",
+      "userImpact": "On browsers/devices without speechSynthesis or voices (or when TTS errors), clicking Play silently does nothing, leaving the learner confused; active UI misleads users into expecting authentic TOEIC audio; Pause replays whole clauses; changing speed stops playback.",
+      "rootCause": "content.js omitted error surface feedback present in learn.js:2678 (mkTtsError) and speakWord(); Web Speech API lacks byte-level seek/progress and voiceschanged readiness handling.",
+      "recommendedFix": "1) Add explicit TTS unavailability/error banner + toast + voiceschanged readiness listener in content.js/shared.js. 2) Disclose synthetic TTS mode clearly on #/listening header. 3) Add active playback status/segment step indicator (without spoiling hidden text) and handle rate adjustments cleanly.",
+      "dependsOn": "None (can start immediately in Phase L1)",
+      "verificationMethod": "Playwright fault-injection tests (undefined speechSynthesis, empty getVoices, utterance.onerror) render clear Vietnamese error banner + troubleshooting guidance."
+    },
+    {
+      "id": "BLK-05",
+      "category": "DATA_CONTENT_BLOCKER",
+      "severity": "P1",
+      "evidence": "Direct inspection + Playwright DOM trace of lr-part2-31 confirm 39 active Part 2 passages (lr-part2-31..70 minus archived lr-part2-56) store the verbatim spoken question in item.title (\"Part 2 Q&A: When is the quarterly budget review scheduled?\"). content.js:1187,1190 ONLY masks titles for Part 1, so #/listening renders the spoken Part 2 question in <h3> and <select data-ch=ljump> BEFORE Play or Submit!",
+      "affectedSurface": "Practice (#/listening) Part 2 selector & player header",
+      "userImpact": "Completely spoils Part 2 listening comprehension by printing the exact spoken question on screen before audio plays.",
+      "rootCause": "Legacy lr-part2-31..70 title authoring leaked the spoken question, and Phase 6C.2A title-hiding guard in content.js checked it.part===\"Part 1\" instead of also covering Part 2.",
+      "recommendedFix": "1) Immediately mask unsubmitted Part 2 titles in content.js:1187,1190 just like Part 1 (or replace \"Part 2 Q&A: <spoken Q>\" titles with non-spoiler topic titles in data). Do BOTH for defense-in-depth.",
+      "dependsOn": "None (Phase L1)",
+      "verificationMethod": "Playwright DOM check on lr-part2-31..70 confirms neither <h3> nor <option> contains the spoken Part 2 question before submission."
+    },
+    {
+      "id": "BLK-06",
+      "category": "TRANSCRIPT_TRANSLATION_BLOCKER",
+      "severity": "P1",
+      "evidence": "1) All 8 active Part 1 passages have boilerplate transcriptTranslation (\"Bốn câu mô tả được phát lần lượt...\") instead of translating statements A-D. 2) content.js:1060 pairTranscriptTranslations() splits by sentence punctuation without splitting \\n first, dumping the entire Vietnamese transcript into ONLY the last segment and leaving earlier turns blank across 43 active passages (8 Part 1 + 35 Part 3, of which 23 lr-part3-51..81 already have matching \\n lines). Verified in Playwright DOM on part1-meeting-documents.",
+      "affectedSurface": "Practice (#/listening) post-submit transcript panel & Part 1 option translations",
+      "userImpact": "After submitting Part 1, option D displays a generic instruction line while options A-C have no Vietnamese translation; in 35 Part 3 passages, turns 1..(N-1) show empty translations and the last turn dumps the whole conversation.",
+      "rootCause": "Part 1 active records lacked per-statement A-D Vietnamese translations (unlike the 4 Reserve Part 1 records which have them), and pairTranscriptTranslations() lacked \\n line-splitting before sentence splitting.",
+      "recommendedFix": "1) Update pairTranscriptTranslations() in content.js:1060 to split by \\n+ first (matching Reserve/active line counts -> immediately fixes 23 Part 3 passages). 2) Author A-D Vietnamese translations for the 8 active Part 1 passages. 3) Align the remaining 12 active Part 3 single-paragraph/summary translations (e.g., mega-part3-01..03, lr-part3-12, lr-part3-550-01..10).",
+      "dependsOn": "None (Phase L1 / L2)",
+      "verificationMethod": "Unit + Playwright check confirming transList.length === segs.length and every segment has non-empty aligned Vietnamese translation."
+    },
+    {
+      "id": "BLK-07",
+      "category": "PLAYER_IMPLEMENTATION_BLOCKER",
+      "severity": "P1",
+      "evidence": "Verified in Playwright #/review after completing Part 1 + Part 2 (lr-part2-31) + Part 3 (part3-shipping-delay) in #/listening: content.js:1297 stores rawSegments: isP1 ? ... : undefined. learn.js:1921-1925 reviewPlayAudio() checks item.rawSegments to build audio, falling back to [{text: item.prompt}]. Thus #/review only speaks \"Choose the best response:\" for Part 2 and only the bare question stem (no conversation/talk/choices) for Part 3/4!",
+      "affectedSurface": "Review Bank (#/review) Listening cards originated from Practice (#/listening)",
+      "userImpact": "Reviewing Part 2, Part 3, or Part 4 questions saved from Listening Practice plays no dialogue, no talk, and no choices — making spaced retrieval unanswerable by listening.",
+      "rootCause": "listeningConfirm() (content.js:1297) omitted rawSegments for Part 2-4 (unlike finalizeMock() at learn.js:2520 which stores rawSegments for all Listening parts), and reviewPlayAudio() ignored item.context when rawSegments was missing.",
+      "recommendedFix": "1) Store rawSegments: (it.segments||[]).map(s=>({speaker:s.speaker,voice:s.voice,text:s.text})) or string array for ALL parts in content.js:1297 (within cleanSnapshot limits in review-bank.js:90). 2) Add fallback parser in learn.js:1921 from item.context for already-saved records.",
+      "dependsOn": "None (Phase L1)",
+      "verificationMethod": "Playwright E2E confirms #/review [data-act=rplay] on Part 2 and Part 3 items saved from #/listening speaks full question/conversation + choices."
+    },
+    {
+      "id": "BLK-08",
+      "category": "DATA_CONTENT_BLOCKER",
+      "severity": "P2",
+      "evidence": "39 active passages (46 questions) have terse <60-char explanations (deferred outside Workstream F 6C.3.5.10 scope); 100% (337/337) of passages lack structured choiceExplanations[] arrays; 1 active passage (lr-part2-550-07, ratio 0.566) and 8 additional active Part 2 passages have translation length ratio <0.75.",
+      "affectedSurface": "Practice (#/listening), Mock Test review, Review Bank explanations",
+      "userImpact": "Learners receive brief explanations on 39 passages without per-distractor breakdown.",
+      "rootCause": "Deferred editorial backlog from Phase 6C.3.5.10 (note 40 reported historically; 39 remain in active missing after lr-part2-56 quarantine).",
+      "recommendedFix": "Exclude these 39 passages from the initial clean Phase L1 pilot (use the 158 clean active passages instead), then enrich explanations in Phase L2.",
+      "dependsOn": "Phase L1 pilot selection",
+      "verificationMethod": "Assert 100% promoted pilot explanations >= 60 chars and cite transcript/photo evidence."
+    },
+    {
+      "id": "BLK-09",
+      "category": "OFFLINE_PWA_BLOCKER",
+      "severity": "P2",
+      "evidence": "sw.js:98-103 handles non-JS/CSS GET requests with caches.match(req) || fetch(req) without cache.put()! assets/listening/*.jpg are NOT in SHELL_ASSETS, so Part 1 photos are never persisted into CacheStorage even after online viewing; audio files do not exist offline; offline Web Speech TTS fails on OS engines requiring cloud voices.",
+      "affectedSurface": "Offline PWA (#/listening Part 1, Mock Test Part 1)",
+      "userImpact": "Part 1 photos fail to load offline even if previously visited online; Listening TTS may silently fail offline depending on OS voice pack.",
+      "rootCause": "sw.js was hardened in Phase 6C to skip data/** and only cache SHELL_ASSETS + JS/CSS stale-while-revalidate, omitting runtime caching for assets/listening/*.jpg.",
+      "recommendedFix": "In Phase L2 (when touching sw.js with cache bump r28), add bounded runtime CacheStorage caching for assets/listening/* images and document offline TTS voice limits.",
+      "dependsOn": "Controlled sw.js bump authorization",
+      "verificationMethod": "Playwright offline mode check after visiting Part 1 online verifies Part 1 image loads from CacheStorage with naturalWidth > 0."
+    },
+    {
+      "id": "BLK-10",
+      "category": "MOCK_TEST_AND_EVALUATION_INTEGRATION_BLOCKER",
+      "severity": "P1",
+      "evidence": "assets/js/modules/learn.js:2207-2265 buildMockPool requires >=20 approved/verified mockEligible Listening Qs for lr40 (>=50 for lr100, >=100 for lr200). Currently 0/20 -> all 3 L&R modes blocked. assets/js/data/evaluation.js requires >=2 passages in listeningScore for L skill %. Note: clean active non-Part-1 passages exclude 13 mockEligible:false extras on 10 Part 4 passages.",
+      "affectedSurface": "Mock Test (#/mocktest lr40/lr100/lr200), Dashboard evaluation (#/dashboard)",
+      "userImpact": "Dashboard shows \"L · Nghe hiểu — Chưa có dữ liệu\"; learners cannot take any mixed Listening & Reading Mock Test.",
+      "rootCause": "Direct downstream consequence of 0 approved/verified passages.",
+      "recommendedFix": "Ensure Phase L1 MVP pilot promotes >=20 mockEligible approved/verified Listening questions (e.g., 20-50 passages) so lr40 immediately unlocks alongside Practice and Dashboard L evaluation.",
+      "dependsOn": "BLK-02",
+      "verificationMethod": "Playwright E2E verifies lr40 starts with 20L+20R, saves mockHistory, updates Dashboard L evaluation (>=2 passages), and preserves old mockHistory."
+    },
+    {
+      "id": "BLK-11",
+      "category": "UI_UX_LAYOUT_BLOCKER",
+      "severity": "P2",
+      "evidence": "1) Responsive Playwright audit (1366x768, 768x1024, 390x844, 320x740): 0 horizontal overflow, all buttons >=44px except <summary> (\"Part Directions & Example\") at 19px desktop / 38px mobile. 2) Part 1 choiceHtml renders pre-submit labels cleanly, post-submit Part 1 mixes transList alignment bug (BLK-06). 3) #/listening lacks a clear passage/part progress summary header and next/prev question ergonomics can be smoother on mobile split view.",
+      "affectedSurface": "Practice (#/listening) player & directions disclosure across mobile/tablet/desktop",
+      "userImpact": "Minor tap-target undersize on Directions <summary> and confusing post-submit Part 1 option layout due to BLK-06.",
+      "rootCause": "Native <summary> lacks min-height: 44px; content.js Part 1 relies on fixed IMG map (currently matches all 12/12 Part 1 IDs but ignores dynamic addition unless synced).",
+      "recommendedFix": "Add min-height: 44px to details > summary in Listening/Reading, use it.photo || IMG[it.id] uniformly, and expose clear audio-mode & playback state badge.",
+      "dependsOn": "BLK-04, BLK-06",
+      "verificationMethod": "Playwright bounding-box check across 320/390/768/1366 viewports confirms 0 interactive targets <44px and 0 horizontal overflow."
+    },
+    {
+      "id": "BLK-12",
+      "category": "LEARNER_PROGRESS_BLOCKER",
+      "severity": "P1",
+      "evidence": "In unmodified baseline, listeningDone/listeningScore cannot accumulate organically; in controlled simulation, IDB listeningDone, listeningScore, session resume, Dashboard L evaluation, and Review Bank insertion all work EXCEPT Review Bank Part 2-4 context playback loss (BLK-07) and hardcoded Part 1 IMG map dependency in content.js:1165,1295.",
+      "affectedSurface": "IndexedDB progress, Sessions store, Review Bank (#/review), Dashboard",
+      "userImpact": "Core IDB persistence and Workstream G/H session/SRS migration work properly, but Review Bank replay for Part 2-4 saved from Practice is broken (BLK-07).",
+      "rootCause": "Same root cause as BLK-07; Workstream H q.id migration and Workstream G choiceOrderRevision compatibility both verified PASS in qa/test_phase6c3_7_3_post_cutover_e2e.mjs.",
+      "recommendedFix": "Fix BLK-07 (rawSegments persistence for Part 2-4 in content.js:1297) and keep Workstream H/G invariants intact.",
+      "dependsOn": "BLK-07",
+      "verificationMethod": "Re-run qa/test_phase6c3_7_3_post_cutover_e2e.mjs plus extended Listening Practice -> Review Bank Part 1-4 replay check."
+    }
+  ],
+  "readinessBuckets": {
+    "policyInterpretationNote": "Under Strict Authentic Audio Policy, 0/337 passages are eligible and 240/240 active passages are Audio-Incomplete. Under Disclosed Synthetic TTS Policy, the 337-passage corpus partitions mutually exclusively as: 0 Eligible + 82 Active Content-Incomplete + 0 Active Runtime-Incompatible + 158 Active Awaiting Editorial Approval + 91 Reserve (44 clean + 47 with issues) + 6 Archived = 337.",
+    "counts": {
+      "authenticAudioEligible": 0,
+      "disclosedSyntheticTtsEligible": 0,
+      "activeAudioIncomplete_AuthenticPolicy": 240,
+      "activeContentIncomplete_TtsPolicy": 82,
+      "activeRuntimeIncompatible": 0,
+      "activeAwaitingEditorialApproval": 158,
+      "reserveReadyForExpansion_Total": 91,
+      "reserveClean": 44,
+      "reserveWithIssues": 47,
+      "archived": 6
+    },
+    "activeAwaitingEditorialApprovalByPart": {
+      "Part 2": 51,
+      "Part 3": 53,
+      "Part 4": 54
+    },
+    "activeContentIncompleteByPart": {
+      "Part 3": 15,
+      "Part 4": 5,
+      "Part 1": 8,
+      "Part 2": 54
+    },
+    "passages": {
+      "authenticAudioEligible": [],
+      "disclosedSyntheticTtsEligible": [],
+      "activeAudioIncomplete_AuthenticPolicy": [
+        "part2-report-deadline",
+        "part2-meeting-room",
+        "part3-shipping-delay",
+        "part3-business-trip",
+        "part3-interview-schedule",
+        "part3-invoice-error",
+        "part3-facility-repair",
+        "part4-office-announcement",
+        "part4-conference-update",
+        "part3-budget-review",
+        "part3-interview-arrangement",
+        "part3-software-upgrade",
+        "part4-safety-announcement",
+        "part4-product-launch",
+        "part1-meeting-documents",
+        "part1-warehouse-box",
+        "part1-technician-inspection",
+        "part1-airport-suitcase",
+        "part1-presentation-room",
+        "part1-reception-plant",
+        "part1-restaurant-setting",
+        "part1-photocopier",
+        "part2-visitor-badge",
+        "part2-invoice-approval",
+        "part2-training-date",
+        "part2-database-owner",
+        "part2-printer-arrival",
+        "part2-seat-preference",
+        "part2-room-unavailable",
+        "part2-workshop-copies",
+        "part2-sales-figures",
+        "part2-wrong-branch",
+        "part2-business-trip",
+        "part2-proposal-selection",
+        "part2-airport-taxi",
+        "part2-product-demo",
+        "part2-access-code",
+        "part2-inspection-duration",
+        "part2-missing-payment",
+        "part2-cafeteria-notice",
+        "part2-contract-review",
+        "part2-registration-extension",
+        "part2-first-shuttle",
+        "part2-website-update",
+        "part2-supplier-samples",
+        "part3-client-presentation",
+        "part3-procurement-quotation",
+        "part3-hotel-reservation",
+        "part3-marketing-campaign",
+        "part3-elevator-maintenance",
+        "part4-quarterly-town-hall",
+        "part4-customer-voicemail",
+        "part4-warehouse-safety-briefing",
+        "part4-training-registration",
+        "part4-travel-service-update",
+        "part4-quarterly-inventory-report",
+        "mega-part2-01",
+        "mega-part2-02",
+        "mega-part2-03",
+        "mega-part2-04",
+        "mega-part3-01",
+        "mega-part3-02",
+        "mega-part3-03",
+        "mega-part3-04",
+        "mega-part4-01",
+        "mega-part4-02",
+        "mega-part4-03",
+        "mega-part4-04",
+        "lr-part2-05",
+        "lr-part2-06",
+        "lr-part2-07",
+        "lr-part2-08",
+        "lr-part2-09",
+        "lr-part3-05",
+        "lr-part3-06",
+        "lr-part3-07",
+        "lr-part4-05",
+        "lr-part4-06",
+        "lr-part2-10",
+        "lr-part2-11",
+        "lr-part2-12",
+        "lr-part3-08",
+        "lr-part3-09",
+        "lr-part4-07",
+        "lr-part4-08",
+        "lr-part2-13",
+        "lr-part2-14",
+        "lr-part2-15",
+        "lr-part2-16",
+        "lr-part2-17",
+        "lr-part2-18",
+        "lr-part2-19",
+        "lr-part2-20",
+        "lr-part2-21",
+        "lr-part2-22",
+        "lr-part3-10",
+        "lr-part3-11",
+        "lr-part3-12",
+        "lr-part3-13",
+        "lr-part3-14",
+        "lr-part4-09",
+        "lr-part4-10",
+        "lr-part4-11",
+        "lr-part4-12",
+        "lr-part4-13",
+        "lr-part4-14",
+        "lr-part4-15",
+        "lr-part2-23",
+        "lr-part2-24",
+        "lr-part2-25",
+        "lr-part2-26",
+        "lr-part2-27",
+        "lr-part2-28",
+        "lr-part2-29",
+        "lr-part2-30",
+        "lr-part2-31",
+        "lr-part2-32",
+        "lr-part2-33",
+        "lr-part2-34",
+        "lr-part2-35",
+        "lr-part2-36",
+        "lr-part2-37",
+        "lr-part2-38",
+        "lr-part2-39",
+        "lr-part2-40",
+        "lr-part3-51",
+        "lr-part3-52",
+        "lr-part3-53",
+        "lr-part3-54",
+        "lr-part3-55",
+        "lr-part3-56",
+        "lr-part3-57",
+        "lr-part4-41",
+        "lr-part4-42",
+        "lr-part4-43",
+        "lr-part4-44",
+        "lr-part4-45",
+        "lr-part4-46",
+        "lr-part2-41",
+        "lr-part2-42",
+        "lr-part2-43",
+        "lr-part2-44",
+        "lr-part2-45",
+        "lr-part2-46",
+        "lr-part2-47",
+        "lr-part2-48",
+        "lr-part2-49",
+        "lr-part2-50",
+        "lr-part3-58",
+        "lr-part3-59",
+        "lr-part3-60",
+        "lr-part3-61",
+        "lr-part3-62",
+        "lr-part3-63",
+        "lr-part3-64",
+        "lr-part3-65",
+        "lr-part4-47",
+        "lr-part4-48",
+        "lr-part4-49",
+        "lr-part4-50",
+        "lr-part4-51",
+        "lr-part4-52",
+        "lr-part4-53",
+        "lr-part2-51",
+        "lr-part2-52",
+        "lr-part2-53",
+        "lr-part2-54",
+        "lr-part2-55",
+        "lr-part2-57",
+        "lr-part2-58",
+        "lr-part2-59",
+        "lr-part2-60",
+        "lr-part3-66",
+        "lr-part3-67",
+        "lr-part3-68",
+        "lr-part3-69",
+        "lr-part3-70",
+        "lr-part3-71",
+        "lr-part3-72",
+        "lr-part3-73",
+        "lr-part4-54",
+        "lr-part4-55",
+        "lr-part4-56",
+        "lr-part4-57",
+        "lr-part4-58",
+        "lr-part4-59",
+        "lr-part4-60",
+        "lr-part2-61",
+        "lr-part2-62",
+        "lr-part2-63",
+        "lr-part2-64",
+        "lr-part2-65",
+        "lr-part2-66",
+        "lr-part2-67",
+        "lr-part2-68",
+        "lr-part2-69",
+        "lr-part2-70",
+        "lr-part3-74",
+        "lr-part3-75",
+        "lr-part3-76",
+        "lr-part3-77",
+        "lr-part3-78",
+        "lr-part3-79",
+        "lr-part3-80",
+        "lr-part3-81",
+        "lr-part4-61",
+        "lr-part4-62",
+        "lr-part4-63",
+        "lr-part4-64",
+        "lr-part4-65",
+        "lr-part4-66",
+        "lr-part4-67",
+        "lr-part2-550-02",
+        "lr-part2-550-03",
+        "lr-part2-550-04",
+        "lr-part2-550-05",
+        "lr-part2-550-06",
+        "lr-part2-550-07",
+        "lr-part2-550-08",
+        "lr-part2-550-09",
+        "lr-part2-550-10",
+        "lr-part2-550-11",
+        "lr-part2-550-12",
+        "lr-part3-550-01",
+        "lr-part3-550-02",
+        "lr-part3-550-03",
+        "lr-part3-550-04",
+        "lr-part3-550-05",
+        "lr-part3-550-06",
+        "lr-part3-550-07",
+        "lr-part3-550-08",
+        "lr-part3-550-09",
+        "lr-part3-550-10",
+        "lr-part4-550-01",
+        "lr-part4-550-02",
+        "lr-part4-550-03",
+        "lr-part4-550-05",
+        "lr-part4-550-06",
+        "lr-part4-550-07",
+        "lr-part4-550-08"
+      ],
+      "activeContentIncomplete": [
+        {
+          "id": "part3-interview-schedule",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part3-invoice-error",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part3-facility-repair",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part4-office-announcement",
+          "part": "Part 4",
+          "questionCount": 4,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part4-conference-update",
+          "part": "Part 4",
+          "questionCount": 4,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part1-meeting-documents",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-warehouse-box",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-technician-inspection",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-airport-suitcase",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-presentation-room",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-reception-plant",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-restaurant-setting",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part1-photocopier",
+          "part": "Part 1",
+          "questionCount": 1,
+          "issues": [
+            "PART1_BOILERPLATE_TRANSLATION"
+          ]
+        },
+        {
+          "id": "part2-first-shuttle",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part4-warehouse-safety-briefing",
+          "part": "Part 4",
+          "questionCount": 4,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "part4-travel-service-update",
+          "part": "Part 4",
+          "questionCount": 4,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "mega-part3-01",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "mega-part3-02",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "mega-part3-03",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part2-09",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part4-06",
+          "part": "Part 4",
+          "questionCount": 3,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-10",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-11",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-14",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-16",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-23",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-25",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-27",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-29",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-31",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-32",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-33",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-34",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-35",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-36",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-37",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-38",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-39",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-40",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-41",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-42",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-43",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-44",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-45",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-46",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-47",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-48",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-49",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-50",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-51",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-52",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-53",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-54",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-55",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-57",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-58",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-59",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-60",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-61",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-62",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-63",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-64",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-65",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-66",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-67",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-68",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-69",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK",
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-70",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "PART2_SPOKEN_TITLE_LEAK"
+          ]
+        },
+        {
+          "id": "lr-part2-550-05",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-550-07",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-550-08",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-550-10",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part2-550-11",
+          "part": "Part 2",
+          "questionCount": 1,
+          "issues": [
+            "SHORT_EXPLANATION_LT60"
+          ]
+        },
+        {
+          "id": "lr-part3-550-01",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-03",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-04",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-05",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-06",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-07",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-08",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-09",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        },
+        {
+          "id": "lr-part3-550-10",
+          "part": "Part 3",
+          "questionCount": 3,
+          "issues": [
+            "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+          ]
+        }
+      ],
+      "activeRuntimeIncompatible": [],
+      "activeAwaitingEditorialApproval": [
+        {
+          "id": "part2-report-deadline",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-meeting-room",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part3-shipping-delay",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-business-trip",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-budget-review",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-interview-arrangement",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-software-upgrade",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part4-safety-announcement",
+          "part": "Part 4",
+          "questionCount": 5
+        },
+        {
+          "id": "part4-product-launch",
+          "part": "Part 4",
+          "questionCount": 5
+        },
+        {
+          "id": "part2-visitor-badge",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-invoice-approval",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-training-date",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-database-owner",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-printer-arrival",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-seat-preference",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-room-unavailable",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-workshop-copies",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-sales-figures",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-wrong-branch",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-business-trip",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-proposal-selection",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-airport-taxi",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-product-demo",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-access-code",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-inspection-duration",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-missing-payment",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-cafeteria-notice",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-contract-review",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-registration-extension",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-website-update",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part2-supplier-samples",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "part3-client-presentation",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-procurement-quotation",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-hotel-reservation",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-marketing-campaign",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part3-elevator-maintenance",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "part4-quarterly-town-hall",
+          "part": "Part 4",
+          "questionCount": 4
+        },
+        {
+          "id": "part4-customer-voicemail",
+          "part": "Part 4",
+          "questionCount": 4
+        },
+        {
+          "id": "part4-training-registration",
+          "part": "Part 4",
+          "questionCount": 4
+        },
+        {
+          "id": "part4-quarterly-inventory-report",
+          "part": "Part 4",
+          "questionCount": 5
+        },
+        {
+          "id": "mega-part2-01",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "mega-part2-02",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "mega-part2-03",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "mega-part2-04",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "mega-part3-04",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "mega-part4-01",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "mega-part4-02",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "mega-part4-03",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "mega-part4-04",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part2-05",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-06",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-07",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-08",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part3-05",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-06",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-07",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-05",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part2-12",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part3-08",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-09",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-07",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-08",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part2-13",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-15",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-17",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-18",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-19",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-20",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-21",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-22",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part3-10",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-11",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-12",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-13",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-14",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-09",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-10",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-11",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-12",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-13",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-14",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-15",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part2-24",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-26",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-28",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-30",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part3-51",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-52",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-53",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-54",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-55",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-56",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-57",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-41",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-42",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-43",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-44",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-45",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-46",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-58",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-59",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-60",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-61",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-62",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-63",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-64",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-65",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-47",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-48",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-49",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-50",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-51",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-52",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-53",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-66",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-67",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-68",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-69",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-70",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-71",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-72",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-73",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-54",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-55",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-56",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-57",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-58",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-59",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-60",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-74",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-75",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-76",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-77",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-78",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-79",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-80",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part3-81",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-61",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-62",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-63",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-64",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-65",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-66",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-67",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part2-550-02",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-03",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-04",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-06",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-09",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-12",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part3-550-02",
+          "part": "Part 3",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-01",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-02",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-03",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-05",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-06",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-07",
+          "part": "Part 4",
+          "questionCount": 3
+        },
+        {
+          "id": "lr-part4-550-08",
+          "part": "Part 4",
+          "questionCount": 3
+        }
+      ],
+      "reserveReadyForExpansion": {
+        "clean": [
+          {
+            "id": "part1-office-cleaning",
+            "part": "Part 1",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-monitor-delivery-arrival",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-revised-budget-approval",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-training-session-reschedule",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-customer-survey-sent",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part3-training-handouts",
+            "part": "Part 3",
+            "questionCount": 3
+          },
+          {
+            "id": "part2-vendor-credit-note",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-warehouse-shipment-hold",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-purchase-order-return",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-orientation-leader",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-inventory-report-frequency",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part3-branch-inventory-transfer",
+            "part": "Part 3",
+            "questionCount": 3
+          },
+          {
+            "id": "part4-expense-reimbursement-procedure",
+            "part": "Part 4",
+            "questionCount": 3
+          },
+          {
+            "id": "part4-new-employee-orientation-room-change",
+            "part": "Part 4",
+            "questionCount": 3
+          },
+          {
+            "id": "part2-freight-invoice-surcharge",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-safety-certificate-owner",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-purchase-order-release",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-returned-serial-number",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-itemized-receipt-forward",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-warehouse-label-printing",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-revised-budget-director",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-supplier-meeting-time",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-safety-workshop-room",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-bulk-order-discount",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-pallet-arrival-count",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-reference-check-owner",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-server-room-inspection",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-sample-color-comparison",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-hotel-confirmation-delay",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part2-survey-results-folder",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part4-customer-survey-results",
+            "part": "Part 4",
+            "questionCount": 3
+          },
+          {
+            "id": "batch027-part2-room-booking",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-invoice-copy",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-training-start",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-parking-access",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-catering-count",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-maintenance",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-project-update",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch027-part2-delivery-window",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "part1-construction-plans",
+            "part": "Part 1",
+            "questionCount": 1
+          },
+          {
+            "id": "part1-laboratory-bench",
+            "part": "Part 1",
+            "questionCount": 1
+          },
+          {
+            "id": "part1-supermarket-shelf",
+            "part": "Part 1",
+            "questionCount": 1
+          },
+          {
+            "id": "batch025-part2-client-appointment-v2",
+            "part": "Part 2",
+            "questionCount": 1
+          },
+          {
+            "id": "batch025-part2-equipment-status-v2",
+            "part": "Part 2",
+            "questionCount": 1
+          }
+        ],
+        "withIssues": [
+          {
+            "id": "part4-east-elevator-maintenance",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "part3-printer-maintenance-contract",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+            ]
+          },
+          {
+            "id": "part3-cold-storage-capacity",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-recruitment-assessment-room",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-conference-catering-count",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-software-pilot-feedback",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-business-travel-itinerary",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-customer-replacement-delivery",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-procurement-quote-comparison",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-month-end-expense-reconciliation",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-safety-training-evacuation",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-international-shipment-customs",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-office-relocation-equipment",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-vendor-payment-portal",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-loading-dock-temporary-closure",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-new-employee-orientation-agenda",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-quarterly-sales-data-cutoff",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-building-elevator-maintenance",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-travel-reimbursement-deadline",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part4-conference-registration-policy",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-projector-maintenance-window",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "part3-vendor-invoice-correction",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "part3-training-room-change",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY"
+            ]
+          },
+          {
+            "id": "part4-parking-policy-update",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "part4-inventory-count-schedule",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch025-part3-training-room-change",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch025-part3-invoice-clarification",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch025-part3-access-card-renewal",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch025-part4-delivery-route-update",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch025-part4-benefits-enrollment",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch025-part4-display-maintenance",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch026-part3-vendor-call",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part3-training-room",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part3-invoice-correction",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part3-access-card",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part4-building-notice",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part4-travel-update",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part4-product-launch",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch026-part4-policy-reminder",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60"
+            ]
+          },
+          {
+            "id": "batch027-part3-equipment-return",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part3-benefits-enrollment",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part3-vendor-quotation",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part3-client-appointment",
+            "part": "Part 3",
+            "questionCount": 3,
+            "issues": [
+              "PART3_TRANS_ALIGNMENT_OR_SUMMARY",
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part4-maintenance-notice",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part4-travel-expense-policy",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part4-product-training",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          },
+          {
+            "id": "batch027-part4-store-hours",
+            "part": "Part 4",
+            "questionCount": 3,
+            "issues": [
+              "SHORT_EXPLANATION_LT60",
+              "SUMMARY_TRANS_RATIO_LT065"
+            ]
+          }
+        ]
+      },
+      "archived": [
+        {
+          "id": "part2-visitor-parking",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "batch025-part2-client-appointment",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "batch025-part2-equipment-status",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-56",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part2-550-01",
+          "part": "Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "lr-part4-550-04",
+          "part": "Part 4",
+          "questionCount": 3
+        }
+      ]
+    }
+  },
+  "implementationRoadmap": [
+    {
+      "phase": "Phase L1 — Runtime Player Hardening, Title/Translation Fixes & Clean MVP Pilot Promotion",
+      "goal": "Make Listening Practice (Parts 1-4), Mock Test lr40, Dashboard L evaluation, and Review Bank Listening replay genuinely usable end-to-end without waiting on external audio recording.",
+      "prerequisites": "Owner confirmation of synthetic TTS MVP disclosure vs authentic audio deferral + pilot batch target.",
+      "tasks": [
+        "Add explicit TTS availability/voice-check/onerror UI feedback and synthetic TTS disclosure badge in content.js/shared.js.",
+        "Mask unsubmitted Part 2 titles in content.js (and clean lr-part2-31..70 titles) so spoken questions never leak.",
+        "Fix pairTranscriptTranslations() \\n splitting in content.js:1060 and author A-D Vietnamese translations for the 8 active Part 1 passages.",
+        "Persist rawSegments for Parts 1-4 in listeningConfirm() (content.js:1297) and add context fallback in reviewPlayAudio() (learn.js:1921).",
+        "Add min-height: 44px to Directions <summary> and select 40-50 clean active passages (e.g. 8 Part 1 + 12 Part 2 + 12 Part 3 + 10 Part 4 = 42 passages / 86 Qs, >=80 mockEligible) for DEC-09 2nd-person review + owner promotion."
+      ],
+      "exitCriteria": [
+        "0 silent TTS failures (clear fallback banner/toast tested under undefined speechSynthesis and onerror).",
+        "0 Part 2 spoken-question leaks in DOM.",
+        "Full end-to-end flow passing in Chromium across desktop/mobile + Review Bank replay + lr40 Mock Test.",
+        "All QA/build/lint/manifest SHA-1 checks passing with Reserve (91) & Archived (6) strictly excluded."
+      ]
+    },
+    {
+      "phase": "Phase L2 — Full Active Corpus Completion, Structured Explanations & Offline Hardening",
+      "goal": "Complete remaining 190+ active passages so lr100 and lr200 Mock Tests unlock and every active passage meets full pedagogical polish.",
+      "prerequisites": "Phase L1 live and verified stable.",
+      "tasks": [
+        "Expand 39 terse (<60 char) active explanations and enrich structured choiceExplanations[] arrays.",
+        "Rewrite 12 unaligned single-line/summary active Part 3 translations + remaining 8 short Part 2 translations.",
+        "Update sw.js (bump r28+) to cache assets/listening/*.jpg on visit for offline Part 1 support.",
+        "Run DEC-09 review + promote remaining clean active batches to unlock lr100 (>=50 L Qs) and lr200 (>=100 L Qs)."
+      ],
+      "exitCriteria": [
+        "100% of 240 active passages clean and evaluated.",
+        "lr40, lr100, lr200 all functional.",
+        "Offline Part 1 image replay verified."
+      ]
+    },
+    {
+      "phase": "Phase L3 — Authentic Audio Asset Pipeline, Seekable Media Player & Reserve Expansion",
+      "goal": "Upgrade from Web Speech TTS to real pre-recorded/generated MP3/Opus audio assets and expand library with curated Reserve passages.",
+      "prerequisites": "Audio production budget/pipeline approved by owner.",
+      "tasks": [
+        "Generate/record multi-speaker audio tracks for Parts 1-4; extend schema with audio/audioUrl + manifest hashes.",
+        "Build hybrid HTML5 <audio> player (elapsed/duration timer, waveform/progress bar, single-play exam lock vs practice scrub, automatic TTS fallback only if offline audio unavailable).",
+        "Clean and rebalance the 91 Reserve passages (including Part 3/4 Workstream G choice rebalancing & summary expansion) and promote verified batches."
+      ],
+      "exitCriteria": [
+        "<audio> playback verified across desktop/mobile without relying on OS speech voices.",
+        "Approved/verified Reserve items seamlessly integrated without breaking SRS/session keys."
+      ]
+    }
+  ],
+  "verificationSummary": {
+    "commandsRun": [
+      {
+        "command": "npm run build",
+        "result": "PASS"
+      },
+      {
+        "command": "npm run lint",
+        "result": "PASS (25 runtime files, 71 QA files, 5 core JSONs, 0 errors, 0 warnings)"
+      },
+      {
+        "command": "node qa/verify_data_integrity.mjs",
+        "result": "PASS (92 data files, 91/91 manifest SHA-1 matches, 13 assets/listening files)"
+      },
+      {
+        "command": "node qa/test_phase6c3_7_workstream_h_qid_migration.mjs",
+        "result": "FAILED_STALE_SW_CHECK (expected: checks sw.js r22 while workspace is already at r27)"
+      },
+      {
+        "command": "node qa/test_phase6c3_7_3_post_cutover_e2e.mjs",
+        "result": "PASS (all Workstream H migration, rollback, mockWrong, finalizeMock, and conflict checks)"
+      },
+      {
+        "command": "Live Playwright Browser Audit (unmodified + controlled route-approved simulation + fault injection + responsive)",
+        "result": "PASS_COMPLETED_ALL_TRACES"
+      }
+    ]
+  }
+}
