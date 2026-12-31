@@ -44,19 +44,100 @@ export function randomPerm(n){
   return arr;
 }
 
-let tok=0,activeSeq=null,speechPauseTimer=null;
-export function speakWord(text,rate=1,{onDone,onErr,lang='en-US'}={}){
+let tok=0,activeSeq=null,speechPauseTimer=null,speechWatchdogToken=0,currentUtterance=null,currentVoiceCleanup=null;
+
+function ttsErrorMessage(code){
+  if(code==='unsupported')return 'Trình duyệt/thiết bị này không hỗ trợ Web Speech API (TTS).';
+  if(code==='no_voices')return 'Thiết bị chưa có giọng đọc tiếng Anh khả dụng hoặc trình phát không khởi chạy được.';
+  if(code==='not-allowed'||code==='audio-busy')return 'Trình duyệt đang chặn hoặc thiết bị âm thanh đang bận. Hãy chạm lại nút Phát để cấp phép.';
+  if(code==='interrupted'||code==='canceled')return 'Quá trình phát audio đã bị gián đoạn trước khi hoàn tất.';
+  if(code==='empty_queue')return 'Bài nghe này chưa có nội dung để đọc.';
+  return 'Không thể phát audio bằng giọng đọc trình duyệt (TTS).';
+}
+
+export function getTtsSupport(){
+  const synth=(typeof window!=='undefined'&&'speechSynthesis' in window&&window.speechSynthesis)?window.speechSynthesis:null;
+  const supported=Boolean(synth&&typeof SpeechSynthesisUtterance!=='undefined');
+  let voices=[];
+  if(supported){
+    try{voices=synth.getVoices()||[]}catch{voices=[]}
+  }
+  const enVoices=voices.filter(v=>/^en/i.test(v?.lang||''));
+  return {supported,voices,hasVoices:voices.length>0,enVoiceCount:enVoices.length};
+}
+
+export function subscribeTtsVoices(cb){
+  const synth=(typeof window!=='undefined'&&'speechSynthesis' in window&&window.speechSynthesis)?window.speechSynthesis:null;
+  if(!synth||typeof cb!=='function')return ()=>{};
+  const handler=()=>{try{cb(getTtsSupport())}catch{}};
+  if(typeof synth.addEventListener==='function'){
+    synth.addEventListener('voiceschanged',handler);
+    return ()=>{try{synth.removeEventListener('voiceschanged',handler)}catch{}};
+  }
+  const prev=synth.onvoiceschanged;
+  synth.onvoiceschanged=e=>{try{prev?.call(synth,e)}catch{}handler()};
+  return ()=>{if(synth.onvoiceschanged===handler)synth.onvoiceschanged=prev||null};
+}
+
+function clearTtsTimersAndListeners(){
+  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
+  speechWatchdogToken++;
+  if(currentVoiceCleanup){try{currentVoiceCleanup()}catch{}currentVoiceCleanup=null}
+  if(currentUtterance){
+    try{
+      currentUtterance.onstart=null;
+      currentUtterance.onend=null;
+      currentUtterance.onerror=null;
+    }catch{}
+    currentUtterance=null;
+  }
+}
+
+export function speakWord(text,rate=1,{onStart,onDone,onErr,lang='en-US',noVoiceTimeoutMs=1400,silentToast=false}={}){
   const cur=++tok;
   activeSeq=null;
-  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
-  if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
-    onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
+  clearTtsTimersAndListeners();
+  const sup=getTtsSupport();
+  if(!sup.supported){
+    const err={code:'unsupported',message:ttsErrorMessage('unsupported')};
+    onErr?.(err);
+    if(!silentToast)toast({type:'error',title:'Không đọc được',msg:err.message});
+    return false;
   }
   try{speechSynthesis.cancel()}catch{}
   const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate;
-  u.onend=()=>{if(cur===tok)onDone?.()};
-  u.onerror=e=>{if(cur===tok)onErr?.(e)};
-  try{speechSynthesis.speak(u);return true}catch(e){if(cur===tok)onErr?.(e);return false}
+  currentUtterance=u;
+  let settled=false;
+  const finishCleanup=()=>{settled=true;speechWatchdogToken++;if(currentUtterance===u){currentUtterance=null}if(currentVoiceCleanup){try{currentVoiceCleanup()}catch{}currentVoiceCleanup=null}};
+  u.onstart=()=>{if(cur!==tok)return;settled=true;speechWatchdogToken++;onStart?.()};
+  u.onend=()=>{if(cur!==tok)return;finishCleanup();onDone?.()};
+  u.onerror=e=>{
+    if(cur!==tok)return;
+    finishCleanup();
+    const code=e?.error||'synthesis_failed';
+    onErr?.({code,message:ttsErrorMessage(code),event:e});
+  };
+  try{speechSynthesis.speak(u)}catch(e){
+    if(cur===tok){finishCleanup();onErr?.({code:'synthesis_failed',message:ttsErrorMessage('synthesis_failed'),error:e})}
+    return false;
+  }
+  if(!settled&&cur===tok&&!sup.hasVoices&&noVoiceTimeoutMs>0){
+    const wTok=++speechWatchdogToken;
+    currentVoiceCleanup=subscribeTtsVoices(next=>{
+      if(cur!==tok||!next.hasVoices)return;
+      if(speechWatchdogToken===wTok)speechWatchdogToken++;
+    });
+    setTimeout(()=>{
+      if(speechWatchdogToken!==wTok||cur!==tok||settled)return;
+      const latest=getTtsSupport();
+      if(latest.hasVoices)return;
+      tok++;
+      finishCleanup();
+      try{speechSynthesis.cancel()}catch{}
+      onErr?.({code:'no_voices',message:ttsErrorMessage('no_voices')});
+    },noVoiceTimeoutMs);
+  }
+  return true;
 }
 
 const ABBR_RE=/\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St|Ave|Rd|Co|Inc|Ltd|Corp|Dept|No|Fig|vs|etc|e\.g|i\.e|a\.m|p\.m|U\.S|U\.K)\./gi;
@@ -208,6 +289,7 @@ function runSequenceStep(seq){
   if(!activeSeq||activeSeq.id!==seq.id||seq.paused)return;
   if(seq.idx>=seq.queue.length){
     const cb=seq.onDone;
+    clearTtsTimersAndListeners();
     activeSeq=null;
     cb?.();
     return;
@@ -215,17 +297,34 @@ function runSequenceStep(seq){
   const curIdx=seq.idx;
   seq.currentIdx=curIdx;
   const item=seq.queue[seq.idx++];
-  const voices=(()=>{try{return speechSynthesis.getVoices()||[]}catch{return []}})();
+  const sup=getTtsSupport();
   const u=new SpeechSynthesisUtterance(item.text);
   u.lang=seq.lang;u.rate=seq.rate;
-  const prof=pickSpeakerProfile(item,voices);
+  const prof=pickSpeakerProfile(item,sup.voices);
   if(prof.voice)u.voice=prof.voice;
   u.pitch=typeof item.pitch==='number'?item.pitch:prof.pitch;
   const wait=typeof item.pauseAfterMs==='number'?item.pauseAfterMs:seq.pauseMs;
+  clearTtsTimersAndListeners();
+  currentUtterance=u;
+  let stepSettled=false;
+  seq.onStep?.({step:curIdx+1,total:seq.queue.length,speaker:item.speaker||''});
+  u.onstart=()=>{
+    if(!activeSeq||activeSeq.id!==seq.id||seq.paused)return;
+    stepSettled=true;
+    seq.ttsAlive=true;
+    seq.startedStep=curIdx;
+    speechWatchdogToken++;
+    if(currentVoiceCleanup){try{currentVoiceCleanup()}catch{}currentVoiceCleanup=null}
+    seq.onStart?.({step:curIdx+1,total:seq.queue.length,speaker:item.speaker||''});
+  };
   u.onend=()=>{
     if(!activeSeq||activeSeq.id!==seq.id||seq.paused)return;
+    stepSettled=true;
+    seq.ttsAlive=true;
+    clearTtsTimersAndListeners();
     if(seq.idx<seq.queue.length){
-      speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;runSequenceStep(seq)},wait);
+      const pauseSeqId=seq.id;
+      speechPauseTimer=setTimeout(()=>{speechPauseTimer=null;if(activeSeq&&activeSeq.id===pauseSeqId)runSequenceStep(seq)},wait);
     }else{
       const cb=seq.onDone;
       activeSeq=null;
@@ -234,32 +333,63 @@ function runSequenceStep(seq){
   };
   u.onerror=e=>{
     if(!activeSeq||activeSeq.id!==seq.id||seq.paused)return;
-    if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
+    stepSettled=true;
+    clearTtsTimersAndListeners();
     const cb=seq.onErr;
     activeSeq=null;
-    cb?.(e);
+    const code=e?.error||'synthesis_failed';
+    cb?.({code,message:ttsErrorMessage(code),event:e});
   };
   try{speechSynthesis.speak(u)}catch(e){
+    stepSettled=true;
     if(activeSeq&&activeSeq.id===seq.id&&!seq.paused){
+      clearTtsTimersAndListeners();
       const cb=seq.onErr;
       activeSeq=null;
-      cb?.(e);
+      cb?.({code:'synthesis_failed',message:ttsErrorMessage('synthesis_failed'),error:e});
     }
+    return;
+  }
+  if(!stepSettled&&!seq.ttsAlive&&activeSeq&&activeSeq.id===seq.id&&!seq.paused&&!sup.hasVoices&&seq.noVoiceTimeoutMs>0){
+    const watchdogSeqId=seq.id;
+    const wTok=++speechWatchdogToken;
+    currentVoiceCleanup=subscribeTtsVoices(next=>{
+      if(!activeSeq||activeSeq.id!==watchdogSeqId||seq.paused||!next.hasVoices)return;
+      if(speechWatchdogToken===wTok)speechWatchdogToken++;
+    });
+    setTimeout(()=>{
+      if(speechWatchdogToken!==wTok||stepSettled||!activeSeq||activeSeq.id!==watchdogSeqId||seq.paused||seq.startedStep===curIdx)return;
+      const latest=getTtsSupport();
+      if(latest.hasVoices)return;
+      tok++;
+      clearTtsTimersAndListeners();
+      const cb=seq.onErr;
+      activeSeq=null;
+      try{speechSynthesis.cancel()}catch{}
+      cb?.({code:'no_voices',message:ttsErrorMessage('no_voices')});
+    },seq.noVoiceTimeoutMs);
   }
 }
 
-export function speakSequence(parts,rate=1,{pauseMs=700,onDone,onErr,lang='en-US'}={}){
+export function speakSequence(parts,rate=1,{pauseMs=700,onStart,onStep,onDone,onErr,lang='en-US',noVoiceTimeoutMs=1400,silentToast=false}={}){
   const raw=Array.isArray(parts)?parts:[parts];
   const queue=expandQueueItems(raw,pauseMs);
   const cur=++tok;
   activeSeq=null;
-  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
-  if(!queue.length){onDone?.();return false}
-  if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
-    onErr?.();toast({type:'error',title:'Không đọc được',msg:'Thiết bị này không hỗ trợ đọc thành tiếng.'});return false;
+  clearTtsTimersAndListeners();
+  if(!queue.length){
+    onErr?.({code:'empty_queue',message:ttsErrorMessage('empty_queue')});
+    return false;
+  }
+  const sup=getTtsSupport();
+  if(!sup.supported){
+    const err={code:'unsupported',message:ttsErrorMessage('unsupported')};
+    onErr?.(err);
+    if(!silentToast)toast({type:'error',title:'Không đọc được',msg:err.message});
+    return false;
   }
   try{speechSynthesis.cancel()}catch{}
-  const seq={id:cur,queue,idx:0,currentIdx:0,rate,pauseMs,lang,onDone,onErr,paused:false};
+  const seq={id:cur,queue,idx:0,currentIdx:0,startedStep:-1,ttsAlive:false,rate,pauseMs,lang,onStart,onStep,onDone,onErr,noVoiceTimeoutMs,paused:false};
   activeSeq=seq;
   runSequenceStep(seq);
   return true;
@@ -270,7 +400,7 @@ export function pauseSpeak(){
   activeSeq.paused=true;
   activeSeq.id=++tok;
   activeSeq.idx=Math.max(0,activeSeq.currentIdx);
-  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
+  clearTtsTimersAndListeners();
   try{speechSynthesis?.cancel()}catch{}
   return true;
 }
@@ -291,7 +421,7 @@ export function getSpeakState(){
 export const stopSpeak=()=>{
   tok++;
   activeSeq=null;
-  if(speechPauseTimer){clearTimeout(speechPauseTimer);speechPauseTimer=null}
+  clearTtsTimersAndListeners();
   try{speechSynthesis?.cancel()}catch{}
 };
 

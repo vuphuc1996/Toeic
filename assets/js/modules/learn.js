@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {flashcardsCandidates,vocabPool,retryVocabPool,getLastVocabPoolStatus,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,getTtsSupport,parseDialogueTurns,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary,migrateListeningReviewBank,isListeningMigrationPending,migrateReadingReviewBank,isReadingMigrationPending,isReadingMigrationBlocked,getReadingMigrationError,allQuestionReviewItems} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
@@ -1336,6 +1336,14 @@ export function flashSave(){const f=fl();if(f.state===states.ACTIVE){f.state=sta
 function rvDefault(){return {state:states.IDLE,queue:[],cursor:0,curInput:'',answered:false,lastResult:null,stats:null,summary:null,focus:null,startedAt:0}}
 const rv=()=>getSession('review')||rvDefault();
 const identityPerm=q=>Array.from({length:(q?.choices||[]).length},(_,i)=>i);
+let reviewTtsState='idle',reviewTtsError='',reviewTtsErrorCode='';
+function clearReviewTtsState(){reviewTtsState='idle';reviewTtsError='';reviewTtsErrorCode=''}
+export function reviewStop(){
+  const had=reviewTtsState!=='idle'||Boolean(reviewTtsError)||getSpeakState()!=='idle';
+  clearReviewTtsState();
+  stopSpeak();
+  if(had&&ctx.cur==='review')redraw();
+}
 
 const KIND_LABELS={
   vocab:'Từ vựng',
@@ -1427,6 +1435,10 @@ function renderReviewActive(r){
       ${canSwitchFill?`<div><button type="button" class="btn sm" data-act="rtoggle_fill">Luyện gõ chữ cái còn thiếu</button></div>`:''}`;
   }
 
+    const rvLisNotice=item.kind==='listening'?`<div class="tts-disclosure sm" role="note" data-rv-tts-disclosure="1"><b>Âm thanh tổng hợp (Synthetic TTS · Web Speech API):</b> Audio ôn tập được phát trực tiếp bằng giọng đọc trình duyệt, không phải file thu âm TOEIC gốc.</div>${reviewTtsError?`<div class="tts-alert stack" style="gap:4px" role="alert" data-rv-tts-err="1" data-tts-err-code="${esc(reviewTtsErrorCode||'failed')}"><b>Không phát được âm thanh (TTS)</b><p class="sm">${esc(reviewTtsError)}</p><p class="sm mut">Lỗi phát audio không tính là trả lời sai. Hãy thử lại trên trình duyệt có hỗ trợ Web Speech TTS.</p><div><button type="button" class="btn p sm" data-act="rplay">↻ Thử phát lại</button></div></div>`:''}`:'';
+    const maskSourceTitle=item.kind==='listening'&&(item.part==='Part 1'||item.part==='Part 2')&&!r.answered;
+    const shownSourceTitle=maskSourceTitle?`${item.part||'Listening'} · Câu hỏi nghe hiểu`:item.sourceTitle;
+
   return `<div class="stack" style="max-width:680px;margin:auto">
     <div class="row sp sm">
       <b>Ôn tập · Đã xử lý ${doneUnique}/${totalUnique} mục (lượt ${r.cursor+1}/${r.queue.length})</b>
@@ -1439,8 +1451,9 @@ function renderReviewActive(r){
           <span class="badge topic-tag">${esc(kindLbl)}${item.part&&item.kind!=='part5'?` · ${esc(item.part)}`:''}</span>
           <span class="badge ${isRetry?'badge-warn':item.tier===1?'badge-err':item.tier===2?'badge-warn':item.tier===4?'badge-ok':''}">${esc(isRetry?'Làm lại câu chưa đúng':(item.tierLabel||'Ôn tập'))}</span>
         </div>
-        ${item.sourceTitle&&item.itemType!=='vocab'?`<span class="sm mut wrap">${esc(item.sourceTitle)}</span>`:''}
+        ${shownSourceTitle&&item.itemType!=='vocab'?`<span class="sm mut wrap" data-rv-source-title="1">${esc(shownSourceTitle)}</span>`:''}
       </div>
+      ${rvLisNotice}
       ${bodyHtml}
       ${feedbackBox}
       <p class="sm mut" style="margin:0"><b>Quy tắc SRS:</b> Sai: lùi bậc &amp; làm lại ngay trong phiên · Đúng: tăng bậc và giãn ngày ôn (${[0,1,3,7,14,30,60].join(' → ')} ngày).</p>
@@ -1548,6 +1561,7 @@ function prepareReviewQueueItems(rawItems, pool, preferFill=false){
 }
 
 export async function reviewStartWithFocus(opts={}, targetEl=null){
+  clearReviewTtsState();
   stopSpeak();
   const focusArg=typeof opts==='string'?opts:null;
   const focusObj=typeof opts==='object'&&opts?opts:(focusArg==='grammar'?{focusKind:'grammar'}:focusArg==='vocab'?{focusKind:'vocab'}:{});
@@ -1874,6 +1888,7 @@ function finishReviewSession(r){
 export function reviewSkip(){
   const r=rv();
   if(r.state!==states.ACTIVE)return;
+  clearReviewTtsState();
   stopSpeak();
   r.answered=false;
   r.lastResult=null;
@@ -1897,6 +1912,7 @@ export async function reviewContinue(targetEl=null){
     targetEl,
     lockSelector:'[data-act=rcont]',
     fn:async()=>{
+      clearReviewTtsState();
       stopSpeak();
       r.answered=false;
       r.lastResult=null;
@@ -1911,31 +1927,111 @@ export async function reviewContinue(targetEl=null){
     }
   });
 }
+function resolveReviewListeningSegments(item){
+  if(!item)return [];
+  if(Array.isArray(item.audioContextSegments)&&item.audioContextSegments.length){
+    const structured=item.audioContextSegments
+      .map(s=>({speaker:String(s?.speaker||''),voice:String(s?.voice||''),text:String(s?.text||'').trim()}))
+      .filter(s=>s.text);
+    if(structured.length)return structured;
+  }
+  if(Array.isArray(item.rawSegments)&&item.rawSegments.length){
+    const ctxTurns=item.context?parseDialogueTurns({text:item.context}):[];
+    const texts=item.rawSegments.map(t=>String(t||'').trim()).filter(Boolean);
+    if(texts.length){
+      return texts.map((text,idx)=>{
+        const matchedTurn=ctxTurns.length===texts.length?ctxTurns[idx]:null;
+        return {speaker:matchedTurn?.speaker||'',voice:matchedTurn?.voice||'',text};
+      });
+    }
+  }
+  if(typeof item.context==='string'&&item.context.trim()){
+    const parsed=parseDialogueTurns({text:item.context.trim()});
+    if(parsed.length)return parsed;
+  }
+  return [];
+}
 export function reviewPlayAudio(){
   const r=rv();
   const item=r.queue?.[r.cursor];
   if(!item)return;
-  if(item.itemType==='vocab'&&item.word){speakWord(item.word);return}
+  reviewTtsError='';reviewTtsErrorCode='';
+  if(item.itemType==='vocab'&&item.word){
+    reviewTtsState='loading';
+    speakWord(item.word,1,{
+      silentToast:true,
+      onStart:()=>{reviewTtsState='playing'},
+      onDone:()=>{reviewTtsState='completed'},
+      onErr:err=>{
+        reviewTtsState='failed';
+        reviewTtsError=err?.message||'Không thể phát âm từ vựng (TTS).';
+        reviewTtsErrorCode=err?.code||'synthesis_failed';
+        toast({type:'error',id:'rv-tts-err',title:'Không phát được audio',msg:reviewTtsError});
+        if(ctx.cur==='review')redraw();
+      }
+    });
+    return;
+  }
   if(item.kind==='listening'){
+    const segs=resolveReviewListeningSegments(item);
+    if(!segs.length){
+      reviewTtsState='failed';
+      reviewTtsErrorCode='missing_audio_context';
+      reviewTtsError='Mục ôn tập này thiếu dữ liệu ngữ cảnh audio gốc (Part 1–4) để phát lại đầy đủ.';
+      toast({type:'warning',id:'rv-tts-err',title:'Thiếu ngữ cảnh audio',msg:reviewTtsError});
+      if(ctx.cur==='review')redraw();
+      return;
+    }
     const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
-    const segs=(item.rawSegments||[]).map(t=>({text:t}));
-    const parts=segs.length
-      ?buildListeningAudioParts({part:item.part,segments:segs,questions:[item]},{includeDirections:false,includeExample:false,includeQuestions:true,perm})
-      :[{text:item.prompt,lang:'en-US'}];
-    if(parts.length)speakSequence(parts,1,{pauseMs:650});
-  }else if(item.prompt){
+    const parts=buildListeningAudioParts(
+      {part:item.part,segments:segs,questions:[item]},
+      {includeDirections:false,includeExample:false,includeDialogue:true,includeQuestions:true,perm}
+    );
+    if(!parts.length){
+      reviewTtsState='failed';
+      reviewTtsErrorCode='empty_queue';
+      reviewTtsError='Không thể tạo hàng đợi phát audio cho mục ôn tập này.';
+      toast({type:'error',id:'rv-tts-err',title:'Không phát được audio',msg:reviewTtsError});
+      if(ctx.cur==='review')redraw();
+      return;
+    }
+    reviewTtsState='loading';
+    const ok=speakSequence(parts,1,{
+      pauseMs:650,
+      silentToast:true,
+      onStart:()=>{reviewTtsState='playing';reviewTtsError='';reviewTtsErrorCode=''},
+      onDone:()=>{reviewTtsState='completed';reviewTtsError='';reviewTtsErrorCode='';if(ctx.cur==='review')redraw()},
+      onErr:err=>{
+        reviewTtsState='failed';
+        reviewTtsError=err?.message||'Không thể phát audio bằng giọng đọc trình duyệt (TTS).';
+        reviewTtsErrorCode=err?.code||'synthesis_failed';
+        toast({type:'error',id:'rv-tts-err',title:'Không phát được audio',msg:reviewTtsError});
+        if(ctx.cur==='review')redraw();
+      }
+    });
+    if(!ok&&reviewTtsState!=='failed'){
+      const sup=getTtsSupport();
+      reviewTtsState='failed';
+      reviewTtsErrorCode=!sup.supported?'unsupported':'init_failed';
+      reviewTtsError=!sup.supported?'Trình duyệt/thiết bị này không hỗ trợ Web Speech API (TTS).':'Không thể khởi tạo trình phát TTS.';
+      toast({type:'error',id:'rv-tts-err',title:'Không phát được audio',msg:reviewTtsError});
+      if(ctx.cur==='review')redraw();
+    }
+    return;
+  }
+  if(item.prompt){
     speakWord(item.prompt);
   }
 }
 export function reviewReveal(){const r=rv();r.rev=true;setSession('review',r);redraw()}
 export async function reviewNext(q){
-  const r=rv();stopSpeak();
+  const r=rv();clearReviewTtsState();stopSpeak();
   const qNum=Number(q);
   return await evaluateReviewAnswer(r,qNum>0,null,Number.isFinite(qNum)?qNum:null);
 }
-export function reviewDone(){const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
-export function reviewPause(){const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r);redraw()}}
-export function reviewSave(){const r=rv();if(r.state===states.ACTIVE){r.state=states.SAVED;setSession('review',r)}}
+export function reviewDone(){clearReviewTtsState();stopSpeak();const r=rv();r.state=states.COMPLETED;setSession('review',r);redraw()}
+export function reviewPause(){clearReviewTtsState();stopSpeak();const r=rv();if(r.state===states.ACTIVE){r.state=states.PAUSED;setSession('review',r);redraw()}}
+export function reviewSave(){clearReviewTtsState();stopSpeak();const r=rv();if(r.state===states.ACTIVE){r.state=states.SAVED;setSession('review',r)}}
 
 /* ================= Mock Test — Part 5 + TOEIC L&R 40/100/200 ================= */
 const MK_MODES=[
@@ -2065,7 +2161,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${curIdx+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${marked[curIdx]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" role="alert" aria-live="polite" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||getListeningQuestionText(q))}</h3>
     ${permFor(q,m,curIdx).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${ans[curIdx]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${ans[curIdx]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${curIdx?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${curIdx<total-1?'':'disabled'}>Sau →</button><button class="btn ${marked[curIdx]?'p':''}" data-act="mmark" style="margin-left:auto">${marked[curIdx]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -2517,7 +2613,9 @@ async function finalizeMock(m){
           isPart1:isPart1(q),
           questionId:q.id||'',
           questionIndex:qi,
-          rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined
+          rawSegments:Array.isArray(q._rawSegs)?q._rawSegs.map(s=>s?.text||''):undefined,
+          audioContextSegments:q._sec==='L'&&Array.isArray(q._rawSegs)?q._rawSegs.map(s=>({speaker:String(s?.speaker||''),voice:String(s?.voice||''),text:String(s?.text||'').trim()})).filter(s=>s.text):undefined,
+          audioSourceType:q._sec==='L'?'synthetic-tts':undefined
         },
         isRight
       });
@@ -2674,13 +2772,17 @@ export function mockPlay(opts={}){
   buddyEvent('listening_play');
   const ok=speakSequence(parts,1,{
     pauseMs:800,
+    silentToast:true,
     onDone:()=>{mkTtsState='idle';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},
-    onErr:()=>{mkTtsState='idle';mkTtsError='Không thể phát audio bằng giọng đọc trình duyệt (TTS).';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
+    onErr:err=>{mkTtsState='idle';mkTtsError=err?.message||'Không thể phát audio bằng giọng đọc trình duyệt (TTS).';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
   });
   if(!ok){
     mkTtsState='idle';
-    if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){
+    const sup=getTtsSupport();
+    if(!sup.supported){
       mkTtsError='Trình duyệt/thiết bị này không hỗ trợ phát audio TTS.';
+    }else if(!mkTtsError){
+      mkTtsError='Không thể khởi tạo trình phát TTS.';
     }
     buddyEvent('listening_stop');
   }

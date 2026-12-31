@@ -1,0 +1,368 @@
+{
+  "phase": "6C.3.8.18",
+  "title": "Listening L1 — Core Runtime Blocker Repairs & 42-Passage Parts 1–4 Pilot Preparation",
+  "mode": "CONTROLLED_IMPLEMENTATION_AND_PILOT_REVIEW_PREPARATION",
+  "targetBranch": "main",
+  "audioMode": "disclosed-synthetic-tts",
+  "datasetRevision": "2.96.8",
+  "swCacheVersion": "toeic-workspace-shell-v2.96.18-r27",
+  "inventory": {
+    "total": 337,
+    "approved": 0,
+    "verified": 0,
+    "reservePendingIndependentReview": 91,
+    "missing": 240,
+    "archivedDuplicate": 6,
+    "releaseUnlockedForLearners": false
+  },
+  "workstreams": {
+    "A_disclosedSyntheticTtsAndFaultHandling": {
+      "status": "PASS",
+      "files": [
+        "assets/js/modules/shared.js",
+        "assets/js/modules/content.js",
+        "assets/js/modules/learn.js",
+        "assets/js/modules/screens.js",
+        "assets/css/ux-polish.css"
+      ],
+      "checksVerified": [
+        "unsupported_SpeechSynthesisUtterance_alert",
+        "unsupported_window_speechSynthesis_alert",
+        "empty_getVoices_no_voices_watchdog_and_voiceschanged_retry",
+        "utterance_onerror_synthesis_failed_and_interrupted",
+        "route_leave_and_passage_switch_cancel",
+        "zero_score_or_completion_mutation_on_tts_failure",
+        "disclosed_synthetic_tts_notice_visible"
+      ]
+    },
+    "B_part2PreSubmitMask": {
+      "status": "PASS",
+      "activeLeakIdsCount": 39,
+      "excludedArchivedId": "lr-part2-56",
+      "activeLeakIds": [
+        "lr-part2-31", "lr-part2-32", "lr-part2-33", "lr-part2-34", "lr-part2-35",
+        "lr-part2-36", "lr-part2-37", "lr-part2-38", "lr-part2-39", "lr-part2-40",
+        "lr-part2-41", "lr-part2-42", "lr-part2-43", "lr-part2-44", "lr-part2-45",
+        "lr-part2-46", "lr-part2-47", "lr-part2-48", "lr-part2-49", "lr-part2-50",
+        "lr-part2-51", "lr-part2-52", "lr-part2-53", "lr-part2-54", "lr-part2-55",
+        "lr-part2-57", "lr-part2-58", "lr-part2-59", "lr-part2-60", "lr-part2-61",
+        "lr-part2-62", "lr-part2-63", "lr-part2-64", "lr-part2-65", "lr-part2-66",
+        "lr-part2-67", "lr-part2-68", "lr-part2-69", "lr-part2-70"
+      ],
+      "surfacesMasked": [
+        "listening_player_header",
+        "listening_select_dropdown",
+        "listening_choice_labels",
+        "listeningSpeakTitle",
+        "review_bank_card_header"
+      ],
+      "preservedFields": [
+        "segments[0].text",
+        "questions[].id",
+        "questions[].choices",
+        "questions[].answerIndex",
+        "questions[].explanation"
+      ]
+    },
+    "C1_part1VietnameseTranslations": {
+      "status": "PASS",
+      "updatedIdsCount": 8,
+      "records": [
+        {
+          "id": "part1-meeting-documents",
+          "segments": [
+            "Two employees are reviewing documents at a table.",
+            "A waiter is bringing a meal to the employees.",
+            "The people are waiting in line beside the door.",
+            "Several chairs have been stacked on the table."
+          ],
+          "transcriptTranslation": "A. Hai nhân viên đang xem lại tài liệu tại một chiếc bàn. B. Một người phục vụ đang mang bữa ăn đến cho các nhân viên. C. Mọi người đang xếp hàng bên cạnh cửa ra vào. D. Một vài chiếc ghế đã được xếp chồng lên bàn."
+        },
+        {
+          "id": "part1-warehouse-box",
+          "segments": [
+            "The worker is sweeping the warehouse floor.",
+            "A worker is organizing cartons on a warehouse shelf.",
+            "Some boxes are being loaded into a delivery van.",
+            "The shelves are being taken apart."
+          ],
+          "transcriptTranslation": "A. Người công nhân đang quét sàn nhà kho. B. Một công nhân đang sắp xếp các thùng carton trên kệ kho. C. Một số chiếc hộp đang được chất lên xe tải giao hàng. D. Các kệ hàng đang được tháo dỡ."
+        },
+        {
+          "id": "part1-technician-inspection",
+          "segments": [
+            "A customer is opening a window.",
+            "The equipment is being moved out of the room.",
+            "A technician is inspecting an air-conditioning unit outdoors.",
+            "A worker is painting the wall behind the unit."
+          ],
+          "transcriptTranslation": "A. Một khách hàng đang mở cửa sổ. B. Thiết bị đang được di chuyển ra khỏi phòng. C. Một kỹ thuật viên đang kiểm tra dàn máy điều hòa ngoài trời. D. Một công nhân đang sơn bức tường phía sau thiết bị."
+        },
+        {
+          "id": "part1-airport-suitcase",
+          "segments": [
+            "Passengers are boarding an aircraft by stairs.",
+            "A suitcase is being weighed at a counter.",
+            "The traveler is carrying several shopping bags.",
+            "A traveler is pulling a suitcase outside the terminal."
+          ],
+          "transcriptTranslation": "A. Hành khách đang lên máy bay bằng cầu thang. B. Một chiếc vali đang được cân tại quầy. C. Du khách đang xách nhiều túi mua sắm. D. Một du khách đang kéo vali bên ngoài nhà ga sân bay."
+        },
+        {
+          "id": "part1-presentation-room",
+          "segments": [
+            "A presentation screen has been set up at the front of the room.",
+            "The audience is leaving the conference room.",
+            "A speaker is writing on a glass window.",
+            "The chairs are arranged around a dining table."
+          ],
+          "transcriptTranslation": "A. Một màn hình trình chiếu đã được lắp đặt ở phía trước căn phòng. B. Khán giả đang rời khỏi phòng hội thảo. C. Một diễn giả đang viết lên cửa kính. D. Những chiếc ghế được sắp xếp xung quanh một bàn ăn."
+        },
+        {
+          "id": "part1-reception-plant",
+          "segments": [
+            "A customer is signing a delivery form.",
+            "A woman is watering a potted plant indoors.",
+            "The plant is being moved outside the building.",
+            "A receptionist is closing the window blinds."
+          ],
+          "transcriptTranslation": "A. Một khách hàng đang ký vào phiếu giao hàng. B. Một người phụ nữ đang tưới cây trong chậu ở trong nhà. C. Chậu cây đang được di chuyển ra bên ngoài tòa nhà. D. Một nhân viên lễ tân đang đóng rèm cửa sổ."
+        },
+        {
+          "id": "part1-restaurant-setting",
+          "segments": [
+            "A customer is paying the bill at the counter.",
+            "The tables are being carried out of the restaurant.",
+            "A restaurant employee is setting the table.",
+            "A chef is washing dishes in a sink."
+          ],
+          "transcriptTranslation": "A. Một khách hàng đang thanh toán hóa đơn tại quầy. B. Những chiếc bàn đang được khiêng ra khỏi nhà hàng. C. Một nhân viên nhà hàng đang bày biện bàn ăn. D. Một đầu bếp đang rửa bát đĩa trong bồn rửa."
+        },
+        {
+          "id": "part1-photocopier",
+          "segments": [
+            "A man is repairing a computer monitor.",
+            "The documents are being placed in a filing cabinet.",
+            "A woman is operating a paper shredder.",
+            "A person is operating a photocopier."
+          ],
+          "transcriptTranslation": "A. Một người đàn ông đang sửa màn hình máy tính. B. Các tài liệu đang được cất vào tủ hồ sơ. C. Một người phụ nữ đang vận hành máy hủy giấy. D. Một người đang vận hành máy photocopy."
+        }
+      ]
+    },
+    "C2_part3TranscriptPairing": {
+      "status": "PASS",
+      "fixedFailingCount": 35,
+      "totalActivePart3Aligned": 68,
+      "cohorts": {
+        "dashDelimited": ["mega-part3-01", "mega-part3-02", "mega-part3-03"],
+        "newlineDelimited": [
+          "lr-part3-51", "lr-part3-52", "lr-part3-55", "lr-part3-56", "lr-part3-57",
+          "lr-part3-59", "lr-part3-60", "lr-part3-61", "lr-part3-62", "lr-part3-63",
+          "lr-part3-66", "lr-part3-67", "lr-part3-68", "lr-part3-69", "lr-part3-70",
+          "lr-part3-71", "lr-part3-72", "lr-part3-76", "lr-part3-77", "lr-part3-78",
+          "lr-part3-79", "lr-part3-80", "lr-part3-81"
+        ],
+        "inlineSpeakerDelimited": [
+          "lr-part3-550-01", "lr-part3-550-03", "lr-part3-550-04", "lr-part3-550-05",
+          "lr-part3-550-06", "lr-part3-550-07", "lr-part3-550-08", "lr-part3-550-09",
+          "lr-part3-550-10"
+        ]
+      },
+      "sourceTextModified": false
+    },
+    "D_reviewBankAudioContext": {
+      "status": "PASS",
+      "files": [
+        "assets/js/modules/review-bank.js",
+        "assets/js/modules/content.js",
+        "assets/js/modules/learn.js",
+        "assets/js/modules/screens.js"
+      ],
+      "caps": {
+        "contextMaxChars": 2400,
+        "rawSegmentsMaxCount": 12,
+        "rawSegmentMaxChars": 1200
+      },
+      "fallbackChain": [
+        "audioContextSegments",
+        "rawSegments",
+        "legacyContextParseDialogueTurns",
+        "explicitMissingAudioContextError"
+      ]
+    }
+  },
+  "checksums": {
+    "modified": {
+      "assets/js/modules/shared.js": {
+        "bytes": 49178,
+        "sha1": "69b85e020ea4a369d0838a773a7456e7b7adfafc",
+        "sha256": "dd1447392fcdaf2bdd43886ce736aa20e3a6248c8b2cc3162a901969e27deaf5"
+      },
+      "assets/js/modules/content.js": {
+        "bytes": 120600,
+        "sha1": "6cbf88f1b51c9c7cb0ad41ad2afe5d994f4a75d2",
+        "sha256": "fb2d63f2d11ed5127633d59472c3bd2c2bd3717d2d5047bffd9303936fb245cf"
+      },
+      "assets/js/modules/review-bank.js": {
+        "bytes": 58057,
+        "sha1": "4e6b0b508bf6e6ecfc7dcc15117f1ae597f4d2e2",
+        "sha256": "42c28020a6ce0ced62005be8650628b0d199b0797df9f86c46ce8a8d712b28d7"
+      },
+      "assets/js/modules/learn.js": {
+        "bytes": 146561,
+        "sha1": "c81d3303d9d7377c95db8700105a29970300353d",
+        "sha256": "d6aa72b00375d562257c84dd2d4c51b8ab5a9e9185c841c033cbf16cad34ab38"
+      },
+      "assets/js/modules/screens.js": {
+        "bytes": 57327,
+        "sha1": "3e6f125e75890f4f69b3699537e6c2b0c1f9edcc",
+        "sha256": "bd05ffd854e530997cf146126f062ce0359123dd5eac921be9e63958c76d3d96"
+      },
+      "assets/css/ux-polish.css": {
+        "bytes": 9390,
+        "sha1": "e2ffd290d3a44b584c6b8f9e79a806f146607884",
+        "sha256": "ce75d4538107b008d5034e9b965acdf1ee57a2cf1b680add578c45ab7702e2ab"
+      },
+      "data/listening/listening-library-2.96.8.json": {
+        "preBytes": 1303996,
+        "preSha1": "bb321fb7ceba985f58206a242f3d1aa0d8ed2983",
+        "preSha256": "f68eb857cf93cec6f55789c62eb4394dcaa89607d5f485130fec53ce2589f386",
+        "bytes": 1305075,
+        "sha1": "fde56784a521f117d939cc7e53f035e285556989",
+        "sha256": "c2ae224a540551a910a9e50e5ef8ff478afa8662634f7bbe791e20aa298effb3"
+      },
+      "data/manifest.json": {
+        "preBytes": 158044,
+        "preSha256": "362ba641730122d87952991db74028c6ebb22490d2e658734e992556e1e",
+        "bytes": 158044,
+        "sha1": "bd5d3ce6574f3e25fd77864d3c7f849cde44707b",
+        "sha256": "50a7602d1a00eaace3bdc11f9ac21b981601090fc7ec591eec87deffea75b88c"
+      },
+      "qa/test_phase6c3_8_18_listening_l1.mjs": {
+        "bytes": 37565,
+        "sha1": "5d88e161bac6c3bc00a8f78798c5d6d88ea61b11",
+        "sha256": "5282569284f60a1663cd2ba3ba6c688ce638cdf1cf57c584d451af4890d9fc68"
+      }
+    },
+    "protectedUnchanged": {
+      "sw.js": {
+        "bytes": 3080,
+        "sha1": "498bd3ef63374a70a80e142179997f895ad90453",
+        "sha256": "5371d47bd4d0a2a0bc9d928dfa1b3946bd22e657e644165b8565ebadcc3ae615"
+      },
+      "data/listening/listening-library.json": {
+        "bytes": 1084424,
+        "sha1": "4cae3f84a52b658cce25d2c8868cea9659c1dda3",
+        "sha256": "23f2ec69f7fdc2dbbb0c22ff9b25849328f5c7e21cf2b13b04f9db3f23283359"
+      },
+      "data/listening/listening-library-2.96.7.json": {
+        "bytes": 1270612,
+        "sha1": "8fe3bfff805544dfb4dfed0beaf490e8a9fcc115",
+        "sha256": "b7287e0ee005e8a680a836ab185aa769026057f3fd04e0b10a052e9485b97e35"
+      },
+      "assets/js/data/loader.js": {
+        "bytes": 44453,
+        "sha1": "de9872903c7a4d56e53be2e8709eab3d11d5c1d5",
+        "sha256": "80488e063188e3c1e8f17002fb54e33034a7945119e7a7e6d371ec1d72ed0a0e"
+      }
+    },
+    "updatedQaHashGuards": {
+      "dataTreeSha256": {
+        "old": "cab826958ba6d14ffb656e44ae28954eccddaa62d9f9ebf6c08ad5523806ab39",
+        "new": "8f967b7b68fa12b0899e3127596cfb5d40a01d08f83a2e6121a2d49744508e82",
+        "files": ["qa/verify_data_integrity.mjs"]
+      },
+      "listeningDirSha256": {
+        "old": "3acd1fe022c2b47262c2a44b785837c4dda6118ecdf0b13ff368e202d9942a28",
+        "new": "f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28",
+        "files": [
+          "qa/test_phase5_vocabulary.mjs",
+          "qa/test_phase6a_part5.mjs",
+          "qa/test_phase6b1_reading_pilot.mjs",
+          "qa/test_phase6b2_reading_batch1.mjs",
+          "qa/test_phase6b3_reading_batch2.mjs",
+          "qa/test_phase6b4_reading_batch3.mjs",
+          "qa/test_phase6b5_reading_batch4.mjs",
+          "qa/test_phase6b6_reading_batch5.mjs",
+          "qa/test_phase6b7_reading_final.mjs"
+        ]
+      },
+      "manifestAnd2968Sha1": {
+        "files": [
+          "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+          "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs"
+        ]
+      }
+    }
+  },
+  "pilotReviewPackage": {
+    "status": "PREPARED_LOCKED_PENDING_REVIEW",
+    "passageCount": 42,
+    "questionCount": 86,
+    "mockEligibleCount": 86,
+    "minExplanationChars": 64,
+    "partBreakdown": {
+      "Part 1": 8,
+      "Part 2": 12,
+      "Part 3": 12,
+      "Part 4": 10
+    },
+    "passages": [
+      { "id": "part1-meeting-documents", "part": "Part 1", "topic": "Office & Administration", "title": "Reviewing documents at a meeting", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 227 },
+      { "id": "part1-warehouse-box", "part": "Part 1", "topic": "Warehouse & Shipping", "title": "Organizing warehouse inventory", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 153 },
+      { "id": "part1-technician-inspection", "part": "Part 1", "topic": "Facilities Maintenance", "title": "Inspecting an outdoor air conditioner", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 165 },
+      { "id": "part1-airport-suitcase", "part": "Part 1", "topic": "Travel & Airport", "title": "Walking outside an airport terminal", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 216 },
+      { "id": "part1-presentation-room", "part": "Part 1", "topic": "Meetings & Presentations", "title": "Preparing a conference room", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 235 },
+      { "id": "part1-reception-plant", "part": "Part 1", "topic": "Office & Administration", "title": "Watering a potted plant", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 208 },
+      { "id": "part1-restaurant-setting", "part": "Part 1", "topic": "Restaurant & Hospitality", "title": "Setting a restaurant table", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 194 },
+      { "id": "part1-photocopier", "part": "Part 1", "topic": "Office & Administration", "title": "Operating a photocopier", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 219 },
+      { "id": "part2-report-deadline", "part": "Part 2", "topic": "Office & Scheduling", "title": "A report deadline", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 146 },
+      { "id": "part2-meeting-room", "part": "Part 2", "topic": "Meetings & Communication", "title": "Changing a meeting room", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 108 },
+      { "id": "part2-visitor-badge", "part": "Part 2", "topic": "Office & Administration", "title": "Visitor badge pickup", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 147 },
+      { "id": "part2-invoice-approval", "part": "Part 2", "topic": "Finance & Accounting", "title": "Invoice approval status", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 124 },
+      { "id": "part2-training-date", "part": "Part 2", "topic": "Training & Development", "title": "Training date proposal", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 110 },
+      { "id": "part2-database-owner", "part": "Part 2", "topic": "Customer Service", "title": "Client database owner", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 126 },
+      { "id": "part2-printer-arrival", "part": "Part 2", "topic": "Office & Administration", "title": "Replacement printer arrival", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 78 },
+      { "id": "part2-seat-preference", "part": "Part 2", "topic": "Travel & Transportation", "title": "Airline seat preference", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 71 },
+      { "id": "part2-room-unavailable", "part": "Part 2", "topic": "Meetings & Events", "title": "Conference room availability", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 172 },
+      { "id": "part2-workshop-copies", "part": "Part 2", "topic": "Training & Development", "title": "Workshop copy count", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 80 },
+      { "id": "part2-sales-figures", "part": "Part 2", "topic": "Sales & Marketing", "title": "Updated sales figures", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 81 },
+      { "id": "part2-wrong-branch", "part": "Part 2", "topic": "Shipping & Logistics", "title": "Shipment to the wrong branch", "editorialStatus": null, "questionCount": 1, "mockEligibleCount": 1, "minExplanationChars": 91 },
+      { "id": "part3-shipping-delay", "part": "Part 3", "topic": "Shipping & Logistics", "title": "A delayed shipment", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 83 },
+      { "id": "part3-business-trip", "part": "Part 3", "topic": "Travel & Transportation", "title": "Arranging a business trip", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 64 },
+      { "id": "part3-budget-review", "part": "Part 3", "topic": "Business & Workplace", "title": "Reviewing the quarterly budget", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 65 },
+      { "id": "part3-interview-arrangement", "part": "Part 3", "topic": "Business & Workplace", "title": "Arranging a job interview", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 71 },
+      { "id": "part3-software-upgrade", "part": "Part 3", "topic": "Business & Workplace", "title": "Preparing for a software upgrade", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 85 },
+      { "id": "part3-client-presentation", "part": "Part 3", "topic": "Sales & Marketing", "title": "Preparing a client presentation", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 71 },
+      { "id": "part3-procurement-quotation", "part": "Part 3", "topic": "Procurement & Supply", "title": "Following up on a supplier quotation", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 71 },
+      { "id": "part3-hotel-reservation", "part": "Part 3", "topic": "Travel & Hospitality", "title": "Changing a hotel reservation", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 82 },
+      { "id": "part3-marketing-campaign", "part": "Part 3", "topic": "Sales & Marketing", "title": "Coordinating a marketing campaign", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 77 },
+      { "id": "part3-elevator-maintenance", "part": "Part 3", "topic": "Facilities & Maintenance", "title": "Scheduling elevator maintenance", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 75 },
+      { "id": "mega-part3-04", "part": "Part 3", "topic": "Office", "title": "Printer jam and IT ticket", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 323 },
+      { "id": "lr-part3-05", "part": "Part 3", "topic": "Purchasing", "title": "Ordering office furniture", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 312 },
+      { "id": "mega-part4-01", "part": "Part 4", "topic": "Travel", "title": "Airport boarding announcement", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 317 },
+      { "id": "mega-part4-02", "part": "Part 4", "topic": "Retail", "title": "Store closing announcement", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 285 },
+      { "id": "mega-part4-03", "part": "Part 4", "topic": "Healthcare", "title": "Voicemail about dental appointment", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 316 },
+      { "id": "mega-part4-04", "part": "Part 4", "topic": "Operations", "title": "Factory tour welcome speech", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 300 },
+      { "id": "lr-part4-05", "part": "Part 4", "topic": "Healthcare", "title": "Recorded message for clinic hours", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 292 },
+      { "id": "lr-part4-07", "part": "Part 4", "topic": "Travel", "title": "Train station platform announcement", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 308 },
+      { "id": "lr-part4-08", "part": "Part 4", "topic": "HR", "title": "Staff meeting announcement on wellness benefit", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 298 },
+      { "id": "lr-part4-09", "part": "Part 4", "topic": "Events", "title": "Museum audio tour introduction", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 331 },
+      { "id": "lr-part4-10", "part": "Part 4", "topic": "Food & Events", "title": "Voicemail about catering delivery", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 256 },
+      { "id": "lr-part4-11", "part": "Part 4", "topic": "Shopping", "title": "Radio ad for office furniture outlet", "editorialStatus": null, "questionCount": 3, "mockEligibleCount": 3, "minExplanationChars": 259 }
+    ]
+  },
+  "verification": {
+    "verifyDataIntegrity": "PASS",
+    "testPhase6c3818ListeningL1": "PASS",
+    "testPhase6c373PostCutoverE2e": "PASS",
+    "packageJsonQa28Suites": "PASS (28/28)"
+  },
+  "pending": [
+    "DEC-09 second-person semantic + TTS spot-check review of the 42-passage Pilot Review Package",
+    "Explicit owner sign-off to promote the 42 pilot passages to approved (unlocking #/listening and lr40)",
+    "Git commit and push to remote main, CI run, and GitHub Pages deployment",
+    "Post-MVP Phase L2/L3 media pipeline and deferred Vocabulary enrichment"
+  ]
+}

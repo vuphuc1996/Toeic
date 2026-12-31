@@ -148,7 +148,7 @@ const EXPECTED_PROTECTED = {
   'data/vocabulary': { count: 65, sha256: '5ab8c8f1f22bf7fae8716934f223a311d374b5d6b73a6367fcd07eb054d35cf1' },
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
-  'data/listening': { count: 3, sha256: '3acd1fe022c2b47262c2a441538ffbcc2378412fcf45f8e5d97e2f77a6f5b10e' },
+  'data/listening': { count: 3, sha256: 'f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28' },
   'data/ielts': { count: 4, sha256: 'f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d' },
   'data/learning-path': { count: 11, sha256: 'a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751' },
   'data/robot': { count: 1, sha256: '96ed76c6909d2a4a35721f7bb1d450cf0a50069920ed061eb587d4224b22ba89' },

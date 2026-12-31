@@ -254,3 +254,10 @@ body{
 .item[data-status=ok][aria-current=true]{background:var(--ok-bg);border-color:var(--ok-bd)}
 .item[data-status=warn][aria-current=true]{background:var(--warn-bg);border-color:var(--warn-bd)}
 .item[data-status=err][aria-current=true]{background:var(--err-bg);border-color:var(--err-bd)}
+
+/* Listening L1: Disclosed Synthetic TTS UI, accessible summary targets (>=44px), and error alerts */
+.lis-summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tts-disclosure{background:#f2f6ff;border:1px solid #d4e2fc;border-left:4px solid var(--blue);border-radius:12px;padding:10px 12px}
+.tts-status-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#fafcff}
+.tts-alert{background:var(--err-bg);border:1px solid var(--err-bd);border-left:4px solid var(--err);border-radius:12px;padding:10px 12px;color:var(--ink)}
+

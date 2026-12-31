@@ -73,7 +73,7 @@ function readBank(){
 
 const STRING_SNAPSHOT_KEYS=[
   'kind','sourceId','sourceTitle','grammarCategory','grammarLevel','topic','cefr','pos',
-  'prompt','explanation','answerExplanation','singleAnswerReason','grammarRule','tip','context','part','photo','questionId','fingerprint','legacySrsKey',
+  'prompt','explanation','answerExplanation','singleAnswerReason','grammarRule','tip','context','part','photo','questionId','fingerprint','legacySrsKey','audioSourceType',
   'wordId','word','phonetic','meaning','definition'
 ];
 
@@ -82,12 +82,19 @@ function cleanSnapshot(snapshot={}){
   for(const key of STRING_SNAPSHOT_KEYS){
     const value=snapshot[key];
     if(value===undefined||value===null)continue;
-    if(typeof value==='string')out[key]=value.slice(0,key==='context'?1800:1200);
+    if(typeof value==='string')out[key]=value.slice(0,key==='context'?2400:1200);
   }
   if(Array.isArray(snapshot.choices))out.choices=snapshot.choices.slice(0,8).map(x=>String(x).slice(0,300));
   const srcChoiceExps=Array.isArray(snapshot.choiceExplanations)?snapshot.choiceExplanations:(Array.isArray(snapshot.optionExplanations)?snapshot.optionExplanations:null);
   if(srcChoiceExps)out.choiceExplanations=srcChoiceExps.slice(0,8).map(x=>String(x||'').slice(0,400));
-  if(Array.isArray(snapshot.rawSegments))out.rawSegments=snapshot.rawSegments.slice(0,8).map(x=>String(x).slice(0,300));
+  if(Array.isArray(snapshot.rawSegments))out.rawSegments=snapshot.rawSegments.slice(0,12).map(x=>String(x).slice(0,1200));
+  if(Array.isArray(snapshot.audioContextSegments)){
+    out.audioContextSegments=snapshot.audioContextSegments.slice(0,12).map(s=>({
+      speaker:String(s?.speaker||'').slice(0,80),
+      voice:String(s?.voice||'').slice(0,32),
+      text:String(s?.text||'').slice(0,1200)
+    })).filter(s=>s.text);
+  }
   if(Number.isInteger(snapshot.answerIndex))out.answerIndex=snapshot.answerIndex;
   if(Number.isInteger(snapshot.questionIndex)&&snapshot.questionIndex>=0)out.questionIndex=snapshot.questionIndex;
   if(Number.isInteger(snapshot.contentVersion)&&snapshot.contentVersion>=1)out.contentVersion=snapshot.contentVersion;
@@ -323,6 +330,8 @@ export function buildUnifiedReviewQueue(progress={}, vocabList=[], opts={}){
       photo:q.photo||'',
       isPart1:!!q.isPart1,
       rawSegments:Array.isArray(q.rawSegments)?clone(q.rawSegments):null,
+      audioContextSegments:Array.isArray(q.audioContextSegments)?clone(q.audioContextSegments):null,
+      audioSourceType:q.audioSourceType||'',
       fingerprint:q.fingerprint||questionFingerprint(q),
       box:Number(q.box)||0,
       due:Number(q.due)||0,
