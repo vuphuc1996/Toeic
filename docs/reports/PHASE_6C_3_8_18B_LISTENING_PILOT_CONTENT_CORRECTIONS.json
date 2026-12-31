@@ -1,0 +1,426 @@
+{
+  "phase": "PHASE 6C.3.8.18B",
+  "title": "LISTENING PILOT CONTENT CORRECTIONS — 2 P1 + 6 P2 FINDINGS",
+  "mode": "CONTROLLED_CONTENT_CORRECTION",
+  "status": "COMPLETE_CORRECTIONS_APPLIED_AND_VALIDATED",
+  "targetBranch": "main",
+  "completedDate": "2026-12-31",
+  "independenceStatus": "NOT_INDEPENDENT",
+  "independenceLimitation": "Corrections and QA validation executed in the same agent/model context as Phase 6C.3.8.18 and 18A. This does NOT constitute independent second-person content approval, owner approval, or release authorization.",
+  "ownerApproval": "PENDING",
+  "independentSecondPersonReview": "PENDING",
+  "listeningReleaseGate": "LOCKED",
+  "targetAllowlist": {
+    "authorizedPassageIds": [
+      "part3-hotel-reservation",
+      "part1-photocopier",
+      "part1-reception-plant",
+      "part2-sales-figures",
+      "part2-wrong-branch",
+      "part3-business-trip",
+      "part3-client-presentation"
+    ],
+    "authorizedQuestionIds": [
+      "listening:part3-hotel-reservation:2",
+      "listening:part2-sales-figures:1",
+      "listening:part2-wrong-branch:1",
+      "listening:part3-client-presentation:3"
+    ],
+    "modifiedDatasetPassageIds": [
+      "part2-sales-figures",
+      "part2-wrong-branch",
+      "part3-business-trip",
+      "part3-client-presentation",
+      "part3-hotel-reservation"
+    ],
+    "unchangedAuthorizedPassageIds": {
+      "part1-photocopier": "NOT_APPLICABLE_TO_ATTRIBUTION_FIELD",
+      "part1-reception-plant": "VERIFIED_NO_CHANGE"
+    },
+    "modifiedQuestionIds": [
+      "listening:part3-hotel-reservation:2",
+      "listening:part2-sales-figures:1",
+      "listening:part2-wrong-branch:1",
+      "listening:part3-client-presentation:3"
+    ],
+    "uniqueAuthorizedPassages": 7,
+    "uniqueModifiedDatasetPassages": 5,
+    "uniqueAuthorizedQuestions": 4,
+    "uniqueModifiedDatasetQuestionEntries": 3,
+    "noteOnPart2WrongBranch": "listening:part2-wrong-branch:1 is the sole question of part2-wrong-branch; the edited field is passage-level transcriptTranslation.",
+    "changedListeningDataFiles": 1,
+    "changedDatasetFields": 8,
+    "outOfScopeChanges": 0
+  },
+  "summaryCounts": {
+    "p1Total": 2,
+    "p1Resolved": 2,
+    "p2Total": 6,
+    "p2Resolved": 4,
+    "p2NotApplicableToAttributionField": 1,
+    "p2VerifiedNoChange": 1,
+    "remainingBlockers": 0
+  },
+  "findings": [
+    {
+      "id": "F-P1-01",
+      "severity": "P1_MAJOR",
+      "part": "Part 3",
+      "passageId": "part3-hotel-reservation",
+      "questionId": null,
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "segments[2].text",
+          "before": "Excellent. Could you also arrange a late checkout on Friday? His airport transfer is not scheduled until two in the afternoon.",
+          "after": "Excellent. Could you also arrange a late checkout on Thursday? His airport transfer is not scheduled until two in the afternoon."
+        },
+        {
+          "fieldPath": "transcriptTranslation",
+          "before": "Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Sáu giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email.",
+          "after": "Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Năm giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email."
+        }
+      ],
+      "rationale": "Keeping segments[0] anchored at \"Thursday evening\" (one additional night, Wednesday night) and aligning Turn 3 late checkout from \"Friday\" to \"Thursday\" (EN) and \"thứ Sáu\" to \"thứ Năm\" (VI) eliminates the chronological contradiction with the 2:00 P.M. airport transfer and Thursday evening return flight."
+    },
+    {
+      "id": "F-P1-02",
+      "severity": "P1_MAJOR",
+      "part": "Part 3",
+      "passageId": "part3-hotel-reservation",
+      "questionId": "listening:part3-hotel-reservation:2",
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "questions[1].choices[0]",
+          "before": "The room number",
+          "after": "The departure date"
+        }
+      ],
+      "rationale": "Turn 2 says \"The same room is available\", leaving \"The room number\" arguably defensible. \"The departure date\" is explicitly changed in Turn 1 (return flight moved, extending the stay by one night), making answerIndex 2 (\"The corporate rate\") uniquely defensible. Choice order, answerIndex, choiceIds, and explanation preserved."
+    },
+    {
+      "id": "F-P2-01",
+      "severity": "P2_MINOR",
+      "part": "Part 1",
+      "passageId": "part1-photocopier",
+      "questionId": null,
+      "disposition": "NOT_APPLICABLE_TO_ATTRIBUTION_FIELD",
+      "fieldsChanged": [],
+      "attributionInspection": {
+        "file": "assets/listening/ATTRIBUTION.csv",
+        "line": 9,
+        "header": "question_id,filename,photographer,source_page,direct_download,license,visual_match,editorial_note,source_type,provider,usage_basis,created_on",
+        "columnInspected": "editorial_note (column 8)",
+        "valueInFile": "Correct spoken statement D is now “An employee is operating a photocopier.” Answer index and choice IDs are unchanged.",
+        "datasetSegmentText": "A person is operating a photocopier.",
+        "renderedInRuntime": false,
+        "legalAttributionColumnsUntouched": true,
+        "immutableBaselinePinCount": 31,
+        "assetsDirSha256Preserved": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+      },
+      "rationale": "editorial_note is internal provenance/audit metadata inside assets/listening/ATTRIBUTION.csv (never rendered as learner-facing caption or alt-text in runtime code). It is also part of the assets/listening/** SHA-256 baseline (e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1) pinned across 31 QA suites. Left untouched to preserve provenance integrity and avoid unnecessary churn across unrelated QA suites. Dataset statement D remains \"A person is operating a photocopier.\""
+    },
+    {
+      "id": "F-P2-02",
+      "severity": "P2_MINOR",
+      "part": "Part 1",
+      "passageId": "part1-reception-plant",
+      "questionId": null,
+      "disposition": "VERIFIED_NO_CHANGE",
+      "fieldsChanged": [],
+      "rationale": "Direct inspection of assets/listening/part1-reception-plant.jpg confirms a woman watering a potted plant indoors against a black studio wall with white building cutouts (no reception desk). The current dataset title \"Watering a potted plant\" contains no \"reception\" reference, is clear and accurate, and matches other Part 1 title conventions (\"Operating a photocopier\", \"Setting a restaurant table\", \"Preparing a conference room\")."
+    },
+    {
+      "id": "F-P2-03",
+      "severity": "P2_MINOR",
+      "part": "Part 2",
+      "passageId": "part2-sales-figures",
+      "questionId": "listening:part2-sales-figures:1",
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "questions[0].choices[2]",
+          "before": "The latest figures are higher than last year?",
+          "after": "The latest figures are higher than last year."
+        }
+      ],
+      "rationale": "Distractor C is a declarative statement and erroneously ended with a question mark. Corrected trailing \"?\" to \".\" while preserving wording, choice order, answerIndex 0, and choiceIds."
+    },
+    {
+      "id": "F-P2-04",
+      "severity": "P2_MINOR",
+      "part": "Part 2",
+      "passageId": "part2-wrong-branch",
+      "questionId": "listening:part2-wrong-branch:1",
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "transcriptTranslation",
+          "before": "Tại sao lô hàng lại được gửi nhầm đến chi nhánh?",
+          "after": "Tại sao lô hàng lại bị gửi đến nhầm chi nhánh?"
+        }
+      ],
+      "rationale": "Refines Vietnamese phrasing so \"to the wrong branch\" maps naturally and accurately to \"bị gửi đến nhầm chi nhánh\". English prompt, choices, answerIndex 2, explanation, and question ID preserved."
+    },
+    {
+      "id": "F-P2-05",
+      "severity": "P2_MINOR",
+      "part": "Part 3",
+      "passageId": "part3-business-trip",
+      "questionId": null,
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "segments[2].text",
+          "before": "Does it provide transportation to the airport? Our flight arrives quite late.",
+          "after": "Does it provide transportation from the airport? Our flight arrives quite late."
+        },
+        {
+          "fieldPath": "transcriptTranslation",
+          "before": "Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đưa đón sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng.",
+          "after": "Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đón từ sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng."
+        }
+      ],
+      "rationale": "Because the speaker explains \"Our flight arrives quite late.\", the hotel shuttle direction is pickup from the airport to the hotel. Both English (\"from the airport\") and Vietnamese (\"đón từ sân bay\") now match unambiguously."
+    },
+    {
+      "id": "F-P2-06",
+      "severity": "P2_MINOR",
+      "part": "Part 3",
+      "passageId": "part3-client-presentation",
+      "questionId": "listening:part3-client-presentation:3",
+      "disposition": "RESOLVED",
+      "fieldsChanged": [
+        {
+          "fieldPath": "questions[2].question",
+          "before": "What does the man plan to add to the slides?",
+          "after": "What does the man agree to do?"
+        }
+      ],
+      "rationale": "All four options are verb phrases and choice C begins with \"Add\". Updating only the stem to \"What does the man agree to do?\" ensures grammatical parallelism, preserves answerIndex 2, preserves all four choices, and aligns cleanly with the existing Vietnamese explanation (\"Anh ấy đồng ý bổ sung...\")."
+    }
+  ],
+  "pilotRegression": {
+    "pilotPassages": 42,
+    "pilotQuestions": 86,
+    "part1ImagesVerified": 8,
+    "part2Leak39Overlap": 0,
+    "part2Leak39ExhaustiveDomPass": "PASS (39 Part 2 passages verified in Phase 18 L1 test)",
+    "part3PilotTranscriptAlignment": "12/12 aligned 1-to-1",
+    "part3ExhaustiveDomPass": "PASS (35 Part 3 passages verified in Phase 18 L1 test)",
+    "part4Reviewed": "10/10",
+    "answerKeyDistribution": {
+      "Part 1": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "Part 2": [
+        6,
+        3,
+        3
+      ],
+      "Part 3": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "Part 4": [
+        8,
+        6,
+        8,
+        8
+      ]
+    }
+  },
+  "verification": {
+    "build": "PASS (compile_applet: Build succeeded)",
+    "lint": "PASS (LINT_PASS runtimeFilesChecked=25 qaFilesChecked=72 coreJsonChecked=5 warnings=0 errors=0)",
+    "dataIntegrity": {
+      "status": "PASS",
+      "dataTreeFileCount": 92,
+      "dataTreeSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+      "manifestIntegrityEntries": 91,
+      "manifestIntegrityMatches": 91,
+      "manifestSelfExcluded": true,
+      "audioCount": 13,
+      "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "phase18L1Test": "ALL_PHASE_6C3_8_18_L1_PASS (8 Part 1 + 39 Part 2 + 35 Part 3 exhaustive DOM pass, Review Bank context, TTS error handling, responsive 1366/768/390)",
+    "postCutoverE2e": "PASS (importBackup A–F, mockWrong, finalizeMock, storageSafety)",
+    "packageJsonQaSuites": "28/28 PASS (note: test_phase6c3_8_8 hit one transient typing flakiness on parallel run and passed cleanly when rerun standalone)",
+    "unrelatedHistoricalTestNote": "qa/test_phase6c3_8_5_wave_a_content_correctness.mjs fails on a historical SW r25 assertion (unrelated to Phase 18B; sw.js remains r27)."
+  },
+  "governancePreservation": {
+    "totalPassages": 337,
+    "approved": 0,
+    "verified": 0,
+    "reservePendingIndependentReview": 91,
+    "missingApproval": 240,
+    "archivedDuplicate": 6,
+    "runtimeCodeModified": false,
+    "swVersion": "toeic-workspace-shell-v2.96.18-r27",
+    "swModified": false,
+    "attributionCsvModified": false,
+    "learnerDataModified": false,
+    "srsIdentitiesModified": false,
+    "governanceStatesModified": false,
+    "listeningUnlockedForLearners": false
+  },
+  "checksums": {
+    "before": {
+      "data/listening/listening-library-2.96.8.json": {
+        "bytes": 1305075,
+        "sha1": "fde56784a521f117d939cc7e53f035e285556989",
+        "sha256": "c2ae224a540551a910a9e50e5ef8ff478afa8662634f7bbe791e20aa298effb3"
+      },
+      "data/manifest.json": {
+        "bytes": 158044,
+        "sha1": "bd5d3ce6574f3e25fd77864d3c7f849cde44707b",
+        "sha256": "50a7602d1a00eaace3bdc11f9ac21b981601090fc7ec591eec87deffea75b88c"
+      },
+      "sw.js": {
+        "bytes": 3080,
+        "sha1": "498bd3ef63374a70a80e142179997f895ad90453",
+        "sha256": "5371d47bd4d0a2a0bc9d928dfa1b3946bd22e657e644165b8565ebadcc3ae615"
+      },
+      "assets/listening/ATTRIBUTION.csv": {
+        "bytes": 7406,
+        "sha1": "a55713954c4fc55c8a4824bf1464576c24495640",
+        "sha256": "994c7c2544ec570f3b87aff6c2f4eeab1a8f3fc6148d3235274ab8d3d9c2096a"
+      }
+    },
+    "after": {
+      "data/listening/listening-library-2.96.8.json": {
+        "bytes": 1305063,
+        "sha1": "b1ee2b2e31b9c74c756b34da8363395c9a154648",
+        "sha256": "615939202b43a7b1a8c89a171657fdae8f4c793f171810140ef28e57d379da24"
+      },
+      "data/manifest.json": {
+        "bytes": 158044,
+        "sha1": "90e793c2b9428a795f9ce92541e006f6622e764e",
+        "sha256": "a0f422243d8f8f9db045c83b97d31ffa0787154f5d2425e576a8d093cb59cd8c"
+      },
+      "assets/listening/ATTRIBUTION.csv": {
+        "bytes": 7406,
+        "sha1": "a55713954c4fc55c8a4824bf1464576c24495640",
+        "sha256": "994c7c2544ec570f3b87aff6c2f4eeab1a8f3fc6148d3235274ab8d3d9c2096a"
+      },
+      "sw.js": {
+        "bytes": 3080,
+        "sha1": "498bd3ef63374a70a80e142179997f895ad90453",
+        "sha256": "5371d47bd4d0a2a0bc9d928dfa1b3946bd22e657e644165b8565ebadcc3ae615"
+      }
+    },
+    "dataListeningDirBefore": {
+      "count": 3,
+      "sha256": "f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28"
+    },
+    "dataListeningDirAfter": {
+      "count": 3,
+      "sha256": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1"
+    }
+  },
+  "changedFiles": [
+    {
+      "path": "data/listening/listening-library-2.96.8.json",
+      "category": "active_listening_dataset",
+      "before": {
+        "bytes": 1305075,
+        "sha1": "fde56784a521f117d939cc7e53f035e285556989",
+        "sha256": "c2ae224a540551a910a9e50e5ef8ff478afa8662634f7bbe791e20aa298effb3"
+      },
+      "after": {
+        "bytes": 1305063,
+        "sha1": "b1ee2b2e31b9c74c756b34da8363395c9a154648",
+        "sha256": "615939202b43a7b1a8c89a171657fdae8f4c793f171810140ef28e57d379da24"
+      },
+      "fieldsChangedCount": 8
+    },
+    {
+      "path": "data/manifest.json",
+      "category": "manifest_integrity_sha1",
+      "before": {
+        "bytes": 158044,
+        "sha1": "bd5d3ce6574f3e25fd77864d3c7f849cde44707b",
+        "sha256": "50a7602d1a00eaace3bdc11f9ac21b981601090fc7ec591eec87deffea75b88c"
+      },
+      "after": {
+        "bytes": 158044,
+        "sha1": "90e793c2b9428a795f9ce92541e006f6622e764e",
+        "sha256": "a0f422243d8f8f9db045c83b97d31ffa0787154f5d2425e576a8d093cb59cd8c"
+      },
+      "detail": "Updated integrity[\"data/listening/listening-library-2.96.8.json\"] SHA-1 only"
+    },
+    {
+      "path": "qa/verify_data_integrity.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated EXPECTED_DATA_TREE_SHA256 from 8f967b7b68fa12b0899e3127596cfb5d40a01d08f83a2e6121a2d49744508e82 to ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d (EXPECTED_AUDIO_SHA256 preserved)"
+    },
+    {
+      "path": "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated protectedSha1 entries for data/manifest.json and data/listening/listening-library-2.96.8.json only; all 8 historical Wave A staging hashes preserved"
+    },
+    {
+      "path": "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated protectedHashesBefore.manifest and protectedHashesBefore.listening2968 SHA-1 assertions only"
+    },
+    {
+      "path": "qa/test_phase5_vocabulary.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6a_part5.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b1_reading_pilot.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b2_reading_batch1.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b3_reading_batch2.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b4_reading_batch3.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b5_reading_batch4.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b6_reading_batch5.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    },
+    {
+      "path": "qa/test_phase6b7_reading_final.mjs",
+      "category": "mutable_qa_hash_assertion",
+      "detail": "Updated data/listening directory aggregate SHA-256 from f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28 to 495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1 (count=3 unchanged)"
+    }
+  ],
+  "gitCiPagesStatus": {
+    "gitRepoPresentInContainer": false,
+    "commitPushed": "PENDING",
+    "ciStatus": "PENDING",
+    "pagesDeployStatus": "PENDING",
+    "learnerReleaseStatus": "LOCKED"
+  }
+}

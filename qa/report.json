@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798713069266,
-      "w1Id": "willing-adj",
+      "startedAt": 1798714904275,
+      "w1Id": "restock-v",
       "w1Completed": true,
-      "w2Id": "backup-n",
-      "w2Word": "backup",
+      "w2Id": "admonish-v",
+      "w2Word": "admonish",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-8b770puq-mybfbdxs",
+        "writerId": "tab-e8l0y1jo-mybgeptu",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798713069266,
-      "w1Id": "willing-adj",
+      "startedAt": 1798714904275,
+      "w1Id": "restock-v",
       "w1Completed": true,
-      "w2Id": "backup-n",
-      "w2Word": "backup",
+      "w2Id": "admonish-v",
+      "w2Word": "admonish",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-iwjygfpw-mybfbj8x",
+        "writerId": "tab-0ioj9m75-mybgev3l",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798713080527,
-      "w1Id": "building-maintenance-n",
+      "startedAt": 1798714915680,
+      "w1Id": "epitome-n",
       "w1Completed": true,
-      "w2Id": "biased-adj",
-      "w2Word": "biased",
+      "w2Id": "fulfillment-center-n",
+      "w2Word": "fulfillment center",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-ot5nqntp-mybfbmtc",
+        "writerId": "tab-k05x2f2e-mybgeyw4",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798713080527,
-      "w1Id": "building-maintenance-n",
+      "startedAt": 1798714915680,
+      "w1Id": "epitome-n",
       "w1Completed": true,
-      "w2Id": "biased-adj",
-      "w2Word": "biased",
+      "w2Id": "fulfillment-center-n",
+      "w2Word": "fulfillment center",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-yp96lst2-mybfbs1f",
+        "writerId": "tab-vp4ucfb6-mybgf41q",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "pragmatic-a"
+      "w2Id": "amicable-adj"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "contingent-adj"
+      "w2Id": "delivery-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "clientele-n"
+      "w2Id": "recruit-v"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "probationary-adj"
+      "w2Id": "default-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "jeopardize-v"
+      "w2Id": "tactic-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "curb-v"
+      "w2Id": "reroute-v"
     }
   ],
   "behaviours": {

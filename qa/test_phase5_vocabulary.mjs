@@ -15,7 +15,7 @@ const EXPECTED_PROTECTED = {
   'data/grammar': { count: 1, sha256: 'ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57' },
   'data/practice': { count: 1, sha256: 'ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361' },
   'data/readings': { count: 2, sha256: '8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551' },
-  'data/listening': { count: 3, sha256: 'f37bb54553a0e8b4ff7f944b785837c4dda6118ecdf0b13ff368e202d9942a28' },
+  'data/listening': { count: 3, sha256: '495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1' },
   'data/ielts': { count: 4, sha256: 'f1dad3b1e1b6fea709ab81057e8e70cafa957389e8d36a517b78be99884fb41d' },
   'data/learning-path': { count: 11, sha256: 'a1a24f8c21a83615a5ebce03400189dba2028f8f24cc6d5345faf4c3fc52c751' },
   'data/robot': { count: 1, sha256: '96ed76c6909d2a4a35721f7bb1d450cf0a50069920ed061eb587d4224b22ba89' },

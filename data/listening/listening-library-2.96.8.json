@@ -347,7 +347,7 @@
         {
           "speaker": "Man",
           "voice": "male",
-          "text": "Does it provide transportation to the airport? Our flight arrives quite late."
+          "text": "Does it provide transportation from the airport? Our flight arrives quite late."
         },
         {
           "speaker": "Woman",
@@ -425,7 +425,7 @@
           "id": "listening:part3-business-trip:3"
         }
       ],
-      "transcriptTranslation": "Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đưa đón sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng.",
+      "transcriptTranslation": "Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đón từ sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng.",
       "vocabulary": [
         {
           "word": "exhibition center",
@@ -2885,7 +2885,7 @@
           "choices": [
             "Certainly; I'll email them after the call.",
             "The sales office is on the third floor.",
-            "The latest figures are higher than last year?"
+            "The latest figures are higher than last year."
           ],
           "answerIndex": 0,
           "explanation": "Đây là lời nhờ vả lịch sự; phương án A chấp nhận yêu cầu và nêu cách gửi báo cáo.",
@@ -2954,7 +2954,7 @@
           "id": "listening:part2-wrong-branch:1"
         }
       ],
-      "transcriptTranslation": "Tại sao lô hàng lại được gửi nhầm đến chi nhánh?",
+      "transcriptTranslation": "Tại sao lô hàng lại bị gửi đến nhầm chi nhánh?",
       "vocabulary": [
         {
           "word": "appropriate",
@@ -3783,7 +3783,7 @@
           "id": "listening:part3-client-presentation:2"
         },
         {
-          "question": "What does the man plan to add to the slides?",
+          "question": "What does the man agree to do?",
           "choices": [
             "Ask Logistics to send the updated figures",
             "Reserve a larger conference room",
@@ -3975,7 +3975,7 @@
         {
           "speaker": "Woman",
           "voice": "female",
-          "text": "Excellent. Could you also arrange a late checkout on Friday? His airport transfer is not scheduled until two in the afternoon."
+          "text": "Excellent. Could you also arrange a late checkout on Thursday? His airport transfer is not scheduled until two in the afternoon."
         },
         {
           "speaker": "Man",
@@ -4017,7 +4017,7 @@
         {
           "question": "What will remain unchanged?",
           "choices": [
-            "The room number",
+            "The departure date",
             "The checkout time",
             "The corporate rate",
             "The airport transfer"
@@ -4051,7 +4051,7 @@
           "id": "listening:part3-hotel-reservation:3"
         }
       ],
-      "transcriptTranslation": "Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Sáu giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email.",
+      "transcriptTranslation": "Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Năm giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email.",
       "vocabulary": [
         {
           "word": "reservation",

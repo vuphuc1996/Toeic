@@ -274,9 +274,9 @@ console.log('[PASS] G. CI 92/91 integrity & all 8 fixture tests passed.');
 // H. Runtime isolation & protected baseline invariance
 assert.ok(!swSrc.includes('editorial-staging'), 'sw.js must remain isolated from editorial-staging');
 const protectedSha1 = [
-  ['data/manifest.json', 'bd5d3ce6574f3e25fd77864d3c7f849cde44707b'],
+  ['data/manifest.json', '90e793c2b9428a795f9ce92541e006f6622e764e'],
   ['data/readings/reading-library-2.96.18-r8.json', 'a28fdd2d8bf1e327665bc8885a5b51c20c9da3a7'],
-  ['data/listening/listening-library-2.96.8.json', 'fde56784a521f117d939cc7e53f035e285556989'],
+  ['data/listening/listening-library-2.96.8.json', 'b1ee2b2e31b9c74c756b34da8363395c9a154648'],
   ['data/grammar/lessons.json', 'c7beeb1a1a5b6f302cdfced36302159709430daf'],
   ['data/practice/part5-sentence-completion.json', '7ff9ab7cbc15327b94cff5f61a84c808fca99230'],
   ['data/vocabulary/P.json', 'c14f3f703c50215c8040d5005d9cbe0eae783dce']

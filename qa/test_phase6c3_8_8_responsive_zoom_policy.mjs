@@ -216,10 +216,10 @@ async function run() {
     readingR8: sha1File('data/readings/reading-library-2.96.18-r8.json'),
     listening2968: sha1File('data/listening/listening-library-2.96.8.json')
   };
-  assert.equal(protectedHashesBefore.manifest, 'bd5d3ce6574f3e25fd77864d3c7f849cde44707b');
+  assert.equal(protectedHashesBefore.manifest, '90e793c2b9428a795f9ce92541e006f6622e764e');
   assert.equal(protectedHashesBefore.grammar, 'c7beeb1a1a5b6f302cdfced36302159709430daf');
   assert.equal(protectedHashesBefore.readingR8, 'a28fdd2d8bf1e327665bc8885a5b51c20c9da3a7');
-  assert.equal(protectedHashesBefore.listening2968, 'fde56784a521f117d939cc7e53f035e285556989');
+  assert.equal(protectedHashesBefore.listening2968, 'b1ee2b2e31b9c74c756b34da8363395c9a154648');
   report.checks.protectedDataPre = {
     status: 'PASS',
     dataCount: integrityPre.DATA_TREE_FILE_COUNT,
