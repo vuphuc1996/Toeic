@@ -1,0 +1,330 @@
+{
+  "workstream": "FINAL_CROSS_PLATFORM_ACCEPTANCE_AUDIT",
+  "mode": "READ_ONLY",
+  "auditDate": "2027-01-01T22:39:17-08:00",
+  "overallStatus": "CONDITIONAL_PASS",
+  "serviceWorker": {
+    "version": "toeic-workspace-shell-v2.96.18-r30",
+    "shellAssetsCount": 39,
+    "missingShellAssets": [],
+    "dataBypassVerifiedAt": "sw.js:71",
+    "upgradeProof": {
+      "from": "toeic-workspace-shell-v2.96.18-r29",
+      "to": "toeic-workspace-shell-v2.96.18-r30",
+      "beforeUpgrade": {
+        "caches": [
+          "toeic-workspace-data-v1",
+          "toeic-workspace-shell-v2.96.18-r29"
+        ],
+        "controller": true
+      },
+      "afterUpgrade": {
+        "caches": [
+          "toeic-workspace-data-v1",
+          "toeic-workspace-shell-v2.96.18-r30"
+        ],
+        "hasOldR29": false,
+        "hasR30": true,
+        "r30Count": 39
+      }
+    },
+    "offlineProof": {
+      "onLine": false,
+      "dashboardH1": "Tổng quan học tập",
+      "learnerName": "SW Upgrade Tester",
+      "idbSavedAt": 1700000000000,
+      "idbWordCount": 1,
+      "idbReviews": 25,
+      "deepLinks": {
+        "#/listening": "Nghe hiểu",
+        "#/settings": "Cài đặt"
+      },
+      "uncachedAssetFetch": "REJECTED_CLEANLY",
+      "swErrors": []
+    },
+    "unusedAssets": [
+      "./assets/icons/icon-maskable.svg"
+    ]
+  },
+  "statusFlags": {
+    "IMPLEMENTATION_COMPLETE": true,
+    "AUTOMATED_QA_VERIFIED": true,
+    "BROWSER_COMPATIBILITY_VERIFIED": false,
+    "REAL_DEVICE_VERIFIED": false,
+    "HUMAN_REVIEW_VERIFIED": false,
+    "GIT_COMMIT_VERIFIED": false,
+    "CI_VERIFIED": false,
+    "DEPLOYMENT_VERIFIED": false,
+    "RELEASE_READY": false
+  },
+  "reconciliation": {
+    "sourceReportMd": "docs/reports/FULL_UI_UX_POLISH_AND_RESPONSIVE_HARDENING.md",
+    "sourceReportJson": "docs/reports/FULL_UI_UX_POLISH_AND_RESPONSIVE_HARDENING.json",
+    "fileManifestTotal": 19,
+    "fileManifestMatches": 19,
+    "mismatches": 0,
+    "screenshots": {
+      "beforeCount": 6,
+      "afterPngCount": 12,
+      "metricsJsonPresent": true,
+      "containerMtime": "2027-01-02T06:35:23Z"
+    }
+  },
+  "environment": {
+    "nodeVersion": "v22.24.0",
+    "devUrl": "https://ais-dev-jujrdctt7wrviyxtfap5em-932004141219.asia-northeast1.run.app",
+    "sharedUrl": "https://ais-pre-jujrdctt7wrviyxtfap5em-932004141219.asia-northeast1.run.app",
+    "browsers": {
+      "chromium": {
+        "available": true,
+        "version": "155.0.8059.12",
+        "executable": "/ms-playwright/chromium_headless_shell-1247/chrome-headless-shell-linux64/chrome-headless-shell"
+      },
+      "webkit": {
+        "available": false,
+        "reason": "Executable doesn't exist at /ms-playwright/webkit-2413/pw_run.sh"
+      },
+      "firefox": {
+        "available": false,
+        "reason": "Executable doesn't exist at /ms-playwright/firefox-1589/firefox/firefox"
+      }
+    },
+    "installCommandForMissingEngines": "npx playwright install webkit firefox",
+    "localGitAvailable": false,
+    "gitStatus": "LOCAL_GIT_UNAVAILABLE"
+  },
+  "acceptanceMatrix": [
+    {
+      "target": "iPhone (portrait/landscape emulation)",
+      "engine": "Chromium headless",
+      "automatedOrRenderStatus": "PASS_BROWSER_RENDER",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Orientation switch preserves search input; overflow 0. iOS Safari/WebKit not tested."
+    },
+    {
+      "target": "iPhone (Safari iOS real device)",
+      "engine": "WebKit / iOS",
+      "automatedOrRenderStatus": "NOT_TESTED",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Requires real iPhone for PWA standalone, pinch-zoom, offline cold start, and TTS voices."
+    },
+    {
+      "target": "iPad (768x1024 portrait, 1024x768 landscape emulation)",
+      "engine": "Chromium headless",
+      "automatedOrRenderStatus": "PASS_BROWSER_RENDER",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Dictionary side-by-side split pane verified; overflow 0."
+    },
+    {
+      "target": "iPad (Split View / Stage Manager / Safari iPadOS)",
+      "engine": "WebKit / iPadOS",
+      "automatedOrRenderStatus": "NOT_TESTED",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Requires physical iPad with iPadOS Safari."
+    },
+    {
+      "target": "Android phone (Chrome emulation)",
+      "engine": "Chromium headless",
+      "automatedOrRenderStatus": "PASS_BROWSER_RENDER",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Touch targets >= 44px; physical Chrome zoom/TTS/PWA install untested."
+    },
+    {
+      "target": "Android tablet (emulation)",
+      "engine": "Chromium headless",
+      "automatedOrRenderStatus": "PASS_BROWSER_RENDER",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Responsive layout verified in Chromium; physical hardware untested."
+    },
+    {
+      "target": "Laptop/Desktop (1366x768, 1440x900) Chromium",
+      "engine": "Chromium headless",
+      "automatedOrRenderStatus": "PASS_AUTOMATED",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "1440x900 fits all 14 items; 1366x768 sidebar scrolls 42px (DEF-UI-001)."
+    },
+    {
+      "target": "Laptop/Desktop Firefox",
+      "engine": "Gecko",
+      "automatedOrRenderStatus": "BLOCKED",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Playwright Firefox binary unavailable in container."
+    },
+    {
+      "target": "Laptop/Desktop Safari/WebKit",
+      "engine": "WebKit",
+      "automatedOrRenderStatus": "BLOCKED",
+      "realDeviceStatus": "NOT_TESTED",
+      "notes": "Playwright WebKit binary unavailable in container."
+    }
+  ],
+  "passRealDeviceCount": 0,
+  "extremeCorpusChecks": [
+    {
+      "domain": "vocabulary_longest_word",
+      "record": "key performance indicator",
+      "sourceFile": "K.json",
+      "lengthChars": 25,
+      "viewport": "390x844",
+      "metrics": { "kpiCount": 1, "kpiOv390": 0 },
+      "status": "PASS"
+    },
+    {
+      "domain": "vocabulary_most_senses_examples",
+      "record": "charge",
+      "sourceFile": "C.json",
+      "senses": 3,
+      "examples": 3,
+      "viewport": "768x1024",
+      "metrics": { "ov768": 0, "paneHeight": 924, "paneTextLen": 1208 },
+      "status": "PASS"
+    },
+    {
+      "domain": "reading_most_docs",
+      "record": "triple-passage-meeting (Conference arrangements, 3 docs, Part 7)",
+      "longestSinglePassageRef": "part7-double-vendor-credit (1062 chars)",
+      "viewport": "768x1024",
+      "metrics": { "ov768": 0, "h1": "Đọc hiểu", "cardChars": 796 },
+      "status": "PASS"
+    }
+  ],
+  "accessibility": {
+    "routesAudited": 14,
+    "routeList": [
+      "dashboard", "dictionary", "flashcards", "review", "roadmap",
+      "grammar", "listening", "reading", "speaking", "writing",
+      "mocktest", "buddy", "settings", "data"
+    ],
+    "h1sPerRoute": 1,
+    "duplicateIds": 0,
+    "imgsWithoutAlt": 0,
+    "inputsWithoutLabel": 0,
+    "deadButtons": 0,
+    "overflowFailures": 0,
+    "pageErrors": 0,
+    "keyboardModalCheck": {
+      "firstTabOutline": "3px solid on <a>Mở ôn tập</a>",
+      "whoDialogAriaModal": true,
+      "focusInsideDialog": true,
+      "escapeClosesDialog": true
+    },
+    "orientationSwitchCheck": {
+      "sequence": ["390x844", "844x390", "768x1024", "1024x768"],
+      "searchInputPreserved": "agreement",
+      "overflowAllOrientations": 0
+    },
+    "zoomPolicy": {
+      "file": "index.html:5",
+      "content": "width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover",
+      "preservedVerbatim": true
+    },
+    "wcagContrast": [
+      { "element": "body_h1", "fg": "#172947", "bg": "#f3f6fc", "ratio": 13.43, "aaPass": true },
+      { "element": "card_h3", "fg": "#263751", "bg": "#ffffff", "ratio": 12.02, "aaPass": true },
+      { "element": "dark_card_mut", "fg": "#c6d3ed", "bg": "#18345f -> #244879", "ratioMin": 6.12, "ratioMax": 8.22, "aaPass": true },
+      { "element": "nav_active", "fg": "#2855bc", "bg": "#ffffff", "ratio": 6.74, "aaPass": true },
+      { "element": "btn_primary", "fg": "#ffffff", "bg": "#3768d8 -> #2d58bf", "ratioMin": 5.08, "ratioMax": 6.44, "aaPass": true },
+      { "element": "nav_inactive", "fg": "#56647c", "bg": "#ffffff", "ratio": 5.98, "aaPass": true },
+      { "element": "badge", "fg": "#b3261e", "bg": "#fde9e7", "ratio": 5.60, "aaPass": true },
+      { "element": "week_label", "fg": "#5f6e86", "bg": "#ffffff", "ratio": 5.17, "aaPass": true },
+      { "element": "mut_token", "fg": "#5f6e86", "bg": "#f3f6fc", "ratio": 4.78, "aaPass": true },
+      { "element": "page_mut (.page-h p)", "fg": "#6b7890", "bg": "#f3f6fc", "location": "assets/css/ux-polish.css:93", "ratio": 4.11, "aaPass": false, "defectId": "DEF-A11Y-001" },
+      { "element": "sidebar_group (.gt)", "fg": "#758399", "bg": "#ffffff", "fontSize": "10.24px", "location": "assets/css/ux-polish.css:38", "ratio": 3.84, "aaPass": false, "defectId": "DEF-A11Y-002" }
+    ]
+  },
+  "dataGovernance": {
+    "verifyDataIntegrity": "PASS",
+    "dataCount": 92,
+    "dataSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+    "manifestEntries": 91,
+    "manifestMatches": 91,
+    "manifestSelfExcluded": true,
+    "audioCount": 13,
+    "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "listeningState": "LOCKED",
+    "listeningTotal": 337,
+    "editorialStatus": {
+      "reserve-pending-independent-review": 91,
+      "MISSING": 240,
+      "archived-duplicate": 6
+    },
+    "ownerApprovalStatus": {
+      "MISSING": 337
+    },
+    "approvedCount": 0,
+    "verifiedCount": 0,
+    "ownerApprovedCount": 0
+  },
+  "priorQaSuiteSnapshot": {
+    "build": "PASS",
+    "lint": { "status": "PASS", "runtimeFilesChecked": 28, "qaFilesChecked": 75, "coreJsonChecked": 5, "warnings": 0, "errors": 0 },
+    "packageQaSuites": { "total": 28, "passed": 28, "failed": 0 }
+  },
+  "defectCounts": { "P0": 0, "P1": 0, "P2": 3, "P3": 4 },
+  "defects": [
+    {
+      "id": "DEF-A11Y-001",
+      "severity": "P2",
+      "area": "accessibility_contrast",
+      "location": "assets/css/ux-polish.css:93",
+      "summary": ".page-h p hardcodes #6b7890 on #f3f6fc (contrast 4.11:1, fails WCAG 2.1 AA 4.5:1)",
+      "recommendedFix": "Use var(--mut) (#5f6e86, 4.78:1)"
+    },
+    {
+      "id": "DEF-A11Y-002",
+      "severity": "P2",
+      "area": "accessibility_contrast",
+      "location": "assets/css/ux-polish.css:38",
+      "summary": ".gt sidebar group header hardcodes #758399 on #ffffff at 10.24px (contrast 3.84:1, fails WCAG 2.1 AA 4.5:1)",
+      "recommendedFix": "Use var(--mut) (#5f6e86, 5.17:1 on #ffffff)"
+    },
+    {
+      "id": "DEF-UI-001",
+      "severity": "P2",
+      "area": "layout_minor",
+      "location": "sidebar at 1366x768",
+      "summary": "Sidebar scrolls 42px vertically at 1366x768 (navScrollHeight 822 vs navClientHeight 768) to preserve 44px touch targets across 14 items; fits completely at 1440x900",
+      "recommendedFix": "Optional desktop padding tune or keep scroll affordance"
+    },
+    {
+      "id": "DEF-PWA-001",
+      "severity": "P3",
+      "area": "pwa_assets",
+      "location": "assets/icons/icon-maskable.svg",
+      "summary": "icon-maskable.svg exists on disk but is not referenced in manifest.webmanifest, index.html, or sw.js SHELL_ASSETS",
+      "recommendedFix": "Wire as maskable icon and precache, or remove unused asset"
+    },
+    {
+      "id": "DEF-SW-001",
+      "severity": "P3",
+      "area": "service_worker_lifecycle",
+      "location": "sw.js:48,60,80-100 & app.js:113-128",
+      "summary": "skipWaiting() + clients.claim() with stale-while-revalidate for JS/CSS relies on showSwUpdateNotice('controllerchange') reload prompt for open tabs during deploys",
+      "recommendedFix": "Optional: guard lazy import chunk skew or gate activation behind user action"
+    },
+    {
+      "id": "DEF-META-001",
+      "severity": "P3",
+      "area": "artifact_metadata",
+      "location": "qa/screenshots/ux-polish/{before,after}",
+      "summary": "Screenshot files share container sync mtime 2027-01-02T06:35:23Z",
+      "recommendedFix": "Informational only"
+    },
+    {
+      "id": "DEF-A11Y-003",
+      "severity": "P3",
+      "area": "viewport_policy",
+      "location": "index.html:5",
+      "summary": "Retains maximum-scale=1,user-scalable=no per repository fixed-scale-responsive policy (iOS Safari ignores for pinch-zoom; Android Chrome respects unless OS magnification overrides)",
+      "recommendedFix": "Policy decision by owner"
+    }
+  ],
+  "manualReleaseChecklist": [
+    "Fix P2 WCAG AA contrast defects DEF-A11Y-001 and DEF-A11Y-002 in assets/css/ux-polish.css",
+    "Install and run WebKit/Firefox tests (npx playwright install webkit firefox) plus manual desktop Safari/Firefox/Edge checks",
+    "Complete real-device acceptance testing on physical iPhone (Safari iOS), iPad (Safari iPadOS incl. Split View), Android phone, and Android tablet",
+    "Optionally resolve unused icon-maskable.svg (DEF-PWA-001) and evaluate 1366x768 sidebar scroll (DEF-UI-001)",
+    "Complete independent human Listening review (42 passages / 86 questions / 14 Synthetic TTS targets) and owner sign-off to unlock Listening",
+    "Commit to main, confirm GitHub Actions QA CI passes on exact SHA, deploy, and smoke-verify live SW r30 update"
+  ]
+}
