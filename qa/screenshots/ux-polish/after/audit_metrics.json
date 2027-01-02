@@ -1,0 +1,119 @@
+{
+  "executedAt": "2027-01-02T04:24:04.951Z",
+  "viewportsTested": [
+    "320x740",
+    "360x800",
+    "390x844",
+    "430x932",
+    "768x1024",
+    "820x1180",
+    "1024x768",
+    "1180x820",
+    "1280x720",
+    "1366x768",
+    "1440x900",
+    "1600x900",
+    "1920x1080"
+  ],
+  "overflowFailures": [],
+  "dictionarySplitChecks": [
+    {
+      "viewport": "768x1024",
+      "res": {
+        "left": 96,
+        "right": 374,
+        "top": 270,
+        "width": 278
+      },
+      "pane": {
+        "left": 390,
+        "right": 744,
+        "top": 270,
+        "width": 354
+      },
+      "sideBySide": true
+    },
+    {
+      "viewport": "1024x768",
+      "res": {
+        "left": 279,
+        "right": 627,
+        "top": 386,
+        "width": 348
+      },
+      "pane": {
+        "left": 645,
+        "right": 993,
+        "top": 386,
+        "width": 348
+      },
+      "sideBySide": true
+    }
+  ],
+  "sidebarFitChecks": [
+    {
+      "viewport": "1440x900",
+      "navScrollHeight": 900,
+      "navClientHeight": 900,
+      "clippedBottom": -12,
+      "itemCount": 14
+    },
+    {
+      "viewport": "1366x768",
+      "navScrollHeight": 822,
+      "navClientHeight": 768,
+      "clippedBottom": 42,
+      "itemCount": 14
+    }
+  ],
+  "ttsDisclosureCheck": {
+    "disclosureCount": 1,
+    "title": "Giọng đọc tổng hợp",
+    "desc": "Âm thanh được tạo bởi trình duyệt, không phải bản thu âm TOEIC chính thức. Giọng đọc phụ thuộc vào thiết bị và trình duyệt.",
+    "meta": "Web Speech API · Synthetic TTS",
+    "summaryHeight": 44,
+    "hasOldPhrase": false,
+    "hasOldSubPhrase": false
+  },
+  "chartEmptyCheck": {
+    "hasWeekIsEmpty": true,
+    "hasWeekEmptyText": true,
+    "hasTodayHighlight": true,
+    "emptySkillBars": 2,
+    "kvRows": [
+      "Ngữ pháp0 bài",
+      "Nghe0 bài",
+      "Đọc0 bài",
+      "Lộ trình0 bài"
+    ]
+  },
+  "chartPopulatedCheck": {
+    "ringPct": "135%",
+    "ringAria": "Mục tiêu 27 trên 20 phút (135%)",
+    "weekEmpty": false,
+    "todayActive": true,
+    "barCount": 7,
+    "emptyBarCount": 1,
+    "hasNaN": false
+  },
+  "extremeStressCheck": {
+    "overflow320": 0
+  },
+  "touchTargetWarnings": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "screenshots": [
+    "dashboard_desktop_1440.png",
+    "dashboard_desktop_1920.png",
+    "listening_desktop_1440.png",
+    "grammar_desktop_1366.png",
+    "dashboard_populated_1440.png",
+    "dashboard_populated_mobile_390.png",
+    "dashboard_ipad_portrait_768.png",
+    "dictionary_ipad_portrait_768.png",
+    "dashboard_ipad_landscape_1024.png",
+    "reading_ipad_landscape_1024.png",
+    "dashboard_mobile_390.png",
+    "settings_mobile_390.png"
+  ]
+}

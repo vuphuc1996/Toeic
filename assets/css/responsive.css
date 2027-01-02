@@ -35,7 +35,7 @@
 /* Dashboard 2-tier grids & mobile footer clearance */
 .g3{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .g5{display:grid;gap:12px;grid-template-columns:repeat(5,minmax(0,1fr))}
-@media(max-width:959.98px){.g5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:600px) and (max-width:1023.98px){.g5{grid-template-columns:repeat(auto-fit,minmax(136px,1fr))}}
 @media(max-width:599.98px){
  .g3{grid-template-columns:minmax(0,1fr)}
  .g5{grid-template-columns:repeat(2,minmax(0,1fr))}

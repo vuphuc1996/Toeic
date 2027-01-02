@@ -74,6 +74,7 @@ async function main() {
     `http://127.0.0.1:${port}/Toeic/index.html`
   ];
   const R = {};
+  const B = {};
   let browser;
   try {
     const execPath = fs.existsSync('/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell')
@@ -203,7 +204,6 @@ async function main() {
     }
 
     // 2. Functional & Behavioural QA on root & /Toeic/ subpath
-    const B = {};
     for (let idx = 0; idx < baseUrls.length; idx++) {
       const url = baseUrls[idx];
       const label = idx === 0 ? 'root' : 'subpath_Toeic';
@@ -308,7 +308,7 @@ async function main() {
       await pg.goto(url + '#/dashboard');
       await pg.waitForSelector('[data-eval-group="graded"]');
       const dashTxt = await pg.innerText('#main');
-      assert(dashTxt.includes('Nhóm 1') && dashTxt.includes('Nhóm 2') && dashTxt.includes('Chưa hỗ trợ chấm điểm tự động') && dashTxt.includes('Chỉ số tham khảo'), `${label}: dashboard honest evaluation grouping missing`);
+      assert(dashTxt.includes('Bài có chấm điểm (L · R)') && dashTxt.includes('Bài tự luyện (W · S)') && dashTxt.includes('Không chấm điểm tự động') && dashTxt.includes('tham khảo'), `${label}: dashboard honest evaluation grouping missing`);
       const evalLogic = await pg.evaluate(async () => {
         const mod = await import('./assets/js/data/evaluation.js');
         const onlyGramAndMock = mod.computeEvaluation({

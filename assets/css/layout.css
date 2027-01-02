@@ -6,11 +6,11 @@ html.onboarding-open .sb,html.onboarding-open #col,html.onboarding-open .hdr,htm
 html.lock .sb,html.lock #col,html.lock .hdr,html.lock .bn,html.lock .fab,html.lock .buddy-bubble,html.lock .app-footer{pointer-events:none}
 html.onboarding-open .bn,html.onboarding-open .fab,html.onboarding-open .buddy-bubble,html.onboarding-open .chat{display:none!important}
 .shell.col{--sb:72px}
-.sb{position:sticky;top:0;height:100dvh;background:#fff;border-right:1px solid var(--line);padding:calc(14px + var(--safe-t)) 12px 12px calc(12px + var(--safe-l));display:flex;flex-direction:column;gap:2px;overflow:auto;overflow-x:hidden}
-.brand{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:10px;white-space:nowrap}
+.sb{position:sticky;top:0;height:100dvh;background:#fff;border-right:1px solid var(--line);padding:calc(12px + var(--safe-t)) 12px calc(10px + var(--safe-b)) calc(12px + var(--safe-l));display:flex;flex-direction:column;gap:1px;overflow:auto;overflow-x:hidden}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:6px;white-space:nowrap}
 .brand i{flex:none;width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center}
 .brand b{display:block;line-height:1.2}.brand small{color:var(--mut)}
-.gt{font-size:.6875rem;font-weight:700;letter-spacing:.08em;color:var(--mut);padding:12px 12px 4px;white-space:nowrap}
+.gt{font-size:.6875rem;font-weight:700;letter-spacing:.08em;color:var(--mut);padding:9px 12px 3px;white-space:nowrap}
 .sb .push{margin-top:auto}
 .nv{position:relative;display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:10px;color:var(--mut);text-decoration:none;white-space:nowrap;flex:none;transition:background var(--t-std) var(--ease),color var(--t-std) var(--ease),box-shadow var(--t-std) var(--ease)}
 .nv svg{flex:none}.nv[aria-current=page]{background:var(--soft);color:var(--blue);box-shadow:inset 3px 0 0 var(--blue)}
@@ -22,7 +22,7 @@ html.onboarding-open .bn,html.onboarding-open .fab,html.onboarding-open .buddy-b
 #main{width:100%;max-width:1280px;margin:0 auto;padding:clamp(14px,2.5vw,28px) calc(clamp(12px,3vw,32px) + var(--safe-r)) 124px calc(clamp(12px,3vw,32px) + var(--safe-l));outline:0;min-width:0}
 #main.enter>*{animation:rise var(--t-std) var(--ease) backwards}
 .page-h{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
-.page-h h1{font-size:clamp(1.5rem,1.1rem + 1.4vw,2rem);line-height:1.2;letter-spacing:-.02em}
+.page-h h1{font-size:clamp(1.5rem,1.1rem + 1.4vw,2rem);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
 .grid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
 .bn{display:none}
 [hidden]{display:none!important}

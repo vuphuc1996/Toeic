@@ -74,7 +74,30 @@ export {
 export const head=(t,s,x='')=>`<div class="page-h"><div><h1>${esc(t)}</h1><p class="mut">${esc(s)}</p></div>${x}</div>`;
 export const demo=`<span class="badge">${icon('info',14)} Bản thử nghiệm</span>`;
 export const chips=(n,l,c,act='chip')=>`<div class="chips" role="group" aria-label="${esc(n)}">${l.map(x=>`<button class="chip" aria-pressed="${x===c}" data-act="${act}" data-arg="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
-export const bar=(p,l='')=>`<div class="bar" role="progressbar" aria-label="${esc(l)}" aria-valuenow="${Math.round(p)}" aria-valuemin="0" aria-valuemax="100" style="--v:${Math.min(100,Math.max(0,p))}%"><i></i></div>`;
+export const bar=(p,l='',opts={})=>{
+  const unavailable=p===null||p===undefined||Number.isNaN(Number(p));
+  if(unavailable){
+    const txt=opts.emptyLabel||'Chưa đủ dữ liệu';
+    return `<div class="bar is-empty" role="progressbar" aria-label="${esc(l)}" aria-valuetext="${esc(txt)}" aria-valuemin="0" aria-valuemax="100" style="--v:0%"><i></i></div>`;
+  }
+  const num=Number(p);
+  const clamped=Math.min(100,Math.max(0,num));
+  const valTxt=num>100?`${Math.round(num)}% (vượt mục tiêu)`:`${Math.round(num)}%`;
+  return `<div class="bar" role="progressbar" aria-label="${esc(l)}" aria-valuenow="${Math.round(clamped)}" aria-valuetext="${esc(valTxt)}" aria-valuemin="0" aria-valuemax="100" style="--v:${clamped}%"><i></i></div>`;
+};
+export const renderTtsDisclosureHtml=(attrName='data-tts-disclosure')=>`<div class="tts-disclosure" role="note" ${attrName}="1">
+  <span class="tts-disc-ico" aria-hidden="true">${icon('lis',16,'currentColor')}</span>
+  <div class="tts-disc-body">
+    <div class="tts-disc-head">
+      <b class="tts-disc-title">Giọng đọc tổng hợp</b>
+      <details class="tts-meta">
+        <summary class="tts-meta-sum">Chi tiết kỹ thuật</summary>
+        <div class="tts-meta-body sm mut">Web Speech API · Synthetic TTS</div>
+      </details>
+    </div>
+    <p class="sm tts-disc-desc">Âm thanh được tạo bởi trình duyệt, không phải bản thu âm TOEIC chính thức. Giọng đọc phụ thuộc vào thiết bị và trình duyệt.</p>
+  </div>
+</div>`;
 export const empty=(t,m,b='')=>`<div class="empty card"><span class="ico">${icon('info',18)}</span><b>${esc(t)}</b><p class="mut sm wrap">${esc(m)}</p>${b}</div>`;
 export const loading=m=>`<div class="empty card" role="status"><span class="sk" style="width:52px;height:52px;border-radius:50%"></span><b>${esc(m)}</b></div>`;
 export const badData=(t,m)=>`<div class="empty card" role="alert"><span class="ico" style="background:#fde9e7;color:var(--err)">${icon('info',18)}</span><b>${esc(t)}</b><p class="mut sm wrap">${esc(m)}</p><button class="btn" data-act="retry">Thử lại</button></div>`;

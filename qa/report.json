@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798861471861,
-      "w1Id": "clientele-n",
+      "startedAt": 1798864541452,
+      "w1Id": "capital-n",
       "w1Completed": true,
-      "w2Id": "wholesale-n",
-      "w2Word": "wholesale",
+      "w2Id": "depreciation-n",
+      "w2Word": "depreciation",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-xt5788zd-mydvo5rt",
+        "writerId": "tab-r4ec8v89-mydxhz5k",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798861471861,
-      "w1Id": "clientele-n",
+      "startedAt": 1798864541452,
+      "w1Id": "capital-n",
       "w1Completed": true,
-      "w2Id": "wholesale-n",
-      "w2Word": "wholesale",
+      "w2Id": "depreciation-n",
+      "w2Word": "depreciation",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-h1j58gum-mydvobir",
+        "writerId": "tab-wdndjwpc-mydxi3yb",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798861483515,
-      "w1Id": "request-for-proposal-n",
+      "startedAt": 1798864553876,
+      "w1Id": "estimate-nv",
       "w1Completed": true,
-      "w2Id": "placement-n",
-      "w2Word": "placement",
+      "w2Id": "employment-agency-n",
+      "w2Word": "employment agency",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-48ammefz-mydvofdt",
+        "writerId": "tab-tfgq8l27-mydxi7uh",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798861483515,
-      "w1Id": "request-for-proposal-n",
+      "startedAt": 1798864553876,
+      "w1Id": "estimate-nv",
       "w1Completed": true,
-      "w2Id": "placement-n",
-      "w2Word": "placement",
+      "w2Id": "employment-agency-n",
+      "w2Word": "employment agency",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-bxxlt7ul-mydvokgk",
+        "writerId": "tab-mb77944p-mydxidmo",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "hasten-v"
+      "w2Id": "import-license-n"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "tax-relief-n"
+      "w2Id": "guarantee-nv"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "validity-n"
+      "w2Id": "cancellation-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "edition-n"
+      "w2Id": "decade-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "profit-v"
+      "w2Id": "temporarily-adv"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "bankrupt-adj"
+      "w2Id": "injury-n"
     }
   ],
   "behaviours": {

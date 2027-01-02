@@ -100,13 +100,13 @@ async function run() {
 
   const { ALL_LISTENING_QUESTION_TYPES, validateListeningQuestionModel, renderListeningQuestion } = qRenderer;
 
-  // 1. Original Part 1 Example image exists outside assets/listening/** and is precached in sw.js r29
+  // 1. Original Part 1 Example image exists outside assets/listening/** and is precached in sw.js r30
   assert.ok(fs.existsSync(path.join(ROOT, TOEIC_PART1_EXAMPLE_IMAGE)), `Missing Part 1 example image: ${TOEIC_PART1_EXAMPLE_IMAGE}`);
   assert.ok(!TOEIC_PART1_EXAMPLE_IMAGE.startsWith('assets/listening/'), 'Example image must not alter assets/listening/** aggregate hash');
 
   const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
   const swVersion = (swSrc.match(/CACHE_VERSION\s*=\s*'([^']+)'/) || [])[1];
-  assert.equal(swVersion, 'toeic-workspace-shell-v2.96.18-r29', `Expected sw.js CACHE_VERSION 'toeic-workspace-shell-v2.96.18-r29', got '${swVersion}'`);
+  assert.equal(swVersion, 'toeic-workspace-shell-v2.96.18-r30', `Expected sw.js CACHE_VERSION 'toeic-workspace-shell-v2.96.18-r30', got '${swVersion}'`);
   const shellMatch = swSrc.match(/SHELL_ASSETS\s*=\s*\[([\s\S]*?)\];/);
   assert.ok(shellMatch, 'Could not find SHELL_ASSETS in sw.js');
   const shellAssets = [...shellMatch[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
@@ -436,7 +436,7 @@ async function run() {
   // 5. Real Playwright browser checks:
   //    (a) shared.js re-exports & live runtime wiring
   //    (b) Mock Test Part 3/4 FULL-GROUP playback + UI Synthetic TTS disclosure + strictExam blocking
-  //    (c) Offline PWA install -> sw.js r29 precache -> setOffline(true) -> Part 1 Example image renders!
+  //    (c) Offline PWA install -> sw.js r30 precache -> setOffline(true) -> Part 1 Example image renders!
   const { srv, baseUrl } = await startStaticServer();
   let browser;
   let offlineProof = null;
@@ -449,12 +449,12 @@ async function run() {
     await page.goto(`${baseUrl}/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForFunction(() => navigator.serviceWorker !== undefined, null, { timeout: 15000 });
 
-    // (a) Wait for Service Worker r29 to register & cache toeic-part1-example.jpg
+    // (a) Wait for Service Worker r30 to register & cache toeic-part1-example.jpg
     const swInfo = await page.evaluate(async () => {
       const reg = await navigator.serviceWorker.register('./sw.js', { scope: './' });
       await navigator.serviceWorker.ready;
       const cacheNames = await caches.keys();
-      const targetCache = cacheNames.find(n => n.includes('r29')) || cacheNames[0];
+      const targetCache = cacheNames.find(n => n.includes('r30')) || cacheNames[0];
       const cache = targetCache ? await caches.open(targetCache) : null;
       const keys = cache ? (await cache.keys()).map(r => new URL(r.url).pathname) : [];
       const hasExampleImg = keys.some(p => p.endsWith('/assets/media/toeic-part1-example.jpg'));
@@ -586,7 +586,7 @@ async function run() {
     await page.reload({ waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {});
     offlineProof = await page.evaluate(async () => {
       document.body.innerHTML = `<div style="padding:24px;font-family:system-ui,sans-serif;background:#fff;color:#111">
-        <h2>Offline PWA Proof — Part 1 Example Image (SW r29)</h2>
+        <h2>Offline PWA Proof — Part 1 Example Image (SW r30)</h2>
         <p id="status">Loading offline...</p>
         <img id="ex-img" src="./assets/media/toeic-part1-example.jpg" alt="Part 1 Example Offline" style="max-width:640px;width:100%;height:auto;border:1px solid #ddd;border-radius:8px" />
       </div>`;

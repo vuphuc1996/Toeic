@@ -379,9 +379,9 @@ async function runBrowserChecks() {
       await page.goto(`${baseUrl}#/listening`, { waitUntil: 'networkidle' });
       await page.waitForSelector('[data-tts-status]', { timeout: 15000 });
 
-      // Disclosed Synthetic TTS notice visible
+      // Disclosed Synthetic TTS notice visible (concise user-mandated wording)
       const discText = await page.textContent('[data-tts-disclosure="1"]');
-      assert(discText.includes('Web Speech API') && discText.includes('không phải file thu âm đề thi TOEIC thật'));
+      assert(discText.includes('Giọng đọc tổng hợp') && discText.includes('Web Speech API') && discText.includes('Synthetic TTS') && discText.includes('không phải bản thu âm TOEIC chính thức'));
 
       // A1: Unsupported SpeechSynthesisUtterance -> honest alert, zero score mutation
       await page.evaluate(() => { window.__ttsMock.mode = 'unsupported_ut'; });

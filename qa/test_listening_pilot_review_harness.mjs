@@ -85,7 +85,7 @@ async function run() {
   const indexSrc = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
   assert.ok(!indexSrc.includes('qa/') && !indexSrc.includes('listening-pilot-reviewer'), 'index.html must not reference qa/');
-  assert.ok(!swSrc.includes('qa/') && swSrc.includes('toeic-workspace-shell-v2.96.18-r29'), 'sw.js must be r29 and exclude qa/');
+  assert.ok(!swSrc.includes('qa/') && swSrc.includes('toeic-workspace-shell-v2.96.18-r30'), 'sw.js must be r30 and exclude qa/');
 
   // Reconcile against authoritative Phase 18D markdown & 18B/18C JSON
   const p18d = fs.readFileSync(path.join(ROOT, 'docs/reports/PHASE_6C_3_8_18D_HUMAN_INDEPENDENT_LISTENING_REVIEW.md'), 'utf8');

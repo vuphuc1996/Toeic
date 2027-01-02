@@ -1,0 +1,106 @@
+{
+  "workstream": "FULL_UI_UX_POLISH_AND_RESPONSIVE_HARDENING",
+  "date": "2027-01-01",
+  "serviceWorker": {
+    "previousVersion": "toeic-workspace-shell-v2.96.18-r29",
+    "currentVersion": "toeic-workspace-shell-v2.96.18-r30",
+    "shellAssetsCount": 39
+  },
+  "statusMatrix": {
+    "IMPLEMENTED": true,
+    "AUTOMATED_TESTED": "PASS",
+    "BROWSER_RENDER_TESTED": "PASS",
+    "REAL_DEVICE_TESTED": "NOT_COMPLETED",
+    "HUMAN_VISUAL_REVIEWED": "NOT_COMPLETED",
+    "OWNER_APPROVAL_PENDING": true,
+    "LOCAL_GIT_UNAVAILABLE": true,
+    "LISTENING_STATE": "LOCKED"
+  },
+  "protectedIntegrity": {
+    "dataCount": 92,
+    "dataSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+    "manifestEntries": 91,
+    "manifestMatches": 91,
+    "manifestSelfExcluded": true,
+    "audioCount": 13,
+    "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "viewportMetaUnchanged": true
+  },
+  "copyAuditCounts": {
+    "SHORTEN": 11,
+    "MERGE": 2,
+    "REMOVE": 2,
+    "REWRITE": 4,
+    "ttsDisclosure": {
+      "title": "Giọng đọc tổng hợp",
+      "description": "Âm thanh được tạo bởi trình duyệt, không phải bản thu âm TOEIC chính thức. Giọng đọc phụ thuộc vào thiết bị và trình duyệt.",
+      "expandableMeta": "Web Speech API · Synthetic TTS"
+    }
+  },
+  "dataDistributions": {
+    "vocabulary": { "files": 65, "words": 3296, "wordLen": { "min": 3, "p50": 9, "p90": 13, "p95": 15, "max": 25 }, "meaningLen": { "n": 3466, "min": 3, "p50": 24, "p90": 46, "p95": 59, "max": 117 }, "exampleCharLen": { "n": 3467, "min": 30, "p50": 62, "p90": 88, "p95": 96, "max": 122 }, "tipCharLen": { "n": 2454, "min": 17, "p50": 106, "p90": 163, "p95": 178, "max": 217 } },
+    "grammar": { "lessons": 154, "titleLen": { "min": 24, "p50": 50, "p90": 73, "p95": 80, "max": 96 }, "questionsPerLesson": 7, "expLen": { "n": 1078, "min": 18, "p50": 68, "p90": 136, "p95": 149, "max": 233 } },
+    "reading": { "passages": 162, "passageCharLen": { "min": 0, "p50": 510, "p90": 703, "p95": 793, "max": 1062 }, "questionsPerPassage": 5, "docsPerPassage": { "min": 0, "p50": 1, "p95": 2, "max": 3 } },
+    "listening": { "passages": 337, "titleLen": { "min": 14, "p50": 30, "max": 52 }, "segsPerPassage": { "min": 1, "p50": 1, "p90": 4, "p95": 6, "max": 6 }, "segCharLen": { "n": 647, "min": 22, "p50": 84, "p90": 306, "p95": 356, "max": 508 }, "questionsPerPassage": { "min": 1, "p50": 3, "max": 5 } }
+  },
+  "responsiveVerification": {
+    "viewportsSwept": 13,
+    "routesPerViewport": 6,
+    "overflowFailures": 0,
+    "zoomPolicyViewports": 20,
+    "zoomPolicyRoutes": 15,
+    "dictionarySplitChecks": [
+      { "viewport": "768x1024", "resLeft": 96, "resRight": 374, "paneLeft": 390, "paneRight": 744, "sideBySide": true },
+      { "viewport": "1024x768", "resLeft": 279, "resRight": 627, "paneLeft": 645, "paneRight": 993, "sideBySide": true }
+    ],
+    "sidebarFitChecks": [
+      { "viewport": "1440x900", "navScrollHeight": 900, "navClientHeight": 900, "clippedBottom": -12, "itemCount": 14 },
+      { "viewport": "1366x768", "navScrollHeight": 822, "navClientHeight": 768, "clippedBottom": 42, "itemCount": 14 }
+    ],
+    "extremeTokenOverflow320": 0,
+    "touchTargetWarnings390": 0
+  },
+  "qaSummary": {
+    "build": "PASS",
+    "lint": { "status": "PASS", "runtimeFilesChecked": 28, "qaFilesChecked": 75, "coreJsonChecked": 5, "warnings": 0, "errors": 0 },
+    "dataIntegrity": "PASS",
+    "uxPolishAudit": "PASS",
+    "listeningPlaybackEngine": "PASS",
+    "listeningPilotReviewHarness": "PASS",
+    "listeningL1": "PASS",
+    "packageQaSuites": { "total": 28, "passed": 28, "failed": 0 }
+  },
+  "testReconciliations": [
+    "sw.js, .github/workflows/qa.yml, qa/test_listening_pilot_review_harness.mjs, qa/test_listening_playback_engine.mjs: updated expected CACHE_VERSION r29 -> r30",
+    "qa/test_phase6c3_8_18_listening_l1.mjs:384: updated assertion to exact user-mandated concise Synthetic TTS wording",
+    "qa/test_phase6c2a_listening_p0.mjs:174: verified heading and body quarantine messages separately without requiring duplicate sentence",
+    "qa/run_qa.mjs:77,205,311: hoisted B out of try block and updated assertion to concise evaluation group headings"
+  ],
+  "fileManifest": [
+    { "path": "sw.js", "bytes": 3281, "sha256": "64c3c934b77f02e211334ca7dff31cc1e91e572177d7b7eb596fc77d6e5db453" },
+    { "path": ".github/workflows/qa.yml", "bytes": 8656, "sha256": "20cb9fe055fe43f51e5e2a4b1a5e8989cf762403d6b6f853d326e8ea660f0194" },
+    { "path": "assets/css/tokens.css", "bytes": 1873, "sha256": "498aff018983ba82bf999fd526a33f840b4dacd4bfc3ab241123ec58ffd16385" },
+    { "path": "assets/css/layout.css", "bytes": 5345, "sha256": "fe3315b91bf4d3c3e12034d77a83cfd7636230fa1556bf34a0182978d4c84453" },
+    { "path": "assets/css/components.css", "bytes": 38970, "sha256": "400690e3f09a8f3a8f89cb3d1058d988811af2a470ebf3d492332b6a932781fa" },
+    { "path": "assets/css/responsive.css", "bytes": 3805, "sha256": "36015ee63b6d8e931aa0666f1fb930bfb8eb54b29bb3f1cdfbbd11a00e9bc5af" },
+    { "path": "assets/css/ux-polish.css", "bytes": 10295, "sha256": "8e58595c0420ae87d7c627382769d8db7a1798d200899ad2ff2eb8f0eca1c680" },
+    { "path": "assets/js/data/evaluation.js", "bytes": 6876, "sha256": "f44e0de48e91f7d5e6c299343d556e24117ec70944545ff0a9e26d82864a9208" },
+    { "path": "assets/js/modules/shared.js", "bytes": 46570, "sha256": "22986695db356b54cb1ceb4d47490b7e9f592ef948ef86a05179c7c14ddc1e20" },
+    { "path": "assets/js/modules/screens.js", "bytes": 57757, "sha256": "87823e29842a9df236da70b6db7babe431e5c98f25497ab149afa5952c0f81b0" },
+    { "path": "assets/js/modules/content.js", "bytes": 122068, "sha256": "bc1ddc2cd9a9e1be44d5be842d0a6bb7cbfaa12316521e507d534ca697ebd7bd" },
+    { "path": "assets/js/modules/learn.js", "bytes": 152516, "sha256": "95865c69dfb24ace41dffcfbf55fe0c60dd76f6da0e7d799034c572d30aaf29c" },
+    { "path": "assets/js/modules/listening/playback-engine.js", "bytes": 36273, "sha256": "8d2a119d414fed3a776aa23e456ca9fb85c68206525545c443549a807c9159f7" },
+    { "path": "qa/run_qa.mjs", "bytes": 50733, "sha256": "4ca76f27b583911474a1c0fbd3ccf1fc7cc786178430de35a8b44a9b99f54c8c" },
+    { "path": "qa/test_phase6c2a_listening_p0.mjs", "bytes": 36916, "sha256": "ced3a71901dffba6ec0d256def2398547e0bb009e4a3a89753ffbc05203a0fa6" },
+    { "path": "qa/test_phase6c3_8_18_listening_l1.mjs", "bytes": 37685, "sha256": "bac161cc1b8f590aee124a7803a35ee733e6839c707666cc0594c91fe44ea9ca" },
+    { "path": "qa/test_listening_pilot_review_harness.mjs", "bytes": 12439, "sha256": "05f9aae54325bf04c8457bb9f9cd6892a3588f84b9d261666a57a550a109a243" },
+    { "path": "qa/test_listening_playback_engine.mjs", "bytes": 33304, "sha256": "65eb27155c38b7afb13e1ca729a8efab4a91b4553abcdb80c23c149be80cbdbc" },
+    { "path": "qa/test_ux_polish_audit.mjs", "bytes": 20896, "sha256": "df6f51df56545f0e1f95fb9ec5f4343fa19470b8b953a2d6328ca89248f9eddc" }
+  ],
+  "openBlockers": [
+    "Physical device verification (iPhone/iPad/Safari/Firefox/Edge) NOT_COMPLETED",
+    "Human visual review and Listening pilot owner approval PENDING",
+    "Sidebar scrolls 42px at 1366x768 to preserve 44px touch targets across 14 nav items",
+    "LOCAL_GIT_UNAVAILABLE (no commit/push/CI run)"
+  ]
+}

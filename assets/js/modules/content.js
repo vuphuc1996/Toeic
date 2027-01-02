@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,alphabetSounds,foundationListening,foundationReading,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,getTtsSupport,subscribeTtsVoices,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,scoreListeningAnswer,renderListeningQuestion,validateListeningQuestionModel,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,getTtsSupport,subscribeTtsVoices,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,renderTtsDisclosureHtml,scoreListeningAnswer,renderListeningQuestion,validateListeningQuestionModel,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank,migrateListeningReviewBank,migrateReadingReviewBank,isReadingMigrationBlocked,getReadingMigrationError} from './review-bank.js';
@@ -1175,9 +1175,6 @@ export async function listeningLoad(){
 const IMG={'part1-airport-suitcase':'assets/listening/part1-airport-suitcase.jpg','part1-construction-plans':'assets/listening/part1-construction-plans.jpg','part1-laboratory-bench':'assets/listening/part1-laboratory-bench.jpg','part1-meeting-documents':'assets/listening/part1-meeting-documents.jpg','part1-office-cleaning':'assets/listening/part1-office-cleaning.jpg','part1-photocopier':'assets/listening/part1-photocopier.jpg','part1-presentation-room':'assets/listening/part1-presentation-room.jpg','part1-reception-plant':'assets/listening/part1-reception-plant.jpg','part1-restaurant-setting':'assets/listening/part1-restaurant-setting.jpg','part1-supermarket-shelf':'assets/listening/part1-supermarket-shelf.jpg','part1-technician-inspection':'assets/listening/part1-technician-inspection.jpg','part1-warehouse-box':'assets/listening/part1-warehouse-box.jpg'};
 const listeningFiltered=()=>(L.items||[]).filter(x=>x.part===L.part&&(L.todo!=='Chưa làm'||!ctx.progress?.listeningDone?.[x.id]));
 const isListeningTitleMasked=(it,revealed=L.confirmed)=>Boolean(it&&(it.part==='Part 1'||it.part==='Part 2')&&!revealed);
-function renderTtsDisclosureHtml(){
-  return `<div class="tts-disclosure sm" role="note" data-tts-disclosure="1"><b>Âm thanh tổng hợp (Synthetic TTS · Web Speech API):</b> Âm thanh luyện nghe được tổng hợp trực tiếp bằng trình duyệt (không phải file thu âm đề thi TOEIC thật). Chất lượng giọng đọc và ngữ điệu (Anh/Mỹ) tùy thuộc vào trình duyệt và gói giọng đọc trên thiết bị.</div>`;
-}
 function renderTtsStatusHtml(sup){
   let effStatus=L.ttsStatus;
   if(effStatus==='idle')effStatus=sup.supported?'ready':'failed';
@@ -1203,10 +1200,10 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
   if(L.err)return `${head('Nghe hiểu','Luyện nghe theo Part 1–4.')}${badData('Không tải được thư viện nghe.',L.err)}`;
   if(!L.ready)return `${head('Nghe hiểu','Luyện nghe theo Part 1–4.')}${loading('Đang nạp bài nghe…')}`;
   if(!(L.items||[]).length){
-    return `${head('Nghe hiểu','Luyện nghe theo Part 1–4 · giọng đọc tổng hợp trình duyệt (Web Speech TTS).')}<div class="stack">${renderTtsDisclosureHtml()}${empty('Thư viện Listening đang trong quá trình kiểm duyệt','Thư viện Listening đang trong quá trình kiểm duyệt. Hiện chưa có bài nghe được phê duyệt để phát hành.')}</div>`;
+    return `${head('Nghe hiểu','Luyện nghe Parts 1–4.')}<div class="stack">${renderTtsDisclosureHtml()}${empty('Thư viện Listening đang trong quá trình kiểm duyệt','Hiện chưa có bài nghe được phê duyệt để phát hành.')}</div>`;
   }
   const items=listeningFiltered();
-  if(!items.length)return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4 · giọng đọc tổng hợp trình duyệt (Web Speech TTS).`)}${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}${renderTtsDisclosureHtml()}${empty('Không còn bài nào trong bộ lọc này','Bạn đã hoàn thành hoặc hãy chuyển sang Tất cả.')}`;
+  if(!items.length)return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4.`)}${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}${renderTtsDisclosureHtml()}${empty('Không còn bài nào trong bộ lọc này','Bạn đã hoàn thành hoặc hãy chuyển sang Tất cả.')}`;
   if(L.idx>=items.length)L.idx=0;
   const it=items[L.idx];
   const imgSrc=IMG[it.id]||it.photo||'';
@@ -1218,7 +1215,7 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
     ?`<button class="btn p" data-act="lpause" aria-pressed="${L.paused}">${L.paused?'▶ Tiếp tục':'⏸ Tạm dừng'}</button><button class="btn" data-act="lplay">■ Dừng</button>`
     :`<button class="btn p" data-act="lplay" aria-pressed="false">▶ Phát</button>`;
   const hideHeaderTitle=isListeningTitleMasked(it,L.confirmed);
-  return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4 · giọng đọc tổng hợp trình duyệt (Web Speech TTS).`)}
+  return `${head('Nghe hiểu',`${L.items.length} bài luyện nghe Parts 1–4.`)}
   <div class="stack">
     ${renderTtsDisclosureHtml()}
     <div class="row sp">${chips('Part',['Part 1','Part 2','Part 3','Part 4'],L.part,'lpart')}${chips('Trạng thái',['Tất cả','Chưa làm'],L.todo,'ltodo')}</div>

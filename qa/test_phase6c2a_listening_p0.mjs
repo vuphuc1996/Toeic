@@ -171,7 +171,8 @@ async function main() {
       await pg.waitForSelector('#main .card');
       const lisTxt = await pg.innerText('#main');
       assert(
-        lisTxt.includes('Thư viện Listening đang trong quá trình kiểm duyệt. Hiện chưa có bài nghe được phê duyệt để phát hành.'),
+        lisTxt.includes('Thư viện Listening đang trong quá trình kiểm duyệt') &&
+        lisTxt.includes('Hiện chưa có bài nghe được phê duyệt để phát hành.'),
         `Missing expected quarantine message on #/listening: ${lisTxt}`
       );
       assert.equal(await pg.locator('[data-act=lplay]').count(), 0);

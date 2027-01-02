@@ -32,13 +32,13 @@ export function computeEvaluation(progress={}, sessions={}){
   const p=progress||{};
   const lEntries=Object.values(p.listeningScore||{});
   const lSum=summarizeEntries(lEntries);
-  const lAcc=lEntries.length?lEntries.reduce((s,x)=>s+(x.total?x.correct/x.total:0),0)/lEntries.length:0;
+  const lAcc=lEntries.length?lEntries.reduce((s,x)=>{const t=Number(x?.total)||0;const c=Math.min(t,Math.max(0,Number(x?.correct)||0));return s+(t>0?c/t:0)},0)/lEntries.length:0;
   const L=lEntries.length>=2?Math.round((lAcc*0.8+clamp(lEntries.length/12,0,1)*0.2)*100):null;
 
   // Reading (R) must use pure Reading passages only; keep Grammar & Mock counts separate.
   const rEntries=Object.values(p.readingScore||{});
   const rSum=summarizeEntries(rEntries);
-  const rAcc=rEntries.length?rEntries.reduce((s,x)=>s+(x.total?x.correct/x.total:0),0)/rEntries.length:0;
+  const rAcc=rEntries.length?rEntries.reduce((s,x)=>{const t=Number(x?.total)||0;const c=Math.min(t,Math.max(0,Number(x?.correct)||0));return s+(t>0?c/t:0)},0)/rEntries.length:0;
   const R=rEntries.length>=2?Math.round((rAcc*0.8+clamp(rEntries.length/12,0,1)*0.2)*100):null;
 
   const gEntries=Object.values(p.grammarScore||{});

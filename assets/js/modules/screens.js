@@ -155,16 +155,16 @@ function onboarding(){
         <div class="page-h" style="margin-bottom:0">
           <div>
             <h1>Chào mừng đến với TOEIC Dictionary</h1>
-            <p class="mut">Không gian học TOEIC gọn nhẹ, lưu tiến độ ngay trên thiết bị: Từ điển A–Z, Flashcards 10 thẻ, Ôn tập ngắt quãng, Nghe hiểu Parts 1–4, Đọc hiểu Parts 6–7, 154 bài Ngữ pháp &amp; Thi thử.</p>
+            <p class="mut">Từ điển A–Z, Flashcards, Ôn tập ngắt quãng, Nghe Parts 1–4, Đọc Parts 6–7, 154 bài Ngữ pháp và Thi thử — lưu tiến độ ngay trên thiết bị.</p>
           </div>
         </div>
       </div>
       <div class="stack sm">
         <label class="stack sm" for="ob-name">
-          <b>Tên hiển thị (tùy chọn · 1–24 ký tự)</b>
+          <b>Tên hiển thị <span class="mut sm" style="font-weight:500">(tùy chọn)</span></b>
           <input id="ob-name" class="in" data-in="obname" maxlength="24" value="${esc(OB.name)}" placeholder="Ví dụ: Minh Hoàng (1–24 ký tự)">
         </label>
-        <small class="mut">Tùy chọn — nếu để trống, hệ thống sẽ dùng tên mặc định “Người học”.</small>
+        <small class="mut">Để trống sẽ dùng tên “Người học”.</small>
         <p id="ob-err" class="sm" style="color:var(--err)" ${OB.err?'':'hidden'}>${esc(OB.err)}</p>
       </div>
       <div class="stack sm">
@@ -172,7 +172,7 @@ function onboarding(){
         <div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="obavatar" data-arg="${a.id}" aria-pressed="${a.id===OB.avatar}" title="${a.label}">${avatarSvg(a.id,42)}<span>${a.label}</span></button>`).join('')}</div>
       </div>
       <div class="row sp" style="padding-top:4px">
-        <span class="sm mut">Dữ liệu học tập luôn được lưu an toàn trên thiết bị của bạn.</span>
+        <span class="sm mut">Lưu cục bộ trên thiết bị, không cần tài khoản.</span>
         <button type="button" class="btn p" data-act="obstart">Bắt đầu học →</button>
       </div>
     </section>
@@ -182,69 +182,77 @@ function onboarding(){
 
 function dashboard(){
  const s=ctx.stats||stats(ctx.progress),cs=contentStats(),d=new Date(),week=[];
- for(let i=6;i>=0;i--){const x=new Date(d);x.setDate(d.getDate()-i);week.push({key:localDateKey(x),label:dayLabels[x.getDay()],mins:ctx.progress.days[localDateKey(x)]||0})}
+ for(let i=6;i>=0;i--){const x=new Date(d);x.setDate(d.getDate()-i);const k=localDateKey(x);week.push({key:k,label:dayLabels[x.getDay()],mins:Number(ctx.progress.days[k])||0,today:i===0})}
+ const weekTotal=week.reduce((a,b)=>a+b.mins,0);
  const max=Math.max(1,...week.map(x=>x.mins)),total=Object.values(ctx.progress.days).reduce((a,b)=>a+(Number(b)||0),0);
  const streak=calcStreak(ctx.progress.days||{});
  const lastMock=ctx.progress.mockHistory?.[0];
- const goalMins=20,pct=Math.min(1,(s.todayMinutes||0)/goalMins),dashOff=(301.6*(1-pct)).toFixed(1);
+ const goalMins=20,todayMins=Number(s.todayMinutes)||0,goalPctExact=Math.round(todayMins/goalMins*100),pct=Math.min(1,todayMins/goalMins),dashOff=(301.6*(1-pct)).toFixed(1);
  const coreLinks=[['dictionary','Từ điển','book2','Tra cứu & lọc từ'],['flashcards','Flashcards','cards','Phiên 10 từ'],['review','Ôn tập','rep',`${s.due} từ đến hạn`]];
  const skillLinks=[['grammar','Ngữ pháp','gram'],['listening','Nghe','lis'],['reading','Đọc','read'],['roadmap','Lộ trình','route'],['mocktest','Thi thử','test']];
  const ev=computeEvaluation(ctx.progress,getSessions()),bd=evaluateBadges(ctx.progress,getSessions(),ev);
- return `<div class="page-h"><div><h1>Tổng quan học tập</h1><p class="mut">Tổng hợp từ dữ liệu học tập đã lưu trên thiết bị.</p></div></div>
+ return `<div class="page-h"><div><h1>Tổng quan học tập</h1><p class="mut">Tiến độ lưu trực tiếp trên thiết bị.</p></div></div>
  <div class="grid dash">
- <section class="card dark a7 stack"><h3>Tiến độ từ vựng</h3><div class="row sp"><div><span class="big">${s.total}</span><span class="mut"> mục từ đã học</span></div><span class="sm mut">${s.mastered} từ thành thạo</span></div><div class="row sp sm"><span>Đã ghi nhận học</span><b>${s.learned}</b></div><div class="row sp sm"><span>Tổng lượt ôn · Chuỗi học</span><b>${s.totals?.reviews||0} · ${streak} ngày</b></div></section>
- <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="dash-goal"><div class="ring"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="48" fill="none" stroke="#e6ecf8" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="var(--blue)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="${dashOff}"/></svg><div><b style="font-size:1.75rem">${s.todayMinutes}</b><div class="sm mut">/ ${goalMins} phút</div></div></div><div class="stack"><b>${s.due} từ đến hạn</b><span class="sm mut">Ước tính theo phiên học đã lưu.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
- <section class="card a7"><div class="row sp"><h3>Hoạt động 7 ngày</h3><span class="sm mut">${total} phút tích lũy</span></div><div class="week">${week.map(x=>`<div><span>${x.mins||''}</span><i style="--v:${x.mins/max*100}%"></i><span>${x.label}</span></div>`).join('')}</div></section>
- <section class="card a5 stack"><h3>Tiến độ học tập</h3><div class="row sp"><span>Ngữ pháp</span><b>${cs.grammarDone} bài</b></div><div class="row sp"><span>Nghe · Đọc</span><b>${cs.listeningDone} · ${cs.readingDone}</b></div><div class="row sp"><span>Lộ trình</span><b>${cs.roadmapDone} bài</b></div>${lastMock?`<div class="row sp"><span>Thi thử gần nhất</span><b>${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
+ <section class="card dark a7 stack"><h3>Tiến độ từ vựng</h3><div class="row sp"><div class="num-pair"><span class="big num">${s.total}</span><span class="mut">mục từ đã học</span></div><span class="sm mut num">${s.mastered} từ thành thạo</span></div><div class="row sp sm"><span>Đã ghi nhận học</span><b class="num">${s.learned}</b></div><div class="row sp sm"><span>Tổng lượt ôn · Chuỗi học</span><b class="num">${s.totals?.reviews||0} · ${streak} ngày</b></div></section>
+ <section class="card a5 stack"><h3>Mục tiêu hôm nay</h3><div class="dash-goal"><div class="ring" role="img" aria-label="Mục tiêu ${todayMins} trên ${goalMins} phút (${goalPctExact}%)"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="48" fill="none" stroke="#e6ecf8" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="var(--blue)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="${dashOff}"/></svg><div class="ring-val"><b class="num">${todayMins}</b><div class="sm mut num">/ ${goalMins} phút</div>${goalPctExact>=100?`<div class="ring-pct num">${goalPctExact}%</div>`:''}</div></div><div class="stack sm"><b class="num">${s.due} từ đến hạn</b><span class="sm mut">Theo lịch ôn tập đã lưu.</span><a class="btn p" href="#/review">Mở ôn tập</a></div></div></section>
+ <section class="card a7 stack sm"><div class="row sp"><h3>Hoạt động 7 ngày</h3><span class="sm mut num">${total} phút tích lũy</span></div><div class="week${weekTotal===0?' is-empty':''}" role="img" aria-label="Hoạt động 7 ngày qua: ${weekTotal} phút">${week.map(x=>`<div class="${x.today?'today':''}"${x.today?' aria-current="date"':''}><span class="num">${x.mins||''}</span><i style="--v:${x.mins>0?Math.max(4,x.mins/max*100):0}%"></i><span>${x.label}</span></div>`).join('')}</div>${weekTotal===0?'<p class="week-empty sm mut">Chưa có phút học trong 7 ngày qua.</p>':''}</section>
+ <section class="card a5 stack sm"><h3>Tiến độ học tập</h3><div class="kv-row"><span>Ngữ pháp</span><b class="num">${cs.grammarDone} bài</b></div><div class="kv-row"><span>Nghe</span><b class="num">${cs.listeningDone} bài</b></div><div class="kv-row"><span>Đọc</span><b class="num">${cs.readingDone} bài</b></div><div class="kv-row"><span>Lộ trình</span><b class="num">${cs.roadmapDone} bài</b></div>${lastMock?`<div class="kv-row"><span>Thi thử gần nhất</span><b class="num">${lastMock.good}/${lastMock.total}</b></div>`:''}</section>
  <section class="card a12 stack">
   <div class="eval-head">
-    <div class="grow"><h3>Tiến độ &amp; Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách riêng bài tập có chấm điểm (L/R) với bài tự luyện (W/S). Điểm quy đổi chỉ là chỉ số tham khảo.</p></div>
-    <div class="eval-badges"><span class="badge ${ev.enoughForRef?'badge-ok':''}">CEFR (Chỉ số tham khảo): ${esc(ev.cefr)}</span><span class="badge">${ev.enoughForRef?`TOEIC tham khảo ~${ev.toeic.total}/990 (L ${ev.toeic.l} · R ${ev.toeic.r})`:'TOEIC tham khảo: Chưa đủ dữ liệu'}</span></div>
+    <div class="grow"><h3>Đánh giá năng lực (L · R · W · S)</h3><p class="sm mut">Tách bài có chấm điểm (L/R) và tự luyện (W/S). Điểm quy đổi chỉ mang tính tham khảo.</p></div>
+    <div class="eval-badges"><span class="badge ${ev.enoughForRef?'badge-ok':''}">CEFR tham khảo: ${esc(ev.cefr)}</span><span class="badge num">${ev.enoughForRef?`TOEIC ~${ev.toeic.total}/990 (L ${ev.toeic.l} · R ${ev.toeic.r})`:'TOEIC tham khảo: Chưa đủ dữ liệu'}</span></div>
   </div>
   <div class="eval-groups">
     <div class="eval-group" data-eval-group="graded">
       <div class="eval-group-hd">
-        <b>Nhóm 1 · Bài tập có chấm điểm (L · R)</b>
-        <span class="sm mut">Tính trực tiếp từ bài Nghe &amp; bài Đọc đã nộp (cần tối thiểu 2 bài/kỹ năng)</span>
+        <b>Bài có chấm điểm (L · R)</b>
+        <span class="sm mut">Cần tối thiểu 2 bài mỗi kỹ năng</span>
       </div>
       <div class="eval-grid-2">
         <div class="skill-row">
-          <div class="row sp sm"><b>L · Nghe hiểu</b><b>${ev.skills.L!==null?ev.skills.L+'%':'—'}</b></div>
-          <div><span class="${ev.status.L.badgeCls}">${esc(ev.status.L.label)}</span></div>
-          ${bar(ev.skills.L||0,'Nghe hiểu')}
-          <small class="mut">${ev.details.L.count?`${ev.details.L.count} bài nghe · ${ev.details.L.correct} đúng · ${ev.details.L.wrong} sai (${ev.details.L.accuracyPct??0}%)`:'Chưa làm bài nghe nào · cần ≥2 bài để chấm'}</small>
+          <div class="stack sm">
+            <div class="row sp sm"><b>L · Nghe hiểu</b><b class="num">${ev.skills.L!==null?ev.skills.L+'%':'—'}</b></div>
+            <div><span class="${ev.status.L.badgeCls}">${esc(ev.status.L.label)}</span></div>
+            ${bar(ev.skills.L,'Nghe hiểu',{emptyLabel:'Chưa đủ dữ liệu'})}
+          </div>
+          <small class="mut num">${ev.details.L.count?`${ev.details.L.count} bài nghe · ${ev.details.L.correct} đúng · ${ev.details.L.wrong} sai (${ev.details.L.accuracyPct??0}%)`:'Chưa làm bài nghe · cần ≥2 bài'}</small>
         </div>
         <div class="skill-row">
-          <div class="row sp sm"><b>R · Đọc hiểu</b><b>${ev.skills.R!==null?ev.skills.R+'%':'—'}</b></div>
-          <div><span class="${ev.status.R.badgeCls}">${esc(ev.status.R.label)}</span></div>
-          ${bar(ev.skills.R||0,'Đọc hiểu')}
-          <small class="mut">${ev.details.R.count?`${ev.details.R.count} bài đọc · ${ev.details.R.correct} đúng · ${ev.details.R.wrong} sai (${ev.details.R.accuracyPct??0}%)`:'Chưa làm bài đọc nào · cần ≥2 bài để chấm'}</small>
-          <small class="mut">Hoạt động bổ trợ (tính riêng): ${ev.details.R.grammarCount} bài Ngữ pháp · ${ev.details.R.mockCount} lượt Thi thử</small>
+          <div class="stack sm">
+            <div class="row sp sm"><b>R · Đọc hiểu</b><b class="num">${ev.skills.R!==null?ev.skills.R+'%':'—'}</b></div>
+            <div><span class="${ev.status.R.badgeCls}">${esc(ev.status.R.label)}</span></div>
+            ${bar(ev.skills.R,'Đọc hiểu',{emptyLabel:'Chưa đủ dữ liệu'})}
+          </div>
+          <small class="mut num">${ev.details.R.count?`${ev.details.R.count} bài đọc · ${ev.details.R.correct} đúng · ${ev.details.R.wrong} sai (${ev.details.R.accuracyPct??0}%)`:'Chưa làm bài đọc · cần ≥2 bài'} · Bổ trợ: ${ev.details.R.grammarCount} ngữ pháp, ${ev.details.R.mockCount} thi thử</small>
         </div>
       </div>
     </div>
     <div class="eval-group ungraded" data-eval-group="practice">
       <div class="eval-group-hd">
-        <b>Nhóm 2 · Bài tự luyện (W · S)</b>
-        <span class="badge">Chưa hỗ trợ chấm điểm tự động</span>
+        <b>Bài tự luyện (W · S)</b>
+        <span class="badge">Không chấm điểm tự động</span>
       </div>
       <div class="eval-grid-2">
         <div class="skill-row">
-          <div class="row sp sm"><b>W · Viết (Tự luyện)</b><b>${ev.skills.W} bài</b></div>
-          <div><span class="${ev.status.W.badgeCls}">${esc(ev.status.W.label)}</span></div>
-          <small class="mut">Lưu nháp trên thiết bị · không chấm điểm hay quy đổi điểm số.</small>
+          <div class="stack sm">
+            <div class="row sp sm"><b>W · Viết</b><b class="num">${ev.skills.W} bài</b></div>
+            <div><span class="${ev.status.W.badgeCls}">${esc(ev.status.W.label)}</span></div>
+          </div>
+          <small class="mut">Lưu nháp trên thiết bị · không quy đổi điểm.</small>
         </div>
         <div class="skill-row">
-          <div class="row sp sm"><b>S · Nói (Tự luyện)</b><b>${ev.skills.S} bản ghi</b></div>
-          <div><span class="${ev.status.S.badgeCls}">${esc(ev.status.S.label)}</span></div>
-          <small class="mut">Ghi âm tự nghe lại · không chấm điểm tự động hay quy đổi CEFR/TOEIC.</small>
+          <div class="stack sm">
+            <div class="row sp sm"><b>S · Nói</b><b class="num">${ev.skills.S} bản ghi</b></div>
+            <div><span class="${ev.status.S.badgeCls}">${esc(ev.status.S.label)}</span></div>
+          </div>
+          <small class="mut">Tự ghi âm nghe lại · không quy đổi điểm.</small>
         </div>
       </div>
     </div>
   </div>
-  <div class="row sp sm"><span class="mut">Đã mở khóa <b>${bd.unlocked}/${bd.total}</b> huy hiệu chinh phục</span><a class="btn sm" href="#/settings">Xem huy hiệu trong Hồ sơ →</a></div>
+  <div class="row sp sm"><span class="mut num">Huy hiệu: <b>${bd.unlocked}/${bd.total}</b></span><a class="btn sm" href="#/settings">Xem huy hiệu →</a></div>
  </section>
- <section class="a12 stack"><div class="row sp"><h3>Bắt đầu học</h3><span class="sm mut">Ưu tiên hằng ngày &amp; Luyện kỹ năng</span></div>
+ <section class="a12 stack"><div class="row sp"><h3>Bắt đầu học</h3><span class="sm mut">Học hằng ngày &amp; Kỹ năng</span></div>
    <div class="g3">${coreLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],20,'currentColor')}</span><span class="grow"><b>${x[1]}</b><small class="mut sm" style="display:block;font-weight:400">${x[3]}</small></span></a>`).join('')}</div>
    <div class="g5">${skillLinks.map(x=>`<a class="card link" href="#/${x[0]}"><span class="ico">${icon(x[2],18,'currentColor')}</span><b>${x[1]}</b></a>`).join('')}</div>
  </section>
@@ -252,8 +260,8 @@ function dashboard(){
 }
 reg('welcome',{title:'Chào mừng',render:onboarding});
 reg('dashboard',{title:'Tổng quan học tập',render:dashboard});
-reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy cung cấp nhắc học thông minh, giải thích bài/câu đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân (không sử dụng AI giả lập).</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}${renderBuddySpecsAccordion()}</div>`});
-reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Tùy chỉnh hồ sơ, cài đặt ứng dụng, giao diện và trải nghiệm trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm" for="pf-name"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện vui nhộn</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ &amp; Chào Buddy</button><button type="button" class="btn" data-act="reopenOb">Xem lại màn hình giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt lưu trong trình duyệt. Tiến độ và phiên học lưu bằng IndexedDB.</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
+reg('buddy',{title:'Robot Buddy',render:()=>`<div class="page-h"><div><h1>Robot Buddy</h1><p class="mut">Bạn đồng hành theo dõi tiến độ thật và giải thích ngữ cảnh trên thiết bị.</p></div></div><div class="stack"><section class="card stack"><p>Robot Buddy nhắc học, giải thích bài đang mở từ dữ liệu thật và tổng hợp báo cáo học tập cá nhân.</p><div class="row"><button class="btn p" data-act="openbuddy">Mở Robot Buddy</button><button class="btn" data-act="ai" data-arg="general">✨ Mở Google AI</button></div></section>${renderBuddyReportCard(ctx.progress,ctx.stats,getSessions())}${renderBuddySpecsAccordion()}</div>`});
+reg('settings',{title:'Cài đặt',render:()=>`<div class="page-h"><div><h1>Cài đặt</h1><p class="mut">Hồ sơ, ứng dụng và tùy chọn hiển thị trên thiết bị.</p></div></div><div class="grid g2"><section class="card stack"><h3>Hồ sơ người học</h3><label class="stack sm" for="pf-name"><b>Tên hiển thị</b><input id="pf-name" class="in" data-in="pname" maxlength="24" value="${esc(prefs.learnerName||'Người học')}" placeholder="Nhập tên của bạn..."></label><div class="stack sm"><b>Ảnh đại diện</b><div class="avatar-grid">${AVATARS.map(a=>`<button type="button" class="avatar-opt" data-act="pavatar" data-arg="${a.id}" aria-pressed="${(prefs.avatar||'fox')===a.id}" title="${a.label}">${avatarSvg(a.id,40)}<span>${a.label}</span></button>`).join('')}</div></div><div class="row"><button class="btn p" data-act="psave">Lưu hồ sơ</button><button class="btn" data-act="reopenOb">Xem giới thiệu</button></div>${renderBadgesHtml()}</section><div class="stack">${renderPwaSettingsCard()}<section class="card stack"><h3>Hiển thị</h3><button class="btn" data-act="toggle" data-arg="buddy">Robot Buddy: ${prefs.buddy?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="anim">Hiệu ứng: ${prefs.anim?'Bật':'Tắt'}</button><button class="btn" data-act="toggle" data-arg="remind">Nhắc học: ${prefs.remind?'Bật':'Tắt'}</button></section><section class="card stack"><h3>Dữ liệu cá nhân</h3><p class="mut sm">Cài đặt và tiến độ lưu cục bộ trong trình duyệt (IndexedDB).</p><button class="btn" data-act="resetPrefs">Khôi phục cài đặt mặc định</button></section></div></div>`});
 const EMPTY_SRC=()=>({status:'idle',count:null,active:null,total:null,valid:null,invalid:0,inv:null,err:''});
 const DATA_STATS={
   vocab:EMPTY_SRC(),
