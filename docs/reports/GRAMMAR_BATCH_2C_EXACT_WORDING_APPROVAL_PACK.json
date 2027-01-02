@@ -1,0 +1,310 @@
+{
+  "phase": "PHASE_6C_3_8_23",
+  "title": "Grammar Exact Wording Approval Pack — Read-Only Owner Sign-Off Package",
+  "mode": "STRICT_READ_ONLY_NO_MUTATIONS",
+  "targetWorkspace": "main",
+  "project": "TOEIC Dictionary",
+  "date": "2027-01-02",
+  "status": "APPROVAL_PACK_COMPLETE",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "remoteCiAndDeployment": "NOT_RUN",
+  "liveFilesModified": false,
+  "authoritativeInputsReconciled": [
+    "docs/reports/GRAMMAR_BATCH_2B_REMEDIATION_REPORT.md",
+    "docs/reports/GRAMMAR_BATCH_2B_REMEDIATION_REPORT.json",
+    "docs/reports/GRAMMAR_BATCH_2C_OWNER_DECISION_DOSSIER.md",
+    "docs/reports/GRAMMAR_BATCH_2C_OWNER_DECISION_DOSSIER.json",
+    "docs/reports/DECISION_LOG.md",
+    "data/grammar/lessons.json (live inspection)",
+    "assets/js/modules/grammar-overrides.js (live applyGrammarRuntimeOverrides inspection)"
+  ],
+  "A_threeTextOnlyStemProposals": [
+    {
+      "approvalId": "APPR-2C-01",
+      "id": "toeic-perfect-participle-having-v3-q1",
+      "lessonId": "toeic-perfect-participle-having-v3",
+      "sourceLocation": "data/grammar/lessons.json -> lesson[toeic-perfect-participle-having-v3].questions[0].question",
+      "currentStem": "Having _____ all safety checks, the plane cleared for takeoff.",
+      "proposedStem": "Having _____ all safety checks, the plane was cleared for takeoff.",
+      "choicesUnchanged": ["passed", "pass", "passing", "to pass"],
+      "answerIndexUnchanged": 0,
+      "correctAnswerUnchanged": "passed",
+      "legacySrsKey": "grammar:toeic-perfect-participle-having-v3:q0:58kjmt",
+      "contentVersion": 1,
+      "grammarRuleTested": "Active perfect participle clause: Having + V3/ed, S + V",
+      "originalDefect": "Main clause 'the plane cleared for takeoff' omits passive auxiliary 'was'. Standard formal/TOEIC aviation English requires 'the plane was cleared for takeoff'.",
+      "whyProposedWordingIsBetter": "Single-word insertion ('was') restores standard passive main-clause grammar while leaving the tested blank ('Having _____ all safety checks') and meaning unchanged.",
+      "corpusUniquenessCheck": "Closest sibling is toeic-participle-clauses-dangling-q5 (Jaccard 0.385, tests dangling participle, distinct).",
+      "intendedAnswerRemainsValid": true,
+      "choicesAndKeyUnchanged": true,
+      "possibleLessonAlignmentEffects": "None negative. Aligns the C1 model sentence with standard grammar. Note: Batch 2B override in grammar-overrides.js currently includes a caveat disclosing the omitted 'was', which should be trimmed when approved (listed explicitly as companion text cleanup).",
+      "companionSyncIfApproved": [
+        "assets/js/modules/grammar-overrides.js (trim obsolete 'câu hiện tại lược gọn was' sentence)",
+        "data/manifest.json SHA-1",
+        "3 QA hash guards (verify_data_integrity.mjs, test_phase6c3_8_7_staging_and_ci_integrity.mjs, test_phase6c3_8_8_responsive_zoom_policy.mjs)"
+      ],
+      "status": "READY_FOR_OWNER_APPROVAL"
+    },
+    {
+      "approvalId": "APPR-2C-02",
+      "id": "toeic-prepositions-of-time-by-until-within-q1",
+      "lessonId": "toeic-prepositions-of-time-by-until-within",
+      "sourceLocation": "data/grammar/lessons.json -> lesson[toeic-prepositions-of-time-by-until-within].questions[0].question",
+      "currentStem": "All expense claims must be filed _____ the end of the month.",
+      "proposedStem": "Final vendor invoices must be approved _____ 5:00 p.m. on Friday.",
+      "choicesUnchanged": ["by", "until", "during", "for"],
+      "answerIndexUnchanged": 0,
+      "correctAnswerUnchanged": "by",
+      "legacySrsKey": "grammar:toeic-prepositions-of-time-by-until-within:q0:1nkizst",
+      "contentVersion": 1,
+      "grammarRuleTested": "Preposition of deadline point: by + point in time (contrasted with until / during / for)",
+      "originalDefect": "Cross-bucket Jaccard 0.778 near-duplicate of DEC-009 Pilot-approved prepositions-time-deadlines-toeic-ex-1 ('All expense claims must be submitted _____ the end of the month.').",
+      "whyProposedWordingIsBetter": "Eliminates repetition with a natural, distinct TOEIC procurement deadline ('5:00 p.m. on Friday') while preserving the exact 'by' deadline rule and keeping all 3 distractors ('until', 'during', 'for') cleanly incorrect.",
+      "corpusUniquenessCheck": "PASS — 0 items >= 0.35 Jaccard similarity across all 1,247 Grammar items.",
+      "intendedAnswerRemainsValid": true,
+      "choicesAndKeyUnchanged": true,
+      "possibleLessonAlignmentEffects": "None negative. Companion override text in grammar-overrides.js currently cites 'hồ sơ hoàn chi' and 'the end of the month' and MUST be updated simultaneously to reference 'hóa đơn nhà cung cấp' and '5:00 p.m. on Friday' so learner explanations do not contradict the stem. Owner to confirm contentVersion=1 (preserve SRS key) vs contentVersion=2 (separate history).",
+      "companionSyncIfApproved": [
+        "assets/js/modules/grammar-overrides.js (update scenario references from expense claims / end of month to vendor invoices / 5:00 p.m. on Friday)",
+        "data/manifest.json SHA-1",
+        "3 QA hash guards"
+      ],
+      "protectedPairedItemUntouched": "prepositions-time-deadlines-toeic-ex-1 (DEC-009 Pilot-approved)",
+      "status": "READY_FOR_OWNER_APPROVAL"
+    },
+    {
+      "approvalId": "APPR-2C-03",
+      "id": "modal-verbs-ex-1",
+      "lessonId": "modal-verbs",
+      "sourceLocation": "data/grammar/lessons.json -> lesson[modal-verbs].exercises[0].question",
+      "currentStem": "Applicants _____ submit the form before Friday. (bắt buộc)",
+      "proposedStem": "All applicants _____ submit the form before Friday to be considered for the position.",
+      "choicesUnchanged": ["must", "might", "would", "could have"],
+      "choiceIdsUnchanged": ["grammar:modal-verbs:1:choice:1", "grammar:modal-verbs:1:choice:2", "grammar:modal-verbs:1:choice:3", "grammar:modal-verbs:1:choice:4"],
+      "answerIndexUnchanged": 0,
+      "correctAnswerUnchanged": "must",
+      "contentVersion": 1,
+      "grammarRuleTested": "Modal verb of obligation: must + V0 (vs might / would / could have)",
+      "originalDefect": "Vietnamese parenthetical hint '(bắt buộc)' in the English TOEIC stem gives away 'must' without requiring contextual inference.",
+      "whyProposedWordingIsBetter": "Removes the Vietnamese giveaway while adding authentic English eligibility context ('to be considered for the position') so 'might' cannot be defended as a speculative forecast.",
+      "corpusUniquenessCheck": "PASS — 0 other items >= 0.35 Jaccard similarity across all 1,247 Grammar items (0.462 only against itself).",
+      "intendedAnswerRemainsValid": true,
+      "choicesAndKeyUnchanged": true,
+      "possibleLessonAlignmentEffects": "Positive. Restores TOEIC-authentic contextual modal inference. Batch 2A override rationale remains accurate (minor quote trim optional if it references 'bắt buộc').",
+      "companionSyncIfApproved": [
+        "data/manifest.json SHA-1",
+        "3 QA hash guards",
+        "Verify Batch 2A override wording in grammar-overrides.js"
+      ],
+      "status": "READY_FOR_OWNER_APPROVAL"
+    }
+  ],
+  "B_twoChoiceTextProposals": [
+    {
+      "approvalId": "APPR-2C-04",
+      "id": "toeic-pronouns-reflexive-indefinite-q3",
+      "lessonId": "toeic-pronouns-reflexive-indefinite",
+      "sourceLocation": "data/grammar/lessons.json -> lesson[toeic-pronouns-reflexive-indefinite].questions[2].choices[3]",
+      "currentStem": "Two crates arrived today; _____ will arrive Friday.",
+      "currentChoices": ["the others", "other", "another", "the other N"],
+      "flaggedCurrentChoice": "the other N",
+      "answerIndexUnchanged": 0,
+      "correctAnswer": "the others",
+      "legacySrsKey": "grammar:toeic-pronouns-reflexive-indefinite:q2:79gtbt",
+      "contentVersion": 1,
+      "nClassification": {
+        "placeholderAccidentallyExposed": true,
+        "intentionalNotation": false,
+        "countOrReferenceAmbiguity": true,
+        "malformedDistractor": true,
+        "validGrammaticalConstruction": false,
+        "evidence": "UNIQUE across all 1,247 Grammar items (no other choice contains standalone uppercase 'N'). Siblings q2 and p4b-2 use ['another','other','others','the others']. 'N' is clearly authorial shorthand for 'noun' ('the other + N') leaked into learner-facing text."
+      },
+      "proposedChoiceOnlyReplacement_OptionA": {
+        "field": "data/grammar/lessons.json -> questions[2].choices[3]",
+        "before": "the other N",
+        "after": "themselves",
+        "alternativeUnambiguousWord": "each other",
+        "grammarJustification": "Reflexive pronoun 'themselves' belongs directly to this lesson's syllabus (reflexive & indefinite pronouns) and is strictly ungrammatical as the standalone subject of 'will arrive Friday' (*themselves will arrive Friday). Does NOT introduce any new defensible answer.",
+        "createsNewAmbiguity": false,
+        "changesStem": false,
+        "changesAnswerKey": false,
+        "changesSrsIdentity": false,
+        "companionSyncIfApproved": [
+          "assets/js/modules/grammar-overrides.js (add 4-option Vietnamese rationale override replacing generic fallback)",
+          "data/manifest.json SHA-1",
+          "3 QA hash guards"
+        ]
+      },
+      "preExistingAmbiguityDisclosed": "Pre-existing stem/distractor limitation (NOT introduced by Option A): existing choice[2] 'another' is grammatically possible in 'Two crates arrived today; another will arrive Friday.' because the stem does not state total crate count and 'will' agrees with both singular and plural subjects. Logged transparently for owner awareness.",
+      "separateUnbundledAlternative_OptionB": {
+        "status": "REQUIRES_OWNER_REVIEW (NOT bundled into APPR-2C-04)",
+        "reason": "Eliminates BOTH the placeholder AND the pre-existing 'another' singular-count ambiguity by specifying total count and plural verb 'are'. Requires TWO separate approvals (stem + choice).",
+        "proposedStem": "Two of the five crates arrived today; _____ are scheduled to arrive Friday.",
+        "proposedChoice3": "the other",
+        "note": "With 5 total crates and 2 arrived, 3 remain (plural) and 'are' excludes singular 'another' and singular 'the other'. Recommend contentVersion=2 if Option B is chosen."
+      },
+      "status": "READY_FOR_OWNER_APPROVAL (Option A choice-only; Option B separate REQUIRES_OWNER_REVIEW)"
+    },
+    {
+      "approvalId": "APPR-2C-05",
+      "id": "q-gvi-4",
+      "lessonId": "toeic-gerund-vs-infinitive-pairs",
+      "sourceLocation": "data/grammar/lessons.json -> lesson[toeic-gerund-vs-infinitive-pairs].questions[3].choices[2]",
+      "currentStem": "If the screen freezes, try _____ the power button for 5 seconds.",
+      "currentChoices": ["hold", "holding", "to held", "held"],
+      "flaggedCurrentChoice": "to held",
+      "proposedChoice": "to hold",
+      "answerIndexUnchanged": 1,
+      "correctAnswerUnchanged": "holding",
+      "contentVersion": 1,
+      "grammarJustification": "UNIQUE across all 1,247 Grammar items (no other choice uses 'to + past/V3'). All sibling items in this lesson (q-gvi-1, q-gvi-2, q-gvi-5, p4b-1, p4b-2) use the paradigm [V0, V-ing, to V0, V2/V3] ('to return', 'to inform', 'to use', 'to meet'). Restoring 'to hold' corrects an obvious source typo and restores the core lesson objective: 'try + V-ing' (experiment/method) vs 'try + to V' (effort/attempt).",
+      "remainsIncorrectAlternativeAsIntended": true,
+      "correctAnswerKeyUnchanged": true,
+      "ambiguityCaution": "In everyday speech, learners occasionally ask why 'try to hold' is marked wrong; troubleshooting instructions ('If the screen freezes, try holding...') strongly require 'try + V-ing'. Pairing this choice fix with a clear 4-option Vietnamese rationale override is mandatory.",
+      "companionSyncIfApproved": [
+        "assets/js/modules/grammar-overrides.js (add 4-option Vietnamese rationale override contrasting 'try holding' vs 'try to hold')",
+        "data/manifest.json SHA-1",
+        "3 QA hash guards"
+      ],
+      "status": "READY_FOR_OWNER_APPROVAL"
+    }
+  ],
+  "C_independentHumanReviewBrief": {
+    "approvalId": "APPR-2C-06",
+    "id": "toeic-active-vs-passive-participles-feelings-q3",
+    "lessonId": "toeic-active-vs-passive-participles-feelings",
+    "status": "HOLD (NEEDS_INDEPENDENT_HUMAN_REVIEW)",
+    "fullQuestion": "New hires found the onboarding checklist very _____.",
+    "choices": ["helpful", "helped", "helpingly", "help"],
+    "answerIndex": 0,
+    "correctAnswer": "helpful",
+    "rawExplanation": "Mô tả 'checklist' hữu ích -> 'helpful'.",
+    "activeBatch2AOverride": "Explains 'find + O + (very) + Adj' and explicitly warns learners that 'helpingly' is unnatural/rare (standard adverb is 'helpfully').",
+    "whyDisputed": [
+      "Distractor 'helpingly' is non-standard/unnatural in business English.",
+      "Objective drift: tests 'find + O + Adj' rather than the lesson's target '-ing' (cause/characteristic) vs '-ed' (feeling) participle adjectives.",
+      "Jaccard 0.75 near-duplicate of Batch 1 owner-approved q-mka-3 ('New hires found the onboarding checklist extremely _____.', lesson toeic-make-keep-find-object-adj)."
+    ],
+    "exactLinguisticQuestionForReviewer": "Should this item (1) keep its current stem/objective with 'helpingly' replaced by 'helpfully' despite duplicating q-mka-3 in another lesson, OR (2) be replaced with a new -ing/-ed participle-adjective question (and if so, should contentVersion be bumped to 2 to isolate prior SRS history)?",
+    "evidenceRequiredToExitHold": "Written sign-off from an independent human English pedagogy reviewer plus owner decision choosing Option 1 vs Option 2 and exact approved wording."
+  },
+  "D_sixDec011DeferredItemsHold": {
+    "status": "ALL_6_HOLD_NOT_BUNDLED",
+    "items": [
+      { "id": "q-advt-1", "originalDeferralReason": "'already' valid in surprise/expectation yes/no questions.", "applicableDec011Restriction": "Substituted by q-ca2-2; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on neutral-question framing or alt-answer note + independent human review." },
+      { "id": "q-quant-3", "originalDeferralReason": "'Most every' occurs in some informal AmE.", "applicableDec011Restriction": "Substituted by q-quant-4; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on formal TOEIC register framing + independent human review." },
+      { "id": "q-subj-1", "originalDeferralReason": "BrE indicative 'conducts' / collective 'team' nuance after 'recommended that'.", "applicableDec011Restriction": "Substituted by q-vp-1; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on AmE/TOEIC mandative framing with BrE caveat + independent human review." },
+      { "id": "q-subj-2", "originalDeferralReason": "BrE indicative 'is' possible after 'It is imperative that'.", "applicableDec011Restriction": "Substituted by q-int-3; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on AmE/TOEIC mandative framing with BrE caveat + independent human review." },
+      { "id": "q-subj-5", "originalDeferralReason": "BrE indicative 'is' occurs in UK policy writing after 'It is mandatory that'.", "applicableDec011Restriction": "Substituted by q-prv-4; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on AmE/TOEIC mandative framing with BrE caveat + independent human review." },
+      { "id": "q-caus-1", "originalDeferralReason": "'have + person + V-ing' ('sending') grammatically possible without single-event lock.", "applicableDec011Restriction": "Substituted by q-prv-2; deferred editorial review queue; no Batch 1 override.", "requiredEvidenceOrApproval": "Owner editorial decision on context wording / aspect contrast + independent human review." }
+    ]
+  },
+  "E_ownerApprovalMatrix": [
+    {
+      "approvalId": "APPR-2C-01",
+      "id": "toeic-perfect-participle-having-v3-q1",
+      "currentText": "Having _____ all safety checks, the plane cleared for takeoff.",
+      "proposedReplacementText": "Having _____ all safety checks, the plane was cleared for takeoff.",
+      "permittedSourceField": "data/grammar/lessons.json:toeic-perfect-participle-having-v3.questions[0].question (+ companion caveat trim in grammar-overrides.js, manifest SHA-1, 3 QA hash guards)",
+      "prohibitedFields": "id, choices, answerIndex, legacySrsKey, contentVersion, all other items",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": true,
+      "requiredValidation": "verify_data_integrity, test_grammar_shuffle_explanations, test_phase4a_grammar_srs, test_phase4b_grammar_expansion, lint, build"
+    },
+    {
+      "approvalId": "APPR-2C-02",
+      "id": "toeic-prepositions-of-time-by-until-within-q1",
+      "currentText": "All expense claims must be filed _____ the end of the month.",
+      "proposedReplacementText": "Final vendor invoices must be approved _____ 5:00 p.m. on Friday.",
+      "permittedSourceField": "data/grammar/lessons.json:toeic-prepositions-of-time-by-until-within.questions[0].question (+ companion scenario update in grammar-overrides.js, manifest SHA-1, 3 QA hash guards; optional contentVersion=2 if owner selects)",
+      "prohibitedFields": "prepositions-time-deadlines-toeic-ex-1 (Pilot), id, choices, answerIndex, legacySrsKey, all other items",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": "true (false only if owner requests contentVersion=2)",
+      "requiredValidation": "verify_data_integrity, test_grammar_shuffle_explanations, test_phase4a_grammar_srs, test_phase4b_grammar_expansion, lint, build"
+    },
+    {
+      "approvalId": "APPR-2C-03",
+      "id": "modal-verbs-ex-1",
+      "currentText": "Applicants _____ submit the form before Friday. (bắt buộc)",
+      "proposedReplacementText": "All applicants _____ submit the form before Friday to be considered for the position.",
+      "permittedSourceField": "data/grammar/lessons.json:modal-verbs.exercises[0].question (+ manifest SHA-1, 3 QA hash guards)",
+      "prohibitedFields": "id, choices, choiceIds, answerIndex, all other items",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": true,
+      "requiredValidation": "verify_data_integrity, test_grammar_shuffle_explanations, test_phase4a_grammar_srs, test_phase4b_grammar_expansion, lint, build"
+    },
+    {
+      "approvalId": "APPR-2C-04",
+      "id": "toeic-pronouns-reflexive-indefinite-q3",
+      "currentText": "the other N",
+      "proposedReplacementText": "themselves (Option A choice-only; alternative unambiguous word: 'each other')",
+      "permittedSourceField": "data/grammar/lessons.json:toeic-pronouns-reflexive-indefinite.questions[2].choices[3] (+ new 4-opt override in grammar-overrides.js, manifest SHA-1, 3 QA hash guards)",
+      "prohibitedFields": "question (unless separate Option B approved), choices[0..2], id, answerIndex, legacySrsKey, contentVersion, all other items",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": true,
+      "requiredValidation": "verify_data_integrity, test_grammar_shuffle_explanations (update fallback assert 302->301), test_phase4a_grammar_srs, test_phase4b_grammar_expansion, lint, build"
+    },
+    {
+      "approvalId": "APPR-2C-05",
+      "id": "q-gvi-4",
+      "currentText": "to held",
+      "proposedReplacementText": "to hold",
+      "permittedSourceField": "data/grammar/lessons.json:toeic-gerund-vs-infinitive-pairs.questions[3].choices[2] (+ new 4-opt override in grammar-overrides.js, manifest SHA-1, 3 QA hash guards)",
+      "prohibitedFields": "question, choices[0,1,3], id, answerIndex, contentVersion, all other items",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": true,
+      "requiredValidation": "verify_data_integrity, test_grammar_shuffle_explanations (update fallback assert 302->301, or 302->300 if both 04 and 05 approved), test_phase4a_grammar_srs, test_phase4b_grammar_expansion, lint, build"
+    },
+    {
+      "approvalId": "APPR-2C-06",
+      "id": "toeic-active-vs-passive-participles-feelings-q3",
+      "currentText": "HOLD — no edit proposed as default",
+      "proposedReplacementText": "REQUIRES_INDEPENDENT_HUMAN_REVIEW (choose minimal 'helpfully' vs full -ing/-ed rewrite)",
+      "permittedSourceField": "NONE until human review + owner sign-off",
+      "prohibitedFields": "ALL fields while HOLD",
+      "correctAnswerUnchanged": true,
+      "srsIdentityUnchanged": true,
+      "requiredValidation": "Independent human pedagogical review brief completion"
+    }
+  ],
+  "F_outOfScopeObservation": {
+    "id": "q-gvi-3",
+    "lessonId": "toeic-gerund-vs-infinitive-pairs",
+    "currentChoice2": "sending of",
+    "stem": "Ms. Sato forgot _____ the client's revised quote yesterday.",
+    "choices": ["send", "to send", "sending of", "sent"],
+    "answerIndex": 1,
+    "status": "OUT_OF_SCOPE_OBSERVATION_ONLY (not implemented, not bundled, not authorized)"
+  },
+  "G_protectedStateChecksums": {
+    "files": {
+      "data/grammar/lessons.json": { "bytes": 1770663, "sha1": "d85b780a72f7763b023c95a3ecd4a29d16d5d3a2", "sha256": "37a7d8a3bb33ba7e8221b9ab2726b6d8ac9abd949b777c5eae93b6ecedfd6a8f" },
+      "data/manifest.json": { "bytes": 158044, "sha1": "870e15f1f74c87bc5269041237d597aa1ddd6170", "sha256": "d17573dfb21d51baf9f3ab177b7d894815035f4d235f2c3a967b3ac3259c7a45" },
+      "assets/js/modules/grammar-overrides.js": { "bytes": 298902, "sha1": "a96265bd3d9513fe112c19f43d697b4648188529", "sha256": "b5471e6a4987dc8796a224c90bf3278489503cddfb7f6a2c6f366fbb78d71253" }
+    },
+    "treesSha256SumFormat": {
+      "data": { "count": 92, "sha256": "5ec8fbe290f88e5ee12d0e7a02b07d09ccfe9612ff09a921124e85eecfadaba5" },
+      "data/vocabulary": { "count": 65, "sha256": "b74feb5961a64008135ff1a1f30a382c135f5077a2c9b21ebf35b284036c627c" },
+      "data/readings": { "count": 2, "sha256": "8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551" },
+      "data/listening": { "count": 3, "sha256": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1" },
+      "data/practice": { "count": 1, "sha256": "ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361" },
+      "assets/listening": { "count": 13, "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1" }
+    },
+    "countsPreserved": {
+      "priorOwnerApprovedOverrides": 69,
+      "batch2bOverrides": 20,
+      "uniqueSrsKeys": 1247,
+      "quizGenericFallback": 302,
+      "exercisesGenericFallback": 137,
+      "combinedGenericFallback": 439,
+      "qaRerunThisPhase": "NOT_RUN (strictly read-only inspection; prior Phase 6C.3.8.22 verified PASS)"
+    }
+  },
+  "H_unresolvedQuestionsAndConfidenceLimitations": [
+    "toeic-pronouns-reflexive-indefinite-q3 carries a pre-existing singular/plural ambiguity in existing choice[2] ('another') when total crate count is unstated; Option A fixes only the placeholder 'the other N', while Option B (separate two-field approval) resolves both issues.",
+    "toeic-prepositions-of-time-by-until-within-q1 requires owner decision on contentVersion=1 (preserve SRS key) vs contentVersion=2 (separate learner history for the new vendor-invoice scenario).",
+    "q-gvi-4 ('to held' -> 'to hold') requires pairing with a clear Vietnamese rationale override explaining 'try + V-ing' (experiment) vs 'try + to V' (effort).",
+    "Independent human pedagogical review has not yet occurred for any raw Grammar lesson (0/154 release-eligible)."
+  ]
+}
