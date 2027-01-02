@@ -1,5 +1,5 @@
 {
-  "executedAt": "2027-01-02T04:24:04.951Z",
+  "executedAt": "2027-01-02T07:29:14.108Z",
   "viewportsTested": [
     "320x740",
     "360x800",
@@ -38,13 +38,13 @@
       "res": {
         "left": 279,
         "right": 627,
-        "top": 386,
+        "top": 125,
         "width": 348
       },
       "pane": {
         "left": 645,
         "right": 993,
-        "top": 386,
+        "top": 125,
         "width": 348
       },
       "sideBySide": true
@@ -60,9 +60,9 @@
     },
     {
       "viewport": "1366x768",
-      "navScrollHeight": 822,
+      "navScrollHeight": 768,
       "navClientHeight": 768,
-      "clippedBottom": 42,
+      "clippedBottom": -10,
       "itemCount": 14
     }
   ],

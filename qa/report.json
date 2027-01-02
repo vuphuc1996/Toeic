@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798864541452,
-      "w1Id": "capital-n",
+      "startedAt": 1798874902680,
+      "w1Id": "withholding-tax-n",
       "w1Completed": true,
-      "w2Id": "depreciation-n",
-      "w2Word": "depreciation",
+      "w2Id": "commission-n",
+      "w2Word": "commission",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-r4ec8v89-mydxhz5k",
+        "writerId": "tab-n5bc9gtb-mye3o21g",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798864541452,
-      "w1Id": "capital-n",
+      "startedAt": 1798874902680,
+      "w1Id": "withholding-tax-n",
       "w1Completed": true,
-      "w2Id": "depreciation-n",
-      "w2Word": "depreciation",
+      "w2Id": "commission-n",
+      "w2Word": "commission",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-wdndjwpc-mydxi3yb",
+        "writerId": "tab-hew4bvlc-mye3o6pf",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798864553876,
-      "w1Id": "estimate-nv",
+      "startedAt": 1798874912231,
+      "w1Id": "novel-adj",
       "w1Completed": true,
-      "w2Id": "employment-agency-n",
-      "w2Word": "employment agency",
+      "w2Id": "fireproof-adj",
+      "w2Word": "fireproof",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-tfgq8l27-mydxi7uh",
+        "writerId": "tab-itq760lb-mye3o9nz",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798864553876,
-      "w1Id": "estimate-nv",
+      "startedAt": 1798874912231,
+      "w1Id": "novel-adj",
       "w1Completed": true,
-      "w2Id": "employment-agency-n",
-      "w2Word": "employment agency",
+      "w2Id": "fireproof-adj",
+      "w2Word": "fireproof",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-mb77944p-mydxidmo",
+        "writerId": "tab-rso6d5w9-mye3odwy",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "import-license-n"
+      "w2Id": "salary-n"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "guarantee-nv"
+      "w2Id": "loading-bay-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "cancellation-n"
+      "w2Id": "occupational-safety-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "decade-n"
+      "w2Id": "expense-voucher-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "temporarily-adv"
+      "w2Id": "advantageous-adj"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "injury-n"
+      "w2Id": "unbiased-adj"
     }
   ],
   "behaviours": {

@@ -1,0 +1,217 @@
+{
+  "workstream": "FINAL_ACCEPTANCE_REMEDIATION",
+  "date": "2027-01-01T23:29:45-08:00",
+  "sourceAudit": {
+    "md": "docs/reports/FINAL_CROSS_PLATFORM_ACCEPTANCE_AUDIT.md",
+    "json": "docs/reports/FINAL_CROSS_PLATFORM_ACCEPTANCE_AUDIT.json"
+  },
+  "overallStatus": "CONDITIONAL_PASS",
+  "statusFlags": {
+    "IMPLEMENTATION_COMPLETE": true,
+    "AUTOMATED_QA_VERIFIED": true,
+    "BROWSER_COMPATIBILITY_VERIFIED": false,
+    "REAL_DEVICE_VERIFIED": false,
+    "HUMAN_REVIEW_VERIFIED": false,
+    "GIT_COMMIT_VERIFIED": false,
+    "CI_VERIFIED": false,
+    "DEPLOYMENT_VERIFIED": false,
+    "RELEASE_READY": false
+  },
+  "defectCounts": {
+    "before": { "P0": 0, "P1": 0, "P2": 3, "P3_registered": 4, "P3_newlyObserved": 0 },
+    "after": { "P0": 0, "P1": 0, "P2_open": 0, "P2_fixed": 3, "P3_acceptedRisk": 3, "P3_deferred": 3 }
+  },
+  "filesChanged": [
+    {
+      "path": "assets/css/ux-polish.css",
+      "beforeBytes": 10295,
+      "beforeSha256": "8e58595c0420ae87d7c627382769d8db7a1798d200899ad2ff2eb8f0eca1c680",
+      "afterBytes": 10535,
+      "afterSha256": "cac7173c1bb87e84205e353750f876286807241940a723015046009a4fb579d1",
+      "changes": [
+        "line 24 (.gt): color #758399 -> var(--mut) (#5f6e86)",
+        "line 79 (.page-h p): color #6b7890 -> var(--mut) (#5f6e86)",
+        "lines 187-191: added @media(min-width:1024px) and (max-height:840px) tightening .sb padding/gap, .brand height/margin, and .gt padding/line-height"
+      ]
+    }
+  ],
+  "p2Fixes": [
+    {
+      "id": "DEF-A11Y-001",
+      "status": "FIXED",
+      "selector": ".page-h p",
+      "location": "assets/css/ux-polish.css:79",
+      "priorReportLocationNote": "prior report cited line 93",
+      "fontSize": "14.56px",
+      "fontWeight": "500",
+      "opacity": 1,
+      "isLargeText": false,
+      "wcagThreshold": 4.5,
+      "before": { "fg": "#6b7890", "bg": "#f3f6fc", "ratioBase": 4.11, "ratioGradientPeak": 3.89, "pass": false },
+      "after": { "fg": "#5f6e86 (var(--mut))", "bg": "#f3f6fc", "ratioBase": 4.78, "ratioGradientPeak": 4.52, "pass": true }
+    },
+    {
+      "id": "DEF-A11Y-002",
+      "status": "FIXED",
+      "selector": ".gt",
+      "location": "assets/css/ux-polish.css:24",
+      "priorReportLocationNote": "prior report cited line 38",
+      "fontSize": "10.24px",
+      "fontWeight": "700",
+      "opacity": 1,
+      "isLargeText": false,
+      "wcagThreshold": 4.5,
+      "before": { "fg": "#758399", "bgComposited": "rgb(254,254,255)", "ratioComposited": 3.81, "ratioPureWhite": 3.84, "pass": false },
+      "after": { "fg": "#5f6e86 (var(--mut))", "bgComposited": "rgb(254,254,255)", "ratioComposited": 5.13, "ratioPureWhite": 5.17, "pass": true }
+    },
+    {
+      "id": "DEF-UI-001",
+      "status": "FIXED",
+      "selector": ".sb",
+      "location": "assets/css/ux-polish.css:187-191",
+      "rootCause": "14 nav items (616px) + brand (56px) + 3 .gt headers (87px) + 18 gaps (36px) + padding (26px) = 821px (scrollHeight 822px), overflowing 768px by 54px (prior report clippedBottom 42px excluded 12px bottom padding)",
+      "sidebarGeometry": [
+        { "viewport": "1366x768", "display": "flex", "beforeScrollH": 822, "beforeOverflowY": 54, "afterScrollH": 768, "afterOverflowY": 0, "clippedBottomAfter": -10, "minNvHeight": 44, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "1024x768", "display": "flex", "beforeScrollH": 822, "beforeOverflowY": 54, "afterScrollH": 768, "afterOverflowY": 0, "minNvHeight": 44, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "1280x720", "display": "flex", "beforeScrollH": 822, "beforeOverflowY": 102, "afterScrollH": 744, "afterOverflowY": 24, "minNvHeight": 44, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "1440x900", "display": "flex", "beforeScrollH": 900, "beforeOverflowY": 0, "afterScrollH": 900, "afterOverflowY": 0, "clippedBottomAfter": -12, "minNvHeight": 44, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "1600x900", "display": "flex", "beforeScrollH": 900, "beforeOverflowY": 0, "afterScrollH": 900, "afterOverflowY": 0, "minNvHeight": 44, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "768x1024", "display": "flex", "beforeScrollH": 1024, "beforeOverflowY": 0, "afterScrollH": 1024, "afterOverflowY": 0, "minNvHeight": 48, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "844x390", "display": "flex", "beforeScrollH": 784, "beforeOverflowY": 394, "afterScrollH": 784, "afterOverflowY": 394, "minNvHeight": 48, "navCount": 14, "docOverflowX": 0 },
+        { "viewport": "390x844", "display": "none", "beforeScrollH": 0, "beforeOverflowY": 0, "afterScrollH": 0, "afterOverflowY": 0, "minNvHeight": 0, "navCount": 14, "docOverflowX": 0 }
+      ]
+    }
+  ],
+  "p3Triage": [
+    {
+      "id": "DEF-PWA-001",
+      "origin": "original_audit",
+      "decision": "ACCEPTED_RISK",
+      "fixBeforeRelease": false,
+      "rootCause": "assets/icons/icon-maskable.svg is not declared in manifest.webmanifest, index.html, or sw.js",
+      "impact": "None; manifest.webmanifest:33 already uses icon-maskable-512.png (512x512 PNG, purpose: maskable, precached in sw.js:9)",
+      "evidence": "icon-maskable.svg uses scale(0.72) safe zone and is read as vector master by qa/test_phase6c3_8_1_wave1_hardening.mjs:39"
+    },
+    {
+      "id": "DEF-SW-001",
+      "origin": "original_audit",
+      "decision": "ACCEPTED_RISK",
+      "fixBeforeRelease": false,
+      "rootCause": "sw.js uses skipWaiting() + clients.claim() with stale-while-revalidate for JS/CSS",
+      "impact": "Low; open tabs receive showSwUpdateNotice('controllerchange') prompt protecting unsaved inputs",
+      "evidence": "Live SWR CSS probe verified old CSS -> background fetch -> new CSS on reload with zero errors or data loss"
+    },
+    {
+      "id": "DEF-META-001",
+      "origin": "original_audit",
+      "decision": "ACCEPTED_RISK",
+      "fixBeforeRelease": false,
+      "rootCause": "Screenshots in qa/screenshots/ux-polish/{before,after} share container mtime 2027-01-02T06:35:23Z",
+      "impact": "None (artifact timestamp metadata only)",
+      "evidence": "Files intact on disk; no runtime impact"
+    },
+    {
+      "id": "DEF-A11Y-003",
+      "origin": "original_audit",
+      "decision": "DEFERRED",
+      "fixBeforeRelease": false,
+      "rootCause": "index.html:5 retains maximum-scale=1,user-scalable=no",
+      "impact": "Low-moderate on Android Chrome unless OS magnification overrides; iOS Safari ignores user-scalable=no since iOS 10",
+      "evidence": "Intentional fixed-scale-responsive policy enforced by run_qa.mjs and test_phase6c3_8_8_responsive_zoom_policy.mjs"
+    },
+    {
+      "id": "OBS-A11Y-004",
+      "origin": "newly_observed",
+      "decision": "DEFERRED",
+      "fixBeforeRelease": false,
+      "rootCause": ".brand small (assets/css/ux-polish.css:20, 11.68px) uses #6c7b93 on rgb(254,254,255)",
+      "impact": "Minor — contrast 4.26:1 (< 4.5:1)",
+      "evidence": "Measured in live Chromium probe; left untouched to keep remediation strictly scoped to registered P2 defects"
+    },
+    {
+      "id": "OBS-A11Y-005",
+      "origin": "newly_observed",
+      "decision": "DEFERRED",
+      "fixBeforeRelease": false,
+      "rootCause": ".mut (assets/css/ux-polish.css:115) uses #687790",
+      "impact": "Minor — passes on white .card (4.54:1) but measures 4.20:1 directly on #f3f6fc outside cards",
+      "evidence": "Observed in routeSamples across 5 routes; left untouched to avoid broad unrequested color sweep"
+    }
+  ],
+  "serviceWorker": {
+    "version": "toeic-workspace-shell-v2.96.18-r30",
+    "bumped": false,
+    "rationale": "CSS-only edit; SWR in sw.js:80-100 revalidates ux-polish.css safely without JS/HTML/precache changes",
+    "caches": ["toeic-workspace-data-v1", "toeic-workspace-shell-v2.96.18-r30"],
+    "r30Count": 39,
+    "hasFixedCssInCache": true,
+    "swrCssUpdateProof": {
+      "firstLoadOld": "rgb(107, 120, 144)",
+      "secondLoadSwrBg": "rgb(107, 120, 144)",
+      "thirdLoadNew": "rgb(95, 110, 134)"
+    },
+    "offlineProof": {
+      "onLine": false,
+      "dashboardH1": "Tổng quan học tập",
+      "idbPreserved": { "reviews": 25, "savedAt": 1700000000000 },
+      "deepLinks": { "#/listening": "Nghe hiểu", "#/settings": "Cài đặt" }
+    }
+  },
+  "regressionResults": {
+    "build": "PASS",
+    "lint": { "status": "PASS", "runtimeFilesChecked": 28, "qaFilesChecked": 75, "coreJsonChecked": 5, "warnings": 0, "errors": 0 },
+    "packageQaSuites": { "total": 28, "passed": 28, "failed": 0, "note": "run_qa.mjs hit 90s batch timeout under parallel contention and passed cleanly standalone (all 29 internal assertions true)" },
+    "uxPolishAudit": { "status": "PASS", "viewports": 13, "overflowFailures": 0, "touchTargetWarnings": 0, "dictionarySideBySide": true, "hasNaN": false },
+    "routesChecked14": { "h1PerRoute": 1, "overflowFailures": 0, "pageHpColorAllRoutes": "rgb(95, 110, 134)", "dupIds": 0, "imgsNoAlt": 0, "pageErrors": 0 },
+    "extremeAndStateChecks": {
+      "longestVocab390": { "record": "key performance indicator", "ov390": 0, "hasText": true },
+      "emptyDictionarySearch": { "ov": 0, "hasEmptyState": true },
+      "readingPage": { "h1": "Đọc hiểu", "ov": 0 },
+      "orientationSwitchOk": true
+    },
+    "contrastAfterSummary": [
+      { "selector": ".page-h p", "fg": "rgb(95, 110, 134)", "bg": "rgb(243,246,252)", "ratio": 4.78, "pass": true },
+      { "selector": ".gt", "fg": "rgb(95, 110, 134)", "bg": "rgb(254,254,255)", "ratio": 5.13, "pass": true },
+      { "selector": ".card:not(.dark) .mut", "fg": "rgb(104, 119, 144)", "bg": "rgb(255,255,255)", "ratio": 4.54, "pass": true },
+      { "selector": ".nv:not([aria-current])", "fg": "rgb(86, 100, 124)", "bg": "rgb(254,254,255)", "ratio": 5.94, "pass": true },
+      { "selector": ".nv[aria-current=page]", "fg": "rgb(40, 85, 189)", "bg": "rgb(254,254,255)", "ratio": 6.67, "pass": true },
+      { "selector": ".app-footer", "fg": "rgb(95, 110, 134)", "bg": "rgb(243,246,252)", "ratio": 4.78, "pass": true }
+    ]
+  },
+  "dataAndGovernance": {
+    "before": {
+      "dataCount": 92,
+      "dataSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+      "manifestEntries": 91,
+      "manifestMatches": 91,
+      "audioCount": 13,
+      "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "after": {
+      "dataCount": 92,
+      "dataSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+      "manifestEntries": 91,
+      "manifestMatches": 91,
+      "audioCount": 13,
+      "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    },
+    "sha256Unchanged": true,
+    "listeningState": "LOCKED",
+    "listeningActiveLibrary": {
+      "file": "data/listening/listening-library.json",
+      "total": 337,
+      "editorialStatus": { "reserve-pending-independent-review": 91, "MISSING": 240, "archived-duplicate": 6 },
+      "ownerApprovalStatus": { "MISSING": 337 },
+      "approvedCount": 0,
+      "verifiedCount": 0,
+      "ownerApprovedCount": 0
+    }
+  },
+  "untestedAndOpenGates": [
+    "WebKit (Safari iOS/iPadOS/macOS) and Firefox Playwright/manual checks not executed (binaries absent in container)",
+    "Physical device verification (iPhone, iPad incl. Split View, Android phone, Android tablet) NOT_COMPLETED (PASS_REAL_DEVICE: 0)",
+    "Independent human Listening review (42 passages / 86 questions / 14 Synthetic TTS targets) and owner approval PENDING (LOCKED)",
+    "LOCAL_GIT_UNAVAILABLE — commit SHA, GitHub Actions CI, and production deployment not verified",
+    "Deferred P3 observations: DEF-A11Y-003 (viewport zoom policy), OBS-A11Y-004 (.brand small 4.26:1), OBS-A11Y-005 (.mut outside cards 4.20:1)"
+  ]
+}
