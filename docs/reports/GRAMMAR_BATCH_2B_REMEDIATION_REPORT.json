@@ -1,0 +1,217 @@
+{
+  "phase": "PHASE_6C_3_8_21",
+  "title": "Grammar Batch 2B — Remaining Defect Adjudication, High-Impact Feedback Remediation & Content Quality Closure",
+  "mode": "CONTROLLED_EVIDENCE_BASED_IMPLEMENTATION",
+  "targetWorkspace": "main",
+  "date": "2027-01-02",
+  "status": "BATCH_2B_IMPLEMENTED_REMAINING_BACKLOG_HELD",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "governanceDecisionsReconciled": {
+    "DEC_009": "OWNER_APPROVED_19_OF_20_PILOT4_DEFERRED (2026-12-21): approves 19/20 pilot overrides in assets/js/modules/grammar-overrides.js; excludes Pilot #4 (parts-of-speech-ex-1). Does NOT authorize modifying data/grammar/lessons.json.",
+    "DEC_011": "IMPLEMENTED_PUSHED_CI_VERIFIED_DEPLOYED (2026-12-23): approves 50 Batch 1 overrides in assets/js/modules/grammar-overrides.js; records 6 deferred substitutions (q-advt-1, q-quant-3, q-subj-1, q-subj-2, q-subj-5, q-caus-1) and 3 protected-data stem exclusions (parts-of-speech-ex-1, parts-of-speech-ex-2, q-mka-1). Zero edits authorized to data/grammar/lessons.json, assets/listening/**, bun.lock, package.json, sw.js, or .github/workflows/**."
+  },
+  "A_baselineAndFinalCounts": {
+    "rawSourceData": {
+      "lessons": 154,
+      "quizQuestions": 1078,
+      "preservedExercises": 169,
+      "uniqueIds": 1247,
+      "modifiedInBatch2B": false
+    },
+    "effectiveRuntime": {
+      "beforeBatch2B": {
+        "quizSpecific4Opt": 756,
+        "quizGenericFallback": 322,
+        "exercisesSpecific4Opt": 32,
+        "exercisesGenericFallback": 137,
+        "combinedSpecific4Opt": 788,
+        "combinedGenericFallback": 459
+      },
+      "remediatedInBatch2B": {
+        "quizFeedbackOverridesAdded": 20,
+        "exerciseFeedbackOverridesAdded": 0,
+        "sourceStemEdits": 0,
+        "answerKeyOrChoiceEdits": 0
+      },
+      "afterBatch2B": {
+        "quizSpecific4Opt": 776,
+        "quizSpecific4OptPct": "72.0%",
+        "quizGenericFallback": 302,
+        "exercisesSpecific4Opt": 32,
+        "exercisesSpecific4OptPct": "18.9%",
+        "exercisesGenericFallback": 137,
+        "combinedSpecific4Opt": 808,
+        "combinedSpecific4OptPct": "64.8%",
+        "combinedGenericFallback": 439,
+        "uniqueSrsKeysPreserved": 1247,
+        "ownerApprovedRuntimeOverridesUntouched": 69,
+        "humanReviewedRawLessons": 0,
+        "ownerApprovedRawLessons": 0,
+        "releaseEligibleRawLessons": 0
+      }
+    }
+  },
+  "B_batch2aTwelveRecordReconciliation": {
+    "explanation": "Batch 2A modified exactly 12 unique records in assets/js/modules/grammar-overrides.js: 6 generic-fallback items (2 quiz: 324->322; 4 exercises: 141->137; combined delta = -6) plus 6 non-generic terse-rationale items (already excluded from generic fallback counts, so delta = 0). Separately, parts-of-speech-ex-1 had its raw stem fixed in data/grammar/lessons.json only (its existing rich override in grammar-overrides.js was untouched). Zero double-counting.",
+    "fallbackCountDelta": { "quiz": -2, "exercises": -4, "combined": -6 },
+    "terseRationaleCountDelta": { "fallbackDelta": 0, "itemsPolished": 6 },
+    "records": [
+      { "id": "q-mka-1", "lessonId": "toeic-make-keep-find-object-adj", "bucket": "questions", "originalClass": "incorrect_stem_plus_generic_fallback", "fileChanged": "data/grammar/lessons.json + grammar-overrides.js", "fieldChanged": "question + explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "verify_data_integrity + test_grammar_shuffle_explanations" },
+      { "id": "toeic-active-vs-passive-participles-feelings-q3", "lessonId": "toeic-active-vs-passive-participles-feelings", "bucket": "questions", "originalClass": "generic_fallback_plus_unnatural_distractor", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "test_grammar_shuffle_explanations (324->322)" },
+      { "id": "parts-of-speech-ex-2", "lessonId": "parts-of-speech", "bucket": "exercises", "originalClass": "vi_stem_plus_generic_fallback", "fileChanged": "data/grammar/lessons.json + grammar-overrides.js", "fieldChanged": "question + explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "verify_data_integrity + Batch 2A check (minCE=100)" },
+      { "id": "modal-verbs-ex-1", "lessonId": "modal-verbs", "bucket": "exercises", "originalClass": "ultra_brief_lt35_generic_fallback", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "Batch 2A check (minCE=86)" },
+      { "id": "modal-verbs-ex-2", "lessonId": "modal-verbs", "bucket": "exercises", "originalClass": "ultra_brief_lt35_generic_fallback", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "Batch 2A check (minCE=70)" },
+      { "id": "present-perfect-ex-1", "lessonId": "present-perfect", "bucket": "exercises", "originalClass": "ultra_brief_lt35_generic_fallback", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": true, "oneOfSixTerseRationales": false, "qaEvidence": "Batch 2A check (minCE=94)" },
+      { "id": "toeic-causative-have-get-make-let-q5", "lessonId": "toeic-causative-have-get-make-let", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations/tip", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=79, no hardcoded letters)" },
+      { "id": "toeic-correlative-conjunctions-agreement-q3", "lessonId": "toeic-correlative-conjunctions-agreement", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations/tip/grammarRule", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=89, no hardcoded letters)" },
+      { "id": "toeic-perfect-participle-having-v3-q3", "lessonId": "toeic-perfect-participle-having-v3", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=96, no hardcoded letters)" },
+      { "id": "toeic-perfect-participle-having-v3-q5", "lessonId": "toeic-perfect-participle-having-v3", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=95, no hardcoded letters)" },
+      { "id": "toeic-modal-verbs-advice-necessity-q3", "lessonId": "toeic-modal-verbs-advice-necessity", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations/tip", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=87, no hardcoded letters)" },
+      { "id": "toeic-noun-modifiers-vs-adjectives-q3", "lessonId": "toeic-noun-modifiers-vs-adjectives", "bucket": "questions", "originalClass": "terse_non_generic_rationale", "fileChanged": "grammar-overrides.js", "fieldChanged": "explanation/answerExplanation/choiceExplanations", "changedGenericFallbackCount": false, "oneOfSixTerseRationales": true, "qaEvidence": "Batch 2A check (minCE=99, no hardcoded letters)" }
+    ],
+    "separateStemOnlyRecord": {
+      "id": "parts-of-speech-ex-1",
+      "lessonId": "parts-of-speech",
+      "bucket": "exercises",
+      "fileChanged": "data/grammar/lessons.json only (grammar-overrides.js untouched)",
+      "changedGenericFallbackCount": false
+    }
+  },
+  "C_priorityA_namedItemAdjudication": [
+    {
+      "id": "toeic-active-vs-passive-participles-feelings-q3",
+      "lessonId": "toeic-active-vs-passive-participles-feelings",
+      "demonstrableDefect": true,
+      "defectSummary": "Unnatural non-standard distractor 'helpingly', objective drift (tests find+O+adj rather than -ed/-ing participle feelings), and Jaccard 0.75 near-duplicate of approved Batch 1 q-mka-3.",
+      "textOnlyFixSufficient": false,
+      "requiresChoiceOrStemChange": true,
+      "actionInBatch2B": "NO_EDIT (feedback already remediated in Batch 2A with explicit warning on 'helpingly').",
+      "status": "REQUIRES_OWNER_DECISION"
+    },
+    {
+      "id": "toeic-perfect-participle-having-v3-q1",
+      "lessonId": "toeic-perfect-participle-having-v3",
+      "demonstrableDefect": true,
+      "defectSummary": "Main clause 'the plane cleared for takeoff' omits passive auxiliary 'was' (standard aviation English: 'the plane was cleared for takeoff'); prior explanation lacked distractor contrast and ellipsis caveat.",
+      "textOnlyFixSufficient": "partial (explanation fixed; stem ellipsis requires owner stem-edit approval)",
+      "requiresChoiceOrStemChange": true,
+      "actionInBatch2B": "IMPLEMENTED_TEXT_ONLY_OVERRIDE (teaches Having+V3/ed and discloses 'was cleared' caveat without changing stem/choices/answerIndex). Stem edit remains HOLD.",
+      "status": "IMPLEMENTED_AND_VERIFIED (explanation) / REQUIRES_OWNER_DECISION (stem)"
+    },
+    {
+      "id": "toeic-prepositions-of-time-by-until-within-q1",
+      "lessonId": "toeic-prepositions-of-time-by-until-within",
+      "demonstrableDefect": true,
+      "defectSummary": "Cross-bucket Jaccard 0.778 near-duplicate of Pilot-approved prepositions-time-deadlines-toeic-ex-1 ('filed' vs 'submitted'). Prior explanation lacked by/until/during/for/within distinction.",
+      "textOnlyFixSufficient": "partial (explanation fixed; stem deduplication requires owner stem-edit approval)",
+      "requiresChoiceOrStemChange": true,
+      "actionInBatch2B": "IMPLEMENTED_TEXT_ONLY_OVERRIDE (contrasts by vs until vs during vs for, plus within duration in explanation/tip; Pilot ex-1 untouched). Stem deduplication remains HOLD.",
+      "status": "IMPLEMENTED_AND_VERIFIED (explanation) / REQUIRES_OWNER_DECISION (stem)"
+    },
+    {
+      "id": "modal-verbs-ex-1",
+      "lessonId": "modal-verbs",
+      "demonstrableDefect": true,
+      "defectSummary": "Stem ends with Vietnamese parenthetical hint '(bắt buộc)', giving away 'must' without requiring contextual inference. Feedback was already upgraded in Batch 2A.",
+      "textOnlyFixSufficient": false,
+      "requiresChoiceOrStemChange": true,
+      "actionInBatch2B": "NO_EDIT (stem outside authorized stem-edit list; feedback already verified in Batch 2A).",
+      "status": "REQUIRES_OWNER_DECISION"
+    }
+  ],
+  "D_priorityB_sixDec011DeferredItems": {
+    "constraintSummary": "DEC-011 (2026-12-23) explicitly substituted and deferred these 6 items to the editorial review queue because of valid alternative grammar/pragmatic readings (surprise 'already', informal AmE 'Most every', BrE indicative after mandative verbs, and 'have + person + V-ing'). No new owner approval satisfies that gate.",
+    "overallStatus": "ALL_6_HOLD",
+    "items": [
+      { "id": "q-advt-1", "substitutedBy": "q-ca2-2", "reasonDeferred": "'already' is valid in surprise/expectation yes/no questions.", "gateRequired": "Owner editorial decision on context clarification or alternative-answer note.", "status": "HOLD" },
+      { "id": "q-quant-3", "substitutedBy": "q-quant-4", "reasonDeferred": "'Most every' occurs in some informal AmE.", "gateRequired": "Owner editorial decision on formal vs informal register framing.", "status": "HOLD" },
+      { "id": "q-subj-1", "substitutedBy": "q-vp-1", "reasonDeferred": "BrE indicative 'conducts' / collective 'team' nuance after 'recommended that'.", "gateRequired": "Owner editorial decision on AmE/TOEIC mandative framing.", "status": "HOLD" },
+      { "id": "q-subj-2", "substitutedBy": "q-int-3", "reasonDeferred": "BrE indicative 'is' possible after 'It is imperative that'.", "gateRequired": "Owner editorial decision on AmE/TOEIC mandative framing.", "status": "HOLD" },
+      { "id": "q-subj-5", "substitutedBy": "q-prv-4", "reasonDeferred": "BrE indicative 'is' occurs in UK policy writing after 'It is mandatory that'.", "gateRequired": "Owner editorial decision on AmE/TOEIC mandative framing.", "status": "HOLD" },
+      { "id": "q-caus-1", "substitutedBy": "q-prv-2", "reasonDeferred": "'have + person + V-ing' ('sending') possible without single-event lock.", "gateRequired": "Owner editorial decision on context wording / aspect contrast.", "status": "HOLD" }
+    ]
+  },
+  "E_remainingGenericFallbackClassification": {
+    "beforeBatch2B_459": {
+      "quiz322": { "GENERIC_BUT_ACCEPTABLE": 219, "GENERIC_AND_UNHELPFUL": 93, "HOLD_REQUIRES_EVIDENCE": 6, "INCORRECT_OR_MISLEADING": 3, "DUPLICATE_OR_REDUNDANT": 1, "MISSING": 0, "SPECIFIC_AND_USEFUL": 0 },
+      "exercises137": { "GENERIC_BUT_ACCEPTABLE": 105, "GENERIC_AND_UNHELPFUL": 32, "HOLD_REQUIRES_EVIDENCE": 0, "INCORRECT_OR_MISLEADING": 0, "DUPLICATE_OR_REDUNDANT": 0, "MISSING": 0, "SPECIFIC_AND_USEFUL": 0 }
+    },
+    "afterBatch2B_439": {
+      "quiz302": { "GENERIC_BUT_ACCEPTABLE": 213, "GENERIC_AND_UNHELPFUL": 83, "HOLD_REQUIRES_EVIDENCE": 6, "INCORRECT_OR_MISLEADING": 0, "DUPLICATE_OR_REDUNDANT": 0, "MISSING": 0, "SPECIFIC_AND_USEFUL": 0 },
+      "exercises137": { "GENERIC_BUT_ACCEPTABLE": 105, "GENERIC_AND_UNHELPFUL": 32, "HOLD_REQUIRES_EVIDENCE": 0, "INCORRECT_OR_MISLEADING": 0, "DUPLICATE_OR_REDUNDANT": 0, "MISSING": 0, "SPECIFIC_AND_USEFUL": 0 },
+      "combined439": { "GENERIC_BUT_ACCEPTABLE": 318, "GENERIC_AND_UNHELPFUL": 115, "HOLD_REQUIRES_EVIDENCE": 6, "INCORRECT_OR_MISLEADING": 0, "DUPLICATE_OR_REDUNDANT": 0, "MISSING": 0, "SPECIFIC_AND_USEFUL": 0 }
+    },
+    "newlyDiscoveredChoiceDefectsHeld": [
+      { "id": "toeic-pronouns-reflexive-indefinite-q3", "defect": "Literal placeholder token 'the other N' inside choices array ['the others','other','another','the other N'].", "status": "REQUIRES_OWNER_DECISION" },
+      { "id": "q-gvi-4", "defect": "Ungrammatical distractor typo 'to held' (should be 'to hold') inside choices array ['hold','holding','to held','held'].", "status": "REQUIRES_OWNER_DECISION" }
+    ]
+  },
+  "F_batch2bChangedIds": [
+    { "id": "q-cleft-1", "lessonId": "toeic-cleft-emphasis", "idx": 0, "category": "INCORRECT_OR_MISLEADING", "reason": "Fixes 'luôn dùng that' overgeneralization." },
+    { "id": "q-dp-4", "lessonId": "toeic-demonstrative-pronouns-comparison", "idx": 3, "category": "INCORRECT_OR_MISLEADING", "reason": "Fixes 'Sales luôn là danh từ số nhiều' overgeneralization (contrasts 'sales' vs 'a sale')." },
+    { "id": "toeic-perfect-participle-having-v3-q1", "lessonId": "toeic-perfect-participle-having-v3", "idx": 0, "category": "INCORRECT_OR_MISLEADING", "reason": "Teaches Having+V3/ed and discloses 'cleared' vs 'was cleared for takeoff' caveat." },
+    { "id": "toeic-prepositions-of-time-by-until-within-q1", "lessonId": "toeic-prepositions-of-time-by-until-within", "idx": 0, "category": "DUPLICATE_OR_REDUNDANT", "reason": "Contrasts by/until/during/for and within duration." },
+    { "id": "q-int-5", "lessonId": "toeic-intransitive-active-verbs", "idx": 4, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "High-impact intransitive 'appear' passive trap." },
+    { "id": "q-wh-4", "lessonId": "toeic-despite-although-whereas", "idx": 3, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "High-impact Although vs Despite vs Whereas of vs However." },
+    { "id": "q-cc-5", "lessonId": "toeic-cause-concession-prep-conj", "idx": 4, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "High-impact 'In spite of' vs 'despite' / 'although' / 'due'." },
+    { "id": "q-cprep-2", "lessonId": "toeic-compound-prepositions-phrases", "idx": 1, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Explains 'in accordance with' vs 3 compound prepositions." },
+    { "id": "q-cprep-3", "lessonId": "toeic-compound-prepositions-phrases", "idx": 2, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Explains 'regardless of' vs 3 compound prepositions." },
+    { "id": "q-cprep-5", "lessonId": "toeic-compound-prepositions-phrases", "idx": 4, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Explains 'In addition to' vs 3 compound prepositions." },
+    { "id": "q-gvi-5", "lessonId": "toeic-gerund-vs-infinitive-pairs", "idx": 4, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Classic 'stop + V-ing' vs 'stop + to V' contrast." },
+    { "id": "toeic-subjunctive-demand-suggest-q1", "lessonId": "toeic-subjunctive-demand-suggest", "idx": 0, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Passive subjunctive 'insisted that ... be revised' with BrE 'should' note." },
+    { "id": "toeic-make-used-to-vs-be-used-to-q2", "lessonId": "toeic-make-used-to-vs-be-used-to", "idx": 1, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Contrasts 'used to + V0' vs 'be/get used to + V-ing'." },
+    { "id": "toeic-purpose-result-clauses-q5", "lessonId": "toeic-purpose-result-clauses", "idx": 4, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Contrasts 'so as to + V0' vs 'so that / in order that + S + V'." },
+    { "id": "toeic-non-defining-relative-prep-whom-which-q5", "lessonId": "toeic-non-defining-relative-prep-whom-which", "idx": 4, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "Formal 'prep + whom' vs 'who / that / whose'." },
+    { "id": "toeic-sv-agreement-fractions-number-of-q1", "lessonId": "toeic-sv-agreement-fractions-number-of", "idx": 0, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "'The number of' singular agreement trap." },
+    { "id": "toeic-sv-agreement-fractions-number-of-q2", "lessonId": "toeic-sv-agreement-fractions-number-of", "idx": 1, "category": "GENERIC_BUT_ACCEPTABLE->SPECIFIC", "reason": "'A number of' plural agreement trap." },
+    { "id": "toeic-compound-prepositions-owing-to-q5", "lessonId": "toeic-compound-prepositions-owing-to", "idx": 4, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "'In addition to' vs conjunctive adverbs & 'Beside'." },
+    { "id": "toeic-emphatic-do-and-so-neither-agreement-q2", "lessonId": "toeic-emphatic-do-and-so-neither-agreement", "idx": 1, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Affirmative agreement 'so + did + S' vs 'neither / too / either'." },
+    { "id": "toeic-emphatic-do-and-so-neither-agreement-q3", "lessonId": "toeic-emphatic-do-and-so-neither-agreement", "idx": 2, "category": "GENERIC_AND_UNHELPFUL->SPECIFIC", "reason": "Negative agreement 'neither + has + S' vs 'so / either / too'." }
+  ],
+  "G_filesModified": [
+    "assets/js/modules/grammar-overrides.js",
+    "qa/test_grammar_shuffle_explanations.mjs",
+    "docs/reports/GRAMMAR_BATCH_2B_REMEDIATION_REPORT.md",
+    "docs/reports/GRAMMAR_BATCH_2B_REMEDIATION_REPORT.json"
+  ],
+  "H_checksums": {
+    "grammarOverridesJs": {
+      "beforeSha256": "a01e29a21587d36c9d8332ec47716209364a841d1d00f26bbce34462f381e4b6",
+      "afterSha256": "b5471e6a4987dc8796a224c90bf3278489503cddfb7f6a2c6f366fbb78d71253",
+      "beforeSha1": "386b6dbfa8edb5ee6641aead4006df9163544af8",
+      "afterSha1": "a96265bd3d9513fe112c19f43d697b4648188529",
+      "bytesBefore": 268326,
+      "bytesAfter": 298902
+    },
+    "unchangedProtectedFilesAndTrees": {
+      "dataGrammarLessonsSha256": "37a7d8a3bb33ba7e8221b9ab2726b6d8ac9abd949b777c5eae93b6ecedfd6a8f",
+      "dataManifestSha256": "d17573dfb21d51baf9f3ab177b7d894815035f4d235f2c3a967b3ac3259c7a45",
+      "dataTreeSha256": "5ec8fbe290f88e5ee12d0e7a02b07d09ccfe9612ff09a921124e85eecfadaba5",
+      "dataVocabularySha256": "b74feb5961a64008135ff1a1f30a382c135f5077a2c9b21ebf35b284036c627c",
+      "dataReadingsSha256": "8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551",
+      "dataListeningSha256": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1",
+      "dataPracticeSha256": "ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361",
+      "assetsListeningSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "I_qaAndVerification": {
+    "verify_data_integrity": "PASS (92 files, 91/91 manifest, self_excluded=true, 13 audio)",
+    "test_grammar_shuffle_explanations": "PASS (154 lessons, 1078 Qs, 7546 checks, 480 pilot, 1200 batch1, 302 remaining fallback, 0 failures)",
+    "test_phase4a_grammar_srs": "PASS",
+    "test_phase4b_grammar_expansion": "PASS (1247 unique SRS keys)",
+    "test_p1b": "PASS",
+    "test_srs_classification": "PASS (21/21)",
+    "test_phase6c3_8_7_staging_and_ci_integrity": "PASS",
+    "test_quality_corrections": "PASS (Playwright UI + responsive 320/390/768/820/1180/1366)",
+    "runtimeIdentityDriftCheck": "PASS (1247 unique IDs, answerKeyDrift=0, stemDrift=0, choiceDrift=0, batch2bVerified=20/20)",
+    "build": "PASS",
+    "lint": "PASS (runtimeFilesChecked=28, qaFilesChecked=75, coreJsonChecked=5, warnings=0, errors=0)",
+    "gitRemoteCiDeployment": "LOCAL_GIT_UNAVAILABLE / NOT_RUN"
+  },
+  "J_recommendedNextOwnerDecisions": [
+    "Approve/reject choice & stem replacements for toeic-active-vs-passive-participles-feelings-q3 ('helpingly'), toeic-pronouns-reflexive-indefinite-q3 ('the other N' placeholder), and q-gvi-4 ('to held' typo).",
+    "Approve/reject stem edits for toeic-perfect-participle-having-v3-q1 ('was cleared for takeoff'), toeic-prepositions-of-time-by-until-within-q1 (deduplicate against Pilot ex-1), and modal-verbs-ex-1 (remove '(bắt buộc)').",
+    "Issue editorial decisions on the 6 deferred DEC-011 items (q-advt-1, q-quant-3, q-subj-1, q-subj-2, q-subj-5, q-caus-1).",
+    "Decide whether to schedule Batch 2C+ for the remaining 115 GENERIC_AND_UNHELPFUL items (83 quiz + 32 exercises) and conduct independent human pedagogical review for release eligibility."
+  ]
+}

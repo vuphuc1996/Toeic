@@ -1620,6 +1620,30 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       tip: "Khi phát biểu, ký nhận hoặc cảm ơn đại diện cho cá nhân/tổ chức khác, ưu tiên 'On behalf of + người/tổ chức'.",
       grammarRule: 'On behalf of + Noun (thay mặt cho)'
     },
+    1: {
+      explanation: "'in accordance with' đúng: cụm giới từ trang trọng mang nghĩa 'tuân theo / phù hợp với' quy định an toàn ('All inspections are conducted in accordance with safety regulations'). Ba cụm còn lại đều đúng cấu trúc trước danh từ nhưng sai nghĩa trong ngữ cảnh kiểm tra theo quy chuẩn.",
+      answerExplanation: "'in accordance with' đúng: cụm giới từ trang trọng mang nghĩa 'tuân theo / phù hợp với' quy định an toàn ('All inspections are conducted in accordance with safety regulations'). Ba cụm còn lại đều đúng cấu trúc trước danh từ nhưng sai nghĩa trong ngữ cảnh kiểm tra theo quy chuẩn.",
+      choiceExplanations: [
+        "'in addition to' nghĩa là 'ngoài ra / bên cạnh đó', không diễn đạt việc thực hiện kiểm tra theo quy định.",
+        "'in accordance with' đúng: nghĩa là 'tuân theo / theo đúng' các quy định an toàn (safety regulations).",
+        "'on behalf of' nghĩa là 'thay mặt cho / đại diện cho' (thường đi với người hoặc tổ chức), không hợp với 'safety regulations'.",
+        "'regardless of' nghĩa là 'bất kể / không màng tới', trái ngược với yêu cầu phải tuân thủ quy chuẩn an toàn."
+      ],
+      tip: "Đi với 'policy / regulations / law / guidelines' diễn tả sự tuân thủ → chọn 'in accordance with' hoặc 'in compliance with'.",
+      grammarRule: 'in accordance with + regulations/policy'
+    },
+    2: {
+      explanation: "'regardless of' đúng: cụm giới từ nghĩa là 'bất kể / không phụ thuộc vào' chuyên ngành của ứng viên ('open to applicants regardless of their major'). Ba cụm còn lại đều đúng về mặt từ loại trước danh từ nhưng sai logic tuyển chọn không phân biệt ngành học.",
+      answerExplanation: "'regardless of' đúng: cụm giới từ nghĩa là 'bất kể / không phụ thuộc vào' chuyên ngành của ứng viên ('open to applicants regardless of their major'). Ba cụm còn lại đều đúng về mặt từ loại trước danh từ nhưng sai logic tuyển chọn không phân biệt ngành học.",
+      choiceExplanations: [
+        "'prior to' nghĩa là 'trước (thời điểm/sự kiện)', không hợp nghĩa với 'their major' (chuyên ngành học).",
+        "'regardless of' đúng: nghĩa là 'bất kể', diễn tả học bổng mở cho mọi ứng viên không phân biệt chuyên ngành.",
+        "'in accordance with' nghĩa là 'tuân theo', không tự nhiên khi nói về tiêu chí mở rộng mọi ngành học.",
+        "'on behalf of' nghĩa là 'thay mặt cho', sai nghĩa vì ứng viên không nộp đơn thay mặt cho chuyên ngành."
+      ],
+      tip: "Gặp ngữ cảnh 'open to everyone / applies equally ___ age, background, major' → chọn 'regardless of'.",
+      grammarRule: 'regardless of + Noun Phrase'
+    },
     3: {
       explanation: "A. 'prior to' đúng: nghĩa là 'trước (= before)', hợp nghĩa xác nhận tham dự trước trưa thứ Sáu. B. 'on behalf of' = thay mặt cho. C. 'in addition to' = ngoài ra. D. 'in spite of' = mặc dù.",
       choiceExplanations: [
@@ -1630,6 +1654,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: 'Prior to + mốc thời gian / sự kiện = before (trước khi).',
       grammarRule: 'prior to + Noun/time (= before)'
+    },
+    4: {
+      explanation: "'In addition to' đúng: cụm giới từ mang nghĩa 'ngoài ... ra (còn có ...)' bổ sung thêm hoa hồng bên cạnh lương cơ bản ('In addition to a base salary, sales reps earn commission'). Ba cụm còn lại sai quan hệ ý nghĩa giữa hai khoản thu nhập.",
+      answerExplanation: "'In addition to' đúng: cụm giới từ mang nghĩa 'ngoài ... ra (còn có ...)' bổ sung thêm hoa hồng bên cạnh lương cơ bản ('In addition to a base salary, sales reps earn commission'). Ba cụm còn lại sai quan hệ ý nghĩa giữa hai khoản thu nhập.",
+      choiceExplanations: [
+        "'Prior to' nghĩa là 'trước khi', không hợp nghĩa liệt kê thêm khoản thu nhập song song.",
+        "'In addition to' đúng: diễn đạt ý cộng thêm ('ngoài lương cơ bản ra, nhân viên kinh doanh còn hưởng hoa hồng').",
+        "'Regardless of' nghĩa là 'bất kể', sai logic vì hoa hồng được cộng thêm chứ không phủ nhận lương cơ bản.",
+        "'In case of' nghĩa là 'trong trường hợp xảy ra' (thường đi với tình huống bất ngờ như hỏa hoạn, sự cố)."
+      ],
+      tip: "Thấy hai vế bổ sung lợi ích/điều kiện cho nhau → chọn 'In addition to + N/V-ing'.",
+      grammarRule: 'In addition to + Noun Phrase, S + V'
     }
   },
 
@@ -1648,6 +1684,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-demonstrative-pronouns-comparison': {
+    3: {
+      explanation: "'those' đúng: trong ngữ cảnh báo cáo tài chính ('Sales in the fourth quarter'), danh từ 'sales' mang nghĩa 'doanh số bán hàng' nên chia ở số nhiều và được thay bằng 'those' trước cụm 'of the first quarter'. Lưu ý không nên nhầm rằng từ này luôn luôn số nhiều ở mọi nghĩa: khi chỉ một đợt giảm giá hoặc giao dịch đơn lẻ, ta dùng danh từ số ít 'a sale'.",
+      answerExplanation: "'those' đúng: trong ngữ cảnh báo cáo tài chính ('Sales in the fourth quarter'), danh từ 'sales' mang nghĩa 'doanh số bán hàng' nên chia ở số nhiều và được thay bằng 'those' trước cụm 'of the first quarter'. Lưu ý không nên nhầm rằng từ này luôn luôn số nhiều ở mọi nghĩa: khi chỉ một đợt giảm giá hoặc giao dịch đơn lẻ, ta dùng danh từ số ít 'a sale'.",
+      choiceExplanations: [
+        "'that' chỉ thay thế cho danh từ số ít hoặc không đếm được, không khớp với danh từ số nhiều 'sales' (doanh số).",
+        "'those' đúng: đại từ chỉ định số nhiều thay thế cho 'sales' để tránh lặp lại cụm 'the sales of the first quarter'.",
+        "'it' là đại từ nhân xưng số ít và không đứng trong cấu trúc so sánh 'it of + N'.",
+        "'one' thay cho danh từ đếm được số ít mang tính chung chung, không thay cho danh từ số nhiều 'sales' trước 'of'."
+      ],
+      tip: "Trong so sánh đối chiếu có 'of': 'that of' thay N số ít/không đếm được; 'those of' thay N số nhiều. Phân biệt 'sales' (doanh số, số nhiều) với 'a sale' (một đợt giảm giá/giao dịch, số ít).",
+      grammarRule: 'those of (plural noun replacement)'
+    },
     4: {
       explanation: "B. 'that' đúng: dùng đại từ chỉ định 'that' để thay thế cho danh từ SỐ ÍT/KHÔNG ĐẾM ĐƯỢC đã nhắc trước ('the speed') trong phép so sánh tránh lặp từ. A/D ('it/them') không đứng trước 'of + N' trong cấu trúc so sánh này. C. 'those' dùng cho danh từ số nhiều.",
       choiceExplanations: [
@@ -2019,6 +2067,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
   },
 
   'toeic-perfect-participle-having-v3': {
+    0: {
+      explanation: "'passed' đúng: sau trợ động từ 'Having' cần quá khứ phân từ (V3/ed) để tạo mệnh đề phân từ hoàn thành chủ động ('Having passed all safety checks' = Sau khi đã vượt qua mọi kiểm tra an toàn). Lưu ý về câu gốc: trong tiếng Anh hàng không chuẩn, mệnh đề chính thường viết đầy đủ ở bị động là 'the plane was cleared for takeoff' (máy bay được phép cất cánh); câu hiện tại lược gọn 'was'.",
+      answerExplanation: "'passed' đúng: sau trợ động từ 'Having' cần quá khứ phân từ (V3/ed) để tạo mệnh đề phân từ hoàn thành chủ động ('Having passed all safety checks' = Sau khi đã vượt qua mọi kiểm tra an toàn). Lưu ý về câu gốc: trong tiếng Anh hàng không chuẩn, mệnh đề chính thường viết đầy đủ ở bị động là 'the plane was cleared for takeoff' (máy bay được phép cất cánh); câu hiện tại lược gọn 'was'.",
+      choiceExplanations: [
+        "'passed' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh mẫu 'Having + V3/ed' chỉ hành động vượt qua kiểm tra đã hoàn tất trước khi cất cánh.",
+        "'pass' là động từ nguyên mẫu (V0), không thể đứng ngay sau 'Having' trong mệnh đề phân từ hoàn thành.",
+        "'passing' là hiện tại phân từ (V-ing); không dùng 'Having + V-ing' để diễn tả hành động đã hoàn tất trước.",
+        "'to pass' là động từ nguyên mẫu có 'to', sai cấu trúc sau trợ động từ 'Having'."
+      ],
+      tip: "Trong mệnh đề phân từ hoàn thành chủ động, sau 'Having' luôn dùng quá khứ phân từ (V3/ed): 'Having + V3/ed, S + V'.",
+      grammarRule: 'Having + V3/ed (active perfect participle)'
+    },
     2: {
       explanation: "'signed' đúng: cấu trúc phân từ hoàn thành chủ động 'Having + V3/ed' nhấn mạnh hành động đã làm xong trước mệnh đề chính ('Having signed the contract' = Sau khi đã ký hợp đồng, hai bên bắt tay nhau).",
       answerExplanation: "'signed' đúng: cấu trúc phân từ hoàn thành chủ động 'Having + V3/ed' nhấn mạnh hành động đã làm xong trước mệnh đề chính ('Having signed the contract' = Sau khi đã ký hợp đồng, hai bên bắt tay nhau).",
@@ -2890,6 +2950,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "So sánh cấu trúc đồng nghĩa: 'consist of' (luôn chủ động), đối lập với 'be composed of / be made up of' (dùng bị động).",
       grammarRule: "consist of (active, usually singular for collective body composition)"
+    },
+    4: {
+      explanation: "'appeared' đúng: 'appear' (xuất hiện) là nội động từ nên không có tân ngữ trực tiếp và không chia ở thể bị động. Do đó mọi phương án có 'be + appeared' đều sai ngữ pháp bất kể chủ ngữ số nhiều 'Several minor errors'.",
+      answerExplanation: "'appeared' đúng: 'appear' (xuất hiện) là nội động từ nên không có tân ngữ trực tiếp và không chia ở thể bị động. Do đó mọi phương án có 'be + appeared' đều sai ngữ pháp bất kể chủ ngữ số nhiều 'Several minor errors'.",
+      choiceExplanations: [
+        "'were appeared' sai ngữ pháp vì nội động từ 'appear' không thể chuyển sang thể bị động.",
+        "'appeared' đúng: thì quá khứ đơn chủ động phù hợp với ý các lỗi nhỏ đã xuất hiện trong ấn phẩm in.",
+        "'are appeared' sai kép: vừa dùng thể bị động với nội động từ 'appear' vừa lệch thì so với ngữ cảnh đã in ấn.",
+        "'have been appeared' sai ngữ pháp vì nội động từ 'appear' không dùng dạng bị động hoàn thành."
+      ],
+      tip: "Nhóm nội động từ chỉ việc xảy ra/xuất hiện (occur, happen, take place, appear, disappear) luôn chia ở thể chủ động.",
+      grammarRule: "Intransitive Verb (appear): active voice only"
     }
   },
   'toeic-gerund-vs-infinitive-pairs': {
@@ -2916,6 +2988,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Tách bạch rõ ngữ cảnh: 'regret + to inform/tell/announce' = lấy làm tiếc khi thông báo tin xấu lúc này; 'regret + V-ing' = hối tiếc vì việc đã làm trước đó.",
       grammarRule: "regret + to inform (delivering bad news now)"
+    },
+    4: {
+      explanation: "'using' đúng: cấu trúc 'stop + V-ing' mang nghĩa ngừng hẳn một hành động đang làm hoặc một thói quen ('stopped using plastic bags' = đã ngừng sử dụng túi nhựa từ năm ngoái). Ngược lại, 'stop + to V' mang nghĩa dừng việc khác lại để làm việc mới (chưa hợp ngữ cảnh).",
+      answerExplanation: "'using' đúng: cấu trúc 'stop + V-ing' mang nghĩa ngừng hẳn một hành động đang làm hoặc một thói quen ('stopped using plastic bags' = đã ngừng sử dụng túi nhựa từ năm ngoái). Ngược lại, 'stop + to V' mang nghĩa dừng việc khác lại để làm việc mới (chưa hợp ngữ cảnh).",
+      choiceExplanations: [
+        "'use' (V0 không 'to') sai cấu trúc vì động từ 'stop' không đi trực tiếp với động từ nguyên mẫu trần.",
+        "'using' đúng: 'stop + V-ing' diễn tả nhà máy đã chấm dứt việc dùng túi nhựa từ năm ngoái.",
+        "'to use' (to V) mang nghĩa 'dừng lại để bắt đầu dùng túi nhựa', ngược logic bảo vệ môi trường/cắt giảm túi nhựa.",
+        "'used' (V2/V3) không thể đứng trực tiếp sau 'stopped' làm bổ ngữ động từ."
+      ],
+      tip: "Phân biệt nhanh: 'stop + V-ing' = bỏ hẳn thói quen/ngừng việc đang làm; 'stop + to V' = tạm dừng việc đang làm để làm việc khác.",
+      grammarRule: "stop + V-ing (quit doing something)"
     }
   },
   'toeic-passive-reporting-verbs': {
@@ -3110,6 +3194,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Phân biệt rõ: 'due to / because of' + cụm danh từ; 'because / since' + mệnh đề đầy đủ (S + V).",
       grammarRule: "due to / because of + Noun Phrase"
+    },
+    4: {
+      explanation: "'spite' đúng: cụm giới từ cố định 'in spite of' (= 'despite', mặc dù) đứng trước cụm danh từ 'the budget cuts'. Lưu ý không bao giờ ghép 'in despite of' hoặc tách rời 'despite of'.",
+      answerExplanation: "'spite' đúng: cụm giới từ cố định 'in spite of' (= 'despite', mặc dù) đứng trước cụm danh từ 'the budget cuts'. Lưu ý không bao giờ ghép 'in despite of' hoặc tách rời 'despite of'.",
+      choiceExplanations: [
+        "'despite' đứng một mình không kèm 'in' và không kèm 'of' (nói đúng là 'despite the budget cuts', không nói 'in despite of').",
+        "'spite' đúng: hoàn chỉnh cụm giới từ cố định 'In spite of + Noun Phrase' mang nghĩa nhượng bộ (= mặc dù bị cắt giảm ngân sách).",
+        "'although' là liên từ chỉ tương phản đi với mệnh đề S + V, không đứng trong cụm 'In ___ of'.",
+        "'due' tạo cụm 'due to' (không phải 'in due of') và mang nghĩa nguyên nhân chứ không phải tương phản."
+      ],
+      tip: "Ghi nhớ cặp tương đương: 'In spite of' = 'Despite' (+ N/V-ing), tuyệt đối không viết 'despite of'.",
+      grammarRule: "in spite of + Noun Phrase (= despite)"
     }
   },
   'toeic-who-whom-whose-which': {
@@ -3219,6 +3315,171 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Gặp 'since + mốc thời gian' hoặc 'for + khoảng thời gian' → dùng thì hiện tại hoàn thành (has/have + V3/ed).",
       grammarRule: "She/He/It + has + V3/ed + since + time"
+    }
+  },
+  // Batch 2B bounded high-impact remediation (12 additional lessons, zero ID/stem/choice/answerIndex/data changes).
+  'toeic-prepositions-of-time-by-until-within': {
+    0: {
+      explanation: "'by' đúng: câu đặt hạn chót hoàn tất việc nộp hồ sơ hoàn chi ('muộn nhất là cuối tháng'). Trong nhóm giới từ thời gian TOEIC, 'by' chỉ mốc kết thúc tối đa (deadline), 'until' chỉ trạng thái/hành động kéo dài liên tục đến mốc đó, 'during' đi với sự kiện/khoảng thời gian diễn ra, 'for' đi với tổng độ dài thời gian, còn 'within' (nếu gặp ở câu khác) đi với khoảng thời lượng tối đa (vd. within 30 days).",
+      answerExplanation: "'by' đúng: câu đặt hạn chót hoàn tất việc nộp hồ sơ hoàn chi ('muộn nhất là cuối tháng'). Trong nhóm giới từ thời gian TOEIC, 'by' chỉ mốc kết thúc tối đa (deadline), 'until' chỉ trạng thái/hành động kéo dài liên tục đến mốc đó, 'during' đi với sự kiện/khoảng thời gian diễn ra, 'for' đi với tổng độ dài thời gian, còn 'within' (nếu gặp ở câu khác) đi với khoảng thời lượng tối đa (vd. within 30 days).",
+      choiceExplanations: [
+        "'by' đúng: giới từ chỉ hạn chót hoàn thành hành động (filed by the end of the month = nộp xong muộn nhất vào cuối tháng).",
+        "'until' diễn tả hành động/trạng thái duy trì liên tục đến mốc giờ (vd. stay open until 5 p.m.), không phù hợp với hành động hoàn tất nộp hồ sơ.",
+        "'during' nghĩa là 'trong suốt (một sự kiện/giai đoạn)' như 'during the month', không dùng trước mốc điểm 'the end of the month'.",
+        "'for' đi với khoảng độ dài thời gian (vd. for three days), không đứng trước mốc thời điểm cụ thể 'the end of the month'."
+      ],
+      tip: "Mốc hạn chót (submit/file/confirm) → 'by' + mốc; kéo dài liên tục (wait/stay open) → 'until' + mốc; độ dài tối đa (3 days/two weeks) → 'within' + khoảng.",
+      grammarRule: "by + deadline point (vs until / within)"
+    }
+  },
+  'toeic-cleft-emphasis': {
+    0: {
+      explanation: "'that' đúng: trong câu chẻ nhấn mạnh cụm giới từ thời gian ('It is on Friday afternoon ...'), tiếng Anh chuẩn trang trọng và TOEIC dùng 'that' để nối sang mệnh đề còn lại. Lưu ý không nên nói câu chẻ lúc nào cũng bắt buộc 'that': khi nhấn mạnh người ta có thể dùng 'who', và trong văn nói đôi khi dùng 'when' khi chỉ thời gian trực tiếp, nhưng với cụm giới từ 'on Friday afternoon' chuẩn nhất là 'that'.",
+      answerExplanation: "'that' đúng: trong câu chẻ nhấn mạnh cụm giới từ thời gian ('It is on Friday afternoon ...'), tiếng Anh chuẩn trang trọng và TOEIC dùng 'that' để nối sang mệnh đề còn lại. Lưu ý không nên nói câu chẻ lúc nào cũng bắt buộc 'that': khi nhấn mạnh người ta có thể dùng 'who', và trong văn nói đôi khi dùng 'when' khi chỉ thời gian trực tiếp, nhưng với cụm giới từ 'on Friday afternoon' chuẩn nhất là 'that'.",
+      choiceExplanations: [
+        "'which' dùng trong mệnh đề quan hệ thay cho danh từ chỉ vật, không nối cụm giới từ thời gian trong câu chẻ 'It is on Friday afternoon ...'.",
+        "'where' chỉ nơi chốn, không phù hợp với mốc thời gian 'on Friday afternoon'.",
+        "'that' đúng: liên từ chuẩn trong cấu trúc câu chẻ 'It is/was + cụm nhấn mạnh + that + mệnh đề'.",
+        "'what' là đại từ quan hệ không tiền tố (= the thing that), không dùng sau thành phần nhấn mạnh trong câu chẻ."
+      ],
+      tip: "Câu chẻ 'It is/was + cụm thời gian/nơi chốn/trạng ngữ + that + S + V': ưu tiên 'that' trong đề thi chuẩn TOEIC (riêng nhấn mạnh người có thể dùng 'who').",
+      grammarRule: "It is + stressed adverbial/prep phrase + that + S + V"
+    }
+  },
+  'toeic-despite-although-whereas': {
+    3: {
+      explanation: "'Although' đúng: ngay sau chỗ trống là một mệnh đề đầy đủ có chủ ngữ và động từ chia thì ('the printer is compact'), nên cần liên từ phụ thuộc chỉ sự tương phản ('Mặc dù máy in nhỏ gọn, nó vẫn xử lý tốt khổ giấy A3').",
+      answerExplanation: "'Although' đúng: ngay sau chỗ trống là một mệnh đề đầy đủ có chủ ngữ và động từ chia thì ('the printer is compact'), nên cần liên từ phụ thuộc chỉ sự tương phản ('Mặc dù máy in nhỏ gọn, nó vẫn xử lý tốt khổ giấy A3').",
+      choiceExplanations: [
+        "'Although' đúng: liên từ nhượng bộ theo sau bởi mệnh đề đầy đủ S + V ('the printer is compact').",
+        "'Despite' là giới từ chỉ nhượng bộ nên chỉ đi với cụm danh từ hoặc V-ing, không đi trực tiếp với mệnh đề 'the printer is compact'.",
+        "'Whereas of' sai cấu trúc tiếng Anh vì liên từ 'whereas' không bao giờ kết hợp với giới từ 'of'.",
+        "'However' là trạng từ liên kết; khi nối hai mệnh đề trong một câu không dùng như liên từ đầu câu mà cần dấu chấm/chấm phẩy phía trước và dấu phẩy ngay sau."
+      ],
+      tip: "Kiểm tra thành phần sau chỗ trống: + mệnh đề (S + V) → 'Although/Even though'; + cụm danh từ/V-ing → 'Despite/In spite of'.",
+      grammarRule: "Although + S + V, S + V"
+    }
+  },
+  'toeic-subjunctive-demand-suggest': {
+    0: {
+      explanation: "'be' đúng: sau động từ chỉ yêu cầu mạnh 'insisted that' trong tiếng Anh thương mại chuẩn và Anh–Mỹ (mandative subjunctive), mệnh đề phụ dùng dạng nguyên mẫu 'be + V3/ed' cho thể bị động (lưu ý thêm: trong văn phong Anh–Anh đôi khi dùng 'should be revised').",
+      answerExplanation: "'be' đúng: sau động từ chỉ yêu cầu mạnh 'insisted that' trong tiếng Anh thương mại chuẩn và Anh–Mỹ (mandative subjunctive), mệnh đề phụ dùng dạng nguyên mẫu 'be + V3/ed' cho thể bị động (lưu ý thêm: trong văn phong Anh–Anh đôi khi dùng 'should be revised').",
+      choiceExplanations: [
+        "'be' đúng: hoàn chỉnh thức giả định bị động 'insist that + S + be + V3/ed' bất kể chủ ngữ số ít hay thì quá khứ.",
+        "'is' là dạng chia thì hiện tại đơn thông thường, không theo chuẩn thức giả định sau 'insisted that' trong TOEIC.",
+        "'was' là dạng chia quá khứ đơn, sai cấu trúc giả định sau 'insisted that'.",
+        "'were' dùng trong câu điều kiện loại 2 hoặc 'wish', không dùng cho thức giả định bị động 'be + V3/ed'."
+      ],
+      tip: "Sau 'insist / demand / recommend / suggest / require + that + S': ưu tiên V0 (chủ động) hoặc 'be + V3/ed' (bị động).",
+      grammarRule: "insist that + S + (should) + be + V3/ed"
+    }
+  },
+  'toeic-make-used-to-vs-be-used-to': {
+    1: {
+      explanation: "'store' đúng: không có động từ 'be' hay 'get' đứng trước 'used to', nên đây là mẫu 'used to + V0' diễn tả một thói quen hoặc chức năng từng có trong quá khứ nhưng nay không còn nữa.",
+      answerExplanation: "'store' đúng: không có động từ 'be' hay 'get' đứng trước 'used to', nên đây là mẫu 'used to + V0' diễn tả một thói quen hoặc chức năng từng có trong quá khứ nhưng nay không còn nữa.",
+      choiceExplanations: [
+        "'store' đúng: động từ nguyên mẫu không 'to' (V0) theo sau mẫu 'used to + V0' (nhà kho đó từng dùng để chứa hàng dệt).",
+        "'storing' (V-ing) chỉ dùng sau 'be used to / get used to' mang nghĩa quen với việc gì, không dùng khi không có 'be/get'.",
+        "'stored' (V2/V3) sai dạng sau 'used to', vì 'to' ở đây đi kèm động từ nguyên mẫu V0.",
+        "'stores' là động từ chia ngôi thứ ba số ít hiện tại đơn, không thể đứng sau 'used to'."
+      ],
+      tip: "So sánh nhanh: 'used to + V0' (đã từng làm trong quá khứ) ≠ 'be/get used to + V-ing/N' (quen với việc gì).",
+      grammarRule: "used to + V0 (past habit/state)"
+    }
+  },
+  'toeic-purpose-result-clauses': {
+    4: {
+      explanation: "'so as to' đúng: đứng ngay sau chỗ trống là động từ nguyên mẫu 'attract' (không có chủ ngữ riêng), nên cần cụm chỉ mục đích đi với V0 ('so as to' = 'in order to' + V0).",
+      answerExplanation: "'so as to' đúng: đứng ngay sau chỗ trống là động từ nguyên mẫu 'attract' (không có chủ ngữ riêng), nên cần cụm chỉ mục đích đi với V0 ('so as to' = 'in order to' + V0).",
+      choiceExplanations: [
+        "'so as to' đúng: cụm giới từ/liên từ chỉ mục đích đi trực tiếp với động từ nguyên mẫu V0 ('so as to attract').",
+        "'so that' là liên từ chỉ mục đích, bắt buộc theo sau bởi một mệnh đề đầy đủ (S + modal/V), không đi thẳng với V0 'attract'.",
+        "'in order that' cũng đòi hỏi mệnh đề đầy đủ S + V phía sau, khác với 'in order to + V0'.",
+        "'for to' là cụm sai ngữ pháp trong tiếng Anh chuẩn hiện đại."
+      ],
+      tip: "Mục đích: + V0 → 'to / in order to / so as to'; + mệnh đề (S + V) → 'so that / in order that'.",
+      grammarRule: "so as to / in order to + V0 (purpose)"
+    }
+  },
+  'toeic-non-defining-relative-prep-whom-which': {
+    4: {
+      explanation: "'whom' đúng: đại từ quan hệ đứng ngay sau giới từ 'to' và thay cho danh từ chỉ người 'The person', nên tiếng Anh chuẩn trang trọng bắt buộc dùng dạng tân ngữ 'whom'.",
+      answerExplanation: "'whom' đúng: đại từ quan hệ đứng ngay sau giới từ 'to' và thay cho danh từ chỉ người 'The person', nên tiếng Anh chuẩn trang trọng bắt buộc dùng dạng tân ngữ 'whom'.",
+      choiceExplanations: [
+        "'whom' đúng: dạng tân ngữ chỉ người bắt buộc khi đứng trực tiếp sau giới từ ('to whom').",
+        "'who' là dạng chủ ngữ/thông dụng nhưng không đứng ngay sau giới từ 'to' trong văn phong chuẩn TOEIC ('to who' sai ngữ pháp chuẩn).",
+        "'that' không bao giờ đứng trực tiếp sau giới từ trong mệnh đề quan hệ (không nói 'to that' trong trường hợp này).",
+        "'whose' diễn tả quan hệ sở hữu và phải đi liền trước một danh từ ('whose + N'), không đứng trước đại từ 'you'."
+      ],
+      tip: "Thấy giới từ (to / with / for / from / about) đứng ngay trước chỗ trống chỉ người → chọn 'whom'.",
+      grammarRule: "preposition + whom (formal person relative pronoun)"
+    }
+  },
+  'toeic-sv-agreement-fractions-number-of': {
+    0: {
+      explanation: "'has' đúng: chủ ngữ chính là cụm 'The number of remote applicants' (số lượng ứng viên từ xa), trong đó danh từ trung tâm là 'The number' (số ít) nên động từ phải chia số ít ('has risen').",
+      answerExplanation: "'has' đúng: chủ ngữ chính là cụm 'The number of remote applicants' (số lượng ứng viên từ xa), trong đó danh từ trung tâm là 'The number' (số ít) nên động từ phải chia số ít ('has risen').",
+      choiceExplanations: [
+        "'has' đúng: trợ động từ số ít khớp với 'The number of' và kết hợp với V3 'risen' tạo thì hiện tại hoàn thành.",
+        "'have' là trợ động từ số nhiều (chỉ dùng với 'A number of + N số nhiều'), không hòa hợp với 'The number of'.",
+        "'are' vừa sai số nhiều với 'The number' vừa tạo bị động sai ('are risen' không dùng với nội động từ 'rise').",
+        "'were' vừa sai số nhiều vừa sai cấu trúc bị động với nội động từ 'rise'."
+      ],
+      tip: "Thuộc lòng cặp bẫy kinh điển: 'The number of + N số nhiều + V số ít'; 'A number of + N số nhiều + V số nhiều'.",
+      grammarRule: "The number of + plural N + singular V"
+    },
+    1: {
+      explanation: "'are' đúng: cụm lượng từ 'A number of + danh từ số nhiều' mang nghĩa 'một số / nhiều' (= several/many), nên chủ ngữ được xem là số nhiều và động từ chia số nhiều ('are attending').",
+      answerExplanation: "'are' đúng: cụm lượng từ 'A number of + danh từ số nhiều' mang nghĩa 'một số / nhiều' (= several/many), nên chủ ngữ được xem là số nhiều và động từ chia số nhiều ('are attending').",
+      choiceExplanations: [
+        "'are' đúng: động từ số nhiều hòa hợp với cụm lượng từ 'A number of suppliers' (= nhiều nhà cung cấp).",
+        "'is' là động từ số ít (chỉ dùng với 'The number of'), không phù hợp với 'A number of'.",
+        "'was' là động từ số ít quá khứ, sai số lượng và lệch với kế hoạch hội chợ vào thứ Sáu tới.",
+        "'has been' vừa sai số ít vừa không đi trực tiếp với V-ing 'attending' theo nghĩa chủ động sắp tham dự."
+      ],
+      tip: "Hiểu nhanh: 'A number of' = 'several/many' (nhiều) → chia động từ SỐ NHIỀU.",
+      grammarRule: "A number of + plural N + plural V"
+    }
+  },
+  'toeic-compound-prepositions-owing-to': {
+    4: {
+      explanation: "'In addition' đúng: ngay sau chỗ trống là giới từ 'to' đi kèm cụm danh từ 'free meals', tạo thành cụm giới từ cố định 'In addition to' (= ngoài ra / bên cạnh bữa ăn miễn phí).",
+      answerExplanation: "'In addition' đúng: ngay sau chỗ trống là giới từ 'to' đi kèm cụm danh từ 'free meals', tạo thành cụm giới từ cố định 'In addition to' (= ngoài ra / bên cạnh bữa ăn miễn phí).",
+      choiceExplanations: [
+        "'In addition' đúng: kết hợp với 'to' tạo cụm giới từ 'In addition to + Noun Phrase' (= ngoài các bữa ăn miễn phí).",
+        "'Additionally' là trạng từ liên kết (thường đứng sau dấu chấm/chấm phẩy và trước dấu phẩy), không đi với 'to' trước danh từ.",
+        "'Beside' là giới từ nghĩa là 'bên cạnh vị trí địa lý' và không đi với 'to' (dạng mang nghĩa 'ngoài ra' là 'besides', cũng không đi với 'to').",
+        "'Furthermore' là trạng từ liên kết nối mệnh đề, không đi kèm 'to + danh từ'."
+      ],
+      tip: "Thấy '___ to + Noun Phrase' mang nghĩa bổ sung → chọn 'In addition'; không có 'to' mà theo sau là dấu phẩy → chọn 'Additionally / Furthermore / Besides'.",
+      grammarRule: "In addition to + Noun Phrase"
+    }
+  },
+  'toeic-emphatic-do-and-so-neither-agreement': {
+    1: {
+      explanation: "'so' đúng: vế trước là mệnh đề khẳng định ở quá khứ đơn ('met its quota'), nên muốn diễn đạt sự đồng tình đảo ngữ ở vế sau ('nhà máy phía nam cũng vậy') ta dùng 'so + trợ động từ + S' ('so did the south plant').",
+      answerExplanation: "'so' đúng: vế trước là mệnh đề khẳng định ở quá khứ đơn ('met its quota'), nên muốn diễn đạt sự đồng tình đảo ngữ ở vế sau ('nhà máy phía nam cũng vậy') ta dùng 'so + trợ động từ + S' ('so did the south plant').",
+      choiceExplanations: [
+        "'so' đúng: cấu trúc đồng tình khẳng định đảo ngữ 'so + did + chủ ngữ'.",
+        "'neither' chỉ dùng để đồng tình với mệnh đề PHỦ ĐỊNH ở vế trước, không khớp với 'met its quota'.",
+        "'too' dùng ở CUỐI mệnh đề đồng tình khẳng định (không đảo ngữ, vd. 'the south plant did too').",
+        "'either' chỉ dùng ở CUỐI mệnh đề đồng tình phủ định (vd. 'didn't either')."
+      ],
+      tip: "Đồng tình khẳng định: 'so + aux + S' (đầu vế) hoặc 'S + aux, too' (cuối vế).",
+      grammarRule: "so + auxiliary + S (affirmative agreement)"
+    },
+    2: {
+      explanation: "'neither' đúng: vế trước là mệnh đề phủ định ở thì hiện tại hoàn thành ('hasn't signed'), nên để đồng tình theo hướng phủ định ở dạng đảo ngữ ('ông Chen cũng chưa ký') ta dùng 'neither + trợ động từ + S' ('neither has Mr. Chen').",
+      answerExplanation: "'neither' đúng: vế trước là mệnh đề phủ định ở thì hiện tại hoàn thành ('hasn't signed'), nên để đồng tình theo hướng phủ định ở dạng đảo ngữ ('ông Chen cũng chưa ký') ta dùng 'neither + trợ động từ + S' ('neither has Mr. Chen').",
+      choiceExplanations: [
+        "'neither' đúng: cấu trúc đồng tình phủ định đảo ngữ 'neither + has + chủ ngữ' (tự mang nghĩa phủ định nên không thêm 'not' vào 'has').",
+        "'so' chỉ dùng để đồng tình với mệnh đề KHẲNG ĐỊNH, không khớp với 'hasn't signed'.",
+        "'either' chỉ đứng ở CUỐI mệnh đề phủ định (vd. 'Mr. Chen hasn't either'), không đứng đầu cấu trúc đảo ngữ.",
+        "'too' chỉ dùng cuối mệnh đề khẳng định, không đi với ý phủ định."
+      ],
+      tip: "Đồng tình phủ định: 'neither/nor + aux (khẳng định) + S' (đầu vế) hoặc 'S + aux phủ định + either' (cuối vế).",
+      grammarRule: "neither + auxiliary + S (negative agreement)"
     }
   }
 };
