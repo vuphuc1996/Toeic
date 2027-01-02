@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-02T00:15:00-08:00",
+  "audit_mode": "STRICT_READ_ONLY",
+  "target_branch": "main",
+  "source_reports_preserved": [
+    "docs/reports/MASTER_COMPLETION_MATRIX.md",
+    "docs/reports/MASTER_COMPLETION_MATRIX.json",
+    "docs/reports/MASTER_COMPLETION_MATRIX_METRIC_RECONCILIATION.md",
+    "docs/reports/MASTER_COMPLETION_MATRIX_METRIC_RECONCILIATION.json"
+  ],
+  "official_status": {
+    "official_overall_percentage": null,
+    "official_statement": "OFFICIAL OVERALL COMPLETION PERCENTAGE: NOT YET ESTABLISHED.",
+    "implementation_complete": "PARTIAL",
+    "data_complete": "NOT_MET",
+    "learning_ready": false,
+    "share_ready": false,
+    "release_ready": false,
+    "listening_release_gate": "LOCKED"
+  },
+  "resolved_contradictions": [
+    {
+      "id": "SC-01",
+      "topic": "DEC-004 objective scoring vs IMPLEMENTATION_COMPLETE",
+      "resolution": "DEC-004 is strictly OPTIONAL_OUT_OF_SCOPE (NEEDS_PRODUCT_DECISION). Excluded from 20-module core denominator and removed as a blocker. Actual 18/20 core gaps are #19 Listening and #20 Mock Test Listening gate."
+    },
+    {
+      "id": "SC-02",
+      "topic": "Listening audio tiers vs authentic audio blocker",
+      "resolution": "Separated into 4 tiers (A/B/C/D). Disclosed Web Speech Synthetic TTS is permitted pending DEC-006. Authentic TOEIC recordings are DECISION_PENDING (not automatically mandatory). Multi-speaker/multi-accent recordings apply to IELTS only (playback-engine.js:214)."
+    },
+    {
+      "id": "SC-03",
+      "topic": "21 -> 20 core module denominator mapping",
+      "resolution": "Explicit 1-to-1 table mapping 21 historical concepts to 20 approved core capabilities (18 IMPLEMENTED, 2 IMPLEMENTED_PARTIAL, 0 NOT_IMPLEMENTED) + 1 OPTIONAL_OUT_OF_SCOPE (DEC-004)."
+    },
+    {
+      "id": "SC-04",
+      "topic": "72 QA scripts classification vs requirement coverage",
+      "resolution": "Classified all 72 .mjs test scripts (28 registered + 4 active standalone PASS + 4 active successor unexecuted + 36 legacy/historical = 72). 28/72 (38.9%) is CI script-wiring ratio only, NOT requirement coverage."
+    },
+    {
+      "id": "SC-05",
+      "topic": "Authoritative status definitions without optional-item leakage",
+      "resolution": "Defined exact required conditions, evidence, mandatory blockers, optional non-blocking items, and approval authority for all 5 release statuses."
+    }
+  ],
+  "objective_scoring_scope": {
+    "id": "DEC-004",
+    "classification": "OPTIONAL_OUT_OF_SCOPE",
+    "decision_log_status": "NEEDS_PRODUCT_DECISION",
+    "included_in_core_denominator": false,
+    "blocks_implementation_complete": false,
+    "blocks_release_ready": false,
+    "placement_submit_persists_today": true,
+    "placement_evidence": "assets/js/modules/content.js:363-371 (savePlacement -> ctx.progress.placement)",
+    "actual_core_gaps_18_of_20": [
+      { "id": "CORE-19", "name": "Listening", "status": "IMPLEMENTED_PARTIAL", "reason": "LOCKED (0 approved/verified); 0/14 real-device TTS checks and 0/42 human pilot reviews completed" },
+      { "id": "CORE-20", "name": "Mock Test", "status": "IMPLEMENTED_PARTIAL", "reason": "Live TOEIC Listening section has 0 release-eligible items while Listening remains LOCKED" }
+    ]
+  },
+  "listening_audio_policy": {
+    "decision_ref": "DEC-006",
+    "listening_release_gate": "LOCKED",
+    "tiers": [
+      { "tier": "A", "name": "Browser/device Web Speech Synthetic TTS implementation", "status": "IMPLEMENTED", "mandatory_core_blocker": false, "note": "Met; concise disclosure 'Giọng đọc tổng hợp' / 'Web Speech API · Synthetic TTS' in shared.js:92-95" },
+      { "tier": "B", "name": "Synthetic TTS playback tested by humans on real devices", "status": "NOT_TESTED", "progress": "0 / 14", "mandatory_core_blocker": true, "note": "Required if TTS ships (IPH-05, AND-03)" },
+      { "tier": "C", "name": "Authentic recorded TOEIC-style audio", "status": "DECISION_PENDING", "progress": "0 / 337", "mandatory_core_blocker": false, "note": "Not automatically mandatory unless owner chooses recorded audio in DEC-006" },
+      { "tier": "D", "name": "Licensed multi-accent/multi-speaker audio assets", "status": "OUT_OF_SCOPE", "mandatory_core_blocker": false, "note": "Enforced for IELTS only per playback-engine.js:214" }
+    ],
+    "gates": [
+      { "id": 1, "name": "TTS runtime implemented", "status": "PASS" },
+      { "id": 2, "name": "Synthetic disclosure verified (automated Chromium)", "status": "PASS" },
+      { "id": 3, "name": "Human listening review completed", "status": "NOT_TESTED", "scope": "42 pilot / 86 Qs / 8 findings" },
+      { "id": 4, "name": "Physical-device playback verified", "status": "NOT_TESTED", "scope": "0 / 14 Synthetic TTS targets" },
+      { "id": 5, "name": "Authentic recording requirement satisfied (conditional)", "status": "DECISION_PENDING", "scope": "Only if mandated by DEC-006" },
+      { "id": 6, "name": "Listening editorial approval", "status": "LOCKED", "progress": "0 / 331 non-archived" },
+      { "id": 7, "name": "Owner approval (ownerApprovalStatus)", "status": "PENDING_APPROVAL", "progress": "0 / 337" },
+      { "id": 8, "name": "Release eligibility (runtime gate)", "status": "LOCKED", "progress": "0 / 337" }
+    ]
+  },
+  "core_module_mapping_21_to_20": {
+    "historical_total": 21,
+    "approved_core_total": 20,
+    "implemented": 18,
+    "implemented_partial": 2,
+    "not_implemented": 0,
+    "excluded_to_optional": 1,
+    "ratio_pct": 90.0,
+    "mapping": [
+      { "historical": "Dashboard", "core_id": "CORE-01", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Dictionary search/filter", "core_id": "CORE-02", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Vocab detail", "core_id": "CORE-03", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Flashcards", "core_id": "CORE-04", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Review Bank & SRS", "core_id": "CORE-05", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Grammar", "core_id": "CORE-06", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Reading", "core_id": "CORE-07", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Part 5 Practice", "core_id": "CORE-08", "relationship": "1:1 (loaded in #/mocktest)", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Learning Path / CEFR", "core_id": "CORE-09", "relationship": "1:1 (split from DEC-004)", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Onboarding", "core_id": "CORE-10", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Profile / Settings", "core_id": "CORE-11", "relationship": "Split from grouped row", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Data Management", "core_id": "CORE-12", "relationship": "Split from grouped row", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Robot Buddy", "core_id": "CORE-13", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Nav / Route Guards", "core_id": "CORE-14", "relationship": "Split from grouped row", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Notifications / Error / Empty", "core_id": "CORE-15", "relationship": "Split from grouped row", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Offline / PWA", "core_id": "CORE-16", "relationship": "Split from grouped row", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Persistence", "core_id": "CORE-17", "relationship": "Core foundation", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Skill Evaluation", "core_id": "CORE-18", "relationship": "Core foundation", "scope": "APPROVED_CORE", "status": "IMPLEMENTED" },
+      { "historical": "Listening", "core_id": "CORE-19", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED_PARTIAL" },
+      { "historical": "Mock Test", "core_id": "CORE-20", "relationship": "1:1", "scope": "APPROVED_CORE", "status": "IMPLEMENTED_PARTIAL" },
+      { "historical": "Objective-evidence scoring (#21)", "core_id": "OPT-01", "relationship": "Excluded (21 -> 20)", "scope": "OPTIONAL_OUT_OF_SCOPE", "evidence": "DEC-004 NEEDS_PRODUCT_DECISION", "status": "NOT_IMPLEMENTED" }
+    ],
+    "other_optional_out_of_scope": ["OPT-02 Speaking (#/speaking)", "OPT-03 Writing (#/writing)", "OPT-04 IELTS Bridge (data/ielts/)"]
+  },
+  "qa_72_script_inventory": {
+    "total_mjs_test_scripts": 72,
+    "ci_wiring_ratio_pct": 38.9,
+    "ci_wiring_is_requirement_coverage": false,
+    "requirement_test_coverage_pct": null,
+    "registered_package_qa_pass_rate_pct": 100.0,
+    "standalone_active_pass_rate_pct": 100.0,
+    "unexecuted_active_successor_count": 4,
+    "counts": {
+      "registered_package_tests": 28,
+      "targeted_standalone_active_pass": 4,
+      "active_baseline_successor_unexecuted": 4,
+      "legacy_historical_scripts": 36,
+      "environment_blocked_scripts": 0,
+      "deprecated_unmaintained_scripts": 0,
+      "unclassified": 0
+    },
+    "registered_package_tests": [
+      "run_qa.mjs", "test_phase6c2a_listening_p0.mjs", "test_grammar_shuffle_explanations.mjs", "test_phase4a_grammar_srs.mjs",
+      "test_phase4b_grammar_expansion.mjs", "test_phase5_vocabulary.mjs", "test_phase6a_part5.mjs", "test_phase6b1_reading_pilot.mjs",
+      "test_phase6b2_reading_batch1.mjs", "test_phase6b3_reading_batch2.mjs", "test_phase6b4_reading_batch3.mjs", "test_phase6b5_reading_batch4.mjs",
+      "test_phase6b6_reading_batch5.mjs", "test_phase6b7_reading_final.mjs", "test_data_cache_update.mjs", "test_storage_integrity.mjs",
+      "test_p0.mjs", "test_p1a.mjs", "test_p1b.mjs", "test_finalization.mjs", "test_quality_corrections.mjs", "test_master_task.mjs",
+      "test_flashcard_learning_flow.mjs", "test_srs_classification.mjs", "test_global_loading_and_interaction_lock.mjs",
+      "test_hardening_phase.mjs", "test_phase6c3_8_7_staging_and_ci_integrity.mjs", "test_phase6c3_8_8_responsive_zoom_policy.mjs"
+    ],
+    "targeted_standalone_active_pass": [
+      "test_listening_playback_engine.mjs",
+      "test_listening_pilot_review_harness.mjs",
+      "test_phase6c3_8_18_listening_l1.mjs",
+      "test_ux_polish_audit.mjs"
+    ],
+    "active_baseline_successor_unexecuted": [
+      "test_master_task_current.mjs",
+      "test_phase6c3_6_9_current_p0_regression.mjs",
+      "test_phase6c3_6_9_current_versioned_dataset.mjs",
+      "test_phase6c3_7_3_current_versioned_dataset.mjs"
+    ],
+    "legacy_historical_scripts": [
+      "test_phase6c3_6_4_wsG_runtime_compat.mjs", "test_phase6c3_6_5_versioned_listening_gate.mjs", "test_phase6c3_7_3_post_cutover_e2e.mjs",
+      "test_phase6c3_7_3_srs_classification_successor.mjs", "test_phase6c3_7_4_sw_cache_delivery.mjs", "test_phase6c3_7_workstream_h_qid_migration.mjs",
+      "test_phase6c3_8_1_wave1_hardening.mjs", "test_phase6c3_8_5_wave_a_content_correctness.mjs", "test_phase6c3_8_x_reading_qid_migration.mjs",
+      "test_phase6c3_8_14a_multi_sense_example_batch1.mjs", "test_phase6c3_8_14b_multi_sense_example_batch2.mjs", "test_phase6c3_8_14c_multi_sense_example_p1_batch1.mjs",
+      "test_phase6c3_8_14d_deferred_multi_sense_edge_cases.mjs", "test_phase6c3_8_14e_multi_sense_example_p1_batch2.mjs", "test_phase6c3_8_14f_complement_nv_index_repair.mjs",
+      "test_phase6c3_8_14g_final_p1_multi_sense_closure.mjs", "test_phase6c3_8_14h_date_nv_closure.mjs",
+      "test_phase6c3_waveA_quarantine.mjs", "test_phase6c3_waveB_part1_part3.mjs", "test_phase6c3_waveC_part2_stem_spoiler.mjs",
+      "test_phase6c3_waveD1A_part2_translation.mjs", "test_phase6c3_waveD1B_part2_translation.mjs", "test_phase6c3_waveD2_prompt_normalization.mjs",
+      "test_phase6c3_wsF_batch1_explanation_enrichment.mjs", "test_phase6c3_wsF_batch2_explanation_enrichment.mjs", "test_phase6c3_wsF_batch3_explanation_enrichment.mjs",
+      "test_phase6c3_wsF_batch4_explanation_enrichment.mjs", "test_phase6c3_wsF_suppB1_part2_explanation_enrichment.mjs", "test_phase6c3_wsF_suppB2_part3_explanation_enrichment.mjs",
+      "test_phase6c3_wsF_suppB3_part3_explanation_enrichment.mjs", "test_phase6c3_wsF_suppB4_part4_explanation_enrichment.mjs", "test_phase6c3_wsF_suppB5_part4_explanation_enrichment.mjs",
+      "test_phase6c3_wsJ_batch1_translation.mjs", "test_phase6c3_wsJ_batch2_translation.mjs", "test_phase6c3_wsJ_batch3_translation.mjs", "test_phase6c3_wsJ_batch4_translation.mjs"
+    ],
+    "non_test_utilities_outside_72": [
+      "lint.mjs", "verify_data_integrity.mjs", "listening-pilot-reviewer.html", "run_qa.py",
+      "REPORT.md", "REPORT_LATEST.md", "report.json", "fixtures/", "reviews/", "screenshots/"
+    ],
+    "manual_tests_separate": { "listening_pilot_workbench": "qa/listening-pilot-reviewer.html", "real_device_cases": "0 / 18" },
+    "browser_engines": { "chromium_headless": "PASS", "webkit": "BLOCKED", "firefox": "BLOCKED", "edge": "NOT_TESTED", "ratio": "1 / 4", "pct": 25.0 }
+  },
+  "final_status_definitions": {
+    "IMPLEMENTATION_COMPLETE": {
+      "current_state": "PARTIAL (18 / 20)",
+      "required_conditions": "All 20 approved core capabilities IMPLEMENTED with working UI, persistence, and error handling",
+      "mandatory_blockers": ["CORE-19 Listening (unlock & device TTS)", "CORE-20 Mock Test (Listening section)"],
+      "optional_non_blocking": ["DEC-004 (OPT-01)", "Speaking/Writing/IELTS", "DEC-003 backup UX", "Authentic TOEIC audio (unless mandated by DEC-006)"],
+      "authority": "Engineering + Owner scope confirmation"
+    },
+    "DATA_COMPLETE": {
+      "current_state": "NOT_MET",
+      "required_conditions": "Required fields valid, duplicate/hold issues resolved, editorial status recorded in native dataset units",
+      "mandatory_blockers": ["Vocab 68 IPA HOLD + 3 dup pairs + 1 colloc trim + 2100 NEEDS_REVIEW", "Grammar 419 quiz Qs + 169 ex 4-opt + pilot #4", "Reading 28 MISSING + 10 internal", "Listening 0 approved/verified & 0/710 optionExplanations"],
+      "optional_non_blocking": ["DEC-004 files", "65 archived Reading missing QIDs", "Part 5 contentSource if waived", "word_family/syn/ant enrichment", "reserve pools (91 L / 22 R)"],
+      "authority": "Editorial lead + Owner"
+    },
+    "LEARNING_READY": {
+      "current_state": "NO",
+      "required_conditions": "Safe accurate learner experience across active TOEIC skills including signed DEC-006 policy and honest disclosures",
+      "mandatory_blockers": ["Listening pilot human review (42/86) + DEC-006 + 14 device TTS checks (if TTS chosen)", "Vocab 68 IPA HOLD + 3 dup pairs + 1 trim"],
+      "optional_non_blocking": ["DEC-004", "IELTS/Speaking/Writing", "2441 Part 5 contentSource", "reserve pools"],
+      "authority": "Independent human reviewer + Owner"
+    },
+    "SHARE_READY": {
+      "current_state": "NO",
+      "required_conditions": "LEARNING_READY + cross-browser & physical-device acceptance + owner sign-off on deferred A11y/UI items",
+      "mandatory_blockers": ["LEARNING_READY", "WebKit/Firefox/Edge", "18 physical-device cases", "Screen reader check", "Owner decisions on DEF-A11Y-003 & OBS-A11Y-004/005"],
+      "optional_non_blocking": ["DEC-004", "IELTS/Speaking/Writing", "Authentic audio (if TTS-only approved in DEC-006)"],
+      "authority": "Owner (vuphuc1996@gmail.com)"
+    },
+    "RELEASE_READY": {
+      "current_state": "NO",
+      "required_conditions": "SHARE_READY + verified Git commit/push on main, Actions QA CI PASS, Pages deploy, live r30, post-deploy SHA-256",
+      "mandatory_blockers": ["SHARE_READY", "5 Git/CI/Deploy gates (LOCAL_GIT_UNAVAILABLE)"],
+      "optional_non_blocking": ["DEC-004", "IELTS/Speaking/Writing", "Optional enrichments"],
+      "authority": "Owner (vuphuc1996@gmail.com)"
+    }
+  },
+  "preserved_progress_model": {
+    "official_overall_percentage": null,
+    "approved_weights": null,
+    "indicators_count": 11,
+    "sensitivity_analysis_preserved": true,
+    "selected_scenario": null,
+    "scenarios": [
+      { "id": "A", "name": "Proposed Balanced", "weights": [35, 25, 15, 10, 5, 10], "provisional_pct": 51.9 },
+      { "id": "B", "name": "Strict Governance / Release-Gate", "weights": [25, 15, 30, 5, 5, 20], "provisional_pct": 29.5 },
+      { "id": "C", "name": "Engineering / Implementation-Heavy", "weights": [20, 40, 5, 15, 10, 10], "provisional_pct": 66.5 },
+      { "id": "D", "name": "Content-First", "weights": [50, 20, 15, 5, 5, 5], "provisional_pct": 51.0 },
+      { "id": "E", "name": "Balanced + Strict Raw editorialStatus", "weights": [35, 25, 15, 10, 5, 10], "provisional_pct": 47.7 }
+    ],
+    "spread_percentage_points": 37.0
+  },
+  "unresolved_decisions": ["DEC-001", "DEC-003", "DEC-004", "DEC-005", "DEC-006", "OBS-A11Y-004", "OBS-A11Y-005", "approved_global_weights"]
+}
