@@ -1,0 +1,241 @@
+{
+  "phase": "PHASE 6C.3.8.18E",
+  "title": "Local Listening Pilot Reviewer Workbench",
+  "mode": "CONTROLLED QA-TOOL IMPLEMENTATION — NON-PRODUCTION",
+  "status": "PASS",
+  "workbenchStatus": "PASS",
+  "completedDate": "2026-12-31",
+  "targetBranch": "main",
+  "localReviewerUrl": "http://localhost:3000/qa/listening-pilot-reviewer.html",
+  "createdFiles": [
+    {
+      "path": "qa/listening-pilot-reviewer.html",
+      "bytes": 57646,
+      "sha1": "0bbd3f846db0afe6424b1884cd2a71871e926ae5",
+      "sha256": "28fae28ddc935582be255a2e88267805a1985031a32d6fe639ba276e563380ae",
+      "purpose": "Local-only interactive human review workbench for 42 passages, 86 questions, 8 Phase 18B findings, and 14 Synthetic TTS targets."
+    },
+    {
+      "path": "qa/test_listening_pilot_review_harness.mjs",
+      "bytes": 12443,
+      "sha1": "a12320cb04760dd9ad7780d2a9886eba505d585f",
+      "sha256": "dfbe173b2f70935cdbe483da497c9d1469ad5e310502a1a1216db24b2d1bc230",
+      "purpose": "Dedicated static safety, Pages exclusion, scope reconciliation, Playwright UI, image loading, blind key reveal, JSON download, session clear, zero-storage, responsive, and zero-external-request verification harness."
+    },
+    {
+      "path": "docs/reports/PHASE_6C_3_8_18E_LISTENING_PILOT_REVIEW_WORKBENCH.md",
+      "purpose": "Human-readable Phase 18E implementation and verification report."
+    },
+    {
+      "path": "docs/reports/PHASE_6C_3_8_18E_LISTENING_PILOT_REVIEW_WORKBENCH.json",
+      "purpose": "Machine-readable Phase 18E implementation and verification report."
+    }
+  ],
+  "scopeCounts": {
+    "passagesTotal": 42,
+    "passagesByPart": {
+      "Part 1": 8,
+      "Part 2": 12,
+      "Part 3": 12,
+      "Part 4": 10
+    },
+    "questionsTotal": 86,
+    "questionsByPart": {
+      "Part 1": 8,
+      "Part 2": 12,
+      "Part 3": 36,
+      "Part 4": 30
+    },
+    "phase18bFindingsTotal": 8,
+    "ttsTargetsTotal": 14,
+    "learnerJourneySteps": 11
+  },
+  "pilotPassageIds": [
+    "part1-meeting-documents",
+    "part1-warehouse-box",
+    "part1-technician-inspection",
+    "part1-airport-suitcase",
+    "part1-presentation-room",
+    "part1-reception-plant",
+    "part1-restaurant-setting",
+    "part1-photocopier",
+    "part2-report-deadline",
+    "part2-meeting-room",
+    "part2-visitor-badge",
+    "part2-invoice-approval",
+    "part2-training-date",
+    "part2-database-owner",
+    "part2-printer-arrival",
+    "part2-seat-preference",
+    "part2-room-unavailable",
+    "part2-workshop-copies",
+    "part2-sales-figures",
+    "part2-wrong-branch",
+    "part3-shipping-delay",
+    "part3-business-trip",
+    "part3-budget-review",
+    "part3-interview-arrangement",
+    "part3-software-upgrade",
+    "part3-client-presentation",
+    "part3-procurement-quotation",
+    "part3-hotel-reservation",
+    "part3-marketing-campaign",
+    "part3-elevator-maintenance",
+    "mega-part3-04",
+    "lr-part3-05",
+    "mega-part4-01",
+    "mega-part4-02",
+    "mega-part4-03",
+    "mega-part4-04",
+    "lr-part4-05",
+    "lr-part4-07",
+    "lr-part4-08",
+    "lr-part4-09",
+    "lr-part4-10",
+    "lr-part4-11"
+  ],
+  "phase18bFindingDispositions": {
+    "F-P1-01": "RESOLVED",
+    "F-P1-02": "RESOLVED",
+    "F-P2-01": "NOT_APPLICABLE_TO_ATTRIBUTION_FIELD",
+    "F-P2-02": "VERIFIED_NO_CHANGE",
+    "F-P2-03": "RESOLVED",
+    "F-P2-04": "RESOLVED",
+    "F-P2-05": "RESOLVED",
+    "F-P2-06": "RESOLVED"
+  },
+  "ttsTargetIds": [
+    "lr-part3-05",
+    "lr-part4-05",
+    "lr-part4-07",
+    "lr-part4-08",
+    "lr-part4-09",
+    "lr-part4-10",
+    "lr-part4-11",
+    "mega-part3-04",
+    "mega-part4-01",
+    "mega-part4-02",
+    "mega-part4-03",
+    "part3-budget-review",
+    "part3-client-presentation",
+    "part3-interview-arrangement"
+  ],
+  "features": {
+    "readOnlyDatasetFetch": "../data/listening/listening-library-2.96.8.json (cache: no-store)",
+    "syntheticTtsDisclosure": "SYNTHETIC TTS — WEB SPEECH API — NOT AUTHENTIC RECORDED TOEIC AUDIO",
+    "blindQuestionReview": true,
+    "part1ImagesRendered": 8,
+    "bilingualTranscriptAndTranslation": true,
+    "phase18bBeforeAfterDiffView": true,
+    "ttsTokenHighlighting": ["time", "currency", "percent", "phone", "url"],
+    "twoClickInMemorySessionClear": true,
+    "jsonExportSchema": "toeic-listening-pilot-human-review/v1",
+    "defaultExportIndependenceStatus": "INDEPENDENT_HUMAN_REVIEW: NOT_COMPLETED",
+    "defaultExportOwnerApproval": "PENDING",
+    "defaultExportListeningReleaseGate": "LOCKED"
+  },
+  "browserTtsEnvironment": {
+    "headlessContainerEnglishVoices": 0,
+    "reportedTtsState": "no-voices",
+    "defaultItemStatus": "NOT_TESTED_ON_DEVICE"
+  },
+  "securityAndIsolation": {
+    "localStorageTouched": false,
+    "sessionStorageTouched": false,
+    "indexedDbTouched": false,
+    "learnerDataMutated": false,
+    "serviceWorkerModified": false,
+    "productionGateBypassed": false,
+    "remoteUrlsEmbedded": false,
+    "externalRequestsObserved": 0,
+    "blockingDialogsUsed": false,
+    "pagesWorkflowExcludesQa": true,
+    "pagesWorkflowEvidence": {
+      "file": ".github/workflows/qa.yml",
+      "allowlistCopyLines": "70-71 (index.html sw.js manifest.webmanifest assets data only)",
+      "forbiddenLeakAssertionLine": "99-101 ('qa' explicitly forbidden in _site/)",
+      "runtimeLeakCheckLine": "133 (forbids 'qa/' in index.html, manifest.webmanifest, sw.js)",
+      "qaConcurrencyCancelInProgressLine": "22 (cancel-in-progress: true)"
+    }
+  },
+  "modifiedProtectedFiles": "NONE",
+  "preservedBaselineChecksums": {
+    "data/listening/listening-library-2.96.8.json": {
+      "bytes": 1305063,
+      "sha1": "b1ee2b2e31b9c74c756b34da8363395c9a154648",
+      "sha256": "615939202b43a7b1a8c89a171657fdae8f4c793f171810140ef28e57d379da24"
+    },
+    "data/manifest.json": {
+      "bytes": 158044,
+      "sha1": "90e793c2b9428a795f9ce92541e006f6622e764e",
+      "sha256": "a0f422243d8f8f9db045c83b97d31ffa0787154f5d2425e576a8d093cb59cd8c"
+    },
+    "assets/listening/ATTRIBUTION.csv": {
+      "bytes": 7406,
+      "sha1": "a55713954c4fc55c8a4824bf1464576c24495640",
+      "sha256": "994c7c2544ec570f3b87aff6c2f4eeab1a8f3fc6148d3235274ab8d3d9c2096a"
+    },
+    "sw.js": {
+      "bytes": 3080,
+      "sha1": "498bd3ef63374a70a80e142179997f895ad90453",
+      "sha256": "5371d47bd4d0a2a0bc9d928dfa1b3946bd22e657e644165b8565ebadcc3ae615",
+      "cacheVersion": "toeic-workspace-shell-v2.96.18-r27"
+    },
+    "dataTree": {
+      "count": 92,
+      "sha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d"
+    },
+    "manifestIntegrity": {
+      "entries": 91,
+      "matches": 91,
+      "selfExcluded": true
+    },
+    "audioTree": {
+      "count": 13,
+      "sha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "governancePreservation": {
+    "corpusPassages": 337,
+    "approved": 0,
+    "verified": 0,
+    "reservePendingIndependentReview": 91,
+    "missing": 240,
+    "archivedDuplicate": 6,
+    "listeningReleaseGate": "LOCKED",
+    "ownerApproval": "PENDING",
+    "independentHumanReview": "STILL PENDING"
+  },
+  "verification": {
+    "harness": {
+      "command": "node qa/test_listening_pilot_review_harness.mjs",
+      "result": "LISTENING_PILOT_REVIEW_HARNESS_PASS",
+      "details": {
+        "scope": { "passages": 42, "questions": 86, "fixes": 8, "ttsTargets": 14 },
+        "part1ImagesLoaded": 8,
+        "exportFilename": "listening-pilot-human-review-2026-12-31.json",
+        "exportSchema": "toeic-listening-pilot-human-review/v1",
+        "storageCheck": { "lsLen": 0, "ssLen": 0, "dbCount": 0 },
+        "externalRequests": 0,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "browserEnglishVoices": 0,
+        "ttsState": "no-voices",
+        "responsiveViewportsChecked": ["1366x768", "768x1024", "390x844"]
+      }
+    },
+    "build": "PASS (compile_applet: Build succeeded)",
+    "lint": "LINT_PASS (runtimeFilesChecked: 25, qaFilesChecked: 73, coreJsonChecked: 5, warnings: 0, errors: 0)",
+    "dataIntegrity": "PASS (DATA: count=92, MANIFEST: entries=91 matches=91 self_excluded=true, AUDIO: count=13)",
+    "packageJsonQaSuites": "28/28 PASS",
+    "phase18L1Suite": "ALL_PHASE_6C3_8_18_L1_PASS"
+  },
+  "gitCiPagesStatus": {
+    "gitCommit": "NOT_PERFORMED",
+    "gitPush": "NOT_PERFORMED",
+    "reason": "Container workspace has no .git repository; main commit 45e0eef64868adda4485899db4697b4ca6fba0f8 has GitHub Actions Run #124 reported in progress with cancel-in-progress: true. Do not commit or push while Run #124 is running.",
+    "ciRun124Status": "IN_PROGRESS_REPORTED_EXTERNALLY (do not cancel via new push)",
+    "pagesArtifactExclusion": "Verified in .github/workflows/qa.yml; local Phase 18E files are not deployed to GitHub Pages."
+  },
+  "humanReviewerStatus": "STILL PENDING"
+}

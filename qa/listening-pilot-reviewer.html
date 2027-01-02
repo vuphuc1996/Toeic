@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEIC Listening Pilot — Local Human Reviewer Workbench</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --surface-alt: #f0f2f5;
+    --border: #d4d9e2;
+    --text: #16202e;
+    --muted: #526074;
+    --accent: #1d4ed8;
+    --accent-soft: #e8f0fe;
+    --warn-bg: #fff6e5;
+    --warn-bd: #e6b85c;
+    --warn-tx: #6b4500;
+    --err-bg: #fdecec;
+    --err-bd: #e09999;
+    --err-tx: #7a1b1b;
+    --ok-bg: #e7f6ee;
+    --ok-bd: #86cfa8;
+    --ok-tx: #145335;
+    --radius: 10px;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.5; overflow-x: hidden; }
+  a, button, input, select, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+  .banner {
+    background: #172033;
+    color: #f8fafc;
+    padding: 10px 16px;
+    font-size: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .banner strong { color: #fcd34d; }
+  .shell { max-width: 1180px; margin: 0 auto; padding: 16px; }
+  header.app-hd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  header.app-hd h1 { margin: 0; font-size: 20px; }
+  header.app-hd p { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+  .hd-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  button, .btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 38px;
+  }
+  button:hover { background: var(--surface-alt); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.primary:hover { background: #1e40af; }
+  button.danger { background: var(--err-bg); border-color: var(--err-bd); color: var(--err-tx); }
+  button.sm { padding: 5px 10px; font-size: 13px; min-height: 32px; }
+  nav.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+  }
+  nav.tabs button[aria-selected="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .notice {
+    border: 1px solid var(--warn-bd);
+    background: var(--warn-bg);
+    color: var(--warn-tx);
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+  .notice.ok { border-color: var(--ok-bd); background: var(--ok-bg); color: var(--ok-tx); }
+  .notice.err { border-color: var(--err-bd); background: var(--err-bg); color: var(--err-tx); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .grid-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 10px 12px;
+  }
+  .stat .label { font-size: 12px; color: var(--muted); }
+  .stat .val { font-size: 20px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+  }
+  label.field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 500; }
+  input[type="text"], input[type="date"], select, textarea {
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 8px 10px;
+    background: #fff;
+    font-size: 14px;
+    width: 100%;
+    max-width: 100%;
+  }
+  textarea { min-height: 64px; resize: vertical; }
+  .check-row { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; margin-top: 10px; }
+  .check-row input[type="checkbox"] { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .row.between { justify-content: space-between; }
+  .mono { font-family: var(--mono); font-size: 12px; }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .tag.accent { background: var(--accent-soft); border-color: #b6cef9; color: #1d4ed8; }
+  .tag.warn { background: var(--warn-bg); border-color: var(--warn-bd); color: var(--warn-tx); }
+  .tag.ok { background: var(--ok-bg); border-color: var(--ok-bd); color: var(--ok-tx); }
+  .tag.err { background: var(--err-bg); border-color: var(--err-bd); color: var(--err-tx); }
+  .seg-list { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+  .seg-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    background: var(--bg);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .vi-box {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 8px 10px;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    white-space: pre-line;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+  }
+  .photo-wrap { margin: 10px 0; }
+  .photo-wrap img { max-width: 100%; width: 420px; height: auto; border-radius: 8px; border: 1px solid var(--border); display: block; }
+  .choices { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+  .choice-opt {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    padding: 7px 10px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .choice-opt.is-key { border-color: var(--ok-bd); background: var(--ok-bg); }
+  .key-panel {
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid var(--ok-bd);
+    background: var(--ok-bg);
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  .diff-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 13px;
+    margin: 6px 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .controls-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; align-items: center; }
+  .hidden { display: none !important; }
+  .mut { color: var(--muted); font-size: 13px; }
+  .tok { background: #fef08a; padding: 0 3px; border-radius: 3px; font-weight: 600; }
+  @media (max-width: 640px) {
+    .shell { padding: 10px; }
+    header.app-hd h1 { font-size: 18px; }
+    .grid-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<div class="banner" role="note">
+  <div><strong>LOCAL-ONLY QA REVIEW WORKBENCH</strong> — Not part of learner app. No data written to storage or transmitted.</div>
+  <div><strong>SYNTHETIC TTS — WEB SPEECH API — NOT AUTHENTIC RECORDED TOEIC AUDIO</strong></div>
+</div>
+
+<div class="shell">
+  <header class="app-hd">
+    <div>
+      <h1>Listening Pilot — Human Independent Review Workbench</h1>
+      <p>Phase 6C.3.8.18E · 42 Passages · 86 Questions · 8 Phase 18B Fixes · 14 Synthetic TTS Targets (read-only)</p>
+    </div>
+    <div class="hd-actions">
+      <button type="button" class="primary" id="btn-export">Export Review JSON</button>
+      <button type="button" class="danger" id="btn-clear">Clear current review session</button>
+    </div>
+  </header>
+
+  <div id="status-banner" class="notice" role="status" aria-live="polite">Loading read-only Listening pilot dataset…</div>
+
+  <nav class="tabs" role="tablist" aria-label="Reviewer sections">
+    <button type="button" role="tab" aria-selected="true" data-tab="overview">Overview &amp; Declaration</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="passages">Passages (42)</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="questions">Questions (86)</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="fixes">Phase 18B Fixes (8)</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="tts">TTS Targets (14)</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="journey">Learner Journey (11)</button>
+  </nav>
+
+  <main>
+    <section id="panel-overview" role="tabpanel" aria-label="Overview and Declaration">
+      <div class="grid-stats" id="stats-grid"></div>
+
+      <div class="card">
+        <h2 style="margin:0 0 6px;font-size:16px">Reviewer Independence Declaration (Required)</h2>
+        <p class="mut" style="margin:0 0 12px">Do not enter an invented identity or label an AI session as human. If required fields or the self-attestation checkbox are incomplete, exported JSON marks <code>INDEPENDENT_HUMAN_REVIEW: NOT_COMPLETED</code>.</p>
+        <div class="form-grid">
+          <label class="field">Reviewer identifier or name
+            <input type="text" id="rev-name" placeholder="Enter real reviewer name or ID" autocomplete="off">
+          </label>
+          <label class="field">Reviewer role / English / TOEIC experience
+            <input type="text" id="rev-role" placeholder="e.g., English teacher, TOEIC 850+" autocomplete="off">
+          </label>
+          <label class="field">Review date
+            <input type="date" id="rev-date">
+          </label>
+          <label class="field">Browser and OS / device
+            <input type="text" id="rev-device" placeholder="e.g., Safari on iOS 18 / Chrome on Windows 11" autocomplete="off">
+          </label>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" id="rev-attest">
+          <span>I self-attest that I am a real human reviewer who did <strong>not</strong> implement Phases 6C.3.8.18 L1 or 6C.3.8.18B and did <strong>not</strong> conduct the same-agent 18A/18C reviews.</span>
+        </label>
+        <label class="field" style="margin-top:10px">Overall review summary notes
+          <textarea id="rev-notes" placeholder="Optional overall observations, blockers, or recommendations"></textarea>
+        </label>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 6px;font-size:16px">Session Safety &amp; Production Gate</h2>
+        <p class="mut" style="margin:0">This tool keeps all reviewer entries in page memory only. It never modifies browser storage, learner progress, SRS, Review Bank, Mock Test history, <code>data/</code>, <code>manifest.json</code>, <code>sw.js</code>, or governance states. Production Listening remains <strong>LOCKED</strong> (0 approved / 0 verified).</p>
+      </div>
+    </section>
+
+    <section id="panel-passages" role="tabpanel" aria-label="Passages" class="hidden">
+      <div class="filter-bar" id="passage-filters"></div>
+      <div id="passages-container"></div>
+    </section>
+
+    <section id="panel-questions" role="tabpanel" aria-label="Questions" class="hidden">
+      <div class="filter-bar" id="question-filters"></div>
+      <div id="questions-container"></div>
+    </section>
+
+    <section id="panel-fixes" role="tabpanel" aria-label="Phase 18B Fixes" class="hidden">
+      <div class="notice">Verify each of the 8 Phase 18B findings against the current source dataset below. <strong>F-P2-01</strong> preserves the conclusion that <code>ATTRIBUTION.csv</code> column <code>editorial_note</code> is internal provenance metadata, not a learner-facing caption.</div>
+      <div id="fixes-container"></div>
+    </section>
+
+    <section id="panel-tts" role="tabpanel" aria-label="Real-Device Synthetic TTS Targets" class="hidden">
+      <div class="card">
+        <div class="row between">
+          <div>
+            <h2 style="margin:0;font-size:16px">Browser Web Speech API — Voice Control</h2>
+            <p class="mut" style="margin:2px 0 0"><strong>SYNTHETIC TTS — WEB SPEECH API — NOT AUTHENTIC RECORDED TOEIC AUDIO.</strong> If no English voice exists on this device, leave affected items as <code>NOT_TESTED_ON_DEVICE</code>.</p>
+          </div>
+          <span class="tag" id="tts-status-tag">idle</span>
+        </div>
+        <div class="form-grid" style="margin-top:10px">
+          <label class="field">Available English voices
+            <select id="tts-voice-select"><option value="">No English voices detected</option></select>
+          </label>
+          <div class="field">
+            <span>Controls &amp; playback feedback</span>
+            <div class="row">
+              <button type="button" id="tts-stop-btn" class="sm">Stop</button>
+              <button type="button" id="tts-retry-btn" class="sm">Retry last</button>
+              <span class="mut" id="tts-feedback">Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="tts-container"></div>
+    </section>
+
+    <section id="panel-journey" role="tabpanel" aria-label="Learner Journey" class="hidden">
+      <div class="notice">Do <strong>not</strong> bypass the production approval gate or modify real learner data to test the learner journey. If the locked release gate prevents live testing, keep Learner Journey as <code>NOT_TESTED</code>.</div>
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:16px">11-Step Listening Learner Journey Checklist</h2>
+        <ol id="journey-steps" style="margin:0 0 12px;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px"></ol>
+        <div class="controls-bar">
+          <label class="field">Overall Learner Journey Status
+            <select id="journey-status">
+              <option value="NOT_TESTED">NOT_TESTED</option>
+              <option value="PASS">PASS</option>
+              <option value="FAIL">FAIL</option>
+            </select>
+          </label>
+          <label class="field">Journey Notes
+            <textarea id="journey-notes" placeholder="Document environment used, blockers, or exact step results"></textarea>
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  const CONFIG = {"datasetPath":"../data/listening/listening-library-2.96.8.json","pilotPassageIds":["part1-meeting-documents","part1-warehouse-box","part1-technician-inspection","part1-airport-suitcase","part1-presentation-room","part1-reception-plant","part1-restaurant-setting","part1-photocopier","part2-report-deadline","part2-meeting-room","part2-visitor-badge","part2-invoice-approval","part2-training-date","part2-database-owner","part2-printer-arrival","part2-seat-preference","part2-room-unavailable","part2-workshop-copies","part2-sales-figures","part2-wrong-branch","part3-shipping-delay","part3-business-trip","part3-budget-review","part3-interview-arrangement","part3-software-upgrade","part3-client-presentation","part3-procurement-quotation","part3-hotel-reservation","part3-marketing-campaign","part3-elevator-maintenance","mega-part3-04","lr-part3-05","mega-part4-01","mega-part4-02","mega-part4-03","mega-part4-04","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11"],"pilotQuestionIds":["listening:part1-meeting-documents:1","listening:part1-warehouse-box:1","listening:part1-technician-inspection:1","listening:part1-airport-suitcase:1","listening:part1-presentation-room:1","listening:part1-reception-plant:1","listening:part1-restaurant-setting:1","listening:part1-photocopier:1","listening:part2-report-deadline:1","listening:part2-meeting-room:1","listening:part2-visitor-badge:1","listening:part2-invoice-approval:1","listening:part2-training-date:1","listening:part2-database-owner:1","listening:part2-printer-arrival:1","listening:part2-seat-preference:1","listening:part2-room-unavailable:1","listening:part2-workshop-copies:1","listening:part2-sales-figures:1","listening:part2-wrong-branch:1","listening:part3-shipping-delay:1","listening:part3-shipping-delay:2","listening:part3-shipping-delay:3","listening:part3-business-trip:1","listening:part3-business-trip:2","listening:part3-business-trip:3","listening:part3-budget-review:1","listening:part3-budget-review:2","listening:part3-budget-review:3","listening:part3-interview-arrangement:1","listening:part3-interview-arrangement:2","listening:part3-interview-arrangement:3","listening:part3-software-upgrade:1","listening:part3-software-upgrade:2","listening:part3-software-upgrade:3","listening:part3-client-presentation:1","listening:part3-client-presentation:2","listening:part3-client-presentation:3","listening:part3-procurement-quotation:1","listening:part3-procurement-quotation:2","listening:part3-procurement-quotation:3","listening:part3-hotel-reservation:1","listening:part3-hotel-reservation:2","listening:part3-hotel-reservation:3","listening:part3-marketing-campaign:1","listening:part3-marketing-campaign:2","listening:part3-marketing-campaign:3","listening:part3-elevator-maintenance:1","listening:part3-elevator-maintenance:2","listening:part3-elevator-maintenance:3","listening:mega-part3-04:1","listening:mega-part3-04:2","listening:mega-part3-04:3","listening:lr-part3-05:1","listening:lr-part3-05:2","listening:lr-part3-05:3","listening:mega-part4-01:1","listening:mega-part4-01:2","listening:mega-part4-01:3","listening:mega-part4-02:1","listening:mega-part4-02:2","listening:mega-part4-02:3","listening:mega-part4-03:1","listening:mega-part4-03:2","listening:mega-part4-03:3","listening:mega-part4-04:1","listening:mega-part4-04:2","listening:mega-part4-04:3","listening:lr-part4-05:1","listening:lr-part4-05:2","listening:lr-part4-05:3","listening:lr-part4-07:1","listening:lr-part4-07:2","listening:lr-part4-07:3","listening:lr-part4-08:1","listening:lr-part4-08:2","listening:lr-part4-08:3","listening:lr-part4-09:1","listening:lr-part4-09:2","listening:lr-part4-09:3","listening:lr-part4-10:1","listening:lr-part4-10:2","listening:lr-part4-10:3","listening:lr-part4-11:1","listening:lr-part4-11:2","listening:lr-part4-11:3"],"ttsTargetIds":["lr-part3-05","lr-part4-05","lr-part4-07","lr-part4-08","lr-part4-09","lr-part4-10","lr-part4-11","mega-part3-04","mega-part4-01","mega-part4-02","mega-part4-03","part3-budget-review","part3-client-presentation","part3-interview-arrangement"],"findings18b":[{"id":"F-P1-01","severity":"P1_MAJOR","part":"Part 3","passageId":"part3-hotel-reservation","questionId":null,"disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"segments[2].text","before":"Excellent. Could you also arrange a late checkout on Friday? His airport transfer is not scheduled until two in the afternoon.","after":"Excellent. Could you also arrange a late checkout on Thursday? His airport transfer is not scheduled until two in the afternoon."},{"fieldPath":"transcriptTranslation","before":"Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Sáu giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email.","after":"Nữ: Tôi gọi về đặt phòng của ông Alvarez; chuyến bay về của ông ấy đã được dời sang tối thứ Năm nên ông ấy sẽ cần giữ phòng thêm một đêm nữa.\nNam: Tôi có thể gia hạn đặt phòng này; vẫn còn phòng cũ và mức giá doanh nghiệp sẽ được giữ nguyên không đổi.\nNữ: Tuyệt vời; anh cũng có thể sắp xếp trả phòng muộn vào thứ Năm giúp không vì xe đưa ra sân bay của ông ấy đến 2 giờ chiều mới khởi hành?\nNam: Tôi sẽ ghi chú thêm yêu cầu trả phòng muộn; việc này sẽ tùy thuộc vào tình trạng phòng thực tế trong ngày hôm đó, và tôi sẽ gửi xác nhận cập nhật qua email."}],"rationale":"Keeping segments[0] anchored at \"Thursday evening\" (one additional night, Wednesday night) and aligning Turn 3 late checkout from \"Friday\" to \"Thursday\" (EN) and \"thứ Sáu\" to \"thứ Năm\" (VI) eliminates the chronological contradiction with the 2:00 P.M. airport transfer and Thursday evening return flight.","note":""},{"id":"F-P1-02","severity":"P1_MAJOR","part":"Part 3","passageId":"part3-hotel-reservation","questionId":"listening:part3-hotel-reservation:2","disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"questions[1].choices[0]","before":"The room number","after":"The departure date"}],"rationale":"Turn 2 says \"The same room is available\", leaving \"The room number\" arguably defensible. \"The departure date\" is explicitly changed in Turn 1 (return flight moved, extending the stay by one night), making answerIndex 2 (\"The corporate rate\") uniquely defensible. Choice order, answerIndex, choiceIds, and explanation preserved.","note":""},{"id":"F-P2-01","severity":"P2_MINOR","part":"Part 1","passageId":"part1-photocopier","questionId":null,"disposition":"NOT_APPLICABLE_TO_ATTRIBUTION_FIELD","fieldsChanged":[],"rationale":"editorial_note is internal provenance/audit metadata inside assets/listening/ATTRIBUTION.csv (never rendered as learner-facing caption or alt-text in runtime code). It is also part of the assets/listening/** SHA-256 baseline (e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1) pinned across 31 QA suites. Left untouched to preserve provenance integrity and avoid unnecessary churn across unrelated QA suites. Dataset statement D remains \"A person is operating a photocopier.\"","note":"Not applicable to ATTRIBUTION.csv editorial_note field (reverted to preserve assets/listening/** checksum)."},{"id":"F-P2-02","severity":"P2_MINOR","part":"Part 1","passageId":"part1-reception-plant","questionId":null,"disposition":"VERIFIED_NO_CHANGE","fieldsChanged":[],"rationale":"Direct inspection of assets/listening/part1-reception-plant.jpg confirms a woman watering a potted plant indoors against a black studio wall with white building cutouts (no reception desk). The current dataset title \"Watering a potted plant\" contains no \"reception\" reference, is clear and accurate, and matches other Part 1 title conventions (\"Operating a photocopier\", \"Setting a restaurant table\", \"Preparing a conference room\").","note":"Verified no change required."},{"id":"F-P2-03","severity":"P2_MINOR","part":"Part 2","passageId":"part2-sales-figures","questionId":"listening:part2-sales-figures:1","disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"questions[0].choices[2]","before":"The latest figures are higher than last year?","after":"The latest figures are higher than last year."}],"rationale":"Distractor C is a declarative statement and erroneously ended with a question mark. Corrected trailing \"?\" to \".\" while preserving wording, choice order, answerIndex 0, and choiceIds.","note":""},{"id":"F-P2-04","severity":"P2_MINOR","part":"Part 2","passageId":"part2-wrong-branch","questionId":"listening:part2-wrong-branch:1","disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"transcriptTranslation","before":"Tại sao lô hàng lại được gửi nhầm đến chi nhánh?","after":"Tại sao lô hàng lại bị gửi đến nhầm chi nhánh?"}],"rationale":"Refines Vietnamese phrasing so \"to the wrong branch\" maps naturally and accurately to \"bị gửi đến nhầm chi nhánh\". English prompt, choices, answerIndex 2, explanation, and question ID preserved.","note":""},{"id":"F-P2-05","severity":"P2_MINOR","part":"Part 3","passageId":"part3-business-trip","questionId":null,"disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"segments[2].text","before":"Does it provide transportation to the airport? Our flight arrives quite late.","after":"Does it provide transportation from the airport? Our flight arrives quite late."},{"fieldPath":"transcriptTranslation","before":"Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đưa đón sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng.","after":"Nam: Chị đã đặt khách sạn cho chuyến công tác Singapore vào tuần tới của chúng ta chưa?\nNữ: Chưa anh ạ; khách sạn gần trung tâm triển lãm đã kín phòng, nhưng tôi đã tìm được một khách sạn khác cách đó hai dãy nhà.\nNam: Khách sạn đó có dịch vụ đón từ sân bay không vì chuyến bay của chúng ta đến khá muộn?\nNữ: Có ạ, họ có xe đưa đón chạy mỗi giờ một chuyến; chiều nay tôi sẽ đặt trước hai phòng."}],"rationale":"Because the speaker explains \"Our flight arrives quite late.\", the hotel shuttle direction is pickup from the airport to the hotel. Both English (\"from the airport\") and Vietnamese (\"đón từ sân bay\") now match unambiguously.","note":""},{"id":"F-P2-06","severity":"P2_MINOR","part":"Part 3","passageId":"part3-client-presentation","questionId":"listening:part3-client-presentation:3","disposition":"RESOLVED","fieldsChanged":[{"fieldPath":"questions[2].question","before":"What does the man plan to add to the slides?","after":"What does the man agree to do?"}],"rationale":"All four options are verb phrases and choice C begins with \"Add\". Updating only the stem to \"What does the man agree to do?\" ensures grammatical parallelism, preserves answerIndex 2, preserves all four choices, and aligns cleanly with the existing Vietnamese explanation (\"Anh ấy đồng ý bổ sung...\").","note":""}]};
+
+  const PASSAGE_STATUSES = ["NOT_TESTED", "PASS", "PASS_WITH_MINOR_ISSUES", "FAIL_REQUIRES_CORRECTION", "HOLD_INSUFFICIENT_EVIDENCE"];
+  const QUESTION_STATUSES = ["NOT_TESTED", "PASS", "P0_CRITICAL", "P1_MAJOR", "P2_MINOR", "HOLD_EVIDENCE"];
+  const FIX_STATUSES = ["NOT_TESTED", "CONFIRMED", "REJECTED", "NEEDS_FURTHER_REVIEW"];
+  const TTS_STATUSES = ["NOT_TESTED_ON_DEVICE", "PASS", "P1_MAJOR", "P2_MINOR", "HOLD_EVIDENCE"];
+  const JOURNEY_ITEMS = [
+    "Open Listening in an authorized local/non-production environment (do not bypass production gates).",
+    "Select an eligible pilot passage.",
+    "Confirm the Synthetic TTS disclosure is clearly visible.",
+    "Play and replay the audio.",
+    "Answer the questions (check no Part 2 pre-submit leakage).",
+    "Submit the exercise.",
+    "Verify the calculated score.",
+    "Review correct answers and explanations.",
+    "Inspect bilingual transcript and translation.",
+    "Open a Practice-originated Review Bank item.",
+    "Replay original audio context inside Review Bank."
+  ];
+
+  // Strictly in-memory session state; zero browser storage writes.
+  let datasetPassages = new Map();
+  let datasetQuestions = new Map();
+  let activePartFilterP = "ALL";
+  let activePartFilterQ = "ALL";
+  let clearArmed = false;
+  let clearTimer = null;
+
+  let englishVoices = [];
+  let selectedVoiceURI = "";
+  let lastTtsRequest = null;
+  let ttsState = "idle";
+
+  function makeInitialState() {
+    const passages = {};
+    for (const id of CONFIG.pilotPassageIds) passages[id] = { status: "NOT_TESTED", notes: "" };
+    const questions = {};
+    for (const qid of CONFIG.pilotQuestionIds) questions[qid] = { reviewerChoice: null, revealed: false, status: "NOT_TESTED", notes: "" };
+    const findings18b = {};
+    for (const f of CONFIG.findings18b) findings18b[f.id] = { status: "NOT_TESTED", notes: "" };
+    const tts = {};
+    for (const id of CONFIG.ttsTargetIds) tts[id] = { status: "NOT_TESTED_ON_DEVICE", understandable: "NOT_TESTED_ON_DEVICE", browserDevice: "", voiceObserved: "", notes: "" };
+    return {
+      reviewer: { name: "", role: "", date: "", device: "", selfAttestedIndependentHuman: false, notes: "" },
+      passages,
+      questions,
+      findings18b,
+      tts,
+      journey: { status: "NOT_TESTED", steps: JOURNEY_ITEMS.map(() => false), notes: "" }
+    };
+  }
+
+  let state = makeInitialState();
+
+  function esc(v) {
+    return String(v ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function highlightTokens(text) {
+    let out = esc(text);
+    const pats = [
+      /\b\d{1,2}:\d{2}\s*[AP]\.?M\.?/gi,
+      /\$[0-9,]+(?:\.\d{2})?/g,
+      /\b(?:\d+|twelve|twenty|thirty|forty|fifty)\s+percent\b/gi,
+      /\b555-\d{4}\b/g,
+      /\b[a-z0-9.-]+\.com\b/gi
+    ];
+    for (const re of pats) out = out.replace(re, m => `<span class="tok">${m}</span>`);
+    return out;
+  }
+
+  function letter(i) { return ["A", "B", "C", "D"][i] || String(i); }
+
+  function setBanner(msg, kind = "warn") {
+    const el = document.getElementById("status-banner");
+    el.textContent = msg;
+    el.className = "notice" + (kind === "ok" ? " ok" : kind === "err" ? " err" : "");
+  }
+
+  function updateTtsUi(st, msg) {
+    ttsState = st;
+    const tag = document.getElementById("tts-status-tag");
+    const fb = document.getElementById("tts-feedback");
+    if (tag) {
+      tag.textContent = st;
+      tag.className = "tag" + (st === "speaking" ? " accent" : st === "ended" ? " ok" : st === "error" || st === "unsupported" ? " err" : "");
+    }
+    if (fb) fb.textContent = msg;
+  }
+
+  function loadVoices() {
+    const sel = document.getElementById("tts-voice-select");
+    if (!sel) return;
+    if (!("speechSynthesis" in window) || typeof window.SpeechSynthesisUtterance !== "function") {
+      englishVoices = [];
+      sel.innerHTML = '<option value="">Web Speech API unavailable</option>';
+      updateTtsUi("unsupported", "This browser does not support Web Speech API (TTS).");
+      return;
+    }
+    const all = window.speechSynthesis.getVoices() || [];
+    englishVoices = all.filter(v => /^en\b/i.test(v.lang || ""));
+    if (!englishVoices.length) {
+      selectedVoiceURI = "";
+      sel.innerHTML = '<option value="">No English voices detected — mark NOT_TESTED_ON_DEVICE</option>';
+      updateTtsUi("no-voices", "0 English voices available on this device.");
+      return;
+    }
+    if (!englishVoices.some(v => v.voiceURI === selectedVoiceURI)) {
+      selectedVoiceURI = englishVoices[0].voiceURI;
+    }
+    sel.innerHTML = englishVoices.map(v =>
+      `<option value="${esc(v.voiceURI)}" ${v.voiceURI === selectedVoiceURI ? "selected" : ""}>${esc(v.name)} (${esc(v.lang)})</option>`
+    ).join("");
+    if (ttsState === "no-voices" || ttsState === "idle") {
+      updateTtsUi("idle", `${englishVoices.length} English voice(s) ready.`);
+    }
+  }
+
+  function stopTts() {
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch {}
+    }
+    updateTtsUi("idle", "Stopped.");
+  }
+
+  function speakText(text, label) {
+    lastTtsRequest = { text, label };
+    if (!("speechSynthesis" in window) || typeof window.SpeechSynthesisUtterance !== "function") {
+      updateTtsUi("unsupported", "Cannot play: Web Speech API unsupported in this browser.");
+      return;
+    }
+    if (!englishVoices.length) {
+      updateTtsUi("no-voices", "Cannot play: 0 English voices available. Mark item NOT_TESTED_ON_DEVICE.");
+      return;
+    }
+    try { window.speechSynthesis.cancel(); } catch {}
+    const u = new window.SpeechSynthesisUtterance(text);
+    const chosen = englishVoices.find(v => v.voiceURI === selectedVoiceURI) || englishVoices[0];
+    if (chosen) {
+      u.voice = chosen;
+      u.lang = chosen.lang || "en-US";
+    } else {
+      u.lang = "en-US";
+    }
+    u.rate = 0.95;
+    u.onstart = () => updateTtsUi("speaking", `Playing: ${label} (${chosen ? chosen.name + " · " + chosen.lang : u.lang})`);
+    u.onend = () => updateTtsUi("ended", `Finished: ${label}`);
+    u.onerror = (ev) => updateTtsUi("error", `TTS error on ${label}: ${ev?.error || "playback failed"}`);
+    try {
+      window.speechSynthesis.speak(u);
+    } catch (err) {
+      updateTtsUi("error", `TTS threw error: ${err?.message || String(err)}`);
+    }
+  }
+
+  function computeStats() {
+    let pReviewed = 0, p1Reviewed = 0, p2Reviewed = 0, p3Reviewed = 0, p4Reviewed = 0;
+    for (const id of CONFIG.pilotPassageIds) {
+      if (state.passages[id].status === "NOT_TESTED") continue;
+      pReviewed++;
+      const p = datasetPassages.get(id);
+      if (p?.part === "Part 1") p1Reviewed++;
+      else if (p?.part === "Part 2") p2Reviewed++;
+      else if (p?.part === "Part 3") p3Reviewed++;
+      else if (p?.part === "Part 4") p4Reviewed++;
+    }
+    let qReviewed = 0;
+    const sev = { P0_CRITICAL: 0, P1_MAJOR: 0, P2_MINOR: 0, HOLD_EVIDENCE: 0, NOT_TESTED: 0, PASS: 0 };
+    for (const qid of CONFIG.pilotQuestionIds) {
+      const st = state.questions[qid].status;
+      if (st !== "NOT_TESTED") qReviewed++;
+      if (st in sev) sev[st]++;
+    }
+    let fReviewed = 0;
+    for (const f of CONFIG.findings18b) if (state.findings18b[f.id].status !== "NOT_TESTED") fReviewed++;
+    let tReviewed = 0;
+    for (const id of CONFIG.ttsTargetIds) if (state.tts[id].status !== "NOT_TESTED_ON_DEVICE") tReviewed++;
+    const rev = state.reviewer;
+    const declComplete = Boolean(rev.name.trim() && rev.role.trim() && rev.date.trim() && rev.device.trim() && rev.selfAttestedIndependentHuman);
+    return { pReviewed, qReviewed, p1Reviewed, p2Reviewed, p3Reviewed, p4Reviewed, fReviewed, tReviewed, sev, declComplete };
+  }
+
+  function renderStats() {
+    const s = computeStats();
+    const grid = document.getElementById("stats-grid");
+    const cards = [
+      ["Passages reviewed", `${s.pReviewed}/42`],
+      ["Questions reviewed", `${s.qReviewed}/86`],
+      ["Part 1 images", `${s.p1Reviewed}/8`],
+      ["Part 2 questions", `${s.p2Reviewed}/12`],
+      ["Part 3 transcripts", `${s.p3Reviewed}/12`],
+      ["Part 4 talks", `${s.p4Reviewed}/10`],
+      ["Phase 18B findings", `${s.fReviewed}/8`],
+      ["Real-device TTS", `${s.tReviewed}/14`],
+      ["Learner journey", state.journey.status],
+      ["Declaration", s.declComplete ? "COMPLETE" : "NOT_COMPLETED"]
+    ];
+    grid.innerHTML = cards.map(([l, v]) => `<div class="stat"><div class="label">${esc(l)}</div><div class="val">${esc(v)}</div></div>`).join("");
+  }
+
+  function renderFilters(containerId, active, onPick) {
+    const el = document.getElementById(containerId);
+    const opts = ["ALL", "Part 1", "Part 2", "Part 3", "Part 4"];
+    el.innerHTML = opts.map(o =>
+      `<button type="button" class="sm ${active === o ? "primary" : ""}" data-filter="${esc(o)}">${o === "ALL" ? "All Parts" : esc(o)}</button>`
+    ).join("");
+    el.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => onPick(btn.dataset.filter)));
+  }
+
+  function renderPassages() {
+    renderFilters("passage-filters", activePartFilterP, f => { activePartFilterP = f; renderPassages(); });
+    const wrap = document.getElementById("passages-container");
+    const ids = CONFIG.pilotPassageIds.filter(id => activePartFilterP === "ALL" || datasetPassages.get(id)?.part === activePartFilterP);
+    const fixByPassage = new Map();
+    for (const f of CONFIG.findings18b) {
+      if (!fixByPassage.has(f.passageId)) fixByPassage.set(f.passageId, []);
+      fixByPassage.get(f.passageId).push(f.id);
+    }
+    wrap.innerHTML = ids.map(id => {
+      const p = datasetPassages.get(id);
+      if (!p) return "";
+      const ps = state.passages[id];
+      const fids = fixByPassage.get(id) || [];
+      const isTts = CONFIG.ttsTargetIds.includes(id);
+      const photoHtml = p.part === "Part 1" && p.photo
+        ? `<div class="photo-wrap"><img src="../${esc(p.photo.replace(/^\.\//, ""))}" alt="${esc(p.imageAlt || p.title)}" loading="lazy"></div>`
+        : "";
+      const segsHtml = p.segments.map((sg, idx) => `
+        <div class="seg-item">
+          <div class="row between">
+            <strong>${esc(sg.speaker || "Speaker")} (${esc(sg.voice || "default")})</strong>
+            <button type="button" class="sm" data-speak-passage="${esc(id)}" data-speak-seg="${idx}">Play segment ${idx + 1}</button>
+          </div>
+          <div style="margin-top:4px">${highlightTokens(sg.text)}</div>
+        </div>`).join("");
+      const qListHtml = p.questions.map(q => `<li class="mono">${esc(q.id)} — ${esc(state.questions[q.id]?.status || "NOT_TESTED")}</li>`).join("");
+      return `
+        <article class="card" data-passage-card="${esc(id)}">
+          <div class="row between">
+            <div class="row">
+              <span class="tag accent">${esc(p.part)}</span>
+              <strong class="mono">${esc(p.id)}</strong>
+              <span>${esc(p.title)}</span>
+              ${fids.map(fid => `<span class="tag warn">${esc(fid)}</span>`).join("")}
+              ${isTts ? '<span class="tag">TTS target</span>' : ""}
+            </div>
+            <div class="row">
+              <button type="button" class="sm" data-speak-full="${esc(id)}">Play full text</button>
+              <button type="button" class="sm" data-stop-tts="1">Stop</button>
+            </div>
+          </div>
+          ${photoHtml}
+          <div class="seg-list">${segsHtml}</div>
+          <div class="vi-box"><strong>Vietnamese translation:</strong>\n${esc(p.transcriptTranslation || "")}</div>
+          <div class="mut"><strong>Linked questions (${p.questions.length}):</strong><ul style="margin:4px 0 0;padding-left:18px">${qListHtml}</ul></div>
+          <div class="controls-bar">
+            <label class="field">Passage decision
+              <select data-p-status="${esc(id)}">
+                ${PASSAGE_STATUSES.map(st => `<option value="${st}" ${ps.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </label>
+            <label class="field">Reviewer notes
+              <textarea data-p-notes="${esc(id)}" placeholder="Record any content, image, translation, or timing issue">${esc(ps.notes)}</textarea>
+            </label>
+          </div>
+        </article>`;
+    }).join("");
+
+    wrap.querySelectorAll("[data-p-status]").forEach(el => el.addEventListener("change", () => {
+      state.passages[el.dataset.pStatus].status = el.value;
+      renderStats();
+    }));
+    wrap.querySelectorAll("[data-p-notes]").forEach(el => el.addEventListener("input", () => {
+      state.passages[el.dataset.pNotes].notes = el.value;
+    }));
+    wrap.querySelectorAll("[data-speak-seg]").forEach(el => el.addEventListener("click", () => {
+      const p = datasetPassages.get(el.dataset.speakPassage);
+      const sg = p?.segments[Number(el.dataset.speakSeg)];
+      if (sg) speakText(sg.text, `${p.id} seg ${Number(el.dataset.speakSeg) + 1}`);
+    }));
+    wrap.querySelectorAll("[data-speak-full]").forEach(el => el.addEventListener("click", () => {
+      const p = datasetPassages.get(el.dataset.speakFull);
+      if (p) speakText(p.segments.map(s => s.text).join(". "), p.id);
+    }));
+    wrap.querySelectorAll("[data-stop-tts]").forEach(el => el.addEventListener("click", stopTts));
+  }
+
+  function renderQuestions() {
+    renderFilters("question-filters", activePartFilterQ, f => { activePartFilterQ = f; renderQuestions(); });
+    const wrap = document.getElementById("questions-container");
+    const qids = CONFIG.pilotQuestionIds.filter(qid => activePartFilterQ === "ALL" || datasetQuestions.get(qid)?.p.part === activePartFilterQ);
+    wrap.innerHTML = qids.map(qid => {
+      const info = datasetQuestions.get(qid);
+      if (!info) return "";
+      const { p, q } = info;
+      const qs = state.questions[qid];
+      const dispChoices = p.part === "Part 1" ? p.segments.map((s, i) => `${letter(i)}. ${s.text}`) : q.choices.map((c, i) => `${letter(i)}. ${c}`);
+      const choicesHtml = dispChoices.map((text, idx) => `
+        <label class="choice-opt ${qs.revealed && idx === q.answerIndex ? "is-key" : ""}">
+          <input type="radio" name="rev-q-${esc(qid)}" value="${idx}" ${qs.reviewerChoice === idx ? "checked" : ""} data-q-pick="${esc(qid)}">
+          <span>${esc(text)}</span>
+        </label>`).join("");
+      const matchMsg = qs.revealed && qs.reviewerChoice !== null
+        ? (qs.reviewerChoice === q.answerIndex ? "Matches dataset key" : `Differs from dataset key (you chose ${letter(qs.reviewerChoice)}, key is ${letter(q.answerIndex)})`)
+        : "";
+      const keyPanel = qs.revealed ? `
+        <div class="key-panel">
+          <div><strong>Dataset answer key:</strong> ${letter(q.answerIndex)} (${esc(p.part === "Part 1" ? p.segments[q.answerIndex].text : q.choices[q.answerIndex])})${matchMsg ? ` — <em>${esc(matchMsg)}</em>` : ""}</div>
+          <div style="margin-top:4px"><strong>Explanation:</strong> ${esc(q.explanation)}</div>
+        </div>` : "";
+      return `
+        <article class="card" data-question-card="${esc(qid)}">
+          <div class="row between">
+            <div class="row">
+              <span class="tag accent">${esc(p.part)}</span>
+              <strong class="mono">${esc(qid)}</strong>
+              <span class="mut mono">(${esc(p.id)})</span>
+            </div>
+            <button type="button" class="sm" data-q-reveal="${esc(qid)}">${qs.revealed ? "Hide answer key" : "Reveal answer key & explanation"}</button>
+          </div>
+          <div style="margin-top:8px;font-weight:600">${esc(q.question)}</div>
+          <div class="choices">${choicesHtml}</div>
+          ${keyPanel}
+          <div class="controls-bar">
+            <label class="field">Question decision
+              <select data-q-status="${esc(qid)}">
+                ${QUESTION_STATUSES.map(st => `<option value="${st}" ${qs.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </label>
+            <label class="field">Reviewer notes
+              <textarea data-q-notes="${esc(qid)}" placeholder="Note ambiguity, grammar, distractor, or explanation issues">${esc(qs.notes)}</textarea>
+            </label>
+          </div>
+        </article>`;
+    }).join("");
+
+    wrap.querySelectorAll("[data-q-pick]").forEach(el => el.addEventListener("change", () => {
+      state.questions[el.dataset.qPick].reviewerChoice = Number(el.value);
+      if (state.questions[el.dataset.qPick].revealed) renderQuestions();
+    }));
+    wrap.querySelectorAll("[data-q-reveal]").forEach(el => el.addEventListener("click", () => {
+      const qid = el.dataset.qReveal;
+      state.questions[qid].revealed = !state.questions[qid].revealed;
+      renderQuestions();
+    }));
+    wrap.querySelectorAll("[data-q-status]").forEach(el => el.addEventListener("change", () => {
+      state.questions[el.dataset.qStatus].status = el.value;
+      renderStats();
+    }));
+    wrap.querySelectorAll("[data-q-notes]").forEach(el => el.addEventListener("input", () => {
+      state.questions[el.dataset.qNotes].notes = el.value;
+    }));
+  }
+
+  function renderFixes() {
+    const wrap = document.getElementById("fixes-container");
+    wrap.innerHTML = CONFIG.findings18b.map(f => {
+      const fsObj = state.findings18b[f.id];
+      const diffsHtml = f.fieldsChanged.length
+        ? f.fieldsChanged.map(fc => `
+          <div class="diff-box">
+            <div><strong class="mono">${esc(fc.fieldPath)}</strong></div>
+            <div><strong>Before:</strong> ${esc(fc.before)}</div>
+            <div><strong>Current:</strong> ${esc(fc.after)}</div>
+          </div>`).join("")
+        : `<div class="diff-box"><strong>No dataset change:</strong> ${esc(f.note || f.disposition)}</div>`;
+      return `
+        <article class="card" data-fix-card="${esc(f.id)}">
+          <div class="row">
+            <span class="tag ${f.severity === "P1_MAJOR" ? "err" : "warn"}">${esc(f.id)}</span>
+            <span class="tag">${esc(f.severity)}</span>
+            <span class="tag accent">${esc(f.disposition)}</span>
+            <span class="mono">${esc(f.passageId)}${f.questionId ? " / " + esc(f.questionId) : ""}</span>
+          </div>
+          ${diffsHtml}
+          <p class="mut" style="margin:6px 0 0"><strong>Phase 18B rationale:</strong> ${esc(f.rationale)}</p>
+          <div class="controls-bar">
+            <label class="field">Human confirmation
+              <select data-f-status="${esc(f.id)}">
+                ${FIX_STATUSES.map(st => `<option value="${st}" ${fsObj.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </label>
+            <label class="field">Reviewer notes
+              <textarea data-f-notes="${esc(f.id)}" placeholder="Confirm resolution or explain remaining concern">${esc(fsObj.notes)}</textarea>
+            </label>
+          </div>
+        </article>`;
+    }).join("");
+    wrap.querySelectorAll("[data-f-status]").forEach(el => el.addEventListener("change", () => {
+      state.findings18b[el.dataset.fStatus].status = el.value;
+      renderStats();
+    }));
+    wrap.querySelectorAll("[data-f-notes]").forEach(el => el.addEventListener("input", () => {
+      state.findings18b[el.dataset.fNotes].notes = el.value;
+    }));
+  }
+
+  function renderTts() {
+    const wrap = document.getElementById("tts-container");
+    wrap.innerHTML = CONFIG.ttsTargetIds.map(id => {
+      const p = datasetPassages.get(id);
+      if (!p) return "";
+      const ts = state.tts[id];
+      const fullText = p.segments.map(s => s.text).join(". ");
+      return `
+        <article class="card" data-tts-card="${esc(id)}">
+          <div class="row between">
+            <div class="row">
+              <span class="tag accent">${esc(p.part)}</span>
+              <strong class="mono">${esc(id)}</strong>
+              <span>${esc(p.title)}</span>
+            </div>
+            <div class="row">
+              <button type="button" class="sm primary" data-tts-play="${esc(id)}">Play / Replay</button>
+              <button type="button" class="sm" data-tts-stop="1">Stop</button>
+            </div>
+          </div>
+          <div class="seg-item" style="margin-top:8px">${highlightTokens(fullText)}</div>
+          <div class="controls-bar">
+            <label class="field">TTS result
+              <select data-t-status="${esc(id)}">
+                ${TTS_STATUSES.map(st => `<option value="${st}" ${ts.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </label>
+            <label class="field">Understandable?
+              <select data-t-und="${esc(id)}">
+                ${["NOT_TESTED_ON_DEVICE", "YES", "NO", "MIXED"].map(st => `<option value="${st}" ${ts.understandable === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </label>
+            <label class="field">Observed browser / device
+              <input type="text" data-t-dev="${esc(id)}" value="${esc(ts.browserDevice)}" placeholder="e.g., Chrome / Windows 11">
+            </label>
+            <label class="field">Observed voice &amp; locale
+              <input type="text" data-t-voice="${esc(id)}" value="${esc(ts.voiceObserved)}" placeholder="e.g., Samantha (en-US)">
+            </label>
+          </div>
+          <label class="field" style="margin-top:8px">Pronunciation / pause notes
+            <textarea data-t-notes="${esc(id)}" placeholder="Note any misread time, currency, percent, phone number, or URL">${esc(ts.notes)}</textarea>
+          </label>
+        </article>`;
+    }).join("");
+    wrap.querySelectorAll("[data-tts-play]").forEach(el => el.addEventListener("click", () => {
+      const p = datasetPassages.get(el.dataset.ttsPlay);
+      if (p) speakText(p.segments.map(s => s.text).join(". "), p.id);
+    }));
+    wrap.querySelectorAll("[data-tts-stop]").forEach(el => el.addEventListener("click", stopTts));
+    wrap.querySelectorAll("[data-t-status]").forEach(el => el.addEventListener("change", () => {
+      state.tts[el.dataset.tStatus].status = el.value;
+      renderStats();
+    }));
+    wrap.querySelectorAll("[data-t-und]").forEach(el => el.addEventListener("change", () => { state.tts[el.dataset.tUnd].understandable = el.value; }));
+    wrap.querySelectorAll("[data-t-dev]").forEach(el => el.addEventListener("input", () => { state.tts[el.dataset.tDev].browserDevice = el.value; }));
+    wrap.querySelectorAll("[data-t-voice]").forEach(el => el.addEventListener("input", () => { state.tts[el.dataset.tVoice].voiceObserved = el.value; }));
+    wrap.querySelectorAll("[data-t-notes]").forEach(el => el.addEventListener("input", () => { state.tts[el.dataset.tNotes].notes = el.value; }));
+  }
+
+  function renderJourney() {
+    const ol = document.getElementById("journey-steps");
+    ol.innerHTML = JOURNEY_ITEMS.map((txt, i) => `
+      <li><label class="check-row" style="margin:0"><input type="checkbox" data-j-step="${i}" ${state.journey.steps[i] ? "checked" : ""}><span>${esc(txt)}</span></label></li>
+    `).join("");
+    ol.querySelectorAll("[data-j-step]").forEach(el => el.addEventListener("change", () => {
+      state.journey.steps[Number(el.dataset.jStep)] = el.checked;
+    }));
+    document.getElementById("journey-status").value = state.journey.status;
+    document.getElementById("journey-notes").value = state.journey.notes;
+  }
+
+  function getExportPayload() {
+    const s = computeStats();
+    const selVoice = englishVoices.find(v => v.voiceURI === selectedVoiceURI) || null;
+    return {
+      schema: "toeic-listening-pilot-human-review/v1",
+      exportedAt: new Date().toISOString(),
+      provenanceNote: "Self-attested human review export from local qa/listening-pilot-reviewer.html. Separate from automated QA results; does not modify production approval or unlock Listening.",
+      independenceStatus: s.declComplete ? "INDEPENDENT_HUMAN_REVIEW_SELF_ATTESTED" : "INDEPENDENT_HUMAN_REVIEW: NOT_COMPLETED",
+      ownerApproval: "PENDING",
+      listeningReleaseGate: "LOCKED",
+      reviewer: { ...state.reviewer },
+      environment: {
+        userAgent: navigator.userAgent,
+        availableEnglishVoices: englishVoices.map(v => ({ name: v.name, lang: v.lang })),
+        selectedVoice: selVoice ? { name: selVoice.name, lang: selVoice.lang } : null,
+        ttsState
+      },
+      summaryCounts: {
+        passagesTotal: CONFIG.pilotPassageIds.length,
+        passagesReviewed: s.pReviewed,
+        questionsTotal: CONFIG.pilotQuestionIds.length,
+        questionsReviewed: s.qReviewed,
+        part1ImagesReviewed: s.p1Reviewed,
+        part2QuestionsReviewed: s.p2Reviewed,
+        part3TranscriptsReviewed: s.p3Reviewed,
+        part4TalksReviewed: s.p4Reviewed,
+        phase18bFindingsTotal: CONFIG.findings18b.length,
+        phase18bFindingsReviewed: s.fReviewed,
+        ttsTargetsTotal: CONFIG.ttsTargetIds.length,
+        ttsTargetsReviewed: s.tReviewed,
+        questionSeverityCounts: { ...s.sev },
+        learnerJourneyStatus: state.journey.status
+      },
+      passages: CONFIG.pilotPassageIds.map(id => ({ id, part: datasetPassages.get(id)?.part || null, ...state.passages[id] })),
+      questions: CONFIG.pilotQuestionIds.map(id => {
+        const info = datasetQuestions.get(id);
+        return { id, passageId: info?.p.id || null, part: info?.p.part || null, ...state.questions[id] };
+      }),
+      phase18bFindings: CONFIG.findings18b.map(f => ({ id: f.id, passageId: f.passageId, questionId: f.questionId, disposition: f.disposition, ...state.findings18b[f.id] })),
+      ttsTargets: CONFIG.ttsTargetIds.map(id => ({ id, ...state.tts[id] })),
+      learnerJourney: { ...state.journey, steps: [...state.journey.steps] }
+    };
+  }
+
+  function exportJson() {
+    const payload = getExportPayload();
+    const blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `listening-pilot-human-review-${payload.exportedAt.slice(0, 10)}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setBanner(`Exported ${a.download} (${payload.independenceStatus}).`, "ok");
+  }
+
+  function wireTabs() {
+    const btns = document.querySelectorAll("nav.tabs button[data-tab]");
+    btns.forEach(btn => btn.addEventListener("click", () => {
+      const target = btn.dataset.tab;
+      btns.forEach(b => b.setAttribute("aria-selected", String(b === btn)));
+      document.querySelectorAll("main > section").forEach(sec => sec.classList.toggle("hidden", sec.id !== `panel-${target}`));
+    }));
+  }
+
+  function wireDeclarationAndControls() {
+    const bind = (id, key, isCheck = false) => {
+      const el = document.getElementById(id);
+      el.addEventListener(isCheck ? "change" : "input", () => {
+        state.reviewer[key] = isCheck ? el.checked : el.value;
+        renderStats();
+      });
+    };
+    bind("rev-name", "name");
+    bind("rev-role", "role");
+    bind("rev-date", "date");
+    bind("rev-device", "device");
+    bind("rev-attest", "selfAttestedIndependentHuman", true);
+    bind("rev-notes", "notes");
+
+    document.getElementById("journey-status").addEventListener("change", e => { state.journey.status = e.target.value; renderStats(); });
+    document.getElementById("journey-notes").addEventListener("input", e => { state.journey.notes = e.target.value; });
+
+    document.getElementById("tts-voice-select").addEventListener("change", e => { selectedVoiceURI = e.target.value; });
+    document.getElementById("tts-stop-btn").addEventListener("click", stopTts);
+    document.getElementById("tts-retry-btn").addEventListener("click", () => {
+      if (lastTtsRequest) speakText(lastTtsRequest.text, lastTtsRequest.label);
+      else updateTtsUi(ttsState, "No previous playback to retry.");
+    });
+
+    document.getElementById("btn-export").addEventListener("click", exportJson);
+    const clearBtn = document.getElementById("btn-clear");
+    clearBtn.addEventListener("click", () => {
+      if (!clearArmed) {
+        clearArmed = true;
+        clearBtn.textContent = "Click again to clear session";
+        clearTimer = setTimeout(() => { clearArmed = false; clearBtn.textContent = "Clear current review session"; }, 4000);
+        return;
+      }
+      clearTimeout(clearTimer);
+      clearArmed = false;
+      clearBtn.textContent = "Clear current review session";
+      stopTts();
+      state = makeInitialState();
+      document.getElementById("rev-name").value = "";
+      document.getElementById("rev-role").value = "";
+      document.getElementById("rev-date").value = "";
+      document.getElementById("rev-device").value = "";
+      document.getElementById("rev-attest").checked = false;
+      document.getElementById("rev-notes").value = "";
+      renderStats(); renderPassages(); renderQuestions(); renderFixes(); renderTts(); renderJourney();
+      setBanner("In-memory review session cleared. No learner storage or dataset was touched.", "ok");
+    });
+  }
+
+  async function init() {
+    wireTabs();
+    wireDeclarationAndControls();
+    loadVoices();
+    if ("speechSynthesis" in window && "onvoiceschanged" in window.speechSynthesis) {
+      window.speechSynthesis.addEventListener("voiceschanged", loadVoices);
+    }
+    try {
+      const res = await fetch(CONFIG.datasetPath, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      const all = Array.isArray(json.listening) ? json.listening : [];
+      const byId = new Map(all.map(p => [p.id, p]));
+      for (const id of CONFIG.pilotPassageIds) {
+        const p = byId.get(id);
+        if (!p) throw new Error(`Missing pilot passage ${id}`);
+        datasetPassages.set(id, p);
+        for (const q of p.questions || []) datasetQuestions.set(q.id, { p, q });
+      }
+      for (const qid of CONFIG.pilotQuestionIds) {
+        if (!datasetQuestions.has(qid)) throw new Error(`Missing pilot question ${qid}`);
+      }
+      renderStats();
+      renderPassages();
+      renderQuestions();
+      renderFixes();
+      renderTts();
+      renderJourney();
+      setBanner("Read-only dataset loaded: 42 pilot passages, 86 questions, 8 Phase 18B findings, 14 TTS targets. Production Listening remains LOCKED.", "ok");
+    } catch (err) {
+      setBanner(`Failed to load dataset (${err?.message || String(err)}). Ensure local server is running on port 3000.`, "err");
+    }
+  }
+
+  // Read-only inspection hook for local QA harness verification.
+  window.__REVIEW_WORKBENCH__ = {
+    getExportPayload,
+    getStats: computeStats,
+    getScopeCounts: () => ({
+      passages: datasetPassages.size,
+      questions: datasetQuestions.size,
+      fixes: CONFIG.findings18b.length,
+      ttsTargets: CONFIG.ttsTargetIds.length
+    })
+  };
+
+  init();
+})();
+</script>
+</body>
+</html>
