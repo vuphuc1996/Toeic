@@ -1,0 +1,363 @@
+{
+  "phase": "PHASE_6C_3_8_20",
+  "title": "Grammar Content Correctness & Pedagogical Quality Completion",
+  "mode": "EVIDENCE_BASED_IMPLEMENTATION",
+  "targetWorkspace": "main",
+  "date": "2027-01-02",
+  "status": "HOLD_PENDING_OWNER_AUTHORIZATION",
+  "outcome": "ZERO_DEFECTS_IN_AUTHORIZED_SCOPE_REMAINING_BACKLOG_HELD",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "sourceFilesModified": [],
+  "dataFilesModified": [],
+  "qaGuardFilesModified": [],
+  "A_baselineInventory": {
+    "rawSourceData": {
+      "file": "data/grammar/lessons.json",
+      "schemaVersion": "observed_from_live_json",
+      "lessons": 154,
+      "activeLessons": 154,
+      "reserveOrArchivedLessons": 0,
+      "uniqueLessonIds": 154,
+      "quizQuestions": 1078,
+      "uniqueQuizQuestionIds": 1078,
+      "duplicateQuestionIds": 0,
+      "duplicateStemsExact": 0,
+      "clonedTemplateLessons": 0,
+      "questionsPerLesson": { "7": 154 },
+      "questionsByOrigin": { "original": 419, "phase4aReconstructed": 351, "phase4bExpanded": 308 },
+      "preservedExercises": 169,
+      "uniqueExerciseIds": 169,
+      "lessonsWithExercises": 58,
+      "lessonsByCategory": { "SENTENCE": 15, "WORD": 28, "VERB": 37, "TENSE": 10, "MODIFIER": 26, "CLAUSE": 30, "OTHER": 8 },
+      "questionsByCategory": { "SENTENCE": 105, "WORD": 196, "VERB": 259, "TENSE": 70, "MODIFIER": 182, "CLAUSE": 210, "OTHER": 56 },
+      "lessonsByLevel": { "A1–A2": 2, "A1–B1": 1, "A2–B1": 10, "B1–B2": 29, "B1": 47, "A2–B2": 3, "B2": 44, "A2": 5, "C1": 13 },
+      "questionsByLevel": { "A1–A2": 14, "A1–B1": 7, "A2–B1": 70, "B1–B2": 203, "B1": 329, "A2–B2": 21, "B2": 308, "A2": 35, "C1": 91 },
+      "validAnswerKeysQuiz": 1078,
+      "invalidAnswerKeysQuiz": 0,
+      "emptyOrDuplicateChoices": 0,
+      "rawAnswerIndexDistribution": [426, 256, 222, 174],
+      "quizWithExplanation": 1078,
+      "quizShortExplanationLt35": 41,
+      "quizEnglishOnlyExplanationNoVi": 10,
+      "quizWith4OptChoiceExplanations": 659,
+      "quizMissing4OptChoiceExplanations": 419,
+      "quizWithTip": 834,
+      "quizWithGrammarRule": 659,
+      "quizWithCefr": 659,
+      "rawEditorialStatus": { "MISSING": 154 },
+      "rawOwnerApprovalStatus": { "MISSING": 154 },
+      "rawAuditStatus": { "MISSING": 154 },
+      "lessonLevelCompleteness": {
+        "missingTitle": 0,
+        "missingSummary": 0,
+        "missingFormula": 0,
+        "missingExplanation": 0,
+        "missingTips": 49,
+        "examplesLt5": 0,
+        "emptyExamples": 0,
+        "missingExampleTranslation": 0,
+        "missingFormulaCue": 0
+      }
+    },
+    "effectiveRuntime": {
+      "resolver": "assets/js/modules/grammar-overrides.js (applyGrammarRuntimeOverrides)",
+      "lessons": 154,
+      "uniqueLessonIds": 154,
+      "quizQuestions": 1078,
+      "uniqueQuizQuestionIds": 1078,
+      "preservedExercises": 169,
+      "validAnswerKeysQuiz": 1078,
+      "validAnswerKeysExercises": 169,
+      "quizWithExplanation": 1078,
+      "quizShortExplanationLt35": 0,
+      "quizWithVietnameseExplanation": 1078,
+      "quizWith4OptChoiceExplanations": 1078,
+      "quizMissing4OptChoiceExplanations": 0,
+      "quizNonGenericSpecific4Opt": 754,
+      "quizGenericFallback4Opt": 324,
+      "quizWithTip": 868,
+      "quizMissingTip": 210,
+      "quizWithGrammarRule": 754,
+      "quizWithCefr": 659,
+      "exercisesWith4OptChoiceExplanations": 169,
+      "exercisesNonGenericSpecific4Opt": 28,
+      "exercisesGenericFallback4Opt": 141,
+      "exercisesWithTip": 28,
+      "exercisesWithGrammarRule": 28,
+      "exercisesWithCefr": 0,
+      "hardcodedAbcdInChoiceExplanations": 0,
+      "legacyAbcdPrefixInExplanationDedupedAtRender": 41,
+      "duplicateChoiceExplanationsWithinSameQuestion": 0,
+      "doubleCountedRecords": 0
+    },
+    "curatedOverrideInventory": {
+      "curatedLessonQuestionsDefined": 18,
+      "curatedPart5Lessons": 12,
+      "curatedNonPart5Lessons": 6,
+      "curatedLegacyItemsDefined": 90,
+      "curatedLessonsActivatedAtRuntime": 0,
+      "reasonZeroCuratedActivated": "All 18 lessons now hold 7 Phase 4A/4B reconstructed questions (contentVersion >= 2) in data/grammar/lessons.json, so getResolvedGrammarQuestions preserves source data instead of swapping in legacy 5-question arrays.",
+      "questionPatchLessonsDefined": 71,
+      "questionPatchEntriesDefined": 124,
+      "patchActivatedOnQuizQuestions": 95,
+      "patchActivatedOnExercises": 28,
+      "patchSkippedDueToV2": 29,
+      "patchUnused": 1,
+      "unusedPatchDetail": {
+        "lessonId": "toeic-prep-time-by-until-within",
+        "index": 1,
+        "id": "grammar:toeic-prep-time-by-until-within:q2",
+        "rawQuestionId": "toeic-prep-time-by-until-within-q2",
+        "reason": "Legacy stem-dedup patch carries question override and lesson now uses Phase 4A contentVersion >= 2 with no exercises[1]."
+      }
+    },
+    "approvedAndReleaseEligibleInventory": {
+      "dec009ApprovedPilotOverrides": 19,
+      "dec009ExcludedPilotItems": 1,
+      "dec011ApprovedBatch1Overrides": 50,
+      "dec011DeferredItems": 6,
+      "dec011ExcludedStemBacklog": 3,
+      "totalOwnerApprovedRuntimeOverrides": 69,
+      "humanReviewedRawLessons": 0,
+      "independentlyReviewedRawLessons": 0,
+      "ownerApprovedRawLessons": 0,
+      "releaseEligibleRawLessons": 0
+    }
+  },
+  "B_sourceAndRuntimeReconciliation": {
+    "historicalVsLiveFallbackCount": {
+      "historicalPrePhase4aBaseline": 503,
+      "historicalPostBatch1DecisionLog": 453,
+      "liveEffectiveQuizGenericFallback": 324,
+      "liveEffectiveExerciseGenericFallback": 141,
+      "liveCombinedGenericFallback": 465,
+      "explanation": "Phase 4A replaced 70 cloned lessons with 351 contentVersion >= 2 questions carrying specific 4-option rationales, reducing quiz generic fallbacks from 453 (pre-4A roadmap) to 324 (asserted in qa/test_grammar_shuffle_explanations.mjs:397). Preserved exercises[] account for 141 additional generic fallbacks (28/169 have specific rationales)."
+    },
+    "liveQuizFallbackBreakdown324": {
+      "byTier": { "hasRT": 114, "noRT_ge60": 38, "noRT_lt60": 172 },
+      "byCategory": { "VERB": 78, "WORD": 62, "MODIFIER": 62, "CLAUSE": 58, "SENTENCE": 36, "TENSE": 16, "OTHER": 12 },
+      "byLevel": { "B2": 137, "B1": 129, "C1": 52, "A2": 6 },
+      "byOrigin": { "original": 114, "phase4b": 0, "other": 210 }
+    },
+    "noDoubleCountingConfirmed": true,
+    "p1Editorial351ItemsAllResolvedInPhase4a": true
+  },
+  "C_ownerAuthorizedScope": {
+    "DEC_009": {
+      "status": "OWNER_APPROVED_19_OF_20_PILOT4_DEFERRED",
+      "date": "2026-12-21",
+      "authorizedTargetFile": "assets/js/modules/grammar-overrides.js",
+      "approvedCount": 19,
+      "excluded": ["parts-of-speech-ex-1 (pilot #4)"],
+      "explicitRestriction": "Does NOT authorize modifying data/grammar/lessons.json."
+    },
+    "DEC_011": {
+      "status": "IMPLEMENTED_PUSHED_CI_VERIFIED_DEPLOYED",
+      "date": "2026-12-23",
+      "authorizedTargetFile": "assets/js/modules/grammar-overrides.js",
+      "approvedCount": 50,
+      "deferred": ["q-advt-1", "q-quant-3", "q-subj-1", "q-subj-2", "q-subj-5", "q-caus-1"],
+      "excludedProtectedDataBacklog": ["parts-of-speech-ex-1", "parts-of-speech-ex-2", "q-mka-1"],
+      "explicitRestriction": "Zero edits authorized to data/grammar/lessons.json, assets/listening/**, bun.lock, package.json, sw.js, or .github/workflows/**."
+    },
+    "batches2To10Roadmap": {
+      "status": "PLANNED_NOT_STARTED_SCOPE_NOT_LOCKED",
+      "reference": "docs/reports/GRAM002_BATCH_ROADMAP.md",
+      "ownerScopeLockPresent": false
+    },
+    "authorizedEditsRequiredInPhase20": 0,
+    "reasonZeroEditsMade": "All 69 owner-approved runtime overrides (DEC-009: 19 + DEC-011: 50) passed full correctness, punctuation, Vietnamese, shuffle-safety, and pedagogical checks with 0 defects. Every open defect or backlog item (q-mka-1, pilot #4, parts-of-speech-ex-2, 6 deferred Batch 1 items, 324 quiz fallbacks, 141 exercise fallbacks, 1 near-dup pair, 6 terse rationales) sits explicitly outside existing owner authorization."
+  },
+  "D_correctnessDefectsFound": [
+    {
+      "lessonId": "toeic-make-keep-find-object-adj",
+      "questionId": "q-mka-1",
+      "location": "data/grammar/lessons.json",
+      "originalStem": "Automated templates make report writing much _____.",
+      "choices": ["efficiency", "efficient", "efficiently", "efficiencies"],
+      "answerIndex": 1,
+      "answerText": "efficient",
+      "defect": "Degree adverb 'much' modifies positive-degree gradable adjective 'efficient' (*much efficient), which is ungrammatical in standard English.",
+      "minimalProposedFix": "Change stem to 'Automated templates make report writing much more _____.' or remove 'much' (keeping answer 'efficient').",
+      "confidence": "HIGH",
+      "authorized": false,
+      "status": "HOLD",
+      "approvalNeeded": "Owner PR approval to modify data/grammar/lessons.json + coordinated data/manifest.json and QA hash baseline update (explicitly excluded in DEC-011)."
+    }
+  ],
+  "D_stemQualityIssuesFound": [
+    {
+      "lessonId": "parts-of-speech",
+      "questionId": "parts-of-speech-ex-1",
+      "location": "data/grammar/lessons.json (exercises[0])",
+      "originalStem": "The report was completed _____. Chọn dạng đúng của ‘accurate’. ",
+      "defect": "Vietnamese instruction and trailing space inside English stem.",
+      "authorized": false,
+      "status": "HOLD",
+      "approvalNeeded": "Excluded from DEC-009 (#4) and DEC-011; requires owner approval for source stem edit."
+    },
+    {
+      "lessonId": "parts-of-speech",
+      "questionId": "parts-of-speech-ex-2",
+      "location": "data/grammar/lessons.json (exercises[1])",
+      "originalStem": "We need a _____ solution. Chọn dạng đúng của ‘rely’. ",
+      "defect": "Vietnamese instruction and trailing space inside English stem.",
+      "authorized": false,
+      "status": "HOLD",
+      "approvalNeeded": "Excluded from DEC-011; requires owner approval for source stem edit."
+    }
+  ],
+  "E_explanationsClassification": {
+    "quizEffective1078": {
+      "COMPLETE_AND_CLEAR": 748,
+      "COMPLETE_BUT_NEEDS_CLARITY": 6,
+      "PARTIAL": 0,
+      "GENERIC_OR_NON_SPECIFIC": 323,
+      "INCORRECT": 1,
+      "MISSING": 0
+    },
+    "exercisesEffective169": {
+      "COMPLETE_AND_CLEAR": 28,
+      "COMPLETE_BUT_NEEDS_CLARITY": 0,
+      "PARTIAL": 0,
+      "GENERIC_OR_NON_SPECIFIC": 141,
+      "INCORRECT": 0,
+      "MISSING": 0
+    },
+    "changesAppliedInPhase20": 0,
+    "sixClarityItemsOutsideApprovedScope": [
+      "toeic-causative-have-get-make-let-q5",
+      "toeic-correlative-conjunctions-agreement-q3",
+      "toeic-perfect-participle-having-v3-q3",
+      "toeic-perfect-participle-having-v3-q5",
+      "toeic-modal-verbs-advice-necessity-q3",
+      "toeic-noun-modifiers-vs-adjectives-q3"
+    ]
+  },
+  "F_distractorFindings": {
+    "itemsModified": 0,
+    "weakDistractorFound": [
+      {
+        "lessonId": "toeic-active-vs-passive-participles-feelings",
+        "questionId": "toeic-active-vs-passive-participles-feelings-q3",
+        "stem": "New hires found the onboarding checklist very _____.",
+        "choices": ["helpful", "helped", "helpingly", "help"],
+        "issue": "Unnatural distractor 'helpingly' and objective drift (tests find + O + adj rather than -ed/-ing participle feelings); also Jaccard 0.75 near-duplicate of Batch 1 q-mka-3.",
+        "status": "HOLD",
+        "authorized": false
+      }
+    ],
+    "rawAnswerPositionSkewNote": "Raw answerIndex distribution is [426, 256, 222, 174] (A = 39.5%); mitigated at runtime by deterministic displayPerm() shuffling."
+  },
+  "G_lessonCoverageAndCurriculum": {
+    "totalLessons": 154,
+    "sevenQuestionStructureSatisfied": "154/154",
+    "lessonTheoryCompleteness": "154/154 have title, summary, formula, formulaCue, Vietnamese explanation, and >=5 translated examples.",
+    "lessonsMissingTipsArray": 49,
+    "lessonsWithGenericFallbackInQuiz": "Subset holding 324 remaining quiz fallback items (114 Tier 1 hasRT, 38 Tier 2A noRT_ge60, 172 Tier 2B noRT_lt60).",
+    "lessonsWithExercises": 58,
+    "exercisesWithGenericFallback": 141
+  },
+  "H_duplicateAndOverrideAnalysis": {
+    "exactDuplicateStemsRaw": 0,
+    "exactDuplicateStemsRuntime": 0,
+    "clonedTemplateLessonsRaw": 0,
+    "clonedTemplateLessonsRuntime": 0,
+    "nearDuplicatePairsGe072": [
+      {
+        "jaccard": 0.75,
+        "a": "toeic-make-keep-find-object-adj:q-mka-3",
+        "b": "toeic-active-vs-passive-participles-feelings:toeic-active-vs-passive-participles-feelings-q3",
+        "status": "HOLD_PROPOSED_REWRITE_IN_BATCH2_PLUS"
+      }
+    ],
+    "legacyDeadOverrides": {
+      "curatedLessonDefinitionsUnusedAtRuntime": 18,
+      "unusedQuestionPatchEntries": 1,
+      "learnerImpact": "NONE (0 double-counting, 0 overwritten v2 items)",
+      "recommendation": "DEFERRED cleanup"
+    }
+  },
+  "I_changedLessonAndQuestionIds": [],
+  "J_filesChanged": [
+    "docs/reports/PHASE_6C_3_8_20_GRAMMAR_QUALITY_COMPLETION_REPORT.md",
+    "docs/reports/PHASE_6C_3_8_20_GRAMMAR_QUALITY_COMPLETION_REPORT.json"
+  ],
+  "K_checksumsBeforeAfterUnchanged": {
+    "dataGrammarLessons": {
+      "sha1": "c7beeb1a1a5b6f302cdfced36302159709430daf",
+      "sha256": "16561e45ccb18006109f24039bb93ba15fb192365ab06568b2049fca1e6ca084",
+      "bytes": 1770742
+    },
+    "grammarOverridesJs": {
+      "sha1": "963d9f5721e1de4c67b2240160ab6224be2a467c",
+      "sha256": "f999d150e715696a70da3ee1814d4fcb0051c03efb31069b849679128dd3ba38",
+      "bytes": 256015
+    },
+    "dataManifest": {
+      "sha1": "b0557fef8e26c4d654833e6c2ae01dc6936481cb",
+      "sha256": "a5c6f8845dccd6e704a91cc4bb5ee41cbb28fece34125aefd728e4184d9621a6"
+    },
+    "dataTreeSha256": "8377ae43f5fa0243d78547422977bba31e7313a33eb0f0378b7bd6edce4755b5",
+    "protectedVocabularyPost19": "b74feb5961a64008135ff1a1f30a382c135f5077a2c9b21ebf35b284036c627c",
+    "protectedReadings": "8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551",
+    "protectedListening": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1",
+    "protectedPractice": "ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361",
+    "protectedAudioAssets": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "serviceWorkerVersion": "toeic-workspace-shell-v2.96.18-r30"
+  },
+  "L_verificationResults": {
+    "build": "PASS",
+    "lint": "PASS (runtimeFilesChecked=28, qaFilesChecked=75, coreJsonChecked=5, warnings=0, errors=0)",
+    "verifyDataIntegrity": "PASS (count=92, matches=91/91, self_excluded=true, audio=13)",
+    "test_grammar_shuffle_explanations": "PASS (154 lessons, 1078 questions, 7546 checks, 480 pilot, 1200 batch1, 324 remaining fallback, 0 failures)",
+    "test_phase4a_grammar_srs": "PASS (8424 perm checks, 91/91 manifest, SRS idempotent, UI 7Q+2EX persistence)",
+    "test_phase4b_grammar_expansion": "PASS (154 lessons, 1078 total, 1247 unique SRS keys, 7392 perm checks, UI persistence)",
+    "test_p1b": "PASS (7Q no pre-leak, 6/7 persisted, responsive 390/320/768)",
+    "test_srs_classification": "PASS (21/21)"
+  },
+  "M_preservationProof": {
+    "lessonIdsPreserved": "154/154",
+    "questionIdsPreserved": "1078/1078 quiz + 169/169 exercises",
+    "srsKeysPreserved": "1247/1247 unique keys (zero drift)",
+    "reviewBankIdentityPreserved": true,
+    "mockTestHistoryPreserved": true,
+    "protectedDataUnchanged": true
+  },
+  "N_outstandingHoldAndDeferred": {
+    "HOLD_PROTECTED_DATA_STEMS": ["q-mka-1", "parts-of-speech-ex-1", "parts-of-speech-ex-2"],
+    "HOLD_PROPOSED_BATCHES_2_TO_10_QUIZ_FALLBACKS": 324,
+    "HOLD_PROPOSED_EXERCISE_FALLBACKS": 141,
+    "HOLD_NEAR_DUPLICATE_REWRITE": ["toeic-active-vs-passive-participles-feelings-q3"],
+    "DEFERRED_DEC011_SIX_ITEMS": ["q-advt-1", "q-quant-3", "q-subj-1", "q-subj-2", "q-subj-5", "q-caus-1"],
+    "PROPOSED_CLARITY_POLISH_SIX_ITEMS": [
+      "toeic-causative-have-get-make-let-q5",
+      "toeic-correlative-conjunctions-agreement-q3",
+      "toeic-perfect-participle-having-v3-q3",
+      "toeic-perfect-participle-having-v3-q5",
+      "toeic-modal-verbs-advice-necessity-q3",
+      "toeic-noun-modifiers-vs-adjectives-q3"
+    ],
+    "DEFERRED_MISSING_LESSON_TIPS_COUNT": 49,
+    "DEFERRED_DEAD_LEGACY_OVERRIDES": { "curatedLessons": 18, "unusedPatchEntries": 1 }
+  },
+  "O_humanAndOwnerApprovalsRequired": [
+    "Owner decision locking Batch 2+ scope (324 remaining quiz generic fallbacks in grammar-overrides.js, starting with 114 Tier 1 hasRT items) and deciding whether to include 141 exercise fallbacks.",
+    "Owner PR authorization for data/grammar/lessons.json stem edits (q-mka-1, parts-of-speech-ex-1, parts-of-speech-ex-2) with coordinated manifest/SHA-256 baseline update.",
+    "Editorial decision on 6 deferred Batch 1 variety/context items (q-advt-1, q-quant-3, q-subj-1, q-subj-2, q-subj-5, q-caus-1) and near-duplicate toeic-active-vs-passive-participles-feelings-q3.",
+    "Independent human pedagogical review and owner sign-off for raw lessons (currently 0/154 HUMAN_REVIEWED, 0/154 OWNER_APPROVED, 0/154 RELEASE_ELIGIBLE)."
+  ],
+  "P_grammarCompletionMetrics": {
+    "IMPLEMENTED_QUIZ_7Q_STRUCTURE": "154/154 (100%)",
+    "STRUCTURE_VERIFIED": "1078/1078 quiz + 169/169 exercises (100%)",
+    "CONTENT_REVIEWED_BY_AI": "1078/1078 quiz + 169/169 exercises scanned (1 correctness defect, 2 stem format issues, 1 near-dup/weak distractor identified)",
+    "SPECIFIC_NON_GENERIC_4OPT_QUIZ": "754/1078 (69.9%)",
+    "SPECIFIC_NON_GENERIC_4OPT_EXERCISES": "28/169 (16.6%)",
+    "SPECIFIC_NON_GENERIC_4OPT_COMBINED": "782/1247 (62.7%)",
+    "OWNER_APPROVED_RUNTIME_OVERRIDES": "69 (DEC-009: 19 + DEC-011: 50)",
+    "HUMAN_REVIEWED_RAW_LESSONS": "0/154 (0%)",
+    "INDEPENDENTLY_REVIEWED_RAW_LESSONS": "0/154 (0%)",
+    "OWNER_APPROVED_RAW_LESSONS": "0/154 (0%)",
+    "RELEASE_ELIGIBLE": "0/154 (0%)"
+  }
+}
