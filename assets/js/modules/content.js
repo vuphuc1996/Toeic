@@ -1226,7 +1226,7 @@ reg('listening',{title:'Nghe hiểu',render:()=>{
     <div class="rd-tabs">${chips('Chế độ xem nghe',['Bài nghe','Câu hỏi'],L.viewTab==='questions'?'Câu hỏi':'Bài nghe','ltab')}</div>
     <div class="read-split">
       <section class="card stack wrap scroll-pane" ${st.attr} ${L.viewTab==='questions'?'data-rd-hide="mobile"':''} aria-label="Trình phát"><div class="row sp"><div class="grow"><span class="sm mut" style="display:block">Chủ đề: <b>${esc(listeningTopicLabel(it.topic))}</b></span>${hideHeaderTitle?`<h3 class="wrap">${esc(listeningTopicLabel(it.topic))} · ${esc(it.part)} (#${L.idx+1})</h3>`:`<h3 class="wrap">${esc(it.title)}</h3>`}</div><div class="row"><span class="badge">${esc(it.level||'')}</span>${st.badge}</div></div>
-      ${dir?`<details class="card tint sm"><summary class="lis-summary">Part Directions &amp; Example (${esc(it.part)}) · Xem văn bản</summary><p class="wrap sm" style="margin-top:6px">${esc(dir.en)}</p>${dir.example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(dir.example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(dir.vi)}</p></details>`:''}
+      ${dir?`<details class="card tint sm"><summary class="lis-summary">${dir.examplePreservedInDataOnly?`Part Directions (${esc(it.part)}) · Xem văn bản`:`Part Directions &amp; Example (${esc(it.part)}) · Xem văn bản`}</summary><p class="wrap sm" style="margin-top:6px">${esc(dir.en)}</p>${dir.example&&!dir.examplePreservedInDataOnly?`${dir.exampleImage?`<img class="listening-image" style="margin-top:8px" src="${esc(dir.exampleImage)}" alt="${esc(dir.exampleImageAlt||'Part 1 Example')}" width="1200" height="900" loading="lazy" decoding="async" data-example-image="1">`:''}<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(dir.example)}</p>`:''}${dir.examplePreservedInDataOnly?`<p class="mut wrap sm" style="margin-top:6px"><i>Theo quy tắc TOEIC của dự án, ${esc(it.part)} không phát Example trong trình tự âm thanh (nội dung ví dụ gốc vẫn được giữ trong metadata để tham khảo).</i></p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(dir.vi)}</p></details>`:''}
       ${img}
       ${renderTtsStatusHtml(sup)}
       <div class="row">${playControls}<button class="btn" data-act="ldir" aria-pressed="${L.directions}">Audio Directions: ${L.directions?'Bật':'Tắt'}</button><button class="btn" data-act="ai" data-arg="listening">✨ Hỏi Google AI</button></div>
@@ -1338,7 +1338,20 @@ export function listeningPlay(){
   if(L.playing||L.paused){stopListeningAudio({clearError:false});syncListeningSession({state:states.ACTIVE});redraw();return}
   syncListeningSession({state:states.ACTIVE});
   buddyEvent('listening_play');
-  listeningQueue(buildListeningAudioParts(it,{includeDirections:L.directions,includeExample:true,includeQuestions:true,perms:(it.questions||[]).map((_,qi)=>listeningChoicePerm(it,qi))}));
+  const qCount=(it.questions||[]).length;
+  const isGroupPart=it.part==='Part 3'||it.part==='Part 4';
+  listeningQueue(buildListeningAudioParts(it,{
+    mode:'practice',
+    includeGeneralDirections:false,
+    includeDirections:L.directions,
+    includeExample:it.part==='Part 1',
+    includeQuestions:true,
+    includeQuestionNumbers:Boolean(L.directions),
+    questionNumber:!isGroupPart?(L.idx+1):undefined,
+    groupStartNumber:isGroupPart&&qCount?1:undefined,
+    groupEndNumber:isGroupPart&&qCount?qCount:undefined,
+    perms:(it.questions||[]).map((_,qi)=>listeningChoicePerm(it,qi))
+  }));
 }
 export function listeningPause(){
   if(L.paused){if(resumeSpeak()){L.paused=false;L.playing=true;L.ttsStatus='playing';syncListeningSession({state:states.ACTIVE});buddyEvent('listening_play');redraw()}return}

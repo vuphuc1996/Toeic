@@ -105,7 +105,7 @@ jobs:
           assert.equal(buildSha, expectedSha, `build-sha.txt mismatch: got ${buildSha}, expected ${expectedSha}`);
 
           const swText = fs.readFileSync(path.join(siteDir, 'sw.js'), 'utf8');
-          assert.ok(swText.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r27';"), 'sw.js CACHE_VERSION mismatch (expected toeic-workspace-shell-v2.96.18-r27)');
+          assert.ok(swText.includes("const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r28';"), 'sw.js CACHE_VERSION mismatch (expected toeic-workspace-shell-v2.96.18-r28)');
 
           const shellMatch = swText.match(/const SHELL_ASSETS = \[([\s\S]*?)\];/);
           assert.ok(shellMatch, 'Could not parse SHELL_ASSETS from _site/sw.js');

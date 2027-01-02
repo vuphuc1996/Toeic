@@ -8,7 +8,7 @@ import {modal} from '../ui/dialog.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {flashcardsCandidates,vocabPool,retryVocabPool,getLastVocabPoolStatus,recordAnswer,markSeen,logMinutes,wordById,writeProgress,stats} from '../data/progress.js';
 import {categories,letterWords,practicePart5Active,listeningLibrary,readingLibraryActive} from '../data/loader.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,getTtsSupport,parseDialogueTurns,empty,badData,posLabel,PART_DIRECTIONS,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,getSpeakState,stopSpeak,getTtsSupport,parseDialogueTurns,empty,badData,posLabel,PART_DIRECTIONS,TOEIC_LISTENING,createPlaybackSession,buildListeningAudioParts,formatExplanationHtml,isValidPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap} from './shared.js';
 import {recordQuestionReview,recordReviewSessionSummary,questionReviewKey,buildUnifiedReviewQueue,questionReviewStats,getWeakTopicsSummary,migrateListeningReviewBank,isListeningMigrationPending,migrateReadingReviewBank,isReadingMigrationPending,isReadingMigrationBlocked,getReadingMigrationError,allQuestionReviewItems} from './review-bank.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {ctx,redraw} from './screens.js';
@@ -1984,8 +1984,8 @@ export function reviewPlayAudio(){
     }
     const perm=isValidPerm(item.perm,(item.choices||[]).length)?item.perm:identityPerm(item);
     const parts=buildListeningAudioParts(
-      {part:item.part,segments:segs,questions:[item]},
-      {includeDirections:false,includeExample:false,includeDialogue:true,includeQuestions:true,perm}
+      {part:item.part,segments:segs,questions:[item],title:item.sourceTitle||''},
+      {mode:'review',includeGeneralDirections:false,includeDirections:false,includeExample:false,includeDialogue:true,includeQuestions:true,includeQuestionNumbers:false,perm}
     );
     if(!parts.length){
       reviewTtsState='failed';
@@ -2161,7 +2161,7 @@ reg('mocktest',{title:'Thi thử TOEIC',render:()=>{
   <div class="row sp"><span class="badge">${esc(modeLabel)}</span><div class="row"><span id="mk-timer" class="${ts.cls}" aria-live="off">${m.timed===false?'⏱ ':'⏳ '}${fmtSec(ts.sec)}</span><button class="btn sm" data-act="mpause">⏸ Tạm dừng</button></div></div>
   <div class="mock-layout"><section class="card q">
     <div class="sm mut">Câu ${curIdx+1} / ${total} ${q._part?`· ${esc(q._part)}`:''} ${marked[curIdx]?'· <span class="badge">Đánh dấu xem lại</span>':''}</div>
-    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">Part Directions &amp; Example (${esc(q._part)})</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example?`<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" role="alert" aria-live="polite" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
+    ${q._sec==='L'?`${PART_DIRECTIONS[q._part]?`<details class="card tint sm"><summary style="cursor:pointer;font-weight:700">${PART_DIRECTIONS[q._part].examplePreservedInDataOnly?`Part Directions (${esc(q._part)})`:`Part Directions &amp; Example (${esc(q._part)})`}</summary><p class="wrap sm" style="margin-top:6px">${esc(PART_DIRECTIONS[q._part].en)}</p>${PART_DIRECTIONS[q._part].example&&!PART_DIRECTIONS[q._part].examplePreservedInDataOnly?`${PART_DIRECTIONS[q._part].exampleImage?`<img class="listening-image" style="margin-top:8px" src="${esc(PART_DIRECTIONS[q._part].exampleImage)}" alt="${esc(PART_DIRECTIONS[q._part].exampleImageAlt||'Part 1 Example')}" width="1200" height="900" loading="lazy" decoding="async" data-example-image="1">`:''}<p class="wrap sm" style="margin-top:6px"><b>Example:</b> ${esc(PART_DIRECTIONS[q._part].example)}</p>`:''}<p class="mut wrap sm" style="margin-top:4px">${esc(PART_DIRECTIONS[q._part].vi)}</p></details>`:''}${q._photo?`<img class="listening-image" src="${esc(q._photo)}" alt="${esc(q._imageAlt||q._part||'Part 1')}" width="1448" height="1086" loading="lazy" decoding="async">`:''}${(q._hasAudio||(q._audioParts||[]).length)?`<div class="row" style="flex-wrap:wrap"><button class="btn p" data-act="mplay" data-tts-state="${mkTtsState}">${icon('lis',17,'currentColor')} ${mkTtsState==='playing'?'Tạm dừng phát':(mkTtsState==='paused'?'Tiếp tục phát':'Phát')}</button>${(q._part==='Part 3'||q._part==='Part 4')?`<button class="btn" data-act="mreplayctx">↻ Phát lại hội thoại</button>`:''}<button class="btn" data-act="mstop">■ Dừng</button></div>${mkTtsError?`<p class="sm" role="alert" aria-live="polite" style="color:var(--err)" data-mk-tts-err="1">${esc(mkTtsError)}</p>`:''}`:''}`:(q._context?`<p class="sm mut wrap" style="white-space:pre-line;max-height:180px;overflow:auto">${esc(q._context)}</p>`:'')}
     <h3 class="wrap">${esc(q.sentence||getListeningQuestionText(q))}</h3>
     ${permFor(q,m,curIdx).map((oi,di)=>{const maskL=q._sec==='L'&&(q._part==='Part 1'||q._part==='Part 2');const lbl=maskL?`Nghe câu ${'ABCD'[di]||di+1} trong audio`:q.choices[oi];return `<button class="opt ${ans[curIdx]===oi?'sel':''}" data-act="ans" data-arg="${di}" aria-pressed="${ans[curIdx]===oi}"><b>${'ABCD'[di]}</b><span class="wrap">${esc(lbl)}</span></button>`}).join('')}
     <div class="row"><button class="btn" data-act="mprev" ${curIdx?'':'disabled'}>← Trước</button><button class="btn" data-act="mnext" ${curIdx<total-1?'':'disabled'}>Sau →</button><button class="btn ${marked[curIdx]?'p':''}" data-act="mmark" style="margin-left:auto">${marked[curIdx]?'Bỏ đánh dấu':'Đánh dấu xem lại'}</button></div>
@@ -2208,6 +2208,7 @@ export function resetMockRuntimeState(){
   mkAutoSubmitting=false;
   mkLastAudioGroup='';
   mkPlayedPartDirs.clear();
+  getMkListeningSession().reset();
   mkTtsError='';
   ctx.p5=[];
 }
@@ -2329,7 +2330,7 @@ async function buildMockPool(mode){
       for(let qi=0;qi<qs.length;qi++){
         const q=qs[qi];
         if(!q||q.mockEligible===false)continue;
-        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
+        lPool.push({...q,_key:`L:${it.id}:${qi}`,_sec:'L',_part:it.part,_title:it.title||'',_topic:it.topic||'',_talkType:it.talkType||'',_format:it.format||'',_subType:it.subType||'',_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
       }
     }
     const rPool=[...cleanP5];
@@ -2422,7 +2423,7 @@ async function restoreMockPool(saved, opts={}){
       const q=qs[qi];
       if(!q||(!allowReserve&&q.mockEligible===false))continue;
       const key=`L:${it.id}:${qi}`;
-      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
+      byKey.set(key,{...q,_key:key,_sec:'L',_part:it.part,_title:it.title||'',_topic:it.topic||'',_talkType:it.talkType||'',_format:it.format||'',_subType:it.subType||'',_photo:it.photo||'',_imageAlt:it.imageAlt||it.title||'',_hasAudio:hasAudio,_rawSegs:it.segments||[],_transcript:ctxTxt});
     }
   }
   for(const it of rds){
@@ -2541,7 +2542,7 @@ export async function mockReload(targetEl=null){
 }
 export function mockToggleTimer(){const m=mk();m.timed=m.timed===false;setSession('mocktest',m);redraw()}
 export function mockStart(){
-  mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';
+  mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();getMkListeningSession().reset();mkTtsError='';
   const prev=mk(),m=mkDefault(prev.mode||'part5');
   m.timed=prev.timed!==false;m.limitSec=prev.limitSec||m.limitSec;
   m.qids=prev.qids?.length?prev.qids:(ctx.p5||[]).map(q=>q._key||q.id||'');
@@ -2680,7 +2681,7 @@ export async function mockAutoSubmit(){
     fn:()=>finalizeMock(mk())
   });
 }
-export function mockReset(){mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();mkTtsError='';mockStopTimer();mockMode(mk().mode||'part5')}
+export function mockReset(){mockStop();mkLastAudioGroup='';mkPlayedPartDirs.clear();getMkListeningSession().reset();mkTtsError='';mockStopTimer();mockMode(mk().mode||'part5')}
 export async function mockReviewHistory(idx, targetEl=null){
   const h=ctx.progress?.mockHistory?.[+idx];
   if(!h||!h.qids?.length)return toast({type:'info',title:'Không có dữ liệu chi tiết',msg:'Bài thi cũ này chưa lưu danh sách câu hỏi chi tiết.'});
@@ -2736,45 +2737,112 @@ let mkTtsState='idle'; // 'idle' | 'playing' | 'paused'
 let mkTtsError='';
 let mkLastAudioGroup='';
 const mkPlayedPartDirs=new Set();
+let _mkListeningSession=null;
+function getMkListeningSession(){
+  if(!_mkListeningSession){
+    _mkListeningSession=createPlaybackSession(TOEIC_LISTENING,{mode:'exam',deliveryMode:'computer_based'});
+  }
+  return _mkListeningSession;
+}
 function mockConvGroupKey(q){
   const parts=String(q?._key||'').split(':');
   return (q?._sec==='L'&&parts.length>=2)?`${q._part||''}|${parts[0]}:${parts[1]}`:'';
 }
+function computeMockListeningNumbers(allQuestions,curIdx){
+  let lisNum=0;
+  let curLisNum=0;
+  const target=allQuestions[curIdx];
+  const targetGroup=mockConvGroupKey(target);
+  let groupStart=null;
+  let groupEnd=null;
+  allQuestions.forEach((item,idx)=>{
+    if(item?._sec!=='L')return;
+    lisNum++;
+    if(idx===curIdx)curLisNum=lisNum;
+    if(targetGroup&&mockConvGroupKey(item)===targetGroup){
+      if(groupStart===null)groupStart=lisNum;
+      groupEnd=lisNum;
+    }
+  });
+  return {questionNumber:curLisNum||curIdx+1,groupStart,groupEnd};
+}
 export function getMockTtsInfo(){
-  return {state:mkTtsState,speakState:getSpeakState(),error:mkTtsError,lastAudioGroup:mkLastAudioGroup,playedPartDirs:[...mkPlayedPartDirs]};
+  return {state:mkTtsState,speakState:getSpeakState(),error:mkTtsError,lastAudioGroup:mkLastAudioGroup,playedPartDirs:[...mkPlayedPartDirs],session:getMkListeningSession().getSnapshot()};
 }
 export function mockPlay(opts={}){
-  const m=mk(),q=(ctx.p5||[])[m.cur];
+  const m=mk(),allQ=ctx.p5||[],q=allQ[m.cur];
   if(!q)return;
   const forceReplay=!!opts.forceReplay;
   if(!forceReplay){
     const curSp=getSpeakState();
     if(curSp==='playing'||mkTtsState==='playing'){
-      if(pauseSpeak()){mkTtsState='paused';if(ctx.cur==='mocktest')redraw();return}
+      if(pauseSpeak()){mkTtsState='paused';getMkListeningSession().markPaused();if(ctx.cur==='mocktest')redraw();return}
     }
     if(curSp==='paused'||mkTtsState==='paused'){
-      if(resumeSpeak()){mkTtsState='playing';if(ctx.cur==='mocktest')redraw();return}
+      if(resumeSpeak()){mkTtsState='playing';getMkListeningSession().markResumed();if(ctx.cur==='mocktest')redraw();return}
     }
   }
   const isPart34=q._part==='Part 3'||q._part==='Part 4';
   const convKey=mockConvGroupKey(q);
+  const sessObj=getMkListeningSession();
+  const snap=sessObj.getSnapshot();
+  const needGeneralDirs=!forceReplay&&!snap.generalDirectionsPlayed&&q._part==='Part 1';
   const needDirs=forceReplay?false:!mkPlayedPartDirs.has(q._part);
   const needDialogue=isPart34?(forceReplay||!convKey||mkLastAudioGroup!==convKey):true;
+  const nums=computeMockListeningNumbers(allQ,m.cur);
   const parts=q._rawSegs?buildListeningAudioParts(
-    {part:q._part,segments:q._rawSegs,questions:[q]},
-    {includeDirections:needDirs,includeExample:needDirs,includeDialogue:needDialogue,includeQuestions:true,perm:permFor(q,m,m.cur)}
+    {id:convKey||q._key,part:q._part,title:q._title||'',topic:q._topic||'',talkType:q._talkType||'',format:q._format||'',subType:q._subType||'',segments:q._rawSegs,questions:[q]},
+    {
+      mode:'exam',
+      includeGeneralDirections:needGeneralDirs,
+      includeDirections:needDirs,
+      includeExample:q._part==='Part 1',
+      includeDialogue:needDialogue,
+      includeQuestions:true,
+      includeQuestionNumbers:true,
+      questionNumber:nums.questionNumber,
+      questionNumbers:[nums.questionNumber],
+      groupStartNumber:isPart34?nums.groupStart:undefined,
+      groupEndNumber:isPart34?nums.groupEnd:undefined,
+      recordingId:convKey||q._key,
+      forceReplay,
+      allowSinglePlayOverride:true,
+      sessionState:snap.generalDirectionsPlayed?{generalDirectionsPlayed:true,playedPartDirections:new Set(snap.playedPartDirections),playedExampleParts:new Set(snap.playedExampleParts),playedGroupNotices:new Set(snap.playedGroupNotices),playedRecordings:new Set(snap.playedRecordings)}:undefined,
+      perm:permFor(q,m,m.cur)
+    }
   ):q._audioParts;
   if(!parts?.length){mkTtsError='Câu hỏi này chưa có dữ liệu audio.';if(ctx.cur==='mocktest')redraw();return}
   mkTtsError='';
   mkTtsState='playing';
+  if(needGeneralDirs||needDirs||needDialogue){
+    const plan=sessObj.buildPlan(
+      {id:convKey||q._key,part:q._part,title:q._title||'',topic:q._topic||'',talkType:q._talkType||'',format:q._format||'',subType:q._subType||'',segments:q._rawSegs||[],questions:[q]},
+      {
+        mode:'exam',
+        includeGeneralDirections:needGeneralDirs,
+        includeDirections:needDirs,
+        includeExample:q._part==='Part 1',
+        includeDialogue:needDialogue,
+        includeQuestions:true,
+        includeQuestionNumbers:true,
+        questionNumber:nums.questionNumber,
+        groupStartNumber:isPart34?nums.groupStart:undefined,
+        groupEndNumber:isPart34?nums.groupEnd:undefined,
+        recordingId:convKey||q._key,
+        forceReplay,
+        allowSinglePlayOverride:forceReplay
+      }
+    );
+    sessObj.commitPlanStarted(plan);
+  }
   if(needDirs&&q._part)mkPlayedPartDirs.add(q._part);
   if(isPart34&&needDialogue&&convKey)mkLastAudioGroup=convKey;
   buddyEvent('listening_play');
   const ok=speakSequence(parts,1,{
     pauseMs:800,
     silentToast:true,
-    onDone:()=>{mkTtsState='idle';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},
-    onErr:err=>{mkTtsState='idle';mkTtsError=err?.message||'Không thể phát audio bằng giọng đọc trình duyệt (TTS).';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
+    onDone:()=>{mkTtsState='idle';sessObj.markCompleted();buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()},
+    onErr:err=>{mkTtsState='idle';sessObj.markError(err?.code||'synthesis_failed',err?.message);mkTtsError=err?.message||'Không thể phát audio bằng giọng đọc trình duyệt (TTS).';buddyEvent('listening_stop');if(ctx.cur==='mocktest')redraw()}
   });
   if(!ok){
     mkTtsState='idle';
@@ -2822,7 +2890,7 @@ export function mockResume(){
     redraw();
   }
 }
-export function mockSave(){mockStop();const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
+export function mockSave(){getMkListeningSession().onScreenChange();mockStop();const m=mk();if(m.state===states.ACTIVE&&m.ph==='answer'){m.state=states.SAVED;setSession('mocktest',m)}}
 export const mkDirty=()=>{const m=mk();return m.state===states.ACTIVE&&m.ph==='answer'&&Object.keys(m.ans).length>0};
 
 export function mockAiPayload(){

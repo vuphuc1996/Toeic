@@ -16,6 +16,50 @@ import {
   SUPPORTED_LISTENING_CHOICE_REVS,
   RUNTIME_LISTENING_CAPABILITIES
 } from '../data/loader.js';
+import {
+  PLAYBACK_EVENT_TYPES,
+  AUDIO_SOURCE_TYPES,
+  PLAYBACK_MODES,
+  DELIVERY_MODES,
+  buildPlaybackPlan,
+  planToAudioParts,
+  validatePlaybackPlan,
+  createPlaybackSession,
+  scoreListeningAnswer,
+  buildAudioDisclosure,
+  detectTtsTextWarnings
+} from './listening/playback-engine.js';
+import {
+  TOEIC_LISTENING,
+  IELTS_LISTENING,
+  IELTS_QUESTION_TYPES,
+  TOEIC_GENERAL_DIRECTIONS,
+  TOEIC_PART1_EXAMPLE_IMAGE,
+  TOEIC_LEGACY_PART_DIRECTIONS,
+  resolveToeicTalkType,
+  getExamProfile
+} from './listening/profiles.js';
+
+export {
+  PLAYBACK_EVENT_TYPES,
+  AUDIO_SOURCE_TYPES,
+  PLAYBACK_MODES,
+  DELIVERY_MODES,
+  buildPlaybackPlan,
+  planToAudioParts,
+  validatePlaybackPlan,
+  createPlaybackSession,
+  scoreListeningAnswer,
+  buildAudioDisclosure,
+  detectTtsTextWarnings,
+  TOEIC_LISTENING,
+  IELTS_LISTENING,
+  IELTS_QUESTION_TYPES,
+  TOEIC_GENERAL_DIRECTIONS,
+  TOEIC_PART1_EXAMPLE_IMAGE,
+  resolveToeicTalkType,
+  getExamProfile
+};
 
 export const head=(t,s,x='')=>`<div class="page-h"><div><h1>${esc(t)}</h1><p class="mut">${esc(s)}</p></div>${x}</div>`;
 export const demo=`<span class="badge">${icon('info',14)} Bản thử nghiệm</span>`;
@@ -522,28 +566,7 @@ export function openGoogleAiHandoff(prompt, title='Mở Google AI'){
   });
 }
 
-export const PART_DIRECTIONS={
-  'Part 1':{
-    en:'Directions: For each question in this part, you will hear four statements about a picture in your textbook. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.',
-    example:'Example. Look at the picture marked Example. A. He is reading a newspaper. B. He is typing on a laptop. C. He is watering a plant. D. He is opening a window. Statement B, He is typing on a laptop, is the best description of the picture, so you should select answer B.',
-    vi:'Hướng dẫn Part 1: Bạn sẽ nghe 4 câu mô tả một bức ảnh (A, B, C, D). Chọn câu mô tả đúng nhất nội dung trong ảnh. Các câu sẽ không được in trên màn hình và chỉ đọc một lượt.'
-  },
-  'Part 2':{
-    en:'Directions: You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.',
-    example:'Example. Where is the meeting room? A. To meet the new director. B. It is the first room on the right. C. Yes, at two o clock. The best response to the question Where is the meeting room? is choice B, It is the first room on the right, so you should select answer B.',
-    vi:'Hướng dẫn Part 2: Bạn sẽ nghe một câu hỏi hoặc câu nói và 3 câu phản hồi (A, B, C) bằng tiếng Anh. Cả câu hỏi lẫn 3 đáp án đều không in trên màn hình. Chọn phản hồi phù hợp nhất.'
-  },
-  'Part 3':{
-    en:'Directions: You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.',
-    example:'',
-    vi:'Hướng dẫn Part 3: Bạn sẽ nghe các đoạn hội thoại giữa 2 đến 3 người, sau đó trả lời các câu hỏi về nội dung đã nghe. Đoạn hội thoại không in trên màn hình.'
-  },
-  'Part 4':{
-    en:'Directions: You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.',
-    example:'',
-    vi:'Hướng dẫn Part 4: Bạn sẽ nghe các bài nói ngắn của một người nói, sau đó trả lời các câu hỏi về nội dung bài nói. Bài nói không in trên màn hình.'
-  }
-};
+export const PART_DIRECTIONS = TOEIC_LEGACY_PART_DIRECTIONS;
 
 const LIS_TOPIC_MAP=[
   [/airport|flight/i,'Sân bay & Chuyến bay'],
@@ -574,13 +597,7 @@ export function listeningTopicLabel(topic){
   return t||'Tình huống công sở';
 }
 
-const PART_SPOKEN={'Part 1':'Part One','Part 2':'Part Two','Part 3':'Part Three','Part 4':'Part Four'};
-const PART_CUE={
-  'Part 1':'Now listen to the four statements.',
-  'Part 2':'Now listen to the question and three responses.',
-  'Part 3':'Now listen to the conversation.',
-  'Part 4':'Now listen to the talk.'
-};
+
 
 export const LISTENING_RELEASE_STATUSES=new Set(['approved','verified']);
 export const isListeningReleaseEligible=it=>Boolean(it?.id&&LISTENING_RELEASE_STATUSES.has(String(it.editorialStatus||'').trim()));
@@ -605,89 +622,54 @@ export function summarizeListeningInventory(list){
 
 export function buildListeningAudioParts(it, opts={}){
   if(!it)return [];
-  const parts=[];
+  const profile=opts.profile||TOEIC_LISTENING;
   const partName=String(it.part||'').trim();
-  const dirObj=PART_DIRECTIONS[partName];
-  if(opts.includeDirections && dirObj?.en){
-    const dirBody=String(dirObj.en).replace(/^Directions:\s*/i,'').trim();
-    const exBody=String(dirObj.example||'').replace(/^Example\.\s*/i,'').trim();
-    parts.push({text:`${PART_SPOKEN[partName]||partName}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:500,noSplit:true});
-    parts.push({text:'Directions.',speaker:'Narrator',voice:'narrator',pauseAfterMs:650,noSplit:true});
-    if(dirBody)parts.push({text:dirBody,speaker:'Narrator',voice:'narrator',pauseAfterMs:1200});
-    if(opts.includeExample!==false && exBody){
-      parts.push({text:'Example.',speaker:'Narrator',voice:'narrator',pauseAfterMs:650,noSplit:true});
-      parts.push({text:exBody,speaker:'Narrator',voice:'narrator',pauseAfterMs:1250});
-    }
-    if(PART_CUE[partName]){
-      parts.push({text:PART_CUE[partName],speaker:'Narrator',voice:'narrator',pauseAfterMs:1000,noSplit:true});
-    }
-  }
-  const segs=it.segments||[];
+  const rawSegs=Array.isArray(it.segments)?it.segments:[];
+  const isDialoguePart=partName==='Part 3'||partName==='Part 4';
   const speakerSlots=new Map();
+  let engineSegs;
   if(partName==='Part 1'){
-    segs.forEach((s,i)=>{
-      const txt=String(s?.text||'').trim(),ltr='ABCD'[i]||String(i+1);
-      if(txt){
-        parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:650,noSplit:true});
-        parts.push({text:txt,speaker:s?.speaker||'Narrator',voice:s?.voice||'female',pauseAfterMs:1300});
-      }
-    });
-    return parts;
-  }
-  if(partName==='Part 2'){
-    segs.forEach((s,si)=>{
+    engineSegs=rawSegs.map(s=>({
+      text:String(s?.text||'').trim(),
+      speaker:s?.speaker||'Narrator',
+      voice:s?.voice||'female'
+    })).filter(s=>s.text);
+  }else if(partName==='Part 2'){
+    engineSegs=rawSegs.map(s=>{
       const slot=resolveTurnVoiceSlot(s?.speaker||'Speaker',s?.voice||'female',speakerSlots);
-      parts.push({text:String(s?.text||'').trim(),speaker:s?.speaker||'Speaker',voice:slot,pauseAfterMs:si===segs.length-1?1100:650});
-    });
-    const q0=(it.questions||[])[0];
-    const ch=q0?.choices||[];
-    const rawPerm=Array.isArray(opts.perm)?opts.perm:opts.perms?.[0];
-    const perm=isValidPerm(rawPerm,ch.length)?rawPerm:ch.map((_,i)=>i);
-    perm.forEach((oi,di)=>{
-      const ctxt=String(ch[oi]||'').trim(),ltr='ABC'[di]||String(di+1);
-      if(ctxt){
-        parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600,noSplit:true});
-        parts.push({text:ctxt,speaker:'Speaker',voice:di%2===0?'male':'female',pauseAfterMs:1100});
-      }
-    });
-    return parts;
+      return {text:String(s?.text||'').trim(),speaker:s?.speaker||'Speaker',voice:slot};
+    }).filter(s=>s.text);
+  }else if(isDialoguePart){
+    engineSegs=rawSegs.flatMap(parseDialogueTurns).map(t=>({
+      text:String(t?.text||'').trim(),
+      speaker:t?.speaker||'Speaker',
+      voice:resolveTurnVoiceSlot(t?.speaker,t?.voice,speakerSlots)
+    })).filter(s=>s.text);
+  }else{
+    engineSegs=rawSegs;
   }
-  if(opts.includeDialogue!==false){
-    const turns=segs.flatMap(parseDialogueTurns);
-    turns.forEach((t,ti)=>{
-      const spKey=String(t.speaker||'Speaker').trim().toLowerCase();
-      const nextSp=turns[ti+1]?String(turns[ti+1].speaker||'Speaker').trim().toLowerCase():'';
-      const isTurnSwitch=!!nextSp&&nextSp!==spKey;
-      const isLastTurn=ti===turns.length-1;
-      const slot=resolveTurnVoiceSlot(t.speaker,t.voice,speakerSlots);
-      parts.push({
-        text:t.text,
-        speaker:t.speaker,
-        voice:slot,
-        pauseAfterMs:isLastTurn?900:(isTurnSwitch?500:700)
-      });
-    });
-  }
-  if(opts.includeQuestions!==false && (it.questions||[]).length){
-    (it.questions||[]).forEach((q,qi)=>{
-      const qTxt=getListeningQuestionText(q);
-      if(qTxt){
-        parts.push({text:`Question ${qi+1}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:600,noSplit:true});
-        parts.push({text:qTxt,speaker:'Narrator',voice:'narrator',pauseAfterMs:900});
-      }
-      const ch=q?.choices||[];
-      const pList=Array.isArray(opts.perms?.[qi])&&opts.perms[qi].length===ch.length?opts.perms[qi]:(Array.isArray(opts.perm)&&opts.perm.length===ch.length?opts.perm:ch.map((_,i)=>i));
-      pList.forEach((oi,di)=>{
-        const ltr='ABCD'[di]||String(di+1);
-        const c=ch[oi];
-        if(c){
-          parts.push({text:`${ltr}.`,speaker:'Narrator',voice:'narrator',pauseAfterMs:550,noSplit:true});
-          parts.push({text:c,speaker:'Narrator',voice:'narrator',pauseAfterMs:850});
-        }
-      });
-    });
-  }
-  return parts;
+
+  // Backward-compatible numbering: only emit question-number/range announcements when explicitly
+  // requested or when real questionNumber/groupStartNumber metadata is supplied by caller.
+  const hasExplicitNumbering=Boolean(
+    opts.includeQuestionNumbers===true||
+    (Number.isInteger(opts.questionNumber)&&opts.questionNumber>0)||
+    (Number.isInteger(opts.groupStartNumber)&&opts.groupStartNumber>0)
+  );
+  const plan=buildPlaybackPlan(
+    profile,
+    {...it,segments:engineSegs},
+    {
+      ...opts,
+      mode:opts.mode||PLAYBACK_MODES.PRACTICE,
+      includeGeneralDirections:Boolean(opts.includeGeneralDirections),
+      includeDirections:Boolean(opts.includeDirections),
+      includeExample:opts.includeExample!==undefined?Boolean(opts.includeExample):undefined,
+      includeQuestionNumbers:opts.includeQuestionNumbers!==undefined?Boolean(opts.includeQuestionNumbers):hasExplicitNumbering,
+      includeTimingEvents:false
+    }
+  );
+  return planToAudioParts(plan);
 }
 
 export function formatExplanationHtml(q, opts={}){

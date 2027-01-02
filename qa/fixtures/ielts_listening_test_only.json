@@ -1,0 +1,115 @@
+{
+  "TEST_ONLY": true,
+  "warning": "QA architecture verification fixture ONLY. Must NEVER be included in data/**, manifest.json, or production release artifacts.",
+  "profileId": "IELTS_LISTENING",
+  "variantsSharingProfile": ["ACADEMIC", "GENERAL_TRAINING"],
+  "audioSource": "RECORDED_AUDIO",
+  "parts": [
+    {
+      "part": "Part 1",
+      "recordingId": "test-ielts-p1-rec1",
+      "context": "social_everyday",
+      "audioUrl": "test-only://ielts/p1-rec1.mp3",
+      "durationSec": 360,
+      "speakers": [
+        { "speakerId": "spk_agent", "role": "receptionist", "accent": "en-GB" },
+        { "speakerId": "spk_caller", "role": "customer", "accent": "en-AU" }
+      ],
+      "segments": [
+        { "speakerId": "spk_agent", "speaker": "Receptionist", "accent": "en-GB", "text": "Good morning, Harbour Sports Centre. How can I help you?" },
+        { "speakerId": "spk_caller", "speaker": "Caller", "accent": "en-AU", "text": "Hi, I would like to register for the evening swimming class." }
+      ],
+      "questions": [
+        { "id": "test-ielts-q1", "questionType": "FORM_COMPLETION", "prompt": "Full name:", "wordLimit": 2, "acceptedAnswers": ["Hannah Clarke"] },
+        { "id": "test-ielts-q2", "questionType": "FORM_COMPLETION", "prompt": "Postcode:", "wordLimit": 2, "acceptedAnswers": ["SW1A 1AA"] },
+        { "id": "test-ielts-q3", "questionType": "FORM_COMPLETION", "prompt": "Membership fee per month:", "wordLimit": 2, "allowNumbers": true, "unitHint": "GBP", "normalizeUnits": true, "acceptedAnswers": ["45 pounds", "£45", "45"] },
+        { "id": "test-ielts-q4", "questionType": "FORM_COMPLETION", "prompt": "Preferred start date:", "wordLimit": 2, "acceptedAnswers": ["14 May", "May 14"] },
+        { "id": "test-ielts-q5", "questionType": "FORM_COMPLETION", "prompt": "Contact number:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["07700900412"] },
+        { "id": "test-ielts-q6", "questionType": "SHORT_ANSWER", "prompt": "Which item must members bring?", "wordLimit": 2, "acceptedAnswers": ["towel", "a towel"] },
+        { "id": "test-ielts-q7", "questionType": "SHORT_ANSWER", "prompt": "Where are the lockers located?", "wordLimit": 2, "acceptedAnswers": ["ground floor"] },
+        { "id": "test-ielts-q8", "questionType": "SENTENCE_COMPLETION", "prompt": "Beginner classes run every ______ evening.", "wordLimit": 1, "acceptedAnswers": ["Tuesday"] },
+        { "id": "test-ielts-q9", "questionType": "SENTENCE_COMPLETION", "prompt": "Parking is free after ______ pm.", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["6", "six"] },
+        { "id": "test-ielts-q10", "questionType": "SHORT_ANSWER", "prompt": "Name of the class instructor:", "wordLimit": 2, "acceptedAnswers": ["David Patel"] }
+      ]
+    },
+    {
+      "part": "Part 2",
+      "recordingId": "test-ielts-p2-rec1",
+      "context": "social_everyday",
+      "audioUrl": "test-only://ielts/p2-rec1.mp3",
+      "durationSec": 340,
+      "speakers": [
+        { "speakerId": "spk_guide", "role": "park_guide", "accent": "en-NZ" }
+      ],
+      "segments": [
+        { "speakerId": "spk_guide", "speaker": "Guide", "accent": "en-NZ", "text": "Welcome to Riverside Park. Today I will explain the new walking trails and map landmarks." }
+      ],
+      "questions": [
+        { "id": "test-ielts-q11", "questionType": "MULTIPLE_CHOICE", "prompt": "Why was the visitor centre renovated?", "choices": ["To add a cafe", "To expand seating", "To install solar panels"], "answerIndex": 1 },
+        { "id": "test-ielts-q12", "questionType": "MULTIPLE_CHOICE", "prompt": "What is free during July?", "choices": ["Guided tours", "Bicycle hire", "Parking"], "answerIndex": 0 },
+        { "id": "test-ielts-q13", "questionType": "MULTIPLE_CHOICE", "prompt": "Which entrance closes at 5 pm?", "choices": ["North gate", "East gate", "South gate"], "answerIndex": 2 },
+        { "id": "test-ielts-q14", "questionType": "PLAN_MAP_DIAGRAM_LABELLING", "prompt": "Birdwatching tower", "options": ["North corner", "Near the bridge", "Behind the cafe"], "acceptedAnswers": ["B"] },
+        { "id": "test-ielts-q15", "questionType": "PLAN_MAP_DIAGRAM_LABELLING", "prompt": "Picnic shelter", "options": ["North corner", "Near the bridge", "Behind the cafe"], "acceptedAnswers": ["C"] },
+        { "id": "test-ielts-q16", "questionType": "PLAN_MAP_DIAGRAM_LABELLING", "prompt": "Bike rack", "options": ["North corner", "Near the bridge", "Behind the cafe"], "acceptedAnswers": ["A"] },
+        { "id": "test-ielts-q17", "questionType": "MATCHING", "prompt": "Oak Trail", "options": [{ "key": "A", "label": "Wheelchair accessible" }, { "key": "B", "label": "Steep climb" }, { "key": "C", "label": "Family friendly" }], "acceptedAnswers": ["A"] },
+        { "id": "test-ielts-q18", "questionType": "MATCHING", "prompt": "Ridge Loop", "options": [{ "key": "A", "label": "Wheelchair accessible" }, { "key": "B", "label": "Steep climb" }, { "key": "C", "label": "Family friendly" }], "acceptedAnswers": ["B"] },
+        { "id": "test-ielts-q19", "questionType": "MATCHING", "prompt": "Meadow Path", "options": [{ "key": "A", "label": "Wheelchair accessible" }, { "key": "B", "label": "Steep climb" }, { "key": "C", "label": "Family friendly" }], "acceptedAnswers": ["C"] },
+        { "id": "test-ielts-q20", "questionType": "SHORT_ANSWER", "prompt": "Emergency park phone number:", "wordLimit": 1, "acceptedAnswers": ["0800555910"] }
+      ]
+    },
+    {
+      "part": "Part 3",
+      "recordingId": "test-ielts-p3-rec1",
+      "context": "educational_training",
+      "audioUrl": "test-only://ielts/p3-rec1.mp3",
+      "durationSec": 410,
+      "speakers": [
+        { "speakerId": "spk_tutor", "role": "tutor", "accent": "en-GB" },
+        { "speakerId": "spk_s1", "role": "student_1", "accent": "en-US" },
+        { "speakerId": "spk_s2", "role": "student_2", "accent": "en-CA" }
+      ],
+      "segments": [
+        { "speakerId": "spk_tutor", "speaker": "Tutor", "accent": "en-GB", "text": "Let us review the methodology section of your renewable energy project." },
+        { "speakerId": "spk_s1", "speaker": "Student 1", "accent": "en-US", "text": "We narrowed the survey sample to three coastal towns." },
+        { "speakerId": "spk_s2", "speaker": "Student 2", "accent": "en-CA", "text": "We still need to verify the interview consent table." }
+      ],
+      "questions": [
+        { "id": "test-ielts-q21", "questionType": "MULTIPLE_CHOICE", "prompt": "What do the students decide to revise first?", "choices": ["Literature review", "Survey questions", "Budget"], "answerIndex": 1 },
+        { "id": "test-ielts-q22", "questionType": "MULTIPLE_CHOICE", "prompt": "What concern does the tutor raise?", "choices": ["Sample size", "Font size", "Printing cost"], "answerIndex": 0 },
+        { "id": "test-ielts-q23", "questionType": "TABLE_COMPLETION", "prompt": "Town A response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["120"] },
+        { "id": "test-ielts-q24", "questionType": "TABLE_COMPLETION", "prompt": "Town B response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["95"] },
+        { "id": "test-ielts-q25", "questionType": "TABLE_COMPLETION", "prompt": "Town C response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["140"] },
+        { "id": "test-ielts-q26", "questionType": "FLOW_CHART_COMPLETION", "prompt": "Step 1: Collect ______ forms.", "wordLimit": 1, "acceptedAnswers": ["consent"] },
+        { "id": "test-ielts-q27", "questionType": "FLOW_CHART_COMPLETION", "prompt": "Step 2: Anonymise audio ______.", "wordLimit": 1, "acceptedAnswers": ["transcripts"] },
+        { "id": "test-ielts-q28", "questionType": "FLOW_CHART_COMPLETION", "prompt": "Step 3: Upload dataset to the university ______.", "wordLimit": 1, "acceptedAnswers": ["repository"] },
+        { "id": "test-ielts-q29", "questionType": "MATCHING", "prompt": "Draft slides", "options": [{ "key": "A", "label": "Maya" }, { "key": "B", "label": "Liam" }, { "key": "C", "label": "Both" }], "acceptedAnswers": ["A"] },
+        { "id": "test-ielts-q30", "questionType": "SHORT_ANSWER", "prompt": "Optional rubric-based summary check (manual):", "manualReviewRequired": true }
+      ]
+    },
+    {
+      "part": "Part 4",
+      "recordingId": "test-ielts-p4-rec1",
+      "context": "academic",
+      "audioUrl": "test-only://ielts/p4-rec1.mp3",
+      "durationSec": 450,
+      "speakers": [
+        { "speakerId": "spk_prof", "role": "lecturer", "accent": "en-GB" }
+      ],
+      "segments": [
+        { "speakerId": "spk_prof", "speaker": "Lecturer", "accent": "en-GB", "text": "Today's lecture examines urban tree canopies and their measurable effect on summer temperatures." }
+      ],
+      "questions": [
+        { "id": "test-ielts-q31", "questionType": "NOTE_COMPLETION", "prompt": "Primary benefit: reducing urban ______ island effect.", "wordLimit": 1, "acceptedAnswers": ["heat"] },
+        { "id": "test-ielts-q32", "questionType": "NOTE_COMPLETION", "prompt": "Average shade temperature drop in degrees Celsius:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["3", "three"] },
+        { "id": "test-ielts-q33", "questionType": "NOTE_COMPLETION", "prompt": "Key soil issue in dense cities:", "wordLimit": 1, "acceptedAnswers": ["compaction"] },
+        { "id": "test-ielts-q34", "questionType": "NOTE_COMPLETION", "prompt": "Recommended minimum root volume in cubic metres:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["15"] },
+        { "id": "test-ielts-q35", "questionType": "NOTE_COMPLETION", "prompt": "Drought-resistant species studied:", "wordLimit": 2, "acceptedAnswers": ["silver maple"] },
+        { "id": "test-ielts-q36", "questionType": "NOTE_COMPLETION", "prompt": "Sensor measurement interval:", "wordLimit": 2, "acceptedAnswers": ["ten minutes", "10 minutes"] },
+        { "id": "test-ielts-q37", "questionType": "NOTE_COMPLETION", "prompt": "Biggest maintenance cost:", "wordLimit": 1, "acceptedAnswers": ["irrigation"] },
+        { "id": "test-ielts-q38", "questionType": "SENTENCE_COMPLETION", "prompt": "Cities with higher canopy cover also report lower ______ bills.", "wordLimit": 1, "acceptedAnswers": ["cooling", "energy"] },
+        { "id": "test-ielts-q39", "questionType": "SENTENCE_COMPLETION", "prompt": "Data collection continued for ______ consecutive summers.", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["five", "5"] },
+        { "id": "test-ielts-q40", "questionType": "SENTENCE_COMPLETION", "prompt": "Final policy report will be published in ______.", "wordLimit": 1, "acceptedAnswers": ["November"] }
+      ]
+    }
+  ]
+}
