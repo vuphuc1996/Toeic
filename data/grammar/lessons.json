@@ -346,7 +346,7 @@
       "exercises": [
         {
           "id": "parts-of-speech-ex-1",
-          "question": "The report was completed _____. Chọn dạng đúng của ‘accurate’. ",
+          "question": "The report was completed _____.",
           "choices": [
             "accuracy",
             "accurate",
@@ -364,7 +364,7 @@
         },
         {
           "id": "parts-of-speech-ex-2",
-          "question": "We need a _____ solution. Chọn dạng đúng của ‘rely’. ",
+          "question": "We need a _____ solution.",
           "choices": [
             "rely",
             "reliably",
@@ -22593,7 +22593,7 @@
       "questions": [
         {
           "id": "q-mka-1",
-          "question": "Automated templates make report writing much _____.",
+          "question": "Automated templates make report writing much more _____.",
           "choices": [
             "efficiency",
             "efficient",

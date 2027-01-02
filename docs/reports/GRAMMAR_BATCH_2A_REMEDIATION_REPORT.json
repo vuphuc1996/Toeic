@@ -1,0 +1,223 @@
+{
+  "phase": "GRAMMAR_BATCHES_2_PLUS_BATCH_2A",
+  "title": "Grammar Batches 2+ — Targeted Stem Fixes, Backlog Audit & Batch 2A Defect Remediation",
+  "mode": "EVIDENCE_BASED_BATCH_IMPLEMENTATION",
+  "targetWorkspace": "main",
+  "date": "2027-01-02",
+  "status": "BATCH_2A_IMPLEMENTED_REMAINING_BACKLOG_HELD",
+  "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "governanceRules": {
+    "noBlanketRewriteOfGenericItems": true,
+    "sixtyNineOwnerApprovedOverridesUntouched": true,
+    "idsAndLessonIdentitiesPreserved": true,
+    "answerKeysPreserved": true,
+    "srsAndReviewBankKeysPreserved": true,
+    "protectedDatasetsUntouched": true,
+    "noAutoPromotionToApprovedOrReleaseEligible": true
+  },
+  "A_targetedStemCorrectionsApprovedAndApplied": [
+    {
+      "lessonId": "toeic-make-keep-find-object-adj",
+      "bucket": "questions",
+      "index": 0,
+      "questionId": "q-mka-1",
+      "file": "data/grammar/lessons.json",
+      "oldStem": "Automated templates make report writing much _____.",
+      "newStem": "Automated templates make report writing much more _____.",
+      "answerIndexPreserved": 1,
+      "answerTextPreserved": "efficient",
+      "reason": "Degree adverb 'much' cannot modify positive-degree gradable adjective 'efficient' (*much efficient). Inserting 'more' forms the grammatical comparative 'much more efficient' while preserving the answer key and choice array.",
+      "overrideAlsoUpdated": true,
+      "validation": "PASS (zero generic fallback, zero hardcoded A/B/C/D, 4 specific Vietnamese rationales, minCE=110)"
+    },
+    {
+      "lessonId": "parts-of-speech",
+      "bucket": "exercises",
+      "index": 0,
+      "questionId": "parts-of-speech-ex-1",
+      "file": "data/grammar/lessons.json",
+      "oldStem": "The report was completed _____. Chọn dạng đúng của ‘accurate’. ",
+      "newStem": "The report was completed _____.",
+      "answerIndexPreserved": 2,
+      "answerTextPreserved": "accurately",
+      "reason": "Removed Vietnamese instruction ('Chọn dạng đúng của ‘accurate’.') and trailing whitespace from English TOEIC stem. Existing rich runtime override in grammar-overrides.js preserved unchanged so resolvedStem === rawStem.",
+      "overrideAlsoUpdated": false,
+      "validation": "PASS (resolvedStem === rawStem, PILOT_20 24-perm check PASS, minCE=123)"
+    },
+    {
+      "lessonId": "parts-of-speech",
+      "bucket": "exercises",
+      "index": 1,
+      "questionId": "parts-of-speech-ex-2",
+      "file": "data/grammar/lessons.json",
+      "oldStem": "We need a _____ solution. Chọn dạng đúng của ‘rely’. ",
+      "newStem": "We need a _____ solution.",
+      "answerIndexPreserved": 2,
+      "answerTextPreserved": "reliable",
+      "reason": "Removed Vietnamese instruction ('Chọn dạng đúng của ‘rely’.') and trailing whitespace from English TOEIC stem.",
+      "overrideAlsoUpdated": true,
+      "validation": "PASS (zero generic fallback, zero hardcoded A/B/C/D, 4 specific Vietnamese rationales, minCE=100)"
+    }
+  ],
+  "B_batch2aConfirmedFeedbackRemediation": {
+    "targetFile": "assets/js/modules/grammar-overrides.js",
+    "quizFallbackItemsRemediated": 2,
+    "exerciseFallbackItemsRemediated": 4,
+    "terseRationaleItemsPolished": 6,
+    "totalUniqueItemsTouchedInBatch2A": 12,
+    "items": [
+      { "id": "q-mka-1", "bucket": "questions", "type": "stem_fix_plus_4opt_rationale", "minCE": 110 },
+      { "id": "toeic-active-vs-passive-participles-feelings-q3", "bucket": "questions", "type": "generic_fallback_and_unnatural_distractor_disclosure", "note": "Preserves id, stem, choices, answerIndex=0 ('helpful'). Explains why 'helpingly' is unnatural/rare. Stem/choice replacement & Jaccard 0.75 near-dup remain HOLD.", "minCE": 107 },
+      { "id": "parts-of-speech-ex-2", "bucket": "exercises", "type": "stem_fix_plus_4opt_rationale", "minCE": 100 },
+      { "id": "modal-verbs-ex-1", "bucket": "exercises", "type": "ultra_brief_lt35_generic_fallback_fix", "note": "Stem still has '(bắt buộc)' hint; held pending separate stem-edit scope.", "minCE": 86 },
+      { "id": "modal-verbs-ex-2", "bucket": "exercises", "type": "ultra_brief_lt35_generic_fallback_fix", "minCE": 70 },
+      { "id": "present-perfect-ex-1", "bucket": "exercises", "type": "ultra_brief_lt35_generic_fallback_fix", "minCE": 94 },
+      { "id": "toeic-causative-have-get-make-let-q5", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 79 },
+      { "id": "toeic-correlative-conjunctions-agreement-q3", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 89 },
+      { "id": "toeic-perfect-participle-having-v3-q3", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 96 },
+      { "id": "toeic-perfect-participle-having-v3-q5", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 95 },
+      { "id": "toeic-modal-verbs-advice-necessity-q3", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 87 },
+      { "id": "toeic-noun-modifiers-vs-adjectives-q3", "bucket": "questions", "type": "terse_rationale_polish_no_hardcoded_letters", "minCE": 99 }
+    ],
+    "partsOfSpeechEx1StemOnlyNote": "parts-of-speech-ex-1 had its stem fixed in data/grammar/lessons.json only; its rich existing override in grammar-overrides.js was untouched (minCE=123)."
+  },
+  "C_readOnlyAuditAndClassification": {
+    "quizGenericFallbacks": {
+      "beforeBatch2A": 324,
+      "remediatedInBatch2A": 2,
+      "remainingAfterBatch2A": 322,
+      "remainingByTipTier": { "hasTip": 113, "noTipGe60": 38, "noTipLt60": 171 },
+      "intentionalErrorDistractorsConfirmedValid": [
+        { "id": "q-unc-5", "token": "furnitures", "classification": "VALID_INTENTIONAL_ERROR_DISTRACTOR" },
+        { "id": "toeic-uncountable-business-nouns-q1", "token": "equipments", "classification": "VALID_INTENTIONAL_ERROR_DISTRACTOR" },
+        { "id": "toeic-too-and-enough-structures-q4", "token": "fastly enough / too fastly", "classification": "VALID_INTENTIONAL_ERROR_DISTRACTOR" }
+      ],
+      "regexFalsePositiveCleared": [
+        { "id": "toeic-indirect-questions-embedded-q5", "flag": "much_pos_adj", "reason": "Stem is 'Can you tell us how much _____?' (embedded noun clause, valid English)." }
+      ],
+      "newHoldFindingsDetected": [
+        { "id": "toeic-perfect-participle-having-v3-q1", "stem": "Having _____ all safety checks, the plane cleared for takeoff.", "issue": "Borderline passive omission ('cleared' vs 'was cleared for takeoff'). Held outside the 3 approved stem-edit IDs.", "status": "HOLD" },
+        { "id": "toeic-prepositions-of-time-by-until-within-q1", "pairedWith": "prepositions-time-deadlines-toeic-ex-1 (Pilot approved)", "jaccard": 0.778, "issue": "Cross-bucket near-duplicate ('filed' vs 'submitted'). Pilot ex-1 untouched; quiz item held for future owner rewrite scope.", "status": "HOLD" }
+      ]
+    },
+    "exerciseGenericFallbacks": {
+      "beforeBatch2A": 141,
+      "remediatedInBatch2A": 4,
+      "remainingAfterBatch2A": 137,
+      "intentionalErrorDistractorsConfirmedValid": [
+        { "id": "nouns-countability-ex-2", "token": "equipments", "classification": "VALID_INTENTIONAL_ERROR_DISTRACTOR" },
+        { "id": "countability-quantifiers-toeic-ex-3", "token": "informations", "classification": "VALID_INTENTIONAL_ERROR_DISTRACTOR" }
+      ],
+      "formatNotesHeld": [
+        { "id": "modal-verbs-ex-1", "issue": "Contains Vietnamese parenthetical cue '(bắt buộc)' in English stem. Feedback fixed; stem held outside approved 3 IDs.", "status": "HOLD" },
+        { "id": "sentence-svo-ex-1", "issue": "Vietnamese analytical question format (intentionally no blank).", "status": "VALID_FORMAT" },
+        { "id": "sentence-svo-ex-2", "issue": "Vietnamese analytical question format (intentionally no blank).", "status": "VALID_FORMAT" },
+        { "ids": ["text-cohesion-part6-toeic-ex-1", "text-cohesion-part6-toeic-ex-2", "text-cohesion-part6-toeic-ex-3", "text-cohesion-part6-toeic-ex-4"], "issue": "Ends with closing quotation mark after period (valid Part 6 format).", "status": "VALID_FORMAT" }
+      ]
+    },
+    "nearDuplicateAndWeakDistractor": {
+      "id": "toeic-active-vs-passive-participles-feelings-q3",
+      "pairedWith": "toeic-make-keep-find-object-adj:q-mka-3 (Batch 1 approved)",
+      "jaccard": 0.75,
+      "feedbackRemediatedInBatch2A": true,
+      "stemAndChoiceReplacementStatus": "HOLD_PENDING_EXPLICIT_STEM_AND_CHOICE_APPROVAL"
+    },
+    "sixTerseRationales": {
+      "status": "ALL_6_REMEDIATED_IN_BATCH_2A",
+      "ids": [
+        "toeic-causative-have-get-make-let-q5",
+        "toeic-correlative-conjunctions-agreement-q3",
+        "toeic-perfect-participle-having-v3-q3",
+        "toeic-perfect-participle-having-v3-q5",
+        "toeic-modal-verbs-advice-necessity-q3",
+        "toeic-noun-modifiers-vs-adjectives-q3"
+      ]
+    },
+    "sixDeferredItems": {
+      "status": "ALL_6_PRESERVED_AS_HOLD",
+      "items": [
+        { "id": "q-advt-1", "note": "Context nuance: 'already' can occur in surprise/expectation yes/no questions; neutral TOEIC answer is 'yet'." },
+        { "id": "q-quant-3", "note": "No stem/key defect; generic fallback only, deferred in DEC-011." },
+        { "id": "q-subj-1", "note": "No stem/key defect (AmE subjunctive vs BrE 'should'); deferred in DEC-011." },
+        { "id": "q-subj-2", "note": "No stem/key defect; deferred in DEC-011." },
+        { "id": "q-subj-5", "note": "No stem/key defect; deferred in DEC-011." },
+        { "id": "q-caus-1", "note": "No stem/key defect; deferred in DEC-011." }
+      ]
+    }
+  },
+  "D_filesChanged": [
+    "data/grammar/lessons.json",
+    "data/manifest.json",
+    "assets/js/modules/grammar-overrides.js",
+    "qa/verify_data_integrity.mjs",
+    "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+    "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+    "qa/test_grammar_shuffle_explanations.mjs",
+    "docs/reports/GRAMMAR_BATCH_2A_REMEDIATION_REPORT.md",
+    "docs/reports/GRAMMAR_BATCH_2A_REMEDIATION_REPORT.json"
+  ],
+  "E_checksums": {
+    "updatedFiles": {
+      "dataGrammarLessons": {
+        "beforeSha1": "c7beeb1a1a5b6f302cdfced36302159709430daf",
+        "afterSha1": "d85b780a72f7763b023c95a3ecd4a29d16d5d3a2",
+        "afterSha256": "37a7d8a3bb33ba7e8221b9ab2726b6d8ac9abd949b777c5eae93b6ecedfd6a8f",
+        "bytesBefore": 1770742,
+        "bytesAfter": 1770663
+      },
+      "dataManifest": {
+        "beforeSha1": "b0557fef8e26c4d654833e6c2ae01dc6936481cb",
+        "afterSha1": "870e15f1f74c87bc5269041237d597aa1ddd6170",
+        "afterSha256": "d17573dfb21d51baf9f3ab177b7d894815035f4d235f2c3a967b3ac3259c7a45",
+        "bytesAfter": 158044
+      },
+      "grammarOverridesJs": {
+        "beforeSha1": "963d9f5721e1de4c67b2240160ab6224be2a467c",
+        "afterSha1": "386b6dbfa8edb5ee6641aead4006df9163544af8",
+        "afterSha256": "a01e29a21587d36c9d8332ec47716209364a841d1d00f26bbce34462f381e4b6",
+        "bytesBefore": 256015,
+        "bytesAfter": 268326
+      },
+      "dataTreeSha256Before": "8377ae43f5fa0243d78547422977bba31e7313a33eb0f0378b7bd6edce4755b5",
+      "dataTreeSha256After": "5ec8fbe290f88e5ee12d0e7a02b07d09ccfe9612ff09a921124e85eecfadaba5"
+    },
+    "protectedChecksumsUnchanged": {
+      "dataVocabularyPost19": "b74feb5961a64008135ff1a1f30a382c135f5077a2c9b21ebf35b284036c627c",
+      "dataReadings": "8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551",
+      "dataListening": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1",
+      "dataPractice": "ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361",
+      "assetsListening": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "F_effectiveGrammarMetricsAfterBatch2A": {
+    "lessons": 154,
+    "quizQuestions": 1078,
+    "preservedExercises": 169,
+    "uniqueSrsKeysPreserved": 1247,
+    "quizSpecific4Opt": 756,
+    "quizSpecific4OptPct": "70.1%",
+    "quizGenericFallback": 322,
+    "exercisesSpecific4Opt": 32,
+    "exercisesSpecific4OptPct": "18.9%",
+    "exercisesGenericFallback": 137,
+    "combinedSpecific4Opt": 788,
+    "combinedTotal": 1247,
+    "combinedSpecific4OptPct": "63.2%",
+    "ownerApprovedRuntimeOverridesUntouched": 69,
+    "humanReviewedRawLessons": 0,
+    "ownerApprovedRawLessons": 0,
+    "releaseEligibleRawLessons": 0
+  },
+  "G_verificationResults": {
+    "verify_data_integrity": "PASS (count=92, matches=91/91, self_excluded=true, audio=13)",
+    "test_grammar_shuffle_explanations": "PASS (154 lessons, 1078 questions, 7546 checks, 480 pilot, 1200 batch1, 322 remaining fallback, 0 failures)",
+    "test_phase4a_grammar_srs": "PASS (8424 perm checks, 91/91 manifest, SRS idempotent, UI 7Q+2EX persistence)",
+    "test_phase4b_grammar_expansion": "PASS (154 lessons, 1078 total, 1247 unique SRS keys, 7392 perm checks, UI persistence)",
+    "test_p1b": "PASS (7Q no pre-leak, 6/7 persisted, responsive 390/320/768)",
+    "test_srs_classification": "PASS (21/21)",
+    "test_phase6c3_8_7_staging_and_ci_integrity": "PASS (all Wave A & CI fixture tests pass)",
+    "test_quality_corrections": "PASS (Playwright UI + responsive 320/390/768/820/1180/1366)",
+    "build": "PASS",
+    "lint": "PASS (runtimeFilesChecked=28, qaFilesChecked=75, coreJsonChecked=5, warnings=0, errors=0)"
+  }
+}

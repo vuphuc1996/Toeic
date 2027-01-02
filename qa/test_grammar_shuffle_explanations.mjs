@@ -385,7 +385,7 @@ function main() {
   }
   assert.equal(batch1Checks, 1200, `Expected 1200 Batch 1 permutation assertions, got ${batch1Checks}`);
 
-  // 7. Verify remaining generic fallback questions across all 154 lessons' questions[] equals 324 after Phase 4A.
+  // 7. Verify remaining generic fallback questions across all 154 lessons' questions[] equals 322 after Phase 4A + Batch 2A.
   let fallbackCount = 0;
   for (const l of lessons) {
     for (const q of getResolvedGrammarQuestions(l)) {
@@ -394,7 +394,7 @@ function main() {
       }
     }
   }
-  assert.equal(fallbackCount, 324, `Expected 324 remaining generic fallback questions in questions[] after Phase 4A, got ${fallbackCount}`);
+  assert.equal(fallbackCount, 322, `Expected 322 remaining generic fallback questions in questions[] after Phase 4A + Batch 2A, got ${fallbackCount}`);
 
   // 8. Static check: pre-answer explanation hiding remains guarded by answered && hasExp in content.js.
   const contentJs = fs.readFileSync('assets/js/modules/content.js', 'utf8');

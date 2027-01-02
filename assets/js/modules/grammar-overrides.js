@@ -1784,14 +1784,15 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       grammarRule: 'have + O (person) + V0'
     },
     4: {
-      explanation: "A. 'work' đúng: cấu trúc cho phép 'let + O + V0' (cho phép nhân viên làm việc từ xa). B/C/D sai dạng động từ sau 'let + O'.",
+      explanation: "'work' đúng: cấu trúc cho phép 'let + O (staff) + V0' nên sau 'staff' phải dùng động từ nguyên mẫu không 'to' (cho phép nhân viên làm việc từ xa vào thứ Sáu).",
+      answerExplanation: "'work' đúng: cấu trúc cho phép 'let + O (staff) + V0' nên sau 'staff' phải dùng động từ nguyên mẫu không 'to' (cho phép nhân viên làm việc từ xa vào thứ Sáu).",
       choiceExplanations: [
-        "'work' đúng: sau 'let + O' luôn dùng V0 nguyên mẫu.",
-        "'to work' thừa 'to'.",
-        "'worked' sai dạng quá khứ/V3 sau 'let + O'.",
-        "'working' sai dạng V-ing sau 'let + O'."
+        "'work' đúng: sau cấu trúc 'let + tân ngữ' luôn dùng động từ nguyên mẫu không 'to' (V0).",
+        "'to work' thừa 'to'; cấu trúc 'let + O + V0' không dùng động từ nguyên mẫu có 'to' (khác với 'allow + O + to V').",
+        "'worked' là dạng quá khứ/quá khứ phân từ (V2/V3), không đứng làm bổ ngữ hành động sau 'let + O'.",
+        "'working' là dạng phân từ V-ing, không phù hợp với mẫu bắt buộc 'let + O + V0'."
       ],
-      tip: 'let / make + O + V0 (không có "to").',
+      tip: 'let / make + O + V0 (không có "to"); allow / permit + O + to V.',
       grammarRule: 'let + O + V0'
     }
   },
@@ -1812,15 +1813,16 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
 
   'toeic-correlative-conjunctions-agreement': {
     2: {
-      explanation: "A. 'and' đúng: cặp liên từ tương quan cố định 'Both A and B' (cả sảnh lẫn căng-tin). B/C/D không đi với 'Both'.",
+      explanation: "'and' đúng: cặp liên từ tương quan cố định 'Both X and Y' (= cả X lẫn Y) nối hai danh từ 'the lobby' và 'the cafeteria' nên động từ chính 'were repainted' chia số nhiều.",
+      answerExplanation: "'and' đúng: cặp liên từ tương quan cố định 'Both X and Y' (= cả X lẫn Y) nối hai danh từ 'the lobby' và 'the cafeteria' nên động từ chính 'were repainted' chia số nhiều.",
       choiceExplanations: [
-        "'and' đúng: hoàn chỉnh cặp 'Both A and B'.",
-        "'or' đi với 'either'.",
-        "'nor' đi với 'neither'.",
-        "'but' không đi với 'Both'."
+        "'and' đúng: hoàn chỉnh cặp tương quan 'Both ... and ...' (cả sảnh lẫn căng-tin đều được sơn lại).",
+        "'or' đi thành cặp với 'either' (either ... or = hoặc ... hoặc), không kết hợp với 'both'.",
+        "'nor' đi thành cặp với 'neither' (neither ... nor = không ... cũng không), không dùng với 'both'.",
+        "'but' chỉ sự tương phản hoặc đi với 'not only ... but also', không hoàn chỉnh cặp 'both ... and'."
       ],
-      tip: 'Both ... and ... (+ động từ số nhiều).',
-      grammarRule: 'Both A and B'
+      tip: 'Both ... and ... luôn đi với động từ số nhiều; kiểm tra từ đầu cặp trước khi chọn liên từ nối.',
+      grammarRule: 'Both X and Y + plural verb'
     }
   },
 
@@ -2018,12 +2020,13 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
 
   'toeic-perfect-participle-having-v3': {
     2: {
-      explanation: "A. 'signed' đúng: cấu trúc phân từ hoàn thành 'Having + V3/ed' nhấn mạnh hành động đã làm xong trước ('Having signed the contract' = Sau khi đã ký hợp đồng). B/C/D sai dạng V3/ed.",
+      explanation: "'signed' đúng: cấu trúc phân từ hoàn thành chủ động 'Having + V3/ed' nhấn mạnh hành động đã làm xong trước mệnh đề chính ('Having signed the contract' = Sau khi đã ký hợp đồng, hai bên bắt tay nhau).",
+      answerExplanation: "'signed' đúng: cấu trúc phân từ hoàn thành chủ động 'Having + V3/ed' nhấn mạnh hành động đã làm xong trước mệnh đề chính ('Having signed the contract' = Sau khi đã ký hợp đồng, hai bên bắt tay nhau).",
       choiceExplanations: [
-        "'signed' đúng: sau 'Having' dùng phân từ V3/ed để chỉ hành động hoàn tất trước.",
-        "'sign' là V0, sai sau 'Having'.",
-        "'signing' là V-ing.",
-        "'to sign' là to-infinitive."
+        "'signed' đúng: sau 'Having' phải dùng quá khứ phân từ (V3/ed) để diễn tả hành động đã hoàn tất trước.",
+        "'sign' là động từ nguyên mẫu (V0), không thể đứng ngay sau 'Having' trong mệnh đề phân từ hoàn thành.",
+        "'signing' là hiện tại phân từ (V-ing); không dùng 'Having + V-ing' để rút gọn hành động đã xong.",
+        "'to sign' là động từ nguyên mẫu có 'to', không đi sau trợ động từ 'Having' trong cấu trúc phân từ."
       ],
       tip: 'Having + V3/ed, S + V2/ed (Sau khi đã làm xong việc 1 thì làm việc 2).',
       grammarRule: 'Having + V3/ed'
@@ -2041,12 +2044,13 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       grammarRule: 'Having been + V3/ed (phân từ hoàn thành bị động)'
     },
     4: {
-      explanation: "A. 'updated' đúng: sau 'Having' cần phân từ quá khứ V3/ed ('Having updated the software' = Sau khi đã cập nhật phần mềm). B/C/D sai cấu trúc 'Having + V3'.",
+      explanation: "'updated' đúng: sau 'Having' cần quá khứ phân từ (V3/ed) để tạo phân từ hoàn thành chủ động ('Having updated the software' = Sau khi đã cập nhật phần mềm, bộ phận IT khởi động lại mọi thiết bị).",
+      answerExplanation: "'updated' đúng: sau 'Having' cần quá khứ phân từ (V3/ed) để tạo phân từ hoàn thành chủ động ('Having updated the software' = Sau khi đã cập nhật phần mềm, bộ phận IT khởi động lại mọi thiết bị).",
       choiceExplanations: [
-        "'updated' đúng: V3/ed hoàn chỉnh mẫu 'Having + V3/ed'.",
-        "'update' là V0.",
-        "'updating' là V-ing.",
-        "'to update' là to-infinitive."
+        "'updated' đúng: quá khứ phân từ (V3/ed) hoàn chỉnh cấu trúc 'Having + V3/ed' chỉ hành động xảy ra trước.",
+        "'update' là động từ nguyên mẫu (V0), không đi trực tiếp sau 'Having' trong cấu trúc hoàn thành.",
+        "'updating' là hiện tại phân từ (V-ing); không kết hợp dạng 'Having + V-ing' để chỉ hành động đã hoàn tất.",
+        "'to update' là động từ nguyên mẫu có 'to', không đúng ngữ pháp sau 'Having' trong mệnh đề phân từ."
       ],
       tip: 'Thấy "Having ___ + O, S + V(quá khứ)" → chọn V3/ed.',
       grammarRule: 'Having + V3/ed'
@@ -2077,14 +2081,15 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       grammarRule: 'must not + V0 (cấm đoán)'
     },
     2: {
-      explanation: "A. 'to' đúng: cấu trúc đầy đủ là 'ought + to + V0' (nên làm gì). Các phương án B/C/D ('for, at, be') không đi sau 'ought' trước động từ nguyên mẫu 'verify'.",
+      explanation: "'to' đúng: động từ bán khuyết thiếu 'ought' bắt buộc đi kèm 'to' trước động từ nguyên mẫu ('ought to verify' = nên xác minh). Các giới từ và động từ 'for', 'at', 'be' không thể nối 'ought' với động từ nguyên mẫu 'verify'.",
+      answerExplanation: "'to' đúng: động từ bán khuyết thiếu 'ought' bắt buộc đi kèm 'to' trước động từ nguyên mẫu ('ought to verify' = nên xác minh). Các giới từ và động từ 'for', 'at', 'be' không thể nối 'ought' với động từ nguyên mẫu 'verify'.",
       choiceExplanations: [
-        "'to' đúng: cấu trúc cố định 'ought to + V0' (= should + V0).",
-        "'for' không dùng sau 'ought'.",
-        "'at' sai cấu trúc.",
-        "'be' không đứng giữa 'ought' và động từ nguyên mẫu 'verify'."
+        "'to' đúng: tạo cấu trúc cố định 'ought to + V0' mang nghĩa khuyên nên làm gì (tương đương 'should + V0').",
+        "'for' là giới từ chỉ mục đích (thường đi với danh từ hoặc V-ing), không đứng giữa 'ought' và V0 'verify'.",
+        "'at' là giới từ chỉ địa điểm/thời gian, không kết hợp với động từ khuyết thiếu 'ought'.",
+        "'be' là động từ nguyên mẫu, không thể đứng ngay trước một V0 khác ('verify') sau 'ought'."
       ],
-      tip: "'ought to' luôn đi liền với 'to', còn 'should / must / can' không đi với 'to'.",
+      tip: "'ought to' luôn đi liền với 'to', còn 'should / must / can' đi trực tiếp với V0.",
       grammarRule: 'ought + to + V0'
     },
     3: {
@@ -2138,12 +2143,13 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
 
   'toeic-noun-modifiers-vs-adjectives': {
     2: {
-      explanation: "A. 'baggage' đúng: danh từ đứng trước làm danh từ bổ nghĩa cho 'counter' ('baggage counter' = quầy hành lý) giữ dạng SỐ ÍT không thêm '-s' và 'baggage' vốn không đếm được. B/C/D sai dạng.",
+      explanation: "'baggage' đúng: danh từ không đếm được này đứng trước 'counter' làm danh từ bổ nghĩa để tạo cụm danh từ cố định 'baggage counter' (= quầy gửi hành lý). Danh từ bổ nghĩa không thêm '-s' và 'baggage' không có hình thức số nhiều.",
+      answerExplanation: "'baggage' đúng: danh từ không đếm được này đứng trước 'counter' làm danh từ bổ nghĩa để tạo cụm danh từ cố định 'baggage counter' (= quầy gửi hành lý). Danh từ bổ nghĩa không thêm '-s' và 'baggage' không có hình thức số nhiều.",
       choiceExplanations: [
-        "'baggage' đúng: danh từ ghép 'baggage counter' (danh từ bổ nghĩa giữ số ít/không đếm được).",
-        "'baggages' sai vì 'baggage' không đếm được và danh từ bổ nghĩa cũng không thêm '-s'.",
-        "'bagging' sai nghĩa ('việc đóng bao').",
-        "'bagged' sai nghĩa."
+        "'baggage' đúng: ghép thành cụm danh từ chuẩn 'baggage counter' (quầy hành lý), giữ dạng không đếm được/số ít.",
+        "'baggages' sai vì 'baggage' là danh từ không đếm được và danh từ làm bổ nghĩa cũng không thêm '-s'.",
+        "'bagging' là danh từ/phân từ mang nghĩa 'việc đóng bao/vải may bao bì', không khớp nghĩa quầy hành lý.",
+        "'bagged' là tính từ phân từ mang nghĩa 'đã được đóng vào bao/túi' (vd. bagged groceries), không dùng để chỉ quầy ký gửi hành lý."
       ],
       tip: 'Danh từ làm bổ nghĩa đứng trước danh từ chính (baggage counter, ticket office, safety manual) luôn dùng SỐ ÍT.',
       grammarRule: 'Noun (số ít) + Main Noun'
@@ -2381,6 +2387,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Sau cấu trúc bị động đầy đủ (S + be + V3/ed) không còn thiếu danh từ/tính từ → ưu tiên chọn trạng từ (-ly) bổ nghĩa cho động từ.",
       grammarRule: 'S + be + V3/ed + Adverb'
+    },
+    1: {
+      explanation: "'reliable' đúng: chỗ trống nằm giữa mạo từ 'a' và danh từ 'solution', nên cần một TÍNH TỪ để bổ nghĩa cho 'solution' (= một giải pháp đáng tin cậy).",
+      answerExplanation: "'reliable' đúng: chỗ trống nằm giữa mạo từ 'a' và danh từ 'solution', nên cần một TÍNH TỪ để bổ nghĩa cho 'solution' (= một giải pháp đáng tin cậy).",
+      choiceExplanations: [
+        "'rely' là động từ (dựa vào, tin cậy), không đứng giữa mạo từ 'a' và danh từ 'solution' để bổ nghĩa cho danh từ.",
+        "'reliably' là trạng từ đuôi '-ly' (một cách đáng tin cậy), dùng để bổ nghĩa cho động từ hoặc tính từ chứ không bổ nghĩa trực tiếp cho danh từ 'solution'.",
+        "'reliable' đúng: tính từ đuôi '-able' đứng trước danh từ 'solution' để mô tả tính chất đáng tin cậy.",
+        "'reliability' là danh từ (độ tin cậy), không phù hợp trong cụm 'a ___ solution' vì sẽ lặp hai danh từ không tạo cụm ghép tự nhiên."
+      ],
+      tip: "Mẫu 'a / an / the + ___ + Noun' thường cần điền tính từ (hoặc danh từ ghép phổ biến).",
+      grammarRule: 'a/an + Adjective + Noun'
     }
   },
 
@@ -3005,6 +3023,18 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
     }
   },
   'toeic-make-keep-find-object-adj': {
+    0: {
+      explanation: "'efficient' đúng: cấu trúc 'make + tân ngữ (report writing) + (much more) + tính từ' diễn tả việc làm cho quy trình trở nên hiệu quả hơn nhiều. Cụm trạng từ so sánh 'much more' bổ nghĩa cho tính từ dài ở bậc so sánh hơn nên cần tính từ 'efficient'.",
+      answerExplanation: "'efficient' đúng: cấu trúc 'make + tân ngữ (report writing) + (much more) + tính từ' diễn tả việc làm cho quy trình trở nên hiệu quả hơn nhiều. Cụm trạng từ so sánh 'much more' bổ nghĩa cho tính từ dài ở bậc so sánh hơn nên cần tính từ 'efficient'.",
+      choiceExplanations: [
+        "'efficiency' là danh từ (hiệu suất), không đi sau 'much more' để đóng vai trò bổ ngữ tính chất sau 'make + O'.",
+        "'efficient' đúng: tính từ tạo cụm so sánh hơn 'much more efficient' (= hiệu quả hơn nhiều) trong cấu trúc 'make + O + Adj'.",
+        "'efficiently' là trạng từ bổ nghĩa cho động từ thường, không dùng làm bổ ngữ tính chất cho cụm danh động từ 'report writing' sau 'make'.",
+        "'efficiencies' là danh từ số nhiều, sai từ loại và không thể đi sau 'much more' trong cấu trúc 'make + O + Adj'."
+      ],
+      tip: "Cấu trúc 'make + O + (much more) + Adj': 'much more' báo hiệu cần tính từ dài dạng gốc (không phải danh từ hay trạng từ).",
+      grammarRule: "make + Object + much more + Adjective"
+    },
     1: {
       explanation: "'clean' đúng: câu sử dụng cấu trúc 'keep + tân ngữ (their workstations) + tính từ' để mô tả trạng thái cần duy trì của sự vật. Do đó chỗ trống cần tính từ 'clean' (sạch sẽ), không dùng trạng từ hay danh từ.",
       answerExplanation: "'clean' đúng: câu sử dụng cấu trúc 'keep + tân ngữ (their workstations) + tính từ' để mô tả trạng thái cần duy trì của sự vật. Do đó chỗ trống cần tính từ 'clean' (sạch sẽ), không dùng trạng từ hay danh từ.",
@@ -3134,6 +3164,61 @@ export const QUESTION_OVERRIDES_BY_LESSON = {
       ],
       tip: "Trong danh sách 'X, Y, and ___', kiểm tra từ loại của X và Y rồi giữ nguyên cùng dạng (Adj–Adj–Adj, N–N–N, V-ing–V-ing–V-ing).",
       grammarRule: "Adjective, Adjective, and Adjective (parallel structure)"
+    }
+  },
+  // Batch 2A targeted feedback remediation for confirmed weak/ultra-brief defects (zero ID/stem/choice/answerIndex changes).
+  'toeic-active-vs-passive-participles-feelings': {
+    2: {
+      explanation: "'helpful' đúng: cấu trúc 'find + tân ngữ (the onboarding checklist) + (very) + tính từ' diễn tả cảm nhận về một sự vật (= thấy danh sách hướng dẫn rất hữu ích). Lưu ý từ 'helpingly' là phương án gây nhiễu không tự nhiên trong tiếng Anh thương mại.",
+      answerExplanation: "'helpful' đúng: cấu trúc 'find + tân ngữ (the onboarding checklist) + (very) + tính từ' diễn tả cảm nhận về một sự vật (= thấy danh sách hướng dẫn rất hữu ích). Lưu ý từ 'helpingly' là phương án gây nhiễu không tự nhiên trong tiếng Anh thương mại.",
+      choiceExplanations: [
+        "'helpful' đúng: tính từ mô tả đặc tính của 'the onboarding checklist' sau cấu trúc 'find + O + very + Adj'.",
+        "'helped' là quá khứ phân từ mang nghĩa bị động ('được giúp đỡ'), không hợp để mô tả danh sách hướng dẫn mang lại sự hữu ích.",
+        "'helpingly' là dạng trạng từ rất hiếm/không tự nhiên (dạng chuẩn là 'helpfully') và sai từ loại vì sau 'find + O + very' cần tính từ.",
+        "'help' là danh từ hoặc động từ nguyên mẫu, không làm bổ ngữ tính chất sau trạng từ 'very' trong 'find + O + very + Adj'."
+      ],
+      tip: "Sau 'find + O + (very/extremely) + ___' luôn cần tính từ để đánh giá sự vật; cảnh giác với trạng từ đuôi '-ly'.",
+      grammarRule: "find + Object + (very) + Adjective"
+    }
+  },
+  'modal-verbs': {
+    0: {
+      explanation: "'must' đúng: diễn tả yêu cầu bắt buộc ('bắt buộc nộp biểu mẫu trước thứ Sáu') trong thông báo nội quy hoặc tuyển dụng. Các động từ 'might', 'would', 'could have' không diễn đạt nghĩa vụ bắt buộc.",
+      answerExplanation: "'must' đúng: diễn tả yêu cầu bắt buộc ('bắt buộc nộp biểu mẫu trước thứ Sáu') trong thông báo nội quy hoặc tuyển dụng. Các động từ 'might', 'would', 'could have' không diễn đạt nghĩa vụ bắt buộc.",
+      choiceExplanations: [
+        "'must' đúng: động từ khuyết thiếu diễn tả nghĩa vụ/yêu cầu bắt buộc phải làm trước hạn chót.",
+        "'might' chỉ khả năng không chắc chắn ('có lẽ'), không khớp với yêu cầu bắt buộc nộp hồ sơ.",
+        "'would' thường dùng trong câu điều kiện hoặc lời mời lịch sự, không diễn đạt nghĩa bắt buộc.",
+        "'could have' chỉ khả năng trong quá khứ (phải đi với V3/ed, không đi với V0 'submit')."
+      ],
+      tip: "Nội quy/thông báo tuyển dụng diễn tả nghĩa vụ bắt buộc → ưu tiên 'must / have to' + V0.",
+      grammarRule: "must + V0 (obligation)"
+    },
+    1: {
+      explanation: "'send' đúng: sau động từ khuyết thiếu 'could' trong câu đề nghị lịch sự ('Could you + V0 ...?'), bắt buộc dùng động từ nguyên mẫu không 'to'.",
+      answerExplanation: "'send' đúng: sau động từ khuyết thiếu 'could' trong câu đề nghị lịch sự ('Could you + V0 ...?'), bắt buộc dùng động từ nguyên mẫu không 'to'.",
+      choiceExplanations: [
+        "'sent' là quá khứ/quá khứ phân từ (V2/V3), không dùng trực tiếp sau 'Could you'.",
+        "'sending' là dạng V-ing, sai cấu trúc câu hỏi lịch sự 'Could you + V0'.",
+        "'send' đúng: động từ nguyên mẫu không 'to' (V0) theo sau động từ khuyết thiếu 'could'.",
+        "'to send' thừa 'to' vì động từ khuyết thiếu 'could' không đi kèm 'to'."
+      ],
+      tip: "Sau mọi động từ khuyết thiếu (can / could / will / would / should / must) luôn dùng V0 không 'to'.",
+      grammarRule: "Could + S + V0?"
+    }
+  },
+  'present-perfect': {
+    0: {
+      explanation: "'has' đúng: mốc thời gian 'since 2021' (từ năm 2021 đến nay) đòi hỏi thì hiện tại hoàn thành ('has/have + V3/ed'), và chủ ngữ ngôi thứ ba số ít 'She' đi với trợ động từ 'has'.",
+      answerExplanation: "'has' đúng: mốc thời gian 'since 2021' (từ năm 2021 đến nay) đòi hỏi thì hiện tại hoàn thành ('has/have + V3/ed'), và chủ ngữ ngôi thứ ba số ít 'She' đi với trợ động từ 'has'.",
+      choiceExplanations: [
+        "'have' dùng cho chủ ngữ 'I / you / we / they' hoặc danh từ số nhiều, không hòa hợp với chủ ngữ số ít 'She'.",
+        "'has' đúng: hòa hợp với chủ ngữ 'She' và kết hợp với V3 'worked' tạo thì hiện tại hoàn thành phù hợp 'since 2021'.",
+        "'is' tạo cấu trúc bị động hiện tại đơn ('is worked'), sai nghĩa vì cô ấy chủ động làm việc ở đây.",
+        "'was' tạo cấu trúc bị động quá khứ đơn ('was worked'), sai cả nghĩa lẫn dấu hiệu 'since 2021'."
+      ],
+      tip: "Gặp 'since + mốc thời gian' hoặc 'for + khoảng thời gian' → dùng thì hiện tại hoàn thành (has/have + V3/ed).",
+      grammarRule: "She/He/It + has + V3/ed + since + time"
     }
   }
 };
