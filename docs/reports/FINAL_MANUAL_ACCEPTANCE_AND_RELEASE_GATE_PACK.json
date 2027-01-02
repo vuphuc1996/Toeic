@@ -1,0 +1,218 @@
+{
+  "workstream": "FINAL_MANUAL_ACCEPTANCE_AND_RELEASE_GATE_PACK",
+  "mode": "READ_ONLY",
+  "date": "2027-01-01T23:44:03-08:00",
+  "overallStatus": "CONDITIONAL_PASS",
+  "releaseReady": false,
+  "listeningState": "LOCKED",
+  "serviceWorker": {
+    "version": "toeic-workspace-shell-v2.96.18-r30",
+    "shellAssetsCount": 39,
+    "bumped": false
+  },
+  "reconciliation": {
+    "reportsRead": [
+      "docs/reports/FULL_UI_UX_POLISH_AND_RESPONSIVE_HARDENING.md",
+      "docs/reports/FULL_UI_UX_POLISH_AND_RESPONSIVE_HARDENING.json",
+      "docs/reports/FINAL_CROSS_PLATFORM_ACCEPTANCE_AUDIT.md",
+      "docs/reports/FINAL_CROSS_PLATFORM_ACCEPTANCE_AUDIT.json",
+      "docs/reports/FINAL_ACCEPTANCE_REMEDIATION.md",
+      "docs/reports/FINAL_ACCEPTANCE_REMEDIATION.json"
+    ],
+    "p0": 0,
+    "p1": 0,
+    "p2Before": 3,
+    "p2Open": 0,
+    "p2Fixed": 3,
+    "p3OriginalAcceptedRisk": 3,
+    "p3OriginalDeferred": 1,
+    "p3NewlyObservedDeferred": 2,
+    "remediationChangedFiles": [
+      {
+        "path": "assets/css/ux-polish.css",
+        "bytes": 10535,
+        "sha256": "cac7173c1bb87e84205e353750f876286807241940a723015046009a4fb579d1"
+      }
+    ],
+    "minorNote": "FINAL_ACCEPTANCE_REMEDIATION.md:115 wrote '29 internal checks' for run_qa.mjs; actual JSON output has 30 boolean keys",
+    "packageQaSuites": { "total": 28, "passed": 28, "failed": 0 },
+    "uxPolishViewports": 13,
+    "routesChecked": 14,
+    "dataIntegrity": {
+      "status": "PASS",
+      "dataCount": 92,
+      "dataSha256": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+      "manifestEntries": 91,
+      "manifestMatches": 91,
+      "manifestSelfExcluded": true,
+      "audioCount": 13,
+      "audioSha256": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "accessibilityDecisionRegister": [
+    {
+      "id": "OBS-A11Y-004",
+      "location": "assets/css/ux-polish.css:20",
+      "selector": ".brand small",
+      "sampleText": "& Workspace",
+      "fg": "rgb(108, 123, 147)",
+      "bgComposited": "rgb(254,254,255)",
+      "opacity": 1,
+      "fontSize": "11.68px",
+      "fontWeight": "500",
+      "isLargeText": false,
+      "wcagThreshold": 4.5,
+      "ratio": 4.26,
+      "ratioPureWhite": 4.29,
+      "wcagAaPass": false,
+      "fixCandidateVarMutRatio": 5.13,
+      "currentStatus": "DEFERRED",
+      "recommendation": "DEFERRED_WITH_REASON",
+      "note": "Promote to FIX_BEFORE_RELEASE only if strict zero-exception AA sign-off is required"
+    },
+    {
+      "id": "OBS-A11Y-005",
+      "location": "assets/css/ux-polish.css:115",
+      "selector": ".mut outside .card (#main)",
+      "visibleElementsAcross14Routes": 1,
+      "sample": { "route": "dashboard", "tag": "SPAN", "className": "sm mut", "text": "Học hằng ngày & Kỹ năng" },
+      "fg": "rgb(104, 119, 144)",
+      "bgComposited": "rgb(243,246,252)",
+      "opacity": 1,
+      "fontSize": "13.12px",
+      "fontWeight": "500",
+      "isLargeText": false,
+      "wcagThreshold": 4.5,
+      "ratio": 4.19,
+      "priorNoteRounded": 4.20,
+      "insideWhiteCardRatio": 4.54,
+      "wcagAaPass": false,
+      "fixCandidateVarMutRatio": 4.78,
+      "currentStatus": "DEFERRED",
+      "recommendation": "DEFERRED_WITH_REASON",
+      "note": "Promote to FIX_BEFORE_RELEASE only if strict zero-exception AA sign-off is required"
+    },
+    {
+      "id": "DEF-A11Y-003",
+      "location": "index.html:5",
+      "selector": "meta[name=viewport]",
+      "currentStatus": "DEFERRED",
+      "recommendation": "DEFERRED_WITH_REASON",
+      "note": "Intentional fixed-scale-responsive policy; owner decision required to alter Android pinch-zoom behavior"
+    },
+    { "id": "DEF-PWA-001", "currentStatus": "ACCEPTED_RISK", "recommendation": "ACCEPTED_RISK", "note": "icon-maskable.svg is vector master for icon-maskable-512.png" },
+    { "id": "DEF-SW-001", "currentStatus": "ACCEPTED_RISK", "recommendation": "ACCEPTED_RISK", "note": "skipWaiting/clients.claim with controllerchange prompt and verified SWR CSS update" },
+    { "id": "DEF-META-001", "currentStatus": "ACCEPTED_RISK", "recommendation": "ACCEPTED_RISK", "note": "Container sync mtime metadata on screenshot files only" }
+  ],
+  "sidebar1280x720Decision": {
+    "viewport": "1280x720",
+    "classification": "controlled_internal_scrolling",
+    "decision": "ACCEPTED_RISK",
+    "isPageLevelOverflow": false,
+    "pageDocScrollW": 1280,
+    "pageOverflowX": 0,
+    "position": "sticky",
+    "overflowYStyle": "auto",
+    "overflowXStyle": "hidden",
+    "clientH": 720,
+    "scrollH": 744,
+    "overflowY": 24,
+    "maxScrollTopReached": 24,
+    "itemCount": 14,
+    "lastItemText": "Quản lý dữ liệu",
+    "lastItemRectBeforeScroll": { "top": 690, "bottom": 734, "h": 44 },
+    "lastItemRectAfterScroll": { "top": 666, "bottom": 710, "h": 44 },
+    "lastItemFullyVisibleAfterScroll": true,
+    "keyboardFocusScrollTop": 14,
+    "lastItemVisibleAfterKeyboardFocus": true,
+    "note": "Preserves 44px touch-target floor across all 14 items without shrinking typography"
+  },
+  "browserMatrix": [
+    { "engine": "chromium", "available": true, "executable": "chrome-headless-shell-linux64", "status": "PASS", "scope": "Headless automated only; physical Chrome/Android NOT_TESTED" },
+    { "engine": "webkit", "available": false, "status": "BLOCKED", "actionRequired": "npx playwright install webkit + real macOS/iOS/iPadOS Safari testing" },
+    { "engine": "firefox", "available": false, "status": "BLOCKED", "actionRequired": "npx playwright install firefox + real desktop Firefox testing" },
+    { "engine": "edge", "available": false, "status": "NOT_TESTED", "actionRequired": "Manual desktop Edge verification" }
+  ],
+  "realDeviceChecklist": [
+    { "id": "IPH-01", "group": "iPhone", "scenario": "Portrait/landscape layout + safe area", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots in both orientations" },
+    { "id": "IPH-02", "group": "iPhone", "scenario": "Virtual keyboard handling", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screen recording" },
+    { "id": "IPH-03", "group": "iPhone", "scenario": "Modal dialog & focus", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots or video" },
+    { "id": "IPH-04", "group": "iPhone", "scenario": "Navigation & offline PWA cold launch", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Airplane Mode screen recording" },
+    { "id": "IPH-05", "group": "iPhone", "scenario": "Listening Synthetic TTS playback", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Audio/video clip + selected voice name" },
+    { "id": "IPD-01", "group": "iPad", "scenario": "Portrait/landscape layout + Dictionary 2-column split", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots (both orientations)" },
+    { "id": "IPD-02", "group": "iPad", "scenario": "Split View / Stage Manager resize", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screen recording" },
+    { "id": "IPD-03", "group": "iPad", "scenario": "Desktop-class browsing, sidebar & nested scroll", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Video or notes" },
+    { "id": "IPD-04", "group": "iPad", "scenario": "Charts, tables & modals", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "AND-01", "group": "Android phone", "scenario": "Chrome portrait/landscape & safe area", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "AND-02", "group": "Android phone", "scenario": "Virtual keyboard & touch targets", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screen recording" },
+    { "id": "AND-03", "group": "Android phone", "scenario": "Android TTS & offline PWA", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Video + voice list note" },
+    { "id": "TAB-01", "group": "Android tablet", "scenario": "Portrait/landscape tablet layout", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "TAB-02", "group": "Android tablet", "scenario": "Navigation & scrolling", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Video or notes" },
+    { "id": "DT-01", "group": "Laptop/Desktop", "scenario": "Chrome & Edge viewport matrix (1280/1366/1440/1920)", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "DT-02", "group": "Laptop/Desktop", "scenario": "Firefox & macOS Safari parity", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "DT-03", "group": "Laptop/Desktop", "scenario": "Extreme long content & charts", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Screenshots" },
+    { "id": "DT-04", "group": "Laptop/Desktop", "scenario": "Keyboard navigation & 1280x720 sidebar scroll", "status": "NOT_TESTED", "actualResult": null, "tester": null, "deviceVersion": null, "evidenceRequired": "Video or notes" }
+  ],
+  "listeningHumanReviewGate": {
+    "state": "LOCKED",
+    "existingWorkbench": "qa/listening-pilot-reviewer.html",
+    "localUrl": "http://localhost:3000/qa/listening-pilot-reviewer.html",
+    "existingHarness": "qa/test_listening_pilot_review_harness.mjs",
+    "existingDocs": [
+      "docs/reports/PHASE_6C_3_8_18D_HUMAN_INDEPENDENT_LISTENING_REVIEW.md",
+      "docs/reports/PHASE_6C_3_8_18E_LISTENING_PILOT_REVIEW_WORKBENCH.md"
+    ],
+    "pilotScope": { "passages": 42, "questions": 86, "phase18bFindings": 8, "syntheticTtsTargets": 14, "learnerJourneySteps": 11 },
+    "corpusGovernance337": {
+      "editorialStatus": { "reserve-pending-independent-review": 91, "MISSING": 240, "archived-duplicate": 6 },
+      "ownerApprovalStatus": { "MISSING": 337 },
+      "approvedCount": 0,
+      "verifiedCount": 0,
+      "ownerApprovedCount": 0
+    },
+    "reviewTiers": [
+      { "tier": "ai_automated_review", "status": "PASS", "authoritativeForRelease": false },
+      { "tier": "ai_self_review", "status": "COMPLETED_HISTORICAL", "authoritativeForRelease": false },
+      { "tier": "independent_human_review", "status": "NOT_TESTED", "authoritativeForRelease": true },
+      { "tier": "physical_device_listening_test", "status": "NOT_TESTED", "authoritativeForRelease": true },
+      { "tier": "owner_review_and_approval", "status": "PENDING_APPROVAL", "authoritativeForRelease": true }
+    ]
+  },
+  "gitCiDeploymentGate": {
+    "gitBinary": "git version 2.34.1",
+    "hasGitDir": false,
+    "status": "LOCAL_GIT_UNAVAILABLE",
+    "requiredExternalChecks": [
+      "Commit SHA on main (verify assets/css/ux-polish.css SHA-256 cac7173c1bb87e84205e353750f876286807241940a723015046009a4fb579d1)",
+      "Push confirmation to origin/main",
+      "GitHub Actions run ID/URL (no cancelled concurrency run)",
+      "QA workflow PASS & qa/ excluded from _site/",
+      "Pages deployment succeeded for exact SHA",
+      "Live URL HTTP 200 & zero console/404 errors",
+      "Live Service Worker cache toeic-workspace-shell-v2.96.18-r30 (39 assets) & toeic-workspace-data-v1 untouched",
+      "Post-deploy data/** and assets/listening/** SHA-256 unchanged; Listening remains LOCKED"
+    ]
+  },
+  "acceptanceEvidenceMatrix": [
+    { "gate": "IMPLEMENTATION_COMPLETE", "status": "PASS", "date": "2027-01-01", "testerOrOwner": "Engineering audit", "scope": "UI/UX polish + 3/3 P2 remediation", "evidence": "assets/css/ux-polish.css verified; r30 intact", "limitations": "Excludes Listening content approval" },
+    { "gate": "AUTOMATED_QA_VERIFIED", "status": "PASS", "date": "2027-01-01", "testerOrOwner": "Automated (Chromium headless)", "scope": "Build, lint, 28/28 QA, 13 viewports, 14 routes, SW/SWR/IDB, data integrity", "evidence": "FINAL_ACCEPTANCE_REMEDIATION.{md,json}", "limitations": "Chromium emulation only" },
+    { "gate": "BROWSER_COMPATIBILITY_VERIFIED", "status": "BLOCKED", "date": "2027-01-01", "testerOrOwner": "Unassigned", "scope": "WebKit, Firefox, Edge", "evidence": "Only Chromium binary in /ms-playwright", "limitations": "Safari/WebKit, Firefox, Edge untested" },
+    { "gate": "REAL_DEVICE_VERIFIED", "status": "NOT_TESTED", "date": null, "testerOrOwner": "Unassigned", "scope": "18 cases (IPH/IPD/AND/TAB/DT)", "evidence": null, "limitations": "0 real-device runs" },
+    { "gate": "ACCESSIBILITY_VERIFIED", "status": "ACCEPTED_RISK", "date": "2027-01-01", "testerOrOwner": "Owner decision pending", "scope": "Contrast + keyboard checks", "evidence": "P2 .page-h p 4.78:1 & .gt 5.13:1 PASS; OBS-A11Y-004 4.26:1, OBS-A11Y-005 4.19:1, DEF-A11Y-003 open", "limitations": "Screen reader & owner sign-off pending" },
+    { "gate": "HUMAN_REVIEW_VERIFIED", "status": "NOT_TESTED", "date": null, "testerOrOwner": "Independent human reviewer", "scope": "42 passages / 86 questions / 14 TTS targets", "evidence": "Workbench ready at qa/listening-pilot-reviewer.html", "limitations": "0 human-verified passages" },
+    { "gate": "OWNER_APPROVAL_VERIFIED", "status": "PENDING_APPROVAL", "date": null, "testerOrOwner": "Project owner (vuphuc1996@gmail.com)", "scope": "Release & Listening lock", "evidence": "ownerApprovalStatus: MISSING (337/337)", "limitations": "Formal owner sign-off required" },
+    { "gate": "GIT_COMMIT_VERIFIED", "status": "BLOCKED", "date": "2027-01-01", "testerOrOwner": "Owner / external Git", "scope": "Repository commit state", "evidence": "hasGitDir: false (LOCAL_GIT_UNAVAILABLE)", "limitations": "No commit/push verifiable" },
+    { "gate": "CI_VERIFIED", "status": "NOT_TESTED", "date": null, "testerOrOwner": "Owner / GitHub Actions", "scope": "main QA workflow", "evidence": null, "limitations": "Pending external push" },
+    { "gate": "DEPLOYMENT_VERIFIED", "status": "NOT_TESTED", "date": null, "testerOrOwner": "Owner", "scope": "Pages / live URL", "evidence": null, "limitations": "Pending CI & deploy" },
+    { "gate": "RELEASE_READY", "status": "PENDING_APPROVAL", "date": "2027-01-01", "testerOrOwner": "Project owner", "scope": "Full application release", "evidence": "CONDITIONAL_PASS", "limitations": "Blocked by open browser, device, human review, owner approval, and Git/CI/deploy gates" }
+  ],
+  "finalOwnerActionList": [
+    "Decide on OBS-A11Y-004 (.brand small 4.26:1), OBS-A11Y-005 (.mut outside card 4.19:1), and DEF-A11Y-003 (viewport zoom policy)",
+    "Confirm 1280x720 sidebar 24px internal scroll as controlled_internal_scrolling",
+    "Install WebKit & Firefox locally (npx playwright install webkit firefox) and complete DT-01 through DT-04",
+    "Execute physical device checklist (IPH-01..05, IPD-01..04, AND-01..03, TAB-01..02) with evidence",
+    "Complete independent human Listening review via http://localhost:3000/qa/listening-pilot-reviewer.html and decide Listening lock state",
+    "Commit/push to main externally, verify GitHub Actions QA CI, Pages deployment, live SW r30, and post-deploy SHA-256 integrity",
+    "Flip RELEASE_READY only after all required gates have signed evidence"
+  ]
+}
