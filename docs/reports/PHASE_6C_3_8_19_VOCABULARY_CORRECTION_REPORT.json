@@ -1,0 +1,329 @@
+{
+  "phase": "PHASE_6C_3_8_19",
+  "title": "Vocabulary Remaining Correctness & Source-Verified IPA Completion",
+  "mode": "EVIDENCE_BASED_IMPLEMENTATION",
+  "status": "COMPLETED_WITH_REMAINING_HOLDS",
+  "date": "2027-01-02",
+  "targetWorkspace": "main",
+  "authoritativeBaselines": [
+    "docs/reports/MASTER_COMPLETION_MATRIX.md",
+    "docs/reports/MASTER_COMPLETION_MATRIX.json",
+    "docs/reports/MASTER_COMPLETION_MATRIX_METRIC_RECONCILIATION.md",
+    "docs/reports/MASTER_COMPLETION_MATRIX_METRIC_RECONCILIATION.json",
+    "docs/reports/MASTER_COMPLETION_MATRIX_SCOPE_AND_GATE_ADDENDUM.md",
+    "docs/reports/MASTER_COMPLETION_MATRIX_SCOPE_AND_GATE_ADDENDUM.json",
+    "docs/reports/PHASE_6C_3_8_16G_SOURCE_CONFLICT_RESOLUTION.json",
+    "docs/reports/PHASE_6C_3_8_17C_COLLOCATION_VIETNAMESE_GLOSS_COMPLETION.json"
+  ],
+  "backlogSummary": {
+    "initialTotal": 69,
+    "initialIpaHolds": 68,
+    "initialIpaHoldsByPriorPhase": {
+      "16D": 3,
+      "16E": 23,
+      "16F": 8,
+      "16G": 34
+    },
+    "initialCollocationDefects": 1,
+    "resolvedAndModifiedTotal": 13,
+    "resolvedAndModifiedIpa": 12,
+    "resolvedAndModifiedCollocations": 1,
+    "verifiedNoChangeIpa": 4,
+    "remainingIpaHolds": 52,
+    "remainingCollocationDefects": 0,
+    "reconciliationCheck": "12 + 4 + 52 = 68 IPA; 1 = 1 collocation; total = 69"
+  },
+  "modifiedRecords": [
+    {
+      "id": "cooling-n",
+      "shard": "data/vocabulary/C.json",
+      "priorPhase": "16D",
+      "field": "phonetic",
+      "before": { "uk": "/ˈku.lɪŋ/", "us": "/ˈku.lɪŋ/" },
+      "after": { "uk": "/ˈkuː.lɪŋ/", "us": "/ˈkuː.lɪŋ/" },
+      "defectType": "MISSING_VOWEL_LENGTH_MARK",
+      "source": "Cambridge Dictionary — cooling (UK/US: /ˈkuː.lɪŋ/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "cash-advance-n",
+      "shard": "data/vocabulary/C.json",
+      "priorPhase": "16G",
+      "field": "phonetic.uk",
+      "before": { "uk": "/kæʃ ədˈvæns/", "us": "/kæʃ ədˈvæns/" },
+      "after": { "uk": "/kæʃ ədˈvɑːns/", "us": "/kæʃ ədˈvæns/" },
+      "defectType": "US_VOWEL_IN_UK_TRANSCRIPTION",
+      "source": "Cambridge Dictionary — advance (UK: /ədˈvɑːns/, US: /ədˈvæns/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "criteria-n",
+      "shard": "data/vocabulary/C.json",
+      "priorPhase": "16G",
+      "field": "phonetic",
+      "before": { "uk": "/kraɪ.ˈtɪ.ri.ə/", "us": "/kraɪ.ˈtɪ.ri.ə/" },
+      "after": { "uk": "/kraɪˈtɪə.ri.ə/", "us": "/kraɪˈtɪr.i.ə/" },
+      "defectType": "MISPLACED_DOT_BEFORE_STRESS_AND_UK_US_VOWEL_MERGE",
+      "source": "Cambridge Dictionary — criteria (UK: /kraɪˈtɪə.ri.ə/, US: /kraɪˈtɪr.i.ə/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "customs-clearance-n",
+      "shard": "data/vocabulary/C.json",
+      "priorPhase": "16G",
+      "field": "phonetic.uk",
+      "before": { "uk": "/ˈkʌs.təmz ˈklɪr.əns/", "us": "/ˈkʌs.təmz ˈklɪr.əns/" },
+      "after": { "uk": "/ˈkʌs.təmz ˈklɪə.rəns/", "us": "/ˈkʌs.təmz ˈklɪr.əns/" },
+      "defectType": "US_RHOTIC_IN_UK_TRANSCRIPTION",
+      "source": "Cambridge Dictionary — customs clearance & shard sibling clearance-n (UK: /ˈklɪə.rəns/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "capacity-utilization-n",
+      "shard": "data/vocabulary/C.json",
+      "priorPhase": "16G",
+      "field": "phonetic",
+      "before": { "uk": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/", "us": "/kəˈpæs.ə.ti ˌju.tə.ləˈzeɪ.ʃən/" },
+      "after": { "uk": "/kəˈpæs.ə.ti ˌjuː.tɪ.laɪˈzeɪ.ʃən/", "us": "/kəˈpæs.ə.ti ˌjuː.t̬əl.əˈzeɪ.ʃən/" },
+      "defectType": "MISSING_VOWEL_LENGTH_MARK_AND_UK_US_VOWEL_MERGE",
+      "source": "Cambridge Dictionary — utilization (UK: /ˌjuː.tɪ.laɪˈzeɪ.ʃən/, US: /ˌjuː.t̬əl.əˈzeɪ.ʃən/) & sibling utilization-n",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "dispatching-n",
+      "shard": "data/vocabulary/D.json",
+      "priorPhase": "16D",
+      "field": "phonetic",
+      "before": { "uk": "/dɪ.ˈspæ.tʃɪŋ/", "us": "/dɪ.ˈspæ.tʃɪŋ/" },
+      "after": { "uk": "/dɪˈspætʃ.ɪŋ/", "us": "/dɪˈspætʃ.ɪŋ/" },
+      "defectType": "MISPLACED_DOT_BEFORE_STRESS_AND_AFFRICATE",
+      "source": "Cambridge Dictionary — dispatch / dispatching (UK/US: /dɪˈspætʃɪŋ/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "downtime-n",
+      "shard": "data/vocabulary/D.json",
+      "priorPhase": "17C",
+      "field": "collocations[1]",
+      "before": " minimize downtime",
+      "after": "minimize downtime (giảm thiểu thời gian ngừng hoạt động)",
+      "defectType": "LEADING_WHITESPACE_AND_MISSING_VI_GLOSS",
+      "source": "Phase 17C HOLD_ENGLISH_COLLOCATION_QUALITY; matches record tips text \"minimize downtime\"",
+      "sourceUrl": null
+    },
+    {
+      "id": "invoicing-n",
+      "shard": "data/vocabulary/I.json",
+      "priorPhase": "16E",
+      "field": "phonetic",
+      "before": { "uk": "/ˈɪn.ˌvɔɪ.sɪŋ/", "us": "/ˈɪn.ˌvɔɪ.sɪŋ/" },
+      "after": { "uk": "/ˈɪn.vɔɪ.sɪŋ/", "us": "/ˈɪnˌvɔɪ.sɪŋ/" },
+      "defectType": "MISPLACED_DOT_BEFORE_SECONDARY_STRESS_AND_UK_OVERSTRESS",
+      "source": "Cambridge Dictionary — invoicing (UK: /ˈɪnvɔɪsɪŋ/; GA secondary stress variant /ˈɪnˌvɔɪ.sɪŋ/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "itinerary-change-n",
+      "shard": "data/vocabulary/I.json",
+      "priorPhase": "16G",
+      "field": "phonetic.uk",
+      "before": { "uk": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/", "us": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/" },
+      "after": { "uk": "/aɪˈtɪn.ə.rə.ri tʃeɪndʒ/", "us": "/aɪˈtɪn.ə.rer.i tʃeɪndʒ/" },
+      "defectType": "US_RHOTIC_PATTERN_IN_UK_TRANSCRIPTION",
+      "source": "Cambridge Dictionary — itinerary (non-rhotic UK) & shard sibling itinerary-n (UK: /aɪˈtɪn.ə.rə.ri/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "pretax-adj",
+      "shard": "data/vocabulary/P.json",
+      "priorPhase": "16F",
+      "field": "phonetic.uk",
+      "before": { "uk": "/ˌpriˈtæks/", "us": "/ˌpriˈtæks/" },
+      "after": { "uk": "/ˌpriːˈtæks/", "us": "/ˌpriˈtæks/" },
+      "defectType": "MISSING_UK_VOWEL_LENGTH_MARK",
+      "source": "Cambridge Dictionary — pre-tax (UK: /ˌpriːˈtæks/) / pretax (US: /ˌpriˈtæks/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "revaluation-n",
+      "shard": "data/vocabulary/R.json",
+      "priorPhase": "16F",
+      "field": "phonetic",
+      "before": { "uk": "/riːˌvæljuːˈeɪ.ʃən/", "us": "/riːˌvæljuːˈeɪ.ʃən/" },
+      "after": { "uk": "/riːˌvæl.juˈeɪ.ʃən/", "us": "/riːˌvæl.juˈeɪ.ʃən/" },
+      "defectType": "EXTRANEOUS_UNSTRESSED_VOWEL_LENGTH_AND_SYLLABLE_DOTS",
+      "source": "Cambridge Dictionary — revaluation (UK/US: /riːˌvæl.juˈeɪ.ʃən/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "vested-adj",
+      "shard": "data/vocabulary/V.json",
+      "priorPhase": "16F",
+      "field": "phonetic",
+      "before": { "uk": "/ˈve.stɪd/", "us": "/ˈve.stɪd/" },
+      "after": { "uk": "/ˈves.tɪd/", "us": "/ˈves.tɪd/" },
+      "defectType": "MISPLACED_SYLLABLE_DOT",
+      "source": "Cambridge/Oxford conventions — vested (/ˈves.tɪd/) & shard sibling vest-v (/vest/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    },
+    {
+      "id": "warranty-claim-n",
+      "shard": "data/vocabulary/W.json",
+      "priorPhase": "16G",
+      "field": "phonetic.uk",
+      "before": { "uk": "/ˈwɔːr.ən.ti kleɪm/", "us": "/ˈwɔːr.ən.ti kleɪm/" },
+      "after": { "uk": "/ˈwɒr.ən.ti kleɪm/", "us": "/ˈwɔːr.ən.ti kleɪm/" },
+      "defectType": "US_RHOTIC_VOWEL_IN_UK_TRANSCRIPTION",
+      "source": "Cambridge Dictionary — warranty (UK: /ˈwɒr.ən.ti/, US: /ˈwɔːr.ən.t̬i/)",
+      "sourceUrl": "https://dictionary.cambridge.org/"
+    }
+  ],
+  "verifiedNoChangeRecords": [
+    { "id": "dining-n", "shard": "data/vocabulary/D.json", "priorPhase": "16D", "uk": "/ˈdaɪ.nɪŋ/", "us": "/ˈdaɪ.nɪŋ/", "basis": "Matches Cambridge/Oxford /ˈdaɪ.nɪŋ/" },
+    { "id": "financing-n", "shard": "data/vocabulary/F.json", "priorPhase": "16F", "uk": "/ˈfaɪ.næn.sɪŋ/", "us": "/ˈfaɪ.næn.sɪŋ/", "basis": "Accepted primary variant in Cambridge/Oxford" },
+    { "id": "groundskeeping-n", "shard": "data/vocabulary/G.json", "priorPhase": "16F", "uk": "/ˈɡraʊndzˌkiː.pɪŋ/", "us": "/ˈɡraʊndzˌkiː.pɪŋ/", "basis": "Matches Collins/Wiktionary /ˈɡraʊndzˌkiːpɪŋ/" },
+    { "id": "waybill-n", "shard": "data/vocabulary/W.json", "priorPhase": "16F", "uk": "/ˈweɪ.bɪl/", "us": "/ˈweɪ.bɪl/", "basis": "Matches Cambridge /ˈweɪ.bɪl/" }
+  ],
+  "remainingHoldsByCategory": {
+    "A_HOLD_SCHEMA_REPRESENTATION_MULTI_POS_HETERONYMS": {
+      "count": 11,
+      "ids": [
+        "advocate-vn", "affiliate-n", "aggregate-nv", "attribute-nv", "delegate-v", "discount-nv",
+        "estimate-nv", "increase-v", "refund-v", "update-nv", "upgrade-v"
+      ],
+      "reason": "Single phonetic object cannot represent distinct noun/verb stress patterns without schema and UI changes."
+    },
+    "B_HOLD_SOURCE_CONFLICT": {
+      "count": 3,
+      "ids": ["accounts-payable-n", "accounts-receivable-n", "pay-stub-n"],
+      "reason": "Prior Phase 16G source conflict / US-primary terminology (pay stub vs UK pay slip)."
+    },
+    "C_HOLD_NO_WRITTEN_IPA_COMPOUNDS": {
+      "count": 7,
+      "ids": [
+        "accrued-interest-n", "aisle-seat-n", "breakout-session-n", "bulk-discount-n",
+        "customs-declaration-n", "cycle-count-n", "packing-list-n"
+      ],
+      "reason": "No single standalone written IPA entry in learner dictionaries; current broad transcriptions show no confirmed phonetic defect."
+    },
+    "D_HOLD_NO_STANDALONE_ENTRY_COMPOUNDS": {
+      "count": 29,
+      "ids": [
+        "access-badge-n", "access-panel-n", "agenda-item-n", "applicant-pool-n",
+        "building-inspection-n", "building-maintenance-n", "cancellation-fee-n",
+        "connecting-flight-n", "consignment-agreement-n", "maintenance-log-n",
+        "packaging-line-n", "roof-leak-n",
+        "lease-agreement-n", "liquidated-damages-n", "preventive-maintenance-n",
+        "roof-inspection-n", "room-upgrade-n", "safety-inspection-n",
+        "seat-assignment-n", "severance-pay-n", "shipment-tracking-n",
+        "shuttle-bus-n", "site-inspection-n", "structural-damage-n",
+        "succession-planning-n", "system-backup-n", "tax-exemption-n",
+        "trade-agreement-n", "ventilation-system-n"
+      ],
+      "reason": "Multi-word compounds lacking standalone Cambridge/Oxford entries; preserved without fabricated edits."
+    },
+    "E_HOLD_RARE_DERIVATIVE_OR_INTERVOCALIC_R": {
+      "count": 2,
+      "ids": ["incurrence-n", "invoiceable-adj"],
+      "reason": "Rare business derivatives; incurrence-n retains intervocalic /r/ before /ə/ (valid in UK/US per OED/WordReference)."
+    },
+    "F_OUT_OF_SCOPE_OBSERVATIONS_NOT_MODIFIED": {
+      "note": "Not counted inside the 68 IPA HOLD backlog; documented for future workstreams.",
+      "staleAuditIssuePhoneticUkMissingCount": 1830,
+      "adjacentRecords": [
+        { "id": "warranty-n", "shard": "data/vocabulary/W.json", "observation": "UK=/ˈwɔːr.ən.ti/ (US rhotic vowel in UK; outside 68 HOLD list)" },
+        { "id": "noncompliance-n", "shard": "data/vocabulary/N.json", "observation": "UK=/ˌnɒn.kəm.ˈplaɪ.əns/, US=/ˌnɑn.kəm.ˈplaɪ.əns/ (stray dot before stress; outside 68 HOLD list)" }
+      ]
+    }
+  },
+  "checksums": {
+    "dataTreeSha256Before": "ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
+    "dataTreeSha256After": "8377ae43f5fa0243d78547422977bba31e7313a33eb0f0378b7bd6edce4755b5",
+    "vocabDirSha256Before": "5ab8c8f1f22bf7fae8716934f223a311d374b5d6b73a6367fcd07eb054d35cf1",
+    "vocabDirSha256After": "b74feb5961a64008135ff1a1f30a382c135f5077a2c9b21ebf35b284036c627c",
+    "manifestSha1Before": "90e793c2b9428a795f9ce92541e006f6622e764e",
+    "manifestSha1After": "b0557fef8e26c4d654833e6c2ae01dc6936481cb",
+    "manifestSha256Before": "a0f422243d8f8f9db045c83b97d31ffa0787154f5d2425e576a8d093cb59cd8c",
+    "manifestSha256After": "a5c6f8845dccd6e704a91cc4bb5ee41cbb28fece34125aefd728e4184d9621a6",
+    "modifiedShards": [
+      { "file": "data/vocabulary/C.json", "recordsModified": ["cooling-n", "cash-advance-n", "criteria-n", "customs-clearance-n", "capacity-utilization-n"], "sha1Before": "b36f6f121f1920858de4de08a8639904c7cf2c60", "sha1After": "a10e710bd222b560ab523c36fa67d68b22bfd90c", "sha256Before": "d81b6667799e0cc26921e2a560056a56355f146961d8c7c392f8a3b7f378d502", "sha256After": "ee68a75ee63b874c92e427cdf9183d9d25ac495451fed007cd5d3cb71cc64bf0", "bytesBefore": 481701, "bytesAfter": 481716 },
+      { "file": "data/vocabulary/D.json", "recordsModified": ["dispatching-n", "downtime-n"], "sha1Before": "624f620b1278415520347a51440f78daecaa5001", "sha1After": "c78cfc4ed9eb012e5e48755f497a6c275a3938ae", "sha256Before": "9024e4edb60f959119ba35c5899f5faba0aad9b9264bca1a7443595dec064c4a", "sha256After": "2277920672e6e14a740b68027750db59cd0dd116638658af6f9f0d16a4a62178", "bytesBefore": 272708, "bytesAfter": 272757 },
+      { "file": "data/vocabulary/I.json", "recordsModified": ["invoicing-n", "itinerary-change-n"], "sha1Before": "9018e638c780c70775b0dbdf0d1a84ead6ffb379", "sha1After": "d30401d046c54b433e088dda8ceb0130a636ec4a", "sha256Before": "d04d5db861dae2e4d70ab518d775c6f4172bd7a5f3e23f0cf2206ec7302e7094", "sha256After": "6eb5d0911516c7d9c057d7ea7ba8037bc41ab4a5094eadeaae17ce2d5ec8abb7", "bytesBefore": 170907, "bytesAfter": 170905 },
+      { "file": "data/vocabulary/P.json", "recordsModified": ["pretax-adj"], "sha1Before": "c14f3f703c50215c8040d5005d9cbe0eae783dce", "sha1After": "9dda9e722ec04e682c19851ca37ca3f403dcf573", "sha256Before": "65f642aa964efe26743d51e98ff15d2a4a36fbb792b83832c3080dcbe394a101", "sha256After": "311f6429e42fa68f43ad0e585df2e61cdde7cc53b12f3fcfc2c4ec65dbc71556", "bytesBefore": 233813, "bytesAfter": 233815 },
+      { "file": "data/vocabulary/R.json", "recordsModified": ["revaluation-n"], "sha1Before": "a42c32cb07191b321f63afe33ba334af41a7b4d1", "sha1After": "d79d9cd1b44fe9397899a483cf41c14b5bac8985", "sha256Before": "141fc5a3e5b631398460b2f6066712356f9b09491c6ac8071468323efe08f87a", "sha256After": "a773ebc5cda34808953bc8baa364a4d9a40009589edad066566f143b93219c82", "bytesBefore": 251459, "bytesAfter": 251457 },
+      { "file": "data/vocabulary/V.json", "recordsModified": ["vested-adj"], "sha1Before": "3b6bc28143a9794c63c64869c7579fd7fbccecbd", "sha1After": "b2631fe94094e5922d689d370e6f00ca6c8bf39b", "sha256Before": "a4559012e8e5c60d45f63bfa44fd35887d1b9e4d957d9d7af6f18cec3c4cd4ad", "sha256After": "926b44a0ec7dd5c702879efc1f320232d895076cdcfcfd0444603e81cf43cc3c", "bytesBefore": 58927, "bytesAfter": 58927 },
+      { "file": "data/vocabulary/W.json", "recordsModified": ["warranty-claim-n"], "sha1Before": "b09c7990784f45756700e7d01b6520f4da70a50c", "sha1After": "ef852e8256b69674414248e8f127636eb781bc68", "sha256Before": "581ea807f2a1960cf9bc1c07eb93437750f5b8b3dae55639b535bc8cd0d37ec6", "sha256After": "2040334c85127a81982d72a45e3116fb82da6698fd8b8bc217fd0062b08189fb", "bytesBefore": 70794, "bytesAfter": 70792 }
+    ],
+    "protectedBaselinesUnchanged": {
+      "data/grammar": "ced8f40a0bd95f7a695896348ba46eb90b1e64b245f6d2c687f723d4225acd57",
+      "data/readings": "8517c0bf6899275af445046969dcc43b13bc5bf1bb9a468fdff5c1df05dde551",
+      "data/listening": "495c26741a8285678c7999d17aef13239cb08cc6de92d18fe813f4ce0a548fc1",
+      "data/practice": "ce2b4930dd0b0fe7a3dd610c2cb6146c61dc4b75a28448e12866a43e4b06c361",
+      "assets/listening": "e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    }
+  },
+  "qaGuardFilesUpdated": [
+    "qa/verify_data_integrity.mjs",
+    "qa/test_phase6a_part5.mjs",
+    "qa/test_phase6b1_reading_pilot.mjs",
+    "qa/test_phase6b2_reading_batch1.mjs",
+    "qa/test_phase6b3_reading_batch2.mjs",
+    "qa/test_phase6b4_reading_batch3.mjs",
+    "qa/test_phase6b5_reading_batch4.mjs",
+    "qa/test_phase6b6_reading_batch5.mjs",
+    "qa/test_phase6b7_reading_final.mjs",
+    "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+    "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs"
+  ],
+  "invariants": {
+    "totalRecords": 2454,
+    "uniqueIds": 2454,
+    "totalSenses": 2619,
+    "multiSenseCoverage": "158/158",
+    "ipaSyntaxErrors": 0,
+    "missingCefrLevel": 0,
+    "missingMeaningVi": 0,
+    "missingDefinitionEn": 0,
+    "collocationWhitespaceDefects": 0,
+    "preservedDuplicatePairs": [
+      ["per-diem-n", "perdiem-n"],
+      ["non-compliance-n", "noncompliance-n"],
+      ["non-compliant-adj", "noncompliant-adj"]
+    ],
+    "manifestEntries": 91,
+    "manifestMatches": 91,
+    "manifestSelfExcluded": true,
+    "swCacheVersionUnchanged": "toeic-workspace-shell-v2.96.18-r30"
+  },
+  "verification": {
+    "build": "PASS",
+    "lint": "PASS (runtimeFilesChecked=28, qaFilesChecked=75, coreJsonChecked=5, warnings=0, errors=0)",
+    "verifyDataIntegrity": "PASS (count=92, matches=91/91, audio=13)",
+    "qaSuitesRunAndPassed": [
+      "qa/verify_data_integrity.mjs",
+      "qa/test_phase5_vocabulary.mjs",
+      "qa/test_phase6a_part5.mjs",
+      "qa/test_phase6b1_reading_pilot.mjs",
+      "qa/test_phase6b2_reading_batch1.mjs",
+      "qa/test_phase6b3_reading_batch2.mjs",
+      "qa/test_phase6b4_reading_batch3.mjs",
+      "qa/test_phase6b5_reading_batch4.mjs",
+      "qa/test_phase6b6_reading_batch5.mjs",
+      "qa/test_phase6b7_reading_final.mjs",
+      "qa/test_phase6c2a_listening_p0.mjs",
+      "qa/test_phase6c3_8_7_staging_and_ci_integrity.mjs",
+      "qa/test_phase6c3_8_8_responsive_zoom_policy.mjs",
+      "qa/test_data_cache_update.mjs",
+      "qa/test_storage_integrity.mjs",
+      "qa/test_quality_corrections.mjs"
+    ],
+    "historicalSnapshotNote": "qa/test_phase6c3_8_14b_multi_sense_example_batch2.mjs (not in npm run qa) still asserts legacy 2,550 examples vs current 2,620; unchanged."
+  },
+  "governance": {
+    "ownerApprovalStatus": "MISSING",
+    "releaseEligible": "MISSING",
+    "independentHumanReview": "NOT_TESTED",
+    "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+    "auditStatusChanged": false
+  }
+}
