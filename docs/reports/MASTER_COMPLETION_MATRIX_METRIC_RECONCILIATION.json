@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-02T00:05:00-08:00",
+  "audit_mode": "STRICT_READ_ONLY",
+  "target_branch": "main",
+  "baseline": {
+    "appVersion": "2.96.18",
+    "serviceWorker": "toeic-workspace-shell-v2.96.18-r30",
+    "shellAssetsCount": 39,
+    "manifestVersion": "2.96.6",
+    "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+    "hasGitDir": false,
+    "listeningReleaseGate": "LOCKED",
+    "originalReportsPreserved": [
+      "docs/reports/MASTER_COMPLETION_MATRIX.md",
+      "docs/reports/MASTER_COMPLETION_MATRIX.json"
+    ]
+  },
+  "official_status": {
+    "official_overall_percentage": null,
+    "official_statement": "OFFICIAL OVERALL COMPLETION PERCENTAGE: NOT YET ESTABLISHED.",
+    "implementation_complete": "PARTIAL",
+    "learning_ready": false,
+    "share_ready": false,
+    "release_ready": false
+  },
+  "combined_4253_6963_audit": {
+    "numerator": 4253,
+    "denominator": 6963,
+    "arithmetic_pct": 61.08,
+    "rounded_pct": 61.1,
+    "verdict": "INVALID_FOR_OVERALL_PROGRESS",
+    "part5_share_of_denominator_pct": 56.0,
+    "part5_share_of_numerator_pct": 91.6,
+    "listening_331_includes_reserve": true,
+    "listening_reserve_included": 91,
+    "reading_reserve_excluded": 22,
+    "reasons": [
+      "Non-homogeneous unit addition (headwords + lessons + single Part 5 questions + Reading passages + Listening passages)",
+      "Part 5 dominates 56.0% of denominator and 91.6% of numerator, masking 0% Listening and 10.9% Vocab",
+      "Asymmetric reserve policy (Reading excludes 22 reserve; Listening includes 91 reserve)",
+      "Non-equivalent editorialStatus semantics across AI-enriched, legacy-verified, and raw-missing datasets"
+    ]
+  },
+  "reconciled_inconsistencies": [
+    { "id": "REC-01", "topic": "4253 / 6963 mixed aggregate", "classification": "INVALID_FOR_OVERALL_PROGRESS", "detail": "Reproducible arithmetically (61.08%) but semantically invalid; not replaced by another mixed aggregate" },
+    { "id": "REC-02", "topic": "Vocab duplicate headwords (CF-02)", "classification": "FACTUAL_ERROR", "detail": "Original claimed 1 pair (per diem). Normalized punctuation-stripped scan confirms all 3 pairs still exist: noncompliance, noncompliant, perdiem" },
+    { "id": "REC-03", "topic": "Reading 65 missing QIDs (REM-P1-03)", "classification": "OVERSTATED_ACTIVE_RISK", "detail": "qDupIdCount = 0; 65/65 missing QIDs belong to archived-reading-part5 (13x5). Active 635/635 and reserve 110/110 QIDs are 100% unique" },
+    { "id": "REC-04", "topic": "Grammar overrides double-counting risk", "classification": "AMBIGUOUS_COUNTING", "detail": "curatedLessonsCount = 18 includes 12 toeic-part5-* + 6 non-Part5 (90 items total); questionPatchLessonsCount = 71 (124 items); clonedSignaturesCount = 7" },
+    { "id": "REC-05", "topic": "placementSubmit() persistence", "classification": "STALE_EVIDENCE", "detail": "Live assets/js/modules/content.js:363-371 calls savePlacement() persisting ctx.progress.placement to IndexedDB" },
+    { "id": "REC-06", "topic": "19/21 core modules & Part 5 location", "classification": "DENOMINATOR_SCOPE_ERROR", "detail": "DEC-004 objective-evidence engine is OPTIONAL_OUT_OF_SCOPE (unapproved). Reconciled core = 20 capabilities (18 IMPLEMENTED, 2 IMPLEMENTED_PARTIAL). practicePart5Active() loads inside learn.js (#/mocktest), not #/reading/#grammar" },
+    { "id": "REC-07", "topic": "28/28 QA = 100% automated QA", "classification": "OVERBROAD_COVERAGE_LABEL", "detail": "28 commands in package.json; 72 total test scripts on disk (run_qa.mjs + 71 test_*.mjs); 44 test_*.mjs not wired into package.json" },
+    { "id": "REC-08", "topic": "Listening omitted governance fields", "classification": "OMITTED_GOVERNANCE_FIELDS", "detail": "Added reviewStatus (16 reserve/321 MISSING), mockExamEligibility (19 excluded/318 MISSING), photoSourceType (8 licensed-stock/4 ai-generated), Q & segment status splits" },
+    { "id": "REC-09", "topic": "Part 5 status split", "classification": "MINOR_POOL_CONFLATION", "detail": "Both missing optExp4/tip items are archived-duplicate; active 3897/3897 have 100% core fields. Missing contentSource = 2441 active approved + 2 archived" },
+    { "id": "REC-10", "topic": "Vocab synonyms/antonyms location", "classification": "SCHEMA_CLARIFIED", "detail": "synonyms (461) and antonyms (220) live on senses[], word_family (331) on top-level" }
+  ],
+  "datasets": {
+    "vocabulary": {
+      "files": 26,
+      "archivalBatchFiles": 39,
+      "archivalBatchWords": 996,
+      "headwords": 2454,
+      "uniqueIds": 2454,
+      "uniqueHeadwordsExact": 2453,
+      "uniqueHeadwordsNormalized": 2451,
+      "duplicateNormalizedPairs": [
+        { "key": "noncompliance", "ids": ["non-compliance-n", "noncompliance-n"] },
+        { "key": "noncompliant", "ids": ["non-compliant-adj", "noncompliant-adj"] },
+        { "key": "perdiem", "ids": ["per-diem-n", "perdiem-n"] }
+      ],
+      "senses": { "total": 2619, "meaning_vi": 2619, "definition_en": 2619, "pos": 2619, "multiSenseWords": 158 },
+      "examples": { "total": 2620, "withVi": 2620, "wordsCovered": 2454 },
+      "ipa": { "uk": 2454, "us": 2454, "ukEqUs": 1137, "missingBoth": 0, "phase16gHold": 68 },
+      "collocations": { "total": 5611, "withInlineVi": 5610, "holdTrim": ["downtime-n[1]: ' minimize downtime'"] },
+      "otherFields": { "verb_forms": 717, "cefr_level": 2454, "level_basis": 1973, "topics": 2454, "tips": 2454, "word_family": 331, "synonyms_on_senses": 461, "antonyms_on_senses": 220 },
+      "auditStatus": { "VERIFIED_COMPLETE": 284, "VERIFIED_IPA_CAMBRIDGE": 70, "NEEDS_REVIEW": 2100 },
+      "editorialStatus": { "approved": 267, "MISSING": 2187 },
+      "ownerApprovalStatus": { "MISSING": 2454 },
+      "releaseEligible": { "MISSING": 2454 },
+      "auditDate": { "MISSING": 2454 },
+      "crossTab": {
+        "VERIFIED_COMPLETE|approved|MISSING": 267,
+        "VERIFIED_COMPLETE|MISSING|MISSING": 17,
+        "VERIFIED_IPA_CAMBRIDGE|MISSING|MISSING": 70,
+        "NEEDS_REVIEW|MISSING|MISSING": 2100
+      }
+    },
+    "grammar": {
+      "lessons": 154,
+      "uniqueLessonIds": 154,
+      "contentBatch": { "batch-025-grammar-expansion": 9, "MISSING": 145 },
+      "lessonFields": { "formula": 154, "examples": 154, "tips": 154, "contentSource": 17 },
+      "questions": { "total": 1078, "uniqueIds": 1078, "explanation": 1078, "choiceExplanations4Opt": 659, "grammarRule": 659, "cefr": 659, "tip": 834 },
+      "exercises": { "total": 169, "uniqueIds": 169, "with4Choices": 169, "explanation": 169, "choiceExplanations4Opt": 0 },
+      "runtimeOverrides": { "curatedLessonsTotal": 18, "curatedPart5Subset": 12, "curatedNonPart5Subset": 6, "curatedTotalItems": 90, "questionPatchLessons": 71, "questionPatchItems": 124, "clonedSignaturesCount": 7 },
+      "rawStatus": {
+        "editorialStatus": { "MISSING": 154 },
+        "auditStatus": { "MISSING": 154 },
+        "ownerApprovalStatus": { "MISSING": 154 },
+        "releaseEligible": { "MISSING": 154 },
+        "questionEditorialStatus": { "MISSING": 1078 },
+        "questionOwnerApprovalStatus": { "MISSING": 1078 }
+      }
+    },
+    "part5": {
+      "total": 4003,
+      "uniqueIds": 4003,
+      "active": 3897,
+      "archivedDuplicate": 106,
+      "activeFields": { "answerIndex": 3897, "explanation": 3897, "translationVi": 3897, "optionExplanations4Opt": 3897, "singleAnswerReason": 3897, "tip": 3897, "contentSource": 1456 },
+      "archivedFields": { "answerIndex": 106, "explanation": 106, "translationVi": 106, "optionExplanations4Opt": 104, "singleAnswerReason": 104, "tip": 104, "contentSource": 104 },
+      "editorialStatus": { "verified": 508, "approved": 3389, "archived-duplicate": 106 },
+      "auditStatus": { "MISSING": 4003 },
+      "ownerApprovalStatus": { "MISSING": 4003 },
+      "releaseEligible": { "MISSING": 4003 }
+    },
+    "reading": {
+      "revision": "2.96.18-r8",
+      "totalPassages": 162,
+      "activePassages": 127,
+      "reservePassages": 22,
+      "archivedPassages": 13,
+      "totalQuestions": 810,
+      "activeQuestions": 635,
+      "reserveQuestions": 110,
+      "archivedQuestions": 65,
+      "uniqueQIds": 745,
+      "duplicateQIds": 0,
+      "missingQIds": 65,
+      "missingQIdsLocation": { "archived-reading-part5": 65 },
+      "activeOptExp4": 445,
+      "activeSingleAnswerReason": 445,
+      "activeEvidence": 230,
+      "reserveEvidence": 87,
+      "docShape": { "single_text": 132, "docs:1": 13, "docs:2": 12, "docs:3": 5 },
+      "editorialStatus": { "verified": 12, "approved": 77, "internal-editorial-reviewed": 10, "MISSING": 28, "reserve-pending-independent-review": 22, "archived-reading-part5": 13 },
+      "auditStatus": { "MISSING": 162 },
+      "ownerApprovalStatus": { "MISSING": 162 },
+      "releaseEligible": { "MISSING": 162 },
+      "questionEditorialStatus": { "MISSING": 810 }
+    },
+    "listening": {
+      "revision": "2.96.8",
+      "releaseGate": "LOCKED",
+      "totalPassages": 337,
+      "nonArchivedPassages": 331,
+      "includesReserveIn331": true,
+      "byPart": { "Part 1": 12, "Part 2": 145, "Part 3": 96, "Part 4": 84 },
+      "editorialStatus": { "reserve-pending-independent-review": 91, "MISSING": 240, "archived-duplicate": 6 },
+      "reviewStatus": { "reserve-pending-independent-review": 16, "MISSING": 321 },
+      "mockExamEligibility": { "excluded-until-independent-review": 19, "MISSING": 318 },
+      "questions": { "total": 710, "reserve": 195, "MISSING": 507, "archived-duplicate": 8, "explanation": 710, "optionExplanations4Opt": 0, "mockEligibleFalse": 15 },
+      "segments": { "total": 647, "reserve": 194, "MISSING": 447, "archived-duplicate": 6 },
+      "media": { "authenticAudioRecordings": 0, "part1Photos": 12, "licensedStock": 8, "aiGenerated": 4 },
+      "auditStatus": { "MISSING": 337 },
+      "ownerApprovalStatus": { "MISSING": 337 },
+      "releaseEligible": { "MISSING": 337 },
+      "runtimeInventory": { "total": 337, "releaseEligible": 0, "approved": 0, "verified": 0, "reserve": 91, "missing": 240, "quarantined": 6, "other": 0 }
+    }
+  },
+  "governance_reconciliation": {
+    "product_scope_decisions": { "decided_or_scoped": 6, "open": 5, "total": 11, "pct": 54.5, "open_ids": ["DEC-001", "DEC-003", "DEC-004", "DEC-005", "DEC-006"] },
+    "content_policy_approvals": ["DEC-009 (19/20 Grammar pilot overrides, 2026-12-21)", "DEC-011 (50 Grammar Batch 1 overrides, 2026-12-23)"],
+    "individual_record_owner_approval_live_json_pct": 0.0,
+    "human_content_review_non_ai": { "grammar_decision_log_overrides": 69, "vocab_reading_listening_ledgers": 0 },
+    "independent_human_review_pct": 0.0,
+    "physical_device_listening_acceptance": { "passed": 0, "total_tts_targets": 14, "pct": 0.0 },
+    "release_eligibility_listening_pct": 0.0
+  },
+  "module_inventory": {
+    "approved_core_total": 20,
+    "implemented": 18,
+    "implemented_partial": 2,
+    "not_implemented": 0,
+    "optional_out_of_scope": 4,
+    "approved_core_pct": 90.0,
+    "if_dec004_added_to_core_pct": 85.7,
+    "modules": [
+      { "id": 1, "name": "Dashboard", "status": "IMPLEMENTED", "route": "#/dashboard" },
+      { "id": 2, "name": "Dictionary search/filter", "status": "IMPLEMENTED", "route": "#/dictionary" },
+      { "id": 3, "name": "Vocabulary detail", "status": "IMPLEMENTED", "route": "#/word" },
+      { "id": 4, "name": "Flashcards", "status": "IMPLEMENTED", "route": "#/flashcards" },
+      { "id": 5, "name": "Review Bank & SRS", "status": "IMPLEMENTED", "route": "#/review" },
+      { "id": 6, "name": "Grammar & Quiz", "status": "IMPLEMENTED", "route": "#/grammar" },
+      { "id": 7, "name": "Reading (Parts 6/7)", "status": "IMPLEMENTED", "route": "#/reading" },
+      { "id": 8, "name": "Part 5 Practice Bank (in Mock Test)", "status": "IMPLEMENTED", "route": "#/mocktest" },
+      { "id": 9, "name": "Learning Path CEFR & Diagnostic", "status": "IMPLEMENTED", "route": "#/roadmap" },
+      { "id": 10, "name": "Onboarding", "status": "IMPLEMENTED", "route": "#/welcome" },
+      { "id": 11, "name": "Profile & Settings", "status": "IMPLEMENTED", "route": "#/settings" },
+      { "id": 12, "name": "Data Management / Backup / SHA-1", "status": "IMPLEMENTED", "route": "#/data" },
+      { "id": 13, "name": "Robot Buddy", "status": "IMPLEMENTED", "route": "#/buddy" },
+      { "id": 14, "name": "Navigation & Dirty-Route Guards", "status": "IMPLEMENTED", "route": "router.js" },
+      { "id": 15, "name": "Notifications / Modals / Loading Lock", "status": "IMPLEMENTED", "route": "ui layer" },
+      { "id": 16, "name": "Offline App Shell / PWA / SWR", "status": "IMPLEMENTED", "route": "sw.js r30" },
+      { "id": 17, "name": "Progress Store & Normalization", "status": "IMPLEMENTED", "route": "data/store.js, progress.js" },
+      { "id": 18, "name": "Evaluation / Skill Summary", "status": "IMPLEMENTED", "route": "data/evaluation.js" },
+      { "id": 19, "name": "Listening", "status": "IMPLEMENTED_PARTIAL", "route": "#/listening", "gap": "0 authentic audio; LOCKED; 14 device TTS tests pending" },
+      { "id": 20, "name": "Mock Test", "status": "IMPLEMENTED_PARTIAL", "route": "#/mocktest", "gap": "Listening section locked until gate opens" },
+      { "id": "OPT-1", "name": "Objective-Evidence Scoring (DEC-004)", "status": "OPTIONAL_OUT_OF_SCOPE", "gap": "NEEDS_PRODUCT_DECISION; not approved core" },
+      { "id": "OPT-2", "name": "Speaking", "status": "OPTIONAL_OUT_OF_SCOPE", "route": "#/speaking" },
+      { "id": "OPT-3", "name": "Writing", "status": "OPTIONAL_OUT_OF_SCOPE", "route": "#/writing" },
+      { "id": "OPT-4", "name": "IELTS Bridge", "status": "OPTIONAL_OUT_OF_SCOPE", "route": "data/ielts/" }
+    ]
+  },
+  "qa_and_platform": {
+    "package_json_qa_registered": 28,
+    "package_json_qa_passed": 28,
+    "package_json_qa_pass_rate_pct": 100.0,
+    "disk_test_scripts_total": 72,
+    "disk_test_scripts_not_in_package_json": 44,
+    "disk_test_wiring_pct": 38.9,
+    "requirement_test_coverage_pct": null,
+    "browser_engines": { "chromium_headless": "PASS", "webkit": "BLOCKED", "firefox": "BLOCKED", "edge": "NOT_TESTED", "ratio": "1 / 4", "pct": 25.0 },
+    "real_device_cases": { "passed": 0, "total": 18, "pct": 0.0 },
+    "screen_reader_testing": "NOT_TESTED",
+    "human_visual_acceptance": { "passed": 0, "routes": 14, "pct": 0.0 }
+  },
+  "progress_model_11_indicators": [
+    { "id": 1, "name": "CONTENT_IMPLEMENTATION", "unit": "native records", "value_pct": null, "note": "Structural presence only; no approved target count" },
+    { "id": 2, "name": "CONTENT_STRUCTURAL_VALIDATION", "unit": "files / manifest entries", "numerator": 91, "denominator": 91, "value_pct": 100.0, "confidence": "HIGH" },
+    { "id": 3, "name": "CONTENT_QUALITY_VERIFICATION", "unit": "equal-weight 5-dataset mean", "value_pct": 48.4, "strict_raw_editorial_pct": 36.2, "confidence": "HIGH" },
+    { "id": 4, "name": "HUMAN_REVIEW", "unit": "formal non-AI dataset ledgers", "numerator": 0, "denominator": 5, "value_pct": 0.0, "confidence": "HIGH" },
+    { "id": 5, "name": "INDEPENDENT_REVIEW", "unit": "independent signed ledgers", "numerator": 0, "denominator": 5, "value_pct": 0.0, "confidence": "HIGH" },
+    { "id": 6, "name": "OWNER_APPROVAL", "unit": "live JSON ownerApprovalStatus", "numerator": 0, "denominator": 5, "value_pct": 0.0, "confidence": "HIGH" },
+    { "id": 7, "name": "CORE_RUNTIME_IMPLEMENTATION", "unit": "approved core capabilities", "numerator": 18, "denominator": 20, "value_pct": 90.0, "confidence": "HIGH" },
+    { "id": 8, "name": "AUTOMATED_QA", "unit": "registered package.json commands", "numerator": 28, "denominator": 28, "value_pct": 100.0, "wired_of_72_disk_pct": 38.9, "confidence": "HIGH" },
+    { "id": 9, "name": "BROWSER_COMPATIBILITY", "unit": "browser engines", "numerator": 1, "denominator": 4, "value_pct": 25.0, "confidence": "HIGH" },
+    { "id": 10, "name": "REAL_DEVICE_ACCEPTANCE", "unit": "physical-device test cases", "numerator": 0, "denominator": 18, "value_pct": 0.0, "confidence": "HIGH" },
+    { "id": 11, "name": "DEPLOYMENT_READINESS", "unit": "current-snapshot Git/CI/Deploy gates", "numerator": 0, "denominator": 5, "value_pct": 0.0, "confidence": "HIGH" }
+  ],
+  "approved_weights": null,
+  "proposed_weights_for_owner_review": {
+    "status": "PROPOSED_NOT_OFFICIAL",
+    "data_quality_eq5": 35,
+    "core_runtime_implementation": 25,
+    "human_and_owner_governance": 15,
+    "ui_ux_responsive_and_a11y": 10,
+    "automated_qa_and_pwa": 5,
+    "cross_browser_device_cicd": 10,
+    "sum": 100
+  },
+  "sensitivity_analysis_provisional_only": {
+    "official": false,
+    "inputs": {
+      "equalContentQuality": 48.42,
+      "equalStrictEditorial": 36.19,
+      "runtime_18_of_20": 90.0,
+      "humanOwner": 0.0,
+      "uiA11y_6_of_9": 66.67,
+      "autoQaPkg_28_of_28": 100.0,
+      "autoQaDisk_28_of_72": 38.89,
+      "xplatCiCd_mean3": 8.33
+    },
+    "scenarios": [
+      { "id": "A", "name": "Proposed Balanced", "weights": [35, 25, 15, 10, 5, 10], "dq_pct": 48.42, "qa_pct": 100.0, "provisional_pct": 51.9 },
+      { "id": "B", "name": "Strict Governance / Release-Gate", "weights": [25, 15, 30, 5, 5, 20], "dq_pct": 36.19, "qa_pct": 38.89, "provisional_pct": 29.5 },
+      { "id": "C", "name": "Engineering / Implementation-Heavy", "weights": [20, 40, 5, 15, 10, 10], "dq_pct": 48.42, "qa_pct": 100.0, "provisional_pct": 66.5 },
+      { "id": "D", "name": "Content-First", "weights": [50, 20, 15, 5, 5, 5], "dq_pct": 48.42, "qa_pct": 100.0, "provisional_pct": 51.0 },
+      { "id": "E", "name": "Balanced + Strict Raw editorialStatus", "weights": [35, 25, 15, 10, 5, 10], "dq_pct": 36.19, "qa_pct": 100.0, "provisional_pct": 47.7 }
+    ],
+    "spread_percentage_points": 37.0
+  },
+  "remaining_work_register": [
+    { "workstream": "Git / CI / Deployment Verification", "priority": "P0", "remaining": "5 gates", "humanReviewer": false, "ownerDecision": true, "realDevice": false },
+    { "workstream": "Listening Human Review & Audio Decision", "priority": "P1", "remaining": "42 pilot / 86 Qs / 14 TTS (337 gate)", "humanReviewer": true, "ownerDecision": true, "realDevice": true },
+    { "workstream": "Browser & Physical-Device Acceptance", "priority": "P1", "remaining": "3 engines + 18 device cases + screen reader", "humanReviewer": true, "ownerDecision": false, "realDevice": true },
+    { "workstream": "Vocabulary Correctness & Enrichment", "priority": "P1/P2", "remaining": "68 IPA HOLD + 3 dup pairs + 1 colloc trim + 2100 NEEDS_REVIEW", "humanReviewer": true, "ownerDecision": true, "realDevice": false },
+    { "workstream": "Grammar Pedagogical Quality", "priority": "P2", "remaining": "419 quiz Qs + 169 ex 4-opt + pilot #4 stem + 6 Batch 1 subs", "humanReviewer": true, "ownerDecision": true, "realDevice": false },
+    { "workstream": "Reading Content & Identity", "priority": "P2", "remaining": "28 MISSING + 10 internal + 22 reserve + 65 archived missing QIDs", "humanReviewer": true, "ownerDecision": true, "realDevice": false },
+    { "workstream": "Part 5 Explanation & Provenance", "priority": "P3", "remaining": "2441 active missing contentSource + ownerApprovalStatus", "humanReviewer": false, "ownerDecision": true, "realDevice": false },
+    { "workstream": "Runtime Scoring & Deferred Decisions", "priority": "P3", "remaining": "DEC-004, DEC-003, DEF-A11Y-003, OBS-A11Y-004/005", "humanReviewer": false, "ownerDecision": true, "realDevice": false }
+  ],
+  "limitations": [
+    "No owner-approved global weighting model exists (official_overall_percentage = null)",
+    "No approved master target count exists per content library",
+    "LOCAL_GIT_UNAVAILABLE in container",
+    "No requirement-to-test traceability matrix exists",
+    "Listening remains LOCKED with 0 authentic audio files",
+    "WebKit/Firefox binaries absent and 0 real-device tests executed"
+  ]
+}
