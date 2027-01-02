@@ -75,7 +75,7 @@
       ],
       "questions": [
         { "id": "test-ielts-q21", "questionType": "MULTIPLE_CHOICE", "prompt": "What do the students decide to revise first?", "choices": ["Literature review", "Survey questions", "Budget"], "answerIndex": 1 },
-        { "id": "test-ielts-q22", "questionType": "MULTIPLE_CHOICE", "prompt": "What concern does the tutor raise?", "choices": ["Sample size", "Font size", "Printing cost"], "answerIndex": 0 },
+        { "id": "test-ielts-q22", "questionType": "MULTIPLE_CHOICE_MULTI", "prompt": "Which TWO concerns does the tutor raise?", "choices": ["Sample size", "Font size", "Consent verification", "Printing cost", "Slide colour"], "acceptedAnswers": ["A", "C"], "acceptedIndices": [0, 2], "maxSelections": 2 },
         { "id": "test-ielts-q23", "questionType": "TABLE_COMPLETION", "prompt": "Town A response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["120"] },
         { "id": "test-ielts-q24", "questionType": "TABLE_COMPLETION", "prompt": "Town B response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["95"] },
         { "id": "test-ielts-q25", "questionType": "TABLE_COMPLETION", "prompt": "Town C response count:", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["140"] },
@@ -106,7 +106,7 @@
         { "id": "test-ielts-q35", "questionType": "NOTE_COMPLETION", "prompt": "Drought-resistant species studied:", "wordLimit": 2, "acceptedAnswers": ["silver maple"] },
         { "id": "test-ielts-q36", "questionType": "NOTE_COMPLETION", "prompt": "Sensor measurement interval:", "wordLimit": 2, "acceptedAnswers": ["ten minutes", "10 minutes"] },
         { "id": "test-ielts-q37", "questionType": "NOTE_COMPLETION", "prompt": "Biggest maintenance cost:", "wordLimit": 1, "acceptedAnswers": ["irrigation"] },
-        { "id": "test-ielts-q38", "questionType": "SENTENCE_COMPLETION", "prompt": "Cities with higher canopy cover also report lower ______ bills.", "wordLimit": 1, "acceptedAnswers": ["cooling", "energy"] },
+        { "id": "test-ielts-q38", "questionType": "SUMMARY_COMPLETION", "summaryContext": "Complete the summary below. Write ONE WORD ONLY for each answer. Cities with denser tree canopy cover experience lower summer energy bills and fewer extreme heat events.", "prompt": "Cities with higher canopy cover also report lower ______ bills.", "wordLimit": 1, "acceptedAnswers": ["cooling", "energy"] },
         { "id": "test-ielts-q39", "questionType": "SENTENCE_COMPLETION", "prompt": "Data collection continued for ______ consecutive summers.", "wordLimit": 1, "allowNumbers": true, "acceptedAnswers": ["five", "5"] },
         { "id": "test-ielts-q40", "questionType": "SENTENCE_COMPLETION", "prompt": "Final policy report will be published in ______.", "wordLimit": 1, "acceptedAnswers": ["November"] }
       ]

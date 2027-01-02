@@ -1,99 +1,98 @@
-# TOEIC LISTENING PLAYBACK CORRECTION + IELTS-READY ARCHITECTURE
+# TOEIC Listening Playback Correction + IELTS-Ready Architecture — Hardening Closeout
 
-**STATUS:** `IMPLEMENTED_AND_AUTOMATED_TESTED`  
-**DATE:** `2027-01-01`  
-**LISTENING RELEASE GATE:** `LOCKED` (`OWNER_APPROVAL_PENDING`)  
-**HUMAN VERIFICATION:** `NOT_COMPLETED` (headless container has `0` English TTS voices)  
-**GIT:** `LOCAL_GIT_UNAVAILABLE`
-
----
-
-## 1. Status Breakdown
-
-- **IMPLEMENTED:** 3-layer Core Playback Engine, isolated `TOEIC_LISTENING` and `IELTS_LISTENING` profiles, 9-type IELTS + TOEIC question renderer, original ~1-min General Directions, original Part 1 Example image, Part 2 example removed from playback (preserved in data), dynamic Part 1–4 numbering and metadata-driven Part 4 `talkType`, SW `r27 -> r28` bump (`38` `SHELL_ASSETS`).
-- **AUTOMATED_TESTED:** `test_listening_playback_engine.mjs`, `verify_data_integrity.mjs`, `compile_applet`, `lint_applet`, `test_listening_pilot_review_harness.mjs`, `test_phase6c3_8_18_listening_l1.mjs`, and `28/28` `package.json` QA suites PASS.
-- **BROWSER_TESTED:** Headless Chromium across Practice, Mock Test, Review Bank, SW `r27 -> r28` upgrade (`root` and `/Toeic`), and responsive viewports.
-- **HUMAN_VERIFIED:** `NOT_COMPLETED` — requires a real human reviewer on a device with English TTS voices.
-- **OWNER_APPROVAL_PENDING:** Approval of General Directions text, Part 1 Example photo, human review export, and any decision to unlock Listening.
+**Date:** 2027-01-01  
+**Mode:** `IMPLEMENT -> REGRESSION TEST -> CLOSEOUT`  
+**Status:** `HARDENED_AND_AUTOMATED_TESTED`  
+**Listening Release Gate:** **`LOCKED`**  
+**Owner Approval:** **`OWNER_APPROVAL_PENDING`**  
+**Human Verification:** **`NOT_COMPLETED`** (0 English Web Speech voices in headless container)  
+**Git / CI Status:** **`LOCAL_GIT_UNAVAILABLE`** (commit, push, and CI deployment were NOT executed)
 
 ---
 
-## 2. Current State Defects Found Before Editing
+## 1. Hardening Summary (7 Focus Items)
 
-1. No General Listening Comprehension Directions existed before Part 1.
-2. Part 1 Directions said `"in your textbook"` instead of `"in your test book"`.
-3. Part 1 Example lacked an authorized illustration image.
-4. Part 2 played an Example in audio sequence (owner rule: skip Example in playback, keep in data).
-5. Part 1 and Part 2 omitted spoken question numbers (`"Look at the picture marked number X in your test book."` / `"Number X."`).
-6. Part 3 and Part 4 omitted spoken question-range notices before dialogues/talks.
-7. Part 4 lacked a metadata-driven `talkType` resolver (generic `"talk"` cue only).
-8. TOEIC playback logic was hardcoded in `assets/js/modules/shared.js` with no Exam Profile abstraction or IELTS contract.
-9. Fixed during verification: top-level `createPlaybackSession(TOEIC_LISTENING)` in `learn.js` triggered an ESM circular-import TDZ `ReferenceError` when Node imported `learn.js` directly — resolved via lazy `getMkListeningSession()`.
-10. Fixed during verification: blocking a manual second `mockPlay()` click broke the pause/resume test in `test_storage_integrity.mjs:436` — resolved by keeping Exam auto-replay blocked on screen changes and directions/example strictly deduplicated while allowing explicit manual button clicks to trigger pause/resume.
+1. **Offline PWA (`sw.js` `r28 -> r29`):**
+   - Added `'./assets/media/toeic-part1-example.jpg'` to `SHELL_ASSETS` (**39 entries**).
+   - Updated SW version checks in `.github/workflows/qa.yml` and `qa/test_listening_pilot_review_harness.mjs` to `r29`.
+   - Verified in real Playwright offline mode: registered `sw.js`, confirmed asset cached in `toeic-workspace-shell-v2.96.18-r29`, enabled `context.setOffline(true)`, loaded `<img src="./assets/media/toeic-part1-example.jpg">` offline (`HTTP 200`, `1200×896`, `navigator.onLine=false`).
+   - Screenshot saved at `qa/screenshots/part1_example_offline_verify.png`.
 
----
+2. **TOEIC Part 3/4 Full-Group Playback & Replay Policy (`learn.js`):**
+   - Replaced `computeMockListeningNumbers()` with `computeMockListeningGroup(allQuestions, curIdx, m)` returning all group questions, numbers, and permutations.
+   - Verified in Playwright that starting a Part 3 group emits: `group_range_notice` → full recording → **all question prompts of the group in exact order** (`Q1 -> Q2 -> Q3`).
+   - Enforced `once_per_recording` on `mockPlay()` and `mockReplayContext()` when `strictExam` is active (`m.mode === 'exam' || m.strictExam === true || opts.strictExam === true`), and fixed `mockStart()` to preserve `prev.strictExam`.
+   - Retained `lr40` `practice_simulation` manual replay button compatibility (`test_storage_integrity.mjs:436,455`); screen-change auto-replay remains blocked.
 
-## 3. Architecture Before & After
+3. **IELTS Question Model, Renderer & Scorer (`playback-engine.js`, `question-renderer.js`, `shared.js`, `content.js`, `learn.js`):**
+   - Added `SUMMARY_COMPLETION` and `MULTIPLE_CHOICE_MULTI` (**11 IELTS question types** total).
+   - Re-exported `resolveIeltsTiming`, `renderListeningQuestion`, `validateListeningQuestionModel`, and `ALL_LISTENING_QUESTION_TYPES` from `assets/js/modules/shared.js`.
+   - Wired `scoreListeningAnswer()` into live runtime scoring in `content.js` (`listeningConfirm()`) and `learn.js` (`finalizeMock()`), plus `renderListeningQuestion()` fallback in `listeningQ()`.
+   - Tested multi-select unordered set matching, `wrong_selection_count`, optional `partialCredit`, `blank`, word limits, `normalizeUnits` (`£`, `$`, `%`, `km`/`kilometres`, `m`/`metres`, `mins`, `hrs`), and `spellingRules.normalizeUkUs` (`centre`/`center`, `colour`/`color`, `organise`/`organize`, `anonymise`/`anonymize`, `metres`/`meters`).
+   - Updated `qa/fixtures/ielts_listening_test_only.json` (`TEST_ONLY: true`, 4 parts × 10 = 40 Q, covering all 11 types, aligned `acceptedIndices`).
 
-- **Before:** Monolithic `PART_DIRECTIONS` + `buildListeningAudioParts` hardcoded for TOEIC in `assets/js/modules/shared.js`.
-- **After (3-layer):**
-  - **Layer A — Core Engine** (`assets/js/modules/listening/playback-engine.js`): exam-agnostic Playback Plan events (`general_directions`, `part_directions`, `pre_audio_notice`, `example`, `question_range_notice`, `audio_recording`, `question_prompt`, `answering_pause`, `section_transition`, `section_complete`), lifecycle session (`onScreenChange`, `onBackground`, `onResume`), `once_per_recording` anti-replay policy, TTS disclosure & warning detector (`time`, `currency`, `percent`, `date`, `phone`, `url`), multi-format scoring (`wordLimit`, `acceptedAnswers`, unit normalization, `manualReviewRequired`).
-  - **Layer B — Exam Profiles** (`assets/js/modules/listening/profiles.js`): completely separate `TOEIC_LISTENING` and `IELTS_LISTENING` profiles (shared by Academic & General Training, 4 Parts × 10 = 40 questions, multi-accent metadata `en-GB`/`en-AU`/`en-NZ`/`en-US`/`en-CA`, `syntheticTtsSufficient: false`, distinct `paper_based` / `computer_based` / `practice_simulation` timing).
-  - **Layer C — Content & Question Renderer** (`assets/js/modules/listening/question-renderer.js`): validates & renders TOEIC multiple choice plus all 9 IELTS question types (`MULTIPLE_CHOICE`, `MATCHING`, `PLAN_MAP_DIAGRAM_LABELLING`, `FORM_COMPLETION`, `NOTE_COMPLETION`, `TABLE_COMPLETION`, `FLOW_CHART_COMPLETION`, `SENTENCE_COMPLETION`, `SHORT_ANSWER`).
+4. **IELTS Delivery Profile (`profiles.js`):**
+   - `computer_based` is `ACTIVE` and default (`transferTimeMs: 0`, `answerReviewTimeMs: 120000` default for `VN`).
+   - `paper_based` is marked `LEGACY` and deprecated for `VN` (`resolveIeltsTiming()` throws unless `allowLegacyPaper: true`).
+   - Explicitly separated `transferTimeMs` vs `answerReviewTimeMs`; `answerReviewTimeMs` is configurable per market and test center.
+   - `ACADEMIC` and `GENERAL_TRAINING` share the single `IELTS_LISTENING` contract.
 
----
+5. **IELTS Scope Honesty:**
+   - Marked `IELTS_LISTENING.integrationStatus = 'ARCHITECTURE_CONTRACT_ONLY'`.
+   - Live IELTS UI route, real IELTS learner content, and authentic multi-accent recorded audio are **NOT implemented yet**; fixture remains strictly `TEST_ONLY` under `qa/fixtures/`.
 
-## 4. TOEIC Playback Sequence (Before vs After)
+6. **Pure TOEIC General Directions & UI Disclosure:**
+   - Removed app-specific Synthetic TTS disclosure text from spoken `TOEIC_GENERAL_DIRECTIONS.segments` (**97 words**, ~60s target pacing).
+   - Kept prominent Synthetic TTS disclosure strictly on the UI, including a new `[data-mk-tts-disclosure="1"]` banner inside the Mock Test Listening card (`learn.js`).
 
-- **General Directions:** None → Original ~1-min TOEIC Listening Comprehension Directions (~114 words) played **once** before Part 1 (Answer Sheet, no notes in Test Book, Synthetic TTS disclosure).
-- **Part 1:** Directions (`"testbook"`) + text-only Example → Directions (`"test book"`) + Example intro + original image (`assets/media/toeic-part1-example.jpg`) + A–D + explanation → `"Look at the picture marked number X in your test book."` + A–D.
-- **Part 2:** Directions + Example → Directions (**no Example** in Exam or Practice; Example preserved in metadata) → `"Number X."` + question + A–C.
-- **Part 3:** Directions + dialogue + `"Question 1."` → Directions (**no Example**) → `"Questions {start} through {end} refer to the following conversation."` (dynamic from real data) + dialogue + ordered questions.
-- **Part 4:** Directions + talk + `"Question 1."` → Directions (**no Example**) → `"Questions {start} through {end} refer to the following {audioType}."` (`announcement`, `telephone message`, `report`, `briefing`, etc. from metadata) + talk + ordered questions.
-
----
-
-## 5. Files Changed & Dataset Protection
-
-**Created:**
-- `assets/js/modules/listening/playback-engine.js`
-- `assets/js/modules/listening/profiles.js`
-- `assets/js/modules/listening/question-renderer.js`
-- `assets/media/toeic-part1-example.jpg` (outside `assets/listening/**` to preserve audio aggregate hash)
-- `qa/fixtures/ielts_listening_test_only.json` (`TEST_ONLY: true`, strictly outside `data/**`)
-- `qa/test_listening_playback_engine.mjs`
-
-**Modified:**
-- `assets/js/modules/shared.js`, `assets/js/modules/content.js`, `assets/js/modules/learn.js`
-- `sw.js` (`toeic-workspace-shell-v2.96.18-r27` → `toeic-workspace-shell-v2.96.18-r28`, `38` `SHELL_ASSETS`, 1 bump)
-- `.github/workflows/qa.yml` (line 108 updated to `r28`)
-- `qa/test_listening_pilot_review_harness.mjs` (line 88 updated to `r28`)
-
-**Protected Baselines (100% unchanged):**
-- `data/**`: `count=92`, `sha256=ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d`
-- `data/manifest.json`: `entries=91`, `matches=91`, `self_excluded=true`
-- `assets/listening/**`: `count=13`, `sha256=e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1`
-- Passage IDs, question IDs, SRS keys, Review Bank identities, Mock Test history, `editorialStatus`, Reading/Grammar/Vocabulary untouched. Listening remains **`LOCKED`**.
+7. **Full Regression & Integrity Verification:**
+   - `compile_applet`: **Build succeeded**
+   - `lint_applet`: **PASS** (`28` runtime files, `74` QA files, `5` core JSON, `0` warnings, `0` errors)
+   - `node qa/verify_data_integrity.mjs`: **PASS**
+   - `node qa/test_listening_playback_engine.mjs`: **PASS**
+   - `node qa/test_listening_pilot_review_harness.mjs`: **PASS**
+   - `node qa/test_phase6c3_8_18_listening_l1.mjs`: **PASS**
+   - **All 28/28 `package.json` QA suites:** **PASS**
 
 ---
 
-## 6. Verification Results
+## 2. Protected Dataset Checksums (Unchanged)
 
-| Suite | Result |
+| Target | Result |
 |---|---|
-| `node qa/test_listening_playback_engine.mjs` | `LISTENING_PLAYBACK_ENGINE_AND_IELTS_ARCH_PASS` (`114` general dir words, 6 TTS warning codes, `4` IELTS parts / `40` Q / `9` types) |
-| `compile_applet` | `PASS` (Build succeeded) |
-| `lint_applet` (`node qa/lint.mjs`) | `LINT_PASS` (`28` runtime, `74` qa, `5` core json, `0` warnings, `0` errors) |
-| `node qa/verify_data_integrity.mjs` | `PASS` (`92` data, `91/91` manifest, `13` audio) |
-| `package.json` QA suites | `28/28 PASS` (post-fix verified on listening, storage, P0, CI integrity; `run_qa.mjs` & `test_phase6c3_8_8` verified `r28` PASS) |
-| `node qa/test_phase6c3_8_18_listening_l1.mjs` | `ALL_PHASE_6C3_8_18_L1_PASS` |
-| `node qa/test_listening_pilot_review_harness.mjs` | `LISTENING_PILOT_REVIEW_HARNESS_PASS` |
+| `data/**` | `count=92 sha256=ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d` |
+| `data/manifest.json` | `entries=91 matches=91 self_excluded=true` |
+| `assets/listening/**` | `count=13 sha256=e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1` |
+| `data/listening/listening-library-2.96.8.json` | `1305063 B`, `sha256=615939202b43a7b1a8c89a171657fdae8f4c793f171810140ef28e57d379da24` |
+| `assets/listening/ATTRIBUTION.csv` | `7406 B`, `sha256=994c7c2544ec570f3b87aff6c2f4eeab1a8f3fc6148d3235274ab8d3d9c2096a` |
+
+No passage IDs, question IDs, SRS keys, Review Bank identities, or editorial governance statuses were modified.
 
 ---
 
-## 7. Remaining Blockers & Owner Acceptance Steps
+## 3. Reconciled File Manifest
 
-1. Run real-device human review via `qa/listening-pilot-reviewer.html` (42 passages, 86 questions, 8 Phase 18B fixes, 14 Synthetic TTS targets).
-2. Confirm acceptance of the original TOEIC General Directions text and Part 1 Example illustration (`assets/media/toeic-part1-example.jpg`).
-3. Keep IELTS content/audio deferred until real multi-accent recorded audio is sourced (Synthetic TTS is flagged insufficient for IELTS).
-4. Make the release decision to unlock Listening only after human review sign-off.
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `sw.js` | 3,281 | `95488705022b7c679b68fd0442fcfb80b56a7bd463fa0c992abebad2ba0ede49` |
+| `.github/workflows/qa.yml` | 8,656 | `3ce4018db76521cf4904f1d2a2e301c56c8214ad4f1be41ec6f3603e75edd98e` |
+| `assets/media/toeic-part1-example.jpg` | 678,531 | `f9b36e29690b2fae5289339dd2079e62613752d163098a02f39e951fc15013d3` |
+| `assets/js/modules/listening/profiles.js` | 21,979 | `91968789fd1d77e7528b667c6b87ad07de151cf285deb7946090f1d13b0bbe59` |
+| `assets/js/modules/listening/playback-engine.js` | 36,129 | `2d66a56e05137c1c287011f0060c373af6d7f67d5bce1fd1f6913ee39b1be89f` |
+| `assets/js/modules/listening/question-renderer.js` | 7,481 | `8f2d8a13ecae040dc5e7454a523335892148511db0effb107bd95a7a784d8ccc` |
+| `assets/js/modules/shared.js` | 45,268 | `d192649912eabe15b9e1a470c70756be639c03edfe419879e460b27feb66d7aa` |
+| `assets/js/modules/content.js` | 122,758 | `14995170daf52b18ad7e44eb06199cfd2946c7d3bffc9b634400b347c8576e76` |
+| `assets/js/modules/learn.js` | 152,902 | `b75693b7b9fd20c40944dd01f30ca9a92774b11498e9f23ad608d4eca9892556` |
+| `qa/fixtures/ielts_listening_test_only.json` | 10,967 | `94178341e4927b49563b74b30fe27b0a30a8f428d317bc2636499150902808d4` |
+| `qa/test_listening_playback_engine.mjs` | 33,304 | `b8fdbce73c27ee686486682ae3fd5a412d2c9ab45f0a1422fd1cf2061100d961` |
+| `qa/test_listening_pilot_review_harness.mjs` | 12,439 | `8d1543274caa954a1f9678d9d389b1251c1ecb35e6019afac40192bcd261718f` |
+| `qa/screenshots/part1_example_offline_verify.png` | 486,933 | `12203848c8b6445d3c85d1accc2f331a3fe4e31e27b56124e44a55d05ef1212c` |
+
+---
+
+## 4. Open Gates / Blockers
+
+- `HUMAN_VERIFIED: NOT_COMPLETED` — 14 Synthetic TTS targets and 42 pilot passages / 86 questions still require real-device human review.
+- `OWNER_APPROVAL_PENDING` — Listening remains **`LOCKED`** until owner sign-off.
+- `LOCAL_GIT_UNAVAILABLE` — No git commit/push/CI run performed inside this environment.
+- IELTS learner UI, authentic multi-accent audio, and production content remain deferred (`ARCHITECTURE_CONTRACT_ONLY`).

@@ -1,35 +1,45 @@
 {
-  "title": "TOEIC Listening Playback Correction + IELTS-Ready Architecture",
-  "mode": "INSPECT -> IMPLEMENT -> TEST -> REPORT",
+  "title": "TOEIC Listening Playback Correction + IELTS-Ready Architecture (Hardening Closeout)",
+  "mode": "IMPLEMENT -> REGRESSION TEST -> CLOSEOUT",
   "completedDate": "2027-01-01",
-  "status": "IMPLEMENTED_AND_AUTOMATED_TESTED",
+  "status": "HARDENED_AND_AUTOMATED_TESTED",
   "listeningReleaseGate": "LOCKED",
   "ownerApprovalStatus": "OWNER_APPROVAL_PENDING",
   "humanVerificationStatus": "NOT_COMPLETED",
   "gitStatus": "LOCAL_GIT_UNAVAILABLE",
+  "ciDeploymentStatus": "NOT_RUN_LOCAL_GIT_UNAVAILABLE",
   "verificationTiers": {
     "IMPLEMENTED": [
       "3-layer Core Playback Engine (assets/js/modules/listening/playback-engine.js)",
       "Separate TOEIC_LISTENING and IELTS_LISTENING exam profiles (assets/js/modules/listening/profiles.js)",
-      "Exam-agnostic Question Model & Renderer for TOEIC + 9 IELTS question types (assets/js/modules/listening/question-renderer.js)",
-      "Original TOEIC General Listening Comprehension Directions (~114 words, ~60s target pacing, Answer Sheet & no-marks-in-Test-Book notice)",
-      "Original Part 1 Example illustration (assets/media/toeic-part1-example.jpg)",
-      "Part 1 directions typo fix ('in your textbook' -> 'in your test book')",
-      "Part 2 Example removed from Exam & Practice playback sequence while preserved in metadata",
-      "Part 3/4 dynamic question-range announcements from real data & metadata-driven Part 4 talkType",
-      "Mock Test Exam Mode lifecycle wiring (lazy init, screen-change pause, Review Bank isolation)",
-      "Single SW cache bump r27 -> r28 registering 3 new engine modules (38 SHELL_ASSETS)"
+      "Exam-agnostic Question Model & Renderer for TOEIC + 11 IELTS question types including SUMMARY_COMPLETION and MULTIPLE_CHOICE_MULTI (assets/js/modules/listening/question-renderer.js)",
+      "Single runtime entry re-exports via assets/js/modules/shared.js (resolveIeltsTiming, renderListeningQuestion, validateListeningQuestionModel, ALL_LISTENING_QUESTION_TYPES, scoreListeningAnswer)",
+      "Live runtime scoring wired via scoreListeningAnswer() inside content.js listeningConfirm() and learn.js finalizeMock() (plus non-MC renderer fallback inside listeningQ())",
+      "Original TOEIC General Listening Comprehension Directions (~97 words, ~60s pacing, Answer Sheet & no-marks-in-Test-Book notice; app-specific Synthetic TTS disclosure REMOVED from spoken exam directions)",
+      "Prominent Synthetic TTS disclosure banner moved strictly to UI (including data-mk-tts-disclosure='1' inside Mock Test Listening card in learn.js)",
+      "Original Part 1 Example illustration (assets/media/toeic-part1-example.jpg) precached in SW r29 (39 SHELL_ASSETS)",
+      "TOEIC Part 3/4 full-group Mock Test playback: group_range_notice -> full recording -> ALL question prompts in order (not just [q]) via computeMockListeningGroup()",
+      "Strict Exam Mode once_per_recording replay block enforced on mockPlay() and mockReplayContext() (strictExam preserved across mockStart()), while existing lr40 practice_simulation manual button replay compatibility is retained",
+      "IELTS delivery profile hardened: computer_based ACTIVE/default; paper_based marked LEGACY and blocked for market VN unless allowLegacyPaper: true; separated transferTimeMs vs answerReviewTimeMs; resolveIeltsTiming() supports market and test-center overrides",
+      "IELTS scoring hardened: MULTIPLE_CHOICE_MULTI (unordered set match, wrong_selection_count, optional partialCredit), SUMMARY_COMPLETION, blank detection, word limits, extended normalizeUnits (£, $, %, km/kilometres, m/metres, mins, hrs), and spellingRules.normalizeUkUs",
+      "SW cache bumped r28 -> r29 with 39 SHELL_ASSETS including ./assets/media/toeic-part1-example.jpg"
+    ],
+    "ARCHITECTURE_CONTRACT_ONLY": [
+      "IELTS_LISTENING profile (integrationStatus: 'ARCHITECTURE_CONTRACT_ONLY')",
+      "IELTS UI route, real learner-facing IELTS content, and authentic multi-accent recorded audio (intentionally deferred; NOT claimed live)"
     ],
     "AUTOMATED_TESTED": [
       "qa/test_listening_playback_engine.mjs (LISTENING_PLAYBACK_ENGINE_AND_IELTS_ARCH_PASS)",
       "qa/verify_data_integrity.mjs (92 data files, 91/91 manifest, 13 audio files)",
       "compile_applet (Build succeeded) & lint_applet (LINT_PASS: 28 runtime, 74 qa, 5 core json, 0 warnings, 0 errors)",
-      "All 28/28 package.json QA suites PASS (post-TDZ fix verified on listening/storage/P0/CI suites)",
+      "All 28/28 package.json QA suites PASS (run_qa.mjs through test_phase6c3_8_8_responsive_zoom_policy.mjs)",
       "qa/test_phase6c3_8_18_listening_l1.mjs (ALL_PHASE_6C3_8_18_L1_PASS)",
       "qa/test_listening_pilot_review_harness.mjs (LISTENING_PILOT_REVIEW_HARNESS_PASS)"
     ],
     "BROWSER_TESTED": [
-      "Playwright headless Chromium across Practice, Mock Test, Review Bank, SW r27->r28 upgrade (root & /Toeic), responsive viewports"
+      "Playwright offline PWA proof: SW r29 registered, toeic-part1-example.jpg precached (39 SHELL_ASSETS), context.setOffline(true), image served offline (HTTP 200, 1200x896, navigator.onLine=false), screenshot saved to qa/screenshots/part1_example_offline_verify.png",
+      "Playwright Mock Test proof: Part 3 full-group order (group_range_notice -> recording -> Q1 -> Q2 -> Q3), strictExam once_per_recording blocking, UI Synthetic TTS disclosure banner present",
+      "Playwright headless Chromium across Practice, Mock Test, Review Bank, SW r28->r29 upgrade (root & /Toeic), 20 responsive viewports"
     ],
     "HUMAN_VERIFIED": "NOT_COMPLETED (0 English TTS voices in headless container; real-device listening & independent human review still required)",
     "OWNER_APPROVAL_PENDING": [
@@ -38,72 +48,63 @@
       "Release decision to unlock Listening pilot (currently LOCKED)"
     ]
   },
-  "beforeStateAndActualDefects": [
-    "No General Listening Comprehension Directions existed prior to Part 1.",
-    "Part 1 Directions read 'in your textbook' instead of 'in your test book'.",
-    "Part 1 Example had text only with no authorized illustration image.",
-    "Part 2 included Example in playback sequence (owner rule requires no Example playback in Part 2 while preserving data).",
-    "Part 1 & Part 2 omitted spoken Question Number introductions ('Look at the picture marked number X in your test book.' / 'Number X.').",
-    "Part 3 & Part 4 omitted spoken question-range notices before dialogues/talks ('Questions X through Y refer to the following {audioType}.').",
-    "Part 4 had no metadata-driven talkType resolver (generic 'talk' cue only).",
-    "Playback logic and TOEIC rules were hardcoded inside assets/js/modules/shared.js with no Exam Profile abstraction or IELTS support.",
-    "During implementation, top-level createPlaybackSession(TOEIC_LISTENING) in learn.js caused an ESM circular-import TDZ ReferenceError in Node direct imports; fixed via lazy getMkListeningSession().",
-    "Initial Mock Test Exam Mode replay-block prevented pause/resume regression test (test_storage_integrity.mjs:436) from clicking Play a second time on the same Part 2 item; fixed by keeping directions/example deduplicated and Exam auto-replay blocked on screen changes while allowing explicit manual button clicks to trigger pause/resume."
-  ],
-  "architectureComparison": {
-    "before": "Monolithic PART_DIRECTIONS + buildListeningAudioParts hardcoded for TOEIC inside assets/js/modules/shared.js.",
-    "after": "3-layer architecture: Layer A playback-engine.js (exam-agnostic Playback Plan, lifecycle, anti-replay, timing, TTS warning/disclosure, multi-format scoring) -> Layer B profiles.js (TOEIC_LISTENING & IELTS_LISTENING isolated contracts) -> Layer C content + question-renderer.js (9 IELTS types + TOEIC multiple choice)."
+  "offlinePwaProof": {
+    "swCacheVersionBefore": "toeic-workspace-shell-v2.96.18-r28",
+    "swCacheVersionAfter": "toeic-workspace-shell-v2.96.18-r29",
+    "declaredShellAssetsCount": 39,
+    "precachedAsset": "./assets/media/toeic-part1-example.jpg",
+    "offlineTestResult": {
+      "ok": true,
+      "httpStatus": 200,
+      "naturalWidth": 1200,
+      "naturalHeight": 896,
+      "navigatorOnLine": false
+    },
+    "screenshotPath": "qa/screenshots/part1_example_offline_verify.png"
   },
   "toeicPlaybackSequenceComparison": {
     "generalDirections": {
-      "before": "None",
-      "after": "Original ~1-min TOEIC Listening Comprehension Directions played once before Part 1 (Answer Sheet, no marks in Test Book, Synthetic TTS disclosure); never repeated on Part switch, screen switch, or Review Bank."
+      "spokenWordCount": 97,
+      "targetDurationSec": 60,
+      "appDisclosureInSpokenAudio": false,
+      "uiDisclosureBannerPresent": true,
+      "uiDisclosureSelector": "[data-mk-tts-disclosure='1']"
     },
-    "part1": {
-      "before": "Part One -> Directions ('textbook') -> Example (text only, no image) -> A-D",
-      "after": "Part One -> Directions ('test book') -> Example intro -> original image (assets/media/toeic-part1-example.jpg) -> A-D -> explanation -> 'Look at the picture marked number X in your test book.' -> A-D"
-    },
-    "part2": {
-      "before": "Part Two -> Directions -> Example -> question -> A-C",
-      "after": "Part Two -> Directions (NO Example in Exam or Practice playback; Example preserved in metadata) -> 'Number X.' -> question -> A-C"
-    },
-    "part3": {
-      "before": "Part Three -> Directions -> dialogue -> 'Question 1.'",
-      "after": "Part Three -> Directions (NO Example) -> 'Questions {start} through {end} refer to the following conversation.' (real dynamic range) -> dialogue -> questions in order"
-    },
-    "part4": {
-      "before": "Part Four -> Directions -> talk -> 'Question 1.'",
-      "after": "Part Four -> Directions (NO Example) -> 'Questions {start} through {end} refer to the following {audioType}.' (metadata-driven: announcement, telephone message, report, briefing, etc.) -> talk -> questions in order"
-    }
+    "part1": "Part One -> Directions ('test book') -> Example intro -> original image (assets/media/toeic-part1-example.jpg, cached offline in r29) -> A-D -> explanation -> 'Look at the picture marked number X in your test book.' -> A-D",
+    "part2": "Part Two -> Directions (NO Example in Exam or Practice playback; Example preserved in metadata) -> 'Number X.' -> question -> A-C",
+    "part3": "Part Three -> Directions (NO Example) -> 'Questions {start} through {end} refer to the following conversation.' -> full recording -> ALL question prompts of group in order (Mock Test full-group verified)",
+    "part4": "Part Four -> Directions (NO Example) -> 'Questions {start} through {end} refer to the following {audioType}.' -> full recording -> ALL question prompts of group in order"
+  },
+  "replayPolicyHonesty": {
+    "strictExam": "m.mode === 'exam' || m.strictExam === true || opts.strictExam === true -> allowSinglePlayOverride: false; mockReplayContext() returns false and surfaces once_per_recording error.",
+    "lr40PracticeSimulation": "Retains manual replay button compatibility required by existing test_storage_integrity.mjs:436,455; screen-change auto-replay remains blocked."
   },
   "ieltsProfileContract": {
     "id": "IELTS_LISTENING",
+    "integrationStatus": "ARCHITECTURE_CONTRACT_ONLY",
+    "activeDeliveryMode": "computer_based",
     "variantsSharingProfile": ["ACADEMIC", "GENERAL_TRAINING"],
     "totalParts": 4,
     "questionsPerPart": 10,
     "totalQuestions": 40,
-    "contexts": {
-      "Part 1": "Everyday social conversation (2+ speakers)",
-      "Part 2": "Everyday social monologue (1 speaker)",
-      "Part 3": "Educational or training conversation (2-4 speakers)",
-      "Part 4": "Academic monologue (1 speaker)"
-    },
     "supportedAccents": ["en-GB", "en-AU", "en-NZ", "en-US", "en-CA"],
     "requiresMultiAccentAudio": true,
     "syntheticTtsSufficient": false,
     "deliveryModes": {
-      "paper_based": { "transferCheckingMs": 600000 },
-      "computer_based": { "transferCheckingMs": 120000 },
-      "practice_simulation": { "transferCheckingMs": 60000, "allowReplay": true }
+      "computer_based": { "status": "ACTIVE", "transferTimeMs": 0, "answerReviewTimeMs": 120000, "vnDefault": true, "centerOverrideSupported": true },
+      "paper_based": { "status": "LEGACY", "deprecatedForMarkets": ["VN"], "transferTimeMs": 600000, "answerReviewTimeMs": 0 },
+      "practice_simulation": { "status": "ACTIVE", "transferTimeMs": 0, "answerReviewTimeMs": 60000, "allowReplay": true }
     },
     "supportedQuestionTypes": [
       "MULTIPLE_CHOICE",
+      "MULTIPLE_CHOICE_MULTI",
       "MATCHING",
       "PLAN_MAP_DIAGRAM_LABELLING",
       "FORM_COMPLETION",
       "NOTE_COMPLETION",
       "TABLE_COMPLETION",
       "FLOW_CHART_COMPLETION",
+      "SUMMARY_COMPLETION",
       "SENTENCE_COMPLETION",
       "SHORT_ANSWER"
     ],
@@ -113,21 +114,22 @@
     "path": "qa/fixtures/ielts_listening_test_only.json",
     "marker": "TEST_ONLY: true",
     "outsideDataAndRelease": true,
-    "counts": { "parts": 4, "questions": 40, "questionTypes": 9 }
+    "counts": { "parts": 4, "questions": 40, "questionTypes": 11 }
   },
   "filesChanged": [
-    { "path": "assets/js/modules/listening/playback-engine.js", "change": "created", "bytes": 32629, "sha256": "77c68177a04b8ad397a755778b97cc4e87b76f74536b2b9f657c14b071b430af" },
-    { "path": "assets/js/modules/listening/profiles.js", "change": "created", "bytes": 19506, "sha256": "28195ac0e4ac6473ed6270935cabaf8646ebff14abf16c32c975529ab4414de9" },
-    { "path": "assets/js/modules/listening/question-renderer.js", "change": "created", "bytes": 5244, "sha256": "d2b8ab6d4cbec9ed0d372a1843d92ee76028df8cfb05e882e757e5f53c9ec795" },
-    { "path": "assets/media/toeic-part1-example.jpg", "change": "created", "bytes": 678531, "sha256": "f9b36e29690b2fae5289339dd2079e62613752d163098a02f39e951fc15013d3" },
-    { "path": "qa/fixtures/ielts_listening_test_only.json", "change": "created (TEST_ONLY)", "bytes": 10665, "sha256": "9e2457823da22a7207adc0729360f6705923b9f61c44011f8f20665d6733580b" },
-    { "path": "qa/test_listening_playback_engine.mjs", "change": "created", "bytes": 16815, "sha256": "2e45d7ae7d3879ec70c8f6399d377110c53c9ccc3c05f999304c5a81ccfdc9aa" },
-    { "path": "assets/js/modules/shared.js", "change": "modified", "bytes": 44987, "sha256": "8cda6796ec675a94a144de6a5326e5b5fb7dc24a91380db53135ee5a5823b434" },
-    { "path": "assets/js/modules/content.js", "change": "modified", "bytes": 121654, "sha256": "748da37403bbb77d26449eaae58806b3197409b3f5bf217e239ce220acd5d116" },
-    { "path": "assets/js/modules/learn.js", "change": "modified", "bytes": 150455, "sha256": "cc3e4c4e61ba4465d3ae0129e44d019384baa6a3ffde752dfd8d2593c990b8b1" },
-    { "path": "sw.js", "change": "modified (r27 -> r28)", "bytes": 3237, "sha256": "a23f2d5bb810f6fdc9e9b7ab5858d126954de9fa6a4f3a285b8ac1413c099c31" },
-    { "path": ".github/workflows/qa.yml", "change": "modified (SW r28 check)", "bytes": 8656, "sha256": "ac363bb6462b841f2d9c3a4985b4131a9d1f2104a6179038ff0f9bc9690ba72e" },
-    { "path": "qa/test_listening_pilot_review_harness.mjs", "change": "modified (SW r28 check)", "bytes": 12439, "sha256": "388d4f63b71ee79b2b15909fc7ade8ca3ad0344a5553a74c6952237772a142ec" }
+    { "path": "sw.js", "change": "modified (r28 -> r29, 39 SHELL_ASSETS incl. toeic-part1-example.jpg)", "bytes": 3281, "sha256": "95488705022b7c679b68fd0442fcfb80b56a7bd463fa0c992abebad2ba0ede49" },
+    { "path": ".github/workflows/qa.yml", "change": "modified (SW r29 check)", "bytes": 8656, "sha256": "3ce4018db76521cf4904f1d2a2e301c56c8214ad4f1be41ec6f3603e75edd98e" },
+    { "path": "assets/media/toeic-part1-example.jpg", "change": "created (precached in SW r29)", "bytes": 678531, "sha256": "f9b36e29690b2fae5289339dd2079e62613752d163098a02f39e951fc15013d3" },
+    { "path": "assets/js/modules/listening/profiles.js", "change": "hardened (pure TOEIC directions, 11 IELTS types, computer_based active, paper_based LEGACY, resolveIeltsTiming)", "bytes": 21979, "sha256": "91968789fd1d77e7528b667c6b87ad07de151cf285deb7946090f1d13b0bbe59" },
+    { "path": "assets/js/modules/listening/playback-engine.js", "change": "hardened (separated transfer/review timing, MULTIPLE_CHOICE_MULTI, normalizeUkUs, extended normalizeUnits)", "bytes": 36129, "sha256": "2d66a56e05137c1c287011f0060c373af6d7f67d5bce1fd1f6913ee39b1be89f" },
+    { "path": "assets/js/modules/listening/question-renderer.js", "change": "hardened (SUMMARY_COMPLETION, MULTIPLE_CHOICE_MULTI)", "bytes": 7481, "sha256": "8f2d8a13ecae040dc5e7454a523335892148511db0effb107bd95a7a784d8ccc" },
+    { "path": "assets/js/modules/shared.js", "change": "modified (re-export resolveIeltsTiming, renderListeningQuestion, validateListeningQuestionModel, ALL_LISTENING_QUESTION_TYPES)", "bytes": 45268, "sha256": "d192649912eabe15b9e1a470c70756be639c03edfe419879e460b27feb66d7aa" },
+    { "path": "assets/js/modules/content.js", "change": "modified (wire scoreListeningAnswer in listeningConfirm + renderListeningQuestion fallback in listeningQ)", "bytes": 122758, "sha256": "14995170daf52b18ad7e44eb06199cfd2946c7d3bffc9b634400b347c8576e76" },
+    { "path": "assets/js/modules/learn.js", "change": "modified (scoreListeningAnswer in finalizeMock, UI TTS disclosure banner, computeMockListeningGroup full Part 3/4 playback, strictExam once_per_recording + mockStart preservation)", "bytes": 152902, "sha256": "b75693b7b9fd20c40944dd01f30ca9a92774b11498e9f23ad608d4eca9892556" },
+    { "path": "qa/fixtures/ielts_listening_test_only.json", "change": "modified (TEST_ONLY, 4 parts x 10 = 40 Q, all 11 IELTS question types)", "bytes": 10967, "sha256": "94178341e4927b49563b74b30fe27b0a30a8f428d317bc2636499150902808d4" },
+    { "path": "qa/test_listening_playback_engine.mjs", "change": "expanded (offline PWA proof, Mock Test full-group & strictExam, 11 IELTS types, resolveIeltsTiming, pure directions)", "bytes": 33304, "sha256": "b8fdbce73c27ee686486682ae3fd5a412d2c9ab45f0a1422fd1cf2061100d961" },
+    { "path": "qa/test_listening_pilot_review_harness.mjs", "change": "modified (SW r29 check)", "bytes": 12439, "sha256": "8d1543274caa954a1f9678d9d389b1251c1ecb35e6019afac40192bcd261718f" },
+    { "path": "qa/screenshots/part1_example_offline_verify.png", "change": "created (Playwright offline PWA proof screenshot)", "bytes": 486933, "sha256": "12203848c8b6445d3c85d1accc2f331a3fe4e31e27b56124e44a55d05ef1212c" }
   ],
   "datasetCompatibilityImpact": {
     "dataDirectoryChanged": false,
@@ -139,18 +141,20 @@
     "editorialStatusChanged": false,
     "dataTree": "count=92 sha256=ae78eead264d1fb9e70ca9f9ada81772399f0cd2b813ac445337d56b0659221d",
     "manifestIntegrity": "entries=91 matches=91 self_excluded=true",
-    "audioTree": "count=13 sha256=e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1"
+    "audioTree": "count=13 sha256=e332389dcda53c9f0e96f09ae988a3179cb6b1d469a62bafbc06ed3a140d92d1",
+    "listeningLibrary": { "path": "data/listening/listening-library-2.96.8.json", "bytes": 1305063, "sha256": "615939202b43a7b1a8c89a171657fdae8f4c793f171810140ef28e57d379da24" },
+    "attributionCsv": { "path": "assets/listening/ATTRIBUTION.csv", "bytes": 7406, "sha256": "994c7c2544ec570f3b87aff6c2f4eeab1a8f3fc6148d3235274ab8d3d9c2096a" }
   },
   "serviceWorkerVersion": {
-    "before": "toeic-workspace-shell-v2.96.18-r27",
-    "after": "toeic-workspace-shell-v2.96.18-r28",
-    "declaredShellAssetsCount": 38,
+    "before": "toeic-workspace-shell-v2.96.18-r28",
+    "after": "toeic-workspace-shell-v2.96.18-r29",
+    "declaredShellAssetsCount": 39,
     "bumpCount": 1
   },
   "blockersAndPendingItems": [
     "Real-device human listening verification of 14 Synthetic TTS targets (headless container has 0 English voices).",
     "Independent human review of 42 pilot passages / 86 questions via qa/listening-pilot-reviewer.html.",
-    "IELTS recorded multi-accent audio and real IELTS question content are intentionally deferred (architecture only).",
-    "Git commit/push not performed: LOCAL_GIT_UNAVAILABLE in container."
+    "IELTS learner UI route, real content, and authentic multi-accent recorded audio remain deferred (ARCHITECTURE_CONTRACT_ONLY + TEST_ONLY fixture).",
+    "Git commit/push/CI not executed: LOCAL_GIT_UNAVAILABLE in container."
   ]
 }

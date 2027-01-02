@@ -171,16 +171,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798860225712,
-      "w1Id": "contingency-n",
+      "startedAt": 1798861471861,
+      "w1Id": "clientele-n",
       "w1Completed": true,
-      "w2Id": "consternation-n",
-      "w2Word": "consternation",
+      "w2Id": "wholesale-n",
+      "w2Word": "wholesale",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-mxk3cgcx-myduxgfo",
+        "writerId": "tab-xt5788zd-mydvo5rt",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -200,16 +200,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798860225712,
-      "w1Id": "contingency-n",
+      "startedAt": 1798861471861,
+      "w1Id": "clientele-n",
       "w1Completed": true,
-      "w2Id": "consternation-n",
-      "w2Word": "consternation",
+      "w2Id": "wholesale-n",
+      "w2Word": "wholesale",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-tt670jf4-myduxlxi",
+        "writerId": "tab-h1j58gum-mydvobir",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -232,16 +232,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798860236846,
-      "w1Id": "suggest-v",
+      "startedAt": 1798861483515,
+      "w1Id": "request-for-proposal-n",
       "w1Completed": true,
-      "w2Id": "franchise-n",
-      "w2Word": "franchise",
+      "w2Id": "placement-n",
+      "w2Word": "placement",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-30usx9mm-myduxph8",
+        "writerId": "tab-48ammefz-mydvofdt",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -261,16 +261,16 @@
       "phase": "cards",
       "i": 1,
       "len": 10,
-      "startedAt": 1798860236846,
-      "w1Id": "suggest-v",
+      "startedAt": 1798861483515,
+      "w1Id": "request-for-proposal-n",
       "w1Completed": true,
-      "w2Id": "franchise-n",
-      "w2Word": "franchise",
+      "w2Id": "placement-n",
+      "w2Word": "placement",
       "w2Step": "study",
       "idbSeq": 19,
       "pending": null,
       "status": {
-        "writerId": "tab-sj4d000t-myduxukr",
+        "writerId": "tab-bxxlt7ul-mydvokgk",
         "seq": 19,
         "committedSeq": 19,
         "mirrorError": "",
@@ -291,37 +291,37 @@
       "target": "root",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "embellish-v"
+      "w2Id": "hasten-v"
     },
     {
       "target": "root",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "annuity-n"
+      "w2Id": "tax-relief-n"
     },
     {
       "target": "root",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "provide-v"
+      "w2Id": "validity-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 1,
       "status": "PASS",
-      "w2Id": "convey-v"
+      "w2Id": "edition-n"
     },
     {
       "target": "subpath_Toeic",
       "rep": 2,
       "status": "PASS",
-      "w2Id": "appropriation-n"
+      "w2Id": "profit-v"
     },
     {
       "target": "subpath_Toeic",
       "rep": 3,
       "status": "PASS",
-      "w2Id": "electrical-adj"
+      "w2Id": "bankrupt-adj"
     }
   ],
   "behaviours": {

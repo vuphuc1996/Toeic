@@ -6,7 +6,7 @@ import {toast} from '../ui/toast.js';
 import {modal} from '../ui/dialog.js';
 import {grammarLessons,listeningLibrary,readingLibraryActive,irregularVerbs,speakingBank,writingPrompts,placementDiagnostic,alphabetSounds,foundationListening,foundationReading,loadJSON} from '../data/loader.js';
 import {writeProgress,stats} from '../data/progress.js';
-import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,getTtsSupport,subscribeTtsVoices,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
+import {head,chips,bar,speakWord,speakSequence,pauseSpeak,resumeSpeak,stopSpeak,getTtsSupport,subscribeTtsVoices,empty,loading,badData,buildAiPrompt,openGoogleAiHandoff,PART_DIRECTIONS,buildListeningAudioParts,scoreListeningAnswer,renderListeningQuestion,validateListeningQuestionModel,listeningTopicLabel,formatExplanationHtml,posLabel,isValidPerm,randomPerm,getListeningQuestionText,isListeningReleaseEligible,WSG_CHOICE_ORDER_REV,LEGACY_PRESERVED_REV,SUPPORTED_CHOICE_ORDER_REVS,getQuestionChoiceRevision,validateChoiceRevisionCompatibility,validateListeningCorpusCompatibility,isWsGMigrationTarget,buildWsGChoiceIndexMap,isListeningCompatError} from './shared.js';
 import {buddyEvent} from '../ui/buddy.js';
 import {getSession,setSession,flushSessions,restoreSessionMemory,states} from './sessions.js';
 import {recordQuestionReview,questionReviewKey,questionFingerprint,migrateGrammarReviewBank,migrateListeningReviewBank,migrateReadingReviewBank,isReadingMigrationBlocked,getReadingMigrationError} from './review-bank.js';
@@ -1251,6 +1251,13 @@ function listeningQ(it){
     }
     return esc(o);
   };
+  const nonMcType=q?.questionType&&q.questionType!=='MULTIPLE_CHOICE';
+  if(nonMcType&&validateListeningQuestionModel(q).valid){
+    return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
+  ${renderListeningQuestion(q,{questionNumber:qi+1,value:L.answered[qi],disabled:rev,showFeedback:rev})}
+  <div class="row">${rev?`<button class="btn" data-act="lretry">Làm lại</button>`:`<button class="btn p" data-act="lconfirm" ${ansCount?'':'disabled'}>Nộp bài (${ansCount}/${qs.length} câu)</button>`}<button class="btn" data-act="lnqi" ${qi<qs.length-1?'':'disabled'}>Câu tiếp →</button></div>
+  <p class="sm mut">Đáp án, transcript và giải thích chỉ mở sau khi nộp toàn bộ bài nghe.</p></section>`;
+  }
   return `<section id="lis-q" class="card stack" ${st.attr} aria-label="Câu hỏi"><div class="chips">${qs.map((_,i)=>`<button class="chip ${L.answered[i]!==undefined?'done':''}" data-act="lqi" data-arg="${i}" aria-pressed="${i===qi}">Câu ${i+1}${L.answered[i]!==undefined?' ✓':''}</button>`).join('')}</div>
   <h3 class="wrap">${esc(getListeningQuestionText(q))}</h3>
   ${lperm.map((oi,di)=>{const o=q.choices[oi];return rev
@@ -1415,9 +1422,9 @@ export async function listeningConfirm(targetEl=null){
           questionId:q.id||'',
           questionIndex:qi,
           fingerprint:questionFingerprint(q)
-        },L.answered[qi]===q.answerIndex);
+        },scoreListeningAnswer(q,L.answered[qi]).correct===true);
       });
-      const sc=qs.length?{correct:qs.filter((q,i)=>L.answered[i]===q.answerIndex).length,total:qs.length}:{correct:1,total:1};
+      const sc=qs.length?{correct:qs.filter((q,i)=>scoreListeningAnswer(q,L.answered[i]).correct===true).length,total:qs.length}:{correct:1,total:1};
       ctx.progress.listeningScore[it.id]=sc;
       await writeProgress(ctx.progress);
       buddyEvent('listening_done',sc);

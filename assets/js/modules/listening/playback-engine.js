@@ -120,16 +120,24 @@ function getPromptText(q) {
 /**
  * Resolve timing configuration for a given profile, part, and delivery mode.
  */
-export function resolveTiming(profile, partName, deliveryMode = DELIVERY_MODES.COMPUTER_BASED) {
+export function resolveTiming(profile, partName, deliveryMode = DELIVERY_MODES.COMPUTER_BASED, opts = {}) {
   const base = profile?.timing?.defaults || {};
-  const dm = profile?.deliveryModes?.[deliveryMode]?.timing || {};
+  const dmCfg = profile?.deliveryModes?.[deliveryMode] || {};
+  const dm = dmCfg.timing || {};
   const partTiming = profile?.parts?.[partName]?.timing || {};
+  const marketKey = String(opts.market || '').trim().toUpperCase();
+  const marketOverride = marketKey ? (dmCfg.marketOverrides?.[marketKey] || {}) : {};
+  const centerReviewMs = Number.isFinite(opts.centerReviewTimeMs) && opts.centerReviewTimeMs >= 0 ? opts.centerReviewTimeMs : null;
+  const transferTimeMs = partTiming.transferTimeMs ?? dm.transferTimeMs ?? base.transferTimeMs ?? 0;
+  const answerReviewTimeMs = centerReviewMs ?? marketOverride.answerReviewTimeMs ?? partTiming.answerReviewTimeMs ?? dm.answerReviewTimeMs ?? base.answerReviewTimeMs ?? 0;
   return {
     preListeningMs: partTiming.preListeningMs ?? dm.preListeningMs ?? base.preListeningMs ?? 0,
     previewMs: partTiming.previewMs ?? dm.previewMs ?? base.previewMs ?? 0,
     answeringMs: partTiming.answeringMs ?? dm.answeringMs ?? base.answeringMs ?? 1000,
     sectionTransitionMs: partTiming.sectionTransitionMs ?? dm.sectionTransitionMs ?? base.sectionTransitionMs ?? 1000,
-    transferCheckingMs: dm.transferCheckingMs ?? base.transferCheckingMs ?? 0
+    transferTimeMs,
+    answerReviewTimeMs,
+    transferCheckingMs: (dm.transferCheckingMs !== undefined) ? dm.transferCheckingMs : (transferTimeMs + answerReviewTimeMs)
   };
 }
 
@@ -194,7 +202,7 @@ export function buildPlaybackPlan(profile, contentItem, opts = {}) {
     opts.audioSource || contentItem.audioSource || contentItem.audioSourceType,
     profile.audioSourceDefault || AUDIO_SOURCE_TYPES.SYNTHETIC_TTS
   );
-  const timing = resolveTiming(profile, partName, deliveryMode);
+  const timing = resolveTiming(profile, partName, deliveryMode, { market: opts.market, centerReviewTimeMs: opts.centerReviewTimeMs });
   const speakerMeta = resolveSpeakerMetadata(contentItem, profile);
   const disclosure = buildAudioDisclosure(audioSource, profile);
 
@@ -711,9 +719,41 @@ export function createPlaybackSession(profile, opts = {}) {
 export function scoreListeningAnswer(question, response) {
   if (!question) return { correct: false, status: 'invalid_question', manualReviewRequired: false };
   const qType = String(question.questionType || 'MULTIPLE_CHOICE').toUpperCase();
-  const isChoice = qType === 'MULTIPLE_CHOICE' || qType === 'MATCHING' || Number.isInteger(question.answerIndex);
 
+  // Multi-select Multiple Choice (e.g., IELTS "Choose TWO letters")
+  if (qType === 'MULTIPLE_CHOICE_MULTI') {
+    const rawPicked = Array.isArray(response) ? response : (response !== undefined && response !== null && String(response).trim() !== '' ? String(response).split(/[,\s]+/).filter(Boolean) : []);
+    if (!rawPicked.length) return { correct: false, status: 'blank', manualReviewRequired: false };
+    const normToken = v => String(v ?? '').trim().toUpperCase();
+    const pickedSet = [...new Set(rawPicked.map(normToken))];
+    const expectedList = Array.isArray(question.acceptedAnswers)
+      ? question.acceptedAnswers.map(normToken)
+      : (Array.isArray(question.acceptedIndices) ? question.acceptedIndices.map(i => String.fromCharCode(65 + Number(i))) : []);
+    if (!expectedList.length) {
+      return { correct: null, status: 'no_approved_key', manualReviewRequired: true };
+    }
+    const expectedSet = [...new Set(expectedList)].sort();
+    const requiredCount = Number.isInteger(question.maxSelections) ? question.maxSelections : expectedSet.length;
+    if (pickedSet.length !== requiredCount) {
+      return { correct: false, status: 'wrong_selection_count', selectedCount: pickedSet.length, requiredCount, manualReviewRequired: false };
+    }
+    const sortedPicked = [...pickedSet].sort();
+    const matchedCount = sortedPicked.filter(x => expectedSet.includes(x)).length;
+    const allMatch = matchedCount === expectedSet.length && sortedPicked.length === expectedSet.length;
+    return {
+      correct: allMatch,
+      status: allMatch ? 'auto_correct' : (question.partialCredit && matchedCount > 0 ? 'partial_correct' : 'auto_incorrect'),
+      matchedCount,
+      requiredCount,
+      manualReviewRequired: false
+    };
+  }
+
+  const isChoice = qType === 'MULTIPLE_CHOICE' || qType === 'MATCHING' || Number.isInteger(question.answerIndex);
   if (isChoice && !Array.isArray(question.acceptedAnswers)) {
+    if (response === undefined || response === null || response === '') {
+      return { correct: false, status: 'blank', manualReviewRequired: false };
+    }
     const picked = Number(response);
     const correct = Number.isInteger(picked) && picked === question.answerIndex;
     return { correct, status: correct ? 'auto_correct' : 'auto_incorrect', manualReviewRequired: false };
@@ -736,7 +776,22 @@ export function scoreListeningAnswer(question, response) {
   const normalize = s => {
     let out = String(s || '').trim().replace(/\s+/g, ' ');
     if (question.normalizeUnits) {
-      out = out.replace(/(\d)\s+(pounds?|dollars?|kilometers?|km|meters?|m|minutes?|mins?|hours?|hrs?|%|percent)\b/gi, (_, d, u) => `${d} ${u.toLowerCase()}`);
+      out = out
+        .replace(/£\s*(\d+(?:\.\d+)?)/g, '$1 pounds')
+        .replace(/\$\s*(\d+(?:\.\d+)?)/g, '$1 dollars')
+        .replace(/(\d+(?:\.\d+)?)\s*%/g, '$1 percent')
+        .replace(/(\d)\s*(pounds?|dollars?|kilometers?|kilometres?|km|meters?|metres?|m|minutes?|mins?|hours?|hrs?|percent)\b/gi, (_, d, u) => {
+          const map = { km: 'kilometers', kilometre: 'kilometers', kilometres: 'kilometers', kilometer: 'kilometers', m: 'meters', metre: 'meters', metres: 'meters', meter: 'meters', min: 'minutes', mins: 'minutes', hr: 'hours', hrs: 'hours', pound: 'pounds', dollar: 'dollars' };
+          return `${d} ${map[u.toLowerCase()] || u.toLowerCase()}`;
+        });
+    }
+    if (question.spellingRules?.normalizeUkUs) {
+      out = out
+        .replace(/\bcentre\b/gi, 'center')
+        .replace(/\bcolour\b/gi, 'color')
+        .replace(/\borganise\b/gi, 'organize')
+        .replace(/\banonymise\b/gi, 'anonymize')
+        .replace(/\bmetres\b/gi, 'meters');
     }
     if (!question.strictPunctuation) {
       out = out.replace(/[.,;:!?]+$/g, '');

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r28';
+const CACHE_VERSION = 'toeic-workspace-shell-v2.96.18-r29';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const SHELL_ASSETS = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/icon-maskable-512.png',
+  './assets/media/toeic-part1-example.jpg',
   './assets/css/tokens.css',
   './assets/css/layout.css',
   './assets/css/components.css',

@@ -37,8 +37,14 @@ import {
   TOEIC_PART1_EXAMPLE_IMAGE,
   TOEIC_LEGACY_PART_DIRECTIONS,
   resolveToeicTalkType,
+  resolveIeltsTiming,
   getExamProfile
 } from './listening/profiles.js';
+import {
+  ALL_LISTENING_QUESTION_TYPES,
+  validateListeningQuestionModel,
+  renderListeningQuestion
+} from './listening/question-renderer.js';
 
 export {
   PLAYBACK_EVENT_TYPES,
@@ -55,10 +61,14 @@ export {
   TOEIC_LISTENING,
   IELTS_LISTENING,
   IELTS_QUESTION_TYPES,
+  ALL_LISTENING_QUESTION_TYPES,
   TOEIC_GENERAL_DIRECTIONS,
   TOEIC_PART1_EXAMPLE_IMAGE,
   resolveToeicTalkType,
-  getExamProfile
+  resolveIeltsTiming,
+  getExamProfile,
+  validateListeningQuestionModel,
+  renderListeningQuestion
 };
 
 export const head=(t,s,x='')=>`<div class="page-h"><div><h1>${esc(t)}</h1><p class="mut">${esc(s)}</p></div>${x}</div>`;
